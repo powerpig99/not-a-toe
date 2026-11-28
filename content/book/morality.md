@@ -42,3 +42,4 @@ The essays here trace how externalized virtue turns into its opposite, how emoti
 - [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/)
 - [审美的自动扶梯与阳台的忧郁 / The Aesthetic Escalator and the Melancholy of the Balcony](../../posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony/)
 - [叛逆是症状而非属性 / Rebellion as Symptom, Not Property](../../posts/rebellion-as-symptom-not-property/)
+- [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)

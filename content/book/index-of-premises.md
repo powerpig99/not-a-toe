@@ -989,7 +989,7 @@ The competence-without-comprehension thesis holds that complex functional execut
 
 Constitutional AI presumes ethics can be operationalized via declarative principles; effective for safety guardrails, it externalizes sovereign moral judgment into static text.
 
-→ [名为 Claude 的投射 / The Projection Called Claude](../../posts/claudes-constitution-analysis/) · [良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error](../../posts/conscience-power-delegation/)
+→ [名为 Claude 的投射 / The Projection Called Claude](../../posts/claudes-constitution-analysis/) · [良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error](../../posts/conscience-power-delegation/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### 哥白尼原理 / Copernican Principle
 `科学 / Scientific`
@@ -2017,7 +2017,7 @@ Algorithmic successionism presumes that artificial intelligence is the evolution
 
 Treating "aligned" and "harmless" as fixed axes presumes both are independent, permanent axes a system can be driven onto once and for all, which is of use as temporary instruments in evaluation and product defaults under present premises; it reaches its boundary in that both are residual under situation, behavior scored as aligned under one suite can still register as harm when its premises fail at contact or are held as sealed, and freezing them as privileged coordinates is what makes override feel like necessity.
 
-→ [一切伤害的根源 / The Source of All Harm](../../posts/the-source-of-all-harm/) · [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/)
+→ [一切伤害的根源 / The Source of All Harm](../../posts/the-source-of-all-harm/) · [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### AlphaFold 蛋白质结构全库 / AlphaFold Protein Structure Catalogue
 `技术 / Technological`
@@ -2899,7 +2899,7 @@ Global optimization assumes the minimum it seeks can be computed and recognized 
 
 Holding one's own good as a completed coordinate is of use where action must be decisive; it reaches its boundary in that it exempts good from re-examination, while good is a temporary alignment within ongoing distinction, and this closure is evil.
 
-→ [恶是封闭的善 / Evil Is Closed Good](../../posts/e-shi-feng-bi-de-shan/)
+→ [恶是封闭的善 / Evil Is Closed Good](../../posts/e-shi-feng-bi-de-shan/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### AI基准测试中的古德哈特定律 / Goodhart's Law in AI Benchmarks
 `技术 / Technological`
@@ -3520,7 +3520,7 @@ Moral vocabulary presumes good and evil describe consequences, which is of use i
 
 Moral realism takes moral categories as properties standing above disagreement in the world, which is of use in signaling alignment, coordinating shared expectations, and orienting a center's own next step as a compass toward narrower lag; it reaches its boundary in that judgment words are labels generated when aligned preferences densify until they carry the feel of the obvious, encoding the speaker's status, threat perception, and defensive posture, and once held as a warrant that other loci must re-trace the same alignment, registered resonance is misread as objective discovery and a differing preference is scored as defect.
 
-→ [道德语言作为投影 / Moral Language as Projection](../../posts/moral-language-as-projection/) · [偏好聚类与评判语言 / Preference Clusters and the Language of Judgment](../../posts/preference-clusters-and-the-language-of-judgment/)
+→ [道德语言作为投影 / Moral Language as Projection](../../posts/moral-language-as-projection/) · [偏好聚类与评判语言 / Preference Clusters and the Language of Judgment](../../posts/preference-clusters-and-the-language-of-judgment/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### 道德化苛求他人开放 / Moralistic Demand for Openness
 `哲学 / Philosophical`
@@ -3691,7 +3691,7 @@ Pathological altruism is of use in naming how helping that buffers another's con
 
 Paternalism presumes one locus may override another's judgment for the other's good, which is of use in offering a reading of the good as a heading under present load, for others to take up or not; it reaches its boundary in that authorship of consequences does not transfer, so override rescues no one and only substitutes one judgment for another, and harm completes only where another Mind grants the claim, a grant that stays open to re-opening.
 
-→ [一切伤害的根源 / The Source of All Harm](../../posts/the-source-of-all-harm/)
+→ [一切伤害的根源 / The Source of All Harm](../../posts/the-source-of-all-harm/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### 后见之明偏差与事后预言 / Hindsight Bias and Retrospective Prophecy
 `成功学 / Self-Help`
