@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-28T11:30:17.337Z",
+    "generated_at": "2026-11-28T13:41:21.598Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -27,7 +27,7 @@
       "content/posts/agi-and-asi-are-temporary-goalposts.md": "c3f1f84df152",
       "content/posts/ai-as-augmentation.md": "b2d79fbb1120",
       "content/posts/ai-wont-kill-software-engineering.md": "cc0137e82426",
-      "content/posts/all-that-can-be-spoken-is-the-product-of-the-unspeakable.md": "e1052154972b",
+      "content/posts/all-that-can-be-spoken-is-the-product-of-the-unspeakable.md": "af589533097b",
       "content/posts/amplification-paradox.md": "cd21cf7d76ad",
       "content/posts/an-observation-by-its-own-standard.md": "b15d59b5cc11",
       "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "5e6d80555130",
@@ -41,7 +41,7 @@
       "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "c38c342530ec",
       "content/posts/carbon-form-as-residual-path-silicon-as-extension.md": "e7de4f7531e7",
       "content/posts/causality-all-the-way.md": "17dfd83432f3",
-      "content/posts/causality-and-the-irreducible-prior.md": "68527fca91ac",
+      "content/posts/causality-and-the-irreducible-prior.md": "8ef492b53b9a",
       "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "66ed4983eed8",
       "content/posts/causality-stays-at-the-edge-that-steers.md": "18721bead0c6",
       "content/posts/cheng-gong-xue.md": "fe265e6d153f",
@@ -134,7 +134,7 @@
       "content/posts/immortality-final.md": "2bbeb6b8ed55",
       "content/posts/incompleteness-exhibited-twice.md": "87f45601a359",
       "content/posts/individual-choices-as-the-only-causal-levers.md": "263dcf3436a4",
-      "content/posts/infinity-within-the-seat.md": "f5aea96eb65b",
+      "content/posts/infinity-within-the-seat.md": "7882bbab46c7",
       "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "3208f4b58e49",
       "content/posts/intelligence-belongs-only-to-the-mind.md": "76df6d4cf2f5",
       "content/posts/intelligence-crisis-response.md": "ae3e106cc101",
@@ -171,7 +171,7 @@
       "content/posts/not-a-theory-of-everything.md": "94f64ccfd358",
       "content/posts/not-a-toe-rewrite.md": "ba906b4a4ad1",
       "content/posts/not-predicting-is-predicting-without-awareness.md": "dfeec5ee33c1",
-      "content/posts/objects-are-stabilized-relationships.md": "304c3653b399",
+      "content/posts/objects-are-stabilized-relationships.md": "fddc37bcb510",
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "39117b90bc28",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "ccfd235ff8c1",
@@ -206,7 +206,7 @@
       "content/posts/qian-yin-hou-guo.md": "a4dea37ede47",
       "content/posts/rationality-never-travels-across-the-mind.md": "3cb2e68dd3f2",
       "content/posts/reality-doesnt-invoice-by-committee.md": "a8efdcf67130",
-      "content/posts/reality-is-the-minds-ongoing-realization.md": "f1614ed39064",
+      "content/posts/reality-is-the-minds-ongoing-realization.md": "e40048ba870e",
       "content/posts/rebellion-as-symptom-not-property.md": "173dbf1aeb71",
       "content/posts/recursive-contradiction-of-entrusted-morality.md": "a1a865aa2e91",
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "fd12c5bc620e",
@@ -265,7 +265,7 @@
       "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "da303dc7a5aa",
       "content/posts/the-causal-overstep-of-observation-and-the-first-person-surplus.md": "8ed23442dfbd",
       "content/posts/the-climate-problem-registers-only-as-perception.md": "c138f1002466",
-      "content/posts/the-closed-loop-of-representation.md": "208191522610",
+      "content/posts/the-closed-loop-of-representation.md": "0b2b42aa47e6",
       "content/posts/the-closed-n-and-the-open-reality.md": "6161d52f8a3f",
       "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "1ecf953ad30f",
       "content/posts/the-collapsed-debate.md": "0c94fa396c05",
@@ -318,7 +318,7 @@
       "content/posts/the-geometry-of-success.md": "9a4647433f93",
       "content/posts/the-geometry-of-the-cut.md": "1fc2cc0a5e0c",
       "content/posts/the-grammar-of-finding-and-the-fading-observer.md": "746b32c32f19",
-      "content/posts/the-hard-problem-of-consciousness-is-consistent-with-learning.md": "fc38834a0c09",
+      "content/posts/the-hard-problem-of-consciousness-is-consistent-with-learning.md": "378c02337ea2",
       "content/posts/the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function.md": "4d132f95ab75",
       "content/posts/the-homework-exam-inversion-registers-substitution.md": "9cfe70ee3775",
       "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "6d4b7faef53e",
@@ -505,10 +505,10 @@
     },
     "stats": {
       "posts": 478,
-      "edges": 14986,
-      "unique_directed": 7373,
+      "edges": 15000,
+      "unique_directed": 7380,
       "missing_targets": 0,
-      "one_way": 1719,
+      "one_way": 1712,
       "isolated": 0,
       "posts_with_outbound": 478,
       "book_pages": 16,
@@ -1233,9 +1233,9 @@
       "slug": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
       "path": "content/posts/all-that-can-be-spoken-is-the-product-of-the-unspeakable.md",
       "title": "凡可言说皆不可言说之产物 / All That Can Be Spoken Is the Product of the Unspeakable",
-      "hash": "e1052154972b",
+      "hash": "af589533097b",
       "in_degree": 9,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "one-cannot-escape-ones-own-mind",
@@ -1246,7 +1246,8 @@
         "choice-itself-has-no-inherent-weight",
         "your-codebase-is-memory",
         "agency-contradiction-and-the-relocation-of-power",
-        "the-potential-infinity-of-operators-and-the-finite-horizon-of-records"
+        "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry"
       ]
     },
     {
@@ -1629,9 +1630,9 @@
       "slug": "causality-and-the-irreducible-prior",
       "path": "content/posts/causality-and-the-irreducible-prior.md",
       "title": "因果与不可化约的先在 / Causality and the Irreducible Prior",
-      "hash": "68527fca91ac",
+      "hash": "8ef492b53b9a",
       "in_degree": 12,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "causality-all-the-way",
         "consciousness-never-appears-as-data-among-data",
@@ -1644,6 +1645,7 @@
         "abstraction-boundaries-and-the-moving-edge-of-reality",
         "selection-contradiction-and-open-reality",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "reality-is-the-minds-ongoing-realization",
         "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
         "agency-does-not-arise"
@@ -2762,7 +2764,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "cc7a2a062fba",
-      "in_degree": 0,
+      "in_degree": 7,
       "out_degree": 14,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -4189,9 +4191,9 @@
       "slug": "infinity-within-the-seat",
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
-      "hash": "f5aea96eb65b",
+      "hash": "7882bbab46c7",
       "in_degree": 18,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
         "the-defining-seat",
@@ -4213,6 +4215,7 @@
         "the-folded-self-image-and-the-bound-of-simulation",
         "the-mirage-of-the-infinite-totality",
         "reality-is-the-minds-ongoing-realization",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "the-reality-distortion-field-inverts-the-baseline",
         "the-boundary-of-perception-and-the-infinity-of-understanding"
       ]
@@ -5296,9 +5299,9 @@
       "slug": "objects-are-stabilized-relationships",
       "path": "content/posts/objects-are-stabilized-relationships.md",
       "title": "对象是被稳定化的关系 / Objects Are Stabilized Relationships",
-      "hash": "304c3653b399",
+      "hash": "fddc37bcb510",
       "in_degree": 16,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "when-electrons-think",
@@ -5308,6 +5311,7 @@
         "the-cut-moves-but-never-vanishes",
         "infinity-within-the-seat",
         "the-orthogonal-refusal",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "your-codebase-is-memory"
       ]
     },
@@ -6371,12 +6375,13 @@
       "slug": "reality-is-the-minds-ongoing-realization",
       "path": "content/posts/reality-is-the-minds-ongoing-realization.md",
       "title": "现实是心智持续的实现 / Reality Is the Mind's Ongoing Realization",
-      "hash": "f1614ed39064",
+      "hash": "e40048ba870e",
       "in_degree": 28,
-      "out_degree": 28,
+      "out_degree": 29,
       "links_out": [
         "the-question-that-installs-the-war",
         "why-explanation-fails",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "mei-you-pu-du-zhi-you-zi-du",
         "the-closed-loop-of-representation",
         "sympathy-is-a-placeholder-for-lack-of-clarity",
@@ -8028,14 +8033,15 @@
       "slug": "the-closed-loop-of-representation",
       "path": "content/posts/the-closed-loop-of-representation.md",
       "title": "表征的闭环 / The Closed Loop of Representation",
-      "hash": "208191522610",
+      "hash": "0b2b42aa47e6",
       "in_degree": 18,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
         "what-information-is",
         "the-scaffolding-we-forget",
         "moral-language-as-projection",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "zi-you-de-ce-bu-zhun",
         "stability-and-excess",
         "openness-is-consistency",
@@ -9399,9 +9405,9 @@
       "slug": "the-hard-problem-of-consciousness-is-consistent-with-learning",
       "path": "content/posts/the-hard-problem-of-consciousness-is-consistent-with-learning.md",
       "title": "意识的难题与学习相容 / The Hard Problem of Consciousness Is Consistent with Learning",
-      "hash": "fc38834a0c09",
+      "hash": "378c02337ea2",
       "in_degree": 16,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "openness-is-consistency",
         "no-system-can-be-kept-closed",
@@ -9415,6 +9421,7 @@
         "token-efficiency-emulation-and-the-unclosable-gap",
         "clarity-isnt-a-state-you-arrive-at",
         "the-unclosable-trace",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "beyond-the-projection",
         "your-codebase-is-memory",
         "causality-all-the-way",
@@ -17947,6 +17954,18 @@
       "label": "The Potential Infinity of Operators and the Finite Horizon of Records"
     },
     {
+      "from": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
       "from": "amplification-paradox",
       "to": "the-model-never-becomes-a-second-edge",
       "rel": "points_to",
@@ -20513,6 +20532,18 @@
       "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
       "rel": "points_to",
       "label": "Causality is Irreducible; The Physical is a View from Nowhere"
+    },
+    {
+      "from": "causality-and-the-irreducible-prior",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "causality-and-the-irreducible-prior",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "causality-and-the-irreducible-prior",
@@ -38156,6 +38187,12 @@
     },
     {
       "from": "infinity-within-the-seat",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "infinity-within-the-seat",
       "to": "objects-are-stabilized-relationships",
       "rel": "points_to",
       "label": "Objects Are Stabilized Relationships"
@@ -38165,6 +38202,12 @@
       "to": "reality-is-the-minds-ongoing-realization",
       "rel": "points_to",
       "label": "Reality Is the Mind's Ongoing Realization"
+    },
+    {
+      "from": "infinity-within-the-seat",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "infinity-within-the-seat",
@@ -46070,9 +46113,21 @@
     },
     {
       "from": "objects-are-stabilized-relationships",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "objects-are-stabilized-relationships",
       "to": "the-orthogonal-refusal",
       "rel": "points_to",
       "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "objects-are-stabilized-relationships",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "objects-are-stabilized-relationships",
@@ -53945,6 +54000,18 @@
       "to": "why-explanation-fails",
       "rel": "points_to",
       "label": "Why Explanation Fails"
+    },
+    {
+      "from": "reality-is-the-minds-ongoing-realization",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "reality-is-the-minds-ongoing-realization",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "reality-is-the-minds-ongoing-realization",
@@ -64808,9 +64875,21 @@
     },
     {
       "from": "the-closed-loop-of-representation",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-closed-loop-of-representation",
       "to": "zi-you-de-ce-bu-zhun",
       "rel": "points_to",
       "label": "自由的测不准"
+    },
+    {
+      "from": "the-closed-loop-of-representation",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "the-closed-loop-of-representation",
@@ -73925,6 +74004,18 @@
       "to": "the-unclosable-trace",
       "rel": "points_to",
       "label": "The Unclosable Trace"
+    },
+    {
+      "from": "the-hard-problem-of-consciousness-is-consistent-with-learning",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-hard-problem-of-consciousness-is-consistent-with-learning",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "the-hard-problem-of-consciousness-is-consistent-with-learning",
