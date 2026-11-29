@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-29T14:37:52.188Z",
+    "generated_at": "2026-11-29T15:03:07.163Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -32,7 +32,7 @@
       "content/posts/an-observation-by-its-own-standard.md": "b15d59b5cc11",
       "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "5e6d80555130",
       "content/posts/architecture-of-recursive-distinction.md": "0b68647cd784",
-      "content/posts/asymmetry-of-ascription.md": "07b4532b4958",
+      "content/posts/asymmetry-of-ascription.md": "768a4b8f0ab6",
       "content/posts/better-than-free-after-the-checklist-closes.md": "fdfd12037b5b",
       "content/posts/beyond-the-hundred-trillion-horizon.md": "243174a770ad",
       "content/posts/beyond-the-projection.md": "8a8000a62e66",
@@ -507,10 +507,10 @@
     },
     "stats": {
       "posts": 480,
-      "edges": 15088,
-      "unique_directed": 7424,
+      "edges": 15090,
+      "unique_directed": 7425,
       "missing_targets": 0,
-      "one_way": 1726,
+      "one_way": 1727,
       "isolated": 0,
       "posts_with_outbound": 480,
       "book_pages": 16,
@@ -1369,9 +1369,9 @@
       "slug": "asymmetry-of-ascription",
       "path": "content/posts/asymmetry-of-ascription.md",
       "title": "归属的不对称 / Asymmetry of Ascription",
-      "hash": "07b4532b4958",
+      "hash": "768a4b8f0ab6",
       "in_degree": 7,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
         "the-irreducible-observer",
@@ -1382,6 +1382,7 @@
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
         "the-freedom-of-will-to-deny-itself",
         "the-functionalism-no-functionalist-can-hold",
+        "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
         "self-rl-for-humans",
         "the-returning-signal-and-its-claim"
       ]
@@ -9113,7 +9114,7 @@
       "path": "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md",
       "title": "数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence",
       "hash": "d24f5885c6fa",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 11,
       "links_out": [
         "the-reversal-of-verification",
@@ -18709,6 +18710,12 @@
     },
     {
       "from": "asymmetry-of-ascription",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "数字残余的无摩擦与物理重新对应的代价"
+    },
+    {
+      "from": "asymmetry-of-ascription",
       "to": "self-rl-for-humans",
       "rel": "points_to",
       "label": "看似AI的强化学习，实为人类的自我强化学习"
@@ -18718,6 +18725,12 @@
       "to": "the-returning-signal-and-its-claim",
       "rel": "points_to",
       "label": "回返的信号与认领"
+    },
+    {
+      "from": "asymmetry-of-ascription",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
     },
     {
       "from": "asymmetry-of-ascription",
