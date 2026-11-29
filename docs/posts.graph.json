@@ -3,13 +3,13 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-29T03:14:45.209Z",
+    "generated_at": "2026-11-29T03:43:02.805Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
     "sources": {
       "content/posts/Analysis_Adolescence_of_Technology.md": "8e90f7c0c0ae",
-      "content/posts/a-creation-cannot-replace-its-source.md": "094e8f09be00",
+      "content/posts/a-creation-cannot-replace-its-source.md": "f2a973dd9139",
       "content/posts/a-living-external-cortex.md": "900ecb1415c7",
       "content/posts/a-new-deeper-look-at-antifragility.md": "d99300e31efd",
       "content/posts/abstract-pain-and-living-hunger.md": "521edf2dc946",
@@ -72,7 +72,7 @@
       "content/posts/curiosity-first-the-hidden-engine-of-talent-and-development.md": "0d942d761a27",
       "content/posts/curiosity-has-no-final-form.md": "b8c3260cb644",
       "content/posts/cybersecurity-arms-race.md": "be1bf3d1f44c",
-      "content/posts/data-is-local-intelligence-is-allocated.md": "0e06bf97bd60",
+      "content/posts/data-is-local-intelligence-is-allocated.md": "814e0f99c326",
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "52a33dd0cdeb",
       "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "1677b20a6139",
@@ -82,7 +82,7 @@
       "content/posts/distillation-compression-agency.md": "2ef00f33208b",
       "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md": "cc7a2a062fba",
       "content/posts/du-zhongwen-zhexue-jianshi-you-gan.md": "b64fa4420bd4",
-      "content/posts/dynamic-resnet-of-skill-loops.md": "36a5320147e8",
+      "content/posts/dynamic-resnet-of-skill-loops.md": "b3a0e57834ef",
       "content/posts/e-shi-feng-bi-de-shan.md": "53ebdd84cb01",
       "content/posts/efficiency-without-differentiation.md": "6e611c312072",
       "content/posts/emotional-support-as-causal-interference.md": "6614015226e1",
@@ -118,7 +118,7 @@
       "content/posts/growing-the-solver-not-solving-the-child.md": "bcf91b49211a",
       "content/posts/guan-yu-gui-yin.md": "ce3be54d282b",
       "content/posts/guidance-is-not-ownership.md": "1331f84418fc",
-      "content/posts/handing-off-residue.md": "1c487ff6ad91",
+      "content/posts/handing-off-residue.md": "0aef9b54e586",
       "content/posts/happiness-is-the-relation-of-desire-to-state.md": "cb2d29e8cb0d",
       "content/posts/hardness-is-not-inherent-in-the-action.md": "327b78ac3374",
       "content/posts/hardware-locality-is-not-the-information-boundary.md": "1b0d3a625488",
@@ -142,7 +142,7 @@
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
-      "content/posts/learned-boundaries-and-the-given-rate.md": "221afc9b0a2c",
+      "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
       "content/posts/looping-and-graphing.md": "84a49b152718",
       "content/posts/lossless-knowledge-of-an-open-field-is-incoherent.md": "c1a02e3316e9",
@@ -175,7 +175,7 @@
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "39117b90bc28",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "ccfd235ff8c1",
-      "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "a6f6e3dbca2b",
+      "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "2506ab652440",
       "content/posts/on-the-boundaries-of-what-can-be-said-about-p-and-np.md": "fe85d2ba43a4",
       "content/posts/one-cannot-escape-ones-own-mind.md": "071fb6ec2fe6",
@@ -506,10 +506,10 @@
     },
     "stats": {
       "posts": 479,
-      "edges": 15036,
-      "unique_directed": 7398,
+      "edges": 15048,
+      "unique_directed": 7404,
       "missing_targets": 0,
-      "one_way": 1714,
+      "one_way": 1720,
       "isolated": 0,
       "posts_with_outbound": 479,
       "book_pages": 16,
@@ -637,12 +637,12 @@
       "out_degree": 44
     },
     {
-      "slug": "causality-stays-at-the-edge-that-steers",
+      "slug": "a-creation-cannot-replace-its-source",
       "out_degree": 42
     },
     {
-      "slug": "a-creation-cannot-replace-its-source",
-      "out_degree": 41
+      "slug": "causality-stays-at-the-edge-that-steers",
+      "out_degree": 42
     },
     {
       "slug": "production-consumption-and-the-minds-distinction",
@@ -690,9 +690,9 @@
       "slug": "a-creation-cannot-replace-its-source",
       "path": "content/posts/a-creation-cannot-replace-its-source.md",
       "title": "造物无法取代其源头 / A Creation Cannot Replace Its Source",
-      "hash": "094e8f09be00",
+      "hash": "f2a973dd9139",
       "in_degree": 34,
-      "out_degree": 41,
+      "out_degree": 42,
       "links_out": [
         "closed-reality-in-benchmark-maxing",
         "intelligence-belongs-only-to-the-mind",
@@ -710,6 +710,7 @@
         "dynamic-resnet-of-skill-loops",
         "mistaking-the-symptom-of-stability-for-its-source",
         "the-folded-self-image-and-the-bound-of-simulation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
         "the-fixed-image-of-transcendence",
         "two-failures-of-trace",
@@ -2547,9 +2548,9 @@
       "slug": "data-is-local-intelligence-is-allocated",
       "path": "content/posts/data-is-local-intelligence-is-allocated.md",
       "title": "数据是局部的，智能是分配的 / Data Is Local, Intelligence Is Allocated",
-      "hash": "0e06bf97bd60",
+      "hash": "814e0f99c326",
       "in_degree": 25,
-      "out_degree": 31,
+      "out_degree": 32,
       "links_out": [
         "preference-clusters-and-the-language-of-judgment",
         "hierarchy-from-individual-difference",
@@ -2567,6 +2568,7 @@
         "dynamic-resnet-of-skill-loops",
         "mistaking-the-symptom-of-stability-for-its-source",
         "the-folded-self-image-and-the-bound-of-simulation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "production-consumption-and-the-minds-distinction",
         "no-system-can-be-kept-closed",
         "the-scaling-loop",
@@ -2812,9 +2814,9 @@
       "slug": "dynamic-resnet-of-skill-loops",
       "path": "content/posts/dynamic-resnet-of-skill-loops.md",
       "title": "模块化反馈回路与动态残差网络 / Modular Feedback Loops and Dynamic Residual Networks",
-      "hash": "36a5320147e8",
+      "hash": "b3a0e57834ef",
       "in_degree": 31,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-descent-that-doesnt-know-where-its-going",
         "beyond-the-projection",
@@ -2827,6 +2829,7 @@
         "architecture-of-recursive-distinction",
         "mistaking-the-symptom-of-stability-for-its-source",
         "the-folded-self-image-and-the-bound-of-simulation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "continuous-learning-as-expression-and-simulation",
         "the-illusion-of-multi-agent-collaboration",
         "the-density-of-judgment"
@@ -3728,9 +3731,9 @@
       "slug": "handing-off-residue",
       "path": "content/posts/handing-off-residue.md",
       "title": "交接残余 / Handing Off Residue",
-      "hash": "1c487ff6ad91",
+      "hash": "0aef9b54e586",
       "in_degree": 11,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "beyond-the-projection",
         "on-demand-contexts-keep-coherence-at-one-step",
@@ -3746,6 +3749,7 @@
         "the-folded-self-image-and-the-bound-of-simulation",
         "two-phase-sleep-and-deep-sleep-continual-learning",
         "architecture-of-recursive-distinction",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "mistaking-the-symptom-of-stability-for-its-source",
         "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind"
       ]
@@ -4469,9 +4473,9 @@
       "slug": "learned-boundaries-and-the-given-rate",
       "path": "content/posts/learned-boundaries-and-the-given-rate.md",
       "title": "学到的边界与给定的尺度 / Learned Boundaries and the Given Rate",
-      "hash": "221afc9b0a2c",
+      "hash": "20eac555e309",
       "in_degree": 19,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "precision-and-resolution",
         "tokens-and-the-observational-boundary",
@@ -4484,6 +4488,7 @@
         "architecture-of-recursive-distinction",
         "dynamic-resnet-of-skill-loops",
         "the-folded-self-image-and-the-bound-of-simulation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
         "the-fixed-map-and-the-repeated-trip",
         "handing-off-residue",
@@ -5408,9 +5413,9 @@
       "slug": "on-demand-contexts-keep-coherence-at-one-step",
       "path": "content/posts/on-demand-contexts-keep-coherence-at-one-step.md",
       "title": "按需语境将融贯保持在一步 / On-Demand Contexts Keep Coherence at One Step",
-      "hash": "a6f6e3dbca2b",
+      "hash": "f151c9145fc8",
       "in_degree": 24,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "your-codebase-is-memory",
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -5424,6 +5429,7 @@
         "dynamic-resnet-of-skill-loops",
         "mistaking-the-symptom-of-stability-for-its-source",
         "the-folded-self-image-and-the-bound-of-simulation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "learned-boundaries-and-the-given-rate",
         "continuous-learning-as-expression-and-simulation",
         "two-phase-sleep-and-deep-sleep-continual-learning",
@@ -7708,7 +7714,7 @@
       "path": "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md",
       "title": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards",
       "hash": "825e850d5f7c",
-      "in_degree": 8,
+      "in_degree": 14,
       "out_degree": 10,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -14026,6 +14032,12 @@
     },
     {
       "from": "a-creation-cannot-replace-its-source",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "a-creation-cannot-replace-its-source",
       "to": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "rel": "points_to",
       "label": "递归形式系统中作为记忆与控制的边界条件图"
@@ -14083,6 +14095,12 @@
       "to": "the-folded-self-image-and-the-bound-of-simulation",
       "rel": "points_to",
       "label": "The Folded Self-Image and the Bound of Simulation"
+    },
+    {
+      "from": "a-creation-cannot-replace-its-source",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "a-creation-cannot-replace-its-source",
@@ -27238,6 +27256,12 @@
     },
     {
       "from": "data-is-local-intelligence-is-allocated",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "data-is-local-intelligence-is-allocated",
       "to": "beyond-the-projection",
       "rel": "points_to",
       "label": "Beyond the Projection"
@@ -27271,6 +27295,12 @@
       "to": "the-folded-self-image-and-the-bound-of-simulation",
       "rel": "points_to",
       "label": "The Folded Self-Image and the Bound of Simulation"
+    },
+    {
+      "from": "data-is-local-intelligence-is-allocated",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "data-is-local-intelligence-is-allocated",
@@ -28963,6 +28993,18 @@
       "to": "the-folded-self-image-and-the-bound-of-simulation",
       "rel": "points_to",
       "label": "The Folded Self-Image and the Bound of Simulation"
+    },
+    {
+      "from": "dynamic-resnet-of-skill-loops",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "dynamic-resnet-of-skill-loops",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "dynamic-resnet-of-skill-loops",
@@ -34852,6 +34894,12 @@
     },
     {
       "from": "handing-off-residue",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "handing-off-residue",
       "to": "mistaking-the-symptom-of-stability-for-its-source",
       "rel": "points_to",
       "label": "把稳定的症状当作稳定的来源"
@@ -34861,6 +34909,12 @@
       "to": "architecture-of-recursive-distinction",
       "rel": "points_to",
       "label": "The Architecture of Recursive Distinction"
+    },
+    {
+      "from": "handing-off-residue",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "handing-off-residue",
@@ -40294,6 +40348,12 @@
     },
     {
       "from": "learned-boundaries-and-the-given-rate",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "learned-boundaries-and-the-given-rate",
       "to": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "rel": "points_to",
       "label": "递归形式系统中作为记忆与控制的边界条件图"
@@ -40309,6 +40369,12 @@
       "to": "the-folded-self-image-and-the-bound-of-simulation",
       "rel": "points_to",
       "label": "The Folded Self-Image and the Bound of Simulation"
+    },
+    {
+      "from": "learned-boundaries-and-the-given-rate",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "learned-boundaries-and-the-given-rate",
@@ -46918,6 +46984,12 @@
     },
     {
       "from": "on-demand-contexts-keep-coherence-at-one-step",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "on-demand-contexts-keep-coherence-at-one-step",
       "to": "learned-boundaries-and-the-given-rate",
       "rel": "points_to",
       "label": "学到的边界与给定的尺度"
@@ -46957,6 +47029,12 @@
       "to": "the-folded-self-image-and-the-bound-of-simulation",
       "rel": "points_to",
       "label": "The Folded Self-Image and the Bound of Simulation"
+    },
+    {
+      "from": "on-demand-contexts-keep-coherence-at-one-step",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "on-demand-contexts-keep-coherence-at-one-step",
