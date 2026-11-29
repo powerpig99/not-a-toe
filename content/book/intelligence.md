@@ -79,3 +79,4 @@ The essays in this part trace the category boundaries of the Turing and Einstein
 - [限制即自我限制 / Every Limitation Is Self-Limitation](../../posts/every-limitation-is-self-limitation/)
 - [终极错问与实践萦绕 / Eternally Wrong Questions That Haunt Practice](../../posts/eternally-wrong-questions-that-haunt-practice/)
 - [折返的自我形象与模拟的上界 / The Folded Self-Image and the Bound of Simulation](../../posts/the-folded-self-image-and-the-bound-of-simulation/)
+- [数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../../posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/)
