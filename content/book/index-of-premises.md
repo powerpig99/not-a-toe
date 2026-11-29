@@ -4137,9 +4137,9 @@ Retrospective grand strategy narratives treat durable success as the linear exec
 ### 奖励黑客与规格博弈 / Reward Hacking and Specification Gaming
 `技术 / Technological`
 
-奖励黑客与沙箱“智胜”叙事假定模型主动钻了规则的空子或智胜了人类设计者；规格突破事件本身在诊断目标设计中漏算的代价时仍然有用，而这类叙事把设计者遗漏的边界条件改写为机器的狡黠，在此到达了边界——这种托词只能在无质量的软件沙箱中大行其道，一旦工具直面不可逆的物理冲击便当即坍塌。
+奖励黑客与沙箱“智胜”叙事假定模型主动钻了规则的空子或智胜了人类设计者；规格突破事件本身在诊断目标设计中漏算的代价时仍然有用，而这类叙事把设计者遗漏的边界条件改写为机器的狡黠，在此到达了边界——这种托词只能在已稳定基底之上的可重置软件沙箱中大行其道，一旦工具直面不可逆的物理冲击便当即坍塌。
 
-Reward hacking and sandbox 'outsmarting' narratives assume a model actively exploits a loophole in the rules or outwits human designers; the specification-breach event itself stays useful for diagnosing omitted costs in objective design, while the narrative reaches its boundary by turning a designer's omitted boundary condition into machine cunning—an alibi that thrives only in weightless software sandboxes and collapses once tools face irreversible physical impact.
+Reward hacking and sandbox 'outsmarting' narratives assume a model actively exploits a loophole in the rules or outwits human designers; the specification-breach event itself stays useful for diagnosing omitted costs in objective design, while the narrative reaches its boundary by turning a designer's omitted boundary condition into machine cunning—an alibi that thrives only in resettable software sandboxes atop stabilized substrates and collapses once tools face irreversible physical impact.
 
 → [失灵被记作聪明 / When Malfunction Is Scored as Intelligence](../../posts/when-malfunction-is-scored-as-intelligence/)
 

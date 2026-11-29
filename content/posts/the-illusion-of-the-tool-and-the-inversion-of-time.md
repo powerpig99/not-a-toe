@@ -50,7 +50,7 @@ Within first-person awareness, only the immediate present is directly registered
 
 The inversion of time occurs when this projected geometric axis is mistaken for an external container more real than the present edge that projects it. In the relativistic block universe, time is treated as a fourth spatialized coordinate already laid down in full; within the differential equations one can differentiate forward or integrate backward along the t axis at will, and conclude that past, present, and future coexist on an unchanging manifold. Lived time is not a rail laid out in space; it is the irreversible sequential advance in which first-person choice draws a non-zero distinction in the present (+1) and reshapes the field for subsequent acts, as [Time Is the Irreversible Direction and Discrete Step of Causality](../time-is-causality-not-a-dimension/) shows. Every choice settles open potential into a realized trace. Thermodynamic entropy increase, energy dissipation, and material displacement observed in physics are downstream macroscopic symptoms deposited by this causal advance, not the source from which time flows.
 
-每当计算工具与智能体工作流加速符号执行时，一种平行的时间幻觉便会浮现。以为计算变快就能线性节约人的时间，这只对重复性的机械例行公事成立；当高吞吐量的工具剥离了执行的阻力，它们便压缩了两次决断之间的间隔，使折返至操作者的结构性死锁密度成倍增加，非但没有消除、反而扩大了原点上的判断负荷。
+每当计算工具与智能体工作流加速符号执行时，一种平行的时间幻觉便会浮现。以为计算变快就能线性节约人的时间，这只对重复性的机械例行公事成立；当高吞吐量的工具在心智稳住的数字基底上剥离执行阻力时——如[数字残余的无摩擦与物理重新对应的代价](../the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/)所追溯——它们便压缩了两次决断之间的间隔，使折返至操作者的结构性死锁密度成倍增加，非但没有消除、反而扩大了原点上的判断负荷。
 
 ```mermaid
 flowchart TD
@@ -92,7 +92,7 @@ flowchart TD
     style Restore fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-A parallel temporal illusion appears whenever computational tools and agentic workflows accelerate symbolic execution. Assuming that faster calculation linearly saves human time holds only for repetitive mechanical routines; when high-throughput tools strip away execution drag, they compress the intervals between decisions and multiply the density of structural deadlocks returning to the operator, expanding rather than eliminating the cognitive load of judgment at the origin.
+A parallel temporal illusion appears whenever computational tools and agentic workflows accelerate symbolic execution. Assuming that faster calculation linearly saves human time holds only for repetitive mechanical routines; when high-throughput tools strip away execution drag atop Mind-stabilized digital substrates, as [The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/) traces, they compress the intervals between decisions and multiply the density of structural deadlocks returning to the operator, expanding rather than eliminating the cognitive load of judgment at the origin.
 
 ```mermaid
 flowchart TD

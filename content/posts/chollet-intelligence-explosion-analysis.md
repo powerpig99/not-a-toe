@@ -25,8 +25,8 @@ flowchart TD
     end
     subgraph S_Object["耦合迁移与心智掌舵的地平线"]
         direction TB
-        Couple["高带宽工具基底：可复制权重、外化代码库与高速工具回路"]
-        Shift["心智界定的移动地平线 (+1)：静态基准合拢让活前沿切出新问题"]
+        Couple["高带宽工具基底：已沉淀的可复制权重、外化代码库与高速符号回路"]
+        Shift["心智界定的移动地平线 (+1)：活前沿直面实时摩擦，越过静态基准切出新问题"]
         Couple --> Shift
     end
     Obs ==>|"重新追溯至生物通道约束"| Couple
@@ -52,8 +52,8 @@ flowchart TD
     end
     subgraph S_Object["Coupling Shift & Mind-Steered Horizon"]
         direction TB
-        Couple["High-Bandwidth Tool Substrate: Copyable weights, externalized codebases, and fast tool loops"]
-        Shift["Mind-Defined Moving Horizon (+1): Closing static benchmarks lets the living edge cut new problems"]
+        Couple["High-Bandwidth Tool Substrate: Settled copyable weights, externalized codebases, and fast symbolic loops"]
+        Shift["Mind-Defined Moving Horizon (+1): Living edge meets live friction and cuts new problems past static benchmarks"]
         Couple --> Shift
     end
     Obs ==>|"Re-traced to biological-channel constraints"| Couple
@@ -72,9 +72,9 @@ flowchart TD
 
 Observing that human beings with an IQ of 170 do not achieve proportionally greater impact than those at 130 measures variance within one biological embodiment—under a narrow psychometric slice—rather than a universal bound on how fast Mind-coupled instruments can compound. Human brains share the same working-memory bottleneck, vocal-tract communication speed, and lifespan; inferring from intra-human variance that externalized computational systems operating at orders-of-magnitude higher clock speed and context capacity face the same curve mistakes the throughput limits of one biological channel for a universal limit on compounding.
 
-同理，将近几十年的科学产出读作线性，是一种依赖观测尺度的光学错觉——它与投射出一堵垂直奇点高墙互为镜像。只要把镜头推得足够近，任何指数曲线在局部都近似平坦，因为其导数始终与当前基数成正比；而若拉长到世纪尺度，能量捕获、计算能力与载录下来的知识都在呈指数级复利。在人类科学确实遭遇摩擦的地方，这些瓶颈属于生物具身：它们无法在心智之间直接复制未外化的神经状态，会在死亡时失落未被记录的默会深度，并经由缓慢的制度政治进行协调——每当外化记忆、可复制权重与人造脚手架改写耦合媒介时，这些约束便随之迁移，正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的那样。
+同理，将近几十年的科学产出读作线性，是一种依赖观测尺度的光学错觉——它与投射出一堵垂直奇点高墙互为镜像。只要把镜头推得足够近，任何指数曲线在局部都近似平坦，因为其导数始终与当前基数成正比；而若拉长到世纪尺度，能量捕获、计算能力与载录下来的知识都在呈指数级复利。在人类科学遭遇摩擦的地方，两类不同的约束在各自独立的轴线上运作。每当外化记忆、可复制权重与人造脚手架为已定型的形式工作增密耦合媒介，生物通道与协调限制——有限寿命、狭窄的传输带宽与缓慢的制度政治——便随之迁移，正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的那样。这些器物复制并加速的，是心智稳住的基底上已沉淀的数字残余，而鲜活的运行判别仍留在具身心智的活跃边界之上；每当设计或模型在带载状态下重新进入未建模硬件，能量代价、材料变异、流逝的时间与不可重复的失败便充当物理对应借以判别的介质，而非有待抽象消除的生物拖累，正如[数字残余的无摩擦与物理重新对应的代价](../the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/)所追溯。
 
-Similarly, reading recent decades of scientific output as linear is a scale-dependent optical illusion—the mirror image of projecting a vertical singularity wall. Zoomed in closely enough, any exponential curve looks locally flat because its derivative scales with its current base, while over centuries energy capture, computation, and recorded knowledge compound exponentially. Where human science does hit friction, those bottlenecks belong to biological embodiments that cannot directly duplicate unexternalized neural states across minds, lose unrecorded tacit depth at death, and coordinate through slow institutional politics—constraints that shift whenever externalized memory, copyable weights, and artificial scaffolding change the coupling medium, as traced in [Your Codebase Is Memory](../your-codebase-is-memory/).
+Similarly, reading recent decades of scientific output as linear is a scale-dependent optical illusion—the mirror image of projecting a vertical singularity wall. Zoomed in closely enough, any exponential curve looks locally flat because its derivative scales with its current base, while over centuries energy capture, computation, and recorded knowledge compound exponentially. Where human science hits friction, two distinct constraints operate on separate axes. Biological channel and coordination limits—finite lifespan, narrow transmission bandwidth, and slow institutional politics—shift whenever externalized memory, copyable weights, and artificial scaffolding densify the coupling medium for settled formal work, as traced in [Your Codebase Is Memory](../your-codebase-is-memory/). What those artifacts copy and accelerate is settled digital residue atop Mind-stabilized substrates, while live operating discrimination stays at the active boundary of an embodied Mind; whenever a design or model re-enters unmodeled hardware under load, energy cost, material variation, elapsed time, and non-repeatable failure function as the medium through which physical correspondence is discriminated, rather than biological drag to be abstracted away, as traced in [The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/).
 
 ## 三、 叙事维护与移动的基准地平线 / 3. Narrative Maintenance and the Moving Benchmark Horizon
 
