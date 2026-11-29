@@ -80,3 +80,4 @@ The essays in this part trace the category boundaries of the Turing and Einstein
 - [终极错问与实践萦绕 / Eternally Wrong Questions That Haunt Practice](../../posts/eternally-wrong-questions-that-haunt-practice/)
 - [折返的自我形象与模拟的上界 / The Folded Self-Image and the Bound of Simulation](../../posts/the-folded-self-image-and-the-bound-of-simulation/)
 - [数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../../posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/)
+- [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/)

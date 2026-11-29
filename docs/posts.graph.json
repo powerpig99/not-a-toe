@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-29T15:03:07.163Z",
+    "generated_at": "2026-11-29T19:52:10.740Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -431,6 +431,7 @@
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
       "content/posts/the-surface-that-registers.md": "b9cb580c8bb5",
       "content/posts/the-three-shadows-of-the-cut.md": "fcb032465d92",
+      "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "9ee467084608",
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "d69a7d35300c",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
@@ -491,8 +492,8 @@
       "content/book/causality.md": "359ae27fa5cb",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "bf65b7dfb769",
-      "content/book/index-of-premises.md": "aee2b9c9fbe8",
-      "content/book/intelligence.md": "38417fc6c46e",
+      "content/book/index-of-premises.md": "834a9adaa619",
+      "content/book/intelligence.md": "db9a5c7e0c0e",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "fdd0ff7d143a",
       "content/book/mathematics.md": "15cf0e9db0a5",
@@ -506,16 +507,16 @@
       "content/book/tools-and-progress.md": "9cd5a59cc22e"
     },
     "stats": {
-      "posts": 480,
-      "edges": 15090,
-      "unique_directed": 7425,
+      "posts": 481,
+      "edges": 15116,
+      "unique_directed": 7438,
       "missing_targets": 0,
-      "one_way": 1727,
+      "one_way": 1740,
       "isolated": 0,
-      "posts_with_outbound": 480,
+      "posts_with_outbound": 481,
       "book_pages": 16,
-      "book_edges": 1764,
-      "posts_reached_by_book": 480
+      "book_edges": 1772,
+      "posts_reached_by_book": 481
     }
   },
   "hubs_in": [
@@ -576,11 +577,11 @@
       "in_degree": 45
     },
     {
-      "slug": "the-allocation-of-causal-power-in-validation",
-      "in_degree": 43
+      "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "in_degree": 44
     },
     {
-      "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "slug": "the-allocation-of-causal-power-in-validation",
       "in_degree": 43
     },
     {
@@ -588,15 +589,15 @@
       "in_degree": 42
     },
     {
+      "slug": "closed-reality-in-benchmark-maxing",
+      "in_degree": 39
+    },
+    {
       "slug": "symptom-and-cause-in-the-narratives-of-progress",
       "in_degree": 39
     },
     {
       "slug": "causality-all-the-way",
-      "in_degree": 38
-    },
-    {
-      "slug": "closed-reality-in-benchmark-maxing",
       "in_degree": 38
     }
   ],
@@ -1872,7 +1873,7 @@
       "path": "content/posts/claudes-constitution-analysis.md",
       "title": "名为 Claude 的投射 / The Projection Called Claude",
       "hash": "699d25849ed7",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 5,
       "links_out": [
         "the-model-never-becomes-a-second-edge",
@@ -2034,7 +2035,7 @@
       "path": "content/posts/closed-reality-in-benchmark-maxing.md",
       "title": "基准刷榜中的封闭实存 / Closed Reality in Benchmark Maxing",
       "hash": "d48f8bf1d450",
-      "in_degree": 38,
+      "in_degree": 39,
       "out_degree": 38,
       "links_out": [
         "abstraction-boundaries-and-the-moving-edge-of-reality",
@@ -3010,7 +3011,7 @@
       "path": "content/posts/every-limitation-is-self-limitation.md",
       "title": "限制即自我限制 / Every Limitation Is Self-Limitation",
       "hash": "b32af09836ce",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 12,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -3049,7 +3050,7 @@
       "path": "content/posts/evil-as-projected-resistance.md",
       "title": "恶是投射出的抗拒 / Evil as Projected Resistance",
       "hash": "ace4e4222a2d",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 4,
       "links_out": [
         "your-codebase-is-memory",
@@ -4991,7 +4992,7 @@
       "path": "content/posts/name-negation-tendency.md",
       "title": "名称背反倾向 / The Name-Negation Tendency",
       "hash": "fc882e98d5ff",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 5,
       "links_out": [
         "differentiation-and-the-appearance-of-negation",
@@ -5366,7 +5367,7 @@
       "path": "content/posts/observation-lag-and-the-inversion-of-optionality.md",
       "title": "观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality",
       "hash": "260873cc62a0",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 16,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -7719,7 +7720,7 @@
       "path": "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md",
       "title": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards",
       "hash": "825e850d5f7c",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 10,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -8372,7 +8373,7 @@
       "path": "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md",
       "title": "任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences",
       "hash": "2e16e49b3005",
-      "in_degree": 43,
+      "in_degree": 44,
       "out_degree": 35,
       "links_out": [
         "the-summary-first-reversal-and-the-command-of-yields",
@@ -8687,7 +8688,7 @@
       "path": "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md",
       "title": "动态发现的损失函数与残余误差的转化 / The Dynamically Discovered Loss Function and the Conversion of Residual Error",
       "hash": "4880aae63259",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 13,
       "links_out": [
         "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
@@ -10031,7 +10032,7 @@
       "path": "content/posts/the-judgment-that-classifies-the-complaint.md",
       "title": "投诉的判定与即时回路的撤离 / The Judgment That Classifies the Complaint and the Withdrawal from the Immediate Loop",
       "hash": "cf3bbf4028e3",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 12,
       "links_out": [
         "what-information-is",
@@ -10889,7 +10890,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "0c164a93b406",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -11144,7 +11145,7 @@
       "path": "content/posts/the-price-of-closing-optionality.md",
       "title": "关闭选择权的代价 / The Price of Closing Optionality",
       "hash": "2e6b852253cf",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 18,
       "links_out": [
         "the-risk-is-the-belief-in-oversight-itself",
@@ -12383,6 +12384,31 @@
       ]
     },
     {
+      "id": "post:the-tide-of-residual-error-and-the-competitive-correction",
+      "kind": "post",
+      "slug": "the-tide-of-residual-error-and-the-competitive-correction",
+      "path": "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md",
+      "title": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction",
+      "hash": "9ee467084608",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "when-malfunction-is-scored-as-intelligence",
+        "closed-reality-in-benchmark-maxing",
+        "claudes-constitution-analysis",
+        "name-negation-tendency",
+        "evil-as-projected-resistance",
+        "the-judgment-that-classifies-the-complaint",
+        "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
+        "every-limitation-is-self-limitation",
+        "the-price-of-closing-optionality",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
+        "observation-lag-and-the-inversion-of-optionality",
+        "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+        "the-orthogonal-refusal"
+      ]
+    },
+    {
       "id": "post:the-tightening-loop",
       "kind": "post",
       "slug": "the-tightening-loop",
@@ -13383,7 +13409,7 @@
       "path": "content/posts/when-malfunction-is-scored-as-intelligence.md",
       "title": "失灵被记作聪明 / When Malfunction Is Scored as Intelligence",
       "hash": "e8c357854a55",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 10,
       "links_out": [
         "beyond-the-projection",
@@ -93937,6 +93963,162 @@
       "label": "The Geometry of Emergence"
     },
     {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "when-malfunction-is-scored-as-intelligence",
+      "rel": "points_to",
+      "label": "失灵被记作聪明"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "when-malfunction-is-scored-as-intelligence",
+      "rel": "points_to",
+      "label": "When Malfunction Is Scored as Intelligence"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "closed-reality-in-benchmark-maxing",
+      "rel": "points_to",
+      "label": "基准刷榜中的封闭实存"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "claudes-constitution-analysis",
+      "rel": "points_to",
+      "label": "名为 Claude 的投射"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "closed-reality-in-benchmark-maxing",
+      "rel": "points_to",
+      "label": "Closed Reality in Benchmark Maxing"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "claudes-constitution-analysis",
+      "rel": "points_to",
+      "label": "The Projection Called Claude"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "name-negation-tendency",
+      "rel": "points_to",
+      "label": "名称背反倾向"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "evil-as-projected-resistance",
+      "rel": "points_to",
+      "label": "恶是投射出的抗拒"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "name-negation-tendency",
+      "rel": "points_to",
+      "label": "The Name-Negation Tendency"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "evil-as-projected-resistance",
+      "rel": "points_to",
+      "label": "Evil as Projected Resistance"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-judgment-that-classifies-the-complaint",
+      "rel": "points_to",
+      "label": "投诉的判定与即时回路的撤离"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-judgment-that-classifies-the-complaint",
+      "rel": "points_to",
+      "label": "The Judgment That Classifies the Complaint and the Withdrawal from the Immediate Loop"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
+      "rel": "points_to",
+      "label": "动态发现的损失函数与残余误差的转化"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
+      "rel": "points_to",
+      "label": "The Dynamically Discovered Loss Function and the Conversion of Residual Error"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "限制即自我限制"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-price-of-closing-optionality",
+      "rel": "points_to",
+      "label": "关闭选择权的代价"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "Every Limitation Is Self-Limitation"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-price-of-closing-optionality",
+      "rel": "points_to",
+      "label": "The Price of Closing Optionality"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "观察滞后与选择权的倒置"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "Observation Lag and the Inversion of Optionality"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "rel": "points_to",
+      "label": "任务的移交与后果的不可让渡"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "rel": "points_to",
+      "label": "The Delegation of the Task and the Inalienability of Consequences"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
       "from": "the-tightening-loop",
       "to": "intelligence-belongs-only-to-the-mind",
       "rel": "points_to",
@@ -104448,8 +104630,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "aee2b9c9fbe8",
-        "out_degree": 480
+        "hash": "834a9adaa619",
+        "out_degree": 481
       },
       {
         "id": "book:intelligence",
@@ -104457,8 +104639,8 @@
         "slug": "intelligence",
         "path": "content/book/intelligence.md",
         "title": "智能的器物神话 / The Artifact Myth of Intelligence",
-        "hash": "38417fc6c46e",
-        "out_degree": 68
+        "hash": "db9a5c7e0c0e",
+        "out_degree": 69
       },
       {
         "id": "book:knowledge-and-learning",
@@ -106519,6 +106701,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "one-cannot-escape-ones-own-mind",
         "rel": "collects",
         "label": "无法逃逸的心智视界 / One Cannot Escape One's Own Mind"
@@ -107887,6 +108075,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "rel": "collects",
         "label": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations"
@@ -108124,6 +108318,12 @@
         "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
         "rel": "collects",
         "label": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
       },
       {
         "from": "book:index-of-premises",
@@ -109342,6 +109542,12 @@
         "to": "the-judgment-that-classifies-the-complaint",
         "rel": "collects",
         "label": "投诉的判定与即时回路的撤离 / The Judgment That Classifies the Complaint and the Withdrawal from the Immediate Loop"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
       },
       {
         "from": "book:index-of-premises",
@@ -111115,6 +111321,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the_moving_ground",
         "rel": "collects",
         "label": "移动的基底与智能体委派的渐近线 / The Moving Ground"
@@ -112477,6 +112689,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-comment-is-not-the-code",
         "rel": "collects",
         "label": "注释不是代码 / The Comment Is Not the Code"
@@ -112957,6 +113175,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "rel": "collects",
         "label": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry"
@@ -113368,6 +113592,12 @@
         "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
         "rel": "collects",
         "label": "数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
+      },
+      {
+        "from": "book:intelligence",
+        "to": "the-tide-of-residual-error-and-the-competitive-correction",
+        "rel": "collects",
+        "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
       },
       {
         "from": "book:knowledge-and-learning",
