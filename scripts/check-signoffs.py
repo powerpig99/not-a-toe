@@ -1219,19 +1219,41 @@ def record_batch(
     no_delta_count = sum(1 for _, v, _, _, _, _ in node_records if v == "NO_DELTA")
     delta_slugs_in_batch = {s for s, v, _, _, _, _ in node_records if v.startswith("DELTA")}
 
-    # 1. Update work/wave.md checkboxes
+    # 1. Update work/wave.md checkboxes scoped strictly to `## Deep Sleep Batch <batch_num>`
     wave_path = ROOT / "work" / "wave.md"
     if wave_path.is_file():
-        wave_text = wave_path.read_text(encoding="utf-8")
+        wave_lines = wave_path.read_text(encoding="utf-8").splitlines()
+        batch_header = re.compile(rf"^##\s+Deep Sleep Batch {batch_num}\b")
+        sec_start: int | None = None
+        sec_end = len(wave_lines)
+        for idx, line in enumerate(wave_lines):
+            if sec_start is None:
+                if batch_header.match(line):
+                    sec_start = idx
+            elif line.startswith("## "):
+                sec_end = idx
+                break
+
         for slug, verdict, _, _, _, _ in node_records:
             tag = "NO_DELTA" if verdict == "NO_DELTA" else f"DELTA {short_sha}"
-            pattern = rf"^-\s+\[[ xX]\]\s+`{re.escape(slug)}`[^\n]*$"
+            pattern = re.compile(rf"^-\s+\[[ xX]\]\s+`?{re.escape(slug)}`?(?=\s|$)[^\n]*$")
             replacement = f"- [x] `{slug}` ({tag})"
-            if re.search(pattern, wave_text, flags=re.MULTILINE):
-                wave_text = re.sub(pattern, replacement, wave_text, flags=re.MULTILINE)
+            if sec_start is not None:
+                replaced = False
+                for idx in range(sec_start + 1, sec_end):
+                    if pattern.match(wave_lines[idx]):
+                        wave_lines[idx] = replacement
+                        replaced = True
+                        break
+                if not replaced:
+                    insert_at = sec_end
+                    while insert_at > sec_start + 1 and not wave_lines[insert_at - 1].strip():
+                        insert_at -= 1
+                    wave_lines.insert(insert_at, replacement)
+                    sec_end += 1
             else:
-                wave_text = wave_text.rstrip() + f"\n{replacement}\n"
-        wave_path.write_text(wave_text, encoding="utf-8")
+                wave_lines.append(replacement)
+        wave_path.write_text("\n".join(wave_lines) + "\n", encoding="utf-8")
 
     # 2. Update work/todo.md: prune completed [x] items, strike evaluated post/book slugs, and append filtered/deduped items
     todo_path = ROOT / "work" / "todo.md"

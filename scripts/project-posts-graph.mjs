@@ -632,6 +632,7 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   const waveLines = waveText.split(/\r?\n/);
 
   const visited = new Set();
+  const settledVisited = new Set();
   const batched = new Set();
   let lastBatchNum = 0;
   let currentBatchSection = null;
@@ -653,10 +654,14 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     if (itemMatch) {
       const status = itemMatch[1] ?? null;
       const slug = itemMatch[2].trim();
+      const isChecked = status === 'x' || status === 'X';
       visited.add(slug);
-      if (currentBatchSection !== null) {
+      if (currentBatchSection === null) {
+        if (status === null || isChecked) settledVisited.add(slug);
+      } else {
+        if (isChecked) settledVisited.add(slug);
         batched.add(slug);
-        batches.get(currentBatchSection).push({ slug, checked: status === 'x' || status === 'X', rawStatus: status });
+        batches.get(currentBatchSection).push({ slug, checked: isChecked, rawStatus: status });
       }
     }
   }
@@ -700,9 +705,11 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     }
   }
 
-  // Case A: resume unchecked nodes in the latest batch if any remain
+  // Case A: resume unchecked nodes in the latest batch if any remain (excluding slugs already settled in ## Visited)
   const latestItems = batches.get(lastBatchNum) || [];
-  const uncheckedInLatest = latestItems.filter((it) => !it.checked && !(it.rawStatus || '').startsWith('HOLD'));
+  const uncheckedInLatest = latestItems.filter(
+    (it) => !it.checked && !(it.rawStatus || '').startsWith('HOLD') && !settledVisited.has(it.slug),
+  );
   if (uncheckedInLatest.length > 0) {
     const selected = uncheckedInLatest.map((it) => {
       const pFile = partBySlug.get(it.slug);

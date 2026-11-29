@@ -699,6 +699,9 @@ async def run_node_pipeline(
         if (ROOT / "work" / "_wake" / "interrupt").exists():
             return {"slug": slug, "state": "SKIPPED_FOR_WAKE"}
 
+        # Discard any stale pre-frontier workspace before a fresh Stage 1 Drafter pass
+        shutil.rmtree(ROOT / "work" / slug, ignore_errors=True)
+
         # Stage 1: Drafter (+ at most 1 repair pass)
         repairs = 0
         repair_notes: list[str] = []
@@ -1169,6 +1172,9 @@ async def main() -> dict:
     batches_summary: list[dict] = []
     batches_run = 0
     stop_reason = "DONE"
+
+    if (ROOT / "work" / "wave.md").is_file():
+        await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
 
     while True:
         if max_batches > 0 and batches_run >= max_batches:
