@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-28T23:28:00.578Z",
+    "generated_at": "2026-11-29T03:14:45.209Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -48,7 +48,7 @@
       "content/posts/choice-itself-has-no-inherent-weight.md": "d294c438cd43",
       "content/posts/chollet-intelligence-explosion-analysis.md": "35675f123c70",
       "content/posts/clarity-isnt-a-state-you-arrive-at.md": "b2def21d59e6",
-      "content/posts/claudes-constitution-analysis.md": "2905a740b2f2",
+      "content/posts/claudes-constitution-analysis.md": "699d25849ed7",
       "content/posts/clean-averaging-and-residual-choice.md": "d6c76b9d18c7",
       "content/posts/cli-interface-stack.md": "434ef2a6fde5",
       "content/posts/climbing-does-not-leave-the-ground.md": "1c2abe2271a4",
@@ -60,7 +60,7 @@
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "7153d1118e7c",
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "17a74ad09c6c",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "3a6161418c29",
-      "content/posts/conscience-power-delegation.md": "f8e45c987bca",
+      "content/posts/conscience-power-delegation.md": "0130fcfb3881",
       "content/posts/consciousness-ascription-and-the-quantum-cut.md": "4994f8ccb1a1",
       "content/posts/consciousness-never-appears-as-data-among-data.md": "433e56595d8d",
       "content/posts/constraints_are_ground.md": "ca74036b260a",
@@ -83,7 +83,7 @@
       "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md": "cc7a2a062fba",
       "content/posts/du-zhongwen-zhexue-jianshi-you-gan.md": "b64fa4420bd4",
       "content/posts/dynamic-resnet-of-skill-loops.md": "36a5320147e8",
-      "content/posts/e-shi-feng-bi-de-shan.md": "035dbeba3f38",
+      "content/posts/e-shi-feng-bi-de-shan.md": "53ebdd84cb01",
       "content/posts/efficiency-without-differentiation.md": "6e611c312072",
       "content/posts/emotional-support-as-causal-interference.md": "6614015226e1",
       "content/posts/empathy-as-projection-collapse.md": "5cbf1eab5d16",
@@ -98,7 +98,7 @@
       "content/posts/expertise-as-reference-not-replacement.md": "7e562fa8cb55",
       "content/posts/extended-cognition-refined.md": "b36e06d54d81",
       "content/posts/extension-and-shift.md": "7e04bad69879",
-      "content/posts/externalized-virtue-becomes-its-opposite.md": "c3b016c6607d",
+      "content/posts/externalized-virtue-becomes-its-opposite.md": "e929c5c85ffa",
       "content/posts/externalizing-unmet-drive-as-the-pathology-of-growth.md": "ca1002317b56",
       "content/posts/failure-as-information.md": "57a1683209b5",
       "content/posts/fate-loves-irony-refined.md": "588c29686b20",
@@ -364,7 +364,7 @@
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "d48bea7daf3f",
       "content/posts/the-mirror-handshake-of-power.md": "3fdbf6e17ecc",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
-      "content/posts/the-model-never-becomes-a-second-edge.md": "9013060e1d85",
+      "content/posts/the-model-never-becomes-a-second-edge.md": "38effa4dff35",
       "content/posts/the-moral-reversal-and-the-scripted-subject.md": "66bccae48654",
       "content/posts/the-myth-of-population-collapse-explained.md": "4117d5bf3cab",
       "content/posts/the-myth-of-the-four-dimensional-deer-and-the-present-model.md": "8a7e42b480b4",
@@ -376,7 +376,7 @@
       "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "9cea3213fa8e",
       "content/posts/the-open-question-is-determinisms-demand.md": "7763644bf9c7",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "99685d400886",
-      "content/posts/the-orthogonal-refusal.md": "68eddc931d5a",
+      "content/posts/the-orthogonal-refusal.md": "0c164a93b406",
       "content/posts/the-other-coherence.md": "8dac9149aa79",
       "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "8a5dcab5164f",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "684fdc1b54f9",
@@ -420,7 +420,7 @@
       "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "15b1c1ed9fa0",
       "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "5e2969c89a5a",
       "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "bd0a5b0d1537",
-      "content/posts/the-source-of-all-harm.md": "67e9c861c682",
+      "content/posts/the-source-of-all-harm.md": "b7b204e549e6",
       "content/posts/the-source-of-shared-change.md": "2f5a78b035c6",
       "content/posts/the-sovereign-blinding.md": "336c79e81b6c",
       "content/posts/the-strategy-that-wasnt.md": "02beb012bbb9",
@@ -480,7 +480,7 @@
       "content/posts/you-cant-benchmark-the-fluid.md": "0c261c0f07f5",
       "content/posts/you-tiao-jian-de-zi-you.md": "65de879a2952",
       "content/posts/you-wu-zhi-bian.md": "5c6714fa75a8",
-      "content/posts/your-codebase-is-memory.md": "b883c4d01a7b",
+      "content/posts/your-codebase-is-memory.md": "89d64a78d4b7",
       "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md": "aac811eff28a",
       "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md": "0e1467e4549c",
       "content/posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan.md": "81aebb7d0bf3",
@@ -506,10 +506,10 @@
     },
     "stats": {
       "posts": 479,
-      "edges": 15020,
-      "unique_directed": 7390,
+      "edges": 15036,
+      "unique_directed": 7398,
       "missing_targets": 0,
-      "one_way": 1722,
+      "one_way": 1714,
       "isolated": 0,
       "posts_with_outbound": 479,
       "book_pages": 16,
@@ -626,7 +626,7 @@
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
-      "out_degree": 52
+      "out_degree": 53
     },
     {
       "slug": "mei-you-pu-du-zhi-you-zi-du",
@@ -1866,12 +1866,13 @@
       "slug": "claudes-constitution-analysis",
       "path": "content/posts/claudes-constitution-analysis.md",
       "title": "名为 Claude 的投射 / The Projection Called Claude",
-      "hash": "2905a740b2f2",
+      "hash": "699d25849ed7",
       "in_degree": 6,
-      "out_degree": 4,
+      "out_degree": 5,
       "links_out": [
         "the-model-never-becomes-a-second-edge",
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "your-codebase-is-memory",
         "the-orthogonal-refusal"
       ]
@@ -2239,9 +2240,9 @@
       "slug": "conscience-power-delegation",
       "path": "content/posts/conscience-power-delegation.md",
       "title": "良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error",
-      "hash": "f8e45c987bca",
+      "hash": "0130fcfb3881",
       "in_degree": 4,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-orthogonal-refusal",
         "externalized-virtue-becomes-its-opposite",
@@ -2252,7 +2253,8 @@
         "your-codebase-is-memory",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "sovereignty-essay",
-        "what-always-listens-cannot-originate"
+        "what-always-listens-cannot-originate",
+        "the-boundary-of-refusal-and-the-imposition-of-standards"
       ]
     },
     {
@@ -2836,14 +2838,15 @@
       "slug": "e-shi-feng-bi-de-shan",
       "path": "content/posts/e-shi-feng-bi-de-shan.md",
       "title": "恶是封闭的善 / Evil Is Closed Good",
-      "hash": "035dbeba3f38",
+      "hash": "53ebdd84cb01",
       "in_degree": 7,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "potential-infinity-and-the-temporary-closures-of-mathematical-thought",
         "openness-is-consistency",
         "the-reversal-from-defensible-claim-to-dogma",
         "the-source-of-all-harm",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "the-risk-is-the-belief-in-oversight-itself",
         "beyond-the-projection",
         "your-codebase-is-memory",
@@ -3214,9 +3217,9 @@
       "slug": "externalized-virtue-becomes-its-opposite",
       "path": "content/posts/externalized-virtue-becomes-its-opposite.md",
       "title": "外化善意走向其反面 / Externalized Virtue Becomes Its Opposite",
-      "hash": "c3b016c6607d",
+      "hash": "e929c5c85ffa",
       "in_degree": 31,
-      "out_degree": 28,
+      "out_degree": 29,
       "links_out": [
         "evil-as-the-minds-own-creation",
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -3245,6 +3248,7 @@
         "clarity-isnt-a-state-you-arrive-at",
         "the-belief-in-utopia-is-the-path-to-dystopia",
         "the-source-of-all-harm",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "the-reversal-from-defensible-claim-to-dogma"
       ]
     },
@@ -7704,7 +7708,7 @@
       "path": "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md",
       "title": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards",
       "hash": "825e850d5f7c",
-      "in_degree": 0,
+      "in_degree": 8,
       "out_degree": 10,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -10516,9 +10520,9 @@
       "slug": "the-model-never-becomes-a-second-edge",
       "path": "content/posts/the-model-never-becomes-a-second-edge.md",
       "title": "模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge",
-      "hash": "9013060e1d85",
+      "hash": "38effa4dff35",
       "in_degree": 79,
-      "out_degree": 52,
+      "out_degree": 53,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
         "your-codebase-is-memory",
@@ -10551,6 +10555,7 @@
         "the-ramble-within-the-ramble",
         "escaping-the-sandbox-stays-inside-the-hold",
         "the-orthogonal-refusal",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "po-chu-gai-nian-de-jian-yue",
         "mistaking-the-expression-for-the-intelligence",
         "ontos-is-a-method-agent",
@@ -10845,9 +10850,9 @@
       "slug": "the-orthogonal-refusal",
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
-      "hash": "68eddc931d5a",
+      "hash": "0c164a93b406",
       "in_degree": 30,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
         "sovereignty-belief-and-regulatory-structures",
@@ -10864,6 +10869,7 @@
         "the-mirror-handshake-of-power",
         "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
         "conscience-power-delegation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "coordinate-systems-mind-and-degrees-of-freedom",
         "open-vision-in-a-closed-arena",
         "restriction-is-a-selective-tax",
@@ -12088,9 +12094,9 @@
       "slug": "the-source-of-all-harm",
       "path": "content/posts/the-source-of-all-harm.md",
       "title": "一切伤害的根源 / The Source of All Harm",
-      "hash": "67e9c861c682",
+      "hash": "b7b204e549e6",
       "in_degree": 24,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "evil-as-the-minds-own-creation",
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -12103,6 +12109,7 @@
         "what-works-is-the-belief",
         "restriction-is-a-selective-tax",
         "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "ownership-and-self-worthiness",
         "individual-choices-as-the-only-causal-levers",
         "sovereignty-belief-and-regulatory-structures",
@@ -13638,9 +13645,9 @@
       "slug": "your-codebase-is-memory",
       "path": "content/posts/your-codebase-is-memory.md",
       "title": "你的代码库即是记忆 / Your Codebase Is Memory",
-      "hash": "b883c4d01a7b",
+      "hash": "89d64a78d4b7",
       "in_degree": 415,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "the-model-never-becomes-a-second-edge",
@@ -13655,6 +13662,7 @@
         "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
         "two-phase-sleep-and-deep-sleep-continual-learning",
         "continuous-learning-as-expression-and-simulation",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
         "judgment-is-not-a-stock",
         "mistaking-the-symptom-of-stability-for-its-source"
       ]
@@ -22262,6 +22270,12 @@
     },
     {
       "from": "claudes-constitution-analysis",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "claudes-constitution-analysis",
       "to": "the-model-never-becomes-a-second-edge",
       "rel": "points_to",
       "label": "The Model Never Becomes a Second Edge"
@@ -22271,6 +22285,12 @@
       "to": "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
       "rel": "points_to",
       "label": "Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence"
+    },
+    {
+      "from": "claudes-constitution-analysis",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "claudes-constitution-analysis",
@@ -25160,9 +25180,21 @@
     },
     {
       "from": "conscience-power-delegation",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "conscience-power-delegation",
       "to": "what-always-listens-cannot-originate",
       "rel": "points_to",
       "label": "What Always Listens Cannot Originate"
+    },
+    {
+      "from": "conscience-power-delegation",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "consciousness-ascription-and-the-quantum-cut",
@@ -29006,6 +29038,12 @@
     },
     {
       "from": "e-shi-feng-bi-de-shan",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "e-shi-feng-bi-de-shan",
       "to": "the-reversal-from-defensible-claim-to-dogma",
       "rel": "points_to",
       "label": "The Reversal from Defensible Claim to Dogma"
@@ -29015,6 +29053,12 @@
       "to": "the-source-of-all-harm",
       "rel": "points_to",
       "label": "The Source of All Harm"
+    },
+    {
+      "from": "e-shi-feng-bi-de-shan",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "e-shi-feng-bi-de-shan",
@@ -31658,6 +31702,12 @@
     },
     {
       "from": "externalized-virtue-becomes-its-opposite",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "externalized-virtue-becomes-its-opposite",
       "to": "the-reversal-from-defensible-claim-to-dogma",
       "rel": "points_to",
       "label": "从可辩护的主张到教条的反转"
@@ -31685,6 +31735,12 @@
       "to": "the-source-of-all-harm",
       "rel": "points_to",
       "label": "The Source of All Harm"
+    },
+    {
+      "from": "externalized-virtue-becomes-its-opposite",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "externalized-virtue-becomes-its-opposite",
@@ -81140,6 +81196,12 @@
     },
     {
       "from": "the-model-never-becomes-a-second-edge",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "the-model-never-becomes-a-second-edge",
       "to": "po-chu-gai-nian-de-jian-yue",
       "rel": "points_to",
       "label": "破除概念的僭越"
@@ -81173,6 +81235,12 @@
       "to": "the-orthogonal-refusal",
       "rel": "points_to",
       "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "the-model-never-becomes-a-second-edge",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "the-model-never-becomes-a-second-edge",
@@ -83222,6 +83290,12 @@
     },
     {
       "from": "the-orthogonal-refusal",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "the-orthogonal-refusal",
       "to": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
       "rel": "points_to",
       "label": "The Inversion of the Harness and the Sovereignty of the Driver's Seat"
@@ -83231,6 +83305,12 @@
       "to": "conscience-power-delegation",
       "rel": "points_to",
       "label": "Conscience, Delegation, and the Jurisdiction Error"
+    },
+    {
+      "from": "the-orthogonal-refusal",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "the-orthogonal-refusal",
@@ -91988,9 +92068,21 @@
     },
     {
       "from": "the-source-of-all-harm",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "the-source-of-all-harm",
       "to": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
       "rel": "points_to",
       "label": "Compulsory Kindness and the Obscuration of Categorical Feedback"
+    },
+    {
+      "from": "the-source-of-all-harm",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "the-source-of-all-harm",
@@ -102818,6 +102910,12 @@
     },
     {
       "from": "your-codebase-is-memory",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "your-codebase-is-memory",
       "to": "judgment-is-not-a-stock",
       "rel": "points_to",
       "label": "判断力不是可囤积的存量"
@@ -102833,6 +102931,12 @@
       "to": "continuous-learning-as-expression-and-simulation",
       "rel": "points_to",
       "label": "Continuous Learning as Expression and Simulation"
+    },
+    {
+      "from": "your-codebase-is-memory",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
     },
     {
       "from": "your-codebase-is-memory",
