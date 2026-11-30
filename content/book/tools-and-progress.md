@@ -63,3 +63,4 @@ The essays in this part trace the architecture of the codebase as externalized m
 - [进步的残余与抵抗的反应性 / The Residue of Progress and the Reactivity of Resistance](../../posts/the-residue-of-progress-and-the-reactivity-of-resistance/)
 - [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/)
 - [干预的比例退隐与因果锚点的不移 / The Proportional Recession of Intervention and the Immovable Causal Anchor](../../posts/the-proportional-recession-of-intervention-and-the-immovable-causal-anchor/)
+- [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/)
