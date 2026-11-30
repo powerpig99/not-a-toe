@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-30T20:35:58.411Z",
+    "generated_at": "2026-11-30T21:03:35.710Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -344,7 +344,7 @@
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "c4ddc8cfce86",
       "content/posts/the-irreducible-observer.md": "52e6ccd57980",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "8b9baa73bc04",
-      "content/posts/the-judgment-that-classifies-the-complaint.md": "cf3bbf4028e3",
+      "content/posts/the-judgment-that-classifies-the-complaint.md": "7958b996d2d6",
       "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "2e0a8788e476",
       "content/posts/the-ladder-of-abstraction-and-the-executable-entity.md": "745702a73ded",
       "content/posts/the-ledger-of-the-unencountered.md": "c46992ae1896",
@@ -432,7 +432,7 @@
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
       "content/posts/the-surface-that-registers.md": "b9cb580c8bb5",
       "content/posts/the-three-shadows-of-the-cut.md": "fcb032465d92",
-      "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "9ee467084608",
+      "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "b8f264ca9ed8",
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "d69a7d35300c",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
@@ -509,10 +509,10 @@
     },
     "stats": {
       "posts": 482,
-      "edges": 15146,
-      "unique_directed": 7452,
+      "edges": 15150,
+      "unique_directed": 7454,
       "missing_targets": 0,
-      "one_way": 1754,
+      "one_way": 1752,
       "isolated": 0,
       "posts_with_outbound": 482,
       "book_pages": 16,
@@ -3897,7 +3897,7 @@
       "path": "content/posts/held-beliefs-and-the-non-updating-of-world-models.md",
       "title": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models",
       "hash": "f3ce7d25a679",
-      "in_degree": 0,
+      "in_degree": 2,
       "out_degree": 14,
       "links_out": [
         "the-boundary-of-refusal-and-the-imposition-of-standards",
@@ -10058,9 +10058,9 @@
       "slug": "the-judgment-that-classifies-the-complaint",
       "path": "content/posts/the-judgment-that-classifies-the-complaint.md",
       "title": "投诉的判定与即时回路的撤离 / The Judgment That Classifies the Complaint and the Withdrawal from the Immediate Loop",
-      "hash": "cf3bbf4028e3",
+      "hash": "7958b996d2d6",
       "in_degree": 4,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "what-information-is",
         "the-returning-signal-and-its-claim",
@@ -10071,6 +10071,7 @@
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
         "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor",
         "failure-as-information",
+        "held-beliefs-and-the-non-updating-of-world-models",
         "causality-stays-at-the-edge-that-steers",
         "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences"
@@ -12416,9 +12417,9 @@
       "slug": "the-tide-of-residual-error-and-the-competitive-correction",
       "path": "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md",
       "title": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction",
-      "hash": "9ee467084608",
+      "hash": "b8f264ca9ed8",
       "in_degree": 1,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "when-malfunction-is-scored-as-intelligence",
         "closed-reality-in-benchmark-maxing",
@@ -12432,7 +12433,8 @@
         "the-boundary-of-refusal-and-the-imposition-of-standards",
         "observation-lag-and-the-inversion-of-optionality",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
-        "the-orthogonal-refusal"
+        "the-orthogonal-refusal",
+        "held-beliefs-and-the-non-updating-of-world-models"
       ]
     },
     {
@@ -78307,6 +78309,12 @@
     },
     {
       "from": "the-judgment-that-classifies-the-complaint",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "持有的信念与世界模型的不更新"
+    },
+    {
+      "from": "the-judgment-that-classifies-the-complaint",
       "to": "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor",
       "rel": "points_to",
       "label": "The Proportional Recession of Intervention and the Immovable Causal Anchor"
@@ -78316,6 +78324,12 @@
       "to": "failure-as-information",
       "rel": "points_to",
       "label": "Failure as Information"
+    },
+    {
+      "from": "the-judgment-that-classifies-the-complaint",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "Held Beliefs and the Non-Updating of World Models"
     },
     {
       "from": "the-judgment-that-classifies-the-complaint",
@@ -94324,6 +94338,18 @@
       "to": "the-orthogonal-refusal",
       "rel": "points_to",
       "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "持有的信念与世界模型的不更新"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "Held Beliefs and the Non-Updating of World Models"
     },
     {
       "from": "the-tightening-loop",
