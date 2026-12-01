@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T11:07:20.793Z",
+    "generated_at": "2026-12-01T14:31:15.906Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -290,7 +290,7 @@
       "content/posts/the-dissolution-of-the-great-reversal.md": "67837dcf960d",
       "content/posts/the-distant-silhouette-and-the-inventory-from-nowhere.md": "1de0b89fb560",
       "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "c00b5490e42d",
-      "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "4d99e523112d",
+      "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "a2dadf29fd3c",
       "content/posts/the-dual-cut.md": "f749f9ebf880",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
       "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "83ebcde0fc1b",
@@ -308,7 +308,7 @@
       "content/posts/the-free-mind-is-displaced-by-what-claims-to-protect-it.md": "1f120023244d",
       "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md": "fc14c3de534d",
       "content/posts/the-freedom-of-will-to-deny-itself.md": "24aae37b4569",
-      "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "61c4b8986e3b",
+      "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "bb974c99b9a0",
       "content/posts/the-frontier-lifts-the-floor.md": "8247d376babf",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
       "content/posts/the-functionalism-no-functionalist-can-hold.md": "7288595bbdaf",
@@ -327,7 +327,7 @@
       "content/posts/the-homework-exam-inversion-registers-substitution.md": "9cfe70ee3775",
       "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "6d4b7faef53e",
       "content/posts/the-illusion-of-distance-and-the-dual-ruler.md": "40a470120bde",
-      "content/posts/the-illusion-of-free-intelligence.md": "bb6411687e60",
+      "content/posts/the-illusion-of-free-intelligence.md": "54afe05ba512",
       "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md": "28d2c9ecb890",
       "content/posts/the-illusion-of-multi-agent-collaboration.md": "5a11e77db2cc",
       "content/posts/the-illusion-of-the-shared-sandbox.md": "7ee1a3a906bf",
@@ -496,8 +496,8 @@
       "content/book/causality.md": "359ae27fa5cb",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "f1e39c343d30",
-      "content/book/index-of-premises.md": "6a6cc3e37469",
-      "content/book/intelligence.md": "418e7442e4cf",
+      "content/book/index-of-premises.md": "e0044d1b32c5",
+      "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "fdd0ff7d143a",
       "content/book/mathematics.md": "15cf0e9db0a5",
@@ -512,10 +512,10 @@
     },
     "stats": {
       "posts": 485,
-      "edges": 15246,
-      "unique_directed": 7500,
+      "edges": 15248,
+      "unique_directed": 7501,
       "missing_targets": 0,
-      "one_way": 1790,
+      "one_way": 1791,
       "isolated": 0,
       "posts_with_outbound": 485,
       "book_pages": 16,
@@ -8698,10 +8698,10 @@
       "kind": "post",
       "slug": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "path": "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md",
-      "title": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer",
-      "hash": "4d99e523112d",
+      "title": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats",
+      "hash": "a2dadf29fd3c",
       "in_degree": 2,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
@@ -8714,6 +8714,7 @@
         "every-limitation-is-self-limitation",
         "restriction-is-a-selective-tax",
         "sovereignty-belief-and-regulatory-structures",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "beyond-the-hundred-trillion-horizon",
         "hardware-locality-is-not-the-information-boundary",
         "platform-decision-capture",
@@ -9175,7 +9176,7 @@
       "slug": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
       "path": "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md",
       "title": "数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence",
-      "hash": "61c4b8986e3b",
+      "hash": "bb974c99b9a0",
       "in_degree": 11,
       "out_degree": 12,
       "links_out": [
@@ -9645,7 +9646,7 @@
       "slug": "the-illusion-of-free-intelligence",
       "path": "content/posts/the-illusion-of-free-intelligence.md",
       "title": "免费智能的幻觉 / The Illusion of Free Intelligence",
-      "hash": "bb6411687e60",
+      "hash": "54afe05ba512",
       "in_degree": 23,
       "out_degree": 26,
       "links_out": [
@@ -10283,7 +10284,7 @@
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
       "hash": "c60403cf006f",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 13,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
@@ -69550,6 +69551,12 @@
     },
     {
       "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "to": "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
       "rel": "points_to",
       "label": "The Fallacy of Pacing and the Felt Friction of Ground Truth"
@@ -69571,6 +69578,12 @@
       "to": "sovereignty-belief-and-regulatory-structures",
       "rel": "points_to",
       "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
     },
     {
       "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
@@ -72732,13 +72745,13 @@
       "from": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
       "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "rel": "points_to",
-      "label": "数字智能的可蒸馏边界与物理层的不可转移对应"
+      "label": "数字智能的可蒸馏边界与相对护城河"
     },
     {
       "from": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
       "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "rel": "points_to",
-      "label": "The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+      "label": "The Distillable Boundary of Digital Intelligence and Relative Moats"
     },
     {
       "from": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
@@ -75684,7 +75697,7 @@
       "from": "the-illusion-of-free-intelligence",
       "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "rel": "points_to",
-      "label": "数字智能的可蒸馏边界与物理层的不可转移对应"
+      "label": "数字智能的可蒸馏边界与相对护城河"
     },
     {
       "from": "the-illusion-of-free-intelligence",
@@ -75702,7 +75715,7 @@
       "from": "the-illusion-of-free-intelligence",
       "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "rel": "points_to",
-      "label": "The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+      "label": "The Distillable Boundary of Digital Intelligence and Relative Moats"
     },
     {
       "from": "the-illusion-of-free-intelligence",
@@ -105524,7 +105537,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "6a6cc3e37469",
+        "hash": "e0044d1b32c5",
         "out_degree": 485
       },
       {
@@ -105533,7 +105546,7 @@
         "slug": "intelligence",
         "path": "content/book/intelligence.md",
         "title": "智能的器物神话 / The Artifact Myth of Intelligence",
-        "hash": "418e7442e4cf",
+        "hash": "1f2661b5c238",
         "out_degree": 70
       },
       {
@@ -110675,7 +110688,7 @@
         "from": "book:index-of-premises",
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
-        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+        "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
       },
       {
         "from": "book:index-of-premises",
@@ -111917,7 +111930,7 @@
         "from": "book:index-of-premises",
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
-        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+        "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
       },
       {
         "from": "book:index-of-premises",
@@ -114191,7 +114204,7 @@
         "from": "book:index-of-premises",
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
-        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+        "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
       },
       {
         "from": "book:intelligence",
@@ -114611,7 +114624,7 @@
         "from": "book:intelligence",
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
-        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+        "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
       },
       {
         "from": "book:knowledge-and-learning",

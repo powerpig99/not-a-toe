@@ -81,4 +81,4 @@ The essays in this part trace the category boundaries of the Turing and Einstein
 - [折返的自我形象与模拟的上界 / The Folded Self-Image and the Bound of Simulation](../../posts/the-folded-self-image-and-the-bound-of-simulation/)
 - [数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../../posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/)
 - [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/)
-- [数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer](../../posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence/)
+- [数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats](../../posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence/)
