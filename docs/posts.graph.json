@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T06:01:00.660Z",
+    "generated_at": "2026-12-01T08:26:37.001Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -290,6 +290,7 @@
       "content/posts/the-dissolution-of-the-great-reversal.md": "67837dcf960d",
       "content/posts/the-distant-silhouette-and-the-inventory-from-nowhere.md": "1de0b89fb560",
       "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "c00b5490e42d",
+      "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "4d3e56f6bd07",
       "content/posts/the-dual-cut.md": "f749f9ebf880",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
       "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "83ebcde0fc1b",
@@ -494,8 +495,8 @@
       "content/book/causality.md": "359ae27fa5cb",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "bf65b7dfb769",
-      "content/book/index-of-premises.md": "98f8db5fd658",
-      "content/book/intelligence.md": "db9a5c7e0c0e",
+      "content/book/index-of-premises.md": "e13bb46f2119",
+      "content/book/intelligence.md": "418e7442e4cf",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "fdd0ff7d143a",
       "content/book/mathematics.md": "15cf0e9db0a5",
@@ -509,16 +510,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 483,
-      "edges": 15176,
-      "unique_directed": 7467,
+      "posts": 484,
+      "edges": 15214,
+      "unique_directed": 7485,
       "missing_targets": 0,
-      "one_way": 1761,
+      "one_way": 1779,
       "isolated": 0,
-      "posts_with_outbound": 483,
+      "posts_with_outbound": 484,
       "book_pages": 16,
-      "book_edges": 1782,
-      "posts_reached_by_book": 483
+      "book_edges": 1786,
+      "posts_reached_by_book": 484
     }
   },
   "hubs_in": [
@@ -540,7 +541,7 @@
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
-      "in_degree": 94
+      "in_degree": 95
     },
     {
       "slug": "the-scaffolding-we-forget",
@@ -552,7 +553,7 @@
     },
     {
       "slug": "no-system-can-be-kept-closed",
-      "in_degree": 76
+      "in_degree": 77
     },
     {
       "slug": "ownership-and-self-worthiness",
@@ -580,7 +581,7 @@
     },
     {
       "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
-      "in_degree": 44
+      "in_degree": 45
     },
     {
       "slug": "the-allocation-of-causal-power-in-validation",
@@ -1422,7 +1423,7 @@
       "path": "content/posts/beyond-the-hundred-trillion-horizon.md",
       "title": "百万亿地平线之外 / Beyond the Hundred-Trillion Horizon",
       "hash": "243174a770ad",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 11,
       "links_out": [
         "when-abundance-looks-like-scarcity",
@@ -2557,7 +2558,7 @@
       "path": "content/posts/data-is-local-intelligence-is-allocated.md",
       "title": "数据是局部的，智能是分配的 / Data Is Local, Intelligence Is Allocated",
       "hash": "814e0f99c326",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 32,
       "links_out": [
         "preference-clusters-and-the-language-of-judgment",
@@ -2760,7 +2761,7 @@
       "path": "content/posts/distillation-compression-agency.md",
       "title": "蒸馏、压缩与能动性 / Distillation Chooses What to Lose",
       "hash": "2ef00f33208b",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 5,
       "links_out": [
         "two-phase-sleep-and-deep-sleep-continual-learning",
@@ -3014,7 +3015,7 @@
       "path": "content/posts/every-limitation-is-self-limitation.md",
       "title": "限制即自我限制 / Every Limitation Is Self-Limitation",
       "hash": "b32af09836ce",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 12,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -3810,7 +3811,7 @@
       "path": "content/posts/hardware-locality-is-not-the-information-boundary.md",
       "title": "硬件的本地性不是信息的边界 / Hardware Locality Is Not the Information Boundary",
       "hash": "1b0d3a625488",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 10,
       "links_out": [
         "residual-control-recedes-to-the-edge",
@@ -3899,7 +3900,7 @@
       "path": "content/posts/held-beliefs-and-the-non-updating-of-world-models.md",
       "title": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models",
       "hash": "f3ce7d25a679",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 14,
       "links_out": [
         "the-boundary-of-refusal-and-the-imposition-of-standards",
@@ -4299,7 +4300,7 @@
       "path": "content/posts/intelligence-belongs-only-to-the-mind.md",
       "title": "智能只属于心智 / Intelligence Belongs Only to the Mind",
       "hash": "a825140c9842",
-      "in_degree": 94,
+      "in_degree": 95,
       "out_degree": 74,
       "links_out": [
         "curiosity-has-no-final-form",
@@ -5141,7 +5142,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "da575ebd8a52",
-      "in_degree": 76,
+      "in_degree": 77,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -6003,7 +6004,7 @@
       "path": "content/posts/platform-decision-capture.md",
       "title": "平台并未漂移，它只是走到了终点 / The Platform Doesn't Drift, It Completes",
       "hash": "ce7664f30d1c",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 8,
       "links_out": [
         "the-collapsed-debate",
@@ -6622,7 +6623,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "bfdd4ca0b587",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 23,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -6944,7 +6945,7 @@
       "path": "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md",
       "title": "硅基神谕与后果的非对称性 / Silicon Oracles and the Asymmetry of Consequence",
       "hash": "f4ad932e3902",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 13,
       "links_out": [
         "your-codebase-is-memory",
@@ -6986,7 +6987,7 @@
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
       "hash": "579eb76781b2",
-      "in_degree": 32,
+      "in_degree": 33,
       "out_degree": 30,
       "links_out": [
         "hassabis-frontier-agi-premise",
@@ -8402,7 +8403,7 @@
       "path": "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md",
       "title": "任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences",
       "hash": "2e16e49b3005",
-      "in_degree": 44,
+      "in_degree": 45,
       "out_degree": 35,
       "links_out": [
         "the-summary-first-reversal-and-the-command-of-yields",
@@ -8692,6 +8693,36 @@
       ]
     },
     {
+      "id": "post:the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "kind": "post",
+      "slug": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "path": "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md",
+      "title": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer",
+      "hash": "4d3e56f6bd07",
+      "in_degree": 0,
+      "out_degree": 18,
+      "links_out": [
+        "intelligence-belongs-only-to-the-mind",
+        "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+        "the-illusion-of-free-intelligence",
+        "distillation-compression-agency",
+        "data-is-local-intelligence-is-allocated",
+        "silicon-oracles-and-the-asymmetry-of-consequence",
+        "the-tide-of-residual-error-and-the-competitive-correction",
+        "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
+        "every-limitation-is-self-limitation",
+        "restriction-is-a-selective-tax",
+        "sovereignty-belief-and-regulatory-structures",
+        "beyond-the-hundred-trillion-horizon",
+        "hardware-locality-is-not-the-information-boundary",
+        "platform-decision-capture",
+        "held-beliefs-and-the-non-updating-of-world-models",
+        "no-system-can-be-kept-closed",
+        "the-tightening-loop",
+        "the-delegation-of-the-task-and-the-inalienability-of-consequences"
+      ]
+    },
+    {
       "id": "post:the-dual-cut",
       "kind": "post",
       "slug": "the-dual-cut",
@@ -8802,7 +8833,7 @@
       "path": "content/posts/the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth.md",
       "title": "调速者的幻觉与行动的活态摩擦 / The Fallacy of Pacing and the Felt Friction of Ground Truth",
       "hash": "48b08ea75655",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 16,
       "links_out": [
         "the-illusion-of-knowing-and-the-geometry-of-amputation",
@@ -9144,7 +9175,7 @@
       "path": "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md",
       "title": "数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence",
       "hash": "d24f5885c6fa",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 11,
       "links_out": [
         "the-reversal-of-verification",
@@ -9613,7 +9644,7 @@
       "path": "content/posts/the-illusion-of-free-intelligence.md",
       "title": "免费智能的幻觉 / The Illusion of Free Intelligence",
       "hash": "c37832b57b84",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 25,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -12443,7 +12474,7 @@
       "path": "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md",
       "title": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction",
       "hash": "b8f264ca9ed8",
-      "in_degree": 1,
+      "in_degree": 2,
       "out_degree": 14,
       "links_out": [
         "when-malfunction-is-scored-as-intelligence",
@@ -12469,7 +12500,7 @@
       "path": "content/posts/the-tightening-loop.md",
       "title": "不断收紧的回环 / The Tightening Loop",
       "hash": "ea908523f5d5",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 10,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -69370,6 +69401,234 @@
       "label": "Preference Clusters and the Language of Judgment"
     },
     {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "intelligence-belongs-only-to-the-mind",
+      "rel": "points_to",
+      "label": "智能只属于心智"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "数字残余的无摩擦与物理重新对应的代价"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "intelligence-belongs-only-to-the-mind",
+      "rel": "points_to",
+      "label": "Intelligence Belongs Only to the Mind"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-illusion-of-free-intelligence",
+      "rel": "points_to",
+      "label": "免费智能的幻觉"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-illusion-of-free-intelligence",
+      "rel": "points_to",
+      "label": "The Illusion of Free Intelligence"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "distillation-compression-agency",
+      "rel": "points_to",
+      "label": "蒸馏、压缩与能动性"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "data-is-local-intelligence-is-allocated",
+      "rel": "points_to",
+      "label": "数据是局部的，智能是分配的"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "distillation-compression-agency",
+      "rel": "points_to",
+      "label": "Distillation Chooses What to Lose"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "data-is-local-intelligence-is-allocated",
+      "rel": "points_to",
+      "label": "Data Is Local, Intelligence Is Allocated"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "silicon-oracles-and-the-asymmetry-of-consequence",
+      "rel": "points_to",
+      "label": "硅基神谕与后果的非对称性"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "数字残余的无摩擦与物理重新对应的代价"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-tide-of-residual-error-and-the-competitive-correction",
+      "rel": "points_to",
+      "label": "残余误差的潮汐与竞争性校正"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "silicon-oracles-and-the-asymmetry-of-consequence",
+      "rel": "points_to",
+      "label": "Silicon Oracles and the Asymmetry of Consequence"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-tide-of-residual-error-and-the-competitive-correction",
+      "rel": "points_to",
+      "label": "The Tide of Residual Error and the Competitive Correction"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
+      "rel": "points_to",
+      "label": "调速者的幻觉与行动的活态摩擦"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "限制即自我限制"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "主权、信念与规制结构的生成"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
+      "rel": "points_to",
+      "label": "The Fallacy of Pacing and the Felt Friction of Ground Truth"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "Every Limitation Is Self-Limitation"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "beyond-the-hundred-trillion-horizon",
+      "rel": "points_to",
+      "label": "百万亿地平线之外"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "beyond-the-hundred-trillion-horizon",
+      "rel": "points_to",
+      "label": "Beyond the Hundred-Trillion Horizon"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "hardware-locality-is-not-the-information-boundary",
+      "rel": "points_to",
+      "label": "硬件的本地性不是信息的边界"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "platform-decision-capture",
+      "rel": "points_to",
+      "label": "平台并未漂移，它只是走到了终点"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "持有的信念与世界模型的不更新"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "hardware-locality-is-not-the-information-boundary",
+      "rel": "points_to",
+      "label": "Hardware Locality Is Not the Information Boundary"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "platform-decision-capture",
+      "rel": "points_to",
+      "label": "The Platform Doesn't Drift, It Completes"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "Held Beliefs and the Non-Updating of World Models"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-tightening-loop",
+      "rel": "points_to",
+      "label": "不断收紧的回环"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "rel": "points_to",
+      "label": "任务的移交与后果的不可让渡"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-tightening-loop",
+      "rel": "points_to",
+      "label": "The Tightening Loop"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "rel": "points_to",
+      "label": "The Delegation of the Task and the Inalienability of Consequences"
+    },
+    {
       "from": "the-dual-cut",
       "to": "the-mark-and-the-act",
       "rel": "points_to",
@@ -105045,8 +105304,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "98f8db5fd658",
-        "out_degree": 483
+        "hash": "e13bb46f2119",
+        "out_degree": 484
       },
       {
         "id": "book:intelligence",
@@ -105054,8 +105313,8 @@
         "slug": "intelligence",
         "path": "content/book/intelligence.md",
         "title": "智能的器物神话 / The Artifact Myth of Intelligence",
-        "hash": "db9a5c7e0c0e",
-        "out_degree": 69
+        "hash": "418e7442e4cf",
+        "out_degree": 70
       },
       {
         "id": "book:knowledge-and-learning",
@@ -110170,6 +110429,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+        "rel": "collects",
+        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-knowledge-problem-and-the-illusion-of-delegation",
         "rel": "collects",
         "label": "知识问题与委托的幻觉 / The Knowledge Problem and the Illusion of Delegation"
@@ -111397,6 +111662,12 @@
         "to": "the-local-shield-and-the-residual-lag",
         "rel": "collects",
         "label": "本地屏障与残余滞后 / The Local Shield and the Residual Lag"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+        "rel": "collects",
+        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
       },
       {
         "from": "book:index-of-premises",
@@ -113649,6 +113920,12 @@
         "label": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models"
       },
       {
+        "from": "book:index-of-premises",
+        "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+        "rel": "collects",
+        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+      },
+      {
         "from": "book:intelligence",
         "to": "agents_leia_ontological_clarity",
         "rel": "collects",
@@ -114061,6 +114338,12 @@
         "to": "the-tide-of-residual-error-and-the-competitive-correction",
         "rel": "collects",
         "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:intelligence",
+        "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+        "rel": "collects",
+        "label": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
       },
       {
         "from": "book:knowledge-and-learning",

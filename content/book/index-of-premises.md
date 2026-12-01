@@ -3174,11 +3174,11 @@ Knowing the fundamentals is assumed to make them govern decisions, which is of u
 ### 知识蒸馏 / Knowledge Distillation
 `技术 / Technological`
 
-知识蒸馏将模型压缩视作向更小网络转移通用推理，这在教师模型上限之下低成本地将已展示轨迹压入更小检查点时有用；其边界在于，小模型仅作为滞后快照保留高频共现规律而舍弃长尾因果推断，静态裁剪了分布偏移时重开正交搜索所需的高维环境余量（D ≫ d* 坍缩至 d*），既无法生成教师模型的下一能力，也无法约束建立在该近似之上的独立探索。
+知识蒸馏将模型压缩视作向更小网络转移通用推理，这在教师模型上限之下低成本地将已展示轨迹压入更小检查点时有用；其边界在于，小模型仅作为滞后快照保留高频共现规律而舍弃长尾因果推断，静态裁剪了分布偏移时重开正交搜索所需的高维环境余量（D ≫ d* 坍缩至 d*），既无法生成教师模型的下一能力，也无法约束建立在该近似之上的独立探索——而在提供者一侧，将专有数据编码进一般可查询的权重，本身便已将其可泛化价值转化为可供外部蒸馏的残余，令耐久边界移往硬件基底、物理闭合回路与推理时的实时私人上下文。
 
-Distillation treats model compression as transferring general reasoning into smaller networks, which is of use for cheaply packing already-demonstrated trajectories into smaller checkpoints below a teacher's ceiling; it reaches its boundary in that smaller models preserve high-density correlations as a lagging snapshot while dropping long-tail reasoning, statically pruning the ambient high-dimensional slack (D ≫ d* collapsing to d*) needed to reopen orthogonal search under distribution shifts, and neither generating the teacher's next capability nor bounding independent exploration built on the approximation.
+Distillation treats model compression as transferring general reasoning into smaller networks, which is of use for cheaply packing already-demonstrated trajectories into smaller checkpoints below a teacher's ceiling; it reaches its boundary in that smaller models preserve high-density correlations as a lagging snapshot while dropping long-tail reasoning, statically pruning the ambient high-dimensional slack (D ≫ d* collapsing to d*) needed to reopen orthogonal search under distribution shifts, and neither generating the teacher's next capability nor bounding independent exploration built on the approximation—while on the provider side, encoding proprietary data into generally queryable weights already converts its generalizable value into externally distillable residue, shifting durable boundaries to hardware substrates, closed physical loops, and live inference-time private context.
 
-→ [蒸馏、压缩与能动性 / Distillation Chooses What to Lose](../../posts/distillation-compression-agency/) · [指令与载荷的双重切分 / The Dual Cut of Command and Payload](../../posts/the-dual-cut/) · [限制即自我限制 / Every Limitation Is Self-Limitation](../../posts/every-limitation-is-self-limitation/)
+→ [蒸馏、压缩与能动性 / Distillation Chooses What to Lose](../../posts/distillation-compression-agency/) · [指令与载荷的双重切分 / The Dual Cut of Command and Payload](../../posts/the-dual-cut/) · [限制即自我限制 / Every Limitation Is Self-Limitation](../../posts/every-limitation-is-self-limitation/) · [数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer](../../posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence/)
 
 ### 知识问题 / Knowledge Problem
 `经济 / Economic`
@@ -4051,7 +4051,7 @@ Regulatory omnipotence presumes that individual responsibility for the consequen
 
 Regulatory and technical prohibition presume that a ban or guardrail seals the field of action and stops the advance it targets, which is of use among the centers that share the belief, where terms of service, export rules, and bounds re-rendered with the step coordinate shared restraint; the premise reaches its boundary at centers that do not share it, operating as a selective tax that slows those who hold the seal hardest—severing a frontier restrictor's own live usage-signal compounding and thinning capacity along refused axes—while activity continues along open routes until its accumulated residue returns as a competitive and defensive deficit.
 
-→ [限制是选择性的税 / Restriction Is a Selective Tax](../../posts/restriction-is-a-selective-tax/) · [限制即自我限制 / Every Limitation Is Self-Limitation](../../posts/every-limitation-is-self-limitation/) · [起作用的是信念 / What Works Is the Belief](../../posts/what-works-is-the-belief/) · [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/)
+→ [限制是选择性的税 / Restriction Is a Selective Tax](../../posts/restriction-is-a-selective-tax/) · [限制即自我限制 / Every Limitation Is Self-Limitation](../../posts/every-limitation-is-self-limitation/) · [起作用的是信念 / What Works Is the Belief](../../posts/what-works-is-the-belief/) · [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/) · [数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer](../../posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence/)
 
 ### 机构实体化 / Reification of Institutions
 `哲学 / Philosophical`
@@ -5339,3 +5339,13 @@ Occam's razor and theoretical parsimony hold that simpler models avoiding gratui
 A world model is the bounded internal projection through which a Mind distinguishes expected continuations from anomalies, functioning as indispensable orientation scaffolding whenever inhabited provisionally and re-rendered on contact; it reaches its boundary the moment a holder fuses identity with the model and treats its coordinate as objective ground, scoring unscripted contact outward as noise or user error rather than updating the map.
 
 → [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/)
+
+
+### AI 模型护城河 / AI Model Moats
+`经济 / Economic`
+
+AI 模型护城河预设专有神经网络权重与预训练语料能够复现已编译软件提供者偏向的黑箱防守力，这在窄口径确定性二进制体或留在物理反馈闭环内的专用模型中确实成立；一旦能力与专有数据进入向外部提示与行为蒸馏敞开的一般可查询权重，这一前提便到达边界，耐久边界随之移往硬件与工业建造基底、承受后果的物理闭合回路，以及可在推理时实时访问私人上下文的高黏性用户网络——每一处依然以持续的重新对应与用户选择为条件。
+
+AI model moats presume that proprietary neural weights and pre-training corpora recreate compiled software's provider-biased black-box defensibility, which holds inside narrow deterministic binaries or specialized models kept within closed physical-feedback loops; the premise reaches its boundary once capabilities and proprietary data enter generally queryable weights open to external prompting and behavioral distillation, shifting durable boundaries to hardware and industrial build substrates, closed consequence-bearing physical loops, and sticky user networks with live inference-time access to private context—each remaining conditional on ongoing re-correspondence and user choice.
+
+→ [数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer](../../posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence/)
