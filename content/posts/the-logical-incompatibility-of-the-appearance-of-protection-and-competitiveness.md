@@ -144,29 +144,41 @@ Treating short-term contract awards to favored vendors, the appearance of a dome
 
 The presently visible gaps in private investment, compute share, and cloud market share are the cumulative accounting of prior discrete choices, not intrinsic attributes of a place or a collective entity. Whenever capital, founders, and engineers can leave, the configuration that remains in place is already the trace of those exits and stays. Registering "sovereignty" or "protection" as a causal power independent of those choices repeats the retrospective freeze [The Average Is Residue, Not the Engine](../the-average-is-residue-not-the-engine/) exposes when an aggregate is treated as an engine: it requires the additional premise that the residual distribution possesses efficacy outside the discrete acts that compose it.
 
-再往上游追溯一步，便能看清为何能力数字早已公开，监管增厚却依然不止。规制并非相对衰落的起始原因，而是个体持续将分配置于创造之上的表面症候。当选民、在位者与官员把创造当作已经落定的存量，而把分配视作有待管理的自变量，合规法典、转移支付方案与主权强制令便作为这一优先排序的稳定残余凝结成形——这正是[主权、信念与规制结构的生成](../sovereignty-belief-and-regulatory-structures/)所追溯的序列：制度由“个人主权可以委托”这一信念硬化而来；同时也是[进步叙事中的症候与原因](../symptom-and-cause-in-the-narratives-of-progress/)所指认的延迟：集体评述在发起行动的下游登记得响亮而迟。颠倒这一因果次序——把表面症候当作原因——会将整个回路锁死。循着倒置的前提反向解读不断拉大的能力差距，行动者将差距视为协调失灵，试图以更好的规则、更大规模的公共转移或更坚实的主权基金加以修补。每一次新干预都在扩张监管机构，而该机构可见的忙碌运转随即被援引为诊断正确的印证；与此同时，自变量本身——将创造视为首要、绕开这套机构配置资源的具体个人——却让这个被误读的差距继续拉大。
+再往上游追溯一步，便能看清为何能力数字早已公开，监管增厚却依然不止。规制并非相对衰落的起始原因，而是个体持续将分配置于创造之上的表面症候。当选民、在位者与官员把创造当作已经落定的存量，而把分配视作有待管理的自变量，合规法典、转移支付方案与主权强制令便作为这一优先排序的稳定残余凝结成形——这正是[主权、信念与规制结构的生成](../sovereignty-belief-and-regulatory-structures/)所追溯的序列：制度由“个人主权可以委托”这一信念硬化而来；同时也是[进步叙事中的症候与原因](../symptom-and-cause-in-the-narratives-of-progress/)所指认的延迟：集体评述在发起行动的下游登记得响亮而迟。颠倒这一因果次序——把表面症候当作原因——会推动一套自我强化的循环。循着倒置的前提反向解读不断拉大的能力差距，行动者将差距视为协调失灵，试图以更好的规则、更大规模的公共转移或更坚实的主权基金加以修补。每一次新干预都在扩张监管机构，而该机构可见的忙碌运转随即被援引为诊断正确的印证；与此同时，在同一场域中把创造放在首位、绕开这套机构配置资源的离散行动，却让这个被误读的差距继续拉大。
+
+Tracing one step further upstream exposes why regulatory thickening persists even while the capability numbers remain public. Regulation is not the originating cause of relative decline; it is the surface symptom of individuals consistently prioritizing distribution over creation. When voters, incumbents, and officials treat creation as an already-settled stock and distribution as the independent variable to be managed, compliance codes, transfer schemes, and sovereignty mandates condense as the stabilized residue of that prioritization—the same sequence [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/) traces where institutions harden from the belief that individual sovereignty can be delegated, and [Symptom and Cause in the Narratives of Progress](../symptom-and-cause-in-the-narratives-of-progress/) identifies where collective commentary registers loud and late downstream of initiating action. Reversing that causal order—treating the surface symptom as the cause—feeds a self-reinforcing cycle. Reading a widening capability gap backward, actors operating from the inverted premise treat the gap as a failure of coordination to be repaired through better rules, larger public transfers, or firmer sovereign funds. Each new intervention expands the regulatory apparatus, and the visible activity of that apparatus is then cited as confirmation of the diagnosis, while discrete acts in the same field that keep creation primary and allocate around the apparatus keep widening the gap being misread.
+
+这一对立并不是非黑即白的人群划分，也不是两种不可变更的身份阵营。关注分配与关注创造，原本就是每个人身上同时并存的两种倾向：前者着眼于守住既有存量与可控表象，后者着眼于在活态摩擦中生出新的能力与区分。宏观上显出貌似两极的分化，源于侧重一旦形成之后进入的自我加强循环——先前的抉择留下痕迹，塑形下一步的视野、回报与形象滞后，使沿同一侧重继续前行的即时阻力更低，久而久之在群体分布上拉出泾渭分明的两端。在统计表层，大多数轨迹确实呈现出显著的路径依赖；但这份统计惯性依然只是过往抉择的残余，从不构成对任何单个个体行为的必然约束。正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)所确立的，最终驱动个体行动的因果原点只有一个，便是当下不受先前汇总支配的自由选择；而[信念如何真正改变](../how-belief-actually-changes/)也指明，前提的重绘从不需要外部许可。因此，这种倾向在任何时刻都不是封闭定局：无论先前积累了多少路径惯性，任何个人在任意当下都可以重新渲染自身的世界观，放下对分配与表象控制的执守，转向以创造为自变量。
 
 ```mermaid
 flowchart TD
-    subgraph S_Rev["因果倒置（将表面症候立为原因）"]
+    subgraph S_Coexist["个体内的双倾向共存"]
         direction TB
-        R1["倒置前提：个体将分配置于创造之上，把能力视作静态存量"]
+        C1["同体并存：每个心智同时兼具分配守成与前沿创造两种倾向"]
+    end
+    subgraph S_Rev["侧重分配的自我加强循环"]
+        direction TB
+        R1["相对侧重：将分配置于创造之上，把能力视作静态存量"]
         R2["表面症候：规制、合规关卡与主权强制令作为残余不断增厚"]
         R3["反向诊断：拉大的能力差距被读作需要更多规则、转移支付与主权基金"]
-        R4["自我强化的拖累：愈发忙碌的机构复制同一优先序，退出则继续拉大差距"]
+        R4["统计表层：群体层面显出路径依赖与貌似两极的分化"]
         R1 --> R2 --> R3 --> R4
-        R4 -.->|"催生更多强制令"| R2
+        R4 -.->|"自我加强并加深表层惯性"| R2
     end
-    subgraph S_Ret["第一人称归位（以创造为自变量）"]
+    subgraph S_Ret["唯一因果原点：个体自由选择"]
         direction TB
-        F1["边缘处的前提归位：以创造为自变量，将分配识为下游残余"]
+        F1["随时重绘：任何个人在任意当下皆可更新世界观，以创造为自变量"]
         F2["正交绕行：绕开保护表象约束，自主配置注意力、工作与资本"]
         F3["开放复利场域：能力在活态摩擦中累积，政策转向落在其后"]
         F1 --> F2 --> F3
     end
-    R3 ==>|"放下以残余为因的前提并收归个体抉择"| F1
+    C1 -->|"侧重分配与控制表象"| R1
+    C1 -->|"侧重创造与活态摩擦"| F1
+    R4 ==>|"统计惯性非个体必然：凭当下自由选择随时转向"| F1
+    style S_Coexist fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Rev fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Ret fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style C1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style R2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
@@ -176,29 +188,37 @@ flowchart TD
     style F3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Tracing one step further upstream exposes why regulatory thickening persists even while the capability numbers remain public. Regulation is not the originating cause of relative decline; it is the surface symptom of individuals consistently prioritizing distribution over creation. When voters, incumbents, and officials treat creation as an already-settled stock and distribution as the independent variable to be managed, compliance codes, transfer schemes, and sovereignty mandates condense as the stabilized residue of that prioritization—the same sequence [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/) traces where institutions harden from the belief that individual sovereignty can be delegated, and [Symptom and Cause in the Narratives of Progress](../symptom-and-cause-in-the-narratives-of-progress/) identifies where collective commentary registers loud and late downstream of initiating action. Reversing that causal order—treating the surface symptom as the cause—locks the loop into place. Reading a widening capability gap backward, actors operating from the inverted premise treat the gap as a failure of coordination to be repaired through better rules, larger public transfers, or firmer sovereign funds. Each new intervention expands the regulatory apparatus, and the visible activity of that apparatus is then cited as confirmation of the diagnosis, while the independent variable—concrete individuals treating creation as primary and allocating around the apparatus—keeps widening the gap being misread.
+Nor is this contrast a black-and-white division of people into two immutable camps. Attention to distribution and attention to creation are two tendencies coexisting within every individual: one focuses on guarding retained stocks and the appearance of control, the other on generating new capability and distinctions under live friction. What looks like sharp polarization at the aggregate level emerges once a relative tilt enters a self-reinforcing cycle—earlier choices leave traces that pattern the next step's horizon, payoffs, and Image lag, lowering the immediate friction of continuing along the same tilt until trajectories separate into seemingly opposite poles across a population. On the statistical surface, most trajectories exhibit marked path dependence; yet that statistical inertia remains the residue of past choices and never imposes necessity on any single individual's next act. As [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes, individual action has only one causal origin—present free choice unauthored by prior aggregates—and [How Belief Actually Changes](../how-belief-actually-changes/) locates where a shift occurs: re-drawing one's operating premises never waits on external permission. This orientation is therefore never sealed: regardless of accumulated path inertia, any individual can re-render their worldview at any moment, releasing fixation on distribution and the appearance of control to move toward holding creation as the independent variable.
 
 ```mermaid
 flowchart TD
-    subgraph S_Rev["Causal Reversion (Surface Symptom Installed as Cause)"]
+    subgraph S_Coexist["Coexisting Tendencies Within Every Individual"]
         direction TB
-        R1["Inverted Premise: Individuals prioritize distribution over creation and treat capability as static stock"]
+        C1["Shared Locus: Every Mind holds both tendencies—guarding distribution and generating capability"]
+    end
+    subgraph S_Rev["Self-Reinforcing Distribution Tilt"]
+        direction TB
+        R1["Relative Tilt: Prioritizing distribution over creation and treating capability as static stock"]
         R2["Surface Symptom: Regulation, compliance gates, and sovereignty mandates thicken as residue"]
         R3["Backward Diagnosis: Widening capability gap read as demand for more rules, transfers, and sovereign funds"]
-        R4["Self-Reinforcing Drag: Busier apparatus reproduces the same prioritization while exit widens the gap"]
+        R4["Statistical Surface: Path dependence and apparent polarization across cohorts"]
         R1 --> R2 --> R3 --> R4
-        R4 -.->|"Feeds further mandates"| R2
+        R4 -.->|"Self-reinforces and deepens surface inertia"| R2
     end
-    subgraph S_Ret["First-Person Restoration (Creation as Independent Variable)"]
+    subgraph S_Ret["Sole Causal Origin: Individual Free Choice"]
         direction TB
-        F1["Restored Premise at the Edge: Creation held as independent variable; distribution as downstream residue"]
+        F1["Open Re-Rendering at Any Moment: Any individual shifts worldview toward holding creation primary"]
         F2["Orthogonal Routing Around: Attention, work, and capital allocated past protection-appearance constraints"]
         F3["Open Compounding Field: Capability accumulates under live friction while policy shifts lag behind"]
         F1 --> F2 --> F3
     end
-    R3 ==>|"Dropping residue as cause and reclaiming individual choice"| F1
+    C1 -->|"Tilts toward distribution and appearance of control"| R1
+    C1 -->|"Tilts toward creation under live friction"| F1
+    R4 ==>|"Statistical inertia is not necessity: free choice shifts orientation at any moment"| F1
+    style S_Coexist fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Rev fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Ret fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style C1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style R2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
