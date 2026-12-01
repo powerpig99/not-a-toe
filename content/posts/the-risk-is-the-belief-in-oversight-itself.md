@@ -103,7 +103,7 @@ flowchart TD
         O_Peer --> O_Bayes
         O_Peer --> O_Dead --> O_Mind
     end
-    C_Blind -.->|"现场摩擦冲破封闭的评分规程"| O_Dead
+    C_Blind -.->|"现场摩擦冲破封闭的评分规程"| O_Mind
     O_Mind ==>|"重新渲染临时工具"| O_Peer
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -138,7 +138,7 @@ flowchart TD
         O_Peer --> O_Bayes
         O_Peer --> O_Dead --> O_Mind
     end
-    C_Blind -.->|"Live friction breaks the sealed rubric"| O_Dead
+    C_Blind -.->|"Live friction breaks the sealed rubric"| O_Mind
     O_Mind ==>|"Re-renders provisional instrument"| O_Peer
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
