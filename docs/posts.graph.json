@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T18:29:12.871Z",
+    "generated_at": "2026-12-01T20:55:03.249Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -325,7 +325,7 @@
       "content/posts/the-hard-problem-of-consciousness-is-consistent-with-learning.md": "378c02337ea2",
       "content/posts/the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function.md": "4d132f95ab75",
       "content/posts/the-homework-exam-inversion-registers-substitution.md": "9cfe70ee3775",
-      "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "6d4b7faef53e",
+      "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "3c5e9cd659fa",
       "content/posts/the-illusion-of-distance-and-the-dual-ruler.md": "40a470120bde",
       "content/posts/the-illusion-of-free-intelligence.md": "54afe05ba512",
       "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md": "28d2c9ecb890",
@@ -9612,7 +9612,7 @@
       "slug": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "path": "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md",
       "title": "工时排名把充足度冻结成一张记分牌 / The Hours Ranking Freezes Adequacy as One Scoreboard",
-      "hash": "6d4b7faef53e",
+      "hash": "3c5e9cd659fa",
       "in_degree": 8,
       "out_degree": 8,
       "links_out": [
@@ -75529,7 +75529,7 @@
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "ownership-cost-freezes-lagged-averages-as-vehicle-property",
       "rel": "points_to",
-      "label": "Ownership cost freezes lagged averages as vehicle property"
+      "label": "Ownership Cost Freezes Lagged Averages as Vehicle Property"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
@@ -75541,7 +75541,7 @@
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "the-average-is-residue-not-the-engine",
       "rel": "points_to",
-      "label": "The average is residue, not the engine"
+      "label": "The Average Is Residue, Not the Engine"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
@@ -75559,13 +75559,13 @@
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "rel": "points_to",
-      "label": "The misallocation of cause in wealth-transfer policies and price floors"
+      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "when-the-effect-authors-the-frame",
       "rel": "points_to",
-      "label": "When the effect authors the frame"
+      "label": "When the Effect Authors the Frame"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
@@ -75583,13 +75583,13 @@
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
-      "label": "Symptom and cause in the narratives of progress"
+      "label": "Symptom and Cause in the Narratives of Progress"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "residual-individualism",
       "rel": "points_to",
-      "label": "Residual individualism"
+      "label": "Residual Individualism"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
@@ -75607,7 +75607,7 @@
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
       "to": "the-observational-cut-in-ai-debates",
       "rel": "points_to",
-      "label": "The observational cut in AI debates"
+      "label": "The Observational Cut in AI Debates"
     },
     {
       "from": "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
