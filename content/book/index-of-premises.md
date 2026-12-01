@@ -1241,7 +1241,7 @@ Treating overstretch, fiscal exhaustion and institutional decay as lawlike cause
 
 Infant-industry protection and import substitution presume that shielding domestic entrants behind entry barriers generates independent industrial capability, which is of use in the short run for lowering immediate competitive pressure while local operators assemble financing, distribution, and compliance; the premise reaches its boundary when insulation is held as the engine of frontier capability rather than a temporary buffer, leaving the already-mapped frontier outside the perimeter and stripping away the direct contact signal that forces internal capacity to re-render.
 
-→ [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/)
+→ [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/) · [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ### 信息本体优先论 / Information as Ontologically Primary
 `哲学 / Philosophical`
@@ -1826,7 +1826,7 @@ Yann LeCun's Joint-Embedding Predictive Architecture (JEPA) moves training evalu
 
 Albert O. Hirschman's *Exit, Voice, and Loyalty* maps how credible exit options quietly back internal voice and discipline counterparties before decline ruptures into view, which is of use in diagnosing feedback channels and captive-versus-mobile asymmetries inside firms and states; it reaches its boundary in its premise of institutional recuperation, since live optionality at the acting Mind serves to keep adjustment faster than observation lag rather than to rehabilitate a failing vessel.
 
-→ [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/)
+→ [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/) · [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ### 文化决定论与社会事实 / Cultural Determinism and Social Facts
 `哲学 / Philosophical`
@@ -1854,6 +1854,15 @@ Steady-state economics separates quantitative matter-energy throughput growth fr
 Classical elite theory (Gaetano Mosca, Vilfredo Pareto, and Robert Michels) observes that organized minorities capture formal offices and steer unorganized majorities through a legitimating political formula, which is of use in cutting past naive majoritarian civics; it reaches its boundary wherever it treats the organized ruling minority as an autonomous causal origin, since its legitimating formula and patronage still answer the net-consuming majority's ongoing claim on surplus while visible rule remains strictly derivative of an upstream production stream decree cannot generate.
 
 → [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/)
+
+### 保护主义 / Protectionism
+`经济 / Economic`
+
+保护主义预设以贸易、监管或出口壁垒庇护本土产业或技术领先地位便能保住竞争实力，在狭窄且有时限的条件内确实有助于缓冲急剧的转型冲击、保留可替换接口，或暂时延迟已识别的单一通道风险敞口；当维持保护表象压过承受位移压力成为主导偏好时，这一前提便到达边界——它将有限资源在所有尺度上从能力累积引向边界维护，在领先一侧借奏效表象本身冻结框架，在落后基数上则加速合规拖累、流动能力外泄与相对衰落。
+
+Protectionism presumes that shielding domestic sectors or technological leads behind trade, regulatory, or export barriers preserves competitive strength, which is of use within narrow, time-bounded conditions for buffering acute transition shocks, preserving substitutable interfaces, or temporarily delaying an identified single-channel exposure; the premise reaches its boundary when maintaining the appearance of protection overrides exposure to displacement pressure as the dominant preference, diverting finite resources from capability accumulation to perimeter upkeep across every scale—freezing a leader's frame through the very appearance of effectiveness while accelerating compliance drag, mobile-capacity leakage, and relative decline from a trailing base.
+
+→ [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ## 概念 / Concepts
 
@@ -4042,7 +4051,7 @@ Regulatory capture presumes that incumbent firms distort an otherwise neutral pu
 
 Regulatory omnipotence presumes that individual responsibility for the consequences of choice can be delegated to an industry self-regulatory organization or a state regulator, substituting approval gates for personal judgment; the procedure stays usable on its own axes of cost, redundancy, incentive alignment and jurisdictional friction, where it may reduce certain failures and produce others, yet reaches its boundary when hardened rules and dual gates are treated as having relocated sovereignty from the choosing Mind—regulations remain the stabilized residue of prior selections and refusals, functioning as boundary conditions from which later acts take leverage or walk away.
 
-→ [主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures](../../posts/sovereignty-belief-and-regulatory-structures/) · [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/) · [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/)
+→ [主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures](../../posts/sovereignty-belief-and-regulatory-structures/) · [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/) · [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/) · [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ### 规制禁令 / Regulatory Prohibition
 `经济 / Economic`
@@ -4384,7 +4393,7 @@ Statistical aggregates compress the choices of millions of Minds into a curve or
 
 The average presumes a stable population whose mean or resonance-weighted statistical core stands for the primary cause driving patterns and downstream outputs, which is of use in describing a population of fixed composition and in explaining how model parameters encoding vast prior human expressions function collectively as the proximate source of circulating outputs; it reaches its boundary in that once composition and selection shift, or once observation turns from collective circulation to individual causal structure, the statistical core registers only the residue of prior distinguishing acts, remaining silent on the right-tail choices that move frontiers and unable to replace either the builders' upstream decisions at residual gaps or the user's downstream choice at the current edge whether to reintroduce local structure.
 
-→ [平均值是残余，不是引擎 / The Average Is Residue, Not the Engine](../../posts/the-average-is-residue-not-the-engine/) · [清洁的平均与残余的抉择 / Clean Averaging and Residual Choice](../../posts/clean-averaging-and-residual-choice/) · [“普通人视角”的解释陷阱 / The Explanatory Trap of the "Ordinary Perspective"](../../posts/the-explanatory-trap-of-the-ordinary-perspective/)
+→ [平均值是残余，不是引擎 / The Average Is Residue, Not the Engine](../../posts/the-average-is-residue-not-the-engine/) · [清洁的平均与残余的抉择 / Clean Averaging and Residual Choice](../../posts/clean-averaging-and-residual-choice/) · [“普通人视角”的解释陷阱 / The Explanatory Trap of the "Ordinary Perspective"](../../posts/the-explanatory-trap-of-the-ordinary-perspective/) · [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ### 因果的掌舵边缘 / Steering Edge of Causality
 `哲学 / Philosophical`
@@ -4573,7 +4582,7 @@ Technological solutionism presumes that social and coordination problems are gap
 
 Technological sovereignty presumes that placing territorial jurisdiction or a regional label over technical infrastructure secures independent capability, which is of use when bounded to concrete design choices such as avoiding single-supplier lock-in, keeping substitutable interfaces, or enforcing an explicit information boundary over local data; the premise reaches its boundary when a locally captured regulatory perimeter repackages secondary, catching-up external stacks as regional autonomy, forfeiting both direct leverage of the raw frontier baseline and the engineering commitment required to build an independent frontier stack.
 
-→ [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/)
+→ [本地屏障与残余滞后 / The Local Shield and the Residual Lag](../../posts/the-local-shield-and-the-residual-lag/) · [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ### 全民高收入与技术官僚托管 / Universal High Income and Technocratic Stewardship
 `经济 / Economic`
@@ -5275,7 +5284,7 @@ The liberty–security trade-off, running from Hobbesian compacts into contempor
 
 Strategic Autonomy aims to reduce unilateral vulnerability in defense, industrial supply chains, and digital infrastructure across a regional bloc, which is of use in exposing single-supplier bottlenecks, fragmented procurement inflation, and capital-market barriers; it reaches its boundary when declarative spending targets and local-preference rules are treated as achieved parity while citizens reject domestic trade-offs and officials preserve unacknowledged reliance on an external security and compute umbrella underneath.
 
-→ [边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement](../../posts/generation-beyond-the-boundary-and-internal-rearrangement/)
+→ [边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement](../../posts/generation-beyond-the-boundary-and-internal-rearrangement/) · [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 
 ### 形象滞后 / Image Lag
 `哲学 / Philosophical`

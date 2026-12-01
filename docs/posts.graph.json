@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T09:41:14.061Z",
+    "generated_at": "2026-12-01T10:41:09.727Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -353,6 +353,7 @@
       "content/posts/the-living-context.md": "3b355897ab0d",
       "content/posts/the-local-shield-and-the-residual-lag.md": "344110f3b769",
       "content/posts/the-local-trap-of-technological-change.md": "05cdabe9b869",
+      "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "c60403cf006f",
       "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "a4b2df46f59c",
       "content/posts/the-loop-accelerates.md": "e148a32baf20",
       "content/posts/the-loop-that-cant-see-itself.md": "b3830610bccd",
@@ -494,8 +495,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "359ae27fa5cb",
       "content/book/consciousness.md": "53555e133305",
-      "content/book/economics.md": "bf65b7dfb769",
-      "content/book/index-of-premises.md": "e13bb46f2119",
+      "content/book/economics.md": "f1e39c343d30",
+      "content/book/index-of-premises.md": "6a6cc3e37469",
       "content/book/intelligence.md": "418e7442e4cf",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "fdd0ff7d143a",
@@ -510,16 +511,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 484,
-      "edges": 15218,
-      "unique_directed": 7487,
+      "posts": 485,
+      "edges": 15244,
+      "unique_directed": 7500,
       "missing_targets": 0,
-      "one_way": 1777,
+      "one_way": 1790,
       "isolated": 0,
-      "posts_with_outbound": 484,
+      "posts_with_outbound": 485,
       "book_pages": 16,
-      "book_edges": 1786,
-      "posts_reached_by_book": 484
+      "book_edges": 1794,
+      "posts_reached_by_book": 485
     }
   },
   "hubs_in": [
@@ -553,7 +554,7 @@
     },
     {
       "slug": "no-system-can-be-kept-closed",
-      "in_degree": 77
+      "in_degree": 78
     },
     {
       "slug": "ownership-and-self-worthiness",
@@ -592,11 +593,11 @@
       "in_degree": 42
     },
     {
-      "slug": "closed-reality-in-benchmark-maxing",
-      "in_degree": 39
+      "slug": "symptom-and-cause-in-the-narratives-of-progress",
+      "in_degree": 40
     },
     {
-      "slug": "symptom-and-cause-in-the-narratives-of-progress",
+      "slug": "closed-reality-in-benchmark-maxing",
       "in_degree": 39
     },
     {
@@ -3015,7 +3016,7 @@
       "path": "content/posts/every-limitation-is-self-limitation.md",
       "title": "限制即自我限制 / Every Limitation Is Self-Limitation",
       "hash": "b32af09836ce",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 12,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -3586,7 +3587,7 @@
       "path": "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md",
       "title": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement",
       "hash": "2f9811047c3f",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 13,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -4928,7 +4929,7 @@
       "path": "content/posts/mistaking-the-symptom-of-stability-for-its-source.md",
       "title": "把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source",
       "hash": "939da9977393",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 13,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -5142,7 +5143,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "da575ebd8a52",
-      "in_degree": 77,
+      "in_degree": 78,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -6325,7 +6326,7 @@
       "path": "content/posts/public-spending-does-not-create-capital.md",
       "title": "公共支出不创造资本 / Public Spending Does Not Create Capital",
       "hash": "58790806a762",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 19,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -6583,7 +6584,7 @@
       "path": "content/posts/residual-individualism.md",
       "title": "剩余个人主义 / Residual Individualism",
       "hash": "07993abeddee",
-      "in_degree": 31,
+      "in_degree": 32,
       "out_degree": 28,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -6623,7 +6624,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "bfdd4ca0b587",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 23,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -6987,7 +6988,7 @@
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
       "hash": "579eb76781b2",
-      "in_degree": 33,
+      "in_degree": 34,
       "out_degree": 30,
       "links_out": [
         "hassabis-frontier-agi-premise",
@@ -7186,7 +7187,7 @@
       "path": "content/posts/symptom-and-cause-in-the-narratives-of-progress.md",
       "title": "进步叙事中的症候与原因 / Symptom and Cause in the Narratives of Progress",
       "hash": "1c779f9f8528",
-      "in_degree": 39,
+      "in_degree": 40,
       "out_degree": 33,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -7491,7 +7492,7 @@
       "path": "content/posts/the-average-is-residue-not-the-engine.md",
       "title": "平均值是残余，不是引擎 / The Average Is Residue, Not the Engine",
       "hash": "694acfa0ac78",
-      "in_degree": 35,
+      "in_degree": 36,
       "out_degree": 25,
       "links_out": [
         "the-rational-choice-postulate-is-the-original-sin",
@@ -10234,7 +10235,7 @@
       "path": "content/posts/the-local-shield-and-the-residual-lag.md",
       "title": "本地屏障与残余滞后 / The Local Shield and the Residual Lag",
       "hash": "344110f3b769",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 17,
       "links_out": [
         "the-invisible-first-move",
@@ -10273,6 +10274,31 @@
         "deceleration-is-the-drag-felt-when-accelerating",
         "accelerating-replacement-and-image-lag",
         "non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future"
+      ]
+    },
+    {
+      "id": "post:the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "kind": "post",
+      "slug": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
+      "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
+      "hash": "c60403cf006f",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "generation-beyond-the-boundary-and-internal-rearrangement",
+        "the-local-shield-and-the-residual-lag",
+        "public-spending-does-not-create-capital",
+        "restriction-is-a-selective-tax",
+        "no-system-can-be-kept-closed",
+        "mistaking-the-symptom-of-stability-for-its-source",
+        "every-limitation-is-self-limitation",
+        "the-average-is-residue-not-the-engine",
+        "sovereignty-belief-and-regulatory-structures",
+        "symptom-and-cause-in-the-narratives-of-progress",
+        "residual-individualism",
+        "the-orthogonal-refusal",
+        "the-sequence-of-expansion-and-the-boundary-of-local-accounts"
       ]
     },
     {
@@ -10953,7 +10979,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "0c164a93b406",
-      "in_degree": 32,
+      "in_degree": 33,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -12070,7 +12096,7 @@
       "path": "content/posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts.md",
       "title": "扩张的序列与局部解释的边界 / The Sequence of Expansion and the Boundary of Local Accounts",
       "hash": "0a7849872fd9",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 11,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -79663,6 +79689,162 @@
       "label": "Non-Definitive Forecast of a Possible Fully Autonomous Transportation Future"
     },
     {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "rel": "points_to",
+      "label": "边界之外的生成与内部重排"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "rel": "points_to",
+      "label": "Generation Beyond the Boundary and Internal Rearrangement"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-local-shield-and-the-residual-lag",
+      "rel": "points_to",
+      "label": "本地屏障与残余滞后"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "public-spending-does-not-create-capital",
+      "rel": "points_to",
+      "label": "公共支出不创造资本"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-local-shield-and-the-residual-lag",
+      "rel": "points_to",
+      "label": "The Local Shield and the Residual Lag"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "public-spending-does-not-create-capital",
+      "rel": "points_to",
+      "label": "Public Spending Does Not Create Capital"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "把稳定的症状当作稳定的来源"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "限制即自我限制"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "Every Limitation Is Self-Limitation"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-average-is-residue-not-the-engine",
+      "rel": "points_to",
+      "label": "平均值是残余，不是引擎"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-average-is-residue-not-the-engine",
+      "rel": "points_to",
+      "label": "The Average Is Residue, Not the Engine"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "主权、信念与规制结构的生成"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "symptom-and-cause-in-the-narratives-of-progress",
+      "rel": "points_to",
+      "label": "进步叙事中的症候与原因"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "symptom-and-cause-in-the-narratives-of-progress",
+      "rel": "points_to",
+      "label": "Symptom and Cause in the Narratives of Progress"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "residual-individualism",
+      "rel": "points_to",
+      "label": "剩余个人主义"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-sequence-of-expansion-and-the-boundary-of-local-accounts",
+      "rel": "points_to",
+      "label": "扩张的序列与局部解释的边界"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "residual-individualism",
+      "rel": "points_to",
+      "label": "Residual Individualism"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-sequence-of-expansion-and-the-boundary-of-local-accounts",
+      "rel": "points_to",
+      "label": "The Sequence of Expansion and the Boundary of Local Accounts"
+    },
+    {
       "from": "the-look-of-constraint-is-not-the-loss-of-freedom",
       "to": "the-bank-shot-and-the-magic-trick",
       "rel": "points_to",
@@ -105321,8 +105503,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "bf65b7dfb769",
-        "out_degree": 38
+        "hash": "f1e39c343d30",
+        "out_degree": 39
       },
       {
         "id": "book:index-of-premises",
@@ -105330,8 +105512,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "e13bb46f2119",
-        "out_degree": 484
+        "hash": "6a6cc3e37469",
+        "out_degree": 485
       },
       {
         "id": "book:intelligence",
@@ -106162,6 +106344,12 @@
         "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
         "rel": "collects",
         "label": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale"
+      },
+      {
+        "from": "book:economics",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
       },
       {
         "from": "book:index-of-premises",
@@ -107803,6 +107991,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "selection-contradiction-and-open-reality",
         "rel": "collects",
         "label": "选择、矛盾与开放的现实 / Selection, Contradiction, and Open Reality"
@@ -108781,6 +108975,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "rel": "collects",
         "label": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations"
@@ -108796,6 +108996,12 @@
         "to": "the-ultimate-constraint-of-the-net-producer",
         "rel": "collects",
         "label": "净生产者的最终约束 / The Ultimate Constraint of the Net Producer"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
       },
       {
         "from": "book:index-of-premises",
@@ -111667,6 +111873,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "restriction-is-a-selective-tax",
         "rel": "collects",
         "label": "限制是选择性的税 / Restriction Is a Selective Tax"
@@ -112129,6 +112341,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "causality-stays-at-the-edge-that-steers",
         "rel": "collects",
         "label": "因果停留在掌舵的边缘 / Causality Stays at the Edge That Steers"
@@ -112432,6 +112650,12 @@
         "to": "the-local-shield-and-the-residual-lag",
         "rel": "collects",
         "label": "本地屏障与残余滞后 / The Local Shield and the Residual Lag"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
       },
       {
         "from": "book:index-of-premises",
@@ -113788,6 +114012,12 @@
         "to": "generation-beyond-the-boundary-and-internal-rearrangement",
         "rel": "collects",
         "label": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "rel": "collects",
+        "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
       },
       {
         "from": "book:index-of-premises",
