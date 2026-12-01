@@ -34,3 +34,4 @@ The essays in this part step into the twin paradox, the quantum measurement cut,
 - [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/)
 - [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/)
 - [隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open](../../posts/boundary-of-the-isolation-idealization-and-the-non-closable-open/)
+- [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/)

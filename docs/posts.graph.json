@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-11-30T21:03:35.710Z",
+    "generated_at": "2026-12-01T05:46:39.270Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -414,6 +414,7 @@
       "content/posts/the-scaffolding-that-keeps-growing.md": "df17e8a60163",
       "content/posts/the-scaffolding-we-forget-local-models-as-default.md": "784859b75696",
       "content/posts/the-scaffolding-we-forget.md": "c1628ffd356a",
+      "content/posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time.md": "099c305b1c56",
       "content/posts/the-scaling-loop.md": "ed2e2e229a98",
       "content/posts/the-self-portrait-in-the-projection.md": "8b723ba53e3e",
       "content/posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts.md": "0a7849872fd9",
@@ -493,7 +494,7 @@
       "content/book/causality.md": "359ae27fa5cb",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "bf65b7dfb769",
-      "content/book/index-of-premises.md": "09fb330dcc7d",
+      "content/book/index-of-premises.md": "98f8db5fd658",
       "content/book/intelligence.md": "db9a5c7e0c0e",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "fdd0ff7d143a",
@@ -501,23 +502,23 @@
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "eccaadfbe9d4",
       "content/book/morality.md": "5e71f313d135",
-      "content/book/physics.md": "ba8239e00706",
+      "content/book/physics.md": "e218252c34ac",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "d37a7cb0470b",
       "content/book/success-and-the-self.md": "0eac71cda038",
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 482,
-      "edges": 15150,
-      "unique_directed": 7454,
+      "posts": 483,
+      "edges": 15172,
+      "unique_directed": 7465,
       "missing_targets": 0,
-      "one_way": 1752,
+      "one_way": 1763,
       "isolated": 0,
-      "posts_with_outbound": 482,
+      "posts_with_outbound": 483,
       "book_pages": 16,
-      "book_edges": 1778,
-      "posts_reached_by_book": 482
+      "book_edges": 1782,
+      "posts_reached_by_book": 483
     }
   },
   "hubs_in": [
@@ -889,7 +890,7 @@
       "path": "content/posts/accelerating-replacement-and-image-lag.md",
       "title": "加速替换与形象滞后 / Accelerating Replacement and Image Lag",
       "hash": "03a81eafc68b",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 21,
       "links_out": [
         "the-scaffolding-that-keeps-growing",
@@ -6353,7 +6354,7 @@
       "path": "content/posts/qian-yin-hou-guo.md",
       "title": "前因，后果 / Cause Before, Effect After",
       "hash": "a4dea37ede47",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 21,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -7720,7 +7721,7 @@
       "path": "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md",
       "title": "感知的界限与理解的无限 / The Boundary of Perception and the Infinity of Understanding",
       "hash": "91eb49ab18cf",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 15,
       "links_out": [
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -7769,7 +7770,7 @@
       "path": "content/posts/the-boundary-of-the-frame.md",
       "title": "框架的边界 / The Boundary of the Frame",
       "hash": "4961d7b8da4c",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 23,
       "links_out": [
         "what-information-is",
@@ -8270,7 +8271,7 @@
       "path": "content/posts/the-continuum-is-a-modeling-convenience.md",
       "title": "连续性作为建模的权宜之计 / The Continuum is a Modeling Convenience",
       "hash": "d66f156e0379",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 10,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -10704,7 +10705,7 @@
       "path": "content/posts/the-myth-of-the-four-dimensional-deer-and-the-present-model.md",
       "title": "四维长鹿的幻象与当下的模型 / The Myth of the Four-Dimensional Deer and the Present Model",
       "hash": "8a7e42b480b4",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 9,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -11032,7 +11033,7 @@
       "path": "content/posts/the-path-drawn-one-step-at-a-time.md",
       "title": "一步一步绘制出的路径 / The Path Drawn One Step at a Time",
       "hash": "23a166fbe618",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 26,
       "links_out": [
         "closed-reality-in-the-pursuit-of-serendipity",
@@ -11070,7 +11071,7 @@
       "path": "content/posts/the-perceiver-and-the-trace.md",
       "title": "感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse",
       "hash": "519d034d5194",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 14,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
@@ -11365,7 +11366,7 @@
       "path": "content/posts/the-real-scarcity-is-not-memory-but-continuous-re-tracing.md",
       "title": "真正稀缺的不是记忆，而是持续的重新追溯 / The Real Scarcity Is Not Memory, But Continuous Re-Tracing",
       "hash": "e5b4c6a665d6",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 21,
       "links_out": [
         "looping-and-graphing",
@@ -11955,6 +11956,29 @@
         "beyond-the-projection",
         "hardware-locality-is-not-the-information-boundary",
         "your-codebase-is-memory"
+      ]
+    },
+    {
+      "id": "post:the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "kind": "post",
+      "slug": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "path": "content/posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time.md",
+      "title": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once",
+      "hash": "099c305b1c56",
+      "in_degree": 0,
+      "out_degree": 11,
+      "links_out": [
+        "the-boundary-of-perception-and-the-infinity-of-understanding",
+        "the-boundary-of-the-frame",
+        "the-continuum-is-a-modeling-convenience",
+        "accelerating-replacement-and-image-lag",
+        "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
+        "time-is-causality-not-a-dimension",
+        "qian-yin-hou-guo",
+        "the-perceiver-and-the-trace",
+        "the-myth-of-the-four-dimensional-deer-and-the-present-model",
+        "the-velocity-of-visibility",
+        "the-path-drawn-one-step-at-a-time"
       ]
     },
     {
@@ -12747,7 +12771,7 @@
       "path": "content/posts/the-velocity-of-visibility.md",
       "title": "可见性的速度差 / The Velocity of Visibility",
       "hash": "866e922e6557",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 11,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -12864,7 +12888,7 @@
       "path": "content/posts/time-is-causality-not-a-dimension.md",
       "title": "时间是因果的不可逆方向与离散步长 / Time Is the Irreversible Direction and Discrete Step of Causality",
       "hash": "d0446dc2159b",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 15,
       "links_out": [
         "dimensions-are-projections",
@@ -91208,6 +91232,138 @@
       "label": "The Category Error of Better"
     },
     {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-boundary-of-perception-and-the-infinity-of-understanding",
+      "rel": "points_to",
+      "label": "感知的界限与理解的无限"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-boundary-of-the-frame",
+      "rel": "points_to",
+      "label": "框架的边界"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-continuum-is-a-modeling-convenience",
+      "rel": "points_to",
+      "label": "连续性作为建模的权宜之计"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "加速替换与形象滞后"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-boundary-of-perception-and-the-infinity-of-understanding",
+      "rel": "points_to",
+      "label": "The Boundary of Perception and the Infinity of Understanding"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-boundary-of-the-frame",
+      "rel": "points_to",
+      "label": "The Boundary of the Frame"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-continuum-is-a-modeling-convenience",
+      "rel": "points_to",
+      "label": "The Continuum is a Modeling Convenience"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "Accelerating Replacement and Image Lag"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
+      "rel": "points_to",
+      "label": "真正稀缺的不是记忆，而是持续的重新追溯"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "time-is-causality-not-a-dimension",
+      "rel": "points_to",
+      "label": "时间是因果的不可逆方向与离散步长"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "qian-yin-hou-guo",
+      "rel": "points_to",
+      "label": "前因，后果"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
+      "rel": "points_to",
+      "label": "The Real Scarcity Is Not Memory, But Continuous Re-Tracing"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "time-is-causality-not-a-dimension",
+      "rel": "points_to",
+      "label": "Time Is the Irreversible Direction and Discrete Step of Causality"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "qian-yin-hou-guo",
+      "rel": "points_to",
+      "label": "Cause Before, Effect After"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-perceiver-and-the-trace",
+      "rel": "points_to",
+      "label": "感知者与痕迹的不可坍缩"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-myth-of-the-four-dimensional-deer-and-the-present-model",
+      "rel": "points_to",
+      "label": "四维长鹿的幻象与当下的模型"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-perceiver-and-the-trace",
+      "rel": "points_to",
+      "label": "The Perceiver and the Trace Cannot Collapse"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-myth-of-the-four-dimensional-deer-and-the-present-model",
+      "rel": "points_to",
+      "label": "The Myth of the Four-Dimensional Deer and the Present Model"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-velocity-of-visibility",
+      "rel": "points_to",
+      "label": "可见性的速度差"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-velocity-of-visibility",
+      "rel": "points_to",
+      "label": "The Velocity of Visibility"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-path-drawn-one-step-at-a-time",
+      "rel": "points_to",
+      "label": "一步一步绘制出的路径"
+    },
+    {
+      "from": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "to": "the-path-drawn-one-step-at-a-time",
+      "rel": "points_to",
+      "label": "The Path Drawn One Step at a Time"
+    },
+    {
       "from": "the-scaling-loop",
       "to": "lossless-knowledge-of-an-open-field-is-incoherent",
       "rel": "points_to",
@@ -104863,8 +105019,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "09fb330dcc7d",
-        "out_degree": 482
+        "hash": "98f8db5fd658",
+        "out_degree": 483
       },
       {
         "id": "book:intelligence",
@@ -104935,8 +105091,8 @@
         "slug": "physics",
         "path": "content/book/physics.md",
         "title": "物理即定律的迷思 / The Myth of Physics Is the Law",
-        "hash": "ba8239e00706",
-        "out_degree": 22
+        "hash": "e218252c34ac",
+        "out_degree": 23
       },
       {
         "id": "book:preface",
@@ -110720,6 +110876,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+        "rel": "collects",
+        "label": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "immortality-final",
         "rel": "collects",
         "label": "永生与两种无限的混淆 / Immortality and the Two-Infinity Confusion"
@@ -112418,6 +112580,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+        "rel": "collects",
+        "label": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "humans-tokens-and-the-scope-of-valuation",
         "rel": "collects",
         "label": "人、Token 与估值的范围 / Humans, Tokens, and the Scope of Valuation"
@@ -113369,6 +113537,12 @@
         "to": "held-beliefs-and-the-non-updating-of-world-models",
         "rel": "collects",
         "label": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+        "rel": "collects",
+        "label": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
       },
       {
         "from": "book:index-of-premises",
@@ -114863,6 +115037,12 @@
         "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
         "rel": "collects",
         "label": "隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open"
+      },
+      {
+        "from": "book:physics",
+        "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+        "rel": "collects",
+        "label": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
       },
       {
         "from": "book:preface",
