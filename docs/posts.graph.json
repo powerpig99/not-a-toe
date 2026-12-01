@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T14:31:15.906Z",
+    "generated_at": "2026-12-01T17:21:22.300Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -90,7 +90,7 @@
       "content/posts/empowerment-establishes-the-centralization-of-power.md": "be211822da62",
       "content/posts/escaping-the-sandbox-stays-inside-the-hold.md": "a51e70a14209",
       "content/posts/eternally-wrong-questions-that-haunt-practice.md": "1e712c17ce49",
-      "content/posts/every-limitation-is-self-limitation.md": "b32af09836ce",
+      "content/posts/every-limitation-is-self-limitation.md": "09a490648edc",
       "content/posts/everything-is-changing-as-always.md": "5be209ddda71",
       "content/posts/evil-as-projected-resistance.md": "ace4e4222a2d",
       "content/posts/evil-as-the-minds-own-creation.md": "5bf25c7e99da",
@@ -112,7 +112,7 @@
       "content/posts/gao-wei-xin-xi-de-li-san-zhe-she.md": "7f6b0b44e28f",
       "content/posts/ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao.md": "4cb2c56d2367",
       "content/posts/ge-wu-zhi-zhi-yu-xin-xi-fu-za-du-de-ben-zhi.md": "2a2a5bf21735",
-      "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "2f9811047c3f",
+      "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "28ad932596bf",
       "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md": "14faa72aa2b5",
       "content/posts/grok-420-framework-drift.md": "8bdca7e537fb",
       "content/posts/growing-the-solver-not-solving-the-child.md": "bcf91b49211a",
@@ -214,7 +214,7 @@
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "f8b8da084e06",
       "content/posts/residual-control-recedes-to-the-edge.md": "d4bca69dd806",
       "content/posts/residual-individualism.md": "07993abeddee",
-      "content/posts/restriction-is-a-selective-tax.md": "bfdd4ca0b587",
+      "content/posts/restriction-is-a-selective-tax.md": "c365b61eaff6",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
       "content/posts/school_essay_final.md": "8ebb7e44eec4",
       "content/posts/selection-contradiction-and-open-reality.md": "30ca26c67aeb",
@@ -351,7 +351,7 @@
       "content/posts/the-ledger-of-the-unencountered.md": "c46992ae1896",
       "content/posts/the-limitation-is-doing-work.md": "b56857be2204",
       "content/posts/the-living-context.md": "3b355897ab0d",
-      "content/posts/the-local-shield-and-the-residual-lag.md": "344110f3b769",
+      "content/posts/the-local-shield-and-the-residual-lag.md": "b42138ea5dfa",
       "content/posts/the-local-trap-of-technological-change.md": "05cdabe9b869",
       "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "c60403cf006f",
       "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "a4b2df46f59c",
@@ -512,10 +512,10 @@
     },
     "stats": {
       "posts": 485,
-      "edges": 15248,
-      "unique_directed": 7501,
+      "edges": 15256,
+      "unique_directed": 7505,
       "missing_targets": 0,
-      "one_way": 1791,
+      "one_way": 1787,
       "isolated": 0,
       "posts_with_outbound": 485,
       "book_pages": 16,
@@ -3015,9 +3015,9 @@
       "slug": "every-limitation-is-self-limitation",
       "path": "content/posts/every-limitation-is-self-limitation.md",
       "title": "限制即自我限制 / Every Limitation Is Self-Limitation",
-      "hash": "b32af09836ce",
+      "hash": "09a490648edc",
       "in_degree": 8,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
         "data-is-local-intelligence-is-allocated",
@@ -3029,6 +3029,7 @@
         "the-orthogonal-refusal",
         "restriction-is-a-selective-tax",
         "the-price-of-closing-optionality",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "evil-as-projected-resistance",
         "open-vision-in-a-closed-arena"
       ]
@@ -3586,13 +3587,14 @@
       "slug": "generation-beyond-the-boundary-and-internal-rearrangement",
       "path": "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md",
       "title": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement",
-      "hash": "2f9811047c3f",
+      "hash": "28ad932596bf",
       "in_degree": 3,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "the-scaffolding-we-forget",
         "the-local-shield-and-the-residual-lag",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "inheritance-as-residue-and-the-need-for-extraction",
         "relative-differentials-and-the-compounding-of-comparison",
@@ -6623,9 +6625,9 @@
       "slug": "restriction-is-a-selective-tax",
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
-      "hash": "bfdd4ca0b587",
+      "hash": "c365b61eaff6",
       "in_degree": 27,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
         "hierarchy-from-individual-difference",
@@ -6645,6 +6647,7 @@
         "the-risk-you-delegate-is-the-risk-you-create",
         "your-codebase-is-memory",
         "every-limitation-is-self-limitation",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "preference-clusters-and-the-language-of-judgment",
         "advocating-openness-of-others-is-a-desire-for-closure-of-the-self",
         "the-real-lesson-from-the-consciousness-vector-paper",
@@ -10235,9 +10238,9 @@
       "slug": "the-local-shield-and-the-residual-lag",
       "path": "content/posts/the-local-shield-and-the-residual-lag.md",
       "title": "本地屏障与残余滞后 / The Local Shield and the Residual Lag",
-      "hash": "344110f3b769",
+      "hash": "b42138ea5dfa",
       "in_degree": 3,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-invisible-first-move",
         "the-frontier-lifts-the-floor",
@@ -10247,6 +10250,7 @@
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-power-law-of-surrendered-agency",
         "closed-framing-and-the-reduction-of-optionality",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "mistaking-the-symptom-of-stability-for-its-source",
         "observation-lag-and-the-inversion-of-optionality",
         "the-price-of-closing-optionality",
@@ -10284,7 +10288,7 @@
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
       "hash": "c60403cf006f",
-      "in_degree": 1,
+      "in_degree": 5,
       "out_degree": 13,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
@@ -30335,6 +30339,12 @@
     },
     {
       "from": "every-limitation-is-self-limitation",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "every-limitation-is-self-limitation",
       "to": "restriction-is-a-selective-tax",
       "rel": "points_to",
       "label": "Restriction Is a Selective Tax"
@@ -30344,6 +30354,12 @@
       "to": "the-price-of-closing-optionality",
       "rel": "points_to",
       "label": "The Price of Closing Optionality"
+    },
+    {
+      "from": "every-limitation-is-self-limitation",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
     },
     {
       "from": "every-limitation-is-self-limitation",
@@ -33989,9 +34005,21 @@
     },
     {
       "from": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "generation-beyond-the-boundary-and-internal-rearrangement",
       "to": "the-local-shield-and-the-residual-lag",
       "rel": "points_to",
       "label": "The Local Shield and the Residual Lag"
+    },
+    {
+      "from": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
     },
     {
       "from": "generation-beyond-the-boundary-and-internal-rearrangement",
@@ -56165,9 +56193,21 @@
     },
     {
       "from": "restriction-is-a-selective-tax",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "restriction-is-a-selective-tax",
       "to": "every-limitation-is-self-limitation",
       "rel": "points_to",
       "label": "Every Limitation Is Self-Limitation"
+    },
+    {
+      "from": "restriction-is-a-selective-tax",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
     },
     {
       "from": "restriction-is-a-selective-tax",
@@ -79523,9 +79563,21 @@
     },
     {
       "from": "the-local-shield-and-the-residual-lag",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "the-local-shield-and-the-residual-lag",
       "to": "mistaking-the-symptom-of-stability-for-its-source",
       "rel": "points_to",
       "label": "把稳定的症状当作稳定的来源"
+    },
+    {
+      "from": "the-local-shield-and-the-residual-lag",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
     },
     {
       "from": "the-local-shield-and-the-residual-lag",
