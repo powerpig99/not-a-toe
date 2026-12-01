@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T05:46:39.270Z",
+    "generated_at": "2026-12-01T06:01:00.660Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -15,7 +15,7 @@
       "content/posts/abstract-pain-and-living-hunger.md": "521edf2dc946",
       "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md": "c52d6149ba98",
       "content/posts/abstraction-determination-and-the-three-structural-flaws-of-machine-learning.md": "7da14d0c454c",
-      "content/posts/accelerating-replacement-and-image-lag.md": "03a81eafc68b",
+      "content/posts/accelerating-replacement-and-image-lag.md": "f0d453305ff4",
       "content/posts/actual-infinity-born-inside-potential-infinity.md": "6f688ab99507",
       "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md": "fc6dd32eeea8",
       "content/posts/agency-and-the-pattern.md": "b02ee5b125ec",
@@ -453,7 +453,7 @@
       "content/posts/the_moving_ground.md": "8d9caad2ac34",
       "content/posts/therapy-opens-the-feedback-loop.md": "76b74a28e3a3",
       "content/posts/three-distinctions-in-the-silicon-misalignment.md": "d8d88b62cf24",
-      "content/posts/time-is-causality-not-a-dimension.md": "d0446dc2159b",
+      "content/posts/time-is-causality-not-a-dimension.md": "7659a0344a3b",
       "content/posts/token-efficiency-emulation-and-the-unclosable-gap.md": "6d55f4976f9d",
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
       "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "e8ce48b91713",
@@ -510,10 +510,10 @@
     },
     "stats": {
       "posts": 483,
-      "edges": 15172,
-      "unique_directed": 7465,
+      "edges": 15176,
+      "unique_directed": 7467,
       "missing_targets": 0,
-      "one_way": 1763,
+      "one_way": 1761,
       "isolated": 0,
       "posts_with_outbound": 483,
       "book_pages": 16,
@@ -889,9 +889,9 @@
       "slug": "accelerating-replacement-and-image-lag",
       "path": "content/posts/accelerating-replacement-and-image-lag.md",
       "title": "加速替换与形象滞后 / Accelerating Replacement and Image Lag",
-      "hash": "03a81eafc68b",
+      "hash": "f0d453305ff4",
       "in_degree": 8,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "the-scaffolding-that-keeps-growing",
         "the-residue-of-progress-and-the-reactivity-of-resistance",
@@ -905,6 +905,7 @@
         "two-failures-of-trace",
         "agi-and-asi-are-temporary-goalposts",
         "the-fixed-image-of-transcendence",
+        "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
         "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
         "qian-yin-hou-guo",
         "the-scaffolding-we-forget",
@@ -11965,7 +11966,7 @@
       "path": "content/posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time.md",
       "title": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once",
       "hash": "099c305b1c56",
-      "in_degree": 0,
+      "in_degree": 2,
       "out_degree": 11,
       "links_out": [
         "the-boundary-of-perception-and-the-infinity-of-understanding",
@@ -12887,9 +12888,9 @@
       "slug": "time-is-causality-not-a-dimension",
       "path": "content/posts/time-is-causality-not-a-dimension.md",
       "title": "时间是因果的不可逆方向与离散步长 / Time Is the Irreversible Direction and Discrete Step of Causality",
-      "hash": "d0446dc2159b",
+      "hash": "7659a0344a3b",
       "in_degree": 18,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "dimensions-are-projections",
         "beyond-the-projection",
@@ -12898,6 +12899,7 @@
         "individual-choices-as-the-only-causal-levers",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe",
         "your-codebase-is-memory",
+        "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
         "the-bank-shot-and-the-magic-trick",
         "demanding-a-toe-freezes-time-into-a-catalog",
         "the-boundary-of-the-frame",
@@ -15621,6 +15623,12 @@
     },
     {
       "from": "accelerating-replacement-and-image-lag",
+      "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "rel": "points_to",
+      "label": "尺度差与即将同时占据两个时间点的错觉"
+    },
+    {
+      "from": "accelerating-replacement-and-image-lag",
       "to": "infinity-within-the-seat",
       "rel": "points_to",
       "label": "Infinity Within the Seat"
@@ -15642,6 +15650,12 @@
       "to": "the-fixed-image-of-transcendence",
       "rel": "points_to",
       "label": "The Fixed Image of Transcendence"
+    },
+    {
+      "from": "accelerating-replacement-and-image-lag",
+      "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "rel": "points_to",
+      "label": "The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
     },
     {
       "from": "accelerating-replacement-and-image-lag",
@@ -97641,6 +97655,12 @@
     },
     {
       "from": "time-is-causality-not-a-dimension",
+      "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "rel": "points_to",
+      "label": "尺度差与即将同时占据两个时间点的错觉"
+    },
+    {
+      "from": "time-is-causality-not-a-dimension",
       "to": "beyond-the-projection",
       "rel": "points_to",
       "label": "超越投射"
@@ -97650,6 +97670,12 @@
       "to": "the-bank-shot-and-the-magic-trick",
       "rel": "points_to",
       "label": "翻袋球与魔术戏法"
+    },
+    {
+      "from": "time-is-causality-not-a-dimension",
+      "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
+      "rel": "points_to",
+      "label": "The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
     },
     {
       "from": "time-is-causality-not-a-dimension",
