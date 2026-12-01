@@ -21,10 +21,10 @@
    - For `DELTA`:
      `VERDICT: DELTA (terminal) | RESTATERS: none` (or `VERDICT: DELTA (propagates) | RESTATERS: <slug:line>[ (new_claim)], ...|none`)
      `SUMMARY: <1-line summary of the refinement>`
-     `DRAFTER: confirmed (file: work/<slug>/en.md, sha256: <hash>, date: <YYYY-MM-DD>)`
+     `DRAFTER: confirmed (file: work/<slug>/en.md, sha256: <hash>, date: <YYYY-MM-DD>)` (or `work/_plan-consolidation/draft.md` for Node 0 `DELTA`; `work/<sweep>/catalog.md` for `_reverse-link-sweep`/`_post-wave-sweep` when proposing `S_pre`/`S_post`)
    - For `NO_DELTA`:
      `VERDICT: NO_DELTA | RESTATERS: none`
      `SUMMARY: <1-line summary of what holds>`
-     `DRAFTER: confirmed_no_delta (file: content/posts/<slug>.md, sha256: <hash>, date: <YYYY-MM-DD>)` (or `content/book/<name>.md` for `_book:` nodes)
+     `DRAFTER: confirmed_no_delta (file: content/posts/<slug>.md, sha256: <hash>, date: <YYYY-MM-DD>)` (or `content/book/<name>.md` for `_book:` nodes; `docs/wave-refinement-plan.md` for `_plan-consolidation`; `work/<sweep>/catalog.md` for `_reverse-link-sweep`/`_post-wave-sweep` — never self-hashing `notes.md` or using placeholder all-zero digests)
    Return ONLY a 1-line status token to the Dispatcher (`STATUS: PASS role=drafter verdict=DELTA|NO_DELTA sha256=<hash> log=work/<slug>/notes.md` or `STATUS: HOLD role=drafter log=work/<slug>/notes.md`), never prose summaries.
 ```

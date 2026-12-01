@@ -5,9 +5,12 @@ Deterministic Stage 1 / Stage 3 sign-off and sha256 handoff verifier (`scripts/c
 Checks for each `work/<slug>/` node:
   1. Stage 1 (`--stage1 <slug>`): `work/<slug>/notes.md` records `VERDICT:`, `SUMMARY:`,
      and `DRAFTER: confirmed` (with valid 64-hex `sha256` matching `work/<slug>/en.md`,
-     or `draft.md` for `_plan-consolidation`) or `DRAFTER: confirmed_no_delta` (with valid
-     64-hex `sha256` matching `content/posts/<slug>.md` or `content/book/<name>.md`, or
-     `notes.md` for sweep nodes), plus valid `notes.md` and `RESTATERS` locators.
+     `draft.md` for `_plan-consolidation`, or `work/<sweep>/catalog.md` for
+     `_reverse-link-sweep`/`_post-wave-sweep`) or `DRAFTER: confirmed_no_delta` (with valid
+     64-hex `sha256` matching `content/posts/<slug>.md`, `content/book/<name>.md`,
+     `docs/wave-refinement-plan.md` for `_plan-consolidation`, or `work/<sweep>/catalog.md`
+     for `_reverse-link-sweep`/`_post-wave-sweep`), plus valid `notes.md` and `RESTATERS`
+     locators. Self-referential `notes.md` hashes and placeholder all-zero digests are rejected.
   2. Stage 3 (`<slug>`): verifies all Stage 1 checks above, plus `HANDOFF_CONFIRMED` with
      the same `en.md` `sha256` and `TRANSLATOR: confirmed` (or `STYLIST: confirmed`) whose
      `sha256` matches `sha256(work/<slug>/zh.md)` and `source_sha256` matches `sha256(en.md)`.
@@ -20,14 +23,19 @@ Checks for each `work/<slug>/` node:
      and `### For work/todo.md` items in `work/todo.md`, and writes `work/_logs/batch-<m>.md`.
   5. With `--clean-sleep [--dry-run]`, deterministically harvests any unrecorded
      open `### For work/todo.md` items (skipping `- [x]` resolved items) from the
-     directories to be deleted into `work/todo.md` and deletes ONLY the completed `[x]` `/sleep` node and sweep directories recorded
-     in `work/wave.md` (`_plan-consolidation`, `_reverse-link-sweep`, `_post-wave-sweep`
-     and `_post-wave-sweep-r*` round archives, `_logs` when at least one wave node or
-     sweep is checked and no unsettled `work/_logs/*-recap.md` with `open_issues > 0`
-     remains, and `[x]` node slugs—along with their `_l*-<slug>` and `_sp*-<slug>`
-     prior-pass archives—whose post exists in `content/posts/<slug>.md` and that have no
-     pending `work/_wake/<slug>/handoff.md`), explicitly preserving `work/_wake/`,
-     `work/plan/`, and any concurrent `/first-draft` or `/scout` handoff directory.
+     directories to be deleted into `work/todo.md` and deletes completed `[x]` `/sleep` node
+     and sweep directories recorded in `work/wave.md` (`_plan-consolidation`,
+     `_reverse-link-sweep`, `_post-wave-sweep` and `_post-wave-sweep-r*` round archives,
+     `_logs` when at least one wave node, sweep, or settled prior-wave orphan is cleaned and
+     no unsettled `work/_logs/*-recap.md` with `open_issues > 0` remains, and `[x]` node
+     slugs—along with their `_l*-<slug>` and `_sp*-<slug>` prior-pass archives—whose post
+     exists in `content/posts/<slug>.md` and that have no pending `work/_wake/<slug>/handoff.md`),
+     as well as settled prior-wave orphan `work/<slug>/` directories satisfying all four
+     strict guards (published post exists, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD`
+     in `work/wave.md`, and complete Stage 1/2 sign-off with clean post git status whose
+     explicit `Prior:` origin differs from active `- N:` and active wave `DELTA` commits),
+     explicitly preserving `work/_wake/`, `work/plan/`, and any concurrent `/first-draft` or
+     `/scout` handoff directory.
 
 Usage:
   python3 scripts/check-signoffs.py [--commit <sha>] <slug> [<slug2> ...]
@@ -373,6 +381,18 @@ def resolve_delta_primary_path(slug: str, work_dir: pathlib.Path) -> tuple[pathl
     return en_path, False
 
 
+def is_sweep_slug(slug: str) -> bool:
+    return slug in SWEEP_SLUGS or slug.startswith("_post-wave-sweep-r")
+
+
+def resolve_sweep_artifact_path(slug: str, work_dir: pathlib.Path) -> pathlib.Path | None:
+    if slug == "_plan-consolidation":
+        return ROOT / "docs" / "wave-refinement-plan.md"
+    if slug in ("_reverse-link-sweep", "_post-wave-sweep") or slug.startswith("_post-wave-sweep-r"):
+        return work_dir / "catalog.md"
+    return None
+
+
 def _display_rel(path: pathlib.Path) -> str:
     resolved = path.resolve()
     root_resolved = ROOT.resolve()
@@ -457,8 +477,11 @@ def verify_stage1_signoffs(
                 post_or_book = ROOT / "content" / "posts" / f"{slug}.md"
             if post_or_book.is_file():
                 target_path = post_or_book
-            elif slug in SWEEP_SLUGS:
-                target_path = notes_path
+            elif slug in SWEEP_SLUGS or slug.startswith("_post-wave-sweep-r"):
+                target_path = resolve_sweep_artifact_path(slug, work_dir)
+                if target_path is None or not target_path.is_file():
+                    missing_disp = _display_rel(target_path) if target_path is not None else "sweep artifact"
+                    errors.append(f"[{slug}] Missing {missing_disp} for confirmed_no_delta")
             else:
                 errors.append(f"[{slug}] Missing target file for confirmed_no_delta")
         elif file_tok:
@@ -471,8 +494,11 @@ def verify_stage1_signoffs(
                 errors.append(f"[{slug}] Missing DRAFTER file target '{file_tok}'")
     else:
         if is_work_slug_dir:
-            if slug in ("_reverse-link-sweep", "_post-wave-sweep") and not primary_path.is_file():
-                target_path = notes_path
+            if (slug in ("_reverse-link-sweep", "_post-wave-sweep") or slug.startswith("_post-wave-sweep-r")) and not primary_path.is_file():
+                target_path = resolve_sweep_artifact_path(slug, work_dir)
+                if target_path is None or not target_path.is_file():
+                    missing_disp = _display_rel(target_path) if target_path is not None else "catalog.md"
+                    errors.append(f"[{slug}] Missing {missing_disp} for sweep sign-off")
             else:
                 target_path = primary_path
                 if not target_path.is_file():
@@ -499,9 +525,13 @@ def verify_stage1_signoffs(
     matched_sha = ""
     if sha_err:
         errors.append(f"[{slug}] DRAFTER: {kind} {sha_err} in notes.md")
+    elif recorded_sha == "0" * 64:
+        errors.append(f"[{slug}] DRAFTER: {kind} placeholder all-zero sha256 is not allowed")
     elif target_path is not None and target_path.is_file():
         if target_path.resolve() == notes_path.resolve():
-            matched_sha = recorded_sha or ""
+            errors.append(
+                f"[{slug}] DRAFTER: {kind} cannot hash self-referential {_display_rel(notes_path)}"
+            )
         else:
             expected_sha = sha256_file(target_path)
             matched_sha = expected_sha
@@ -622,7 +652,7 @@ def verify_stage1_node(
     if not notes_path.is_file():
         return ("UNKNOWN", "", [f"[{slug}] Missing {_display_rel(notes_path)}"])
     notes_text = notes_path.read_text(encoding="utf-8")
-    require_vs = not (slug in SWEEP_SLUGS)
+    require_vs = not is_sweep_slug(slug)
     _, stage1_sha, verdict, _, _, errors = verify_stage1_signoffs(
         slug,
         work_dir,
@@ -684,7 +714,7 @@ def classify_node(
     if not is_no_delta:
         if not notes_path.is_file():
             errors.append(f"[{slug}] Missing {_display_rel(notes_path)}")
-        if slug not in SWEEP_SLUGS:
+        if not is_sweep_slug(slug):
             if not zh_path.is_file():
                 errors.append(f"[{slug}] Missing {_display_rel(zh_path)}")
             zh_sha, s2_errs = verify_stage2_signoffs(
@@ -1407,6 +1437,169 @@ def find_unsettled_recap_logs(logs_dir: pathlib.Path) -> list[pathlib.Path]:
     return unsettled
 
 
+_ORIGIN_TOKEN_RE = re.compile(rf"({POST_SLUG_PAT})@([0-9a-fA-F]{{7,40}})\b")
+_WAVE_DELTA_SHA_RE = re.compile(r"\bDELTA\s+([0-9a-fA-F]{7,40})\b")
+_PRIOR_LINE_RE = re.compile(r"\bPrior\s*[:：]([^\n]+)", flags=re.IGNORECASE)
+
+
+def _sha_prefixes_match(a: str, b: str) -> bool:
+    al = a.lower()
+    bl = b.lower()
+    return bool(al and bl and (al.startswith(bl) or bl.startswith(al)))
+
+
+def _extract_active_wave_origins(wave_text: str) -> tuple[list[tuple[str, str]], set[str]]:
+    origins: list[tuple[str, str]] = []
+    seen_origins: set[tuple[str, str]] = set()
+    for m in re.finditer(r"^-\s+N:\s*(.+)$", wave_text, flags=re.MULTILINE):
+        for om in _ORIGIN_TOKEN_RE.finditer(m.group(1)):
+            pair = (om.group(1), om.group(2).lower())
+            if pair not in seen_origins:
+                seen_origins.add(pair)
+                origins.append(pair)
+    wave_shas = {m.group(1).lower() for m in _WAVE_DELTA_SHA_RE.finditer(wave_text)}
+    return origins, wave_shas
+
+
+def _extract_unchecked_or_hold_slugs(wave_text: str) -> set[str]:
+    active: set[str] = set()
+    for m in re.finditer(
+        r"^-\s+\[(?:\s|HOLD\b[^\]]*)\]\s+(.+)$",
+        wave_text,
+        flags=re.MULTILINE,
+    ):
+        tail = m.group(1).strip()
+        m_book = re.match(r"^`?(_book:[a-z0-9-]+)`?(?=\s|$)", tail)
+        if m_book:
+            active.add(m_book.group(1))
+            continue
+        m_slug = re.match(
+            rf"^(?:`({POST_SLUG_PAT})`|({POST_SLUG_PAT})(?=\s|$))",
+            tail,
+        )
+        if m_slug:
+            active.add(m_slug.group(1) or m_slug.group(2))
+    return active
+
+
+def _extract_notes_prior_tokens(notes_text: str) -> list[tuple[str, str]]:
+    priors: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    for m in _PRIOR_LINE_RE.finditer(notes_text):
+        for pm in _ORIGIN_TOKEN_RE.finditer(m.group(1)):
+            pair = (pm.group(1), pm.group(2).lower())
+            if pair not in seen:
+                seen.add(pair)
+                priors.append(pair)
+    return priors
+
+
+def _git_dirty_post_paths() -> set[str]:
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(ROOT), "status", "--porcelain", "-z", "-uall", "--", "content/posts"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+    except OSError:
+        return set()
+    if proc.returncode != 0:
+        return set()
+    dirty: set[str] = set()
+    tokens = proc.stdout.split("\0")
+    i = 0
+    while i < len(tokens):
+        entry = tokens[i]
+        i += 1
+        if not entry or len(entry) < 4 or entry[2] != " ":
+            continue
+        xy = entry[:2]
+        dest = entry[3:]
+        if dest:
+            dirty.add(dest)
+        if xy[0] in ("R", "C") or xy[1] in ("R", "C"):
+            if i < len(tokens) and tokens[i]:
+                dirty.add(tokens[i])
+                i += 1
+    return dirty
+
+
+def _is_settled_prior_wave_orphan(
+    slug: str,
+    work_dir: pathlib.Path,
+    *,
+    active_origins: list[tuple[str, str]],
+    active_wave_shas: set[str],
+    active_or_hold_slugs: set[str],
+    dirty_posts: set[str],
+) -> bool:
+    # Guard 1: published post exists
+    post_path = ROOT / "content" / "posts" / f"{slug}.md"
+    if not post_path.is_file():
+        return False
+    # Guard 2: no /first-draft handoff
+    if (ROOT / "work" / "_wake" / slug / "handoff.md").exists():
+        return False
+    # Guard 3: not unchecked [ ] or [HOLD in work/wave.md
+    if slug in active_or_hold_slugs:
+        return False
+    # Guard 4: complete Stage 1/2 sign-off in notes.md with explicit Prior differing from active wave
+    notes_path = work_dir / "notes.md"
+    if not notes_path.is_file() or notes_path.is_symlink():
+        return False
+    if not active_origins:
+        return False
+    try:
+        notes_text = notes_path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    prior_tokens = _extract_notes_prior_tokens(notes_text)
+    if not prior_tokens:
+        return False
+    for p_slug, p_sha in prior_tokens:
+        for a_slug, a_sha in active_origins:
+            if p_slug == a_slug and _sha_prefixes_match(p_sha, a_sha):
+                return False
+        for w_sha in active_wave_shas:
+            if _sha_prefixes_match(p_sha, w_sha):
+                return False
+
+    m_drafter = last_match(
+        r"^(?:DRAFTER|CRITIC):\s*(confirmed_no_delta|confirmed)\b([^\n]*)$",
+        notes_text,
+    )
+    if not m_drafter:
+        return False
+    kind = m_drafter.group(1)
+    d_sha, d_err = parse_digest_token(m_drafter.group(2), "sha256")
+    if d_err or not d_sha or d_sha == "0" * 64:
+        return False
+
+    en_path = work_dir / "en.md"
+    zh_path = work_dir / "zh.md"
+    if kind == "confirmed_no_delta":
+        return not en_path.is_file() and not zh_path.is_file()
+
+    # DELTA orphan: require settled (clean post file) + complete matching Stage 1 & Stage 2 sign-offs
+    if f"content/posts/{slug}.md" in dirty_posts:
+        return False
+    if not en_path.is_file() or not zh_path.is_file():
+        return False
+    if sha256_file(en_path) != d_sha:
+        return False
+    _, s2_errs = verify_stage2_signoffs(
+        slug,
+        en_path,
+        d_sha,
+        zh_path,
+        notes_text,
+        notes_text,
+        require_signoffs=True,
+    )
+    return not s2_errs
+
+
 def clean_sleep(dry_run: bool = False) -> int:
     wave_path = ROOT / "work" / "wave.md"
     if not wave_path.is_file():
@@ -1414,6 +1607,8 @@ def clean_sleep(dry_run: bool = False) -> int:
         return 1
 
     wave_text = wave_path.read_text(encoding="utf-8")
+    active_origins, active_wave_shas = _extract_active_wave_origins(wave_text)
+    active_or_hold_slugs = _extract_unchecked_or_hold_slugs(wave_text)
     special_sweeps = ("_plan-consolidation", "_reverse-link-sweep", "_post-wave-sweep")
     checked_specials: list[str] = []
     checked_slugs: list[str] = []
@@ -1445,6 +1640,7 @@ def clean_sleep(dry_run: bool = False) -> int:
     work_root = ROOT / "work"
     eligible_names: list[str] = []
     skipped_wave_slugs: list[str] = []
+    orphan_slugs: list[str] = []
 
     for sp in checked_specials:
         if sp not in eligible_names:
@@ -1466,8 +1662,32 @@ def clean_sleep(dry_run: bool = False) -> int:
         else:
             skipped_wave_slugs.append(slug)
 
+    # Detect settled prior-wave orphan work/<slug>/ directories under strict 4-part guards
+    dirty_posts = _git_dirty_post_paths()
+    if work_root.is_dir():
+        for entry in sorted(work_root.iterdir()):
+            if not entry.is_dir() or entry.is_symlink():
+                continue
+            name = entry.name
+            if name.startswith("_") or name == "plan" or name in eligible_names:
+                continue
+            if _is_settled_prior_wave_orphan(
+                name,
+                entry,
+                active_origins=active_origins,
+                active_wave_shas=active_wave_shas,
+                active_or_hold_slugs=active_or_hold_slugs,
+                dirty_posts=dirty_posts,
+            ):
+                orphan_slugs.append(name)
+                eligible_names.append(name)
+                for pattern in (f"_l*-{name}", f"_sp*-{name}"):
+                    for layer_dir in sorted(work_root.glob(pattern)):
+                        if layer_dir.is_dir() and not layer_dir.is_symlink() and layer_dir.name not in eligible_names:
+                            eligible_names.append(layer_dir.name)
+
     unsettled_recaps = find_unsettled_recap_logs(work_root / "_logs")
-    if (checked_slugs or checked_specials) and not unsettled_recaps:
+    if (checked_slugs or checked_specials or orphan_slugs) and not unsettled_recaps:
         if "_logs" not in eligible_names:
             eligible_names.append("_logs")
 
@@ -1486,6 +1706,7 @@ def clean_sleep(dry_run: bool = False) -> int:
             dirs_to_delete.append(cand)
 
     delete_set = {d.resolve() for d in dirs_to_delete}
+    orphan_rel = [str((work_root / s).relative_to(ROOT)) for s in orphan_slugs if (work_root / s).resolve() in delete_set]
     preserved_dirs: list[pathlib.Path] = []
     if work_root.is_dir():
         for entry in sorted(work_root.iterdir()):
@@ -1506,7 +1727,7 @@ def clean_sleep(dry_run: bool = False) -> int:
         raw_clean_items.extend(extract_todo_blocks(d.name))
     new_todo_lines = filter_and_dedup_todo_items(
         raw_clean_items,
-        resolved_slugs=set(checked_slugs) | checked_book_surfaces,
+        resolved_slugs=set(checked_slugs) | checked_book_surfaces | set(orphan_slugs),
         existing_todo_lines=kept_todo_lines,
         valid_posts=valid_posts,
         valid_books=valid_books,
@@ -1517,11 +1738,14 @@ def clean_sleep(dry_run: bool = False) -> int:
         print(
             f"CLEAN_SLEEP_DRY_RUN: wave_checked_nodes={len(checked_slugs)} "
             f"wave_checked_sweeps={len(checked_specials)} "
+            f"orphaned_prior_wave={len(orphan_rel)} "
             f"existing_to_delete={len(dirs_to_delete)} "
             f"preserved={len(preserved_dirs)} "
             f"todo_to_harvest={len(new_todo_lines)}"
         )
         print(f"WOULD_DELETE: {', '.join(del_rel) if del_rel else 'none'}")
+        if orphan_rel:
+            print(f"ORPHANED_PRIOR_WAVE: {', '.join(orphan_rel)}")
         print(f"PRESERVED: {', '.join(pres_rel) if pres_rel else 'none'}")
         if new_todo_lines:
             print("WOULD_HARVEST_TODO:")
@@ -1547,6 +1771,7 @@ def clean_sleep(dry_run: bool = False) -> int:
 
     print(
         f"CLEAN_SLEEP_DONE: deleted={len(dirs_to_delete)} "
+        f"orphaned_prior_wave={len(orphan_rel)} "
         f"preserved={len(preserved_dirs)} "
         f"todo_harvested={len(new_todo_lines)} "
         f"deleted_dirs=[{', '.join(del_rel)}] "

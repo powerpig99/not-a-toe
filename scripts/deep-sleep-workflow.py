@@ -47,6 +47,7 @@ PROTECTED_OUTER_ANCHOR_PATHS = (
     "scripts/check-signoffs.py",
     "scripts/interleave-post.py",
     "scripts/deep-sleep-workflow.py",
+    "scripts/sleep-workflow.py",
     "AGENTS.md",
 )
 PROTECTED_OUTER_ANCHOR_PREFIXES = (
