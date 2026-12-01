@@ -38,7 +38,7 @@ flowchart TD
         direction TB
         I1["有限静态截距：早期资本、算力储备与既往积累"]
         I2["实体化的第二重前沿：把工具误读为自主征服者或统筹者"]
-        I3["零和投降：内部损失函数关闭，改进斜率 m 变平或转负"]
+        I3["零和投降：内部损失函数关闭，改进斜率变平或转负"]
         I1 --> I2 --> I3
     end
     subgraph S_Rate["收窄过度滞后：活的前沿上的动态复利"]
@@ -67,7 +67,7 @@ flowchart TD
         direction TB
         I1["Finite Static Intercept: Early capital, compute reserves, and past accumulation"]
         I2["Reified Second Edge: Tool misread as an autonomous conqueror or Orchestrator"]
-        I3["Zero-Sum Surrender: Inner loss function switched off and slope m flattened or negative"]
+        I3["Zero-Sum Surrender: Inner loss function switched off and improvement slope flattened or negative"]
         I1 --> I2 --> I3
     end
     subgraph S_Rate["Narrowing Excess Lag: Dynamic Compounding at the Living Edge"]
@@ -94,9 +94,9 @@ In earlier technological eras—the steam engine, electrification, the early per
 
 ## 三、 封闭世界模型的认知税 / 3. The Cognitive Tax of the Closed-World Model
 
-维持高改进斜率的首要障碍，是采纳一个封闭世界、零和博弈的框架。一旦认定现实是一场“窗口正在关上”“封建领主拥有全部算力”的固定零和游戏，内部的优化目标就会发生破坏性的偏移。中心不再对着物理反馈去优化下一个具体行动的质量，而是对着看得见的同侪去优化相对位置；正如[来自个体差异的层级](../hierarchy-from-individual-difference/)所追溯的，一旦把共享计分尺度下偏好的名次跨越步长固守为参照，注意便从纠错转向紧盯对手、捍卫所保留的自我形象，把别人的所得读成自己的所失，而滞后的比较框架则将复利率之差转化为可索取的赤字，正如[相对差异与复利比较](../relative-differentials-and-the-compounding-of-comparison/)所示；内部的反馈信号淹没在社会噪声里；学习速率下降，改进斜率 m 变平或转负。封闭世界的框架随后为自己造出经验上的证实：由于改进速率停滞，世界从那个所在看出去确实无路可走、僵硬板结。正如[模型永远无法成为第二重前沿](../the-model-never-becomes-a-second-edge/)与[因果贯穿始终](../causality-all-the-way/)所展示的，把模型参数中致密化的残余当作主宰结果的第二重前沿，正是过度的图像滞后：它把有限的容量绑在维持一幅冻结的投射上，同时内部的世界模型设定奖励函数，奖励函数设定策略，策略生成了那条停滞或耗损的轨迹。
+维持高改进斜率的首要障碍，是采纳一个封闭世界、零和博弈的框架。一旦认定现实是一场“窗口正在关上”“封建领主拥有全部算力”的固定零和游戏，内部的优化目标就会发生破坏性的偏移。中心不再对着物理反馈去优化下一个具体行动的质量，而是对着看得见的同侪去优化相对位置；正如[来自个体差异的层级](../hierarchy-from-individual-difference/)所追溯的，一旦把共享计分尺度下偏好的名次跨越步长固守为参照，注意便从纠错转向紧盯对手、捍卫所保留的自我形象，把别人的所得读成自己的所失，而滞后的比较框架则将复利率之差转化为可索取的赤字，正如[相对差异与复利比较](../relative-differentials-and-the-compounding-of-comparison/)所示；内部的反馈信号淹没在社会噪声里；学习速率下降，改进斜率变平或转负。封闭世界的框架随后为自己造出经验上的证实：由于改进速率停滞，世界从那个所在看出去确实无路可走、僵硬板结。正如[模型永远无法成为第二重前沿](../the-model-never-becomes-a-second-edge/)与[因果贯穿始终](../causality-all-the-way/)所展示的，把模型参数中致密化的残余当作主宰结果的第二重前沿，正是过度的图像滞后：它把有限的容量绑在维持一幅冻结的投射上，同时内部的世界模型设定奖励函数，奖励函数设定策略，策略生成了那条停滞或耗损的轨迹。
 
-The primary obstacle to keeping a high slope of improvement is the adoption of a closed-world, zero-sum frame. Once reality is held to be a fixed zero-sum game where "the window is closing" and "feudal lords own all the compute," the inner optimisation target shifts destructively. Instead of optimising the quality of the next concrete action against physical feedback, a center optimises relative standing against visible peers; as [Hierarchy from Individual Difference](../hierarchy-from-individual-difference/) traces, when a preferred rank under a shared scoring measure is preserved past its step as reference, attention moves from error correction to watching rivals and defending a retained self-image, reading others' gains as one's own losses while a lagged comparative frame turns compounding-rate gaps into claimable deficits, as [Relative Differentials and the Comparison of Compounding](../relative-differentials-and-the-compounding-of-comparison/) shows; the inner feedback signal drowns in social noise; the learning rate drops and the slope of improvement m flattens or turns negative. The closed-world frame then manufactures its own empirical confirmation: with the rate of improvement stalled, the world looks impassable and rigid from that locus. As [The Model Never Becomes a Second Edge](../the-model-never-becomes-a-second-edge/) and [Causality All the Way](../causality-all-the-way/) show, treating densified residue in model parameters as a second edge that steers outcomes is excess Image lag—binding finite capacity to sustaining a frozen projection while the inner world model sets the reward function, the reward function sets the policy, and the policy generates the stalled or eroding trajectory.
+The primary obstacle to keeping a high slope of improvement is the adoption of a closed-world, zero-sum frame. Once reality is held to be a fixed zero-sum game where "the window is closing" and "feudal lords own all the compute," the inner optimisation target shifts destructively. Instead of optimising the quality of the next concrete action against physical feedback, a center optimises relative standing against visible peers; as [Hierarchy from Individual Difference](../hierarchy-from-individual-difference/) traces, when a preferred rank under a shared scoring measure is preserved past its step as reference, attention moves from error correction to watching rivals and defending a retained self-image, reading others' gains as one's own losses while a lagged comparative frame turns compounding-rate gaps into claimable deficits, as [Relative Differentials and the Comparison of Compounding](../relative-differentials-and-the-compounding-of-comparison/) shows; the inner feedback signal drowns in social noise; the learning rate drops and the slope of improvement flattens or turns negative. The closed-world frame then manufactures its own empirical confirmation: with the rate of improvement stalled, the world looks impassable and rigid from that locus. As [The Model Never Becomes a Second Edge](../the-model-never-becomes-a-second-edge/) and [Causality All the Way](../causality-all-the-way/) show, treating densified residue in model parameters as a second edge that steers outcomes is excess Image lag—binding finite capacity to sustaining a frozen projection while the inner world model sets the reward function, the reward function sets the policy, and the policy generates the stalled or eroding trajectory.
 
 ## 四、 干预的反讽 / 4. The Irony of Intervention
 
@@ -116,9 +116,9 @@ The claim that artificial intelligence will freeze hierarchy for good carries a 
 
 ## 六、 自我实现的投降 / 6. The Self-Fulfilling Surrender
 
-在“冻结的等级”这套叙事里，对外部无助感的相信是自我实现的。一个人一旦采纳“能动性在自身之外”的前提，认定技术封建领主控制一切结果、唯有资本决定成败、个人努力徒劳无功，就在那一刻做出了交出能动性的行动。把原因安放在外部结构里，会关掉内部的纠错机制，使改进斜率 m 变平或转负，进而亲手造出这套理论所预言的停滞、无助与淘汰。
+在“冻结的等级”这套叙事里，对外部无助感的相信是自我实现的。一个人一旦采纳“能动性在自身之外”的前提，认定技术封建领主控制一切结果、唯有资本决定成败、个人努力徒劳无功，就在那一刻做出了交出能动性的行动。把原因安放在外部结构里，会关掉内部的纠错机制，使改进斜率变平或转负，进而亲手造出这套理论所预言的停滞、无助与淘汰。
 
-In the "frozen hierarchy" narrative, belief in outward helplessness is self-fulfilling. The moment a person adopts the premise that agency lies outside—that technological feudal lords control all outcomes, that capital alone decides success, and that individual striving is futile—they perform the very act that forfeits agency. Placing cause in outside structures switches off the inner machinery of error correction, flattens the slope of improvement m or turns it negative, and manufactures the stagnation, helplessness, and obsolescence the theory predicted.
+In the "frozen hierarchy" narrative, belief in outward helplessness is self-fulfilling. The moment a person adopts the premise that agency lies outside—that technological feudal lords control all outcomes, that capital alone decides success, and that individual striving is futile—they perform the very act that forfeits agency. Placing cause in outside structures switches off the inner machinery of error correction, flattens the slope of improvement or turns it negative, and manufactures the stagnation, helplessness, and obsolescence the theory predicted.
 
 只要二者分沿不同的轴线运行，公开表达与实际行动之间就会打开一道结构性的不对称。在面向受众的轴线上，言说可以流布一套系统决定论、集体受害与个人竞争徒劳的叙事，以此赢得掌声、道德地位或政治杠杆；而在另一条轴线上，具体行动则依然照着人在做出抉择那一刻所持有的操作性前提继续进行。因此，一个人可以在公开场合宣扬结构性的无助，同时在自己的事业、投资、出版与育儿中，带着强烈的个人能动性、审慎的冒险与不懈的优化去行动。这并非某一类人的品性，而是每当表达与行动分处两地时在任何所在都会显现的不对称；若按宣扬给别人的结构性无助去安排自己的生活，就会把那份停滞招致自身。
 
