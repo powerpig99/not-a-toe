@@ -100,7 +100,7 @@ flowchart TD
 
 ## 四、 慷慨的陷阱 / 4. The Generosity Trap
 
-让这场对话延续下去的，是我愿意接招的诚意——去他所在的位置迎合他，尝试不同的切入角度，持续提供背景语境。但这种交流上的慷慨，反而被这一互动机制本身武器化了。我愿意继续解释的姿态，被解读为同意按他的规则出牌。每一次试图弥合鸿沟的新尝试，都被接收成了那场我从未参与的博弈中的新招数。
+让这场对话延续下去的，是我愿意接招的诚意——走到他所在的位置与他对话，尝试不同的切入角度，持续提供背景语境。但这种交流上的慷慨，反而被这一互动机制本身武器化了。我愿意继续解释的姿态，被解读为同意按他的规则出牌。每一次试图弥合鸿沟的新尝试，都被接收成了那场我从未参与的博弈中的新招数。
 
 What kept the conversation going was my willingness to engage—to meet him where he was, to try different angles, to keep offering the context. But generosity of engagement gets weaponized by the dynamic itself. My willingness to keep explaining got read as agreement to play by his rules. Each new attempt to bridge the gap was received as a new move in a game I was never playing.
 
@@ -132,9 +132,9 @@ This is not merely about one conversation; the structure generalizes across ever
 
 You cannot make someone see a larger context by arguing from within it. The container problem is structural, not persuasive. No amount of skill at explaining will overcome a frame that classifies all unexpected input as error. [How Belief Actually Changes](../how-belief-actually-changes/) is the same cut at the receiving Mind: conviction revises only when the premises themselves are re-drawn, not when argument rearranges furniture inside them. [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/) is that freeze when pairings treated as debates become a contest to establish validity a premise already claims.
 
-最棘手的地方在于，那些最值得与之展开这类对话的人——那些足够敏锐、原本有能力完成这一跃迁的人——却常常也是最执着于那场阻碍跃迁的博弈的人。缺乏好奇心的聪明，不过是服务于既有成见的更快的模式匹配。当解释试图封闭因与果的对偶时，解释便告失效，而[非万物之理](../not-a-theory-of-everything/)则始终向这一对偶保持敞开。
+最棘手的地方在于，那些最值得与之展开这类对话的人——那些足够敏锐、原本有能力完成这一跃迁的人——却常常也是最执着于那场阻碍跃迁的博弈的人。缺乏好奇心的聪明，不过是服务于既有成见的更快的模式匹配。解释失效之处，在于更狭窄的持守强迫更宽广的因果语境在静态、压缩的坐标内为自身辩护——而[非万物之理](../not-a-theory-of-everything/)将区分归还给因果序列，消解的正是这一闭合要求。
 
-And the hardest part is that the people most worth having this conversation with—the sharp ones who could actually make the jump—are often the ones most committed to the game that prevents it. Intelligence without curiosity is just faster pattern-matching in service of what you already believe. Explanation fails where it tries to close the dual of cause and effect, which [Not a Theory of Everything](../not-a-theory-of-everything/) keeps open.
+And the hardest part is that the people most worth having this conversation with—the sharp ones who could actually make the jump—are often the ones most committed to the game that prevents it. Intelligence without curiosity is just faster pattern-matching in service of what you already believe. Explanation fails where a narrower hold forces a wider causal context to justify itself inside static, compressed coordinates—the demand for closure that [Not a Theory of Everything](../not-a-theory-of-everything/) dissolves by restoring distinctions to their causal sequence.
 
 对话的终结，不在于你无话可说，而在于你认清了多说本身就是症结所在。
 
