@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T22:58:55.736Z",
+    "generated_at": "2026-12-01T23:14:19.781Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -147,7 +147,7 @@
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
       "content/posts/looping-and-graphing.md": "84a49b152718",
       "content/posts/lossless-knowledge-of-an-open-field-is-incoherent.md": "c1a02e3316e9",
-      "content/posts/lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun.md": "416513070247",
+      "content/posts/lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun.md": "ed1fd75c624a",
       "content/posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence.md": "9eeba4ce94c6",
       "content/posts/manifesto-of-not-a-theory-of-everything.md": "60001bc55745",
       "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "1861bc2e15c4",
@@ -225,7 +225,7 @@
       "content/posts/shared-boundaries-not-shared-context.md": "5d2369599dc9",
       "content/posts/shared-consciousness-is-intersecting-individualities.md": "468f5aefde9b",
       "content/posts/shared-humanity-is-never-shared.md": "2a9377fc8408",
-      "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md": "95b8cde4e1e7",
+      "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md": "298b4694832b",
       "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md": "f4ad932e3902",
       "content/posts/simplicity-ultimate-sophistication.md": "a18c33f3764a",
       "content/posts/sovereignty-belief-and-regulatory-structures.md": "579eb76781b2",
@@ -488,7 +488,7 @@
       "content/posts/you-wu-zhi-bian.md": "5c6714fa75a8",
       "content/posts/your-codebase-is-memory.md": "89d64a78d4b7",
       "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md": "aac811eff28a",
-      "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md": "0e1467e4549c",
+      "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md": "e56ff3b67815",
       "content/posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan.md": "81aebb7d0bf3",
       "content/posts/zi-you-de-ce-bu-zhun.md": "3bab6878c41c",
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
@@ -4643,7 +4643,7 @@
       "slug": "lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun",
       "path": "content/posts/lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun.md",
       "title": "路口的转向与地平说的行动悖论 / Turning at the Crossroad and the Flat-Earth Action Paradox",
-      "hash": "416513070247",
+      "hash": "ed1fd75c624a",
       "in_degree": 9,
       "out_degree": 14,
       "links_out": [
@@ -6927,7 +6927,7 @@
       "slug": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
       "path": "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md",
       "title": "选择看见而非搜寻影子 / Choosing to See Rather Than Searching for Shadows",
-      "hash": "95b8cde4e1e7",
+      "hash": "298b4694832b",
       "in_degree": 8,
       "out_degree": 9,
       "links_out": [
@@ -6938,8 +6938,8 @@
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun",
         "the-scaffolding-we-forget",
-        "guan-yu-gui-yin",
-        "your-codebase-is-memory"
+        "your-codebase-is-memory",
+        "guan-yu-gui-yin"
       ]
     },
     {
@@ -13886,7 +13886,7 @@
       "slug": "zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang",
       "path": "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md",
       "title": "“知道自己不知道”是一种修辞假象 / Knowing That You Don't Know Is a Rhetorical Illusion",
-      "hash": "0e1467e4549c",
+      "hash": "e56ff3b67815",
       "in_degree": 9,
       "out_degree": 11,
       "links_out": [
@@ -58115,15 +58115,15 @@
     },
     {
       "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
-      "to": "guan-yu-gui-yin",
-      "rel": "points_to",
-      "label": "关于归因"
-    },
-    {
-      "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
+      "to": "guan-yu-gui-yin",
+      "rel": "points_to",
+      "label": "关于归因"
     },
     {
       "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
@@ -58133,15 +58133,15 @@
     },
     {
       "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
-      "to": "guan-yu-gui-yin",
-      "rel": "points_to",
-      "label": "On Attribution"
-    },
-    {
-      "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
+      "to": "guan-yu-gui-yin",
+      "rel": "points_to",
+      "label": "On Attribution"
     },
     {
       "from": "silicon-oracles-and-the-asymmetry-of-consequence",
