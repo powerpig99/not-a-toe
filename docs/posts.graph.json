@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T20:55:03.249Z",
+    "generated_at": "2026-12-01T21:16:52.611Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -50,7 +50,7 @@
       "content/posts/clarity-isnt-a-state-you-arrive-at.md": "b2def21d59e6",
       "content/posts/claudes-constitution-analysis.md": "699d25849ed7",
       "content/posts/clean-averaging-and-residual-choice.md": "d6c76b9d18c7",
-      "content/posts/cli-interface-stack.md": "434ef2a6fde5",
+      "content/posts/cli-interface-stack.md": "c0845d8c161f",
       "content/posts/climbing-does-not-leave-the-ground.md": "1c2abe2271a4",
       "content/posts/closed-assumptions-squeeze-compounding-into-s-curves.md": "fdde15a67629",
       "content/posts/closed-framing-and-the-reduction-of-optionality.md": "548969583c12",
@@ -243,7 +243,7 @@
       "content/posts/the-arithmetic-of-the-register.md": "a9558f19723c",
       "content/posts/the-artifacts-of-self-amplification.md": "c3902dfa45fb",
       "content/posts/the-asymmetry-of-understanding.md": "10d05902787a",
-      "content/posts/the-average-is-residue-not-the-engine.md": "694acfa0ac78",
+      "content/posts/the-average-is-residue-not-the-engine.md": "eb20d962e7d1",
       "content/posts/the-balcony-disciplinary-overstep-and-the-unproxyable-act.md": "7ff6afd58c2d",
       "content/posts/the-bank-shot-and-the-magic-trick.md": "48ef2c7bd8f8",
       "content/posts/the-belief-in-utopia-is-the-path-to-dystopia.md": "8144f26d4e34",
@@ -309,7 +309,7 @@
       "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md": "fc14c3de534d",
       "content/posts/the-freedom-of-will-to-deny-itself.md": "24aae37b4569",
       "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "bb974c99b9a0",
-      "content/posts/the-frontier-lifts-the-floor.md": "8247d376babf",
+      "content/posts/the-frontier-lifts-the-floor.md": "f97de63b8f41",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
       "content/posts/the-functionalism-no-functionalist-can-hold.md": "7288595bbdaf",
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
@@ -407,7 +407,7 @@
       "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "ac21f41166ae",
       "content/posts/the-returning-signal-and-its-claim.md": "7ce2a7df84d2",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "eac491539bc9",
-      "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "c4b334e54d9b",
+      "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "b77b8a45409a",
       "content/posts/the-reversal-of-education-and-science.md": "79d30fed4db1",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
       "content/posts/the-reversal-of-verification.md": "1b33f27dfc6f",
@@ -1918,14 +1918,14 @@
       "slug": "cli-interface-stack",
       "path": "content/posts/cli-interface-stack.md",
       "title": "界面栈与命令行基底 / The Interface Stack",
-      "hash": "434ef2a6fde5",
+      "hash": "c0845d8c161f",
       "in_degree": 3,
       "out_degree": 4,
       "links_out": [
         "the-scaffolding-we-forget",
+        "your-codebase-is-memory",
         "ai-wont-kill-software-engineering",
-        "everything-is-changing-as-always",
-        "your-codebase-is-memory"
+        "everything-is-changing-as-always"
       ]
     },
     {
@@ -7494,7 +7494,7 @@
       "slug": "the-average-is-residue-not-the-engine",
       "path": "content/posts/the-average-is-residue-not-the-engine.md",
       "title": "平均值是残余，不是引擎 / The Average Is Residue, Not the Engine",
-      "hash": "694acfa0ac78",
+      "hash": "eb20d962e7d1",
       "in_degree": 36,
       "out_degree": 25,
       "links_out": [
@@ -9203,7 +9203,7 @@
       "slug": "the-frontier-lifts-the-floor",
       "path": "content/posts/the-frontier-lifts-the-floor.md",
       "title": "前沿抬升底线 / The Frontier Lifts the Floor",
-      "hash": "8247d376babf",
+      "hash": "f97de63b8f41",
       "in_degree": 9,
       "out_degree": 15,
       "links_out": [
@@ -11734,7 +11734,7 @@
       "slug": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "path": "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md",
       "title": "财富转移政策与价格下限中的原因错置 / The Misallocation of Cause in Wealth-Transfer Policies and Price Floors",
-      "hash": "c4b334e54d9b",
+      "hash": "b77b8a45409a",
       "in_degree": 19,
       "out_degree": 18,
       "links_out": [
@@ -22715,21 +22715,27 @@
     },
     {
       "from": "cli-interface-stack",
+      "to": "the-scaffolding-we-forget",
+      "rel": "points_to",
+      "label": "The Scaffolding We Forget"
+    },
+    {
+      "from": "cli-interface-stack",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "cli-interface-stack",
       "to": "ai-wont-kill-software-engineering",
       "rel": "points_to",
       "label": "AI 不会终结软件工程，而是将其扩展"
     },
     {
       "from": "cli-interface-stack",
-      "to": "everything-is-changing-as-always",
+      "to": "your-codebase-is-memory",
       "rel": "points_to",
-      "label": "万物一如既往地流变"
-    },
-    {
-      "from": "cli-interface-stack",
-      "to": "the-scaffolding-we-forget",
-      "rel": "points_to",
-      "label": "The Scaffolding We Forget"
+      "label": "Your Codebase Is Memory"
     },
     {
       "from": "cli-interface-stack",
@@ -22741,19 +22747,13 @@
       "from": "cli-interface-stack",
       "to": "everything-is-changing-as-always",
       "rel": "points_to",
+      "label": "万物一如既往地流变"
+    },
+    {
+      "from": "cli-interface-stack",
+      "to": "everything-is-changing-as-always",
+      "rel": "points_to",
       "label": "Everything Is Changing, as Always"
-    },
-    {
-      "from": "cli-interface-stack",
-      "to": "your-codebase-is-memory",
-      "rel": "points_to",
-      "label": "你的代码库即是记忆"
-    },
-    {
-      "from": "cli-interface-stack",
-      "to": "your-codebase-is-memory",
-      "rel": "points_to",
-      "label": "Your Codebase Is Memory"
     },
     {
       "from": "climbing-does-not-leave-the-ground",

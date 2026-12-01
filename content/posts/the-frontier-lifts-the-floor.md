@@ -72,7 +72,7 @@ flowchart TD
 
 ## 二、 两百年绝对记录与增长期分解 / 2. The Two-Century Absolute Record and Spell Decompositions
 
-历史记录在两个截然不同的证据尺度上映照出这一因果次序。在 1820 年至今的两百年跨度上，按固定绝对阈值衡量的极端贫困人口比例从全球人口的约四分之三降至今日的约十分之一——[百万亿地平线之外](../beyond-the-hundred-trillion-horizon/)追溯了这一文明扩张的分母，而[遮蔽进步的框架](../the-frame-that-conceals-improvement/)则展示了浮动的相对标尺如何在底线抬升时通过不断重置标准来掩盖这一绝对增益。即便在十九世纪至二十世纪中叶（1820 年至 1950 年左右）全球公民间相对差距扩大的时期（全球基尼系数从约 0.50 升至 0.64 后方才趋平），这一绝对底线依然在抬升；而在东亚与南亚推行市场化改革并采纳新技术之后，绝对贫困的下降进一步加速。反过来，那些生产性扩张停滞的低产能经济体，即便压缩了国内的相对分布，其绝对底线也鲜有移动，因为在平均生产性产能低下的地方，国内再分配远在抵达基本物质充足之前便已撞上算术天花板。
+历史记录在两个截然不同的证据尺度上映照出这一因果次序。在 1820 年至今的两百年跨度上，按固定绝对阈值衡量的极端贫困人口比例从全球人口的约四分之三降至今日的约十分之一——[百万亿地平线之外](../beyond-the-hundred-trillion-horizon/)追溯了这一文明扩张的分母，而[遮蔽进步的框架](../the-frame-that-conceals-improvement/)则展示了浮动的相对标尺如何在底线抬升时通过不断重置标准来掩盖这一绝对增益。即便在十九世纪至二十世纪中叶（1820 年至 1950 年左右）全球公民间相对差距扩大的时期（全球基尼系数从约 0.50 升至 0.64 后方才趋平），这一绝对底线依然在抬升；而在东亚与南亚推行市场化改革并采纳新技术之后，极端贫困的下降进一步加速。反过来，那些生产性扩张停滞的低产能经济体，即便压缩了国内的相对分布，其绝对底线也鲜有移动，因为在平均生产性产能低下的地方，国内再分配远在抵达基本物质充足之前便已撞上算术天花板。
 
 The historical record reflects this causal order across two distinct scales of evidence. Over the two-century horizon from 1820 to the present, extreme poverty measured against a fixed absolute threshold declined from roughly three-quarters of the world population to around one-tenth today—a civilizational expansion whose denominator [Beyond the Hundred-Trillion Horizon](../beyond-the-hundred-trillion-horizon/) traces, while [The Frame That Conceals Improvement](../the-frame-that-conceals-improvement/) shows how a moving relative yardstick can hide that absolute gain by resetting the standard as the floor rises. That absolute floor rose even across the nineteenth through mid-twentieth centuries (1820 to around 1950) when global between-citizen relative gaps widened (with the global Gini rising from roughly 0.50 to 0.64 before plateauing), and the decline in extreme poverty accelerated in East and South Asia after market-oriented reforms and technology adoption. Conversely, low-capacity economies where productive expansion stalled saw little movement in the absolute floor even when domestic relative distributions were compressed, because at low mean productive capacity domestic redistribution hits an arithmetic ceiling long before basic material adequacy is reached.
 
@@ -130,21 +130,23 @@ flowchart TD
 
 ## 三、 局部摩擦痕迹与全局越界外推 / 3. Local Friction Traces Versus Global Overextension
 
-局部的观察在各自适用域内依然成立。快速转型期间技能溢价会扩大。扩散在不同地区与行业之间并不均匀，如[技术变革的局部陷阱](../the-local-trap-of-technological-change/)围绕重构既有存量所需的互补资本所追溯的那样。制度能力调节着传导速度，而相对指标也可以独立于固定阈值绝对指标而变动。从局部位置看，最先被登记的，是自己相对身边同侪的眼前位次——[进步叙事中的症候与原因](../symptom-and-cause-in-the-narratives-of-progress/)针对转型评论追溯了这一点，而[相对差异与复利比较](../relative-differentials-and-the-compounding-of-comparison/)则追溯了滞后同侪比较如何盖过不断上升的绝对进展。然而，当这些局部痕迹被拿来当作封顶前沿梯度本身的依据——当转型期扩大的相对差距被当作必须放缓源头才能抬升绝对底线的证据，或当扩散触达的不均衡被当作扩张次于均等化的证据时，它们便成了越界外推，重演了[财富转移政策与价格下限中的原因错置](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/)所剖析的因果颠倒。局部痕迹描述的是转型的摩擦与时滞；它们描述的是这份产能的摩擦，却并不生成这份产能。
+局部的观察在各自适用域内依然成立。快速转型期间技能溢价会扩大。扩散在不同地区与行业之间并不均匀，如[技术变革的局部陷阱](../the-local-trap-of-technological-change/)围绕重构旧底盘所需的互补资本所追溯的那样。制度能力调节着传导速度，而相对指标也可以独立于固定阈值绝对指标而变动。从局部位置看，最先被登记的，是自己相对身边同侪的眼前位次——[进步叙事中的症候与原因](../symptom-and-cause-in-the-narratives-of-progress/)针对转型评论追溯了这一点，而[相对差异与复利比较](../relative-differentials-and-the-compounding-of-comparison/)则追溯了滞后同侪比较如何盖过不断上升的绝对进展。然而，当这些局部痕迹被拿来当作封顶前沿梯度本身的依据——当转型期扩大的相对差距被当作必须放缓源头才能抬升绝对底线的证据，或当扩散触达的不均衡被当作扩张次于均等化的证据时，它们便成了越界外推，重演了[财富转移政策与价格下限中的原因错置](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/)所剖析的因果颠倒。局部痕迹描述的是转型的摩擦与时滞；它们描述的是这份产能的摩擦，却并不生成这份产能。
 
 Local observations remain intact inside their domains. Skill premiums widen during rapid transitions. Diffusion is uneven across regions and sectors, as [The Local Trap of Technological Change](../the-local-trap-of-technological-change/) traces across the complementary capital required to reconfigure a legacy base. Institutional capacity modulates transmission, and relative measures can move independently of fixed-threshold absolute measures. From a local locus, immediate relative standing against nearby peers is what registers first—as [Symptom and Cause in the Narratives of Progress](../symptom-and-cause-in-the-narratives-of-progress/) traces for transition commentary and [Relative Differentials and the Comparison of Compounding](../relative-differentials-and-the-compounding-of-comparison/) traces where lagged peer comparison overrides rising absolute advance. These local traces become overextensions when they are taken as grounds to cap the frontier gradient itself—when rising relative gaps during a transition are treated as evidence that the absolute floor requires slowing the source, or when uneven reach is treated as evidence that expansion is secondary to equalization, repeating the causal inversion dissected in [The Misallocation of Cause in Wealth-Transfer Policies and Price Floors](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/). The local traces describe transition friction and timing; they do not generate the capacity whose friction they describe.
 
 ## 四、 存量上限、替代与均衡坐标 / 4. Stock Ceilings, Substitution, and the Equilibrium Coordinate
 
-前沿扩张设定了生产性存量的上限；再分配与公共系统则在这一既往与持续扩张所生成的上限之内运作并起稳定作用。如[价值、货币与财富的生成机制](../the-generative-mechanics-of-value-money-and-wealth/)与[公共支出不创造资本](../public-spending-does-not-create-capital/)所确立的那样，转移支付与公共开支并不生成它们所支取的产能。能够维系广泛底线保障的高产能国家，建立在既往与持续的生产性扩张之上，而限制前沿选项则会缩减可供放大的存量基数。沿着历史记录看，环境约束曾在局部制约特定的技术构型——这种约束唯有当心智以所持标准为参照感知到边界时才被登记，如[气候问题只作为感知被登记](../the-climate-problem-registers-only-as-perception/)所追溯；而把单一技术的局部 S 型曲线平台期当作文明天花板，则是把封闭假定下的饱和误作了复利增长的终结，如[封闭的假设把复利挤成 S 曲线](../closed-assumptions-squeeze-compounding-into-s-curves/)所展示的那样。凡前沿梯度保持敞开之处，更高密度的替代品与效率提升便扩展了可行集。相对位置可以独立于绝对产能而调整，然而不扩展产能便压缩相对位置，只能在更低的绝对上限之内实现均等。
+前沿扩张设定了生产性存量的上限；再分配与公共系统则在这一既往与持续扩张所生成的上限之内运作并起稳定作用。如[价值、货币与财富的生成机制](../the-generative-mechanics-of-value-money-and-wealth/)与[公共支出不创造资本](../public-spending-does-not-create-capital/)所确立的那样，转移支付与公共开支并不生成它们所支取的产能。能够维系广泛底线保障的高产能国家，建立在既往与持续的生产性扩张之上，而限制前沿选项则会缩减可供再配置的存量基数。沿着历史记录看，环境约束曾在局部制约特定的技术构型——这种约束唯有当心智以所持标准为参照感知到边界时才被登记，如[气候问题只作为感知被登记](../the-climate-problem-registers-only-as-perception/)所追溯；而把单一技术的局部 S 型曲线平台期当作文明天花板，则是把封闭假定下的饱和误作了复利增长的终结，如[封闭的假设把复利挤成 S 曲线](../closed-assumptions-squeeze-compounding-into-s-curves/)所展示的那样。凡前沿梯度保持敞开之处，更高密度的替代品与效率提升便扩展了可行集。相对位置可以独立于绝对产能而调整，然而不扩展产能便压缩相对位置，只能在更低的绝对上限之内实现均等。
 
 ```mermaid
 flowchart TD
-    subgraph S_Ceiling["前沿存量上限与上限内的放大"]
+    subgraph S_Ceiling["前沿存量上限、扩散与上限内再配置"]
         direction TB
         C1["前沿分化扩展生产性存量与替代品的上限"]
-        C2["下游扩散与公共系统在该上限之内放大并稳定底线"]
+        C2["下游扩散将产能向外传递，抬升后随底线"]
+        C3["再分配与公共系统在该上限之内重新配置，不生成存量"]
         C1 --> C2
+        C1 --> C3
     end
     subgraph S_Inversion["相对标准下的均衡倒置"]
         direction TB
@@ -153,25 +155,28 @@ flowchart TD
         I3["分布在更低的绝对上限之内均等化"]
         I1 --> I2 --> I3
     end
-    C2 -.->|"将上限内的分配误作存量的源头"| I1
+    C3 -.->|"将上限内的分配误作存量的源头"| I1
     style S_Ceiling fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Inversion fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style C1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style C2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style C3 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style I1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style I2 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style I3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Frontier expansion sets the ceiling of the productive stock; redistribution and public systems move and stabilize within whatever ceiling prior and ongoing expansion has produced. As [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) and [Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/) establish, transfers and public outlays do not generate the capacity from which they are drawn. High-capacity states that sustain broad floor protections sit on prior and ongoing productive expansion, and constraining frontier options reduces the stock available for amplification. Along the historical record, environmental constraints have bound particular technical configurations locally—registering only when a Mind perceives a boundary against a held standard, as [The Climate Problem Registers Only as Perception](../the-climate-problem-registers-only-as-perception/) traces, while treating a single technique's local S-curve plateau as a civilizational ceiling mistakes a closed-assumption saturation for the end of compounding, as [Closed Assumptions Squeeze Compounding into S-Curves](../closed-assumptions-squeeze-compounding-into-s-curves/) shows. Where frontier gradients remained open, higher-density substitutes and efficiencies expanded the feasible set. Relative position can be adjusted independently of absolute capacity, yet compressing relative position without expanding the capacity equalizes within a lower absolute ceiling.
+Frontier expansion sets the ceiling of the productive stock; redistribution and public systems move and stabilize within whatever ceiling prior and ongoing expansion has produced. As [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) and [Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/) establish, transfers and public outlays do not generate the capacity from which they are drawn. High-capacity states that sustain broad floor protections sit on prior and ongoing productive expansion, and constraining frontier options reduces the stock available for reallocation. Along the historical record, environmental constraints have bound particular technical configurations locally—registering only when a Mind perceives a boundary against a held standard, as [The Climate Problem Registers Only as Perception](../the-climate-problem-registers-only-as-perception/) traces, while treating a single technique's local S-curve plateau as a civilizational ceiling mistakes a closed-assumption saturation for the end of compounding, as [Closed Assumptions Squeeze Compounding into S-Curves](../closed-assumptions-squeeze-compounding-into-s-curves/) shows. Where frontier gradients remained open, higher-density substitutes and efficiencies expanded the feasible set. Relative position can be adjusted independently of absolute capacity, yet compressing relative position without expanding the capacity equalizes within a lower absolute ceiling.
 
 ```mermaid
 flowchart TD
-    subgraph S_Ceiling["Frontier Stock Ceiling and Intra-Ceiling Amplification"]
+    subgraph S_Ceiling["Frontier Stock Ceiling, Diffusion, and Intra-Ceiling Reallocation"]
         direction TB
         C1["Frontier Differentiation Expands the Ceiling of Productive Stock and Substitutes"]
-        C2["Downstream Diffusion and Public Systems Amplify and Stabilize Within That Ceiling"]
+        C2["Downstream Diffusion Spreads Capacity Outward to Lift the Trailing Floor"]
+        C3["Redistribution and Public Systems Reallocate Within That Ceiling Without Generating Stock"]
         C1 --> C2
+        C1 --> C3
     end
     subgraph S_Inversion["The Relative-Standard Equilibrium Inversion"]
         direction TB
@@ -180,11 +185,12 @@ flowchart TD
         I3["Distribution Equalizes Within a Lower Absolute Ceiling"]
         I1 --> I2 --> I3
     end
-    C2 -.->|"Mistaking Intra-Ceiling Allocation for Source of Stock"| I1
+    C3 -.->|"Mistaking Intra-Ceiling Allocation for Source of Stock"| I1
     style S_Ceiling fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Inversion fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style C1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style C2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style C3 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style I1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style I2 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style I3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
