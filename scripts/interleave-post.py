@@ -52,6 +52,11 @@ def split_blocks(text: str) -> list[str]:
     return [block.strip() for block in re.split(r"\n\s*\n", cleaned.strip()) if block.strip()]
 
 
+SHARED_FIGURE_RE = re.compile(r"^!\[[^\]]*\]\([^)]+\)$")
+SHARED_HR_RE = re.compile(r"^(?:-{3,}|\*{3,}|_{3,})$")
+SHARED_BLOCK_KINDS = ("figure", "hr")
+
+
 def block_kind(block: str, index: int = -1) -> str:
     if block.startswith("# "):
         return "h1"
@@ -61,6 +66,11 @@ def block_kind(block: str, index: int = -1) -> str:
         return "h3"
     if block.startswith("```mermaid"):
         return "mermaid"
+    if "\n" not in block:
+        if SHARED_FIGURE_RE.fullmatch(block):
+            return "figure"
+        if SHARED_HR_RE.fullmatch(block):
+            return "hr"
     if (
         index == 1
         and block.startswith("*")
@@ -159,6 +169,11 @@ def check_pair_alignment(slug: str, idx: int, kind: str, z: str, e: str) -> None
             raise ValueError(
                 f"[{slug}] Mermaid skeleton mismatch at block {idx}:\n  zh={zh_skel}\n  en={en_skel}"
             )
+    elif kind in SHARED_BLOCK_KINDS:
+        if z != e:
+            raise ValueError(
+                f"[{slug}] Shared {kind} block mismatch at block {idx}:\n  zh={z!r}\n  en={e!r}"
+            )
 
 
 def interleave_blocks(slug: str, zh_blocks: list[str], en_blocks: list[str], strict: bool = True) -> list[str]:
@@ -212,6 +227,11 @@ def interleave_blocks(slug: str, zh_blocks: list[str], en_blocks: list[str], str
                 if " / " in e_body:
                     e_body = e_body.split(" / ", 1)[1].strip()
                 out.append(f"{prefix}{z_body} / {e_body}")
+            i += 1
+        elif zk in SHARED_BLOCK_KINDS:
+            if strict:
+                check_pair_alignment(slug, i, zk, z, e)
+            out.append(z)
             i += 1
         elif zk == "prose":
             if strict:
@@ -301,6 +321,10 @@ def split_preface_or_part_blocks(node: str, text: str) -> tuple[list[str], list[
             zh_blocks.append(z)
             en_blocks.append(e)
             i += 1
+        elif k in SHARED_BLOCK_KINDS:
+            zh_blocks.append(b)
+            en_blocks.append(b)
+            i += 1
         else:
             if i + 1 >= limit or block_kind(blocks[i + 1], i + 1) != k:
                 raise ValueError(f"[{node}] Unpaired {k} block at index {i}: {b[:60]!r}")
@@ -378,6 +402,10 @@ def interleave_preface_or_part_blocks(
             if " / " in eb:
                 eb = eb.split(" / ", 1)[-1].strip()
             out.append(f"{prefix}{zb} / {eb}")
+        elif zk in SHARED_BLOCK_KINDS:
+            if strict:
+                check_pair_alignment(node, idx, zk, z, e)
+            out.append(z)
         else:
             if strict:
                 check_pair_alignment(node, idx, zk, z, e)
@@ -825,6 +853,10 @@ def split_slug(slug: str) -> tuple[pathlib.Path, pathlib.Path]:
             zh_blocks.append(z)
             en_blocks.append(e)
             i += 1
+        elif k in SHARED_BLOCK_KINDS:
+            zh_blocks.append(b)
+            en_blocks.append(b)
+            i += 1
         elif k == "prose":
             j = i + 1
             while j < n and block_kind(blocks[j]) == "mermaid":
@@ -984,6 +1016,67 @@ def _self_test_h1_sync() -> None:
     print("SELF_TEST OK: two-pass + deferred H1 sync preserves Maker sha256")
 
 
+def _self_test_shared_blocks() -> None:
+    global ROOT
+    orig_root = ROOT
+    sample_post = (
+        "# 图表标题 / Figure Title\n\n"
+        "*中文副题 / English subtitle*\n\n"
+        "中文导语。\n\n"
+        "English lead.\n\n"
+        "## 一、 第一节 / 1. Section One\n\n"
+        "中文第一段。\n\n"
+        "English first paragraph.\n\n"
+        "![Sample OECD chart caption.](figures/sample-chart.jpg)\n\n"
+        "中文第二段。\n\n"
+        "English second paragraph.\n\n"
+        "---\n\n"
+        "中文结语。\n\n"
+        "English closing.\n"
+    )
+    with tempfile.TemporaryDirectory() as tmp:
+        ROOT = pathlib.Path(tmp)
+        try:
+            posts = ROOT / "content" / "posts"
+            posts.mkdir(parents=True)
+            (posts / "fig-post.md").write_text(sample_post, encoding="utf-8")
+
+            zh_path, en_path = split_slug("fig-post")
+            zh_txt = zh_path.read_text(encoding="utf-8")
+            en_txt = en_path.read_text(encoding="utf-8")
+            if "![Sample OECD chart caption.](figures/sample-chart.jpg)" not in zh_txt:
+                raise ValueError("Shared figure missing from split zh.md")
+            if "![Sample OECD chart caption.](figures/sample-chart.jpg)" not in en_txt:
+                raise ValueError("Shared figure missing from split en.md")
+            if "---" not in zh_txt or "---" not in en_txt:
+                raise ValueError("Shared hr missing from split zh.md/en.md")
+
+            check_slug("fig-post")
+
+            # Verify mismatch rejection on shared figure
+            zh_path.write_text(
+                zh_txt.replace("figures/sample-chart.jpg", "figures/wrong.jpg"),
+                encoding="utf-8",
+            )
+            try:
+                check_slug("fig-post")
+            except ValueError as exc:
+                if "Shared figure block mismatch" not in str(exc):
+                    raise ValueError(f"Unexpected mismatch error: {exc}") from exc
+            else:
+                raise ValueError("Expected check_slug to reject mismatched shared figure")
+
+            # Restore and confirm lossless single-emission round-trip
+            zh_path.write_text(zh_txt, encoding="utf-8")
+            interleave_slug("fig-post", sync=False)
+            rebuilt = (posts / "fig-post.md").read_text(encoding="utf-8")
+            if rebuilt != sample_post:
+                raise ValueError(f"Shared-block round-trip mismatch:\n{rebuilt}")
+        finally:
+            ROOT = orig_root
+    print("SELF_TEST OK: shared figure/hr blocks split, verify parity, and emit once")
+
+
 def self_test() -> None:
     book_files = sorted((ROOT / "content" / "book").glob("*.md"))
     for bp in book_files:
@@ -1000,6 +1093,7 @@ def self_test() -> None:
             raise ValueError(f"Self-test mismatch on {node}")
         print(f"SELF_TEST OK: {node} (byte_exact={exact})")
     _self_test_h1_sync()
+    _self_test_shared_blocks()
 
 
 def main(argv: list[str]) -> int:
