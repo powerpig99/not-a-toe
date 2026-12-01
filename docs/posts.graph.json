@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-01T08:26:37.001Z",
+    "generated_at": "2026-12-01T09:41:14.061Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -308,7 +308,7 @@
       "content/posts/the-free-mind-is-displaced-by-what-claims-to-protect-it.md": "1f120023244d",
       "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md": "fc14c3de534d",
       "content/posts/the-freedom-of-will-to-deny-itself.md": "24aae37b4569",
-      "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "d24f5885c6fa",
+      "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "61c4b8986e3b",
       "content/posts/the-frontier-lifts-the-floor.md": "8247d376babf",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
       "content/posts/the-functionalism-no-functionalist-can-hold.md": "7288595bbdaf",
@@ -327,7 +327,7 @@
       "content/posts/the-homework-exam-inversion-registers-substitution.md": "9cfe70ee3775",
       "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "6d4b7faef53e",
       "content/posts/the-illusion-of-distance-and-the-dual-ruler.md": "40a470120bde",
-      "content/posts/the-illusion-of-free-intelligence.md": "c37832b57b84",
+      "content/posts/the-illusion-of-free-intelligence.md": "bb6411687e60",
       "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md": "28d2c9ecb890",
       "content/posts/the-illusion-of-multi-agent-collaboration.md": "5a11e77db2cc",
       "content/posts/the-illusion-of-the-shared-sandbox.md": "7ee1a3a906bf",
@@ -511,10 +511,10 @@
     },
     "stats": {
       "posts": 484,
-      "edges": 15214,
-      "unique_directed": 7485,
+      "edges": 15218,
+      "unique_directed": 7487,
       "missing_targets": 0,
-      "one_way": 1779,
+      "one_way": 1777,
       "isolated": 0,
       "posts_with_outbound": 484,
       "book_pages": 16,
@@ -8699,7 +8699,7 @@
       "path": "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md",
       "title": "数字智能的可蒸馏边界与物理层的不可转移对应 / The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer",
       "hash": "4d3e56f6bd07",
-      "in_degree": 0,
+      "in_degree": 2,
       "out_degree": 18,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -9174,15 +9174,16 @@
       "slug": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
       "path": "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md",
       "title": "数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence",
-      "hash": "d24f5885c6fa",
+      "hash": "61c4b8986e3b",
       "in_degree": 11,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-reversal-of-verification",
         "the-illusion-of-the-tool-and-the-inversion-of-time",
         "judgment-is-not-a-stock",
         "two-failures-of-trace",
         "the-folded-self-image-and-the-bound-of-simulation",
+        "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "intelligence-in-observation-and-the-residual-gap",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -9643,15 +9644,16 @@
       "slug": "the-illusion-of-free-intelligence",
       "path": "content/posts/the-illusion-of-free-intelligence.md",
       "title": "免费智能的幻觉 / The Illusion of Free Intelligence",
-      "hash": "c37832b57b84",
+      "hash": "bb6411687e60",
       "in_degree": 23,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "ownership-and-self-worthiness",
         "intelligence-belongs-only-to-the-mind",
         "two-failures-of-trace",
         "the-reversal-of-verification",
+        "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "agi-and-asi-are-temporary-goalposts",
         "mistaking-the-expression-for-the-intelligence",
         "causality-stays-at-the-edge-that-steers",
@@ -72690,6 +72692,18 @@
     },
     {
       "from": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "rel": "points_to",
+      "label": "数字智能的可蒸馏边界与物理层的不可转移对应"
+    },
+    {
+      "from": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "rel": "points_to",
+      "label": "The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
+    },
+    {
+      "from": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
       "to": "intelligence-in-observation-and-the-residual-gap",
       "rel": "points_to",
       "label": "观察中的智能与残余间隙"
@@ -75630,6 +75644,12 @@
     },
     {
       "from": "the-illusion-of-free-intelligence",
+      "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "rel": "points_to",
+      "label": "数字智能的可蒸馏边界与物理层的不可转移对应"
+    },
+    {
+      "from": "the-illusion-of-free-intelligence",
       "to": "agi-and-asi-are-temporary-goalposts",
       "rel": "points_to",
       "label": "AGI 与 ASI 是加速通用智能的暂时球门"
@@ -75639,6 +75659,12 @@
       "to": "mistaking-the-expression-for-the-intelligence",
       "rel": "points_to",
       "label": "错把表达当成智能"
+    },
+    {
+      "from": "the-illusion-of-free-intelligence",
+      "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "rel": "points_to",
+      "label": "The Distillable Boundary of Digital Intelligence and the Non-Transferable Correspondence of the Physical Layer"
     },
     {
       "from": "the-illusion-of-free-intelligence",
