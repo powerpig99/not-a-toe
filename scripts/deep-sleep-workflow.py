@@ -578,7 +578,7 @@ def build_drafter_prompt(
         "- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, `AGENTS.md`, `content/posts/README.md`, `work/carry-over.md` (if present), and related materials across the Living Book as deemed necessary (`content/book/index-of-premises.md`, `content/book/<part>.md`, linked neighbors, and conceptually related posts). NEVER read `work/wave.md`.\n"
         "- Open `DELTA` **strictly** for an obvious contradiction, logical inconsistency, missing causally required cross-link, or broken repository / 1:1 `信` invariant — never for minor improvements, optional polish, or out-of-file Index observations.\n"
         f"- If `NO_DELTA`: write your per-section first-time trace in `work/{slug}/notes.md` (plus any 1-line `### For work/todo.md` observation if an out-of-file Index or cross-node note applies), append `VERDICT: NO_DELTA | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed_no_delta (file: {target_rel}, sha256: <64-hex>, date: {today})`, and run `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
-        f"- If `DELTA`: run `python3 scripts/interleave-post.py --split {slug}`, edit pure English Markdown in `work/{slug}/en.md`, {interfaces_step}, {audit_cmd}, append `VERDICT: DELTA (terminal|propagates) | RESTATERS: ...`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/{slug}/en.md, sha256: <64-hex>, date: {today})`, and verify with `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
+        f"- If `DELTA`: run `python3 scripts/interleave-post.py --split {slug}`, edit pure English Markdown in `work/{slug}/en.md`, {interfaces_step}, {audit_cmd}, append `VERDICT: DELTA (terminal|propagates|propagates: core) | RESTATERS: ...`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/{slug}/en.md, sha256: <64-hex>, date: {today})`, and verify with `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
         f"{repair_block}"
         f"**Mandatory completion rule:** When done, call the `finish` tool with JSON matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"`, `\"NO_DELTA\"`, or `\"HOLD\"`, `sha256`: the exact 64-hex hash you signed in `notes.md`, `log`: `\"work/{slug}/notes.md\"`). Do NOT call `send_message`."
     )
@@ -625,7 +625,7 @@ async def verify_stage1(
     proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--stage1", slug])
     if proc.returncode != 0:
         return False, None, None, f"check-signoffs --stage1 failed:\n{tail_output(proc)}"
-    m = re.search(r"\(verdict=([^)]+)\)", proc.stdout)
+    m = re.search(r"\(verdict=(.+?)\)\s*$", proc.stdout, flags=re.MULTILINE)
     verdict = m.group(1).strip() if m else None
     if not verdict:
         return False, None, None, f"Could not parse verdict from --stage1 output: {proc.stdout!r}"
@@ -677,7 +677,7 @@ async def verify_stage2(
     signoff = await run_cmd(["python3", "scripts/check-signoffs.py", slug])
     if signoff.returncode != 0:
         return False, None, None, f"check-signoffs {slug} failed:\n{tail_output(signoff)}"
-    m = re.search(r"\(verdict=([^)]+)\)", signoff.stdout)
+    m = re.search(r"\(verdict=(.+?)\)\s*$", signoff.stdout, flags=re.MULTILINE)
     verdict = m.group(1).strip() if m else None
     if not verdict:
         return False, None, None, f"Could not parse verdict from check-signoffs output: {signoff.stdout!r}"
@@ -1078,12 +1078,18 @@ async def run_batch_stage3(
                 )
                 commit_sha = (await run_cmd(["git", "rev-parse", "--short", "HEAD"], check=True)).stdout.strip()
                 await run_cmd(["git", "push", "origin", "main"], check=True)
-                watch = await run_cmd(["bash", "scripts/watch-deploy.sh"], check=True)
-                rm = re.search(r"Watching GitHub Actions run (\d+)", watch.stdout)
-                deploy_run_id = rm.group(1) if rm else "verified"
-                bad_urls = await verify_live_urls(delta_slugs)
-                if bad_urls:
-                    problems.append(f"Live HTTP != 200 after deploy: {', '.join(bad_urls)}")
+                watch = await run_cmd(["bash", "scripts/watch-deploy.sh"], check=False)
+                if watch.returncode != 0:
+                    problems.append(
+                        f"watch-deploy.sh failed after push {commit_sha} "
+                        f"({summarize_gate_error(tail_output(watch))})"
+                    )
+                else:
+                    rm = re.search(r"Watching GitHub Actions run (\d+)", watch.stdout)
+                    deploy_run_id = rm.group(1) if rm else "verified"
+                    bad_urls = await verify_live_urls(delta_slugs)
+                    if bad_urls:
+                        problems.append(f"Live HTTP != 200 after deploy: {', '.join(bad_urls)}")
 
         rec_cmd = [
             "python3",

@@ -44,7 +44,7 @@ POST_SLUG_PAT = r"[A-Za-z0-9][A-Za-z0-9_-]*"
 ORIGIN_TOKEN_RE = re.compile(rf"({POST_SLUG_PAT})@([0-9a-fA-F]{{7,40}})\b")
 RESTATER_SLUG_RE = re.compile(rf"({POST_SLUG_PAT}):\d+")
 VERDICT_LINE_RE = re.compile(
-    r"^VERDICT:\s*(DELTA\s*\(\s*(?:terminal|propagates)\s*\)|NO_DELTA)\s*\|\s*RESTATERS:\s*([^\n]+)$",
+    r"^VERDICT:\s*(DELTA\s*\(\s*(?:terminal|propagates(?:\s*:\s*core)?)\s*\)|NO_DELTA)\s*\|\s*RESTATERS:\s*([^\n]+)$",
     flags=re.MULTILINE,
 )
 
@@ -610,7 +610,8 @@ def parse_sleep_layers_from_wave(wave_text: str) -> list[dict]:
                 continue
             priors = [f"{pm.group(1)}@{pm.group(2).lower()}" for pm in ORIGIN_TOKEN_RE.finditer(tail)]
             dm = re.search(r"\bDELTA\s+([0-9a-fA-F]{7,40})\b", tail)
-            propagates = "propagates" in tail.lower()
+            propagates_core = bool(re.search(r"\bpropagates\s*:\s*core\b", tail, flags=re.IGNORECASE))
+            propagates = propagates_core or ("propagates" in tail.lower())
             items.append(
                 {
                     "slug": slug,
@@ -619,6 +620,7 @@ def parse_sleep_layers_from_wave(wave_text: str) -> list[dict]:
                     "priors": priors,
                     "delta_sha": dm.group(1).lower() if dm else None,
                     "propagates": propagates,
+                    "propagates_core": propagates_core,
                 }
             )
         layers.append({"label": label, "items": items})
@@ -771,12 +773,14 @@ def upsert_wave_checkbox(
         target_idx = vis_idx
 
     heading, body = sections[target_idx]
-    item_pat = re.compile(rf"^-\s+\[[^\]]*\]\s+`{re.escape(item_name)}`.*$")
+    item_pat = re.compile(rf"^-\s+\[[^\]]*\]\s+`{re.escape(item_name)}`(\s+\(Prior:\s*[^)]*\))?.*$")
     new_line = f"- [{marker}] `{item_name}`{suffix}"
     replaced = False
     for idx, line in enumerate(body):
-        if item_pat.match(line):
-            body[idx] = new_line
+        m_item = item_pat.match(line)
+        if m_item:
+            prior_part = m_item.group(1) or ""
+            body[idx] = f"- [{marker}] `{item_name}`{'' if '(Prior:' in suffix else prior_part}{suffix}"
             replaced = True
             break
     if not replaced:
@@ -849,8 +853,30 @@ def load_graph_maps(*, root: Path = ROOT) -> dict:
     }
 
 
-def parse_restater_slugs_from_notes(slug: str, *, root: Path = ROOT) -> list[str]:
-    notes_path = root / "work" / slug / "notes.md"
+def _safe_layer_tag(tag: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", tag.lower()) or "prev"
+
+
+def _resolve_layer_notes_path(
+    slug: str,
+    *,
+    src_layer_tag: str | None = None,
+    root: Path = ROOT,
+) -> Path:
+    if src_layer_tag:
+        arch = root / "work" / f"_{_safe_layer_tag(src_layer_tag)}-{slug}" / "notes.md"
+        if arch.is_file():
+            return arch
+    return root / "work" / slug / "notes.md"
+
+
+def parse_restater_slugs_from_notes(
+    slug: str,
+    *,
+    src_layer_tag: str | None = None,
+    root: Path = ROOT,
+) -> list[str]:
+    notes_path = _resolve_layer_notes_path(slug, src_layer_tag=src_layer_tag, root=root)
     if not notes_path.is_file():
         return []
     text = notes_path.read_text(encoding="utf-8", errors="replace")
@@ -882,12 +908,11 @@ def compute_next_layer(
         p = p_info["slug"]
         p_sha = p_info["commit_sha"]
         prior_tok = f"{p}@{p_sha}"
-        out_nb = graph_maps["links_out"].get(p, [])
-        if graph_maps["in_degree"].get(p, 0) <= 30:
-            in_nb = graph_maps["links_in"].get(p, [])
+        if p_info.get("propagates_core"):
+            candidates = set(graph_maps["links_out"].get(p, [])) | set(graph_maps["links_in"].get(p, []))
         else:
-            in_nb = [s for s in p_info.get("restater_slugs", []) if s in all_posts]
-        for u in sorted(set(out_nb) | set(in_nb)):
+            candidates = {s for s in p_info.get("restater_slugs", []) if s in all_posts}
+        for u in sorted(candidates):
             if u == p or u not in all_posts:
                 continue
             if (u, prior_tok) in evaluated:
@@ -905,16 +930,40 @@ def compute_next_layer(
 
 def archive_prior_workspace(slug: str, prev_tag: str, *, root: Path = ROOT) -> Path | None:
     src = root / "work" / slug
-    if not src.is_dir():
-        return None
-    safe_tag = re.sub(r"[^a-z0-9]+", "", prev_tag.lower()) or "prev"
+    safe_tag = _safe_layer_tag(prev_tag)
     dst = root / "work" / f"_{safe_tag}-{slug}"
-    idx = 2
-    while dst.exists():
-        dst = root / "work" / f"_{safe_tag}r{idx}-{slug}"
-        idx += 1
+    if not src.is_dir():
+        return dst if dst.is_dir() else None
+    if dst.exists():
+        shutil.rmtree(src, ignore_errors=True)
+        return dst
     shutil.move(str(src), str(dst))
     return dst
+
+
+def resolve_prior_notes_paths(
+    priors: list[str],
+    prior_commit_layer: dict[tuple[str, str], str],
+    cur_target_slugs: set[str],
+    *,
+    root: Path = ROOT,
+) -> list[str]:
+    paths: list[str] = []
+    for tok in priors:
+        if "@" not in tok:
+            continue
+        p, sha = tok.split("@", 1)
+        src_tag = prior_commit_layer.get((p, sha.lower()))
+        if src_tag:
+            arch_rel = f"work/_{_safe_layer_tag(src_tag)}-{p}/notes.md"
+            if (root / arch_rel).is_file() and arch_rel not in paths:
+                paths.append(arch_rel)
+                continue
+        if p not in cur_target_slugs:
+            live_rel = f"work/{p}/notes.md"
+            if (root / live_rel).is_file() and live_rel not in paths:
+                paths.append(live_rel)
+    return paths
 
 
 async def resolve_origins(raw_origins: object, *, root: Path = ROOT) -> list[tuple[str, str]]:
@@ -1091,10 +1140,16 @@ def build_sleep_drafter_prompt(
     prior_str = ", ".join(priors)
     prior_files = ", ".join(f"`content/posts/{p.split('@', 1)[0]}.md`" for p in priors)
     is_l1 = layer_label == "L1"
+    prior_notes = node.get("prior_notes") or []
+    notes_hint = (
+        f" (read {', '.join(f'`{p}`' for p in prior_notes)} alongside the prior post)"
+        if prior_notes
+        else ""
+    )
     layer_rule = (
         "In `L1`, test strictly whether the target has an obvious contradiction or logical inconsistency against `N`'s cut, OR requires the direct reverse link `[<N>](../<N>/)` at a step its derivation already takes (which is `DELTA (terminal)` when no claim is contradicted), OR has a broken repository / 1:1 EN-ZH `信` invariant."
         if is_l1
-        else f"In `{layer_label}`, test strictly whether the target has an obvious contradiction or logical inconsistency with the claim moved by active prior(s) `{prior_str}` (read `work/<prior>/notes.md` if present alongside the prior post)."
+        else f"In `{layer_label}`, test strictly whether the target has an obvious contradiction or logical inconsistency with the claim moved by active prior(s) `{prior_str}`{notes_hint}."
     )
     repair_block = ""
     if repair_error:
@@ -1121,7 +1176,7 @@ def build_sleep_drafter_prompt(
         f"- Put `# {layer_label} Evaluation ({slug}) — Prior: {prior_str}` on line 1 of `work/{slug}/notes.md`.\n"
         "- Never open `DELTA` for minor improvements, optional polish, thematic link-stuffing, or external \"ground truth\" rechecking.\n"
         f"- If `NO_DELTA`: write a 1-paragraph causal proof relative to `{prior_str}` in `work/{slug}/notes.md` (plus any 1-line `### For work/todo.md` note if an out-of-file Index/cross-node issue applies), append `VERDICT: NO_DELTA | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed_no_delta (file: content/posts/{slug}.md, sha256: <64-hex>, date: {today})`, and run `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
-        f"- If `DELTA`: run `python3 scripts/interleave-post.py --split {slug}`, edit pure English Markdown in `work/{slug}/en.md`, inspect `node scripts/project-posts-graph.mjs --interfaces {slug}`, document whether the core cut moved and any restating `links_in({slug})` members in `work/{slug}/notes.md`, run `python3 scripts/audit-post.py work/{slug}/en.md`, append `VERDICT: DELTA (terminal|propagates) | RESTATERS: ...`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/{slug}/en.md, sha256: <64-hex>, date: {today})`, and verify via `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
+        f"- If `DELTA`: run `python3 scripts/interleave-post.py --split {slug}`, edit pure English Markdown in `work/{slug}/en.md`, inspect `node scripts/project-posts-graph.mjs --interfaces {slug}`, document whether the core cut moved and any restating `links_in({slug})` members (plus a full-text search across `content/posts/` for any `(new_claim)` moved beyond the active prior) in `work/{slug}/notes.md`, run `python3 scripts/audit-post.py work/{slug}/en.md`, append `VERDICT: DELTA (terminal|propagates|propagates: core) | RESTATERS: ...` (`DELTA (propagates: core)` when the core cut moved; `DELTA (propagates)` with explicit `RESTATERS: <slug:line>[ (new_claim)], ...` when the core cut is unchanged and secondary restaters exist; `DELTA (terminal) | RESTATERS: none` otherwise), `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/{slug}/en.md, sha256: <64-hex>, date: {today})`, and verify via `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
         f"{repair_block}"
         f"**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"`, `\"NO_DELTA\"`, or `\"HOLD\"`, `sha256`: exact 64-hex hash you signed in `notes.md`, `log`: `\"work/{slug}/notes.md\"`). Do NOT call `send_message`."
     )
@@ -1158,6 +1213,11 @@ def build_translator_prompt(
 # --- Verification gates ---
 
 
+def parse_verdict_from_signoff_stdout(stdout: str) -> str | None:
+    m = re.search(r"\(verdict=(.+?)\)\s*$", stdout, flags=re.MULTILINE)
+    return m.group(1).strip() if m else None
+
+
 async def verify_stage1_sweep(
     slug: str,
     expected_sha: str,
@@ -1167,8 +1227,7 @@ async def verify_stage1_sweep(
     proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--stage1", slug], cwd=root)
     if proc.returncode != 0:
         return False, None, None, f"check-signoffs --stage1 {slug} failed:\n{tail_output(proc)}"
-    m = re.search(r"\(verdict=([^)]+)\)", proc.stdout)
-    verdict = m.group(1).strip() if m else None
+    verdict = parse_verdict_from_signoff_stdout(proc.stdout)
     if not verdict:
         return False, None, None, f"Could not parse verdict from --stage1 output: {proc.stdout!r}"
 
@@ -1202,8 +1261,7 @@ async def verify_stage1_node(
     proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--stage1", slug], cwd=root)
     if proc.returncode != 0:
         return False, None, None, f"check-signoffs --stage1 failed:\n{tail_output(proc)}"
-    m = re.search(r"\(verdict=([^)]+)\)", proc.stdout)
-    verdict = m.group(1).strip() if m else None
+    verdict = parse_verdict_from_signoff_stdout(proc.stdout)
     if not verdict:
         return False, None, None, f"Could not parse verdict from --stage1 output: {proc.stdout!r}"
     if verdict == "NO_DELTA":
@@ -1242,8 +1300,7 @@ async def verify_stage2_node(
     signoff = await run_cmd(["python3", "scripts/check-signoffs.py", slug], cwd=root)
     if signoff.returncode != 0:
         return False, None, None, f"check-signoffs {slug} failed:\n{tail_output(signoff)}"
-    m = re.search(r"\(verdict=([^)]+)\)", signoff.stdout)
-    verdict = m.group(1).strip() if m else None
+    verdict = parse_verdict_from_signoff_stdout(signoff.stdout)
     if not verdict:
         return False, None, None, f"Could not parse verdict from check-signoffs output: {signoff.stdout!r}"
     return True, verdict, zh_sha, ""
@@ -1274,7 +1331,6 @@ async def run_sleep_node(
     sem: asyncio.Semaphore,
     *,
     layer_label: str,
-    prev_layer_tag: str | None,
     drafter_type: str,
     translator_type: str,
     agent_model: str,
@@ -1286,10 +1342,7 @@ async def run_sleep_node(
         if (ROOT / "work" / "_wake" / "interrupt").exists():
             return {"slug": slug, "state": "SKIPPED_FOR_WAKE"}
 
-        if prev_layer_tag:
-            archive_prior_workspace(slug, prev_layer_tag, root=ROOT)
-        else:
-            shutil.rmtree(ROOT / "work" / slug, ignore_errors=True)
+        shutil.rmtree(ROOT / "work" / slug, ignore_errors=True)
         (ROOT / "work" / slug).mkdir(parents=True, exist_ok=True)
 
         repairs = 0
@@ -1436,7 +1489,6 @@ async def safe_run_sleep_node(
     sem: asyncio.Semaphore,
     *,
     layer_label: str,
-    prev_layer_tag: str | None,
     drafter_type: str,
     translator_type: str,
     agent_model: str,
@@ -1446,7 +1498,6 @@ async def safe_run_sleep_node(
             node,
             sem,
             layer_label=layer_label,
-            prev_layer_tag=prev_layer_tag,
             drafter_type=drafter_type,
             translator_type=translator_type,
             agent_model=agent_model,
@@ -1517,18 +1568,17 @@ async def run_layer_stage3(
                 )
                 commit_sha = (await run_cmd(["git", "rev-parse", "--short", "HEAD"], check=True)).stdout.strip()
                 await run_cmd(["git", "push", "origin", "main"], check=True)
-                watch = await run_cmd(["bash", "scripts/watch-deploy.sh"], check=True)
-                rm = re.search(r"Watching GitHub Actions run (\d+)", watch.stdout)
-                deploy_run_id = rm.group(1) if rm else "verified"
-                bad_urls = await verify_live_urls(delta_slugs)
-                if bad_urls:
-                    layer_problems.append(f"{layer_label}: Live HTTP != 200 after deploy: {', '.join(bad_urls)}")
 
         for r in completed_nodes:
             if r["verdict"] == "NO_DELTA":
                 upsert_wave_checkbox(section_prefix, r["slug"], "x", " (NO_DELTA)", root=ROOT)
             else:
-                mode_tag = "propagates" if "propagates" in r["verdict"].lower() else "terminal"
+                v_low = r["verdict"].lower()
+                mode_tag = (
+                    "propagates: core"
+                    if "propagates: core" in v_low
+                    else ("propagates" if "propagates" in v_low else "terminal")
+                )
                 upsert_wave_checkbox(
                     section_prefix,
                     r["slug"],
@@ -1537,11 +1587,26 @@ async def run_layer_stage3(
                     root=ROOT,
                 )
 
+        if delta_slugs and commit_sha != "none":
+            watch = await run_cmd(["bash", "scripts/watch-deploy.sh"], check=False)
+            if watch.returncode != 0:
+                layer_problems.append(
+                    f"{layer_label}: watch-deploy.sh failed after push {commit_sha} "
+                    f"({summarize_gate_error(tail_output(watch))})"
+                )
+            else:
+                rm = re.search(r"Watching GitHub Actions run (\d+)", watch.stdout)
+                deploy_run_id = rm.group(1) if rm else "verified"
+                bad_urls = await verify_live_urls(delta_slugs)
+                if bad_urls:
+                    layer_problems.append(f"{layer_label}: Live HTTP != 200 after deploy: {', '.join(bad_urls)}")
+
     propagating = [
         {
             "slug": r["slug"],
             "commit_sha": commit_sha,
             "restater_slugs": r.get("restater_slugs", []),
+            "propagates_core": "propagates: core" in r["verdict"].lower(),
         }
         for r in delta_nodes
         if "propagates" in r["verdict"].lower() and commit_sha != "none"
@@ -1623,6 +1688,7 @@ async def execute_layer_ripple(
     evaluated: set[tuple[str, str]],
     visited_sleep: set[str],
     prior_layer_of_slug: dict[str, str],
+    prior_commit_layer: dict[tuple[str, str], str],
     wave_deltas: list[str],
     wave_no_deltas: list[str],
     layers_summary: list[dict],
@@ -1651,6 +1717,18 @@ async def execute_layer_ripple(
             else derive_concurrency(len(cur_nodes))
         )
         phase(f"{cur_label} ({len(cur_nodes)} nodes, W={w})")
+        cur_target_slugs = {n["slug"] for n in cur_nodes}
+        for n in cur_nodes:
+            prev_tag = prior_layer_of_slug.get(n["slug"])
+            if prev_tag:
+                archive_prior_workspace(n["slug"], prev_tag, root=ROOT)
+        for n in cur_nodes:
+            n["prior_notes"] = resolve_prior_notes_paths(
+                n.get("priors") or [],
+                prior_commit_layer,
+                cur_target_slugs,
+                root=ROOT,
+            )
         sem = asyncio.Semaphore(w)
         node_results = await parallel(
             cur_nodes,
@@ -1658,7 +1736,6 @@ async def execute_layer_ripple(
                 n,
                 sem,
                 layer_label=cur_label,
-                prev_layer_tag=prior_layer_of_slug.get(n["slug"]),
                 drafter_type=drafter_type,
                 translator_type=translator_type,
                 agent_model=agent_model,
@@ -1682,6 +1759,8 @@ async def execute_layer_ripple(
         for s in s3["delta_slugs"]:
             if s not in wave_deltas:
                 wave_deltas.append(s)
+            if s3["commit"] != "none":
+                prior_commit_layer[(s, s3["commit"].lower())] = cur_label
         for s in s3["no_delta_slugs"]:
             if s not in wave_no_deltas:
                 wave_no_deltas.append(s)
@@ -1700,7 +1779,10 @@ async def execute_layer_ripple(
                             {
                                 "slug": it["slug"],
                                 "commit_sha": it["delta_sha"],
-                                "restater_slugs": parse_restater_slugs_from_notes(it["slug"], root=ROOT),
+                                "restater_slugs": parse_restater_slugs_from_notes(
+                                    it["slug"], src_layer_tag=cur_label, root=ROOT
+                                ),
+                                "propagates_core": it.get("propagates_core", False),
                             }
                         )
 
@@ -1779,6 +1861,7 @@ async def main() -> dict:
     evaluated: set[tuple[str, str]] = set()
     visited_sleep: set[str] = set(origin_slugs)
     prior_layer_of_slug: dict[str, str] = {}
+    prior_commit_layer: dict[tuple[str, str], str] = {}
 
     # Seed state from existing work/wave.md layers if resuming
     existing_layers = parse_sleep_layers_from_wave(wave_text)
@@ -1791,7 +1874,7 @@ async def main() -> dict:
             visited_sleep.add(it["slug"])
             it_priors = list(it["priors"])
             if not it_priors:
-                notes_file = ROOT / "work" / it["slug"] / "notes.md"
+                notes_file = _resolve_layer_notes_path(it["slug"], src_layer_tag=lyr["label"], root=ROOT)
                 if notes_file.is_file():
                     nt = notes_file.read_text(encoding="utf-8", errors="replace")
                     for pm in re.finditer(r"\bPrior\s*[:：]([^\n]+)", nt, flags=re.IGNORECASE):
@@ -1803,9 +1886,11 @@ async def main() -> dict:
                 evaluated.add((it["slug"], p_tok))
             if it["checked"]:
                 prior_layer_of_slug[it["slug"]] = lyr["label"]
-                if it["delta_sha"] and it["slug"] not in wave_deltas:
-                    wave_deltas.append(it["slug"])
-                elif not it["delta_sha"] and it["slug"] not in wave_no_deltas:
+                if it["delta_sha"]:
+                    prior_commit_layer[(it["slug"], it["delta_sha"].lower())] = lyr["label"]
+                    if it["slug"] not in wave_deltas:
+                        wave_deltas.append(it["slug"])
+                elif it["slug"] not in wave_no_deltas:
                     wave_no_deltas.append(it["slug"])
 
     sleep_section_prefix = "## Sleep Wave"
@@ -1984,7 +2069,10 @@ async def main() -> dict:
                 {
                     "slug": it["slug"],
                     "commit_sha": it["delta_sha"],
-                    "restater_slugs": parse_restater_slugs_from_notes(it["slug"], root=ROOT),
+                    "restater_slugs": parse_restater_slugs_from_notes(
+                        it["slug"], src_layer_tag=last_lyr["label"], root=ROOT
+                    ),
+                    "propagates_core": it.get("propagates_core", False),
                 }
                 for it in last_lyr["items"]
                 if it["checked"] and it["propagates"] and it["delta_sha"]
@@ -2017,6 +2105,7 @@ async def main() -> dict:
             evaluated=evaluated,
             visited_sleep=visited_sleep,
             prior_layer_of_slug=prior_layer_of_slug,
+            prior_commit_layer=prior_commit_layer,
             wave_deltas=wave_deltas,
             wave_no_deltas=wave_no_deltas,
             layers_summary=layers_summary,
@@ -2154,6 +2243,7 @@ async def main() -> dict:
             evaluated=evaluated,
             visited_sleep=visited_sleep,
             prior_layer_of_slug=prior_layer_of_slug,
+            prior_commit_layer=prior_commit_layer,
             wave_deltas=wave_deltas,
             wave_no_deltas=wave_no_deltas,
             layers_summary=layers_summary,

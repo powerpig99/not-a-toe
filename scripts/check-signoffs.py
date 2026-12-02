@@ -66,7 +66,7 @@ BARE_LOCATOR_RE = re.compile(
     r"^([A-Za-z0-9_./-]+:(?:\d+(?:\s*[-–]\s*\d+)?)(?:\s*,\s*\d+(?:\s*[-–]\s*\d+)?)*)$"
 )
 VERDICT_LINE_RE = re.compile(
-    r"^VERDICT:\s*(DELTA\s*\(\s*(?:terminal|propagates)\s*\)|NO_DELTA)\s*\|\s*RESTATERS:\s*([^\n]+)$",
+    r"^VERDICT:\s*(DELTA\s*\(\s*(?:terminal|propagates(?:\s*:\s*core)?)\s*\)|NO_DELTA)\s*\|\s*RESTATERS:\s*([^\n]+)$",
     flags=re.MULTILINE,
 )
 SUMMARY_LINE_RE = re.compile(
@@ -271,6 +271,7 @@ def parse_critic_verdict_and_summary(
     if m_verdict:
         raw_v = re.sub(r"\s+", " ", m_verdict.group(1).strip())
         raw_v = raw_v.replace("( ", "(").replace(" )", ")")
+        raw_v = re.sub(r"\s*:\s*", ": ", raw_v)
         if is_no_delta is True and raw_v != "NO_DELTA":
             errors.append(
                 f"[{slug}] VERDICT line '{raw_v}' in notes.md contradicts confirmed_no_delta"
@@ -282,8 +283,15 @@ def parse_critic_verdict_and_summary(
         verdict = raw_v
 
         restaters_field = m_verdict.group(2).strip()
-        if restaters_field.lower() not in ("none", "`none`"):
-            if verdict != "DELTA (propagates)":
+        if restaters_field.lower() in ("none", "`none`"):
+            if require_lines and verdict == "DELTA (propagates)":
+                errors.append(
+                    f"[{slug}] VERDICT 'DELTA (propagates)' with 'RESTATERS: none' is ambiguous — "
+                    "use 'DELTA (propagates: core)' when the core cut moved, or 'DELTA (terminal)' "
+                    "when the core cut is unchanged and no neighbor restates a moved claim"
+                )
+        else:
+            if verdict not in ("DELTA (propagates)", "DELTA (propagates: core)"):
                 errors.append(
                     f"[{slug}] RESTATERS must be 'none' when VERDICT is {verdict} (got '{restaters_field}')"
                 )
@@ -324,7 +332,7 @@ def parse_critic_verdict_and_summary(
         verdict = "NO_DELTA" if is_no_delta else "DELTA (terminal)"
         if require_lines:
             errors.append(
-                f"[{slug}] Missing 'VERDICT: <DELTA (terminal)|DELTA (propagates)|NO_DELTA> | RESTATERS: <...|none>' line in notes.md"
+                f"[{slug}] Missing 'VERDICT: <DELTA (terminal)|DELTA (propagates)|DELTA (propagates: core)|NO_DELTA> | RESTATERS: <...|none>' line in notes.md"
             )
 
     if m_summary:
@@ -674,7 +682,7 @@ def classify_node(
 ) -> tuple[str, str, str, list[tuple[str, bool]], str, list[str]]:
     """
     Returns (verdict, en_or_post_sha, zh_sha, restaters, summary, errors) where verdict is one of:
-      'NO_DELTA', 'DELTA (terminal)', 'DELTA (propagates)'
+      'NO_DELTA', 'DELTA (terminal)', 'DELTA (propagates)', 'DELTA (propagates: core)'
     """
     errors: list[str] = []
     work_dir = ROOT / "work" / slug
@@ -1323,7 +1331,7 @@ def record_batch(
     new_todo_lines: list[str] = []
     raw_batch_todo_items: list[str] = []
     for slug, verdict, _, _, restaters, summary in node_records:
-        if verdict == "DELTA (propagates)" and restaters:
+        if verdict in ("DELTA (propagates)", "DELTA (propagates: core)") and restaters:
             # P2(b): Apply same-batch co-movement exception
             queued_restaters: list[str] = []
             for loc, is_new_claim in restaters:
@@ -1343,7 +1351,7 @@ def record_batch(
                 )
                 prop_line = (
                     f"- [ ] **`{slug}@{short_sha}` restating neighbor(s) (`/deep-sleep` Batch {batch_num} "
-                    f"`DELTA (propagates)`)**: {summary} Evaluate fresh in `/deep-sleep` "
+                    f"`{verdict}`)**: {summary} Evaluate fresh in `/deep-sleep` "
                     f"(with `{slug}@{short_sha}` as related material): {restater_str}."
                 )
                 if prop_line not in kept_todo_lines and prop_line not in new_todo_lines:
