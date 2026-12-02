@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-02T00:37:17.546Z",
+    "generated_at": "2026-12-02T00:48:38.521Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -499,7 +499,7 @@
       "content/book/index-of-premises.md": "e0044d1b32c5",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
-      "content/book/life-and-statistics.md": "fdd0ff7d143a",
+      "content/book/life-and-statistics.md": "9351550fc27c",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "eccaadfbe9d4",
@@ -105642,7 +105642,7 @@
         "slug": "life-and-statistics",
         "path": "content/book/life-and-statistics.md",
         "title": "生命演化与统计表象 / Living Evolution and Statistical Shadows",
-        "hash": "fdd0ff7d143a",
+        "hash": "9351550fc27c",
         "out_degree": 11
       },
       {

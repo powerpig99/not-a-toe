@@ -1,14 +1,14 @@
 # 生命演化与统计表象 / Living Evolution and Statistical Shadows
 
-*均值是消除特异性的残余，生命在单次涉险中展开而非遵从正态分布 / The mean is residual erasure; life unfolds in singular stakes rather than Gaussian curves*
+*均值是消除特异性的残余，生命在单次涉险中展开而非遵从正态分布 / The mean is the residue of erasing specificity; life unfolds in singular stakes rather than obeying a normal distribution*
 
 统计学与群体生物学通过抽样、均值与回归分布来提取大样本的共性，在公共卫生、风险精算与群体趋势监测中极为有效。它们的前提在于事先抹去个体之间的非对称差异，把每一次不可逆的单次决策折算为同质的可交换样本；一旦越出这一前提，把大样本均值当成驱动具体个体的原因，或是把生命简化为基因图纸的被动执行，模型就会遮蔽那个在当下承受代谢摩擦并做出选择的活态中心。
 
 Statistics and population biology extract regularities across large samples through sampling, averages, and regression distributions, proving highly effective in public health, actuarial risk, and macro trend monitoring. Their premise is to smooth away asymmetric differences between individuals upfront, treating each irreversible, singular choice as an interchangeable draw; once carried past that boundary to treat population means as the cause driving a concrete individual, or to reduce life to the passive execution of a genetic blueprint, the model obscures the living center bearing metabolic friction and choosing in the present.
 
-本部文章考察了高斯分布与幂律分布的生成关系、大脑正向传导与反向传播的差异，以及群体规程如何消音第一人称的体感反馈。群体平均值是事后留下的统计残余而非引擎；每一个生命都不活在分布曲线的抽象均值里，而是在具体的单次涉险中开辟并校准自己的轨迹。
+本部文章考察了高斯分布与幂律分布的生成关系、心智借由大脑正向传导与固定目标下反向传播的差异，以及服从群体规程如何消音第一人称的体感反馈。群体平均值是事后留下的统计残余而非引擎；每一个生命都不活在分布曲线的抽象均值里，而是在具体的单次涉险中开辟并校准自己的轨迹。
 
-The essays in this part examine the generative link between Gaussian and power-law distributions, the difference between forward propagation in living brains and backpropagation, and how population protocols silence first-person somatic feedback. The average is a retrospective statistical residue rather than the engine; no living organism inhabits the abstract mean of a curve, but carves and calibrates its trajectory through singular stakes.
+The essays in this part examine the generative link between Gaussian and power-law distributions, the difference between the Mind propagating forward through the brain and fixed-objective backpropagation, and how obeying population protocols silences first-person somatic feedback. The average is a retrospective statistical residue rather than the engine. No living organism inhabits the abstract mean of a curve; each carves and calibrates its trajectory through singular stakes.
 
 ## 篇目 / Essays
 
