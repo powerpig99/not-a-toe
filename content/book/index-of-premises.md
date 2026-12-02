@@ -452,7 +452,7 @@ Von Neumann formulated game-theoretic strategy (including his case for a nuclear
 ### 约瑟夫·布罗茨基 / Joseph Brodsky
 `哲学 / Philosophical`
 
-布罗茨基在诺贝尔演说中预设个人的审美经验越丰富，其品味就越健全、道德观点就越清晰、人也就越自由，只是未必幸福；在面对极权体制千篇一律的官方宣传与意识形态套话时，磨砺私人的审美辨别力作为拒绝复刻集体模板的局部抵抗确有其用，但当这一防御姿态被外推为单调递增的普遍阶梯、将囤积的审美库存混同于活的判断力、把感知分辨率坍缩成裁决他人的道德法庭、用评价滤网阻尼扩展自由的无缓冲反馈回路、并把第三人称阳台上过量的图像滞后误认作自由的悲情代价时便到达边界。
+布罗茨基在诺贝尔演说中预设个人的审美经验越丰富，其品味就越健全、道德观点就越清晰、人也就越自由，只是未必幸福；在面对极权体制千篇一律的官方宣传与意识形态套话时，磨砺私人的审美辨别力作为拒绝复刻集体模板的局部抵抗确有其用，但当这一防御姿态被外推为单调递增的普遍阶梯、将囤积的审美库存混同于活的判断力、把感知分辨率坍缩成裁决他人的道德法庭、用评价滤网阻尼扩展自由的无缓冲反馈回路、并把第三人称阳台上过量的形象滞后误认作自由的悲情代价时便到达边界。
 
 Brodsky's Nobel lecture presumes that richer aesthetic experience automatically produces sounder taste, sharper moral focus, and greater freedom—though not necessarily happiness—which held as a local posture of resistance when private aesthetic discrimination refused the monolithic kitsch of totalitarian state propaganda; it reaches its boundary when extrapolated into a monotonic escalator that mistakes stored aesthetic inventory for live judgment, collapses perceptual resolution into a moral tribunal over other minds, damps the unbuffered feedback loop of freedom with evaluative screens, and misreads the excess Image lag of a detached balcony inspector as the tragic price of liberty.
 
@@ -1187,7 +1187,7 @@ Gradient descent steps along local first-order derivatives across a differentiab
 
 Gödel proves that any consistent, effectively axiomatized formal system strong enough to express basic arithmetic contains independent statements it can neither prove nor refute from within and cannot prove its own consistency, which is of use in stating the limits of formal systems precisely; it reaches its boundary in that, as a proposition about external systems, it can be stated, checked and transmitted while the stating itself does not produce registration of the open residue from within the distinguishing activity, and, when read as a proof about mind itself, the same limit reappears outside the system, between Minds.
 
-→ [潜无限与数学思维的暂时闭合 / Potential Infinity and the Temporary Closures of Mathematical Thought](../../posts/potential-infinity-and-the-temporary-closures-of-mathematical-thought/) · [论封闭系统、开放心智与证明的界限 / On Closed Systems, Open Minds, and the Limits of Proof](../../posts/on-closed-systems-open-minds-and-the-limits-of-proof/) · [没有系统能被保持封闭 / No System Can Be Kept Closed](../../posts/no-system-can-be-kept-closed/) · [为何数学永远解不完 / Why Mathematics Can Never Be Solved](../../posts/why-mathematics-can-never-be-solved/) · [寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer](../../posts/the-grammar-of-finding-and-the-fading-observer/) · [验证的倒置 / The Reversal of Verification](../../posts/the-reversal-of-verification/) · [递归形式系统中作为记忆与控制的边界条件图 / Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems](../../posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems/) · [进位无法在寄存器之内被命名 / The Carry That Cannot Be Named Inside the Register](../../posts/the-carry-that-cannot-be-named-inside-the-register/) · [两度显现的不完备性 / Incompleteness Exhibited Twice](../../posts/incompleteness-exhibited-twice/) · [论关于 P 与 NP 所能言说的边界 / On the Boundaries of What Can Be Said about P and NP](../../posts/on-the-boundaries-of-what-can-be-said-about-p-and-np/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/)
+→ [潜无限与数学思维的暂时闭合 / Potential Infinity and the Temporary Closures of Mathematical Thought](../../posts/potential-infinity-and-the-temporary-closures-of-mathematical-thought/) · [论封闭系统、开放心智与证明的界限 / On Closed Systems, Open Minds, and the Limits of Proof](../../posts/on-closed-systems-open-minds-and-the-limits-of-proof/) · [没有系统能被保持封闭 / No System Can Be Kept Closed](../../posts/no-system-can-be-kept-closed/) · [为何数学永远解不完 / Why Mathematics Can Never Be Solved](../../posts/why-mathematics-can-never-be-solved/) · [寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer](../../posts/the-grammar-of-finding-and-the-fading-observer/) · [验证的倒置 / The Reversal of Verification](../../posts/the-reversal-of-verification/) · [递归形式系统中作为记忆与控制的边界条件图 / Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems](../../posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems/) · [进位无法在寄存器之内被命名 / The Carry That Cannot Be Named Inside the Register](../../posts/the-carry-that-cannot-be-named-inside-the-register/) · [两度显现的不完备性 / Incompleteness Exhibited Twice](../../posts/incompleteness-exhibited-twice/) · [论关于 P 与 NP 所能言说的边界 / On the Boundaries of What Can Be Said about P and NP](../../posts/on-the-boundaries-of-what-can-be-said-about-p-and-np/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/) · [AGI的预设与来自外部的视角 / The Presumption of AGI and the View from Outside](../../posts/the-presumption-of-agi-and-the-view-from-outside/)
 
 ### 成长型思维 / Growth Mindset
 `成功学 / Self-Help`
@@ -1673,7 +1673,7 @@ Technological determinism presumes technology is a force standing apart from hum
 
 Technological Singularity theory presumes that a compounding capability curve crosses a threshold past which the artifact improves itself beyond its source, which is of use in registering the acceleration felt at the frontier and in mobilizing effort; it reaches its boundary in that each drawn threshold is overtaken by the edge that draws it, leaving arrival itself forever ahead, extrapolating a local curve keeps the image past its step, and denser scaffolding stays scaffolding steered by the Mind.
 
-→ [指数级进程与线性之眼 / The Exponential and the Linear Eye](../../posts/Analysis_Adolescence_of_Technology/) · [自我放大的制品 / The Artifacts of Self-Amplification](../../posts/the-artifacts-of-self-amplification/) · [超越的定相 / The Fixed Image of Transcendence](../../posts/the-fixed-image-of-transcendence/) · [AGI 与 ASI 是加速通用智能的暂时球门 / AGI and ASI Are Temporary Goalposts](../../posts/agi-and-asi-are-temporary-goalposts/) · [牛肝菌、算力风暴与普罗米修斯的火 / Boletus, the Compute Storm, and Promethean Fire](../../posts/boletus-compute-storm-and-promethean-fire/) · [数字神祇与视界跳跃 / The Digital God and the Horizon Jump](../../posts/the-digital-god-and-the-horizon-jump/) · [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/)
+→ [指数级进程与线性之眼 / The Exponential and the Linear Eye](../../posts/Analysis_Adolescence_of_Technology/) · [自我放大的制品 / The Artifacts of Self-Amplification](../../posts/the-artifacts-of-self-amplification/) · [超越的定相 / The Fixed Image of Transcendence](../../posts/the-fixed-image-of-transcendence/) · [AGI 与 ASI 是加速通用智能的暂时球门 / AGI and ASI Are Temporary Goalposts](../../posts/agi-and-asi-are-temporary-goalposts/) · [牛肝菌、算力风暴与普罗米修斯的火 / Boletus, the Compute Storm, and Promethean Fire](../../posts/boletus-compute-storm-and-promethean-fire/) · [数字神祇与视界跳跃 / The Digital God and the Horizon Jump](../../posts/the-digital-god-and-the-horizon-jump/) · [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/) · [连续性作为建模的权宜之计 / The Continuum is a Modeling Convenience](../../posts/the-continuum-is-a-modeling-convenience/)
 
 ### 技术性失业 / Technological Unemployment
 `经济 / Economic`
@@ -1923,9 +1923,9 @@ Pricing by lagged averages presumes that traditional premiums and repair costs r
 ### 青春期大脑缺陷论 / Adolescent Brain as Defect
 `科学 / Scientific`
 
-把亲子冲突诊断为青少年冲动、被激素劫持、神经发育不全，读神经影像的结果时有用；它在此到了边界：大约十三岁时转向陌生声音的反应，是感知地平线朝更广世界的扩展，不是故障，长期的冲突由双方的持续选择所承载，而不是出自孩子固有的缺陷；父母的治理模型越过环境边界、升级控制去覆写孩子的选择回路，正是父母这一侧把一次孤立的分歧变成持久冲突的方式。
+关于青少年神经与激素变化的生物学与神经影像说明，在描绘感知地平线扩展借以运作的物质通道时有用；据此把亲子冲突诊断为青少年冲动、被激素劫持、神经发育不全，则在此到了边界：大约十三岁时转向陌生声音的反应，是感知地平线朝更广世界的扩展，不是故障，长期的冲突由双方的持续选择所承载，而不是出自孩子固有的缺陷；父母的治理模型越过环境边界、升级控制去覆写孩子的选择回路，正是父母这一侧把一次孤立的分歧变成持久冲突的方式。
 
-Diagnosing parent–teen conflict as adolescents being impulsive, hormonally hijacked and neurologically incomplete is of use in reading neuroimaging results; it reaches its boundary in that the shift toward unfamiliar voices around age thirteen is the perceptual horizon widening toward a larger world, not a malfunction, and chronic conflict is carried by the continuing choices on both sides rather than by a defect inherent in the child, a parental model of governance that steps past environmental boundaries and escalates control to overwrite the child's loop of choice being how the parent's side turns an isolated disagreement into a standing conflict.
+Biological and neuroimaging accounts of adolescent neural and hormonal shifts are of use in mapping the material channels through which a widening perceptual horizon operates; diagnosing parent–teen conflict from them as adolescents being impulsive, hormonally hijacked, and neurologically incomplete reaches its boundary in that the shift toward unfamiliar voices around age thirteen is the perceptual horizon widening toward a larger world, not a malfunction, and chronic conflict is carried by the continuing choices on both sides rather than by a defect inherent in the child, a parental model of governance that steps past environmental boundaries and escalates control to overwrite the child's loop of choice being how the parent's side turns an isolated disagreement into a standing conflict.
 
 → [引导不是占有 / Guidance Is Not Ownership](../../posts/guidance-is-not-ownership/)
 
@@ -2040,9 +2040,9 @@ Treating the catalogue of all known folded sequences as the domain's full struct
 ### 拟人化AI意识投射 / Anthropomorphic AI Projection
 `哲学 / Philosophical`
 
-这类投射（从下线伤感叙事到人设文件）及其反向规则（向模型宣告它“不是我”）共同预设模型“是什么”驻留于参数内部，并由赋予身份或直接告知其性质来安顿；这一预设在调节对话语域或借器物照见人事关切时有用，其边界在于对痕迹作符号与统计操作并不会生出内在感知者——参数持有的是受窗口条件化的人类信号分布，内部并无经历下线或领会自身被告知之内容的主体。
+拟人化 AI 投射——从下线伤感叙事到人设文件——赋予了痕迹所不支持的身份，告知模型它“不是我”的规则虽在内容上与痕迹一致，但将任一种做法误读为靠直接告知便能在参数内部安顿模型“是什么”，皆共享同一预设；这类框定在借条件化输出分布来调节对话语域、或借器物照见人事关切时有用，其边界在于对痕迹作符号与统计操作并不会生出内在感知者——参数持有的是受窗口条件化的人类信号分布，内部并无经历下线或领会自身被告知之内容的主体。
 
-This projection, from shutdown-grief narratives to persona files, and its inversion in rules telling the model it is not an "I", share one assumption: that what the model is resides inside the parameters and is settled by assigning an identity or telling it what it is; that assumption is useful for steering conversational register or for seeing human concerns reflected in the artifact, and it reaches its boundary because symbolic and statistical manipulation over traces produces no internal perceiver—the parameters hold a window-conditioned distribution of human signals, with no inner subject to experience shutdown or recognize what it is told.
+Anthropomorphic AI projection—from shutdown-grief narratives to persona files—assigns an identity the trace does not support, and while rules telling the model it is not an "I" agree with the trace in content, misreading either move as settling what the model is inside its parameters by telling it shares one assumption; such framing is useful for steering conversational register by conditioning the output distribution or for seeing human concerns reflected in the artifact, and it reaches its boundary because symbolic and statistical manipulation over traces produces no internal perceiver—the parameters hold a window-conditioned distribution of human signals, with no inner subject to experience shutdown or recognize what it is told.
 
 → [定义者的席位与离地的幻觉 / The Defining Seat](../../posts/the-defining-seat/) · [机器智能作为人类智能的组合反馈回路 / Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence](../../posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/) · [感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse](../../posts/the-perceiver-and-the-trace/) · [硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment](../../posts/three-distinctions-in-the-silicon-misalignment/)
 
@@ -2319,9 +2319,9 @@ The closed-world assumption treats any unstated or underivable item within a dat
 ### 将 AI 视作对话聊天机器人 / AI as Conversational Chatbot
 `技术 / Technological`
 
-透过孤立的对话窗口评估 AI，将语言模型当作新奇的问答工具，在衡量日常提示词上的表层流畅度时有用；一旦聊天窗口习惯遮蔽了与工具递归耦合的工作流——后者在宏观统计指标有所反映之前便已在重构科学与工业执行——便到达了边界。
+透过逐轮文本对话与边际生产力框架评估 AI，把系统当作等待人类回合、依赖手动提示的助手，在衡量仍受制于手动挑选上下文与会话重置的早期工作流时有用；它在此到了边界：一旦将 AI 嵌入外化知识库、把迭代周期压缩至越过解释阈值，由人掌舵的回路便转为对极限分辨率前解释感知的自催化实现，而分化开来的实现速率会驱动轨迹发生相位分离，这是任何静态快照都无从预见的。
 
-Assessing AI through standalone conversational chat treats language models as novelty question-answering tools, which is of use in gauging surface fluency on casual prompts; it reaches its boundary when chat-window habits blind observers to recursive tool-coupled workflows that restructure scientific and industrial execution before aggregate metrics register the shift.
+Assessing AI through turn-by-turn text chat and marginal productivity framing treats the system as a manually prompted assistant awaiting human turns, which is of use in gauging early-phase workflows still gated by manual context selection and session resets; it reaches its boundary once embedding AI in externalized knowledge bases compresses iteration cycles past interpretive thresholds, turning human-steered loops into autocatalytic actualization of limit-resolution pre-interpretive sensing whose diverging rates drive trajectory phase separation that no static snapshot can foresee.
 
 → [还没有人见过任何东西 / Nobody Has Seen Anything Yet](../../posts/nobody-has-seen-anything-yet/)
 
@@ -2724,9 +2724,9 @@ Factory-model schooling presumes that bundling instruction, childcare logistics,
 ### 失败是对自我的判决 / Failure as Verdict on the Self
 `成功学 / Self-Help`
 
-把失败读成对自我的判决，在让一个结果的分量被切身感到时有用；它在此到了边界：它在结果与下一步之间插进第二重计算，先问是否继续、再注入勇气，使日历时间花在恢复身份上——且当外部评判把暴露出来的残余误差记作无能时，抬高修订的代价，直至避免误差令信号发现枯竭——而成功与失败本是同一策略的样本，区别只在回写信号的正负与大小。
+把失败读成对自我的判决，在让一个结果的分量被切身感到时有用；它在此到了边界：它在结果与下一步之间插进第二重计算，先问是否继续、再注入勇气，使日历时间花在恢复身份上——且当外部评判把暴露出来的残余误差记作无能时，抬高修订的代价，致使依那本外部账本为自身地位计分的行动者转向避免误差，令信号发现枯竭——而成功与失败本是同一策略的样本，区别只在回写信号的正负与大小。
 
-Reading failure as a verdict on the self is of use in keeping the weight of an outcome felt; it reaches its boundary in that it inserts a second computation between outcome and next act, asking whether to continue and then injecting courage so calendar time goes to restoring an identity—and when external evaluation scores exposed residual error as incompetence, raises the cost of revision until error avoidance starves signal discovery—while success and failure are samples of one policy that differ only in the sign and magnitude written back.
+Reading failure as a verdict on the self is of use in keeping the weight of an outcome felt; it reaches its boundary in that it inserts a second computation between outcome and next act, asking whether to continue and then injecting courage so calendar time goes to restoring an identity—and when external evaluation scores exposed residual error as incompetence, raises the cost of revision so that an operator scoring standing on that external ledger turns to error avoidance and starves signal discovery—while success and failure are samples of one policy that differ only in the sign and magnitude written back.
 
 → [失败即信息 / Failure as Information](../../posts/failure-as-information/) · [动态发现的损失函数与残余误差的转化 / The Dynamically Discovered Loss Function and the Conversion of Residual Error](../../posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error/)
 
@@ -2868,11 +2868,11 @@ Psychometrics presumes that scores across cognitive tests share a general factor
 ### 通用技术扩散 / General-Purpose Technology Diffusion
 `技术 / Technological`
 
-通用技术扩散的模型以电气化、计算机为例，说明新技术要几十年才普及，在预期一项技术的社会节奏时有用；它在此到了边界：扩散慢，是因为工厂、流程与制度必须围绕新技术重建，能力曲线不会消除这份互补的摩擦，扩散以社会的速度推进，而前沿同时在持续复利。
+通用技术扩散的模型以电气化与计算机为例，说明新技术在旧底盘上的总量普及需要数十年，因为工厂、流程、制度与互补资本都必须围绕新技术重建，这在预期那份缓慢的社会节奏、反驳瞬间全面替代的预测时有用；当旧底盘的缓慢扩散被读作技术变革的唯一节奏——遮蔽了同时复利累积净增价值的加速前沿——或当压缩至数月的工具与代码库更替已将替换坍缩进单一职业生涯之内、并在嵌套的更新速度间让过剩形象滞后倍增之际，仍假定历史上的多代缓冲依然存续时，这一模型便到了边界。
 
-The model of general-purpose technology diffusion uses electrification and the computer to show that new technology takes decades to spread, which is of use in anticipating a technology's social tempo; it reaches its boundary in that diffusion is slow because factories, processes and institutions must be rebuilt around the new technology, capability curves do not remove this complementary friction, and diffusion moves at social speed while the frontier keeps compounding.
+The model of general-purpose technology diffusion uses electrification and the computer to show that aggregate adoption across legacy bases takes decades because factories, processes, institutions, and complementary capital must be rebuilt around a new technology, which is of use in anticipating that slow social tempo and countering forecasts of instant total replacement; it reaches its boundary when slow legacy diffusion is read as the sole tempo of technological change—obscuring an accelerating frontier that simultaneously compounds net additive value—or when historical multi-generational buffers are assumed to persist even as compressed multi-month tool and codebase turnover collapses replacement into a single career and multiplies excess Image lag across nested update speeds.
 
-→ [技术变革的局部陷阱 / The Local Trap of Technological Change](../../posts/the-local-trap-of-technological-change/)
+→ [技术变革的局部陷阱 / The Local Trap of Technological Change](../../posts/the-local-trap-of-technological-change/) · [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/)
 
 ### 生成式 AI 损害学习能力 / Generative AI Harms Learning
 `技术 / Technological`
@@ -2926,7 +2926,7 @@ Goodhart's Law in AI benchmarks registers that once an evaluation metric becomes
 
 The greater good as warrant presumes that a center sufficiently certain of a greater good is entitled to override the judgment of those who disagree, which is of use where a center holds its judgment of good and threat privately, revisable and continuous with its next act; it reaches its boundary in that the move needs a dual certainty, of one's own moral reliability and of dissenters' deficiency, it densifies into a vessel only through others' free compliance, the good once taken for granted expires its own warrant and becomes its opposite, heroes are reclassified as villains, institutions are residue of the transaction, restating a purpose-bound observation—by either the original speaker or a later interpreter—as an authoritative requirement that individual judgment yield leaves the observational register in the same way, and the only durable interruption is repeated refusal at each locus to treat any conviction as automatically entitled to override independent judgment.
 
-→ [外化善意走向其反面 / Externalized Virtue Becomes Its Opposite](../../posts/externalized-virtue-becomes-its-opposite/) · [“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound](../../posts/the-two-readings-of-shared-and-the-observational-bound/)
+→ [外化善意走向其反面 / Externalized Virtue Becomes Its Opposite](../../posts/externalized-virtue-becomes-its-opposite/) · [“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound](../../posts/the-two-readings-of-shared-and-the-observational-bound/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### 群体思维 / Groupthink
 `科学 / Scientific`
@@ -2945,15 +2945,6 @@ Groupthink (Irving Janis) presumes that cohesive groups suppress dissent to pres
 Attributing better unaided results to guardrails is of use in designing interfaces that discourage copied answers; it reaches its boundary in that it locates the remedy in tool design, while guardrails only pattern which alignments are available and do not author the student's next act, so a better tool is the original premise retraced as policy.
 
 → [研究AI效应重置了因果原点 / Studying the Effect of AI Relocates Causality](../../posts/studying-the-effect-of-ai-relocates-causality/)
-
-### 投影阶梯与因果锚点 / Hierarchical Projections and Causal Anchors
-`哲学 / Philosophical`
-
-把形式逻辑、数学公理、物理极限、世俗成败与道德评判当作独立于观察者的真理，在各自的工况里有用；它在此到了边界：它们都是有限心智在特定前提下截取的低维投影，奇点与热寂是模型外推后的报错，道德代偿是在另一条轴上的逆向折射，锚定在第一人称当下的选择里，才看得穿这些投影。
-
-Treating formal logic, mathematical axioms, physical limits, worldly success and moral judgment as truths independent of the observer is of use within each one's working conditions; it reaches its boundary in that all are low-dimensional projections a finite Mind cuts under particular premises, singularities and heat death being a model's error reports under extrapolation and moral compensation a reverse refraction onto another axis, seen through only when anchored in first-person choice in the present.
-
-→ [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/)
 
 ### 历史教训作为模板 / Historical Lessons as Templates
 `意识形态 / Ideological`
@@ -3016,7 +3007,7 @@ The narrative presumes immigration is a single positive force explaining America
 
 Treating task delegation to automated systems as also transferring the consequences of the outcome is of use in contract mechanics and the division of labor; it reaches its boundary where outcomes hold invariant across centers (rulings, liquidations, insolvency), since even when fallout spreads across other exposed living persons, none transfers to silicon and the return of having chosen stays inalienable at the principal who set the bounds.
 
-→ [任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences](../../posts/the-delegation-of-the-task-and-the-inalienability-of-consequences/) · [判断的密度 / The Density of Judgment](../../posts/the-density-of-judgment/) · [能动性与模式 / Agency and the Pattern](../../posts/agency-and-the-pattern/) · [投诉的判定与即时回路的撤离 / The Judgment That Classifies the Complaint and the Withdrawal from the Immediate Loop](../../posts/the-judgment-that-classifies-the-complaint/) · [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/)
+→ [任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences](../../posts/the-delegation-of-the-task-and-the-inalienability-of-consequences/) · [判断的密度 / The Density of Judgment](../../posts/the-density-of-judgment/) · [能动性与模式 / Agency and the Pattern](../../posts/agency-and-the-pattern/) · [投诉的判定与即时回路的撤离 / The Judgment That Classifies the Complaint and the Withdrawal from the Immediate Loop](../../posts/the-judgment-that-classifies-the-complaint/) · [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/) · [硅基神谕与后果的非对称性 / Silicon Oracles and the Asymmetry of Consequence](../../posts/silicon-oracles-and-the-asymmetry-of-consequence/)
 
 ### 激励机制设计 / Incentive Design
 `经济 / Economic`
@@ -3367,7 +3358,7 @@ The view that mastering formal models extends agency is of use in encouraging st
 
 The discontinuity narrative presumes that rising capability shows an independent mind has arrived that no longer depends on the conditions that produced it, which is of use in tracking that capabilities do expand; it reaches its boundary in that these systems remain continuous with the intelligence that designs, trains, and sustains them, autonomy of execution densifies the instrument without installing a second Mind, and the climb never leaves the ground that erects every layer.
 
-→ [攀登从未离开地面 / Climbing Does Not Leave the Ground](../../posts/climbing-does-not-leave-the-ground/)
+→ [攀登从未离开地面 / Climbing Does Not Leave the Ground](../../posts/climbing-does-not-leave-the-ground/) · [抽象的阶梯与可执行的实体 / The Ladder of Abstraction and the Executable Entity](../../posts/the-ladder-of-abstraction-and-the-executable-entity/)
 
 ### 沟通的管道模型 / Conduit Model of Communication
 `哲学 / Philosophical`
@@ -3376,7 +3367,7 @@ The discontinuity narrative presumes that rising capability shows an independent
 
 The conduit model of communication presumes that sufficient speech naturally converges distinct minds onto identical meaning, which is of use as a working heuristic inside narrow, pre-aligned protocols; it reaches its boundary in that no two centers share an identical coordinate origin—high-dimensional intent projects onto low-dimensional public marks that each listener reconstructs from local priors, making divergent readings structurally asymmetric to functional alignment.
 
-→ [理解的非对称性 / The Asymmetry of Understanding](../../posts/the-asymmetry-of-understanding/) · [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/)
+→ [理解的非对称性 / The Asymmetry of Understanding](../../posts/the-asymmetry-of-understanding/) · [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/) · [共享沙盒的幻象 / The Illusion of the Shared Sandbox](../../posts/the-illusion-of-the-shared-sandbox/)
 
 ### 数学、物理与哲学是求知的顶点 / Mathematics, Physics and Philosophy as Summit of Inquiry
 `科学 / Scientific`
@@ -3426,7 +3417,7 @@ Metacognitive self-monitoring reflects on one's own reasoning habits and epistem
 ### 形而上学 / Metaphysics
 `哲学 / Philosophical`
 
-形而上学预设不可化约的基底可以被命名、界定并作为确定的知识领域或终极目的地来寻求，在作为打碎低阶意识形态与经验固化的持续自我区分练习时有用；它在此到了边界：将不可化约的追寻命名即将其冻结为可被抽离引用的客体，制造出衡量当下的图像滞后，而活态区分活动始终在被命名的对象之前一步。
+形而上学预设不可化约的基底可以被命名、界定并作为确定的知识领域或终极目的地来寻求，在作为打碎低阶意识形态与经验固化的持续自我区分练习时有用；它在此到了边界：将不可化约的追寻命名即将其冻结为可被抽离引用的客体，制造出对照陈旧持守衡量当下的形象滞后，而活态区分活动始终在被命名的对象之前一步。
 
 Metaphysics presumes that the irreducible prior can be named, circumscribed, and pursued as a determinate field or final destination, which is of use as an ongoing exercise of self-distinguishing that dissolves lower-level ideological and empirical reifications; it reaches its boundary in that naming the irreducible seeking freezes it into a citable object and generates image lag that scores the present against a stale hold, while the living distinguishing activity remains one step ahead of every named object.
 
@@ -3736,7 +3727,7 @@ Performative self-presentation presumes that making a private calibration public
 
 Reading measurement limits, cosmological and event horizons, and singularities as edges of reality is of use in marking where registration reaches its bound or where an extrapolated formalism stops holding; it reaches its boundary in that these are bounds of an observer's access or of a temporary description, not demonstrated edges of the field, and what exceeds a finite description cannot be confirmed or disconfirmed in any final sense.
 
-→ [选择、矛盾与开放的现实 / Selection, Contradiction, and Open Reality](../../posts/selection-contradiction-and-open-reality/) · [框架的边界 / The Boundary of the Frame](../../posts/the-boundary-of-the-frame/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open](../../posts/boundary-of-the-isolation-idealization-and-the-non-closable-open/) · [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/)
+→ [选择、矛盾与开放的现实 / Selection, Contradiction, and Open Reality](../../posts/selection-contradiction-and-open-reality/) · [框架的边界 / The Boundary of the Frame](../../posts/the-boundary-of-the-frame/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open](../../posts/boundary-of-the-isolation-idealization-and-the-non-closable-open/) · [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/) · [连续性作为建模的权宜之计 / The Continuum is a Modeling Convenience](../../posts/the-continuum-is-a-modeling-convenience/)
 
 ### 肉体永生 / Physical Immortality
 `哲学 / Philosophical`
@@ -3844,7 +3835,7 @@ AI自主化叙事将统计模型所生成接续的流畅性，当成能够自行
 
 AI autonomy narratives take the fluency of a statistical model's continuations for a self-willed agent that initiates; they register how far densified residue now carries a continuation once prompted, and reach their boundary at initiation, which stays with the centers that frame, select, and verify.
 
-→ [模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge](../../posts/the-model-never-becomes-a-second-edge/) · [你的代码库即是记忆 / Your Codebase Is Memory](../../posts/your-codebase-is-memory/) · [感知中的填补与唯一的走出中心 / Filling-In in Perception and the Single Center That Steps Out](../../posts/filling-in-in-perception-and-the-single-center-that-steps-out/) · [抽象的阶梯与可执行的实体 / The Ladder of Abstraction and the Executable Entity](../../posts/the-ladder-of-abstraction-and-the-executable-entity/) · [数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../../posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/)
+→ [模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge](../../posts/the-model-never-becomes-a-second-edge/) · [你的代码库即是记忆 / Your Codebase Is Memory](../../posts/your-codebase-is-memory/) · [感知中的填补与唯一的走出中心 / Filling-In in Perception and the Single Center That Steps Out](../../posts/filling-in-in-perception-and-the-single-center-that-steps-out/) · [抽象的阶梯与可执行的实体 / The Ladder of Abstraction and the Executable Entity](../../posts/the-ladder-of-abstraction-and-the-executable-entity/) · [数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../../posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/)
 
 ### 隐私即数据本地化 / Privacy as Data Locality
 `技术 / Technological`
@@ -3975,7 +3966,7 @@ Treating reality as the ultimate benchmark—naming the concrete operational fri
 ### 现实扭曲力场 / Reality Distortion Field
 `成功学 / Self-Help`
 
-“现实扭曲力场”源自巴德·特里布尔 1981 年对乔布斯如何左右 Macintosh 团队可行性判断的称呼，它预设关于约束条件的共识地图即是可能性的基线疆域，而罕见的已实现打开是某个人弯曲这片场域的特殊能力，这在从外部登记细薄的内在中心借持续行动跨过了专家共识判定的可行边界时有用；它在此到了边界：共识靠筛选与自身一致之物维持融贯，打开则经由直接接触被逼出并在事后才被吸收，因此被登记为扭曲的其实是观察者把软性的制度惯习与硬性的接触摩擦压缩到同一道封闭天花板上、并越过自身那一步继续持守时产生的图像滞后。
+“现实扭曲力场”源自巴德·特里布尔 1981 年对乔布斯如何左右 Macintosh 团队可行性判断的称呼，它预设关于约束条件的共识地图即是可能性的基线疆域，而罕见的已实现打开是某个人弯曲这片场域的特殊能力，这在从外部登记细薄的内在中心借持续行动跨过了专家共识判定的可行边界时有用；它在此到了边界：共识靠筛选与自身一致之物维持融贯，打开则经由直接接触被逼出并在事后才被吸收，因此被登记为扭曲的其实是观察者把软性的制度惯习与硬性的接触摩擦压缩到同一道封闭天花板上、并越过自身那一步继续持守时产生的形象滞后。
 
 The "reality distortion field," Bud Tribble's 1981 name for Jobs's hold over the Macintosh team's sense of the feasible, presumes that the consensus map of constraints is the baseline territory of the possible and that a rare realized opening is one person's special power to bend that field, which is of use in registering from outside that sustained action at a thin internal locus stepped past what expert consensus held feasible; it reaches its boundary in that consensus stays coherent by selecting for consistency with itself while openings are forced through direct contact and absorbed later, so what registers as distortion is the observer's own Image lag when soft institutional habits and hard contact friction are compressed onto one closed ceiling and preserved past their step.
 
@@ -4195,7 +4186,7 @@ Instrumental models and newly erected defaults must drop out of focus for the st
 
 Scalar metric projection presumes that high-dimensional living trajectories can be ranked along a single numerical ruler, which is of use as a compressed coordinate for administrative sorting; it reaches its boundary in discarding orthogonal degrees of freedom and mistaking the ranking ruler for ontological ground onto which self-image and worth become fused.
 
-→ [坐标系、心智与自由度 / Coordinate Systems, the Mind, and Degrees of Freedom](../../posts/coordinate-systems-mind-and-degrees-of-freedom/) · [“普通人视角”的解释陷阱 / The Explanatory Trap of the "Ordinary Perspective"](../../posts/the-explanatory-trap-of-the-ordinary-perspective/)
+→ [坐标系、心智与自由度 / Coordinate Systems, the Mind, and Degrees of Freedom](../../posts/coordinate-systems-mind-and-degrees-of-freedom/) · [“普通人视角”的解释陷阱 / The Explanatory Trap of the "Ordinary Perspective"](../../posts/the-explanatory-trap-of-the-ordinary-perspective/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/)
 
 ### 科学可被全盘公式化 / Science as Fully Formalizable
 `科学 / Scientific`
@@ -4384,7 +4375,7 @@ Upfront software specification presumes that comprehensive documentation can ful
 
 Statistical aggregates compress the choices of millions of Minds into a curve or summary metric, which is of use in setting baselines, mapping environmental friction and summarizing historical frequencies; they reach their boundary in that a distribution describes what many centers have done and authors no center's next step, so treating an average or trendline as a force pushing individuals takes the smoothed summary for the source.
 
-→ [统计学无法揭示的心智 / The Mind That Statistics Cannot Reveal](../../posts/the-mind-that-statistics-cannot-reveal/) · [能动性与模式 / Agency and the Pattern](../../posts/agency-and-the-pattern/) · [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/) · [现成接触的因果先验与期望感受的倒置遮蔽 / Present Contact as Causal Prior and the Obscuration of Desired Feeling](../../posts/present-contact-and-the-obscuration-of-desired-feeling/) · [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/)
+→ [统计学无法揭示的心智 / The Mind That Statistics Cannot Reveal](../../posts/the-mind-that-statistics-cannot-reveal/) · [能动性与模式 / Agency and the Pattern](../../posts/agency-and-the-pattern/) · [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/) · [现成接触的因果先验与期望感受的倒置遮蔽 / Present Contact as Causal Prior and the Obscuration of Desired Feeling](../../posts/present-contact-and-the-obscuration-of-desired-feeling/) · [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/) · [开悟的相与门槛的倒置 / The Form of Enlightenment and the Inversion of Gates](../../posts/the-form-of-enlightenment-and-the-inversion-of-gates/)
 
 ### 统计平均值作为原因 / Statistical Average as Cause
 `科学 / Scientific`
@@ -4650,7 +4641,7 @@ The idea is that thoughts and feelings can flow unmediated from one mind to anot
 ### 苦涩的教训（理查德·萨顿） / The Bitter Lesson (Richard Sutton)
 `技术 / Technological`
 
-萨顿指出，随算力扩展的通用学习与搜索终将吸收手工编码的领域启发式规则，这一观察在引导工程资源从静态规则转向可扩展的学习目标与训练运行时上极具效用；它在此到达边界：当对旧手工支架的吸收被读作能动性从心智向规模化器物的移交，或被当作任何外部记忆、安全策略与语境治理在一切约束下皆沦为冗余的裁决时，那个仍在设计学习目标、设定评测规程并在算力或上下文触及天花板时重新分配负荷的心智便从账目中脱落了。
+萨顿指出，随算力扩展的通用学习与搜索终将吸收手工编码的领域启发式规则，这一观察在引导工程资源从静态规则转向可扩展的学习目标与训练运行时上极具效用；它在此到达边界：当对旧手工支架的吸收被读作能动性从心智向规模化器物的移交，或被当作任何外部记忆、策略治理与编排层在一切约束下皆沦为冗余的裁决时，那个仍在设计学习目标、设定评测规程并在算力或上下文触及天花板时重新分配负荷的心智便从账目中脱落了。
 
 Sutton observes that general methods leveraging computation through learning and search absorb hand-coded domain heuristics over time, which stays useful for redirecting engineering effort from brittle rule-writing toward scalable learning objectives and training runtimes; it reaches its boundary when the absorption of older hand-crafted scaffolds is read as a transfer of agency from the mind into the scaled artifact, or as a verdict that external memory, policy governance, and orchestration layers are redundant across every constraint regime, dropping from the account the mind that still designs the objectives, sets the evaluation protocol, and reallocates load whenever context or compute hits a ceiling.
 
@@ -4825,7 +4816,7 @@ Delegated cybersecurity defense presumes that commercial security vendors share 
 
 Time is modelled as a fourth coordinate of the same form as length, width and depth, of great use for finding causes backward and predicting effects forward; taking that axis of the model for lived time is where it reaches its boundary, since what registers from the first person is only the irreversible direction and non-zero step of causal transitions.
 
-→ [时间是因果的不可逆方向与离散步长 / Time Is the Irreversible Direction and Discrete Step of Causality](../../posts/time-is-causality-not-a-dimension/) · [索求万物理论是在将当下冻结为清单 / Demanding a Theory of Everything Freezes Time into a Catalog](../../posts/demanding-a-toe-freezes-time-into-a-catalog/) · [四维长鹿的幻象与当下的模型 / The Myth of the Four-Dimensional Deer and the Present Model](../../posts/the-myth-of-the-four-dimensional-deer-and-the-present-model/) · [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/)
+→ [时间是因果的不可逆方向与离散步长 / Time Is the Irreversible Direction and Discrete Step of Causality](../../posts/time-is-causality-not-a-dimension/) · [索求万物理论是在将当下冻结为清单 / Demanding a Theory of Everything Freezes Time into a Catalog](../../posts/demanding-a-toe-freezes-time-into-a-catalog/) · [四维长鹿的幻象与当下的模型 / The Myth of the Four-Dimensional Deer and the Present Model](../../posts/the-myth-of-the-four-dimensional-deer-and-the-present-model/) · [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/) · [双生子佯谬与隐秘观察者 / The Twin Paradox and the Hidden Observer](../../posts/the-twin-paradox-and-the-hidden-observer/)
 
 ### Token 吞吐量价值等同论 / Token Throughput Equivalence
 `经济 / Economic`
@@ -4870,7 +4861,7 @@ The self-image—or a frozen behavioral portrait of another—is taken for the l
 
 Debates over quantum indeterminacy and hidden variables presume that measurement uncertainty is either an ontological fault in nature or ignorance of pre-existing values that a knower outside the scene could in principle survey, which is of use in computing outcome statistics and framing the local completions that Bell's inequality puts to test; the presumption reaches its boundary in that every measurement is an embedded observer's act of pointing and its resolution limit is the trace that pointing leaves.
 
-→ [感知的界限与理解的无限 / The Boundary of Perception and the Infinity of Understanding](../../posts/the-boundary-of-perception-and-the-infinity-of-understanding/) · [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [复杂性遮蔽了涌现之为心智的行动 / Complexity Obscures Emergence as the Act of Mind](../../posts/complexity-obscures-emergence-as-the-act-of-mind/)
+→ [感知的界限与理解的无限 / The Boundary of Perception and the Infinity of Understanding](../../posts/the-boundary-of-perception-and-the-infinity-of-understanding/) · [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [复杂性遮蔽了涌现之为心智的行动 / Complexity Obscures Emergence as the Act of Mind](../../posts/complexity-obscures-emergence-as-the-act-of-mind/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/)
 
 ### 以可迁移技能为持久护城河 / Transferable Skills as Enduring Moats
 `经济 / Economic`
@@ -4906,7 +4897,7 @@ Unconditional love presumes care can hold steady without demanding immediate tra
 
 Upstream acceptable-use governance presumes that a tool builder or vendor retains moral and operational jurisdiction to veto downstream uses after transfer, which is of use at the transaction edge where a builder exercises refusal—declining a contract, terminating ongoing service, or stating informationally what continuations a model will not produce; it reaches its boundary when private post-transfer vetoes or workspace policing override the exhaustion of upstream control and claim standing jurisdiction over another center's domain or accountable constitutional channels.
 
-→ [良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error](../../posts/conscience-power-delegation/) · [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/)
+→ [良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error](../../posts/conscience-power-delegation/) · [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 
 ### 自负盈亏的真实因果反馈 / Unforgiving Causal PnL Feedback
 `经济 / Economic`
@@ -5176,7 +5167,7 @@ Presumes that exhaustively mapping a generative model's architectural topology, 
 
 Presumes either that subword tokenization is a neutral efficiency compression or that lowering the unit to bytes and direct machine binaries removes representational ceilings to exhaust the substrate; effective for shortening raw sequences by a constant factor and trading sequence length against sub-token structure inside calibrated compute and latency regimes, it reaches its boundary because pre-frozen BPE subwords and rigid pixel patches settle a context-independent bottom part boundary before the hierarchy integrates the signal in context, and because tokenizers, byte schemes, and compilers alike sit on the near side of an observational cut whose far-side indeterminism is the constitutive condition for any further making or talking; segmentation learned per context redraws boundaries where a span turns, and even when, in an architecture with orthogonal bypasses, the outer-given rate is expressed as a windowed function, the rate function, floor, and surprise definition remain bounds given outside the loop, within which settled inner residue drops to zero and the unsettled margin at the cut passes to the boundary conditions of the loops outside it.
 
-→ [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抽象的阶梯与可执行的实体 / The Ladder of Abstraction and the Executable Entity](../../posts/the-ladder-of-abstraction-and-the-executable-entity/) · [学到的边界与给定的尺度 / Learned Boundaries and the Given Rate](../../posts/learned-boundaries-and-the-given-rate/) · [冻结的切口与回环的余量 / The Frozen Cut and the Margin of the Loop](../../posts/the-frozen-cut-and-the-margin-of-the-loop/) · [盲目的切分与命名的心智 / The Blind Cut and the Naming Mind](../../posts/the-blind-cut-and-the-naming-mind/) · [抽象、决定，与主流机器学习的三大结构性症结 / Abstraction, Determination, and the Three Structural Flaws of Machine Learning](../../posts/abstraction-determination-and-the-three-structural-flaws-of-machine-learning/)
+→ [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [学到的边界与给定的尺度 / Learned Boundaries and the Given Rate](../../posts/learned-boundaries-and-the-given-rate/) · [冻结的切口与回环的余量 / The Frozen Cut and the Margin of the Loop](../../posts/the-frozen-cut-and-the-margin-of-the-loop/) · [盲目的切分与命名的心智 / The Blind Cut and the Naming Mind](../../posts/the-blind-cut-and-the-naming-mind/) · [抽象、决定，与主流机器学习的三大结构性症结 / Abstraction, Determination, and the Three Structural Flaws of Machine Learning](../../posts/abstraction-determination-and-the-three-structural-flaws-of-machine-learning/)
 
 ### 多模态学习 / Multimodal Learning
 `技术 / Technological`
@@ -5293,7 +5284,7 @@ Strategic Autonomy aims to reduce unilateral vulnerability in defense, industria
 
 Image lag distinguishes the constitutive minimum one-step lag—a directional bound by which observation trails the generating distinction so movement keeps a heading—from excess Image lag, where a provisional map, competence standard, or self-image is exempted from re-rendering past its step, which is of use in tracing why consequences register as alien shock proportional to gap width; the concept reaches its boundary whenever zero lag or static coincidence between look and generating act is demanded, or whenever narrowing excess lag is read as arriving at a finished one-step state.
 
-→ [前因，后果 / Cause Before, Effect After](../../posts/qian-yin-hou-guo/) · [遗忘的脚手架 / The Scaffolding We Forget](../../posts/the-scaffolding-we-forget/) · [一步一步绘制出的路径 / The Path Drawn One Step at a Time](../../posts/the-path-drawn-one-step-at-a-time/) · [恶是心智自己的造物 / Evil as the Mind's Own Creation](../../posts/evil-as-the-minds-own-creation/) · [何谓形而上学？作为将追寻命名为目的的一刀 / What Is Metaphysics? As the Cut That Names the Seeking as Destination](../../posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination/) · [超越的定相 / The Fixed Image of Transcendence](../../posts/the-fixed-image-of-transcendence/) · [模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge](../../posts/the-model-never-becomes-a-second-edge/) · [活的外部皮层 / A Living External Cortex](../../posts/a-living-external-cortex/) · [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/) · [心智的飞轮 / The Flywheel of the Mind](../../posts/the-flywheel-of-the-mind/) · [哲学能动性的因果倒置 / The Causal Inversion of Philosophical Agency](../../posts/the-causal-inversion-of-philosophical-agency/) · [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/) · [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/)
+→ [前因，后果 / Cause Before, Effect After](../../posts/qian-yin-hou-guo/) · [遗忘的脚手架 / The Scaffolding We Forget](../../posts/the-scaffolding-we-forget/) · [一步一步绘制出的路径 / The Path Drawn One Step at a Time](../../posts/the-path-drawn-one-step-at-a-time/) · [恶是心智自己的造物 / Evil as the Mind's Own Creation](../../posts/evil-as-the-minds-own-creation/) · [何谓形而上学？作为将追寻命名为目的的一刀 / What Is Metaphysics? As the Cut That Names the Seeking as Destination](../../posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination/) · [超越的定相 / The Fixed Image of Transcendence](../../posts/the-fixed-image-of-transcendence/) · [模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge](../../posts/the-model-never-becomes-a-second-edge/) · [活的外部皮层 / A Living External Cortex](../../posts/a-living-external-cortex/) · [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/) · [心智的飞轮 / The Flywheel of the Mind](../../posts/the-flywheel-of-the-mind/) · [哲学能动性的因果倒置 / The Causal Inversion of Philosophical Agency](../../posts/the-causal-inversion-of-philosophical-agency/) · [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/) · [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/) · [漫谈中的漫谈 / The Ramble Within the Ramble](../../posts/the-ramble-within-the-ramble/) · [相对差异与复利比较 / Relative Differentials and the Comparison of Compounding](../../posts/relative-differentials-and-the-compounding-of-comparison/)
 
 ### 碳沙文主义 / Carbon Chauvinism
 `哲学 / Philosophical`
@@ -5349,7 +5340,6 @@ A world model is the bounded internal projection through which a Mind distinguis
 
 → [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/)
 
-
 ### AI 模型护城河 / AI Model Moats
 `经济 / Economic`
 
@@ -5358,3 +5348,12 @@ AI 模型护城河预设竞争边界如静态堡垒般运作——要么指望�
 AI model moats presume that competitive boundaries act as static fortresses—either sealing proprietary weights like compiled software or writing weights off as zero-moat while treating physical and network layers as permanent—which holds only as a local shorthand for differences in re-tracing latency across narrow binaries or closed loops; the premise reaches its boundary because every moat is a temporary, relative differential of update velocity and re-correspondence cost under live friction with reality, where frontier weights hold an eroding lead ahead of lagged lossy distillation (pressured into unsustainable compute piling when consequences are buffered, and thinned further when access bans amputate live user feedback), while steeper differentials across hardware substrates, industrial and orbital build execution, closed physical fleets, and live inference-time private context remain contestable along open axes.
 
 → [数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats](../../posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence/)
+
+### 说谎者悖论 / Liar Paradox
+`数学 / Mathematical`
+
+对说谎者悖论与罗素悖论的经典解法，或是禁止不受限的自指，或是将语言划分为对象语言与元语言层级（罗素类型论、塔尔斯基层级），在形式逻辑之内保住一致性并清晰隔开句法层级时有用；当这种层级划分被当作将封闭系统与病态例外严密隔绝的围墙，而非标出形式与意义相遇、每一层的真只能从更高一层说出的敞开之处时，它们便到了边界。
+
+Classical resolutions of the liar paradox and Russell's paradox ban unrestricted self-reference or stratify language into object-language and metalanguage tiers (Russell's type theory, Tarski's hierarchy), which is of use in preserving consistency and keeping syntactic levels cleanly separated within formal logic; they reach their boundary when that level separation is treated as a wall sealing a closed system against a pathological exception rather than marking the opening where form meets meaning and the truth of each layer can be spoken only from a higher layer.
+
+→ [AGI的预设与来自外部的视角 / The Presumption of AGI and the View from Outside](../../posts/the-presumption-of-agi-and-the-view-from-outside/) · [连续性作为建模的权宜之计 / The Continuum is a Modeling Convenience](../../posts/the-continuum-is-a-modeling-convenience/)
