@@ -50,3 +50,4 @@ The essays in this part trace the premises beneath determinism, external attribu
 - [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/)
 - [回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction](../../posts/payoff-as-precondition-and-the-reversal-of-causal-direction/)
 - [决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality](../../posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality/)
+- [微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../../posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)
