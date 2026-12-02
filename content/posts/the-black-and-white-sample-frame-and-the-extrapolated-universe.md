@@ -338,9 +338,9 @@ flowchart TD
     style Block fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-[连续性作为建模的权宜之计](../the-continuum-is-a-modeling-convenience/)说明，一个数学函数在极限处出现奇点时，显出的是模型自身失效的位置。大爆炸的奇点与热寂便是对一张单帧的黑白幻灯片作坐标外推时，符号在纸面上走到尽头的地方。
+[连续性作为建模的权宜之计](../the-continuum-is-a-modeling-convenience/)说明，一个数学函数在极限处出现奇点时，显出的是模型自身失效的位置。大爆炸的奇点与热寂便是对一张单帧的黑白幻灯片作坐标外推时，符号在纸面上走到尽头的地方——这正是[决定论的自我解释边界与开放潜在](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/)所追溯的同一处失效边缘：从向后的宇宙学投射中索求决定论的自我解释，便将理论困于无解边界与实无限之间。
 
-[The Continuum is a Modeling Convenience](../the-continuum-is-a-modeling-convenience/) shows that when a mathematical function meets a singularity at a limit, what appears is the place where the model itself fails. The singularity of the Big Bang and the heat death are thus where the symbols run out on paper when coordinates are extrapolated from a single black-and-white slide.
+[The Continuum is a Modeling Convenience](../the-continuum-is-a-modeling-convenience/) shows that when a mathematical function meets a singularity at a limit, what appears is the place where the model itself fails. The singularity of the Big Bang and the heat death are thus where the symbols run out on paper when coordinates are extrapolated from a single black-and-white slide—the same breakdown edge where demanding deterministic self-explanation from a backward cosmological projection traps theory between an unexplained boundary and actual infinity, as [The Boundary of Deterministic Self-Explanation and Open Potentiality](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/) traces.
 
 ## 六、 归还测量者 / 6. Returning the One Who Measures
 

@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-02T12:26:48.133Z",
+    "generated_at": "2026-12-02T18:49:10.752Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -38,7 +38,7 @@
       "content/posts/beyond-the-projection.md": "8a8000a62e66",
       "content/posts/boletus-compute-storm-and-promethean-fire.md": "bc4af4be9924",
       "content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md": "0ff597e3465b",
-      "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "c38c342530ec",
+      "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "b6ee1bb00568",
       "content/posts/carbon-form-as-residual-path-silicon-as-extension.md": "e7de4f7531e7",
       "content/posts/causality-all-the-way.md": "17dfd83432f3",
       "content/posts/causality-and-the-irreducible-prior.md": "8ef492b53b9a",
@@ -74,7 +74,7 @@
       "content/posts/cybersecurity-arms-race.md": "be1bf3d1f44c",
       "content/posts/data-is-local-intelligence-is-allocated.md": "814e0f99c326",
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
-      "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "52a33dd0cdeb",
+      "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "be24c2041a79",
       "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "1677b20a6139",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "f27b8e49ff65",
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
@@ -105,7 +105,7 @@
       "content/posts/felt-resistance-and-the-speed-differential.md": "c19840358a80",
       "content/posts/fidelity-not-optimality.md": "9b7c7f892594",
       "content/posts/filling-in-in-perception-and-the-single-center-that-steps-out.md": "dde905b69ac4",
-      "content/posts/fixed-by-nothing.md": "fd8f308ed9e9",
+      "content/posts/fixed-by-nothing.md": "4c5254572079",
       "content/posts/four-night-questions.md": "0dd0e30a4771",
       "content/posts/freedom-as-ground.md": "98b125df9ca8",
       "content/posts/from-the-misallocated-sentience-of-agi-to-human-realignment.md": "d99531a513de",
@@ -169,11 +169,11 @@
       "content/posts/no-system-can-be-kept-closed.md": "da575ebd8a52",
       "content/posts/nobody-has-seen-anything-yet.md": "697311f53c01",
       "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md": "364e8a906439",
-      "content/posts/not-a-theory-of-everything.md": "94f64ccfd358",
+      "content/posts/not-a-theory-of-everything.md": "5795d76570b4",
       "content/posts/not-a-toe-rewrite.md": "ba906b4a4ad1",
       "content/posts/not-predicting-is-predicting-without-awareness.md": "dfeec5ee33c1",
       "content/posts/objects-are-stabilized-relationships.md": "fddc37bcb510",
-      "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "39117b90bc28",
+      "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "ba9350f998a8",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "ccfd235ff8c1",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
@@ -247,7 +247,7 @@
       "content/posts/the-balcony-disciplinary-overstep-and-the-unproxyable-act.md": "7ff6afd58c2d",
       "content/posts/the-bank-shot-and-the-magic-trick.md": "48ef2c7bd8f8",
       "content/posts/the-belief-in-utopia-is-the-path-to-dystopia.md": "8144f26d4e34",
-      "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "68f84ed7de42",
+      "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "437fd0f25522",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
       "content/posts/the-boundary-crossing-of-choice.md": "f23183dd7dd7",
@@ -379,15 +379,15 @@
       "content/posts/the-observational-cut-in-ai-debates.md": "7df2fc299ebb",
       "content/posts/the-only-coherent-uncaused-effect.md": "305f2f69cada",
       "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "9cea3213fa8e",
-      "content/posts/the-open-question-is-determinisms-demand.md": "7763644bf9c7",
+      "content/posts/the-open-question-is-determinisms-demand.md": "34748f515b31",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "99685d400886",
       "content/posts/the-orthogonal-refusal.md": "0c164a93b406",
       "content/posts/the-other-coherence.md": "8dac9149aa79",
       "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "8a5dcab5164f",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "684fdc1b54f9",
-      "content/posts/the-path-drawn-one-step-at-a-time.md": "23a166fbe618",
+      "content/posts/the-path-drawn-one-step-at-a-time.md": "d1225d8c19d6",
       "content/posts/the-perceiver-and-the-trace.md": "519d034d5194",
-      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "8d14b5508798",
+      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "315cc6ca1f16",
       "content/posts/the-power-law-of-surrendered-agency.md": "39a10e28e9cc",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "9112e95e2719",
       "content/posts/the-price-of-closing-optionality.md": "2e6b852253cf",
@@ -482,7 +482,7 @@
       "content/posts/why-explanation-fails.md": "fb221bc72dfe",
       "content/posts/why-mathematics-can-never-be-solved.md": "72891eea1ab4",
       "content/posts/writing-without-the-image.md": "157f6998ee85",
-      "content/posts/xian-shi-de-bian-jie.md": "4ced2122a338",
+      "content/posts/xian-shi-de-bian-jie.md": "0860daca9923",
       "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "e6dd67444f94",
       "content/posts/you-cant-benchmark-the-fluid.md": "0c261c0f07f5",
       "content/posts/you-tiao-jian-de-zi-you.md": "65de879a2952",
@@ -513,10 +513,10 @@
     },
     "stats": {
       "posts": 486,
-      "edges": 15292,
-      "unique_directed": 7523,
+      "edges": 15312,
+      "unique_directed": 7533,
       "missing_targets": 0,
-      "one_way": 1805,
+      "one_way": 1799,
       "isolated": 0,
       "posts_with_outbound": 486,
       "book_pages": 16,
@@ -673,7 +673,7 @@
     },
     {
       "slug": "not-a-theory-of-everything",
-      "out_degree": 35
+      "out_degree": 36
     },
     {
       "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -1534,15 +1534,16 @@
       "slug": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
       "path": "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md",
       "title": "隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open",
-      "hash": "c38c342530ec",
+      "hash": "b6ee1bb00568",
       "in_degree": 10,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "the-open-question-is-determinisms-demand",
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "the-boundary-of-perception-and-the-infinity-of-understanding",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe",
         "infinity-within-the-seat",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "demanding-a-toe-freezes-time-into-a-catalog",
         "the-boundary-of-the-frame",
         "potential-infinity-and-the-temporary-closures-of-mathematical-thought",
@@ -2626,9 +2627,9 @@
       "slug": "demanding-a-toe-freezes-time-into-a-catalog",
       "path": "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md",
       "title": "索求万物理论是在将当下冻结为清单 / Demanding a Theory of Everything Freezes Time into a Catalog",
-      "hash": "52a33dd0cdeb",
+      "hash": "be24c2041a79",
       "in_degree": 13,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
         "the-twin-paradox-and-the-hidden-observer",
@@ -2636,6 +2637,7 @@
         "the-closed-n-and-the-open-reality",
         "the-continuum-is-a-modeling-convenience",
         "time-is-causality-not-a-dimension",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "the-illusion-of-the-shared-sandbox",
         "your-codebase-is-memory",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality"
@@ -3418,9 +3420,9 @@
       "slug": "fixed-by-nothing",
       "path": "content/posts/fixed-by-nothing.md",
       "title": "没有固定者的固定 / Fixed by Nothing",
-      "hash": "fd8f308ed9e9",
+      "hash": "4c5254572079",
       "in_degree": 15,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-deterministic-machine",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -3429,6 +3431,7 @@
         "on-the-boundaries-of-what-can-be-said-about-p-and-np",
         "the-open-question-is-determinisms-demand",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "not-a-theory-of-everything",
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -5261,9 +5264,9 @@
       "slug": "not-a-theory-of-everything",
       "path": "content/posts/not-a-theory-of-everything.md",
       "title": "非万物之理 / Not a Theory of Everything",
-      "hash": "94f64ccfd358",
+      "hash": "5795d76570b4",
       "in_degree": 35,
-      "out_degree": 35,
+      "out_degree": 36,
       "links_out": [
         "not-a-toe-rewrite",
         "intelligence-belongs-only-to-the-mind",
@@ -5271,6 +5274,7 @@
         "beyond-the-projection",
         "meaning-of-life-refined",
         "the-path-drawn-one-step-at-a-time",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "causality-stays-at-the-edge-that-steers",
         "two-failures-of-trace",
         "naval-separation-analysis",
@@ -5371,9 +5375,9 @@
       "slug": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "path": "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md",
       "title": "观察、区分活动与心智的开放地基 / Observation, Distinguishing Activity, and the Open Ground of Mind",
-      "hash": "39117b90bc28",
+      "hash": "ba9350f998a8",
       "in_degree": 20,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "consciousness-never-appears-as-data-among-data",
@@ -5389,6 +5393,7 @@
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
         "the-scaffolding-we-forget",
         "what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "only-if-it-is-not-kept-empty",
         "differentiation-and-the-appearance-of-negation",
         "clarity-isnt-a-state-you-arrive-at"
@@ -7615,9 +7620,9 @@
       "slug": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "path": "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md",
       "title": "黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe",
-      "hash": "68f84ed7de42",
+      "hash": "437fd0f25522",
       "in_degree": 9,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "the-twin-paradox-and-the-hidden-observer",
         "the-illusion-of-the-shared-sandbox",
@@ -7625,6 +7630,7 @@
         "boundary-of-the-isolation-idealization-and-the-non-closable-open",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "the-continuum-is-a-modeling-convenience",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "when-electrons-think",
         "your-codebase-is-memory"
       ]
@@ -7728,7 +7734,7 @@
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
       "hash": "8cfb84c8b329",
-      "in_degree": 0,
+      "in_degree": 10,
       "out_degree": 16,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -10975,9 +10981,9 @@
       "slug": "the-open-question-is-determinisms-demand",
       "path": "content/posts/the-open-question-is-determinisms-demand.md",
       "title": "悬而未决是决定论的索求 / The Open Question Is Determinism's Demand",
-      "hash": "7763644bf9c7",
+      "hash": "34748f515b31",
       "in_degree": 7,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "agency-does-not-arise",
         "the-model-never-becomes-a-second-edge",
@@ -10986,6 +10992,7 @@
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
         "the-residue-and-the-free-variable",
         "your-codebase-is-memory",
@@ -11128,12 +11135,13 @@
       "slug": "the-path-drawn-one-step-at-a-time",
       "path": "content/posts/the-path-drawn-one-step-at-a-time.md",
       "title": "一步一步绘制出的路径 / The Path Drawn One Step at a Time",
-      "hash": "23a166fbe618",
+      "hash": "d1225d8c19d6",
       "in_degree": 27,
-      "out_degree": 26,
+      "out_degree": 27,
       "links_out": [
         "closed-reality-in-the-pursuit-of-serendipity",
         "production-consumption-and-the-minds-distinction",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "performative-hindsight-that-pretends-to-be-foresight",
         "the-paradoxical-nature-of-bystander-insights",
         "zuo-jian-bu-shi-zi-fu",
@@ -11192,12 +11200,13 @@
       "slug": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
-      "hash": "8d14b5508798",
+      "hash": "315cc6ca1f16",
       "in_degree": 10,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "objects-are-stabilized-relationships",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "the-cut-moves-but-never-vanishes",
         "consciousness-ascription-and-the-quantum-cut",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -13739,9 +13748,9 @@
       "slug": "xian-shi-de-bian-jie",
       "path": "content/posts/xian-shi-de-bian-jie.md",
       "title": "现实的边界 / The Boundary of Reality",
-      "hash": "4ced2122a338",
+      "hash": "0860daca9923",
       "in_degree": 16,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-strongest-belief-of-the-mind",
         "qian-yin-hou-guo",
@@ -13757,6 +13766,7 @@
         "openness-is-consistency",
         "why-mathematics-can-never-be-solved",
         "zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "lossless-knowledge-of-an-open-field-is-incoherent",
         "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
         "freedom-as-ground"
@@ -19894,6 +19904,12 @@
     },
     {
       "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
       "to": "demanding-a-toe-freezes-time-into-a-catalog",
       "rel": "points_to",
       "label": "索求万物理论是在将当下冻结为清单"
@@ -19903,6 +19919,12 @@
       "to": "the-boundary-of-the-frame",
       "rel": "points_to",
       "label": "框架的边界"
+    },
+    {
+      "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
@@ -27946,6 +27968,18 @@
     },
     {
       "from": "demanding-a-toe-freezes-time-into-a-catalog",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "demanding-a-toe-freezes-time-into-a-catalog",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
+    },
+    {
+      "from": "demanding-a-toe-freezes-time-into-a-catalog",
       "to": "the-illusion-of-the-shared-sandbox",
       "rel": "points_to",
       "label": "共享沙盒的幻象"
@@ -33022,6 +33056,12 @@
     },
     {
       "from": "fixed-by-nothing",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "fixed-by-nothing",
       "to": "not-a-theory-of-everything",
       "rel": "points_to",
       "label": "非万物之理"
@@ -33031,6 +33071,12 @@
       "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
       "rel": "points_to",
       "label": "时间之箭的伪悖论与对称模拟的边界"
+    },
+    {
+      "from": "fixed-by-nothing",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "fixed-by-nothing",
@@ -46042,6 +46088,12 @@
     },
     {
       "from": "not-a-theory-of-everything",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "not-a-theory-of-everything",
       "to": "causality-stays-at-the-edge-that-steers",
       "rel": "points_to",
       "label": "因果停留在掌舵的边缘"
@@ -46051,6 +46103,12 @@
       "to": "two-failures-of-trace",
       "rel": "points_to",
       "label": "器物是智能的表达，而非智能本身"
+    },
+    {
+      "from": "not-a-theory-of-everything",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "not-a-theory-of-everything",
@@ -46918,6 +46976,12 @@
     },
     {
       "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "to": "the-scaffolding-we-forget",
       "rel": "points_to",
       "label": "The Scaffolding We Forget"
@@ -46927,6 +46991,12 @@
       "to": "what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination",
       "rel": "points_to",
       "label": "What Is Metaphysics? As the Cut That Names the Seeking as Destination"
+    },
+    {
+      "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -62560,9 +62630,21 @@
     },
     {
       "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "to": "the-continuum-is-a-modeling-convenience",
       "rel": "points_to",
       "label": "The Continuum is a Modeling Convenience"
+    },
+    {
+      "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
@@ -84430,6 +84512,12 @@
     },
     {
       "from": "the-open-question-is-determinisms-demand",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-open-question-is-determinisms-demand",
       "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "rel": "points_to",
       "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
@@ -84439,6 +84527,12 @@
       "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
       "rel": "points_to",
       "label": "Boundary of the Isolation Idealization and the Non-Closable Open"
+    },
+    {
+      "from": "the-open-question-is-determinisms-demand",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "the-open-question-is-determinisms-demand",
@@ -85354,6 +85448,12 @@
     },
     {
       "from": "the-path-drawn-one-step-at-a-time",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-path-drawn-one-step-at-a-time",
       "to": "performative-hindsight-that-pretends-to-be-foresight",
       "rel": "points_to",
       "label": "伪装成远见的表演性后见"
@@ -85363,6 +85463,12 @@
       "to": "the-paradoxical-nature-of-bystander-insights",
       "rel": "points_to",
       "label": "旁观者洞察的悖论"
+    },
+    {
+      "from": "the-path-drawn-one-step-at-a-time",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "the-path-drawn-one-step-at-a-time",
@@ -85831,6 +85937,18 @@
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "Determinism is the Statistical Signature of Micro-Indeterminism"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -103915,6 +104033,18 @@
       "to": "zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang",
       "rel": "points_to",
       "label": "Knowing That You Don't Know Is a Rhetorical Illusion"
+    },
+    {
+      "from": "xian-shi-de-bian-jie",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "xian-shi-de-bian-jie",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "xian-shi-de-bian-jie",
