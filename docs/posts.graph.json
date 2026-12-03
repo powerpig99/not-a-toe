@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-03T18:13:06.400Z",
+    "generated_at": "2026-12-03T19:08:52.552Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -76,7 +76,7 @@
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "be24c2041a79",
       "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "da2406415fe5",
-      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "900a7420c722",
+      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "8bf38d21adea",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "f27b8e49ff65",
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
       "content/posts/displayed-solitude-is-residual-after-secured-connection.md": "084dfa083081",
@@ -106,7 +106,7 @@
       "content/posts/felt-resistance-and-the-speed-differential.md": "c19840358a80",
       "content/posts/fidelity-not-optimality.md": "9b7c7f892594",
       "content/posts/filling-in-in-perception-and-the-single-center-that-steps-out.md": "dde905b69ac4",
-      "content/posts/fixed-by-nothing.md": "4c5254572079",
+      "content/posts/fixed-by-nothing.md": "c0fde94fda8a",
       "content/posts/four-night-questions.md": "0dd0e30a4771",
       "content/posts/freedom-as-ground.md": "98b125df9ca8",
       "content/posts/from-the-misallocated-sentience-of-agi-to-human-realignment.md": "d99531a513de",
@@ -174,7 +174,7 @@
       "content/posts/not-a-toe-rewrite.md": "ba906b4a4ad1",
       "content/posts/not-predicting-is-predicting-without-awareness.md": "dfeec5ee33c1",
       "content/posts/objects-are-stabilized-relationships.md": "fddc37bcb510",
-      "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "ba9350f998a8",
+      "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "ccfd235ff8c1",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
@@ -202,7 +202,7 @@
       "content/posts/precision-and-resolution.md": "6a62412fc47d",
       "content/posts/preference-clusters-and-the-language-of-judgment.md": "c3db45c37bfc",
       "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md": "a1699ee644b4",
-      "content/posts/price-as-utterance-understanding-as-trade.md": "7d2d5706134c",
+      "content/posts/price-as-utterance-understanding-as-trade.md": "754a7606fb59",
       "content/posts/production-consumption-and-the-minds-distinction.md": "32f9f790dc07",
       "content/posts/public-spending-does-not-create-capital.md": "6d85f20bfa83",
       "content/posts/qian-yin-hou-guo.md": "a4dea37ede47",
@@ -251,9 +251,9 @@
       "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "437fd0f25522",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
-      "content/posts/the-boundary-crossing-of-choice.md": "f23183dd7dd7",
+      "content/posts/the-boundary-crossing-of-choice.md": "12aa8439805f",
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "6be320d56fc1",
-      "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "8cfb84c8b329",
+      "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "db1a01a5bd96",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "825e850d5f7c",
       "content/posts/the-boundary-of-the-frame.md": "4961d7b8da4c",
@@ -378,10 +378,10 @@
       "content/posts/the-non-definitive-definition-of-intelligence.md": "3f5ac44b93cc",
       "content/posts/the-npc-impression-is-structural.md": "92059b2e7f46",
       "content/posts/the-observational-cut-in-ai-debates.md": "7df2fc299ebb",
-      "content/posts/the-only-coherent-uncaused-effect.md": "305f2f69cada",
+      "content/posts/the-only-coherent-uncaused-effect.md": "9bb0f0e4b26a",
       "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "80b70769ffe5",
       "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "bf94e4e12692",
-      "content/posts/the-open-question-is-determinisms-demand.md": "34748f515b31",
+      "content/posts/the-open-question-is-determinisms-demand.md": "14645bffb4f6",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "99685d400886",
       "content/posts/the-orthogonal-refusal.md": "0c164a93b406",
       "content/posts/the-other-coherence.md": "8dac9149aa79",
@@ -442,7 +442,7 @@
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "d69a7d35300c",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
-      "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "fb960c46c789",
+      "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "da43596999df",
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "195cba122165",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
       "content/posts/the-unexamined-critic.md": "d1e006ef8ba3",
@@ -515,10 +515,10 @@
     },
     "stats": {
       "posts": 488,
-      "edges": 15400,
-      "unique_directed": 7577,
+      "edges": 15418,
+      "unique_directed": 7586,
       "missing_targets": 0,
-      "one_way": 1827,
+      "one_way": 1818,
       "isolated": 0,
       "posts_with_outbound": 488,
       "book_pages": 16,
@@ -2676,10 +2676,11 @@
       "slug": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "path": "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md",
       "title": "确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism",
-      "hash": "900a7420c722",
+      "hash": "8bf38d21adea",
       "in_degree": 20,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "fixed-by-nothing",
         "the-cut-moves-but-never-vanishes",
         "the-boundary-crossing-of-choice",
@@ -3448,9 +3449,9 @@
       "slug": "fixed-by-nothing",
       "path": "content/posts/fixed-by-nothing.md",
       "title": "没有固定者的固定 / Fixed by Nothing",
-      "hash": "4c5254572079",
+      "hash": "c0fde94fda8a",
       "in_degree": 17,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-deterministic-machine",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -3459,6 +3460,7 @@
         "on-the-boundaries-of-what-can-be-said-about-p-and-np",
         "the-open-question-is-determinisms-demand",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "not-a-theory-of-everything",
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -5403,9 +5405,9 @@
       "slug": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "path": "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md",
       "title": "观察、区分活动与心智的开放地基 / Observation, Distinguishing Activity, and the Open Ground of Mind",
-      "hash": "ba9350f998a8",
+      "hash": "8fc5e53baab7",
       "in_degree": 21,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "consciousness-never-appears-as-data-among-data",
@@ -5419,6 +5421,7 @@
         "agency-contradiction-and-the-relocation-of-power",
         "the-freedom-of-will-to-deny-itself",
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-scaffolding-we-forget",
         "what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
@@ -6275,10 +6278,11 @@
       "slug": "price-as-utterance-understanding-as-trade",
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
-      "hash": "7d2d5706134c",
+      "hash": "754a7606fb59",
       "in_degree": 29,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "individual-choices-as-the-only-causal-levers",
         "having-more-is-never-the-cause",
         "the-summary-first-reversal-and-the-command-of-yields",
@@ -7722,9 +7726,9 @@
       "slug": "the-boundary-crossing-of-choice",
       "path": "content/posts/the-boundary-crossing-of-choice.md",
       "title": "抉择的跨界 / The Boundary Crossing of Choice",
-      "hash": "f23183dd7dd7",
+      "hash": "12aa8439805f",
       "in_degree": 10,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
         "the-irreducible-observer",
@@ -7733,6 +7737,7 @@
         "the-digital-god-and-the-horizon-jump",
         "your-codebase-is-memory",
         "the-perceiver-and-the-trace",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-coin-of-good-and-evil-and-the-road-to-hell"
       ]
     },
@@ -7766,9 +7771,9 @@
       "slug": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
-      "hash": "8cfb84c8b329",
+      "hash": "db1a01a5bd96",
       "in_degree": 11,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
         "failure-as-information",
@@ -7784,6 +7789,7 @@
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "the-open-question-is-determinisms-demand",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-only-coherent-uncaused-effect",
         "xian-shi-de-bian-jie"
       ]
@@ -10968,9 +10974,9 @@
       "slug": "the-only-coherent-uncaused-effect",
       "path": "content/posts/the-only-coherent-uncaused-effect.md",
       "title": "唯一自洽的无因之果 / The Only Coherent Uncaused Effect",
-      "hash": "305f2f69cada",
+      "hash": "9bb0f0e4b26a",
       "in_degree": 15,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
         "the-arithmetic-of-the-register",
@@ -10979,6 +10985,7 @@
         "the-vector-and-the-puzzle-of-projections",
         "the-generative-topology-of-free-variables",
         "the-extendable-horizon",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-cut-moves-but-never-vanishes",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "the-boundary-of-the-frame",
@@ -11020,7 +11027,7 @@
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
       "hash": "bf94e4e12692",
-      "in_degree": 0,
+      "in_degree": 9,
       "out_degree": 13,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -11044,14 +11051,15 @@
       "slug": "the-open-question-is-determinisms-demand",
       "path": "content/posts/the-open-question-is-determinisms-demand.md",
       "title": "悬而未决是决定论的索求 / The Open Question Is Determinism's Demand",
-      "hash": "34748f515b31",
+      "hash": "14645bffb4f6",
       "in_degree": 8,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "agency-does-not-arise",
         "the-model-never-becomes-a-second-edge",
         "the-freedom-of-will-to-deny-itself",
         "fixed-by-nothing",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "boundary-of-the-isolation-idealization-and-the-non-closable-open",
@@ -12709,9 +12717,9 @@
       "slug": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
       "path": "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md",
       "title": "主权抉择的双面性与观察的客体化 / The Two-Sided Nature of Sovereign Choice and the Objectification of Observation",
-      "hash": "fb960c46c789",
+      "hash": "da43596999df",
       "in_degree": 25,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
@@ -12722,6 +12730,7 @@
         "the-balcony-disciplinary-overstep-and-the-unproxyable-act",
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-causal-overstep-of-observation-and-the-first-person-surplus",
         "power-law-is-the-long-term-consequence-of-normal-distribution",
         "the-grammar-of-finding-and-the-fading-observer",
@@ -28242,6 +28251,18 @@
     },
     {
       "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "to": "fixed-by-nothing",
       "rel": "points_to",
       "label": "没有固定者的固定"
@@ -33288,9 +33309,21 @@
     },
     {
       "from": "fixed-by-nothing",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "fixed-by-nothing",
       "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "rel": "points_to",
       "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
+    },
+    {
+      "from": "fixed-by-nothing",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
     },
     {
       "from": "fixed-by-nothing",
@@ -47190,6 +47223,12 @@
     },
     {
       "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "to": "the-freedom-of-will-to-deny-itself",
       "rel": "points_to",
       "label": "The Freedom of Will to Deny Itself"
@@ -47199,6 +47238,12 @@
       "to": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
       "rel": "points_to",
       "label": "The Substrate of Constraint and the Self-Denial of Freedom"
+    },
+    {
+      "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
     },
     {
       "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -53574,6 +53619,12 @@
     },
     {
       "from": "price-as-utterance-understanding-as-trade",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "price-as-utterance-understanding-as-trade",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -53583,6 +53634,12 @@
       "to": "having-more-is-never-the-cause",
       "rel": "points_to",
       "label": "拥有更多从不是原因"
+    },
+    {
+      "from": "price-as-utterance-understanding-as-trade",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
     },
     {
       "from": "price-as-utterance-understanding-as-trade",
@@ -63378,6 +63435,18 @@
     },
     {
       "from": "the-boundary-crossing-of-choice",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
       "to": "the-coin-of-good-and-evil-and-the-road-to-hell",
       "rel": "points_to",
       "label": "善恶硬币与通往地狱的善意之路"
@@ -63699,6 +63768,18 @@
       "to": "the-open-question-is-determinisms-demand",
       "rel": "points_to",
       "label": "The Open Question Is Determinism's Demand"
+    },
+    {
+      "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
     },
     {
       "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
@@ -84546,6 +84627,18 @@
     },
     {
       "from": "the-only-coherent-uncaused-effect",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "the-only-coherent-uncaused-effect",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "the-only-coherent-uncaused-effect",
       "to": "the-cut-moves-but-never-vanishes",
       "rel": "points_to",
       "label": "割点可移不可除"
@@ -85002,9 +85095,21 @@
     },
     {
       "from": "the-open-question-is-determinisms-demand",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "the-open-question-is-determinisms-demand",
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "确定性是微观不确定性的统计签名"
+    },
+    {
+      "from": "the-open-question-is-determinisms-demand",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
     },
     {
       "from": "the-open-question-is-determinisms-demand",
@@ -96516,9 +96621,21 @@
     },
     {
       "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
       "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "rel": "points_to",
       "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
+    },
+    {
+      "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
     },
     {
       "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
