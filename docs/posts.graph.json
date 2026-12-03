@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-02T21:09:33.445Z",
+    "generated_at": "2026-12-03T06:17:59.306Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -76,7 +76,7 @@
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "be24c2041a79",
       "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "da2406415fe5",
-      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "1677b20a6139",
+      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "900a7420c722",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "f27b8e49ff65",
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
       "content/posts/displayed-solitude-is-residual-after-secured-connection.md": "084dfa083081",
@@ -237,7 +237,7 @@
       "content/posts/subtracting-consciousness-at-the-source.md": "755f983f64a4",
       "content/posts/successive-reading-and-the-negotiated-boundary-of-language.md": "40a6bd563544",
       "content/posts/sympathy-is-a-placeholder-for-lack-of-clarity.md": "e20330f1108c",
-      "content/posts/symptom-and-cause-in-the-narratives-of-progress.md": "1c779f9f8528",
+      "content/posts/symptom-and-cause-in-the-narratives-of-progress.md": "48a6ebe3511f",
       "content/posts/technology-is-residual-of-human-compounding.md": "4877c4cef76d",
       "content/posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony.md": "8c529cbcbda1",
       "content/posts/the-allocation-of-causal-power-in-validation.md": "aae13d14b2ec",
@@ -319,7 +319,7 @@
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "2493a79844f4",
       "content/posts/the-generative-topology-of-free-variables.md": "ac9ed94f924d",
       "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md": "5dd6c762a993",
-      "content/posts/the-geometry-of-emergence.md": "c9919c5ca265",
+      "content/posts/the-geometry-of-emergence.md": "0a905d690288",
       "content/posts/the-geometry-of-mind.md": "b2df82f0f34d",
       "content/posts/the-geometry-of-success.md": "9a4647433f93",
       "content/posts/the-geometry-of-the-cut.md": "1fc2cc0a5e0c",
@@ -361,11 +361,11 @@
       "content/posts/the-loop-that-cant-see-itself.md": "b3830610bccd",
       "content/posts/the-maintenance-paradox.md": "3f1f65a8893d",
       "content/posts/the-map-after-the-territory.md": "75f02b269267",
-      "content/posts/the-mark-and-the-act.md": "8466f1098225",
+      "content/posts/the-mark-and-the-act.md": "43390213c489",
       "content/posts/the-market-repricing-of-productive-base.md": "0952106c7e56",
       "content/posts/the-meaning-of-life-is-in-the-drafting.md": "104d4d3b68bc",
       "content/posts/the-mind-as-vector-and-coordinate-system.md": "351929b657a7",
-      "content/posts/the-mind-that-statistics-cannot-reveal.md": "30c6255d1e4b",
+      "content/posts/the-mind-that-statistics-cannot-reveal.md": "041063b10844",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "d48bea7daf3f",
       "content/posts/the-mirror-handshake-of-power.md": "3fdbf6e17ecc",
@@ -406,7 +406,7 @@
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "f05119489494",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "932e4725e971",
-      "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "ac21f41166ae",
+      "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "96994e0e8cdb",
       "content/posts/the-returning-signal-and-its-claim.md": "7ce2a7df84d2",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "eac491539bc9",
       "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "b77b8a45409a",
@@ -433,11 +433,11 @@
       "content/posts/the-strategy-that-wasnt.md": "02beb012bbb9",
       "content/posts/the-strongest-belief-of-the-mind.md": "28803b7cc924",
       "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "bfe9202c8f1c",
-      "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "45683f1cde48",
+      "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "ae62c2b5c0fa",
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
       "content/posts/the-surface-that-registers.md": "b9cb580c8bb5",
       "content/posts/the-three-shadows-of-the-cut.md": "fcb032465d92",
-      "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "b8f264ca9ed8",
+      "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "557595ec8218",
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "d69a7d35300c",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
@@ -484,7 +484,7 @@
       "content/posts/why-mathematics-can-never-be-solved.md": "72891eea1ab4",
       "content/posts/writing-without-the-image.md": "157f6998ee85",
       "content/posts/xian-shi-de-bian-jie.md": "0860daca9923",
-      "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "e6dd67444f94",
+      "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "31e0b4ffddeb",
       "content/posts/you-cant-benchmark-the-fluid.md": "0c261c0f07f5",
       "content/posts/you-tiao-jian-de-zi-you.md": "65de879a2952",
       "content/posts/you-wu-zhi-bian.md": "5c6714fa75a8",
@@ -514,10 +514,10 @@
     },
     "stats": {
       "posts": 487,
-      "edges": 15336,
-      "unique_directed": 7545,
+      "edges": 15354,
+      "unique_directed": 7554,
       "missing_targets": 0,
-      "one_way": 1811,
+      "one_way": 1804,
       "isolated": 0,
       "posts_with_outbound": 487,
       "book_pages": 16,
@@ -2651,7 +2651,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "da2406415fe5",
-      "in_degree": 0,
+      "in_degree": 9,
       "out_degree": 12,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -2674,9 +2674,9 @@
       "slug": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "path": "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md",
       "title": "确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism",
-      "hash": "1677b20a6139",
+      "hash": "900a7420c722",
       "in_degree": 19,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "fixed-by-nothing",
         "the-cut-moves-but-never-vanishes",
@@ -2685,6 +2685,7 @@
         "the-explanatory-trap-of-the-ordinary-perspective",
         "the-open-question-is-determinisms-demand",
         "agency-does-not-arise",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-power-law-of-surrendered-agency",
         "when-electrons-think",
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -7220,9 +7221,9 @@
       "slug": "symptom-and-cause-in-the-narratives-of-progress",
       "path": "content/posts/symptom-and-cause-in-the-narratives-of-progress.md",
       "title": "进步叙事中的症候与原因 / Symptom and Cause in the Narratives of Progress",
-      "hash": "1c779f9f8528",
+      "hash": "48a6ebe3511f",
       "in_degree": 41,
-      "out_degree": 33,
+      "out_degree": 34,
       "links_out": [
         "when-the-effect-authors-the-frame",
         "individual-choices-as-the-only-causal-levers",
@@ -7251,6 +7252,7 @@
         "deceleration-is-the-drag-felt-when-accelerating",
         "order-surplus-and-the-moral-intercept",
         "having-more-is-never-the-cause",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-reality-distortion-field-names-the-closed-map",
         "the-reality-distortion-field-inverts-the-baseline",
         "your-codebase-is-memory",
@@ -9467,9 +9469,9 @@
       "slug": "the-geometry-of-emergence",
       "path": "content/posts/the-geometry-of-emergence.md",
       "title": "涌现的几何学 / The Geometry of Emergence",
-      "hash": "c9919c5ca265",
+      "hash": "0a905d690288",
       "in_degree": 7,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "complexity-obscures-emergence-as-the-act-of-mind",
         "dimensions-are-projections",
@@ -9481,6 +9483,7 @@
         "the-generative-atlas-of-macroscopic-phenomena",
         "the-geometry-of-the-cut",
         "your-codebase-is-memory",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "time-is-causality-not-a-dimension"
       ]
@@ -10472,9 +10475,9 @@
       "slug": "the-mark-and-the-act",
       "path": "content/posts/the-mark-and-the-act.md",
       "title": "印迹与行动 / The Mark and the Act",
-      "hash": "8466f1098225",
+      "hash": "43390213c489",
       "in_degree": 23,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "complexity-obscures-emergence-as-the-act-of-mind",
         "your-codebase-is-memory",
@@ -10491,6 +10494,7 @@
         "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
         "what-information-is",
         "individual-choices-as-the-only-causal-levers",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
         "lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun",
@@ -10590,11 +10594,12 @@
       "slug": "the-mind-that-statistics-cannot-reveal",
       "path": "content/posts/the-mind-that-statistics-cannot-reveal.md",
       "title": "统计学无法揭示的心智 / The Mind That Statistics Cannot Reveal",
-      "hash": "30c6255d1e4b",
+      "hash": "041063b10844",
       "in_degree": 12,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-average-is-residue-not-the-engine",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "individual-choices-as-the-only-causal-levers",
         "agency-and-the-pattern",
         "the-self-portrait-in-the-projection",
@@ -11715,9 +11720,9 @@
       "slug": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
       "path": "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md",
       "title": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations",
-      "hash": "ac21f41166ae",
+      "hash": "96994e0e8cdb",
       "in_degree": 7,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-mark-and-the-act",
@@ -11730,7 +11735,8 @@
         "observation-lag-and-the-inversion-of-optionality",
         "agency-contradiction-and-the-relocation-of-power",
         "the-sequence-of-expansion-and-the-boundary-of-local-accounts",
-        "openness-is-consistency"
+        "openness-is-consistency",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference"
       ]
     },
     {
@@ -12484,11 +12490,12 @@
       "slug": "the-summary-first-reversal-and-the-command-of-yields",
       "path": "content/posts/the-summary-first-reversal-and-the-command-of-yields.md",
       "title": "宏观参数、微观抉择与利率的命令 / Macro Parameters, Micro Choices, and the Command of Yields",
-      "hash": "45683f1cde48",
+      "hash": "ae62c2b5c0fa",
       "in_degree": 17,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-causal-inversion-of-partnership",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "choice-itself-has-no-inherent-weight",
         "the-explanatory-trap-of-the-ordinary-perspective",
         "the-name-revolution-files-a-life-as-evidence",
@@ -12571,9 +12578,9 @@
       "slug": "the-tide-of-residual-error-and-the-competitive-correction",
       "path": "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md",
       "title": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction",
-      "hash": "b8f264ca9ed8",
+      "hash": "557595ec8218",
       "in_degree": 2,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "when-malfunction-is-scored-as-intelligence",
         "closed-reality-in-benchmark-maxing",
@@ -12586,6 +12593,7 @@
         "the-price-of-closing-optionality",
         "the-boundary-of-refusal-and-the-imposition-of-standards",
         "observation-lag-and-the-inversion-of-optionality",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "the-orthogonal-refusal",
         "held-beliefs-and-the-non-updating-of-world-models"
@@ -13803,14 +13811,15 @@
       "slug": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "path": "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md",
       "title": "涌现的伪因果 / The Pseudo-Causality of Emergence",
-      "hash": "e6dd67444f94",
+      "hash": "31e0b4ffddeb",
       "in_degree": 23,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "the-mark-and-the-act",
         "the-mirror-handshake-of-power",
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "dynamic-resnet-of-skill-loops",
         "the-geometry-of-emergence",
@@ -28281,9 +28290,21 @@
     },
     {
       "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "to": "the-power-law-of-surrendered-agency",
       "rel": "points_to",
       "label": "让渡主权的幂律法则"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -60213,6 +60234,12 @@
     },
     {
       "from": "symptom-and-cause-in-the-narratives-of-progress",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "symptom-and-cause-in-the-narratives-of-progress",
       "to": "the-reality-distortion-field-names-the-closed-map",
       "rel": "points_to",
       "label": "现实扭曲力场指认的是封闭的地图"
@@ -60222,6 +60249,12 @@
       "to": "the-reality-distortion-field-inverts-the-baseline",
       "rel": "points_to",
       "label": "现实扭曲力场颠倒了基线"
+    },
+    {
+      "from": "symptom-and-cause-in-the-narratives-of-progress",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "symptom-and-cause-in-the-narratives-of-progress",
@@ -74781,6 +74814,12 @@
     },
     {
       "from": "the-geometry-of-emergence",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-geometry-of-emergence",
       "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "rel": "points_to",
       "label": "涌现的伪因果"
@@ -74790,6 +74829,12 @@
       "to": "time-is-causality-not-a-dimension",
       "rel": "points_to",
       "label": "时间是因果的不可逆方向与离散步长"
+    },
+    {
+      "from": "the-geometry-of-emergence",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "the-geometry-of-emergence",
@@ -81057,6 +81102,18 @@
     },
     {
       "from": "the-mark-and-the-act",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-mark-and-the-act",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "the-mark-and-the-act",
       "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "rel": "points_to",
       "label": "涌现的伪因果"
@@ -81753,6 +81810,12 @@
     },
     {
       "from": "the-mind-that-statistics-cannot-reveal",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-mind-that-statistics-cannot-reveal",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -81762,6 +81825,12 @@
       "to": "agency-and-the-pattern",
       "rel": "points_to",
       "label": "能动性与模式"
+    },
+    {
+      "from": "the-mind-that-statistics-cannot-reveal",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "the-mind-that-statistics-cannot-reveal",
@@ -89648,6 +89717,18 @@
       "label": "Openness Is Consistency"
     },
     {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
       "from": "the-returning-signal-and-its-claim",
       "to": "filling-in-in-perception-and-the-single-center-that-steps-out",
       "rel": "points_to",
@@ -94977,6 +95058,18 @@
     },
     {
       "from": "the-summary-first-reversal-and-the-command-of-yields",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-summary-first-reversal-and-the-command-of-yields",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "the-summary-first-reversal-and-the-command-of-yields",
       "to": "choice-itself-has-no-inherent-weight",
       "rel": "points_to",
       "label": "抉择本身并不沉重"
@@ -95553,6 +95646,12 @@
     },
     {
       "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
       "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
       "rel": "points_to",
       "label": "The Boundary of Refusal and the Imposition of Standards"
@@ -95562,6 +95661,12 @@
       "to": "observation-lag-and-the-inversion-of-optionality",
       "rel": "points_to",
       "label": "Observation Lag and the Inversion of Optionality"
+    },
+    {
+      "from": "the-tide-of-residual-error-and-the-competitive-correction",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "the-tide-of-residual-error-and-the-competitive-correction",
@@ -104295,6 +104400,12 @@
     },
     {
       "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "to": "the-mark-and-the-act",
       "rel": "points_to",
       "label": "The Mark and the Act"
@@ -104310,6 +104421,12 @@
       "to": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "rel": "points_to",
       "label": "Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems"
+    },
+    {
+      "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
