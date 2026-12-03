@@ -5361,8 +5361,8 @@ Classical resolutions of the liar paradox and Russell's paradox ban unrestricted
 ### 信息不对称 / Information Asymmetry
 `经济 / Economic`
 
-信息不对称分析将缔约各方之间知识分布的不均建模为交易摩擦、逆向选择或信号成本，在有界市场中用于设计披露规则、质保与核验机制颇有助益；一旦将假想的对称信息均衡抬升为经济秩序的基准、把每一处信息落差都框定为有待消除的缺陷，便到达了边界，从而遮蔽了自先决开放跨越而来的非均匀区分如何发起创造价值的物理不对称，并驱动各中心之间的交换。
+信息不对称分析将缔约各方之间知识分布的不均建模为交易摩擦、逆向选择或信号成本，在有界契约中用于设计披露规则、质保与核验机制颇有助益；这一分析在颠倒交换的因果方向之处到达边界——误将交易在已成交轴线上对不对称的局部降低当作均衡目标——因为信息不对称源自微观层面，是任何一笔交易得以发生与新的物理不对称得以发起的必要条件，而经成交登记、在局部降低的不对称则充当可观察参照，供进一步分化生发出新的信息不对称，因而理想的均衡从不可能存在。
 
-Information asymmetry analysis models uneven distribution of knowledge across contracting parties as transaction friction, adverse selection, or signaling cost, which is of use in designing disclosure rules, warranties, and verification inside bounded markets; it reaches its boundary when a hypothetical symmetric-information equilibrium is elevated into the baseline of economic order and every informational differential is framed as a defect to eliminate, obscuring how non-uniform distinctions crossing from prior openness initiate value-creating physical asymmetry and propel exchange across centers.
+Information asymmetry analysis models uneven distribution of knowledge across contracting parties as transaction friction, adverse selection, or signaling cost, which is of use in designing disclosure rules, warranties, and verification inside bounded contracts; it reaches its boundary where it reverses the causal direction of exchange—mistaking a transaction's local reduction of asymmetry along the cleared axis for an equilibrium goal—since information asymmetry originates at the micro level as the necessary condition for any single transaction to happen and for new physical asymmetry to be initiated, while the locally reduced asymmetry registered by clearing serves as an observable reference for further differentiation that generates fresh information asymmetry, so an ideal equilibrium can never exist.
 
 → [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)

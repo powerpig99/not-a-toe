@@ -120,7 +120,7 @@ Every value-bearing asymmetry that can be acted upon or transferred is an asymme
 
 Once carved, physical asymmetries persist across frames as slow-motion relational folds—tools, machinery, infrastructure, written records—whose registered configurations shift far more slowly than the observing Mind renders, the velocity deficit traced in [The Velocity of Visibility](../the-velocity-of-visibility/). Living centers track, maintain, and deploy those settled structures using locally reliable deterministic models, yet deterministic regularities neither generate value nor sustain it autonomously. As [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) traces, value continues to register strictly from the first person, and wealth remains a living center's immediate capability to distinguish and produce rather than a self-sustaining stock sealed inside past artifacts. Across centers, value and claims over output transfer through **information asymmetry**. Because no two centers hold identical models or identical rankings, goods, specialized output, and deferred claims move where centers register differing distinctions and opposite valuations—clearing an exchange wherever two private rankings cross, as [Price as Utterance, Understanding as Trade](../price-as-utterance-understanding-as-trade/) traces, or shifting claims along pricing spreads and arbitrage differentials until repeated contact narrows the discrepancy. Without fresh physical asymmetry expanding productive capability underneath, information asymmetry shifts claims over existing output without creating new capacity; without information asymmetry differentiating what centers notice and value, no gradient exists to initiate new physical construction or clear exchange across centers.
 
-主流经济学将信息不对称建模为交易摩擦、逆向选择或信号成本时，确实捕捉到了这一机制中一处清晰的局部切面。在有界的契约或市场之内——当承保人、放贷人或买方就一件规格已定的标的面对未披露的风险时——把信息失衡视作可度量的错配，并借由核验、质保或披露规则加以缓释，对务实的制度设计颇有助益。这一框定的不完备边界出现在这里：它把一种假想的对称信息均衡抬升为经济秩序的基准，并将每一处信息落差都视作有待消除的缺陷或市场失灵。所有中心之间均匀、对称的信息，早已预设了一个封闭且完结的状态空间——在那里，一切区分均已划定完毕，并以相同的方式分发给了每一个心智。置身于这样一套封死的构型之中，没有任何中心能持有尚未共享的洞见去发起新的物理不对称，也不会残留任何相异的排序来驱动交换或发现。物理不对称与信息不对称双方皆要求底层场域不在事先被穷尽固定：非决定论提供那份先决开放，令崭新的区分得以从中跃入可观察域，进而发起新的物理做功，并敞开价值赖以转移的落差。
+主流经济学将信息不对称建模为交易摩擦、逆向选择或信号成本时，确实捕捉到了这一机制中一处清晰的局部切面。在有界的契约或市场之内——当承保人、放贷人或买方就一件规格已定的标的面对未披露的风险时——把信息失衡视作可度量的错配，并借由核验、质保或披露规则加以缓释，对务实的制度设计颇有助益。这一框定的不完备边界，正落在它颠倒交换因果方向之处。信息不对称并非只在宏观层面作为整个经济得以运转的条件才介入；它源自微观层面，少了它便连一笔交易都无从发生，因为两个中心必须持有相异的区分、预期或估值，任何交换才有得以成交的依据。由于达成交易与披露条款都指向在已成交的轴线上局部降低信息不对称，主流理论便误将这种局部降低当成了目标或静止的归宿——把消除不对称奉为理想的对称信息均衡，并将每一处余留的落差都视作有待抹除的缺陷。在交换的因果次序中，信息不对称是任何一笔交易得以发生的必要条件，而成交后局部降低的不对称——登记在成交价、已披露的契约或被观察到的交易之中——从不将这片场域闭合进均衡；它充当可观察的参照，活生生的中心正是据此展开进一步的分化，从而生发出新的信息不对称。正因如此，理想的对称信息均衡从不可能存在：各中心之间均匀的对称，早已预设了一个封闭且完结的状态空间——在那里，一切区分皆已划定完毕并以相同的方式分发，既无尚未共享的洞见去发起新的物理不对称，也无相异的排序去促成哪怕一笔交易。物理不对称与信息不对称双方皆要求底层场域不在事先被穷尽固定：非决定论提供那份先决开放，令崭新的区分得以从中跃入可观察域，进而发起新的物理做功，并不断再生出每一笔交易赖以成交的落差。
 
 ```mermaid
 flowchart TD
@@ -130,25 +130,27 @@ flowchart TD
         V1["选择的无限跃迁：中心划出新的可观察区分"]
         V0 ==>|"不连续跃迁"| V1
     end
-    subgraph S_Value["不对称链条：价值的创造与转移"]
+    subgraph S_Value["微观不对称回路：创造与交易"]
         direction TB
-        V2["信息不对称：单一中心登记的非均匀区分"]
+        V2["信息不对称：各中心间的非均匀区分"]
         V3["物理不对称（+1 做功）：经由具体结构差异创造价值"]
         V4["稳定规律：以局部模型追踪的慢速褶皱与工具"]
-        V5["跨中心价值转移：货物与索取权沿相异区分流动"]
+        V5["单笔交易成交：各中心隔着相异估值交换"]
+        V6["局部降低的不对称：已落定的可观察参照（成交价、契约、交易）"]
         V2 ==>|"发起不可逆物理做功"| V3
         V3 --> V4 --> V5
-        V2 -.->|"落差推动索取权转移"| V5
+        V2 ==>|"任何单笔交易的必要条件"| V5
+        V5 -->|"在已成交轴线上局部收窄不对称"| V6
     end
-    subgraph S_Freeze["封闭均衡的倒置"]
+    subgraph S_Freeze["因果方向颠倒（均衡幻象）"]
         direction TB
-        V6["对称信息理想：将一切不对称视作应抹除的缺陷"]
-        V7["冻结的状态空间：无新区分可发起物理做功或交换"]
-        V6 --> V7
+        V7["对称信息理想：将局部降低当成均衡目标"]
+        V8["冻结的状态空间：任何交易与新的物理做功皆无依据"]
+        V7 --> V8
     end
     V1 --> V2
-    V5 -.->|"仅框定为市场失灵"| V6
-    V5 ==>|"在活的前沿划出下一项区分"| V1
+    V6 ==>|"充当进一步分化的参照"| V1
+    V6 -.->|"颠倒成交的因果方向"| V7
     style S_Origin fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Value fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Freeze fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -158,11 +160,12 @@ flowchart TD
     style V3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style V4 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style V5 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
-    style V6 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style V6 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style V7 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style V8 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Mainstream economics captures a clear local slice of this mechanism when it models information asymmetry as transaction friction, adverse selection, or signaling cost. Inside a bounded contract or market—where an insurer, lender, or buyer encounters undisclosed risk on an already-specified good—treating informational imbalance as a mismatch to measure and mitigate through verification, warranties, or disclosure rules serves practical institutional design. That framing reaches its boundary of incompleteness when it elevates a hypothetical symmetric-information equilibrium into the baseline of economic order and treats every informational differential as a defect or market failure to eliminate. Uniform, symmetric information across all centers presupposes a closed, finished state space in which every distinction has already been drawn and distributed identically to every Mind. Inside such a sealed configuration, no center would possess an unshared insight capable of initiating new physical asymmetry, and no differing rankings would remain to drive exchange or discovery. Both physical asymmetry and information asymmetry require that the underlying field never be exhaustively fixed in advance: indeterminism supplies the prior openness from which fresh distinctions leap into observability, initiating new physical work and opening the differentials along which value transfers.
+Mainstream economics captures a clear local slice of this mechanism when it models information asymmetry as transaction friction, adverse selection, or signaling cost. Inside a bounded contract or market—where an insurer, lender, or buyer encounters undisclosed risk on an already-specified good—treating informational imbalance as a mismatch to measure and mitigate through verification, warranties, or disclosure rules serves practical institutional design. That framing reaches its boundary of incompleteness where it reverses the causal direction of exchange. Information asymmetry does not enter only as a macro-level condition for an economy as a whole to function; it originates at the micro level, where no single transaction can happen without it, since two centers must hold differing distinctions, expectations, or valuations for any exchange to have a basis to clear. Because clearing a transaction and disclosing terms point toward locally reducing information asymmetry along the cleared axis, mainstream theory mistakes that local reduction for the goal or resting destination—treating the elimination of asymmetry as an ideal symmetric-information equilibrium and every remaining differential as a defect to erase. In the causal order of exchange, information asymmetry is the necessary condition for any single transaction to occur, and the locally reduced asymmetry left by clearing—registered in a printed price, a disclosed contract, or an observed trade—never closes the field into equilibrium; it serves as an observable reference from which living centers perform further differentiation, generating fresh information asymmetry. That is why an ideal symmetric-information equilibrium can never exist: uniform symmetry across centers presupposes a closed, finished state space in which every distinction has already been drawn and distributed identically, leaving no unshared insight to initiate new physical asymmetry and no differing rankings to clear a single trade. Both physical asymmetry and information asymmetry require that the underlying field never be exhaustively fixed in advance: indeterminism supplies the prior openness from which fresh distinctions leap into observability, initiating new physical work and regenerating the differentials along which every transaction clears.
 
 ```mermaid
 flowchart TD
@@ -172,25 +175,27 @@ flowchart TD
         V1["Infinite Choice Leap: Center Draws a New Observable Distinction"]
         V0 ==>|"Discontinuous leap"| V1
     end
-    subgraph S_Value["Asymmetry Chain: Creation and Transfer of Value"]
+    subgraph S_Value["Micro-Level Asymmetry Loop: Creation and Transaction"]
         direction TB
-        V2["Information Asymmetry: Non-Uniform Distinction Registered at One Center"]
+        V2["Information Asymmetry: Non-Uniform Distinction Across Centers"]
         V3["Physical Asymmetry (+1 Work): Value Created via Concrete Structural Difference"]
         V4["Stabilized Regularities: Slow-Motion Folds and Tools Tracked by Local Models"]
-        V5["Value Transfer Across Centers: Goods and Claims Move Along Differing Distinctions"]
+        V5["Single Transaction Clears: Centers Exchange Across Differing Valuations"]
+        V6["Locally Reduced Asymmetry: Settled Observable Reference (Price, Contract, Trade)"]
         V2 ==>|"Initiates irreversible physical work"| V3
         V3 --> V4 --> V5
-        V2 -.->|"Differentials move claims"| V5
+        V2 ==>|"Necessary condition for any single transaction"| V5
+        V5 -->|"Locally narrows asymmetry on cleared axis"| V6
     end
-    subgraph S_Freeze["Closed-Equilibrium Inversion"]
+    subgraph S_Freeze["Causal-Direction Reversal (Equilibrium Illusion)"]
         direction TB
-        V6["Symmetric-Information Ideal: Treats All Asymmetry as Defect to Erase"]
-        V7["Frozen State Space: No Fresh Distinctions to Initiate Physical Work or Exchange"]
-        V6 --> V7
+        V7["Symmetric-Information Ideal: Treats Local Reduction as Equilibrium Goal"]
+        V8["Frozen State Space: No Basis for Any Transaction or New Physical Work"]
+        V7 --> V8
     end
     V1 --> V2
-    V5 -.->|"Framed solely as market failure"| V6
-    V5 ==>|"Next distinction drawn at the living edge"| V1
+    V6 ==>|"Serves as reference for further differentiation"| V1
+    V6 -.->|"Reverses causal direction of clearing"| V7
     style S_Origin fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Value fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Freeze fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -200,10 +205,11 @@ flowchart TD
     style V3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style V4 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style V5 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
-    style V6 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style V6 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style V7 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style V8 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-一切可观察者——一处物理结构、一笔市场成交价、一条决定论方程，或一个私人概念——皆落在一次既成跨越的决定性一侧。在每一条既定规律与每一份可转移索取权背后，都立着那道任何封闭公式既无法封口、也无法独自跨越的开放边界。价值既不从自主运转的方程中涌出，也不在对称均衡里静候认领；它萌生于活生生的心智跨越不连续性、从开放潜在跃入明确区分之处，在那里付出不可逆的代价（`+1`）凿刻出物理不对称，并隔着由此生发的落差与其他中心相遇。下一个可观察者，连同它所发起的每一重不对称，既不候在固定的过往之中，也不待于一部完备的定律之下——它就在流动的第一人称前沿成形，在那里，主观选择跃入决定性，并径直认领随之而来的后果。
+一切可观察者——一处物理结构、一笔市场成交价、一条决定论方程，或一个私人概念——皆落在一次既成跨越的决定性一侧。在每一条既定规律与每一份可转移索取权背后，都立着那道任何封闭公式既无法封口、也无法独自跨越的开放边界。价值既不从自主运转的方程中涌出，也不闭合为对称均衡；它萌生于活生生的心智跨越不连续性、从开放潜在跃入明确区分之处，在那里付出不可逆的代价（`+1`）凿刻出物理不对称，并隔着由此生发的落差与其他中心相遇。下一个可观察者，连同它所发起的每一重不对称，既不候在固定的过往之中，也不待于一部完备的定律之下——它就在流动的第一人称前沿成形，在那里，主观选择跃入决定性，并径直认领随之而来的后果。
 
-Everything observable—a physical structure, a market price, a deterministic equation, or a private concept—sits on the determinate side of a crossing already made. Behind every settled regularity and every transferable claim stands the open boundary that no closed formula can seal or traverse on its own. Value neither pours out of autonomous equations nor waits inside a symmetric equilibrium; it originates where a living Mind crosses the discontinuity from open potentiality into a definite distinction, pays the irreversible cost (`+1`) to carve a physical asymmetry, and meets other centers across the resulting differentials. The next observable, and every asymmetry it initiates, awaits neither a fixed past nor a completed law—it forms at the moving first-person edge where subjective choice leaps into determinacy and claims the consequences that follow.
+Everything observable—a physical structure, a market price, a deterministic equation, or a private concept—sits on the determinate side of a crossing already made. Behind every settled regularity and every transferable claim stands the open boundary that no closed formula can seal or traverse on its own. Value neither pours out of autonomous equations nor closes into a symmetric equilibrium; it originates where a living Mind crosses the discontinuity from open potentiality into a definite distinction, pays the irreversible cost (`+1`) to carve a physical asymmetry, and meets other centers across the resulting differentials. The next observable, and every asymmetry it initiates, awaits neither a fixed past nor a completed law—it forms at the moving first-person edge where subjective choice leaps into determinacy and claims the consequences that follow.
