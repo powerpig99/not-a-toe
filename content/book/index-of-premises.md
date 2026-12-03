@@ -1646,7 +1646,7 @@ Stoicism presumes the ruling faculty that is one's own finds proper expression o
 
 The subjective theory of value places value in the valuations of living minds, which is of use, since first-person value has no outside scale; it reaches its boundary once value is recorded as a storable quantity and IOUs, money and assets are taken for wealth itself, when they are only lagging records left by temporal delay and wealth lies in people's real-time capability to create.
 
-→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/)
+→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
 
 ### 技术封建主义 / Techno-Feudalism
 `经济 / Economic`
@@ -3277,7 +3277,7 @@ The felt loss of curiosity presumes that the generative tendency declines with a
 
 Classical determinism takes macroscopic predictability as nature's foundational law; macroscopic determinacy is the aggregate signature of single-step openness—the 1/√N smoothing of transitions and free variables into low-dimensional ensemble outlines—which stays precise for populations while losing purchase where a single step is taken, and once asked to account for its own origin from within forces a dilemma between an unexplained finite boundary (or breakdown singularity) and a completed actual infinity.
 
-→ [确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism](../../posts/determinism-is-the-statistical-signature-of-micro-indeterminism/) · [阴影与无限 / The Shadow and the Infinite](../../posts/the-shadow-and-the-infinite/) · [当电子开始思考 / When Electrons Think](../../posts/when-electrons-think/) · [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/) · [决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality](../../posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality/)
+→ [确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism](../../posts/determinism-is-the-statistical-signature-of-micro-indeterminism/) · [阴影与无限 / The Shadow and the Infinite](../../posts/the-shadow-and-the-infinite/) · [当电子开始思考 / When Electrons Think](../../posts/when-electrons-think/) · [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/) · [决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality](../../posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
 
 ### 自上而下因果性 / Top-Down Causation
 `科学 / Scientific`
@@ -4879,7 +4879,7 @@ Professional education presumes that mastering transferable skills secures endur
 
 Hard determinism presumes that intelligible causation must follow repeatable deterministic chains and equates any departure from determinism with blind randomness; effective for isolating macroscopic invariants in controlled experiments, it reaches its boundary at the singular act, where one crossing registers from within as subjective choice and from without, at the resolution limit, as indeterminism, and at the deterministic claim itself, where arguing that conscious agency is an illusion determined by non-conscious precursors already exercises the semantic discrimination it declares absent.
 
-→ [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism](../../posts/determinism-is-the-statistical-signature-of-micro-indeterminism/) · [自由意志的自否自由 / The Freedom of Will to Deny Itself](../../posts/the-freedom-of-will-to-deny-itself/)
+→ [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism](../../posts/determinism-is-the-statistical-signature-of-micro-indeterminism/) · [自由意志的自否自由 / The Freedom of Will to Deny Itself](../../posts/the-freedom-of-will-to-deny-itself/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
 
 ### 无条件的爱 / Unconditional Love
 `哲学 / Philosophical`
@@ -5357,3 +5357,12 @@ AI model moats presume that competitive boundaries act as static fortresses—ei
 Classical resolutions of the liar paradox and Russell's paradox ban unrestricted self-reference or stratify language into object-language and metalanguage tiers (Russell's type theory, Tarski's hierarchy), which is of use in preserving consistency and keeping syntactic levels cleanly separated within formal logic; they reach their boundary when that level separation is treated as a wall sealing a closed system against a pathological exception rather than marking the opening where form meets meaning and the truth of each layer can be spoken only from a higher layer.
 
 → [AGI的预设与来自外部的视角 / The Presumption of AGI and the View from Outside](../../posts/the-presumption-of-agi-and-the-view-from-outside/) · [连续性作为建模的权宜之计 / The Continuum is a Modeling Convenience](../../posts/the-continuum-is-a-modeling-convenience/)
+
+### 信息不对称 / Information Asymmetry
+`经济 / Economic`
+
+信息不对称分析将缔约各方之间知识分布的不均建模为交易摩擦、逆向选择或信号成本，在有界市场中用于设计披露规则、质保与核验机制颇有助益；一旦将假想的对称信息均衡抬升为经济秩序的基准、把每一处信息落差都框定为有待消除的缺陷，便到达了边界，从而遮蔽了自先决开放跨越而来的非均匀区分如何发起创造价值的物理不对称，并驱动各中心之间的交换。
+
+Information asymmetry analysis models uneven distribution of knowledge across contracting parties as transaction friction, adverse selection, or signaling cost, which is of use in designing disclosure rules, warranties, and verification inside bounded markets; it reaches its boundary when a hypothetical symmetric-information equilibrium is elevated into the baseline of economic order and every informational differential is framed as a defect to eliminate, obscuring how non-uniform distinctions crossing from prior openness initiate value-creating physical asymmetry and propel exchange across centers.
+
+→ [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
