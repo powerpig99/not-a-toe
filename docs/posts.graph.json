@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-03T19:08:52.552Z",
+    "generated_at": "2026-12-03T21:02:03.597Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -248,6 +248,7 @@
       "content/posts/the-balcony-disciplinary-overstep-and-the-unproxyable-act.md": "7ff6afd58c2d",
       "content/posts/the-bank-shot-and-the-magic-trick.md": "48ef2c7bd8f8",
       "content/posts/the-belief-in-utopia-is-the-path-to-dystopia.md": "8144f26d4e34",
+      "content/posts/the-binary-of-egg-and-wall.md": "1bbaaf6c1898",
       "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "437fd0f25522",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
@@ -499,14 +500,14 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "f1e39c343d30",
-      "content/book/index-of-premises.md": "4a56ba637dcc",
+      "content/book/index-of-premises.md": "dfe4f91bbafd",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "9351550fc27c",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "eccaadfbe9d4",
-      "content/book/morality.md": "5e71f313d135",
+      "content/book/morality.md": "ae08acb5d52e",
       "content/book/physics.md": "e218252c34ac",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "d37a7cb0470b",
@@ -514,16 +515,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 488,
-      "edges": 15418,
-      "unique_directed": 7586,
+      "posts": 489,
+      "edges": 15444,
+      "unique_directed": 7599,
       "missing_targets": 0,
-      "one_way": 1818,
+      "one_way": 1831,
       "isolated": 0,
-      "posts_with_outbound": 488,
+      "posts_with_outbound": 489,
       "book_pages": 16,
-      "book_edges": 1827,
-      "posts_reached_by_book": 488
+      "book_edges": 1834,
+      "posts_reached_by_book": 489
     }
   },
   "hubs_in": [
@@ -537,7 +538,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 121
+      "in_degree": 122
     },
     {
       "slug": "openness-is-consistency",
@@ -561,7 +562,7 @@
     },
     {
       "slug": "ownership-and-self-worthiness",
-      "in_degree": 61
+      "in_degree": 62
     },
     {
       "slug": "causality-stays-at-the-edge-that-steers",
@@ -1052,7 +1053,7 @@
       "path": "content/posts/agency-contradiction-and-the-relocation-of-power.md",
       "title": "能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power",
       "hash": "eaadfa355d33",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 24,
       "links_out": [
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
@@ -3648,7 +3649,7 @@
       "path": "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md",
       "title": "善恶是硬币的两面与那一刀 / Good and Evil Are the Two Sides of the Coin and the Cut",
       "hash": "14faa72aa2b5",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 15,
       "links_out": [
         "evil-as-the-minds-own-creation",
@@ -4158,7 +4159,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 121,
+      "in_degree": 122,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -4990,7 +4991,7 @@
       "path": "content/posts/moral-language-as-projection.md",
       "title": "道德语言作为投影 / Moral Language as Projection",
       "hash": "ce16717ab85f",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 12,
       "links_out": [
         "ones-potential-as-threat-or-inspiration",
@@ -5014,7 +5015,7 @@
       "path": "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md",
       "title": "道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom",
       "hash": "bfd3e1d8da89",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 18,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -5839,7 +5840,7 @@
       "path": "content/posts/ownership-and-self-worthiness.md",
       "title": "自我价值感与所有权 / Ownership and Self-Worthiness",
       "hash": "cd1875cb6ca7",
-      "in_degree": 61,
+      "in_degree": 62,
       "out_degree": 57,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
@@ -6101,7 +6102,7 @@
       "path": "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md",
       "title": "政客是责任扩散的显性症状 / Politicians Are Visible Symptoms of Responsibility Diffusion",
       "hash": "f3f2eff5b8ac",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 19,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -7370,7 +7371,7 @@
       "path": "content/posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony.md",
       "title": "审美的自动扶梯与阳台的忧郁 / The Aesthetic Escalator and the Melancholy of the Balcony",
       "hash": "8c529cbcbda1",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 14,
       "links_out": [
         "judgment-is-not-a-stock",
@@ -7649,6 +7650,31 @@
         "the-source-of-all-harm",
         "the-utility-men-of-progress",
         "your-codebase-is-memory"
+      ]
+    },
+    {
+      "id": "post:the-binary-of-egg-and-wall",
+      "kind": "post",
+      "slug": "the-binary-of-egg-and-wall",
+      "path": "content/posts/the-binary-of-egg-and-wall.md",
+      "title": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look",
+      "hash": "1bbaaf6c1898",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "the-residue-of-exercise-and-the-stabilization-of-politics",
+        "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+        "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+        "agency-contradiction-and-the-relocation-of-power",
+        "moral-language-dilutes-the-feedback-that-scales-freedom",
+        "moral-language-as-projection",
+        "ownership-and-self-worthiness",
+        "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
+        "the-mirror-handshake-of-power",
+        "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
+        "individual-choices-as-the-only-causal-levers",
+        "the-moral-reversal-and-the-scripted-subject",
+        "the-name-revolution-files-a-life-as-evidence"
       ]
     },
     {
@@ -10685,7 +10711,7 @@
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
       "hash": "3fdbf6e17ecc",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 10,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -10799,7 +10825,7 @@
       "path": "content/posts/the-moral-reversal-and-the-scripted-subject.md",
       "title": "道德倒错与被脚本化的主体 / The Moral Reversal and the Scripted Subject",
       "hash": "bd310f1afc83",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 11,
       "links_out": [
         "the-name-revolution-files-a-life-as-evidence",
@@ -10872,7 +10898,7 @@
       "path": "content/posts/the-name-revolution-files-a-life-as-evidence.md",
       "title": "革命之名把生活收成证据 / The Name Revolution Files a Life as Evidence",
       "hash": "857fb92e6fb8",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 14,
       "links_out": [
         "the-mind-as-vector-and-coordinate-system",
@@ -11720,7 +11746,7 @@
       "path": "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md",
       "title": "行使的残余与政治的稳定 / The Residue of Exercise and the Stabilization of Politics",
       "hash": "f05119489494",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 5,
       "links_out": [
         "sovereignty-essay",
@@ -13979,7 +14005,7 @@
       "path": "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md",
       "title": "止步于评判，是认知的歧途 / Stopping at Judgment Is a Wrong Turn of Cognition",
       "hash": "aac811eff28a",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 14,
       "links_out": [
         "the-paradoxical-nature-of-bystander-insights",
@@ -62918,6 +62944,162 @@
       "label": "Your Codebase Is Memory"
     },
     {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
+      "rel": "points_to",
+      "label": "行使的残余与政治的稳定"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "rel": "points_to",
+      "label": "政客是责任扩散的显性症状"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
+      "rel": "points_to",
+      "label": "The Residue of Exercise and the Stabilization of Politics"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "rel": "points_to",
+      "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+      "rel": "points_to",
+      "label": "善恶是硬币的两面与那一刀"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+      "rel": "points_to",
+      "label": "Good and Evil Are the Two Sides of the Coin and the Cut"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "agency-contradiction-and-the-relocation-of-power",
+      "rel": "points_to",
+      "label": "能动性、矛盾与权力的移置"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "agency-contradiction-and-the-relocation-of-power",
+      "rel": "points_to",
+      "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "rel": "points_to",
+      "label": "道德语言稀释自由复利的反馈"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "rel": "points_to",
+      "label": "Moral Language Dilutes the Feedback That Scales Freedom"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "moral-language-as-projection",
+      "rel": "points_to",
+      "label": "道德语言作为投影"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "moral-language-as-projection",
+      "rel": "points_to",
+      "label": "Moral Language as Projection"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "自我价值感与所有权"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
+      "rel": "points_to",
+      "label": "止步于评判，是认知的歧途"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "Ownership and Self-Worthiness"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
+      "rel": "points_to",
+      "label": "Stopping at Judgment Is a Wrong Turn of Cognition"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "权力的镜像握手"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "The Mirror Handshake of Power"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
+      "rel": "points_to",
+      "label": "审美的自动扶梯与阳台的忧郁"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
+      "rel": "points_to",
+      "label": "The Aesthetic Escalator and the Melancholy of the Balcony"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-moral-reversal-and-the-scripted-subject",
+      "rel": "points_to",
+      "label": "道德倒错与被脚本化的主体"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-name-revolution-files-a-life-as-evidence",
+      "rel": "points_to",
+      "label": "革命之名把生活收成证据"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-moral-reversal-and-the-scripted-subject",
+      "rel": "points_to",
+      "label": "The Moral Reversal and the Scripted Subject"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-name-revolution-files-a-life-as-evidence",
+      "rel": "points_to",
+      "label": "The Name Revolution Files a Life as Evidence"
+    },
+    {
       "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "to": "the-twin-paradox-and-the-hidden-observer",
       "rel": "points_to",
@@ -106681,8 +106863,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "4a56ba637dcc",
-        "out_degree": 488
+        "hash": "dfe4f91bbafd",
+        "out_degree": 489
       },
       {
         "id": "book:intelligence",
@@ -106744,8 +106926,8 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与共情陷阱 / Moral Boundaries and the Empathy Trap",
-        "hash": "5e71f313d135",
-        "out_degree": 31
+        "hash": "ae08acb5d52e",
+        "out_degree": 32
       },
       {
         "id": "book:physics",
@@ -108029,6 +108211,12 @@
         "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "rel": "collects",
         "label": "涌现的伪因果 / The Pseudo-Causality of Emergence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
       },
       {
         "from": "book:index-of-premises",
@@ -112274,6 +112462,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "how-to-fix-your-whole-life-in-one-split-second",
         "rel": "collects",
         "label": "如何在一瞬间修正你的整个人生 / How to Fix Your Whole Life in One Split Second"
@@ -112337,6 +112531,12 @@
         "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "rel": "collects",
         "label": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
       },
       {
         "from": "book:index-of-premises",
@@ -113216,6 +113416,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-causal-inversion-of-partnership",
         "rel": "collects",
         "label": "契约的因果倒置 / The Causal Inversion of Partnership"
@@ -113906,6 +114112,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "residual-individualism",
         "rel": "collects",
         "label": "剩余个人主义 / Residual Individualism"
@@ -114575,6 +114787,12 @@
         "to": "held-beliefs-and-the-non-updating-of-world-models",
         "rel": "collects",
         "label": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
       },
       {
         "from": "book:index-of-premises",
@@ -116837,6 +117055,12 @@
         "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
         "rel": "collects",
         "label": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards"
+      },
+      {
+        "from": "book:morality",
+        "to": "the-binary-of-egg-and-wall",
+        "rel": "collects",
+        "label": "鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look"
       },
       {
         "from": "book:physics",

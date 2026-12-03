@@ -43,3 +43,4 @@ The essays here trace how externalized virtue turns into its opposite, how emoti
 - [审美的自动扶梯与阳台的忧郁 / The Aesthetic Escalator and the Melancholy of the Balcony](../../posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony/)
 - [叛逆是症状而非属性 / Rebellion as Symptom, Not Property](../../posts/rebellion-as-symptom-not-property/)
 - [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
+- [鸡蛋与墙的二分维持了不必继续看的位置 / The Binary of Egg and Wall Maintains the Position of Not Continuing to Look](../../posts/the-binary-of-egg-and-wall/)
