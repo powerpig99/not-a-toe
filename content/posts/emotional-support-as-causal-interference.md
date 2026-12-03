@@ -8,9 +8,9 @@ Emotional support targets the felt state rather than the conditions that produce
 
 ## 一、 机制 / 1. The Mechanism
 
-情感支持作用于接收者的感受状态——苦恼、情绪，以及困难在主观层面的登记。它的直接效果是调节这一登记。看清这一点，它在更大过程中的位置便一目了然：它作用于观察所持有的下游结果，而非产生这一结果的条件。
+情感支持针对接收者的感受状态——苦恼、情绪，以及困难在主观层面的登记。接收者若承接这份支持，它的直接效果便是调节这一登记。看清这一点，它在更大过程中的位置便一目了然：它作用于观察所持有的下游结果，而非产生这一结果的条件。
 
-Emotional support targets the recipient’s felt state — distress, emotion, the subjective register of difficulty. Its direct effect is modulation of that register. Once that is seen, its place in larger process is clear: it acts on what observation holds, not on the conditions that produced it.
+Emotional support targets the recipient’s felt state — distress, emotion, the subjective register of difficulty. Where the recipient takes it up, its direct effect is modulation of that register. Once that is seen, its place in larger process is clear: it acts on what observation holds, not on the conditions that produced it.
 
 当能力与现实的错位引发不适时，这种不适正是因果链条的一环。它向习惯、模型、技能和决策施压。从外部减轻这种感受状态，便消解或削弱了这股压力。原有的条件因此更可能维持原状，因为作用于其上的一股力量被缓冲或转移了。情感支持并非没有触动因果，而是通过管控结果来替代源头的解决，从而改变了整个拓扑结构。正如[你的代码库即是记忆](../your-codebase-is-memory/)在过往区分层层堆叠的残余中所追踪的，真正能改变下一段轨迹的，是在习惯与技能的现行构型不再与当下感知自洽之处将其当场重切；倘若只去缓冲或安抚感受层面的登记，却让承重的检查点原封不动，便等于保留了生成摩擦的约束条件。
 
@@ -23,8 +23,8 @@ flowchart TD
     subgraph S_Interference["因果干扰（结果管控回路）"]
         direction TB
         M1["能力与现实错位<br/>（生成条件）"] --> D1["不适感受<br/>（下游主观登记）"]
-        D1 --> E1["外部情感支持<br/>（缓冲感受状态）"]
-        E1 --> P1["重组压力被削弱<br/>（生成条件得以延续）"]
+        D1 --> E1["外部情感支持<br/>（提供感受状态缓冲）"]
+        E1 -.->|"当接收者倚靠这层缓冲时"| P1["重组压力被削弱<br/>（生成条件得以延续）"]
         P1 --> M1
     end
     subgraph S_NonReplacement["非替代（直接因果接触）"]
@@ -53,8 +53,8 @@ flowchart TD
     subgraph S_Interference["Causal Interference (Effect-Management Loop)"]
         direction TB
         M1["Capacity-Reality Mismatch<br/>(Generating Condition)"] --> D1["Felt Discomfort<br/>(Downstream Register)"]
-        D1 --> E1["External Emotional Support<br/>(Dampens Felt State)"]
-        E1 --> P1["Reorganizing Pressure Weakened<br/>(Generating Condition Persists)"]
+        D1 --> E1["External Emotional Support<br/>(Offers Felt-State Buffering)"]
+        E1 -.->|"Where recipient relies on buffer"| P1["Reorganizing Pressure Weakened<br/>(Generating Condition Persists)"]
         P1 --> M1
     end
     subgraph S_NonReplacement["Non-Replacement (Direct Causal Contact)"]
@@ -78,17 +78,17 @@ flowchart TD
 
 ## 二、 在育儿中 / 2. In Parenting
 
-孩子通过接触自己能够承受的后果，逐步建立起内部的调节结构。当孩子本可以自行消化某个后果，父母却主动递上情感支持时，父母便替孩子正在发育的系统背负了本属于它的那部分负荷。孩子获得了宽慰，却没有在内部生成相应的回应机制。那些唯有经历这一生成过程才能长出的内在结构，便会因此单薄或滞后。退后一步而不撤回关切的支持，正是[当被需要不再是尺度](../when-need-stops-being-the-measure/)所刻画的状态。
+孩子通过接触自己能够承受的后果，逐步建立起内部的调节结构。当孩子本可以自行消化某个后果，父母却递上情感支持时，父母便介入进来，去替孩子正在发育的系统吸纳本属于它的那部分负荷。孩子若倚靠这层缓冲垫而非亲身穿越后果，便会获得宽慰却未在内部生成相应的回应机制，那些唯有经历这一生成过程才能长出的内在结构，也随之单薄或滞后。退后一步而不撤回关切的支持，正是[当被需要不再是尺度](../when-need-stops-being-the-measure/)所刻画的状态。
 
-Children form internal regulatory structure through contact with consequences they can carry. When a parent supplies emotional support where the child could process the consequence, the parent carries part of the load that belongs to the child’s developing system. The child receives relief without generating the corresponding internal response. Structures that form only through that generation stay thin or delayed. Support that can step back without withdrawing care is what [When Need Stops Being the Measure](../when-need-stops-being-the-measure/) describes.
+Children form internal regulatory structure through contact with consequences they can carry. When a parent supplies emotional support where the child could process the consequence, the parent steps in to absorb part of the load that belongs to the child’s developing system. Where the child leans on that cushion instead of working through the consequence, the child receives relief without generating the corresponding internal response, and structures that form only through that generation stay thin or delayed. Support that can step back without withdrawing care is what [When Need Stops Being the Measure](../when-need-stops-being-the-measure/) describes.
 
 避免这种替代的做法，是只承担孩子尚无法承受的部分——即负荷超出容量过远、后续处理尚无法通过孩子自身的心智运转的时刻。这并不是一套刻意锻造品格或抗挫力的训练方案，而是拒绝用干预去替代一个已在展开的发育过程。父母并不编写孩子的主体性；父母只是停止用外部调节去取代它，把应对后果的练习留在孩子手里，正如[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)在各类外部限制中所追踪的那样。
 
 What avoids the substitution is carrying only what the child cannot yet carry — capacity exceeded so far that further processing cannot yet run through the child’s own mind. This is not a program of building character or resilience. It is refusal to replace a developmental process already under way. The parent does not author the child’s agency. They stop replacing it with external regulation, keeping the practice of navigating consequences with the child as [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/) traces across external limits.
 
-父母无法把孩子塑造成任何预设的样子。任何旨在塑造结果的尝试——无论是情绪缓冲、方向操盘，还是沉重的引导——都会把父母的偏好强行塞进孩子的进程。有两种操作会斩断同一条因果链：替孩子背负他本可承受的后果，以及把不属于孩子的东西强加于他。两者都打断了行动与结果的直接接触，而内部归因正是在这种接触中生长出来的。在孩子尚不具备承载力的狭窄边界之外，剩下的功课便是不替代：保留与现实直接接触的通道，让孩子借由这种接触生长出内在结构。心智与心智之间，只有可供取用的留痕；没有任何一个心智能够替另一个心智完成回路的闭合。[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)剖析的正是披着育儿外衣的这一截断，而[引导不是占有](../guidance-is-not-ownership/)则针对决定论式的越俎代庖划出了同一道治理边界。正如[成功之后的育儿谬误](../the-fallacy-of-post-success-parenting/)所详述，替孩子扫清道路上一切摩擦的父母，实施的也是同一种因果干扰。
+父母无法把孩子塑造成任何预设的样子。任何旨在塑造结果的尝试——无论是情绪缓冲、方向操盘，还是沉重的引导——都会把父母的偏好插在孩子与当下照面之间。有两种操作会干扰同一条因果链：介入吸纳孩子本可承受的后果，以及把不属于孩子的负荷压到他身上。孩子若倚靠这层垫子，或承接了这份外部负荷，两者便会缓冲或遮蔽行动与结果的直接接触，而内部归因正是在这种接触中生长出来的。在孩子尚不具备承载力的狭窄边界之外，剩下的功课便是不替代：保留与现实直接接触的通道，让孩子借由这种接触生长出内在结构。心智与心智之间，只有可供取用的留痕；没有任何一个心智能够替另一个心智完成回路的闭合。[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)正是披着育儿外衣的这一剖切，而[引导不是占有](../guidance-is-not-ownership/)则针对决定论式的越俎代庖划出了同一道治理边界。正如[成功之后的育儿谬误](../the-fallacy-of-post-success-parenting/)所详述，替孩子扫清道路上一切摩擦的父母，实施的也是同一种因果干扰。
 
-Parents cannot make children into anything. Any attempt to shape outcomes — emotional buffering, steering, heavy guidance — inserts the parent’s preferences into the child’s process. Two operations cut the same chain: taking on what the child could carry, and loading the child with what is not theirs. Both interrupt the action-result contact that internal attribution grows from. What remains past the narrow limit of unreadiness is non-replacement: contact with reality left available so the child can form structure through it. Between minds there is only what is available to be taken up; no mind completes another’s return. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) is that cut under parenting costume, and [Guidance Is Not Ownership](../guidance-is-not-ownership/) traces the same governance boundary against deterministic usurpation. Parents who clear every friction from a child’s path commit the same interference, as [The Fallacy of Post-Success Parenting](../the-fallacy-of-post-success-parenting/) details.
+Parents cannot make children into anything. Any attempt to shape outcomes — emotional buffering, steering, heavy guidance — interposes the parent’s preferences between the child and the encounter. Two operations interfere with the same chain: stepping in to absorb what the child could carry, and pressing onto the child loads that are not theirs. Where the child relies on that cushion or takes on that external load, both buffer or obscure the action-result contact that internal attribution grows from. What remains past the narrow limit of unreadiness is non-replacement: contact with reality left available so the child can form structure through it. Between minds there is only what is available to be taken up; no mind completes another’s return. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) is that cut under parenting costume, and [Guidance Is Not Ownership](../guidance-is-not-ownership/) traces the same governance boundary against deterministic usurpation. Parents who clear every friction from a child’s path commit the same interference, as [The Fallacy of Post-Success Parenting](../the-fallacy-of-post-success-parenting/) details.
 
 当对感受状态的管控被固化为先验前提，在接触发生之前就预先重排了整个场域——以至于连克制情绪调节的动作本身都被直接解读为伤害——这种替代就不再是偶发的，而是结构性的。[当效果主宰了框架的叙事](../when-the-effect-authors-the-frame/)展现的，正是同一拓扑结构以先验框架面目出现的形态。
 
@@ -110,9 +110,9 @@ In such relationships, support remains possible but secondary and occasional. It
 
 ## 四、 常见反驳 / 4. Common Pushbacks
 
-那种认为幼儿或陷入困扰的成年人需要“情绪共同调节”的主张，把容量的临时恢复与持续的越位替代混为一谈。在急性过载时刻，短暂的共同调节能够腾出足够的边界，让处理过程重新回到当事人自身的心智运转。然而，日常绝大多数情感支持都发生在这个极限之外，实际起到的作用是一再替代内在的生长。
+那种认为幼儿或陷入困扰的成年人需要“情绪共同调节”的主张，把容量的临时恢复与持续的越位替代混为一谈。在急性过载时刻，短暂的共同调节能够腾出足够的边界，让处理过程重新回到当事人自身的心智运转。然而，日常绝大多数情感支持都发生在这个极限之外，凡是被倚靠之处，实际起到的作用便是一再替代内在的生长。
 
-The claim that young children or distressed adults require emotional co-regulation confuses temporary restoration of capacity with ongoing substitution. Brief co-regulation in acute overwhelm can free enough boundary for processing to resume through that person’s own mind. Most emotional support occurs outside that limit and functions as repeated replacement of internal development.
+The claim that young children or distressed adults require emotional co-regulation confuses temporary restoration of capacity with ongoing substitution. Brief co-regulation in acute overwhelm can free enough boundary for processing to resume through that person’s own mind. Most emotional support occurs outside that limit and, where relied on, functions as repeated replacement of internal development.
 
 依恋研究被用来为随时响应的情绪抚慰辩护。但它所追踪的是照料行为的一致性与可靠性——即通过稳定的在场，塑造出可预期的环境模式——而非把情绪调节当作核心机制。一位父母或伴侣，在克制多余情绪调节的同时，始终可靠地尊重对方正在形成或已经具备的承载力，依然提供了支撑安全连接所需的稳定性。共振并不要求替对方完成回路的闭合。
 
@@ -132,9 +132,9 @@ The strongest objection is experiential: declining emotional support in the mome
 
 No general criteria or external method can fix readiness or boundaries in advance. Such criteria would be another layer of intervention — a framework standing apart from this situation with these people. Discernment occurs only in the direct encounter.
 
-付诸实践的是不替代：不是把一套“不干预技巧”固定为新的身份标签，而是持续地把对方能够承载的部分留给对方自己去扛。经过一次次具体实践，能够观察到的，是对方独立处理后果的能力逐渐增强；对于那些本无须调节的结果，自己想要插手调节的自动化冲动也会随之减弱。这种转变并不来自更高明的技巧，而是来自始终拒绝用外部管控去替代他人与现实的直接接触。
+付诸实践的是不替代：不是把一套“不干预技巧”固定为新的身份标签，而是持续地把对方能够承载的部分留给对方自己去扛。经过一次次具体实践，能够观察到的，是面对那些本无须调节的结果时，自己想要插手调节的自动化冲动随之减弱——而对方若直面留给自己的后果，而非另寻一层缓冲，其独立应对的能力也会逐渐增强。这种转变并不来自更高明的技巧，而是来自始终拒绝用外部管控去替代他人与现实的直接接触。
 
-What is practiced is non-replacement: not installing a technique of non-interference as a new standing identity, but continuing to leave with the other what they can carry. Across repeated instances, what becomes observable is strengthening of the other’s independent handling of consequences and weakening of the automatic urge to regulate effects that do not require regulation. That shift does not come from better methods. It comes from consistent refusal to substitute external management for the other’s contact with reality.
+What is practiced is non-replacement: not installing a technique of non-interference as a new standing identity, but continuing to leave with the other what they can carry. Across repeated instances, what becomes observable is weakening of the automatic urge to regulate effects that do not require regulation — and, where the other person meets the consequences left with them rather than seeking another buffer, strengthening of their independent handling. That shift does not come from better methods. It comes from consistent refusal to substitute external management for the other’s contact with reality.
 
 无论在育儿还是成人关系中，情感支持依然可以作为偶发的行动而存在。改变的是它的地位：它不再是关系中默认的或结构性的连接方式，充其量只是当负荷超出容量过远、当事人自身的心智尚无法自行运转处理时的一种临时举措。如此一来，关系或成长过程便围绕着独立承载力与主动选择的互赖来展开，而非围绕着对感受的持续调节。[疗愈打开反馈回路](../therapy-opens-the-feedback-loop/)剖析的正是同一拓扑结构的职业化形态——一个付费引入的第三方，专门用来让内部登记变得更容易忍受，而生成摩擦的源头条件却大多未被重新回溯。[财富转移政策与价格下限中的原因错置](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/)则是同一几何结构在薪资与转移支付外衣下的翻版：把测得的结果立为杠杆，压制相对信号，从而摊薄了技能的积累。[同情是缺乏清晰时的占位符](../sympathy-is-a-placeholder-for-lack-of-clarity/)揭示的是其安慰性标签的一面：提供者将自身强烈的情绪反应误作已经完成的接触，而非尚未走完的观察。一旦把结果当成先于原因的东西来对待，因果干扰便开始了；而[非万物之理](../not-a-theory-of-everything/)从源头上排除了这种倒置。
 

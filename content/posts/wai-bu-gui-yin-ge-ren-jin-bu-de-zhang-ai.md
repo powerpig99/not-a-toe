@@ -2,9 +2,9 @@
 
 *行动的抓手只在内部；差距一旦归于外部，就失去被自己改变的可能 / The grip for action is only inside; a gap attributed outside loses the chance of being changed from within.*
 
-人的进步，更准确地说是自我迭代，不是卡在能力、资源、环境或运气上。它卡在一处：外部归因。把条件升格为命运，抓手就从内部移走了。育儿把同一个机制做成对孩子内部归因的扰乱：替孩子承担他本可以承担的，或让他承担本不属于他的。父母真正能给的，只有更多的选择，以及不徒增干扰；用力管好自己，给孩子机会把解释权也收回到自己手里。
+人的进步，更准确地说是自我迭代，不是卡在能力、资源、环境或运气上。它卡在一处：外部归因。把条件升格为命运，抓手就从内部移走了。育儿把同一个机制做成对孩子内部归因的扰乱：替孩子承担他本可以承担的，或把本不属于他的压到他身上。父母真正能给的，只有更多的选择，以及不徒增干扰；用力管好自己，给孩子机会把解释权也收回到自己手里。
 
-Human progress, or more exactly self-iteration, does not get stuck on ability, resources, environment or luck. It gets stuck in one place: external attribution. Once conditions are raised into destiny, the grip is moved out of the inside. Parenting turns the same mechanism into a disturbance of a child’s inner attribution: carrying for the child what they could carry themselves, or making them carry what was never theirs. What parents can really give is only more options and no added interference; by working hard at managing themselves, they give the child a chance to take the right to interpret back into the child’s own hands as well.
+Human progress, or more exactly self-iteration, does not get stuck on ability, resources, environment or luck. It gets stuck in one place: external attribution. Once conditions are raised into destiny, the grip is moved out of the inside. Parenting turns the same mechanism into a disturbance of a child’s inner attribution: carrying for the child what they could carry themselves, or pressing them to carry what was never theirs. What parents can really give is only more options and no added interference; by working hard at managing themselves, they give the child a chance to take the right to interpret back into the child’s own hands as well.
 
 ## 一、 抓手只在内部 / 1. The Grip Exists Only Inside
 
@@ -26,7 +26,7 @@ Talent, circumstance, opportunity and systems are all only conditions, and so ar
 
 The part a person can really move has only ever been this one place: how what happens to oneself is interpreted, and what one chooses to do now on the basis of that interpretation.
 
-[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)是同一次归位：条件是场域，不是替下一步供给原因的第二个作者。[人生是一个持续的自我迭代过程](../ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng/)是同一处截断：误差停在“外部给定”上，回不到可更新的权重。[你的代码库即是记忆](../your-codebase-is-memory/)把同一道区分延伸到一切累积的痕迹：内部归因把此刻的习惯、技能与外置的记忆代码库都当作自己过往切分留下的检查点——因此每当现实产生阻力，随时可以重描、修剪与改写——而外部归因则把检查点锁死为别人的过错，让陈旧的框架原封不动。[关于归因](../guan-yu-gui-yin/)是同一种外置停在一个显眼节点上的样子。[封闭框定与选择权的缩减](../closed-framing-and-the-reduction-of-optionality/)追溯了一旦把条件或此刻的技能水平持守为封闭上限，求而不得会如何展开：力气花在重复同一种行动形式上，以确证壁垒；而把它们当作开放的起始位置，则会改变下一步，让选择权得以延续。
+[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)是同一次归位：条件是场域，不是替下一步供给原因的第二个作者；[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)则在“时代”“社会”与系统上追溯了同一道不对称：成形的宏观模式只作为参照进入场域，从不强制下一次选择。[人生是一个持续的自我迭代过程](../ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng/)是同一处截断：误差停在“外部给定”上，回不到可更新的权重。[你的代码库即是记忆](../your-codebase-is-memory/)把同一道区分延伸到一切累积的痕迹：内部归因把此刻的习惯、技能与外置的记忆代码库都当作自己过往切分留下的检查点——因此每当现实产生阻力，随时可以重描、修剪与改写——而外部归因则把检查点锁死为别人的过错，让陈旧的框架原封不动。[关于归因](../guan-yu-gui-yin/)是同一种外置停在一个显眼节点上的样子。[封闭框定与选择权的缩减](../closed-framing-and-the-reduction-of-optionality/)追溯了一旦把条件或此刻的技能水平持守为封闭上限，求而不得会如何展开：力气花在重复同一种行动形式上，以确证壁垒；而把它们当作开放的起始位置，则会改变下一步，让选择权得以延续。
 
 ```mermaid
 flowchart TD
@@ -55,7 +55,7 @@ flowchart TD
     style I2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-[Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) is the same return to place: conditions are field, not a second author supplying the cause of the next step. [Life as a Continuous Process of Self-Iteration](../ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng/) is the same cut-off: the error stops at “externally given” and never returns to the weights that can be updated. [Your Codebase Is Memory](../your-codebase-is-memory/) extends the same distinction to every accumulated trace: internal attribution treats one’s present habits, skills, and externalized codebase of memory as checkpoints left by one’s own prior cuts—and therefore open to re-tracing, pruning, and revision whenever reality pushes back—whereas external attribution locks the checkpoint as someone else’s fault and leaves the stale framing untouched. [On Attribution](../guan-yu-gui-yin/) is the same externalizing as it comes to rest on a conspicuous node. [Closed Framing and the Reduction of Optionality](../closed-framing-and-the-reduction-of-optionality/) traces how seeking without finding unfolds once conditions or present skill levels are held as a closed limit: effort is spent repeating the same form of action to confirm the barrier, whereas treating them as an open starting position varies the next step and continues optionality.
+[Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) is the same return to place: conditions are field, not a second author supplying the cause of the next step, and [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/) traces the same asymmetry for “the times,” “society,” and systems: formed macro patterns enter only as references in the field and never compel the next choice. [Life as a Continuous Process of Self-Iteration](../ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng/) is the same cut-off: the error stops at “externally given” and never returns to the weights that can be updated. [Your Codebase Is Memory](../your-codebase-is-memory/) extends the same distinction to every accumulated trace: internal attribution treats one’s present habits, skills, and externalized codebase of memory as checkpoints left by one’s own prior cuts—and therefore open to re-tracing, pruning, and revision whenever reality pushes back—whereas external attribution locks the checkpoint as someone else’s fault and leaves the stale framing untouched. [On Attribution](../guan-yu-gui-yin/) is the same externalizing as it comes to rest on a conspicuous node. [Closed Framing and the Reduction of Optionality](../closed-framing-and-the-reduction-of-optionality/) traces how seeking without finding unfolds once conditions or present skill levels are held as a closed limit: effort is spent repeating the same form of action to confirm the barrier, whereas treating them as an open starting position varies the next step and continues optionality.
 
 ```mermaid
 flowchart TD
@@ -94,17 +94,17 @@ The trouble in parenting lies not in methods that are not advanced enough, but i
 
 There are two common ways of doing it.
 
-一是替孩子承担他本可以自己承担的。过度保护、包办、抢先解决，等于在反复告诉孩子：“你做不到，也不需要做到。”他的行动与结果之间的直接接触被打断，内部归因就失去了借以形成的摩擦。[作为因果干扰的情感支持](../emotional-support-as-causal-interference/)是同一种替换：外部的调节替掉了孩子自己与后果的接触。[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)追溯了同一种抢先接手：父母把孩子的行为当作自己要解决的问题，将权衡取舍的练习拉到父母一侧。
+一是替孩子承担他本可以自己承担的。过度保护、包办、抢先解决，等于在反复告诉孩子：“你做不到，也不需要做到。”他的行动与结果之间的直接接触被打断，便缓冲了内部归因借以形成的外部摩擦。[作为因果干扰的情感支持](../emotional-support-as-causal-interference/)是同一种替换：外部的调节替掉了孩子自己与后果的接触。[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)追溯了同一种抢先接手：父母把孩子的行为当作自己要解决的问题，将权衡取舍的练习拉到父母一侧。
 
-The first is carrying for the child what they could carry themselves. Overprotecting, doing everything for them, solving problems before they arise, all keep telling the child: “You can’t do it, and you don’t need to.” Direct contact between their actions and the results is interrupted, leaving inner attribution without the friction through which it forms. [Emotional Support as Causal Interference](../emotional-support-as-causal-interference/) is the same replacement: outside regulation takes the place of the child’s own contact with consequence. [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/) traces the same preemption when parents treat the child’s behavior as their own problem to solve, pulling the practice of weighing trade-offs onto the parent’s side.
+The first is carrying for the child what they could carry themselves. Overprotecting, doing everything for them, solving problems before they arise, all keep telling the child: “You can’t do it, and you don’t need to.” Direct contact between their actions and the results is interrupted, buffering the external friction through which inner attribution forms. [Emotional Support as Causal Interference](../emotional-support-as-causal-interference/) is the same replacement: outside regulation takes the place of the child’s own contact with consequence. [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/) traces the same preemption when parents treat the child’s behavior as their own problem to solve, pulling the practice of weighing trade-offs onto the parent’s side.
 
-二是让孩子承担本不属于他的。把父母的焦虑、情绪与未完成的欲望投射过去，等于在告诉他：“你的价值取决于别人的心情和期待。”他开始用外部的标准定义自己，内在的驱力逐渐萎缩。[当效果主宰了框架的叙事](../when-the-effect-authors-the-frame/)是同一个先验：把登记到的东西当成下一步的作者。
+二是将本不属于孩子的压到他身上。把父母的焦虑、情绪与未完成的欲望投射过去，等于在告诉他：“你的价值取决于别人的心情和期待。”孩子若接过这套框架，便开始用外部的标准定义自己，内在的驱力逐渐萎缩。[当效果主宰了框架的叙事](../when-the-effect-authors-the-frame/)是同一个先验：把登记到的东西当成下一步的作者。
 
-The second is making the child carry what was never theirs. Projecting the parents’ anxiety, moods and unfinished desires onto the child amounts to telling them: “Your worth depends on other people’s moods and expectations.” The child begins to define themselves by outside standards, and the inner drive slowly withers. [When the Effect Authors the Frame](../when-the-effect-authors-the-frame/) is the same prior: what registers is taken for the author of the next step.
+The second is pressing the child to carry what was never theirs. Projecting the parents’ anxiety, moods and unfinished desires onto the child amounts to telling them: “Your worth depends on other people’s moods and expectations.” Where the child takes up that framing, they begin to define themselves by outside standards, and the inner drive slowly withers. [When the Effect Authors the Frame](../when-the-effect-authors-the-frame/) is the same prior: what registers is taken for the author of the next step.
 
-这两种操作，让孩子试探性的自驱力得不到练习，注意力也一点一点转向外部。
+在这两种操作之下，孩子若倚靠这份庇护或接过这些外部标准，试探性的自驱力便得不到练习，注意力也一点一点转向外部。
 
-Both ways leave the child’s tentative self-drive unpracticed, turning attention bit by bit outward.
+Under both operations, where the child leans on that sheltering or takes up those outside standards, their tentative self-drive goes unpracticed and attention turns bit by bit outward.
 
 ## 四、 个体的自驱力经不起平均 / 4. Individual Self-Drive Cannot Be Averaged
 
