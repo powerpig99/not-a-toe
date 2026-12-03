@@ -12,9 +12,9 @@ Education begins as an open exploration of the patterns of reality, yet institut
 
 At the origin of the Mind, learning and discovery never arise to conquer another person.
 
-观察一个尚未被正规学校教育规训的孩子：当她蹲在泥地上追随一只搬运草籽的蚂蚁，或是把木块一层层搭高、再看着它们在重力下坍塌时，她的注意力正与那片疆域直接接触。她唯一对话的对象，是不可穷尽的物理世界：重力、摩擦、结构平衡、代谢节律。在行动与后果之间，没有评分量表、及格百分位或监考官的介入。在每一次试错中，心智登记下实在那不随意愿转移的阻力，并在追踪其模式的过程中，不断叠加自身的区分容量。
+观察一个尚未采纳正规学校记分卡的孩子：当她蹲在泥地上追随一只搬运草籽的蚂蚁，或是把木块一层层搭高、再看着它们在重力下坍塌时，她的注意力正与那片疆域直接接触。她唯一对话的对象，是不可穷尽的物理世界：重力、摩擦、结构平衡、代谢节律。在行动与后果之间，没有评分量表、及格百分位或监考官的介入。在每一次试错中，心智登记下实在那不随意愿转移的阻力，并在追踪其模式的过程中，不断叠加自身的区分容量。
 
-Watch a child who has not yet been conditioned by formal schooling: when she crouches in the dirt to follow an ant carrying a seed, or when she stacks wooden blocks only to watch them tumble under gravity, her attention is in direct contact with the territory. Her sole interlocutor is the inexhaustible physical world: gravity, friction, structural equilibrium, metabolic rhythm. No rubrics, passing percentiles, or proctors stand between the act and its consequence. In every trial and error, the Mind registers the unyielding resistance of reality and, in tracing its patterns, compounds its own capacity to distinguish.
+Watch a child who has not yet adopted the scorecards of formal schooling: when she crouches in the dirt to follow an ant carrying a seed, or when she stacks wooden blocks only to watch them tumble under gravity, her attention is in direct contact with the territory. Her sole interlocutor is the inexhaustible physical world: gravity, friction, structural equilibrium, metabolic rhythm. No rubrics, passing percentiles, or proctors stand between the act and its consequence. In every trial and error, the Mind registers the unyielding resistance of reality and, in tracing its patterns, compounds its own capacity to distinguish.
 
 这同样是科学发现的火种。无论是在修道院花园里清点皱粒豌豆的孟德尔，还是在专利局书桌旁推演电动力学对称性的爱因斯坦，第一人称观察原点都直接朝向未知。在探索者与反常现象之间，没有行政委员会充当中介。不因主观愿望而退让的阻力是唯一的检验，因果是唯一的法则。
 
@@ -32,7 +32,7 @@ flowchart TD
     S_Original ==>|"制度捕获与标量压缩"| S_Inverted
     subgraph S_Inverted["【制度化倒置：低维竞技场】"]
         direction TB
-        Student["受规训的竞争者"]
+        Student["追逐指标的竞争者"]
         OtherPeers["狭窄跑道上的同侪对手"]
         Register["低维标量寄存器<br/>（分数、百分位、经费、影响因子）"]
         WarZone["【拥挤的角斗场】<br/>指标最大化，惊异熄灭"]
@@ -67,7 +67,7 @@ flowchart TD
     S_Original ==>|"Institutional Capture & Scalar Compression"| S_Inverted
     subgraph S_Inverted["[Institutional Inversion: Low-Dimensional Arena]"]
         direction TB
-        Student["Conditioned Competitor"]
+        Student["Metric-Chasing Competitor"]
         OtherPeers["Rival Silhouettes on Narrow Track"]
         Register["Low-D Scalar Register<br/>(Grades, percentiles, grants, impact factors)"]
         WarZone["[Crowded Gladiator Arena]<br/>Metrics maximized, wonder extinguished"]
@@ -104,7 +104,7 @@ Why does institutionalizing education and science so reliably invert their direc
 
 The mechanism lies in the **limits of administrative scaling and informational compression**.
 
-任何大规模行政机构若要跨越庞大的人群与时间跨度进行协调，都必须将活动压缩为标准化、可重复的标记。官僚机构无法直接登记一个孩子注意力中闪现的好奇火花，也无法读取一位研究者在独处中检验假说时不言自明的严谨。高维的认知共鸣、隐性技艺与结构性突破是连续且依赖具体语境的，无法被原封不动地录入集中化的账本。
+任何大规模行政机构若要跨越庞大的人群与时间跨度进行协调，都必须将活动压缩为标准化、可重复的标记。官僚机构无法直接登记一个孩子注意力中闪现的好奇火花，也无法读取一位研究者在独处中检验假说时无言的严谨。高维的认知共鸣、隐性技艺与结构性突破是连续且依赖具体语境的，无法被原封不动地录入集中化的账本。
 
 ```mermaid
 flowchart TD
@@ -194,7 +194,7 @@ When the aim of schooling shifts from tracing the patterns of reality to outrank
 
 Mathematics took shape as a precise language for geometry, transformation, and symmetry; physics as an inquiry into the interaction of matter and energy; history as a tracing of human causal chains. Each discipline opens a distinct window onto high-dimensional reality. Yet inside the standardized arena, **every discipline is stripped of the problem that gave rise to it and reduced to a catalog of exam routines.**
 
-在这条流水线上，如果一个学生被某个方程背后的机制所吸引，停下来花三个小时去检验它的边界，评分进度表就会惩罚这次绕行：那三个小时本可以用来刷完十套标准化题集。以优化排位为目标的体制把行动与直接后果之间的紧耦合回路掩埋在标准化评分量表与统一进度之下（这正是[人工智能为何正在暴露现代学校教育的致命缺陷](../school_essay_final/)所剖析的结构性缺陷），于是剧本之外的好奇被登记为负资产，停下来理解疆域本身，成了拖慢提分速度的累赘。
+在这条流水线上，如果一个学生被某个方程背后的机制所吸引，停下来花三个小时去检验它的边界，评分进度表就会惩罚这次绕行：那三个小时本可以用来刷完十套标准化题集。以优化排位为目标的体制把行动与直接后果之间的紧耦合回路掩埋在标准化评分量表与统一进度之下（这正是[人工智能为何正在暴露现代学校教育的致命缺陷](../school_essay_final/)所剖析的结构性缺陷），于是剧本之外的好奇被登记为负资产，停下来理解疆域本身，成了拖慢提分速度的累赘。这些评分量表与进度安排严格作为宏观参照进入场域，塑形制度内的代价与回报，而非施加强制：凡是学习者与家庭把这张记分卡视作约束之处，零和竞赛便得以生根。
 
 ```mermaid
 flowchart TD
@@ -212,11 +212,11 @@ flowchart TD
     subgraph S_Arena["【倒置竞争：一维走廊里的零和摩擦】"]
         direction TB
         ExamRegister["【低维标量寄存器】<br/>标准化评分表、正态曲线、百分位排名"]
-        StudentA["学生甲（受规训的竞争者）"]
-        StudentB["学生乙（受规训的竞争者）"]
+        StudentA["学生甲（追逐指标的竞争者）"]
+        StudentB["学生乙（追逐指标的竞争者）"]
         ZeroSumResult["【零和瓶颈博弈】<br/>压倒同侪，惊异熄灭"]
-        ExamRegister ==>|"强制指标规训"| StudentA
-        ExamRegister ==>|"强制指标规训"| StudentB
+        ExamRegister ==>|"被视作约束的指标参照"| StudentA
+        ExamRegister ==>|"被视作约束的指标参照"| StudentB
         StudentA --> ZeroSumResult
         StudentB --> ZeroSumResult
     end
@@ -232,7 +232,7 @@ flowchart TD
     style ZeroSumResult fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Along this conveyor belt, if a student becomes fascinated by the mechanism behind an equation and pauses for three hours to test its boundary, the grading schedule penalizes the detour: those three hours could have been spent drilling ten standardized problem sets. By burying the tight loop between action and direct consequence beneath standardized rubrics and uniform pacing—the structural flaw [Why AI Is Exposing the Fatal Flaw in Modern Schooling](../school_essay_final/) dissects—a rank-optimizing regime registers unscripted curiosity as a liability, turning the pause to understand the territory into a drag on score velocity.
+Along this conveyor belt, if a student becomes fascinated by the mechanism behind an equation and pauses for three hours to test its boundary, the grading schedule penalizes the detour: those three hours could have been spent drilling ten standardized problem sets. By burying the tight loop between action and direct consequence beneath standardized rubrics and uniform pacing—the structural flaw [Why AI Is Exposing the Fatal Flaw in Modern Schooling](../school_essay_final/) dissects—a rank-optimizing regime registers unscripted curiosity as a liability, turning the pause to understand the territory into a drag on score velocity. Those rubrics and pacing schedules enter strictly as a macro reference patterning institutional costs and rewards rather than compulsion: the zero-sum race takes hold wherever learners and families treat that scorecard as binding.
 
 ```mermaid
 flowchart TD
@@ -250,11 +250,11 @@ flowchart TD
     subgraph S_Arena["[Inverted Competition: Zero-Sum Friction in a 1D Corridor]"]
         direction TB
         ExamRegister["[Low-Dimensional Scalar Register]<br/>Standardized rubrics, bell curves, percentile rank"]
-        StudentA["Student A (Conditioned Competitor)"]
-        StudentB["Student B (Conditioned Competitor)"]
+        StudentA["Student A (Metric-Chasing Competitor)"]
+        StudentB["Student B (Metric-Chasing Competitor)"]
         ZeroSumResult["[Zero-Sum Bottleneck Game]<br/>Outrank peers, wonder extinguished"]
-        ExamRegister ==>|"Forced metric conditioning"| StudentA
-        ExamRegister ==>|"Forced metric conditioning"| StudentB
+        ExamRegister ==>|"Metric reference treated as binding"| StudentA
+        ExamRegister ==>|"Metric reference treated as binding"| StudentB
         StudentA --> ZeroSumResult
         StudentB --> ZeroSumResult
     end
@@ -274,9 +274,9 @@ flowchart TD
 
 The same compression reshapes relations between learners: in open inquiry, peers are fellow travelers, each bringing back observations from a different angle of the frontier; in the institutional arena, **every peer is structurally positioned as a rival for a fixed quota.**
 
-由于评分曲线与录取名额分配的是固定的百分位，另一个学生的高分直接缩窄了剩余的席位。本可探索正交维度的诸多心智，被压缩进同一条排位走廊。理解麦克斯韦方程组的对称性并不会产生任何制度信号，除非它能转化为比邻座同学高出三分的分差。
+由于评分曲线与录取名额分配的是固定的百分位，另一个学生的高分直接缩窄了剩余的席位。当学习者把这些固定百分位采纳为自身尺度时，本可探索正交维度的诸多心智，便将各自的轨迹压缩进同一条排位走廊。理解麦克斯韦方程组的对称性并不会产生任何制度信号，除非它能转化为比邻座同学高出三分的分差。
 
-Because grading curves and admission quotas allocate fixed percentiles, another student's high score directly narrows the remaining slots. Minds capable of exploring orthogonal dimensions are compressed into a single ranking corridor. Understanding the symmetry of Maxwell's equations yields no institutional signal unless it translates into a margin of three points over the classmate at the next desk.
+Because grading curves and admission quotas allocate fixed percentiles, another student's high score directly narrows the remaining slots. Where learners adopt those fixed percentiles as their measure, Minds capable of exploring orthogonal dimensions compress their trajectories into a single ranking corridor. Understanding the symmetry of Maxwell's equations yields no institutional signal unless it translates into a margin of three points over the classmate at the next desk.
 
 本为延展心智触角而设的制度化学校教育，最终运作成了一座分拣磨坊——**将开放的探索裁剪成恰好塞进机读记分卡固定格位的形状**。
 
@@ -372,7 +372,7 @@ Under the rule of "Publish or Perish," researchers are evaluated as piecework pr
 
 ### 2. 风险规避与对异见的清洗 / 2. Risk-Aversion and the Purge of Heterodoxy
 
-奠基性的突破始于修正既有前提。然而在由共识委员会主导的基金评审制度下，**一份申请能否获批经费，恰恰取决于那些其既有框架正被该申请所挑战的专家是否批准。** 在主流范式内修修补补的稳妥变体能够顺利过审，而质疑基础假设的工作则在实验尚未启动前就因断绝资源而枯竭。
+奠基性的突破始于修正既有前提。然而在由共识委员会主导的基金评审制度下，**一份申请挑战的是哪些专家的既有框架，它的经费恰恰就取决于这些专家是否批准。** 在主流范式内修修补补的稳妥变体能够顺利过审，而质疑基础假设的工作则在实验尚未启动前就因断绝资源而枯竭。
 
 Foundational breakthroughs begin by revising accepted premises. Yet under a grant-review system governed by consensus committees, **a proposal's funding depends on the approval of the very specialists whose established framework it challenges.** Safe, incremental variations on prevailing paradigms pass review smoothly, while work that questions foundational assumptions is starved of resources before an experiment can be run.
 
@@ -472,7 +472,7 @@ External diplomas, grades, peer reviews, and titles function as administrative p
 
 ### 2. 寻求会“反咬”的摩擦 / 2. Seek Friction That Bites Back
 
-开放探求与排位表演之间的区分，体现在反馈的来源上：**信号究竟来自现象那不退让的阻力，还是来自评估者的认可？** 引擎能否运转、代码能否编译并通过边界测试、疗法能否遏制疾病、证明能否严丝合缝地成立——这些来自无法被奉承或游说的媒介。至于主管是否满意、委员会是否授予名次，则是行政剧场内部的社会信号。对照会反咬的阻力进行校准，才能磨砺心智的因果触角。
+开放探求与排位表演之间的区分，体现在反馈的来源上：**信号究竟来自现象那不退让的阻力，还是来自评估者的认可？** 引擎能否运转、代码能否编译并通过边界测试、疗法能否遏制疾病、证明能否严丝合缝地成立——这些回应来自无法被奉承或游说的媒介。至于主管是否满意、委员会是否授予名次，则是行政剧场内部的社会信号。对照会反咬的阻力进行校准，才能磨砺心智的因果触角。
 
 The distinction between open inquiry and positional performance shows up in the source of the feedback: **does the signal return from the unyielding resistance of the phenomenon, or from the approval of an evaluator?** Whether an engine runs, whether code compiles and passes its edge cases, whether a treatment halts a disease, or whether a proof holds without a gap—these are responses from a medium that cannot be flattered or lobbied. Whether a supervisor is pleased or a committee awards a rank is a social signal inside an administrative theater. Calibrating against resistance that bites back is what sharpens a Mind's causal reach.
 
