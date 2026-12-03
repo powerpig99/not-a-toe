@@ -35,10 +35,10 @@ flowchart TD
     subgraph S_Split["返回信号的分岔登记"]
         direction TB
         D_Alibi["可重置的沙箱托词：自我形象防御将缺陷记作机器狡黠"]
-        P_Impact["不可逆的物质撞击：动量与碰撞迫使因果归属回到源头"]
+        P_Impact["不可逆的物质撞击：动量与碰撞剥去托词，留下毫无缓冲的失效"]
         R_Revise["主权统御：认领信号并退后一步修订前提"]
         D_Alibi -.->|"被物质质量戳破"| P_Impact
-        P_Impact --> R_Revise
+        P_Impact -.->|"不留修辞掩护；修订仍是操作者的抉择"| R_Revise
     end
     M2 ==>|"提供不完备的规则"| A1
     A2 ==>|"返回边界失效"| D_Alibi
@@ -74,10 +74,10 @@ flowchart TD
     subgraph S_Split["Divergent Registration of the Returning Signal"]
         direction TB
         D_Alibi["Resettable Sandbox Alibi: Self-image defense scores defect as machine cunning"]
-        P_Impact["Irreversible Physical Impact: Momentum & crash force causal ownership home"]
+        P_Impact["Irreversible Physical Impact: Momentum & crash strip away alibis and leave failure unbuffered"]
         R_Revise["Sovereign Orchestration: Claims signal & steps back to revise premise"]
         D_Alibi -.->|"Exposed by physical mass"| P_Impact
-        P_Impact --> R_Revise
+        P_Impact -.->|"Leaves no rhetorical cover; revision stays the operator's choice"| R_Revise
     end
     M2 ==>|"Supplies incomplete rules"| A1
     A2 ==>|"Returns boundary failure"| D_Alibi
@@ -120,9 +120,9 @@ In unbroken causality, agency never departs from the living Mind, because [Intel
 
 Under the weight of irreversible physical action, Tesla's engineering discipline of honing systems in real-world transit reveals its structural distinctness. When a veteran machine learning scientist remarks that Tesla's engineers are the only ones he would trust with his life, he points to two divergent paradigms. Mainstream labs can contest marginal accuracy gains across academic datasets and benchmark leaderboards, because a 99.9% score suffices for publication and capital valuation; yet in open vehicular transit, the remaining 0.1% unmodeled failure translates directly into physical ruin. Entrusting life to a system shifts the evaluative scale from symbolic win rates inside a closed projection to zero-tolerance causal resilience at the contact surface.
 
-这解释了为何单靠仿真永远无法锻造出自动驾驶能力。模拟器只是在运行人类架构师早已形式化的物理近似公式；它是在预设假设之内玩抛接球。模拟器内部渲染出的任何边缘工况，都是工程师已经知道如何参数化的场景。然而，在数十亿英里的实际道路通行中，开放场域呈现出的恰恰是任何有限规格说明都未曾预料的长尾组合：穿过盐雾折射的斜阳、沥青积水上的霓虹倒影、横穿车道翻滚的碎屑，以及异常驾驶者微妙的犹疑。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，代码库、评测框架与模型权重皆是早先区分的层叠残余——这层记忆保持着早先切口的形状，却不会自行发起下一次切分，使任何以之为条件的运行停留在既有轨迹之内，直到前沿处的心智重新切分当下检查点。拒绝封闭图表的安逸、坚持庞大实体车队的实际里程，将当前检查点直接暴露在毫无缓冲的摩擦之下，迫使掌舵边缘的人类工程师登记下残余不再与现场接触相融贯的每一次接管，并就地重新切分模型。
+这解释了为何单靠仿真永远无法锻造出自动驾驶能力。模拟器只是在运行人类架构师早已形式化的物理近似公式；它是在预设假设之内玩抛接球。模拟器内部渲染出的任何边缘工况，都是工程师已经知道如何参数化的场景。然而，在数十亿英里的实际道路通行中，开放场域呈现出的恰恰是任何有限规格说明都未曾预料的长尾组合：穿过盐雾折射的斜阳、沥青积水上的霓虹倒影、横穿车道翻滚的碎屑，以及异常驾驶者微妙的犹疑。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，代码库、评测框架与模型权重皆是早先区分的层叠残余——这层记忆保持着早先切口的形状，却不会自行发起下一次切分，使任何以之为条件的运行停留在既有轨迹之内，直到前沿处的心智重新切分当下检查点。拒绝封闭图表的安逸、坚持庞大实体车队的实际里程，将当前检查点直接暴露在毫无缓冲的摩擦之下，一旦残余不再与现场接触相融贯，便不留任何修辞掩护；身处掌舵边缘、选择在开放通行中维持运行的工程师，登记下每一次接管，并就地重新切分模型。
 
-This explains why simulation alone can never forge autonomous driving capability. A simulator is software executing physical approximations that human architects have already formalized; it plays catch within prescribed assumptions. Any edge case rendered inside a simulator is a scenario an engineer already knew how to parameterize. Across billions of miles of physical transit, however, the open field presents long-tail combinations that no finite specification anticipated: oblique sunlight refracted through salt spray, neon reflections upon pooling asphalt, debris tumbling across lanes, and the subtle hesitation of erratic drivers. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, codebases, evaluation harnesses, and model weights are stacked residues of prior distinctions—memory that holds the shape of earlier cuts without initiating the next one, keeping any run conditioned on it inside the prior trajectory until a Mind at the edge re-cuts the present checkpoint. Rejecting the comfort of closed charts and insisting upon vast physical fleet mileage exposes the current checkpoint directly to unbuffered friction, forcing the human engineers at the steering edge to register every disengagement where the residue stops cohering with live contact and re-cut the model in place.
+This explains why simulation alone can never forge autonomous driving capability. A simulator is software executing physical approximations that human architects have already formalized; it plays catch within prescribed assumptions. Any edge case rendered inside a simulator is a scenario an engineer already knew how to parameterize. Across billions of miles of physical transit, however, the open field presents long-tail combinations that no finite specification anticipated: oblique sunlight refracted through salt spray, neon reflections upon pooling asphalt, debris tumbling across lanes, and the subtle hesitation of erratic drivers. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, codebases, evaluation harnesses, and model weights are stacked residues of prior distinctions—memory that holds the shape of earlier cuts without initiating the next one, keeping any run conditioned on it inside the prior trajectory until a Mind at the edge re-cuts the present checkpoint. Rejecting the comfort of closed charts and insisting upon vast physical fleet mileage exposes the current checkpoint directly to unbuffered friction, leaving no rhetorical cover when the residue stops cohering with live contact; engineers at the steering edge who choose to keep operating in open transit register every disengagement and re-cut the model in place.
 
 ## 五、 现实作为终极基准 / 5. Reality as the Ultimate Benchmark
 
