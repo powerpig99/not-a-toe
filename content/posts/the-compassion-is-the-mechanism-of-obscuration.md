@@ -45,11 +45,12 @@ flowchart TD
     end
     subgraph S_Charity["坍缩的慈善干预"]
         direction TB
-        Intercept["外部转移截获后果信号"]
-        Msg["替代信号：纠偏的位点在别处"]
+        Intercept["外部转移缓冲后果信号"]
+        Msg["替代信号：将纠偏位点呈现为在别处"]
         Moral["自我封闭的道德框架：慈悲遮蔽依赖"]
         Persist["持续的失能为进一步干预提供正当性"]
-        Intercept --> Msg --> Moral --> Persist
+        Intercept --> Msg --> Moral
+        Moral -.->|"当受助者倚靠这层缓冲时"| Persist
     end
     Act -.->|"信号尚未被读取，症状已被缓解"| Intercept
     style S_Loop fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -76,11 +77,12 @@ flowchart TD
     end
     subgraph S_Charity["Collapsed Charitable Intervention"]
         direction TB
-        Intercept["External Transfer Intercepts Consequence Signal"]
-        Msg["Replacement Signal: Locus of Correction Is Elsewhere"]
+        Intercept["External Transfer Buffers Consequence Signal"]
+        Msg["Replacement Signal: Locus of Correction Presented as Elsewhere"]
         Moral["Self-Sealing Moral Frame: Compassion Obscures Dependency"]
         Persist["Perpetuated Incapacity Justifies Further Intervention"]
-        Intercept --> Msg --> Moral --> Persist
+        Intercept --> Msg --> Moral
+        Moral -.->|"Where recipient relies on cushion"| Persist
     end
     Act -.->|"Symptom alleviated before signal is read"| Intercept
     style S_Loop fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -98,9 +100,9 @@ flowchart TD
 
 Charity intervenes at the consequence stage, alleviating the signal before it can be read. The agent's action no longer produces its natural feedback; in its place arrives a different signal altogether—that someone else helped you. This replacement signal carries information not about the agent's own action-consequence relationship, but about dependency, announcing that the locus of correction lies elsewhere.
 
-对于主体性而言，这种干预是反信息的。受助者失去了通往反馈的入口，而唯有那种反馈才能促成慈善声称要支持的自我纠偏；慈善缓解症状越有效，它对纠偏回路的阻断就越深入——正如[能动性、复利与 AI 封建之争](../agency-compounding-and-the-argument-over-ai-feudalism/)所推导的，这种干预在垫高静态起始截距（`I₀`）的同时，压平了随时间复利累积能力的自主学习斜率。[解放的言辞始于定义囚禁](../liberation-rhetoric-begins-by-defining-captivity/)追踪了披着解放外衣的同一种错位：延续被分配给了发言者的裁决，而自我定义的杠杆却只留在那个不断延续的边缘上。
+对于主体性而言，这种干预是反信息的。外部转移立刻改变静态起始截距（`I₀`），且慈善缓解症状越有效，就越充分地缓冲即时误差信号、围绕外部援助重塑回报场域，却并不强制受助者的下一步；受助者若倚靠这层缓冲，而不是让直接纠错保持敞开，便失去通往反馈的入口——正是这种反馈促成了慈善声称要支持的自我纠偏——从而打断纠偏回路，压平随时间复利累积能力的自主学习斜率，正如[能动性、复利与 AI 封建之争](../agency-compounding-and-the-argument-over-ai-feudalism/)所推导的。[解放的言辞始于定义囚禁](../liberation-rhetoric-begins-by-defining-captivity/)追踪了披着解放外衣的同一种错位：延续被分配给了发言者的裁决，而自我定义的杠杆却只留在那个不断延续的边缘上。
 
-This intervention is anti-informational with respect to agency. The recipient loses access to the feedback that would enable the self-correction charity claims to support, and the more effectively charity alleviates symptoms, the more thoroughly it disrupts the corrective loop—shifting a static starting intercept (`I₀`) while flattening the self-directed learning slope that compounds capability over time, as [Agency, Compounding, and the Argument Over AI Feudalism](../agency-compounding-and-the-argument-over-ai-feudalism/) derives. [Liberation Rhetoric Begins by Defining Captivity](../liberation-rhetoric-begins-by-defining-captivity/) traces the same displacement in emancipatory dress: continuation is allocated to the speaker's verdict while the lever of self-definition stays only at the edge that continues.
+This intervention is anti-informational with respect to agency. External transfers shift a static starting intercept (`I₀`) at once, and the more effectively charity alleviates symptoms, the more thoroughly it buffers the immediate error signal and reshapes the payoff field around external aid without compelling the recipient's next move; where the recipient relies on that cushion instead of keeping direct error correction open, they lose access to the feedback that enables the self-correction charity claims to support, disrupting the corrective loop and flattening the self-directed learning slope that compounds capability over time, as [Agency, Compounding, and the Argument Over AI Feudalism](../agency-compounding-and-the-argument-over-ai-feudalism/) derives. [Liberation Rhetoric Begins by Defining Captivity](../liberation-rhetoric-begins-by-defining-captivity/) traces the same displacement in emancipatory dress: continuation is allocated to the speaker's verdict while the lever of self-definition stays only at the edge that continues.
 
 ## 四、 为何升级反而加剧问题 / 4. Why Upgrades Exacerbate
 
@@ -126,9 +128,9 @@ Compassion is not incidental to this arrangement; it is the load-bearing mechani
 
 Remove the narrative of compassion—describe charity simply as resource transfer with its actual feedback consequences—and the arrangement becomes visible as a power relation that sustains itself through the incapacity of its recipients. Because no one would willingly fund that description, compassion serves as the narrative layer that makes the mechanism admirable and mandatory.
 
-“慈善”一词完成了这种坍缩：它将资源转移的机械行为与慈悲的道德框架熔铸得如此紧密，以至于将二者剥离开来感觉像是一场暴力。然而将二者剥离并非暴力，而是澄明。这三重投射皆涌现自不同主体之间同一个自指行动，对它们加以区分，才能让其干涉图样变得清晰可读。在自身框架中倒果为因的慈悲，并未打破[非万物之理](../not-a-theory-of-everything/)所阐明的因果序列；它就在这一序列内部、在过量时滞之下运作，同时阻断了受助者的纠偏回路。
+“慈善”一词完成了这种坍缩：它将资源转移的机械行为与慈悲的道德框架熔铸得如此紧密，以至于将二者剥离开来感觉像是一场暴力。然而将二者剥离并非暴力，而是澄明。这三重投射皆涌现自不同主体之间同一个自指行动，对它们加以区分，才能让其干涉图样变得清晰可读。在自身框架中倒果为因的慈悲，并未打破[非万物之理](../not-a-theory-of-everything/)所阐明的因果序列；它就在这一序列内部、在过量时滞之下运作，缓冲即时误差信号，并在受助者倚靠这层缓冲之处打断纠偏回路。
 
-The word "charity" performs the collapse by fusing the mechanical act of resource transfer with the moral frame of compassion so tightly that separating them feels like an act of violence. Yet separating them is clarity rather than violence. All three projections emerge from the same self-referential act between agencies, and distinguishing them makes their interference pattern legible. Compassion that puts effect before cause in its framing does not break the causal sequence that [Not a Theory of Everything](../not-a-theory-of-everything/) sets out; it operates inside that sequence under excess lag while interrupting the recipient's corrective loop.
+The word "charity" performs the collapse by fusing the mechanical act of resource transfer with the moral frame of compassion so tightly that separating them feels like an act of violence. Yet separating them is clarity rather than violence. All three projections emerge from the same self-referential act between agencies, and distinguishing them makes their interference pattern legible. Compassion that puts effect before cause in its framing does not break the causal sequence that [Not a Theory of Everything](../not-a-theory-of-everything/) sets out; it operates inside that sequence under excess lag, buffering the immediate error signal and interrupting the corrective loop wherever the recipient relies on that cushion.
 
 ## 六、 什么随之消解 / 6. What Dissolves
 

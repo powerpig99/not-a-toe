@@ -1,14 +1,14 @@
 # 福利国家的幻象 / The Welfare State Illusion
 
-*公共成本被摊薄到感觉不到，纳税被放大成牺牲，个人成长所需的反馈回路就被割断 / Public cost diffused until weightless and tax amplified into sacrifice cut the loop personal growth needs.*
+*公共成本的摊薄缓冲了信号；依赖这层缓冲或把纳税当作牺牲，便割断个人成长所需的反馈回路。 / Diffused public cost buffers the signal; relying on that cushion or treating tax as sacrifice cuts the loop personal growth needs.*
 
 生活在现代福利国家里的人，常说服自己高税收是一个文明而互助的社会必要而高尚的代价。这个说法立在两个相扣的错误上：一个是能动性的错配，把国家当作独立的财富生成者；另一个是不对称的认知记账，公共支出被摊薄成可以忽略的个人成本，而交出的税被主观放大成英雄式的道德牺牲。
 
 People living in modern welfare states often persuade themselves that high taxation is the necessary, noble price of a civilised and supportive society. The account rests on two interlocking errors: a misplacement of agency that treats the state as an independent generator of wealth, and an asymmetric cognitive bookkeeping in which public spending is diffused into negligible personal cost while the tax paid is subjectively magnified into a heroic moral sacrifice.
 
-集体机构动用的每一块钱，都先从一个个具体的劳动中取出，经过行政摩擦的损耗；用来长期资助消费超出产出的部分时，它关掉了推动个人能力的那个控制论损失函数。福利国家给受助者带来即时的经济缓解，这是它的用处；它的边界在长期：一个社会潜在财富的压抑，以及自主能动性的逐步萎缩。
+集体机构动用的每一块钱，都先从一个个具体的劳动中取出，经过行政摩擦的损耗；用来长期资助超出产出的消费时，它缓冲了即时的赤字信号，以致受助者只要依赖这层缓冲而非认领底下的差距，推动个人能力的控制论损失函数便会关闭。福利国家给受助者带来即时的经济缓解，这是它的用处；它的边界在长期：一个社会的潜在财富受到压抑，而在回路持续被缓冲之处，自主能动性逐步萎缩。
 
-Every unit of money the collective apparatus deploys is first taken from particular labour and worn down by administrative friction; when it is used to fund, over the long run, consumption beyond production, it switches off the cybernetic loss function that drives personal competence. The welfare state gives recipients immediate financial relief, which is its use; its boundary lies in the long run: the suppression of a society's potential wealth and the gradual atrophy of self-directed agency.
+Every unit of money the collective apparatus deploys is first taken from particular labour and worn down by administrative friction; when used over the long run to fund consumption beyond production, it buffers the immediate deficit signal so that, wherever a recipient relies on that cushion instead of claiming the underlying gap, the cybernetic loss function that drives personal competence switches off. The welfare state gives recipients immediate financial relief, which is its use; its boundary lies in the long run: the suppression of a society's potential wealth and the gradual atrophy of self-directed agency wherever loops stay buffered.
 
 ## 一、 能动性的错配 / 1. The Misplacement of Agency
 
@@ -22,9 +22,9 @@ To look to the state as the author of one's security is to make the misplacement
 
 ## 二、 不对称的记账 / 2. The Asymmetric Bookkeeping
 
-这个幻象为什么带着这样强的情感依附？它靠认知处理公共支出与私人纳税时的一种系统性不对称维持。一方面是公共成本与责任的摊薄：国家宣布一项大规模的新支出，昂贵的基础设施、扩展的社会福利或对外援助，巨大的价格在认知上被除以数千万纳税人；对单个公民来说，任何一项具体计划的边际成本看起来都可以忽略，“每人每天只要几分钱”。经济后果摊在一个匿名的集体身上，个人在成本与后果之间的直接反馈回路就被割断，支出感觉几乎是免费的，生出对集体无限扩张的人为需求。
+这个幻象为什么带着这样强的情感依附？它靠认知处理公共支出与私人纳税时的一种系统性不对称维持。一方面是公共成本与责任的摊薄：国家宣布一项大规模的新支出，昂贵的基础设施、扩展的社会福利或对外援助，巨大的价格在认知上被除以数千万纳税人；对单个公民来说，任何一项具体计划的边际成本看起来都可以忽略，“每人每天只要几分钱”。把经济后果摊在一个匿名的集体身上，会缓冲场域中的即时成本信号；只要个体接受这种稀释后的记账，而非将累积的抽取追溯回自己的账本，成本与后果之间的直接反馈回路便被割断，支出感觉几乎是免费的，并生出对集体无限扩张的人为需求。
 
-Why does this illusion carry such strong emotional attachment? It is maintained by a systemic asymmetry in how cognition processes public spending and private taxation. On one side is the diffusion of public cost and responsibility: when the state announces a large new spending programme, costly infrastructure, an expanded entitlement or foreign aid, the huge price is cognitively divided across tens of millions of taxpayers; to the single citizen the marginal cost of any particular programme looks negligible, "only a few pennies each a day". With the financial consequence spread over an anonymous collective, the individual's direct feedback loop between cost and consequence is cut, the spending feels almost free, and an artificial demand arises for endless collective expansion.
+Why does this illusion carry such strong emotional attachment? It is maintained by a systemic asymmetry in how cognition processes public spending and private taxation. On one side is the diffusion of public cost and responsibility: when the state announces a large new spending programme, costly infrastructure, an expanded entitlement or foreign aid, the huge price is cognitively divided across tens of millions of taxpayers; to the single citizen the marginal cost of any particular programme looks negligible, "only a few pennies each a day". Spreading the financial consequence over an anonymous collective buffers the immediate cost signal in the field; wherever an individual accepts that diluted accounting instead of tracing the cumulative extraction back to their own ledger, the direct feedback loop between cost and consequence is cut, the spending feels almost free, and an artificial demand arises for endless collective expansion.
 
 另一方面是所纳之税在主观上的道德放大。公民交自己那笔不小的税时，一种反向的心理机制起了作用：纳税人不把这笔钱看作每个项目都没经过自己挑选的例行支出，而是把它投射到整个文明上，“我的税在建先进的医院，在照顾穷人，在资助公立学校，在把社会维系在一起”。所纳之税的道德效用在心里被成倍放大，一次法定的财务扣减，变成了公民美德与高尚自我牺牲的徽章——这正是[秩序、剩余与道德拦截](../order-surplus-and-the-moral-intercept/)所追溯的那层道德覆写：把因果权能从生产序列挪到后端的转移极上。于是有了一个政治上的反馈陷阱：每一项集体计划被感知到的成本被摊薄到接近零，纳税带来的主观道德回报被放大到接近无穷；在这种扭曲的记账下，高税收被登记的不是生成能力的流失，而是一笔正义的交易。
 
@@ -42,7 +42,7 @@ flowchart TD
     end
     subgraph S_Loop["割断的回路"]
         direction TB
-        L1["成本与后果不再相连"]
+        L1["持守这套记账之处，反馈回路被割断"]
         L2["对集体扩张的人为需求"]
     end
     P1 --> P2
@@ -77,7 +77,7 @@ flowchart TD
     end
     subgraph S_Loop["The cut loop"]
         direction TB
-        L1["Cost and consequence no longer joined"]
+        L1["Feedback loop cut where this accounting is held"]
         L2["Artificial demand for collective expansion"]
     end
     P1 --> P2
@@ -112,9 +112,9 @@ Deeper than the monetary loss is the dismantling of the cybernetic loss function
 
 The compounding economic cost of the welfare state is not the money listed on the government ledger but the wealth that was prevented from being generated. Ask a heavily taxed person: if that four or five tenths of income in tax stayed in your hands, could you allocate it more effectively and generatively? The options the question points to are plain: invest directly in expanding one's business, upgrading tools and hiring productive people; invest in children's education, apprenticeships in a specialised craft and the development of frontier skills; put capital into high-risk, high-conviction ventures a bureaucratic committee would never approve; give targeted, direct help to people in one's own community, where accountability and feedback loops stay intact.
 
-国家先占了私人的资本分配，就用一个集中的、低信息的官僚垄断，替换了千百万分散的、高信息的、承担后果的选择。结果是社会总的潜在财富与创新速度大幅降低：正如[公共支出不创造资本](../public-spending-does-not-create-capital/)所详述的，表面上舒适而有序，底下能力增长的轨迹却慢了下来；而且正如[私人残差与社会剩余的因果次序](../the-causal-order-of-private-residuals-and-social-surplus/)所追溯的，在源头压缩私人残差会在第 0 步扼杀不确定性下注，从而一并抹去这些下注原本会在下游释放出的庞大得多的社会剩余。
+国家先占了私人的资本分配，就用一个集中的、低信息的官僚垄断，替换了千百万分散的、高信息的、承担后果的选择。结果是社会总的潜在财富与创新速度大幅降低：正如[公共支出不创造资本](../public-spending-does-not-create-capital/)所详述的，表面上舒适而有序，底下能力增长的轨迹却慢了下来；而且正如[私人残差与社会剩余的因果次序](../the-causal-order-of-private-residuals-and-social-surplus/)所追溯的，在源头压缩私人残差会压低相对于风险的预期回报，于是只要净预期收益不再跨过各自门槛，创业者便会在第 0 步放弃不确定性下注——而这些下注原本会在下游释放出庞大得多的社会剩余。
 
-When the state pre-empts private capital allocation, it replaces millions of decentralised, high-information, consequence-bearing choices with a centralised, low-information bureaucratic monopoly. The result is a sharp reduction in a society's total potential wealth and pace of innovation: comfortable and orderly on the surface, while the trajectory of capability growth beneath it slows, as detailed in [Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/), and because compressing the private residual at the source aborts uncertain wagers at Step 0, it erases the far larger downstream social surplus those wagers would have released, as traced in [The Causal Order of Private Residuals and Social Surplus](../the-causal-order-of-private-residuals-and-social-surplus/).
+When the state pre-empts private capital allocation, it replaces millions of decentralised, high-information, consequence-bearing choices with a centralised, low-information bureaucratic monopoly. The result is a sharp reduction in a society's total potential wealth and pace of innovation: comfortable and orderly on the surface, while the trajectory of capability growth beneath it slows, as detailed in [Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/), and because compressing the private residual at the source lowers expected return against risk, entrepreneurs decline uncertain wagers at Step 0 wherever net expected payoff no longer clears their threshold—wagers that would have released the far larger downstream social surplus, as traced in [The Causal Order of Private Residuals and Social Surplus](../the-causal-order-of-private-residuals-and-social-surplus/).
 
 ## 五、 短期的回报与长期的萎缩 / 5. Short-Term Payoffs and Long-Term Atrophy
 
@@ -128,6 +128,6 @@ The welfare state achieves political stability because it creates an immediate, 
 
 This diagnosis is not a political manifesto demanding that the state abolish welfare or legislate in reverse. Looking to political reform for rescue stays inside the same outward paradigm. The state is not an independent actor that can be "fixed"; as [Politicians Are Visible Symptoms of Responsibility Diffusion](../politicians-appear-as-visible-symptoms-of-responsibility-diffusion/) shows, political structures are lagging macroscopic symptoms of aggregated individual choices, and the same assumption that initial allocation rather than ongoing agency decides the outcome recurs in the AI feudalism debate dissected in [Agency, Compounding, and the Argument Over AI Feudalism](../agency-compounding-and-the-argument-over-ai-feudalism/).
 
-留在第一人称可及范围之内的，是回到自己的责任：认出没有哪个集体能生成价值、授予自我价值或书写个人的能动性；不把纳税当作主动的、有后果的生活的替代品；迎着现实直接、不经中介的碰撞，承担自己的成本、债务与产出的全部分量。人的能力，在选择撞上不加缓冲的后果的那条边界上复利，而正如[自我价值、反向财富转移与过去成功的陷阱](../self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/)所追溯的，用转移绕开对自我价值的追求，是把钱当作能动性的来源而非其下游痕迹，从而取代反馈回路、削弱双方的学习；不接受集体缓冲那层舒适麻醉的心智，才能复利累积活态的生成能力、扩展自己的地平线，在因果连续体之内自己作主。
+留在第一人称可及范围之内的，是回到自己的责任：认出没有哪个集体能生成价值、授予自我价值或书写个人的能动性；不把纳税当作主动的、有后果的生活的替代品；迎着现实直接、不经中介的碰撞，承担自己的成本、债务与产出的全部分量。人的能力，在选择撞上不加缓冲的后果的那条边界上复利，而正如[自我价值、反向财富转移与过去成功的陷阱](../self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/)所追溯的，用转移绕开对自我价值的追求，是把钱当作能动性的来源而非其下游痕迹，既削弱施予者自己的回路，又缓冲受助者的反馈信号，以致受助者只要依赖这层缓冲，双方的学习便都会削弱；不接受集体缓冲那层舒适麻醉的心智，才能复利累积活态的生成能力、扩展自己的地平线，在因果连续体之内自己作主。
 
-What remains within first-person reach is a return to one's own responsibility: recognising that no collective can generate value, confer self-worth or write personal agency; not treating tax paid as a substitute for an active, consequential life; meeting reality's direct, unmediated collision and carrying the full weight of one's own costs, debts and output. Human capability compounds at the boundary where choices meet unbuffered consequences, whereas using transfers to bypass the pursuit of self-worthiness treats money as the source of agency rather than its downstream trace, displacing the feedback loop and weakening learning on both sides, as [Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success](../self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/) traces; a Mind that declines the comfortable anaesthesia of the collective buffer compounds living generative capability, widens its horizon and stays self-directed within the causal continuum.
+What remains within first-person reach is a return to one's own responsibility: recognising that no collective can generate value, confer self-worth or write personal agency; not treating tax paid as a substitute for an active, consequential life; meeting reality's direct, unmediated collision and carrying the full weight of one's own costs, debts and output. Human capability compounds at the boundary where choices meet unbuffered consequences, whereas using transfers to bypass the pursuit of self-worthiness treats money as the source of agency rather than its downstream trace, weakening the giver's own loop and buffering the recipient's feedback signal so that learning weakens on both sides wherever the recipient relies on the cushion, as [Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success](../self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/) traces; a Mind that declines the comfortable anaesthesia of the collective buffer compounds living generative capability, widens its horizon and stays self-directed within the causal continuum.
