@@ -12,20 +12,20 @@ A widely circulated report recently praised San Francisco's Alpha School for hav
 
 In my own household, direct practice confirms this structural difference: children spending roughly one hour a day on the adaptive mastery platform MathAcademy, paired with frontier models to unpack theorem proofs and custom problems, build deeper structural comprehension than full school days ever produced, compressing years of curriculum into months and leaving the rest of the day open for independent projects, play, and direct contact with the world. Schools defend their role by invoking structured accountability, social-emotional development, curriculum curation, and credentialing; yet those four functions are distinct problems—knowledge transmission, social coordination, childcare logistics, and qualification signaling—forcibly bundled into a single industrial-era institution whose standardized optimization crowds out the learner's own agency, as [On Education, Resonance, and Giving Someone the Real Thing](../on-education/) traces.
 
-比效率更深一层的，是行动与后果之间的连接究竟遭遇了什么。当心智采取行动，现实在选择、行动与后果的紧耦合闭环中给出即时、无缓冲的反馈，并且心智将这一回返信号认领为自身行动的结果时，能力与判断力随之生长，正如[回返的信号与认领](../the-returning-signal-and-its-claim/)所追溯的那样。大众化学校教育却将这条回路系统性地掩埋在评分量表、统一进度、同辈均值与官僚合规之下——即[教育与科学的倒置](../the-reversal-of-education-and-science/)所追溯的寄存器替代——直到回返信号反映的只是制度的优先级，而非行动本身的后果。松散而失真的反馈诱发了习得性被动，正如[加速的自指回环与自我实现的终结叙事](../the-loop-accelerates/)所剖析的，这不断强化“学习者只是离开制度指令便寸步难行的执行者”这一投射；随后，教育机构又反过来指着这种被诱发的被动，证明学生需要更多外部监管与坐班课时控制，用自身造成的反馈退化来为自身的延续辩护。
+比效率更深一层的，是行动与后果之间的连接究竟遭遇了什么。当心智采取行动，现实在选择、行动与后果的紧耦合闭环中给出即时、无缓冲的反馈，并且心智将这一回返信号认领为自身行动的结果时，能力与判断力随之生长，正如[回返的信号与认领](../the-returning-signal-and-its-claim/)所追溯的那样。大众化学校教育却将这条回路系统性地掩埋在评分量表、统一进度、同辈均值与官僚合规之下——即[教育与科学的倒置](../the-reversal-of-education-and-science/)所追溯的寄存器替代——直到校内的回返信号反映的只是制度的优先级，而非行动本身的后果。这片受阻的信号场严格作为宏观参照进入学习者的环境，塑形代价与回报，而非施加强制，一如[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的：当学习者与家庭将这些松散而失真的信号视作约束时，习得性被动才得以生根，并不断强化“学习者只是离开制度指令便寸步难行的执行者”这一投射，正如[加速的自指回环与自我实现的终结叙事](../the-loop-accelerates/)所剖析的那样。随后，教育机构又反过来指着由此聚合而成的被动状态，以此证明学生需要更多外部监管与坐班课时控制，把在其受阻反馈场下让渡抉择所留下的下游残余，抬升为自身延续的正当理由。
 
 ```mermaid
 flowchart TD
     subgraph S_School["制度捆绑与反馈退化"]
         direction TB
         Bundle["制度强行捆绑：将知识传递、儿童看护与文凭信号合并封装"]
-        Muffle["受阻的行动—结果回路：评分量表与统一进度切断直接反馈，滋生被动依赖"]
+        Muffle["受阻的行动—结果回路：评分量表与统一进度掩埋直接反馈；一旦将其视作约束，被动依赖随之滋生"]
         Bundle --> Muffle
     end
     subgraph S_Edge["信号放大与边缘个性化"]
         direction TB
         Signal["突破噪声底线的信号：通用模型与代码库提供即时校准的反馈"]
-        Unbundle["边缘解绑 (+1)：通过紧耦合反馈构建能力，使制度闸门退回可选工具"]
+        Unbundle["边缘解绑 (+1)：通过紧耦合反馈构建能力，显露出制度闸门本是可选工具"]
         Signal --> Unbundle
     end
     Muffle ==>|"传统机构靠中介变现；通用工具靠收紧耦合增值"| Signal
@@ -37,20 +37,20 @@ flowchart TD
     style Unbundle fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Beneath efficiency lies what happens to the connection between action and consequence. Competence and judgment grow when a mind acts, reality returns immediate, unbuffered feedback in a tight loop of choice, action, and consequence, and the mind claims that returning signal as the outcome of its own act, as [The Returning Signal and Its Claim](../the-returning-signal-and-its-claim/) traces. Mass schooling systematically buries that loop beneath grading rubrics, uniform pacing, cohort averages, and bureaucratic compliance—the register substitution traced in [The Inversion of Education and Science](../the-reversal-of-education-and-science/)—until the returning signal reflects institutional priorities rather than the consequence of the act itself. Loosened, distorted feedback induces learned passivity, reinforcing the projection that the learner is a mere executor who cannot move without institutional direction, as [The Loop Accelerates](../the-loop-accelerates/) traces; the institution then points to that induced passivity as proof that students require ever more external supervision and seat-time control, using the feedback degradation it created to justify its own continuation.
+Beneath efficiency lies what happens to the connection between action and consequence. Competence and judgment grow when a mind acts, reality returns immediate, unbuffered feedback in a tight loop of choice, action, and consequence, and the mind claims that returning signal as the outcome of its own act, as [The Returning Signal and Its Claim](../the-returning-signal-and-its-claim/) traces. Mass schooling systematically buries that loop beneath grading rubrics, uniform pacing, cohort averages, and bureaucratic compliance—the register substitution traced in [The Inversion of Education and Science](../the-reversal-of-education-and-science/)—until the returning signal inside the school reflects institutional priorities rather than the consequence of the act itself. That muffled signal field enters the learner's environment strictly as a macro reference patterning costs and rewards rather than a compulsion, as [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/) traces: learned passivity takes hold where learners and families treat those loosened, distorted signals as binding, reinforcing the projection that the learner is a mere executor who cannot move without institutional direction, as [The Loop Accelerates](../the-loop-accelerates/) traces. The institution then points to the resulting aggregate passivity as proof that students require ever more external supervision and seat-time control, elevating a downstream residue of deferred choices under its muffled feedback field into the justification for its own continuation.
 
 ```mermaid
 flowchart TD
     subgraph S_School["Institutional Bundling and Feedback Degradation"]
         direction TB
         Bundle["Forced Institutional Bundling: Combining instruction, childcare, and credential signaling"]
-        Muffle["Muffled Action-Result Loop: Rubrics and cohort pacing sever direct feedback, breeding passivity"]
+        Muffle["Muffled Action-Result Loop: Rubrics and cohort pacing bury direct feedback; passivity grows where treated as binding"]
         Bundle --> Muffle
     end
     subgraph S_Edge["Signal Amplification and Edge Personalization"]
         direction TB
         Signal["Signal Past the Noise Floor: General models and codebases provide immediate calibrated feedback"]
-        Unbundle["Edge Unbundling (+1): Building capability through tight feedback renders institutional gates optional"]
+        Unbundle["Edge Unbundling (+1): Building capability through tight feedback exposes institutional gates as optional instruments"]
         Signal --> Unbundle
     end
     Muffle ==>|"Legacy institutions monetize mediation; general tools thrive by tightening coupling"| Signal
@@ -68,6 +68,6 @@ flowchart TD
 
 Artificial intelligence did not invent tight feedback loops; it amplified the signal past the institutional noise floor. Preserving direct action-result coupling in education previously required rare filtering cost at the edge—parents who saw through bureaucratic noise, teachers willing to step out of the way, or determined autodidacts. Today, general models paired with evolving externalized repositories as traced in [Your Codebase Is Memory](../your-codebase-is-memory/) raise the signal-to-noise ratio at the substrate level: you ask a question and the system responds at the exact frontier of your current comprehension; you push an inquiry to the bottom and it stays with you; you skip what is already mastered, probe the blind spots where you are stuck, and let scaffolding recede as capability solidifies.
 
-这也揭示了激励几何的结构性反转：传统制度与垂直平台靠在行动与结果之间插入厚重中介来抽取租金——走完了[平台并未漂移，它只是走到了终点](../platform-decision-capture/)所揭示的轨迹——而通用 AI 工具则通过褪去预设剧本、赋能用户边缘端的自适应来获得价值。紧耦合反馈回路依然需要掌舵边缘的判断力，去区分“接收现成答案”与“亲自重走一遍底层结构”——这正是[作业与考试的倒置折射出替代效应](../the-homework-exam-inversion-registers-substitution/)所划出的替代性绕行与辩证性放大之间的分水岭，也是学校从未解决、只用分数和文凭掩盖起来的评估难题。一旦学习建立在行动与后果的直接耦合之上，文凭与体制闸门便从生存必需品还原为按需选配的工具，依赖型制度在信噪比的不对称面前也将失去垄断。
+这也揭示了激励几何的结构性反转：传统制度与垂直平台靠在行动与结果之间插入厚重中介来抽取租金——走完了[平台并未漂移，它只是走到了终点](../platform-decision-capture/)所揭示的轨迹——而通用 AI 工具则通过褪去预设剧本、赋能用户边缘端的自适应来获得价值。紧耦合反馈回路依然需要掌舵边缘的判断力，去区分“接收现成答案”与“亲自重走一遍底层结构”——这正是[作业与考试的倒置折射出替代效应](../the-homework-exam-inversion-registers-substitution/)所划出的替代性绕行与辩证性放大之间的分水岭，也是学校从未解决、只用分数和文凭掩盖起来的评估难题。一旦学习建立在行动与后果的直接耦合之上，文凭与体制闸门——它们从来只是在过滤成本高企时被视作约束的宏观参照，而非生存必需品——便显露为按需取用的可选工具；在信噪比的不对称不断拉大之际，随着已落地的个体抉择不再依从它们，依赖型制度也将失去垄断。
 
-This exposes a structural inversion in incentive geometry: whereas traditional institutions and vertical platforms capture rent by inserting thick mediation between action and outcome—completing the trajectory traced in [The Platform Doesn't Drift, It Completes](../platform-decision-capture/)—general-purpose AI tools gain value by shedding preset scripts to empower adaptation at the user's edge. A tight feedback loop still requires judgment at the steering edge to distinguish between receiving a finished answer and re-tracing the underlying structure for oneself—the dividing line between substitutive bypass and dialectical amplification traced in [The Homework–Exam Inversion Registers Substitution](../the-homework-exam-inversion-registers-substitution/), and an evaluation problem schools never solved, only obscured behind grades and diplomas. Once learning rests on direct coupling between action and consequence, credentials and institutional gates revert from survival necessities into optional instruments selected on demand, and dependency-based institutions lose their monopoly against the asymmetry in signal-to-noise.
+This exposes a structural inversion in incentive geometry: whereas traditional institutions and vertical platforms capture rent by inserting thick mediation between action and outcome—completing the trajectory traced in [The Platform Doesn't Drift, It Completes](../platform-decision-capture/)—general-purpose AI tools gain value by shedding preset scripts to empower adaptation at the user's edge. A tight feedback loop still requires judgment at the steering edge to distinguish between receiving a finished answer and re-tracing the underlying structure for oneself—the dividing line between substitutive bypass and dialectical amplification traced in [The Homework–Exam Inversion Registers Substitution](../the-homework-exam-inversion-registers-substitution/), and an evaluation problem schools never solved, only obscured behind grades and diplomas. Once learning rests on direct coupling between action and consequence, credentials and institutional gates—always macro references treated as binding while filtering costs stayed high rather than survival necessities—stand exposed as optional instruments selected on demand, and dependency-based institutions lose their monopoly as enacted individual choices stop deferring to them across that widening asymmetry in signal-to-noise.
