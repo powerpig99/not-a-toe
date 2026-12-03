@@ -90,9 +90,9 @@ flowchart TD
 
 Why do questions that cannot close in the ultimate sense continue to haunt the sharpest minds instead of bringing work to a halt? Formal science has run on this asymmetry before, and never because its architects restrained themselves to modest heuristics. David Hilbert did not hold completeness open as a provisional ideal; his uncompromising conviction that every mathematical problem admits a final decision—*wir müssen wissen, wir werden wissen*—drove the formalization of axiom systems and inference rules so far that Kurt Gödel could expose internal incompleteness and Alan Turing in 1936 could formalize what a discrete mechanical step is, refuting universal decidability (*Entscheidungsproblem*) while birthing the universal stored-program machine. Fourteen years later, even after Turing set aside "Can machines think?" as too meaningless to merit discussion and replaced it with an operational multi-turn interrogation game, generations of builders pursued that protocol convinced that scaling past it would close machine thought itself. In both episodes, openness operated unconditionally: the ultimate target could never be occupied, yet the conviction that it could be closed generated the exact scaffolding that opened an entire technical field—the receding-horizon dynamic traced in [AGI and ASI Are Temporary Goalposts](../agi-and-asi-are-temporary-goalposts/), where each threshold is projected forward and overtaken by the living edge that draws it, leaving arrival itself forever ahead.
 
-在当代 AI 研究中，这种实践萦绕迫使区分活动走出静态排行榜，进入更高带宽的交互回路。正如[基准刷榜中的封闭实存](../closed-reality-in-benchmark-maxing/)所表明的，针对冻结测试集做优化会将留存快照上的误差压向零，开放工程负载下的失效却不断扩大，同时把彼此正交的要求——歧义处理、状态追踪、动作排序与下游副作用——硬塞进“正确性”这一个标量里。常常正是因为前沿构建者相信内在的交互理解能够被闭合，他们才拒绝止步于孤立答案的通过率，转而把多轮状态变更、未言明预期的漂移、局部信息下的克制，以及一句发话重塑后续选项的方式，折入可执行的环境与奖励设计之中——从参与者与智能体共同变更共享环境状态的双控工具沙箱，到针对未言明用户意图维持竞争性假设的元认知流水线。每一次这样的折入都执行了一次局部切分：它把先前压缩在单一正确性轴上的多项区分重新分开，为工具编排、有状态规划与对话修复释放出独立的边界。
+在当代 AI 研究中，受这类问题萦绕的构建者走出静态排行榜，进入更高带宽的交互回路。正如[基准刷榜中的封闭实存](../closed-reality-in-benchmark-maxing/)所表明的，针对冻结测试集做优化会将留存快照上的误差压向零，开放工程负载下的失效却不断扩大，同时把彼此正交的要求——歧义处理、状态追踪、动作排序与下游副作用——硬塞进“正确性”这一个标量里。常常正是因为前沿构建者相信内在的交互理解能够被闭合，他们才拒绝止步于孤立答案的通过率，转而把多轮状态变更、未言明预期的漂移、局部信息下的克制，以及一句发话重塑后续选项的方式，折入可执行的环境与奖励设计之中——从参与者与智能体共同变更共享环境状态的双控工具沙箱，到针对未言明用户意图维持竞争性假设的元认知流水线。每一次这样的折入都执行了一次局部切分：它把先前压缩在单一正确性轴上的多项区分重新分开，为工具编排、有状态规划与对话修复释放出独立的边界。
 
-In contemporary AI research, that practical haunting forces distinguishing activity out of static leaderboards and into higher-bandwidth interaction loops. As [Closed Reality in Benchmark Maxing](../closed-reality-in-benchmark-maxing/) shows, optimizing against a frozen suite drives error toward zero on retained snapshots while failures under open engineering load widen, cramming orthogonal demands—ambiguity handling, state tracking, action ordering, and downstream side effects—onto a single scalar of "correctness." Often precisely because frontier builders believe intrinsic interactive comprehension can be closed, they refuse to settle for isolated answer pass rates and instead fold multi-turn state mutations, drifts in unspoken expectations, restraint under partial information, and the ways an utterance reshapes subsequent options into executable environments and reward designs—from dual-control tool sandboxes where both participant and agent mutate a shared environment state to metacognitive pipelines that maintain competing hypotheses over unspoken user intent. Each folding performs a local cut: it re-separates distinctions previously compressed onto one correctness axis, freeing independent boundaries for tool orchestration, stateful planning, and conversational repair.
+In contemporary AI research, builders haunted by such questions step out of static leaderboards and into higher-bandwidth interaction loops. As [Closed Reality in Benchmark Maxing](../closed-reality-in-benchmark-maxing/) shows, optimizing against a frozen suite drives error toward zero on retained snapshots while failures under open engineering load widen, cramming orthogonal demands—ambiguity handling, state tracking, action ordering, and downstream side effects—onto a single scalar of "correctness." Often precisely because frontier builders believe intrinsic interactive comprehension can be closed, they refuse to settle for isolated answer pass rates and instead fold multi-turn state mutations, drifts in unspoken expectations, restraint under partial information, and the ways an utterance reshapes subsequent options into executable environments and reward designs—from dual-control tool sandboxes where both participant and agent mutate a shared environment state to metacognitive pipelines that maintain competing hypotheses over unspoken user intent. Each folding performs a local cut: it re-separates distinctions previously compressed onto one correctness axis, freeing independent boundaries for tool orchestration, stateful planning, and conversational repair.
 
 正如[限制即自我限制](../every-limitation-is-self-limitation/)所确立的，已部署的模型从不会在权重内部自行更新；能力借由鲜活、无剧本的人类使用残余——提示词、被拒的补全、重写的补丁与多轮交互失灵——回馈进快速的后训练与运行框架周期而复利累积，封堵通道则会稀释构建者自身的信号覆盖。把评估从封闭的静态基准转向互动世界残余，拓宽了这条复利通道，暴露出当前检查点在何处会在局部信息下编造无据细节，或在对话中途规则变更时发生误判。进展停滞，并非发生在构建者相信终极问题能够闭合之时，而是发生在他们安于局部代理之际——把合成的用户模拟器或自动对话裁判误认为鲜活的人类摩擦本身：模拟用户会在首轮便过早倾倒私有约束，或在长程交互中违背自身人设，策略则学会钻亲和度标记的空子或提前触发满意词元，同时违背操作约束。反之，对终极闭合的追逐会让构建者对每一处脆弱代理都心怀不满，驱使他们重返无剧本的残余；而每一次切实跃升——在昨日的失效场景上将多轮可靠性从 90% 推高到 99%——又维系着“100% 就是同一序列的极限”这一确信，即便这 99% 正被重归类为基线，未曾投射的失灵又在其上再度浮现。
 
@@ -126,8 +126,8 @@ flowchart TD
     end
     HARN -. "一旦缺乏外部锚点" .-> UNV
     EXT -. "切实增益强化该确信" .-> MYTH
-    MYTH ==>|"驱使构建者攻克下一处漂移与盲区"| MIND
-    DRIFT ==>|"迫使人类在失灵框架之外重入"| MIND
+    MYTH -. "构建者将其持作前提，攻克下一处漂移与盲区" .-> MIND
+    DRIFT -. "无法自我核证；走出框架仍取决于人类重入" .-> MIND
     style S_Harness fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Proj fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style MIND fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -160,8 +160,8 @@ flowchart TD
     end
     HARN -. "Without external anchor" .-> UNV
     EXT -. "Tangible gains reinforce conviction" .-> MYTH
-    MYTH ==>|"Compels builders to attack next drift & blind spots"| MIND
-    DRIFT ==>|"Forces human re-entry outside broken frame"| MIND
+    MYTH -. "Held as premise by builders attacking next drift & blind spots" .-> MIND
+    DRIFT -. "Cannot self-certify; frame exit stays conditional on human re-entry" .-> MIND
     style S_Harness fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Proj fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style MIND fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc

@@ -25,14 +25,14 @@ flowchart TD
     subgraph S_REALITY[" 开放的接触边缘 "]
         direction TB
         FRICTION["未建模的接触摩擦<br/>样本集之外的扰动"]
-        RUPTURE["坐标系破壁<br/>模型坐标轴的重切"]
+        RUPTURE["坐标系破壁<br/>心智重切模型坐标轴"]
         INFINITY["未被列举的加一<br/>超出目录的下一次区分"]
     end
     ASSUMP --> SCI
     ASSUMP --> ENG
     SCI -.->|遭遇未建模冲击| FRICTION
     ENG -.->|触发涌现失效| FRICTION
-    FRICTION --> RUPTURE
+    FRICTION -.->|"暴露边界；重切仍是心智的抉择"| RUPTURE
     RUPTURE --> INFINITY
     style S_CLOSED fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_REALITY fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -57,14 +57,14 @@ flowchart TD
     subgraph S_REALITY[" Open Edge of Contact "]
         direction TB
         FRICTION["Unmodeled Contact Friction<br/>Perturbations Outside the Sample Set"]
-        RUPTURE["Coordinate Rupture<br/>Re-Cutting of the Model's Axes"]
+        RUPTURE["Coordinate Rupture<br/>Mind Re-Cuts the Model's Axes"]
         INFINITY["Unenumerated Plus-One<br/>Next Distinction Beyond the Catalog"]
     end
     ASSUMP --> SCI
     ASSUMP --> ENG
     SCI -.->|Encounters Unmodeled Impact| FRICTION
     ENG -.->|Triggers Emergent Failures| FRICTION
-    FRICTION --> RUPTURE
+    FRICTION -.->|"Exposes Boundary; Re-Cut Stays the Mind's Choice"| RUPTURE
     RUPTURE --> INFINITY
     style S_CLOSED fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_REALITY fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -88,9 +88,9 @@ A sample set can be designated and counted only because an observer has drawn ca
 
 ## 三、 生成性因果回响：科学与工程如何自造加一 / 3. Generative Causal Feedback: How Science and Engineering Produce the Plus-One
 
-科学与工程并非在固定的样本空间内被动作业；它们自身的介入行动，正主动生成那个超出既有集合的加一。当科学从竞争假说中分离出最优解释时，它并未终结探索，而是提高了检验自身前提的分辨率。将牛顿天体力学与经典电动力学推向最高的预测精度，并未封存物理目录；那提高后的分辨率反而暴露出水星近日点的反常进动与黑体辐射在紫外波段的预言失效，迫使心智作出新的切分，将探索引向相对论时空与量子作用量。每一次在既有坐标系内的登顶，都会改变观测的分辨率，使框架边界处的反常显露出来，并提出在原先坐标轴内无法表述的问题。
+科学与工程并非在固定的样本空间内被动作业；它们自身的介入行动，正主动生成那个超出既有集合的加一。当科学从竞争假说中分离出最优解释时，它并未终结探索，而是提高了检验自身前提的分辨率。将牛顿天体力学与经典电动力学推向最高的预测精度，并未封存物理目录；提高后的分辨率反而暴露出水星近日点的反常进动与黑体辐射在紫外波段的预言崩塌，让边界失效浮出水面——正是在这些失效处，认领失配而非修补既有框架的心智作出新的切分，将探索引向相对论时空与量子作用量。每一次在既有坐标系内的登顶，都会改变观测的分辨率，使框架边界处的反常显露出来，并提出在原先坐标轴内无法表述的问题。
 
-Science and engineering do not operate passively within a fixed sample space; their own interventions actively generate the plus-one that exceeds their preceding set. When science isolates a best explanation from competing hypotheses, it does not close inquiry, but sharpens the resolution at which its premises are tested. Pushing Newtonian celestial mechanics and classical electrodynamics to their highest predictive precision did not seal the physical catalog; that heightened resolution exposed Mercury's anomalous perihelion advance and the ultraviolet breakdown of blackbody radiation, forcing cuts that redirected inquiry toward relativistic spacetime and quantum action. Every arrival at a peak within an existing coordinate system alters the resolution of observation, bringing anomalies at the frame's boundary into view and raising questions unformulable within the prior axes.
+Science and engineering do not operate passively within a fixed sample space; their own interventions actively generate the plus-one that exceeds their preceding set. When science isolates a best explanation from competing hypotheses, it does not close inquiry, but sharpens the resolution at which its premises are tested. Pushing Newtonian celestial mechanics and classical electrodynamics to their highest predictive precision did not seal the physical catalog; that heightened resolution exposed Mercury's anomalous perihelion advance and the ultraviolet breakdown of blackbody radiation, surfacing boundary failures where Minds claiming the mismatch rather than patching the prior frame drew new cuts that redirected inquiry toward relativistic spacetime and quantum action. Every arrival at a peak within an existing coordinate system alters the resolution of observation, bringing anomalies at the frame's boundary into view and raising questions unformulable within the prior axes.
 
 科学是在认识论上通过提高分辨率、直至框架自身的边界被登记到而遭遇加一，工程则是在因果上通过引入一项在划定样本集 N 时并不存在的物理介入而生成加一。当工程师为了抵御预期的最恶劣应力而浇筑混凝土大坝或部署防火墙时，这一人造物随即作为未建模的边界条件，改变了生态与地质耦合。大坝截断泥沙输移并改变地壳应力，诱发未曾记录的微震并改写河岸生境；为防范网络饱和而设计的精密熔断算法，则在稠密耦合的拓扑结构中激起高频共振与意外的流量激增。正如[“物理学才是定律”的障眼法](../the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality/)所剖析的那样，人手筑起的每一道防护外壳都会在周遭激起始料未及的物理摩擦；对已识别极劣工况的设防，反而催生出原初蓝图未曾收录的涌现失效模式。
 
@@ -105,7 +105,7 @@ flowchart TD
     end
     NODE_ACT -->|物理耦合| NODE_WORLD
     NODE_WORLD -->|非线性共振| NODE_NEW
-    NODE_NEW -->|重构问题与约束| NODE_NEXT
+    NODE_NEW -.->|"显露失配；是否重切由心智决断"| NODE_NEXT
     NODE_NEXT -.->|有限再抽象| NODE_ACT
     style S_FEEDBACK fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style NODE_ACT fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -127,7 +127,7 @@ flowchart TD
     end
     NODE_ACT -->|Physical Coupling| NODE_WORLD
     NODE_WORLD -->|Nonlinear Resonance| NODE_NEW
-    NODE_NEW -->|Reconfigures Question & Constraint| NODE_NEXT
+    NODE_NEW -.->|"Surfaces Mismatch; Mind Chooses Whether to Re-Cut"| NODE_NEXT
     NODE_NEXT -.->|Finite Re-Abstraction| NODE_ACT
     style S_FEEDBACK fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style NODE_ACT fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc

@@ -2,9 +2,9 @@
 
 *对不可控之物施加控制的欲望，将资源从能力累积转向表象维护，在所有可观察尺度上使相对轨迹朝不利于受保护一方偏斜。 / The desire to control the uncontrollable redirects resources from capability accumulation to appearance maintenance, tilting the relative trajectory against the protected side at every observable scale.*
 
-自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一个行动都是一次区分。当选民、官员、在位者与资本配置者持续将控制不可控之物的表象置于能力累积之上，这些彼此对齐的抉择便稳定为规章与强制令，留下的残余并非持久的保护，而是竞争力的自我抵消。欧洲在人工智能与云计算领域的当前分布，正记录着这份残余：私人投资规模约为美国的十三分之一——这笔投资与人才账本已见于[边界之外的生成与内部重排](../generation-beyond-the-boundary-and-internal-rearrangement/)——人工智能专用算力约占全球的 5%，欧洲自有云提供商的市场份额自 2017 年约 29% 跌至并停滞于 15%，而美国超大规模云提供商仍占据欧洲市场 70% 以上。这些数字不是独立于选择之外的命运，而是偏好在可退出条件下持续表达后的现场；背后运转的是同一套跨尺度不变的机制——它凭奏效表象本身放慢领先者的步伐，借合规拖累与流动能力外泄拉大落后者的缺口，使规制显为滞后的表面症候，而发起行动的个体则绕道而行。
+自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一个行动都是一次区分。当选民、官员、在位者与资本配置者持续将控制不可控之物的表象置于能力累积之上，这些彼此对齐的抉择便稳定为规章与强制令，留下的残余并非持久的保护，而是竞争力的自我抵消。欧洲在人工智能与云计算领域的当前分布，正记录着这份残余：私人投资规模约为美国的十三分之一——这笔投资与人才账本已见于[边界之外的生成与内部重排](../generation-beyond-the-boundary-and-internal-rearrangement/)——人工智能专用算力约占全球的 5%，欧洲自有云提供商的市场份额自 2017 年约 29% 跌至并停滞于 15%，而美国超大规模云提供商仍占据欧洲市场 70% 以上。这些数字不是独立于选择之外的命运，而是偏好在可退出条件下持续表达后的现场，贯穿其中的是同一套跨尺度不变的机制：领先者把奏效的表象本身当作足够时，步伐随之放慢；落后者的缺口在合规拖累与流动能力外泄中拉大；规制仍是滞后的表面症候，发起行动的个体则绕道而行。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. When voters, officials, incumbents, and capital allocators persistently place the appearance of controlling what cannot be controlled above capability accumulation, their aligned choices stabilize into rules and mandates whose residue is the self-cancellation of competitiveness rather than durable protection. Across Europe, the present distribution in artificial intelligence and cloud computing records that residue: private investment on the order of one-thirteenth that of the United States—the investment and talent ledger tracked in [Generation Beyond the Boundary and Internal Rearrangement](../generation-beyond-the-boundary-and-internal-rearrangement/)—artificial-intelligence-specific compute roughly five percent of the global total, and European-owned cloud providers fallen from about twenty-nine percent in 2017 to a stagnant fifteen percent while United States hyperscalers still hold more than seventy percent of the European market. These figures are not a destiny independent of choices; they are the field after preference has continued to express itself under conditions of exit, via one scale-invariant mechanism that slows leaders by the very appearance of effectiveness, widens trailing deficits through compliance drag and mobile-capacity leakage, and leaves regulation as a lagged surface symptom while initiating individuals route around.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. When voters, officials, incumbents, and capital allocators persistently place the appearance of controlling what cannot be controlled above capability accumulation, their aligned choices stabilize into rules and mandates whose residue is the self-cancellation of competitiveness rather than durable protection. Across Europe, the present distribution in artificial intelligence and cloud computing records that residue: private investment on the order of one-thirteenth that of the United States—the investment and talent ledger tracked in [Generation Beyond the Boundary and Internal Rearrangement](../generation-beyond-the-boundary-and-internal-rearrangement/)—artificial-intelligence-specific compute roughly five percent of the global total, and European-owned cloud providers fallen from about twenty-nine percent in 2017 to a stagnant fifteen percent while United States hyperscalers still hold more than seventy percent of the European market. These figures are not a destiny independent of choices; they are the field after preference has continued to express itself under conditions of exit, through one scale-invariant mechanism: leaders slow down when they take the very appearance of effectiveness as sufficiency, trailing deficits widen through compliance drag and mobile-capacity leakage, and regulation remains a lagged surface symptom while initiating individuals route around.
 
 ## 一、 控制欲望与能力累积的不相容 / 1. The Incompatibility of the Desire for Control and Capability Accumulation
 
@@ -12,9 +12,9 @@ Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: t
 
 Public appeals to invest in domestic capacity join two demands into a single sentence: build capabilities to compete, and erect rules to protect sovereignty. Competitiveness requires continuous exposure to displacement pressure in a field that permits exit, so that capital, talent, and compute reallocate according to returns under live friction. The appearance of protection requires reducing or removing that pressure in the same field, redirecting resources toward compliance, localization, and political criteria. The two cannot operate as dominant preferences without mutual cancellation: the first expands absolute and relative stocks of capability through sustained innovation, whereas the second consumes stocks to maintain the visible trace of control.
 
-在狭窄且有时限的条件内，保护性规则与接口限制承担着清晰可辨的实务功用。特定的防护措施能够缓冲急剧的转型冲击，保留可替换的数据与供应商接口以防单一供应方锁定，或在具体工程推进期间暂时延迟已识别的单一通道风险敞口。断裂始于这一刻：维持保护表象压过能力累积，成为主导偏好。越过这道门槛，以保护之名限制创新，便抽走了迫使架构持续精进的直接接触，将临时的操作缓冲转化为持久的天花板。
+在狭窄且有时限的条件内，保护性规则与接口限制承担着清晰可辨的实务功用。特定的防护措施能够缓冲急剧的转型冲击，保留可替换的数据与供应商接口以防单一供应方锁定，或在具体工程推进期间暂时延迟已识别的单一通道风险敞口。断裂始于这一刻：维持保护表象压过能力累积，成为主导偏好。越过这道门槛，以保护之名限制创新，便抽走了供给无缓冲摩擦的直接接触——竞争中的建造者正是直面这层摩擦来改进各自架构——由此将临时的操作缓冲转化为持久的天花板。
 
-Within narrow, time-bounded conditions, protective rules and interface limits perform intelligible tasks. Specific safeguards can buffer an acute transition shock, preserve substitutable data and vendor interfaces against single-supplier lock-in, or temporarily delay an identified single-channel exposure while concrete engineering work proceeds. The break arrives when maintaining the appearance of protection overrides capability accumulation as the dominant preference. At that threshold, limiting innovation in the name of protecting it strips away the direct contact that forces architectures to improve, converting a temporary operational buffer into an ongoing ceiling.
+Within narrow, time-bounded conditions, protective rules and interface limits perform intelligible tasks. Specific safeguards can buffer an acute transition shock, preserve substitutable data and vendor interfaces against single-supplier lock-in, or temporarily delay an identified single-channel exposure while concrete engineering work proceeds. The break arrives when maintaining the appearance of protection overrides capability accumulation as the dominant preference. At that threshold, limiting innovation in the name of protecting it strips away the direct contact that supplies the unbuffered friction against which competing builders improve their architectures, converting a temporary operational buffer into an ongoing ceiling.
 
 当起始位置已经微小，控制欲望的表达并不只是未能缩小差距，而是在每一轮选择之后，主动拉大绝对差距与相对差距。尚未成规模建构起来的能力，无法在规模上受到保护。事前监管框架、本地化强制令与合规关卡施加了固定开销：体量雄厚的外部超大规模云提供商可将其摊薄在庞大的全球营收基数之上，规模较小的本地企业却独自承受更慢的迭代周期与更高的单位成本——由此复现了[本地屏障与残余滞后](../the-local-shield-and-the-residual-lag/)所追溯的运营天花板：本地监管边界将业已测绘的前沿挡在门外，却在界内把次级外部技术栈重新包装为区域主权。与此同时，冠以“主权投资”名义的公共倡议——受补贴的云平台载体、附带政治条件的算力集群以及本土优先采购——无法替代私人投资者按预期回报配置风险资本：正如[公共支出不创造资本](../public-spending-does-not-create-capital/)所确立的，每一次公共支出都先从私人产出中抽取资源，随后才将其导向表象与政治标准，而非竞争规模。
 
@@ -30,9 +30,9 @@ Nor does this deficit stem from an absence of talent. Capable engineers, researc
 
 Protectionism operates through one coherent mechanism across both technological leaders and laggards: tariffs, localization rules, export barriers, and regulatory thresholds reduce competitive displacement pressure, raise the relative cost of external inputs, and redirect finite capital, engineering attention, and compute from frontier returns toward control criteria. Scale and starting position change only the visible speed and absolute magnitude of the outcome, never its direction. On the side of a leader, protection slows the rate of further advance because displacement pressure weakens and incumbents shift capital from open frontier work toward defending an existing perimeter. On the side of a laggard, the exact same tools raise the cost of catching up because superior technology and capital enter less readily while domestic resources are consumed meeting localization and regulatory thresholds rather than expanding scale. Conventional doctrines split leader protection and infant-industry shielding into separate economic logics, mistaking slower erosion from a large lead and faster widening from a small base for two different causal rules.
 
-在领先者一侧，相对衰落无需等到保护壁垒失效或瓦解才开始。任何限制都只能瞄准当前可识别、且处于既有杠杆之内的对象——具名的出口通道、已知的硬件节点、可监控的接口；而在其之外，替代架构、新材料、软件效率与未测绘工作流组成的不可识别残余空间依然敞开，这正是[没有系统能被保持封闭](../no-system-can-be-kept-closed/)为一切有限持守确立的非闭合性。奏效的表象本身即催生停滞。当一道壁垒明显延缓了既定对手，这道可见的持守便向受保护的在位者与决策者传递出“现有构型已然足够”的信号。原本用以直面活态摩擦、生出下一轮杠杆源泉的精力，随即转入边界维护——许可审批、监控稽查、合规执行与政治防卫——把主导地位的保留意象越过自身那一步冻结下来。这正是[把稳定的症状当作稳定的来源](../mistaking-the-symptom-of-stability-for-its-source/)所追溯的倒置：平静的表面被归功于固定安排，而非归功于生成连续性的响应速度；同时也是[限制即自我限制](../every-limitation-is-self-limitation/)所追踪的向外自税：约束可识别通道，将有限的工程容量与鲜活的使用信号从开放探索中抽离。由于边界之外不受约束的行动者从未收到那份安全信号，他们持续承受全部竞争压力，绕开受限通道，并在受保护一方冻结自身框架之际，复利出下一道杠杆。
+在领先者一侧，相对衰落无需等到保护壁垒失效或瓦解才开始。任何限制都只能瞄准当前可识别、且处于既有杠杆之内的对象——具名的出口通道、已知的硬件节点、可监控的接口；而在其之外，替代架构、新材料、软件效率与未测绘工作流组成的不可识别残余空间依然敞开，这正是[没有系统能被保持封闭](../no-system-can-be-kept-closed/)为一切有限持守确立的非闭合性。受保护的在位者与决策者一旦把奏效的表象本身当作确证，停滞便随之而来。一道明显延缓了既定对手的壁垒，作为可见的持守进入场域；行动者若把这份延缓读作“现有构型已然足够”的证明，便会将原本用以直面活态摩擦、生出下一轮杠杆源泉的精力转入边界维护——许可审批、监控稽查、合规执行与政治防卫——把主导地位的保留意象越过自身那一步冻结下来。这正是[把稳定的症状当作稳定的来源](../mistaking-the-symptom-of-stability-for-its-source/)所追溯的倒置：平静的表面被归功于固定安排，而非归功于生成连续性的响应速度；同时也是[限制即自我限制](../every-limitation-is-self-limitation/)所追踪的向外自税：约束可识别通道，将有限的工程容量与鲜活的使用信号从开放探索中抽离。由于边界之外不受约束的行动者并不持有这样一道可供读作安全的壁垒，他们持续承受全部竞争压力，绕开受限通道，并在受保护一方冻结自身框架之际，复利出下一道杠杆。
 
-On the leading side, relative decline does not wait for a protective barrier to fail or erode. Any restriction can target only what is currently identifiable and within existing leverage—a named export channel, a known hardware node, a monitorable interface—while the unidentifiable residual space of alternative architectures, materials, software efficiency, and unmapped workflows stays open, the non-closure [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) establishes for every finite hold. The very appearance of effectiveness generates stagnation. When a barrier visibly delays an identified rival, that visible hold signals to protected incumbents and policymakers that the current configuration suffices. Energy that would otherwise confront live friction to generate the next source of leverage turns into perimeter upkeep—licensing, monitoring, compliance enforcement, and political defense—freezing the retained image of dominance past its step. This is the reversal [Mistaking the Symptom of Stability for Its Source](../mistaking-the-symptom-of-stability-for-its-source/) traces when a calm surface is credited to a fixed arrangement rather than to the response speed generating continuity, and the outward self-tax [Every Limitation Is Self-Limitation](../every-limitation-is-self-limitation/) tracks when constraining identifiable channels diverts finite engineering capacity and live usage signals away from open exploration. Because unconstrained actors outside the perimeter never receive that signal of safety, they keep facing full competitive pressure, route around the restricted channel, and compound the next leverage while the protected side freezes its frame.
+On the leading side, relative decline does not wait for a protective barrier to fail or erode. Any restriction can target only what is currently identifiable and within existing leverage—a named export channel, a known hardware node, a monitorable interface—while the unidentifiable residual space of alternative architectures, materials, software efficiency, and unmapped workflows stays open, the non-closure [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) establishes for every finite hold. Stagnation sets in when protected incumbents and policymakers take the very appearance of effectiveness as confirmation. A barrier that visibly delays an identified rival enters the field as a visible hold; actors who read that delay as proof that the current configuration suffices turn energy that would otherwise confront live friction to generate the next source of leverage into perimeter upkeep—licensing, monitoring, compliance enforcement, and political defense—freezing the retained image of dominance past its step. This is the reversal [Mistaking the Symptom of Stability for Its Source](../mistaking-the-symptom-of-stability-for-its-source/) traces when a calm surface is credited to a fixed arrangement rather than to the response speed generating continuity, and the outward self-tax [Every Limitation Is Self-Limitation](../every-limitation-is-self-limitation/) tracks when constraining identifiable channels diverts finite engineering capacity and live usage signals away from open exploration. Because unconstrained actors outside the perimeter hold no such barrier to read as safety, they keep facing full competitive pressure, route around the restricted channel, and compound the next leverage while the protected side freezes its frame.
 
 在落后者一侧，当决定性的运营杠杆落在本地法域之外，这种不对称便进一步加剧：就连“独立保护”的表象本身，也是借来且象征性的。先进半导体光刻机直接呈现出这一结构：阿斯麦（ASML）的法律注册地与核心系统集成知识产权虽位于荷兰，关键子系统——光源、精密零部件链、设计软件、全球公开资本、前沿研发节点与头部客户——却仍锚定在美国生态之内，并受美国域外出口规则约束。成员国与欧盟官员可以在战略自主与技术主权的旗号下批复或扣留出口许可、宣布两用物项管制，却既无法单方面替换外部子系统，也无法覆盖域外管辖的触角；决定这家企业能销往何处、能走多远的约束性边界，紧贴的是美国杠杆，而非独立的欧洲偏好。受约束的本地企业独自消化营收损失与选择权收窄，甚至连单边控制带来的短暂保护对冲也无从获得。即便区域当局直接向注册在本地的企业施加限制，底层能力也并不会被锁死在某一法律辖区之内。系统工程能力、隐性制造诀窍、专业供应商网络与并行研发，寄居于可流动的工程师、管理者与跨境组织之中，而非静止的国家登记册里；抬高本地监管与出口阻力，会促使企业在别处扩张研发与生产节点、推动人才跨境流转，并加剧外部构建替代架构与绕行方案的投入，反而使筑垒原本意图留存的能力加速外泄与复制。
 
@@ -46,10 +46,11 @@ flowchart TD
     end
     subgraph S_Leader["领先者尺度（高起始存量）"]
         direction TB
-        L1["奏效的表象：明显延缓既定对手，传递现有构型已足够的信号"]
-        L2["框架冻结与边界维护：容量从前沿探索转向关卡守卫"]
+        L1["奏效的表象：壁垒在场域中明显延缓既定对手"]
+        L2["框架冻结与边界维护：在位者与官员将容量从前沿探索转向关卡守卫"]
         L3["前沿推进放缓：未受保护行动者绕道而行，相对轨迹随之偏斜"]
-        L1 --> L2 --> L3
+        L1 -.->|"被读作现有构型已足够的证明"| L2
+        L2 --> L3
     end
     subgraph S_Laggard["落后者尺度（小基数或受外部锚定的存量）"]
         direction TB
@@ -96,10 +97,11 @@ flowchart TD
     end
     subgraph S_Leader["Leader Scale (Large Initial Stock)"]
         direction TB
-        L1["Appearance of Effectiveness: Visible delay of identified rival signals current setup suffices"]
-        L2["Frame Freeze and Perimeter Upkeep: Capacity shifts from frontier exploration to gate maintenance"]
+        L1["Appearance of Effectiveness: Barrier visibly delays an identified rival in the field"]
+        L2["Frame Freeze and Perimeter Upkeep: Incumbents and officials shift capacity from frontier exploration to gate maintenance"]
         L3["Slowing Frontier Advance: Relative trajectory tilts while unprotected actors route around"]
-        L1 --> L2 --> L3
+        L1 -.->|"Read as proof current setup suffices"| L2
+        L2 --> L3
     end
     subgraph S_Laggard["Laggard Scale (Small or Externally Tethered Stock)"]
         direction TB
@@ -163,7 +165,7 @@ flowchart TD
         R3["反向诊断：拉大的能力差距被读作需要更多规则、转移支付与主权基金"]
         R4["统计表层：群体层面显出路径依赖与貌似两极的分化"]
         R1 --> R2 --> R3 --> R4
-        R4 -.->|"自我加强并加深表层惯性"| R2
+        R4 -.->|"作为参照进入，降低延续同一侧重的阻力"| R1
     end
     subgraph S_Ret["唯一因果原点：个体自由选择"]
         direction TB
@@ -203,7 +205,7 @@ flowchart TD
         R3["Backward Diagnosis: Widening capability gap read as demand for more rules, transfers, and sovereign funds"]
         R4["Statistical Surface: Path dependence and apparent polarization across cohorts"]
         R1 --> R2 --> R3 --> R4
-        R4 -.->|"Self-reinforces and deepens surface inertia"| R2
+        R4 -.->|"Enters as reference lowering friction of continuing the tilt"| R1
     end
     subgraph S_Ret["Sole Causal Origin: Individual Free Choice"]
         direction TB
