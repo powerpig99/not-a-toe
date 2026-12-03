@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-03T08:00:10.206Z",
+    "generated_at": "2026-12-03T08:33:52.433Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -19,7 +19,7 @@
       "content/posts/actual-infinity-born-inside-potential-infinity.md": "6f688ab99507",
       "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md": "0367fb766eaf",
       "content/posts/agency-and-the-pattern.md": "b02ee5b125ec",
-      "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "88cf863f9841",
+      "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "8cae936af635",
       "content/posts/agency-contradiction-and-the-relocation-of-power.md": "eaadfa355d33",
       "content/posts/agency-does-not-arise.md": "20e6b1df6d19",
       "content/posts/agency-relocated-into-the-formal-model.md": "a75e74d20db5",
@@ -204,7 +204,7 @@
       "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md": "a1699ee644b4",
       "content/posts/price-as-utterance-understanding-as-trade.md": "7d2d5706134c",
       "content/posts/production-consumption-and-the-minds-distinction.md": "32f9f790dc07",
-      "content/posts/public-spending-does-not-create-capital.md": "58790806a762",
+      "content/posts/public-spending-does-not-create-capital.md": "6d85f20bfa83",
       "content/posts/qian-yin-hou-guo.md": "a4dea37ede47",
       "content/posts/rationality-never-travels-across-the-mind.md": "3cb2e68dd3f2",
       "content/posts/reality-doesnt-invoice-by-committee.md": "a8efdcf67130",
@@ -214,7 +214,7 @@
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "fd12c5bc620e",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "f8b8da084e06",
       "content/posts/residual-control-recedes-to-the-edge.md": "d4bca69dd806",
-      "content/posts/residual-individualism.md": "07993abeddee",
+      "content/posts/residual-individualism.md": "a64f093fc7a1",
       "content/posts/restriction-is-a-selective-tax.md": "3ab5c1e56d12",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
       "content/posts/school_essay_final.md": "5263eab1285c",
@@ -514,10 +514,10 @@
     },
     "stats": {
       "posts": 487,
-      "edges": 15358,
-      "unique_directed": 7556,
+      "edges": 15364,
+      "unique_directed": 7559,
       "missing_targets": 0,
-      "one_way": 1806,
+      "one_way": 1809,
       "isolated": 0,
       "posts_with_outbound": 487,
       "book_pages": 16,
@@ -1019,9 +1019,9 @@
       "slug": "agency-compounding-and-the-argument-over-ai-feudalism",
       "path": "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md",
       "title": "能动性、复利与 AI 封建之争 / Agency, Compounding, and the Argument Over AI Feudalism",
-      "hash": "88cf863f9841",
+      "hash": "8cae936af635",
       "in_degree": 16,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "beyond-the-projection",
         "dynamic-resnet-of-skill-loops",
@@ -1036,6 +1036,7 @@
         "relative-differentials-and-the-compounding-of-comparison",
         "the-model-never-becomes-a-second-edge",
         "causality-all-the-way",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
         "the-density-of-judgment",
@@ -2651,7 +2652,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "da2406415fe5",
-      "in_degree": 11,
+      "in_degree": 14,
       "out_degree": 12,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -6359,9 +6360,9 @@
       "slug": "public-spending-does-not-create-capital",
       "path": "content/posts/public-spending-does-not-create-capital.md",
       "title": "公共支出不创造资本 / Public Spending Does Not Create Capital",
-      "hash": "58790806a762",
+      "hash": "6d85f20bfa83",
       "in_degree": 23,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
         "having-more-is-never-the-cause",
@@ -6370,6 +6371,7 @@
         "the-allocation-of-causal-power-in-validation",
         "sovereignty-belief-and-regulatory-structures",
         "individual-choices-as-the-only-causal-levers",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "ownership-and-self-worthiness",
         "the-irreducible-prior-of-decision-and-consequence",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
@@ -6617,15 +6619,16 @@
       "slug": "residual-individualism",
       "path": "content/posts/residual-individualism.md",
       "title": "剩余个人主义 / Residual Individualism",
-      "hash": "07993abeddee",
+      "hash": "a64f093fc7a1",
       "in_degree": 32,
-      "out_degree": 28,
+      "out_degree": 29,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
         "when-abundance-looks-like-scarcity",
         "order-surplus-and-the-moral-intercept",
         "the-causal-order-of-private-residuals-and-social-surplus",
         "individual-choices-as-the-only-causal-levers",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
         "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
         "the-misallocation-of-agency",
@@ -16733,6 +16736,18 @@
       "to": "causality-all-the-way",
       "rel": "points_to",
       "label": "Causality All the Way"
+    },
+    {
+      "from": "agency-compounding-and-the-argument-over-ai-feudalism",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "agency-compounding-and-the-argument-over-ai-feudalism",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "agency-compounding-and-the-argument-over-ai-feudalism",
@@ -54344,6 +54359,12 @@
     },
     {
       "from": "public-spending-does-not-create-capital",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "public-spending-does-not-create-capital",
       "to": "ownership-and-self-worthiness",
       "rel": "points_to",
       "label": "自我价值感与所有权"
@@ -54383,6 +54404,12 @@
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "public-spending-does-not-create-capital",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "public-spending-does-not-create-capital",
@@ -55994,6 +56021,12 @@
     },
     {
       "from": "residual-individualism",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "residual-individualism",
       "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "rel": "points_to",
       "label": "财富转移政策与价格下限中的原因错置"
@@ -56015,6 +56048,12 @@
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "residual-individualism",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "residual-individualism",
