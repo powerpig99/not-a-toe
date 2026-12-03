@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-03T11:46:20.539Z",
+    "generated_at": "2026-12-03T12:19:38.379Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -371,7 +371,7 @@
       "content/posts/the-mirror-handshake-of-power.md": "3fdbf6e17ecc",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
       "content/posts/the-model-never-becomes-a-second-edge.md": "38effa4dff35",
-      "content/posts/the-moral-reversal-and-the-scripted-subject.md": "66bccae48654",
+      "content/posts/the-moral-reversal-and-the-scripted-subject.md": "bd310f1afc83",
       "content/posts/the-myth-of-population-collapse-explained.md": "4117d5bf3cab",
       "content/posts/the-myth-of-the-four-dimensional-deer-and-the-present-model.md": "8a7e42b480b4",
       "content/posts/the-name-revolution-files-a-life-as-evidence.md": "857fb92e6fb8",
@@ -514,10 +514,10 @@
     },
     "stats": {
       "posts": 487,
-      "edges": 15372,
-      "unique_directed": 7563,
+      "edges": 15374,
+      "unique_directed": 7564,
       "missing_targets": 0,
-      "one_way": 1813,
+      "one_way": 1814,
       "isolated": 0,
       "posts_with_outbound": 487,
       "book_pages": 16,
@@ -2652,7 +2652,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "da2406415fe5",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 12,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -10791,12 +10791,13 @@
       "slug": "the-moral-reversal-and-the-scripted-subject",
       "path": "content/posts/the-moral-reversal-and-the-scripted-subject.md",
       "title": "道德倒错与被脚本化的主体 / The Moral Reversal and the Scripted Subject",
-      "hash": "66bccae48654",
+      "hash": "bd310f1afc83",
       "in_degree": 7,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-name-revolution-files-a-life-as-evidence",
         "liberation-rhetoric-begins-by-defining-captivity",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank",
         "the-freedom-of-will-to-deny-itself",
         "the-balcony-disciplinary-overstep-and-the-unproxyable-act",
@@ -83340,6 +83341,18 @@
       "to": "liberation-rhetoric-begins-by-defining-captivity",
       "rel": "points_to",
       "label": "Liberation Rhetoric Begins by Defining Captivity"
+    },
+    {
+      "from": "the-moral-reversal-and-the-scripted-subject",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-moral-reversal-and-the-scripted-subject",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
     },
     {
       "from": "the-moral-reversal-and-the-scripted-subject",
