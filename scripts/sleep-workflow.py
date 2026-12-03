@@ -103,7 +103,11 @@ SWEEP_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "slug": {"type": "string"},
-                    "priors": {"type": "array", "items": {"type": "string"}},
+                    "priors": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                        "description": "Triggering prior tokens in 'slug@sha' format (bare slugs are also resolved).",
+                    },
                     "reason": {"type": "string"},
                 },
                 "required": ["slug"],
@@ -539,6 +543,8 @@ def parse_wave_sections(wave_text: str) -> tuple[list[str], list[tuple[str, list
     for line in lines:
         if line.startswith("## "):
             if cur_heading is not None:
+                while cur_body and not cur_body[-1].strip():
+                    cur_body.pop()
                 sections.append((cur_heading, cur_body))
             cur_heading = line
             cur_body = []
@@ -548,7 +554,11 @@ def parse_wave_sections(wave_text: str) -> tuple[list[str], list[tuple[str, list
             else:
                 cur_body.append(line)
     if cur_heading is not None:
+        while cur_body and not cur_body[-1].strip():
+            cur_body.pop()
         sections.append((cur_heading, cur_body))
+    while preamble and not preamble[-1].strip():
+        preamble.pop()
     return preamble, sections
 
 
@@ -627,6 +637,27 @@ def parse_sleep_layers_from_wave(wave_text: str) -> list[dict]:
     return layers
 
 
+def max_l_num_in_wave(wave_text: str) -> int:
+    best = 0
+    for h, _ in parse_wave_sections(wave_text)[1]:
+        m = re.match(r"^##\s+L(\d+)\b", h)
+        if m:
+            best = max(best, int(m.group(1)))
+    return best
+
+
+def max_spost_round_in_wave(wave_text: str) -> int:
+    best = 0
+    for h, _ in parse_wave_sections(wave_text)[1]:
+        if re.match(r"^##\s+S_post\s*\(", h):
+            best = max(best, 1)
+        else:
+            m = re.match(r"^##\s+S_post\s+r(\d+)\b", h)
+            if m:
+                best = max(best, int(m.group(1)))
+    return best
+
+
 def ensure_wave_initialized(
     origins: list[tuple[str, str]],
     *,
@@ -669,8 +700,14 @@ def ensure_wave_initialized(
                 ["- [ ] `_plan-consolidation`", "- [ ] `_reverse-link-sweep`"],
             )
             sections.insert(0, sleep_sec)
-        # Ensure Status line exists and origins are in Visited
-        if not any(ln.startswith("- Status:") for ln in preamble):
+        # Always mark active /sleep in progress (replacing stale "ready for /sleep" or paused text)
+        replaced_status = False
+        for idx, ln in enumerate(preamble):
+            if ln.startswith("- Status:"):
+                preamble[idx] = "- Status: /sleep in progress"
+                replaced_status = True
+                break
+        if not replaced_status:
             preamble.append("- Status: /sleep in progress")
         wave_path.write_text(render_wave_sections(preamble, sections), encoding="utf-8")
         union_visited_in_wave(origin_slugs, root=root)
@@ -946,6 +983,7 @@ def resolve_prior_notes_paths(
     prior_commit_layer: dict[tuple[str, str], str],
     cur_target_slugs: set[str],
     *,
+    prior_layer_of_slug: dict[str, str] | None = None,
     root: Path = ROOT,
 ) -> list[str]:
     paths: list[str] = []
@@ -954,16 +992,71 @@ def resolve_prior_notes_paths(
             continue
         p, sha = tok.split("@", 1)
         src_tag = prior_commit_layer.get((p, sha.lower()))
+        if (
+            src_tag
+            and prior_layer_of_slug is not None
+            and prior_layer_of_slug.get(p) == src_tag
+            and p not in cur_target_slugs
+        ):
+            live_rel = f"work/{p}/notes.md"
+            if (root / live_rel).is_file():
+                if live_rel not in paths:
+                    paths.append(live_rel)
+                continue
         if src_tag:
             arch_rel = f"work/_{_safe_layer_tag(src_tag)}-{p}/notes.md"
-            if (root / arch_rel).is_file() and arch_rel not in paths:
-                paths.append(arch_rel)
+            if (root / arch_rel).is_file():
+                if arch_rel not in paths:
+                    paths.append(arch_rel)
                 continue
         if p not in cur_target_slugs:
             live_rel = f"work/{p}/notes.md"
             if (root / live_rel).is_file() and live_rel not in paths:
                 paths.append(live_rel)
     return paths
+
+
+async def resolve_sweep_prior_tokens(
+    raw_priors: list | None,
+    known_commits: dict[str, str],
+    all_posts: set[str],
+    fallback_tokens: list[str],
+    *,
+    allowed_slugs: set[str] | None = None,
+    root: Path = ROOT,
+) -> list[str]:
+    resolved: list[str] = []
+    for raw in raw_priors or []:
+        tok = str(raw).strip().strip("`")
+        if not tok:
+            continue
+        sha = ""
+        if "@" in tok:
+            slug, raw_sha = tok.split("@", 1)
+            slug = slug.removesuffix(".md").removeprefix("content/posts/").strip()
+            raw_sha = raw_sha.strip().lower()
+            if re.fullmatch(r"[0-9a-f]{7,40}", raw_sha):
+                sha = raw_sha
+        else:
+            slug = tok.removesuffix(".md").removeprefix("content/posts/").strip()
+        if allowed_slugs is not None and slug not in allowed_slugs:
+            continue
+        if slug not in all_posts:
+            continue
+        if not sha:
+            sha = known_commits.get(slug, "")
+        if not sha:
+            proc = await run_cmd(
+                ["git", "log", "-1", "--format=%h", "--", f"content/posts/{slug}.md"],
+                cwd=root,
+                check=False,
+            )
+            sha = proc.stdout.strip().lower() if proc.returncode == 0 else ""
+        if sha:
+            cand = f"{slug}@{sha}"
+            if cand not in resolved:
+                resolved.append(cand)
+    return resolved if resolved else list(fallback_tokens)
 
 
 async def resolve_origins(raw_origins: object, *, root: Path = ROOT) -> list[tuple[str, str]]:
@@ -1092,38 +1185,64 @@ def build_reverse_sweep_prompt(
 
 def build_post_sweep_prompt(
     origins: list[tuple[str, str]],
-    wave_deltas: list[str],
+    sweep_deltas: list[str],
+    latest_commit_of_slug: dict[str, str],
     *,
     round_num: int,
+    incremental: bool = False,
     today: str,
     repair_error: str | None = None,
 ) -> str:
     origin_str = format_origins(origins)
-    deltas_str = ", ".join(f"`{s}`" for s in wave_deltas) if wave_deltas else "none"
+    deltas_str = (
+        ", ".join(
+            f"`{s}@{latest_commit_of_slug[s]}`" if s in latest_commit_of_slug else f"`{s}`"
+            for s in sweep_deltas
+        )
+        if sweep_deltas
+        else "none"
+    )
     repair_block = ""
     if repair_error:
         repair_block = (
             "\n**REPAIR PASS (previous Stage 1 verification failed — fix this exact defect and re-verify):**\n"
             f"```text\n{repair_error}\n```\n"
         )
+    if incremental:
+        priors_line = (
+            f"- Active Priors (Incremental Round {round_num} — newly shipped `DELTA` posts since round {round_num - 1}): "
+            f"{deltas_str} (wave origin context: `{origin_str}`)\n"
+        )
+        iface_desc = "unvisited inbound interfaces into the newly shipped `DELTA` posts above"
+        moved_desc = f"incremental git diff of only the newly shipped `DELTA` edits since round {round_num - 1}"
+        scope_line = (
+            f"- Scope: Focus strictly on claims moved by the newly shipped `DELTA` posts in `moved.md` above "
+            f"(earlier rounds' moved claims were already swept; residual corpus tail belongs to `/deep-sleep`).\n"
+        )
+    else:
+        priors_line = f"- Active Priors: origins `{origin_str}` and wave `DELTA` posts: {deltas_str}\n"
+        iface_desc = "unvisited inbound interfaces into origins and wave `DELTA` posts"
+        moved_desc = "git diff of shipped wave `DELTA` edits"
+        scope_line = ""
     return (
         f"Stage 1 `/sleep` Post-Wave Cross-Link Sweep (`_post-wave-sweep`, round {round_num}) in `{ROOT}`.\n"
-        f"- Active Priors: origins `{origin_str}` and wave `DELTA` posts: {deltas_str}\n"
+        f"{priors_line}"
         "- Deterministic Inputs:\n"
         "  - `work/_post-wave-sweep/catalog.md` (unvisited posts outside `visited_sleep`)\n"
-        "  - `work/_post-wave-sweep/interfaces.md` (unvisited inbound interfaces into origins and wave `DELTA` posts)\n"
-        "  - `work/_post-wave-sweep/moved.md` (git diff of shipped wave `DELTA` edits)\n"
+        f"  - `work/_post-wave-sweep/interfaces.md` ({iface_desc})\n"
+        f"  - `work/_post-wave-sweep/moved.md` ({moved_desc})\n"
         f"- Workspace: `work/_post-wave-sweep/` (`work/_post-wave-sweep/notes.md`)\n"
         f"- Today's sign-off date: `{today}`\n"
-        "- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, the origin post(s), wave `DELTA` post(s), `content/book/index-of-premises.md`, `content/book/*.md`, and all three deterministic input files above. NEVER read `work/wave.md`.\n"
-        "- Verify that no newly refined `DELTA` cut missed a causally required cross-link or left an unvisited post contradicting/restating a claim moved during the wave (read full text `content/posts/<slug>.md` of any candidate before proposing it; cite moved claims strictly by `path:line` locator).\n"
+        f"{scope_line}"
+        "- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, the active prior post(s), `content/book/index-of-premises.md`, `content/book/*.md`, and all three deterministic input files above. NEVER read `work/wave.md`.\n"
+        "- Verify that no newly refined `DELTA` cut missed a causally required cross-link or left an unvisited post contradicting/restating a claim moved during this sweep scope (read full text `content/posts/<slug>.md` of any candidate before proposing it; cite moved claims strictly by `path:line` locator).\n"
         f"- Record `# Post-Wave Cross-Link Sweep (round {round_num}) — Prior: {origin_str}` in `work/_post-wave-sweep/notes.md`.\n"
         f"- Sign off against `work/_post-wave-sweep/catalog.md`: compute `sha256(work/_post-wave-sweep/catalog.md)` and append:\n"
         f"  - If `S_post` is empty: `VERDICT: NO_DELTA | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed_no_delta (file: work/_post-wave-sweep/catalog.md, sha256: <64-hex>, date: {today})`.\n"
-        f"  - If `S_post` is non-empty: list each confirmed candidate with its triggering prior(s), append `VERDICT: DELTA (terminal) | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/_post-wave-sweep/catalog.md, sha256: <64-hex>, date: {today})`.\n"
+        f"  - If `S_post` is non-empty: list each confirmed candidate with its triggering prior(s) in `slug@sha` format, append `VERDICT: DELTA (terminal) | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/_post-wave-sweep/catalog.md, sha256: <64-hex>, date: {today})`.\n"
         "- Verify Stage 1 exit via `python3 scripts/check-signoffs.py --stage1 _post-wave-sweep` before calling `finish`.\n"
         f"{repair_block}"
-        "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"` if `S_post` non-empty else `\"NO_DELTA\"`, `sha256`: exact 64-hex hash of `work/_post-wave-sweep/catalog.md`, `candidates`: array of `{slug, priors, reason}` for `S_post`, `log`: `\"work/_post-wave-sweep/notes.md\"`). Do NOT call `send_message`."
+        "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"` if `S_post` non-empty else `\"NO_DELTA\"`, `sha256`: exact 64-hex hash of `work/_post-wave-sweep/catalog.md`, `candidates`: array of `{slug, priors, reason}` where `priors` uses `slug@sha` tokens from Active Priors and `reason` gives target/prior locators, `log`: `\"work/_post-wave-sweep/notes.md\"`). Do NOT call `send_message`."
     )
 
 
@@ -1141,6 +1260,8 @@ def build_sleep_drafter_prompt(
     prior_files = ", ".join(f"`content/posts/{p.split('@', 1)[0]}.md`" for p in priors)
     is_l1 = layer_label == "L1"
     prior_notes = node.get("prior_notes") or []
+    sweep_reason = str(node.get("sweep_reason") or "").strip()
+    sweep_reason_line = f"- Sweep trigger locator/reason: {sweep_reason}\n" if sweep_reason else ""
     notes_hint = (
         f" (read {', '.join(f'`{p}`' for p in prior_notes)} alongside the prior post)"
         if prior_notes
@@ -1168,6 +1289,7 @@ def build_sleep_drafter_prompt(
     return (
         f"Stage 1 `/sleep` `{layer_label}` prior-conditioned evaluation for `{slug}` in `{ROOT}`.\n"
         f"- Active Prior(s): `{prior_str}` ({prior_files})\n"
+        f"{sweep_reason_line}"
         f"- Target file: `content/posts/{slug}.md`\n"
         f"- Workspace: `work/{slug}/` (`work/{slug}/notes.md`, plus `work/{slug}/en.md` if `DELTA`)\n"
         f"- Today's sign-off date: `{today}`\n"
@@ -1689,6 +1811,7 @@ async def execute_layer_ripple(
     visited_sleep: set[str],
     prior_layer_of_slug: dict[str, str],
     prior_commit_layer: dict[tuple[str, str], str],
+    latest_commit_of_slug: dict[str, str],
     wave_deltas: list[str],
     wave_no_deltas: list[str],
     layers_summary: list[dict],
@@ -1697,12 +1820,11 @@ async def execute_layer_ripple(
     drafter_type: str,
     translator_type: str,
     agent_model: str,
-    start_layer_num: int = 1,
+    round_deltas: list[str] | None = None,
 ) -> tuple[str | None, list[dict], list[dict]]:
     """Run L_k ripple from `initial_nodes` until `DELTA_k^propagates = ∅` or halt."""
     cur_label = initial_label
     cur_nodes = initial_nodes
-    next_l_num = start_layer_num + 1
 
     while cur_nodes:
         if (ROOT / "work" / "_wake" / "interrupt").exists() or not wave_matches_origins(origins, root=ROOT):
@@ -1727,6 +1849,7 @@ async def execute_layer_ripple(
                 n.get("priors") or [],
                 prior_commit_layer,
                 cur_target_slugs,
+                prior_layer_of_slug=prior_layer_of_slug,
                 root=ROOT,
             )
         sem = asyncio.Semaphore(w)
@@ -1759,8 +1882,12 @@ async def execute_layer_ripple(
         for s in s3["delta_slugs"]:
             if s not in wave_deltas:
                 wave_deltas.append(s)
+            if round_deltas is not None and s not in round_deltas:
+                round_deltas.append(s)
             if s3["commit"] != "none":
-                prior_commit_layer[(s, s3["commit"].lower())] = cur_label
+                sha_low = s3["commit"].lower()
+                prior_commit_layer[(s, sha_low)] = cur_label
+                latest_commit_of_slug[s] = sha_low
         for s in s3["no_delta_slugs"]:
             if s not in wave_no_deltas:
                 wave_no_deltas.append(s)
@@ -1807,8 +1934,8 @@ async def execute_layer_ripple(
         if not next_nodes:
             break
 
+        next_l_num = max_l_num_in_wave((ROOT / "work" / "wave.md").read_text(encoding="utf-8")) + 1
         cur_label = f"L{next_l_num}"
-        next_l_num += 1
         append_layer_section(cur_label, next_nodes, root=ROOT)
         for n in next_nodes:
             visited_sleep.add(n["slug"])
@@ -1862,14 +1989,11 @@ async def main() -> dict:
     visited_sleep: set[str] = set(origin_slugs)
     prior_layer_of_slug: dict[str, str] = {}
     prior_commit_layer: dict[tuple[str, str], str] = {}
+    latest_commit_of_slug: dict[str, str] = {slug: sha.lower() for slug, sha in origins}
 
     # Seed state from existing work/wave.md layers if resuming
     existing_layers = parse_sleep_layers_from_wave(wave_text)
-    max_l_num = 1
     for lyr in existing_layers:
-        lm = re.match(r"^L(\d+)$", lyr["label"])
-        if lm:
-            max_l_num = max(max_l_num, int(lm.group(1)))
         for it in lyr["items"]:
             visited_sleep.add(it["slug"])
             it_priors = list(it["priors"])
@@ -1887,7 +2011,9 @@ async def main() -> dict:
             if it["checked"]:
                 prior_layer_of_slug[it["slug"]] = lyr["label"]
                 if it["delta_sha"]:
-                    prior_commit_layer[(it["slug"], it["delta_sha"].lower())] = lyr["label"]
+                    sha_low = it["delta_sha"].lower()
+                    prior_commit_layer[(it["slug"], sha_low)] = lyr["label"]
+                    latest_commit_of_slug[it["slug"]] = sha_low
                     if it["slug"] not in wave_deltas:
                         wave_deltas.append(it["slug"])
                 elif it["slug"] not in wave_no_deltas:
@@ -2013,6 +2139,7 @@ async def main() -> dict:
                 return {"stop_reason": "NODE_FAILURE", "origins": origin_tokens, "failed_nodes": [{"slug": "_reverse-link-sweep", "error": err_pre}]}
 
         s_pre_slugs: list[str] = []
+        l1_reasons_by_slug: dict[str, str] = {}
         if v_pre != "NO_DELTA":
             for cand in pre_res.get("candidates") or []:
                 c_slug = str(cand.get("slug", "")).strip()
@@ -2020,12 +2147,21 @@ async def main() -> dict:
                     continue
                 if c_slug not in s_pre_slugs:
                     s_pre_slugs.append(c_slug)
-                raw_p = [str(p).strip() for p in (cand.get("priors") or []) if str(p).strip() in origin_tokens]
-                c_priors = raw_p if raw_p else list(origin_tokens)
+                c_priors = await resolve_sweep_prior_tokens(
+                    cand.get("priors"),
+                    latest_commit_of_slug,
+                    graph_maps["all_posts"],
+                    origin_tokens,
+                    allowed_slugs=set(origin_slugs),
+                    root=ROOT,
+                )
                 l1_priors_by_slug.setdefault(c_slug, [])
                 for p_tok in c_priors:
                     if p_tok not in l1_priors_by_slug[c_slug]:
                         l1_priors_by_slug[c_slug].append(p_tok)
+                c_reason = str(cand.get("reason") or "").strip()
+                if c_reason and c_slug not in l1_reasons_by_slug:
+                    l1_reasons_by_slug[c_slug] = c_reason
 
         pre_suffix = (
             f" (DELTA; `S_pre = {', '.join(s_pre_slugs)}`)"
@@ -2039,7 +2175,14 @@ async def main() -> dict:
             l1_priors_by_slug.keys(),
             key=lambda s: (-graph_maps["out_degree"].get(s, 0), s),
         )
-        l1_nodes = [{"slug": s, "priors": l1_priors_by_slug[s]} for s in ordered_l1]
+        l1_nodes = [
+            {
+                "slug": s,
+                "priors": l1_priors_by_slug[s],
+                **({"sweep_reason": l1_reasons_by_slug[s]} if s in l1_reasons_by_slug else {}),
+            }
+            for s in ordered_l1
+        ]
         append_layer_section("L1", l1_nodes, root=ROOT)
         for n in l1_nodes:
             visited_sleep.add(n["slug"])
@@ -2082,8 +2225,8 @@ async def main() -> dict:
                 graph_maps = load_graph_maps(root=ROOT)
                 next_nodes = compute_next_layer(last_prop, graph_maps, evaluated)
                 if next_nodes:
-                    max_l_num += 1
-                    next_label = f"L{max_l_num}"
+                    next_l_num = max_l_num_in_wave(wave_text) + 1
+                    next_label = f"L{next_l_num}"
                     append_layer_section(next_label, next_nodes, root=ROOT)
                     for n in next_nodes:
                         visited_sleep.add(n["slug"])
@@ -2096,8 +2239,6 @@ async def main() -> dict:
     halt_reason: str | None = None
     if pending_layer is not None:
         p_label, p_nodes = pending_layer
-        lm = re.match(r"^L(\d+)$", p_label)
-        start_num = int(lm.group(1)) if lm else max_l_num
         halt_reason, hold_nodes, failed_nodes = await execute_layer_ripple(
             p_label,
             p_nodes,
@@ -2106,6 +2247,7 @@ async def main() -> dict:
             visited_sleep=visited_sleep,
             prior_layer_of_slug=prior_layer_of_slug,
             prior_commit_layer=prior_commit_layer,
+            latest_commit_of_slug=latest_commit_of_slug,
             wave_deltas=wave_deltas,
             wave_no_deltas=wave_no_deltas,
             layers_summary=layers_summary,
@@ -2114,12 +2256,13 @@ async def main() -> dict:
             drafter_type=drafter_type,
             translator_type=translator_type,
             agent_model=agent_model,
-            start_layer_num=start_num,
         )
         wave_text = wave_path.read_text(encoding="utf-8")
 
-    # Step 4: Post-Wave Cross-Link Sweep (_post-wave-sweep) with S_post loop
-    round_num = 1
+    # Step 4: Post-Wave Cross-Link Sweep (_post-wave-sweep) with incremental r >= 2 S_post loop
+    round_num = max_spost_round_in_wave(wave_text) + 1
+    prev_sweep_head: str | None = None
+    prev_round_deltas: list[str] = []
     while halt_reason is None and not is_wave_item_checked(wave_text, "_post-wave-sweep"):
         if (ROOT / "work" / "_wake" / "interrupt").exists() or not wave_matches_origins(origins, root=ROOT):
             halt_reason = "PAUSED_FOR_WAKE"
@@ -2149,25 +2292,43 @@ async def main() -> dict:
         )
         (post_dir / "catalog.md").write_text(cat_proc.stdout, encoding="utf-8")
 
-        iface_targets = list(dict.fromkeys(origin_slugs + wave_deltas))
+        incremental = round_num >= 2 and prev_sweep_head is not None and bool(prev_round_deltas)
+        sweep_deltas = list(prev_round_deltas) if incremental else list(wave_deltas)
+        iface_targets = (
+            list(dict.fromkeys(prev_round_deltas))
+            if incremental
+            else list(dict.fromkeys(origin_slugs + wave_deltas))
+        )
         iface_proc = await run_cmd(
             ["node", "scripts/project-posts-graph.mjs", "--interfaces", *iface_targets, "--exclude", *visited_sleep_sorted],
             check=True,
         )
         (post_dir / "interfaces.md").write_text(iface_proc.stdout, encoding="utf-8")
 
-        if wave_deltas:
+        diff_base = prev_sweep_head if incremental and prev_sweep_head else wave_base_sha
+        if sweep_deltas:
             diff_proc = await run_cmd(
-                ["git", "diff", "-U0", wave_base_sha, "HEAD", "--", *[f"content/posts/{s}.md" for s in wave_deltas]],
+                ["git", "diff", "-U0", diff_base, "HEAD", "--", *[f"content/posts/{s}.md" for s in sweep_deltas]],
                 check=False,
             )
-            moved_text = diff_proc.stdout if diff_proc.returncode == 0 and diff_proc.stdout.strip() else "# No post diffs between wave base and HEAD\n"
+            moved_text = (
+                diff_proc.stdout
+                if diff_proc.returncode == 0 and diff_proc.stdout.strip()
+                else f"# No post diffs between {diff_base} and HEAD\n"
+            )
         else:
-            moved_text = "# No DELTA post diffs in wave\n"
+            moved_text = "# No DELTA post diffs in sweep scope\n"
         (post_dir / "moved.md").write_text(moved_text, encoding="utf-8")
 
         post_res = await agent(
-            prompt=build_post_sweep_prompt(origins, wave_deltas, round_num=round_num, today=today),
+            prompt=build_post_sweep_prompt(
+                origins,
+                sweep_deltas,
+                latest_commit_of_slug,
+                round_num=round_num,
+                incremental=incremental,
+                today=today,
+            ),
             schema=SWEEP_SCHEMA,
             role=f"Drafter: _post-wave-sweep (r{round_num})",
             type_name=drafter_type,
@@ -2188,7 +2349,15 @@ async def main() -> dict:
         if not ok_post:
             problems.append(f"_post-wave-sweep (r{round_num}): Stage 1 ({summarize_gate_error(err_post)})")
             post_res = await agent(
-                prompt=build_post_sweep_prompt(origins, wave_deltas, round_num=round_num, today=today, repair_error=err_post),
+                prompt=build_post_sweep_prompt(
+                    origins,
+                    sweep_deltas,
+                    latest_commit_of_slug,
+                    round_num=round_num,
+                    incremental=incremental,
+                    today=today,
+                    repair_error=err_post,
+                ),
                 schema=SWEEP_SCHEMA,
                 role=f"Drafter Repair: _post-wave-sweep (r{round_num})",
                 type_name=drafter_type,
@@ -2214,8 +2383,18 @@ async def main() -> dict:
                 if not c_slug or c_slug in visited_sleep or c_slug not in graph_maps["all_posts"] or c_slug in seen_sp:
                     continue
                 seen_sp.add(c_slug)
-                c_priors = [str(p).strip() for p in (cand.get("priors") or []) if "@" in str(p)] or list(origin_tokens)
-                s_post_nodes.append({"slug": c_slug, "priors": c_priors})
+                c_priors = await resolve_sweep_prior_tokens(
+                    cand.get("priors"),
+                    latest_commit_of_slug,
+                    graph_maps["all_posts"],
+                    origin_tokens,
+                    root=ROOT,
+                )
+                c_reason = str(cand.get("reason") or "").strip()
+                node_entry: dict = {"slug": c_slug, "priors": c_priors}
+                if c_reason:
+                    node_entry["sweep_reason"] = c_reason
+                s_post_nodes.append(node_entry)
 
         if not s_post_nodes:
             last_layer_prefix = (
@@ -2236,6 +2415,10 @@ async def main() -> dict:
                 evaluated.add((n["slug"], p_tok))
         union_visited_in_wave([n["slug"] for n in s_post_nodes], root=ROOT)
 
+        head_proc = await run_cmd(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, check=True)
+        prev_sweep_head = head_proc.stdout.strip().lower()
+        round_deltas: list[str] = []
+
         halt_reason, sp_holds, sp_fails = await execute_layer_ripple(
             sp_label,
             s_post_nodes,
@@ -2244,6 +2427,7 @@ async def main() -> dict:
             visited_sleep=visited_sleep,
             prior_layer_of_slug=prior_layer_of_slug,
             prior_commit_layer=prior_commit_layer,
+            latest_commit_of_slug=latest_commit_of_slug,
             wave_deltas=wave_deltas,
             wave_no_deltas=wave_no_deltas,
             layers_summary=layers_summary,
@@ -2252,11 +2436,27 @@ async def main() -> dict:
             drafter_type=drafter_type,
             translator_type=translator_type,
             agent_model=agent_model,
-            start_layer_num=max_l_num + round_num,
+            round_deltas=round_deltas,
         )
         hold_nodes.extend(sp_holds)
         failed_nodes.extend(sp_fails)
         wave_text = wave_path.read_text(encoding="utf-8")
+        if halt_reason is None and not round_deltas:
+            last_layer_prefix = (
+                f"## {layers_summary[-1]['layer']} ("
+                if layers_summary
+                else f"## {sp_label} ("
+            )
+            upsert_wave_checkbox(
+                last_layer_prefix,
+                "_post-wave-sweep",
+                "x",
+                f" (NO_DELTA; `S_post = ∅` — zero new DELTA commits from `{sp_label}`)",
+                root=ROOT,
+            )
+            log(f"_post-wave-sweep: stopping after {sp_label} (zero new DELTA commits)")
+            break
+        prev_round_deltas = round_deltas
         round_num += 1
 
     # Step 5: Conditional Recap on confirmed problems/repairs; preserve workspaces on zero-fault completion
@@ -2281,6 +2481,8 @@ async def main() -> dict:
         has_deep_sleep_tail = "## Deep Sleep Batch" in wave_path.read_text(encoding="utf-8")
         tail_note = " (paused /deep-sleep tail preserved)" if has_deep_sleep_tail else ""
         update_wave_status(f"/sleep complete — ready for /deep-sleep{tail_note}", root=ROOT)
+    elif wave_matches_origins(origins, root=ROOT):
+        update_wave_status(f"/sleep paused ({stop_reason})", root=ROOT)
 
     return {
         "stop_reason": stop_reason,
