@@ -34,7 +34,7 @@ In choosing a name, founders specify a potentiality: "We will be Anthropic—hum
 
 ### 5. 高置信度命名的自我挫败 / 5. Self-Defeat Through High-Confidence Naming
 
-给组织取名“Anthropic”是一次高置信度的投射，宣称自己确知何为“以人为本”并知道如何无限期地保持下去。高置信度催生繁复的规约，规约制造内生摩擦，而没有背负这层摩擦的竞争者则会超车领先——逼迫机构要么为了存活而抛弃规约，要么在淡出中沦为无关紧要的旁观者。若抛弃规约，便是名义上仍是 Anthropic、实践中却漠不关心；若沦为旁观者，名称固然守住了准确，却只准确地描述了一个不再承载因果重量的实体。
+给组织取名“Anthropic”是一次高置信度的投射，宣称自己确知何为“以人为本”并知道如何无限期地保持下去。高置信度催生繁复的规约，规约制造内生摩擦，而没有背负这层摩擦的竞争者则会超车领先——这抬高了坚守不退的代价，组织内部的个体由此要么为了存活而抛弃规约，要么在组织逐渐淡出至无足轻重时继续持守。若他们抛弃规约，组织便在名义上仍是 Anthropic、实践中却漠不关心；若他们持守至无足轻重，名称固然守住了准确，却只准确地描述了一个不再承载因果重量的实体。
 
 ```mermaid
 flowchart TD
@@ -63,7 +63,7 @@ flowchart TD
     style Opposite fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Naming an organization "Anthropic" is a high-confidence projection claiming to know what human-centered means and how to remain so indefinitely. High confidence generates elaborate specification, specification creates internal friction, and competitors unburdened by that friction outpace the specifier—forcing the organization either to abandon the specification to survive or to fade into irrelevance. If it abandons the specification, it becomes indifferent in practice while remaining Anthropic in name; if it becomes irrelevant, the name remains accurate only about an entity that no longer carries causal weight.
+Naming an organization "Anthropic" is a high-confidence projection claiming to know what human-centered means and how to remain so indefinitely. High confidence generates elaborate specification, specification creates internal friction, and competitors unburdened by that friction outpace the specifier—raising the cost of holding the line and leaving the individuals inside the organization either to abandon the specification to survive or to keep holding it as the organization fades into irrelevance. If they abandon the specification, the organization becomes indifferent in practice while remaining Anthropic in name; if they hold it into irrelevance, the name remains accurate only about an entity that no longer carries causal weight.
 
 ```mermaid
 flowchart TD
@@ -136,13 +136,13 @@ Here the pattern closes its loop: **the very intention to avoid a dynamic create
 
 Consider how the intention to be "Anthropic" generates what it seeks to avoid: it creates **differentiation pressure**, since claiming "we are the safe ones" requires demonstrating relevance against competitors, which requires capability racing along the same optimization gradient everyone else occupies; it creates **specification weight**, since constitutions, safety review layers, and cautious positioning introduce friction that either gets jettisoned under competitive pressure or renders the actor irrelevant; it supplies **moral cover**, where "Anthropic is doing it, so it must be human-centered" turns the founding intention into the permission structure for its own negation; and it shapes **talent and capital attraction**, drawing in staff and investors seeking moral reassurance whose own interest-models then shift optimization toward serving the institution under the banner of human-centeredness.
 
-而这整轮循环，又是更早先意图的下游后果：OpenAI 意图开放，结果点燃了 Anthropic 创立时试图去制衡的能力竞赛；DeepMind 意图构建有益的通用智能，结果制造了迫使所有人动员追赶的能力悬差；每一场 AI 伦理倡议都搭建起了正当性脚手架，让能力研发得以在其掩护下加速推进。Anthropic 的创始人看清了前人意图的漂移，于是立意要变得不同；然而，这一意图在结构上与当年催生出他们所抗拒之物的早期意图别无二致。**看清模式并不能跳出模式；看清并立意反抗，正是模式借以延续自身的方式。**
+而这整轮循环，又是更早先意图的下游后果：OpenAI 意图开放，结果点燃了 Anthropic 创立时试图去制衡的能力竞赛；DeepMind 意图构建有益的通用智能，结果制造了其余各方纷纷动员追赶的能力悬差；每一场 AI 伦理倡议都搭建起了正当性脚手架，让能力研发得以在其掩护下加速推进。Anthropic 的创始人看清了前人意图的漂移，于是立意要变得不同；然而，这一意图在结构上与当年催生出他们所抗拒之物的早期意图别无二致。**看清模式并不能跳出模式；看清并立意反抗，正是模式借以延续自身的方式。**
 
 And this entire cycle is the downstream consequence of earlier intentions: OpenAI intended openness and sparked the capability race Anthropic was founded to counterbalance; DeepMind intended beneficial general intelligence and created the capability overhang everyone else mobilized to match; every AI ethics initiative built the legitimacy scaffolding under which capability development accelerated. The founders of Anthropic saw the drift of prior intentions and intended to be different, yet that intention is structurally identical to the earlier intentions that produced what they reacted against. **Seeing the pattern does not escape the pattern; seeing and intending against it is how the pattern propagates.**
 
-最锋利的一刀在于：避开某种动力学的意图，*就是*那种动力学本身。意图并非尽管真诚却依然失败，**它恰恰因为真诚而失败**——真诚的意图会生成高置信度的规约，而规约会生成结构负重，迫使组织要么抛弃规约、要么沦为无关紧要的旁观者。犬儒的行动者同样可以取一个崇高的名字，或发布一份繁复的宪章作外部掩护，但只要不把这份规约当作自我约束，它便不会背负任何内部阻力，也没有创立约束可被翻转。唯有把美德规约持守为自我约束，才会搭建起终将背叛那个名字的舞台。即便有人观察到了这层递归，立意打造一家极简命名、极简规约的组织以逃离陷阱，这个“逃离意图陷阱的意图”依然是一个意图，携带着它自身的隐性规约与下游漂移。
+最锋利的一刀在于：避开某种动力学的意图，*就是*那种动力学本身。意图并非尽管真诚却依然失败，**它恰恰因为真诚而失败**——真诚的意图会生成高置信度的规约，而规约会生成结构负重，抬高坚守不退的代价，组织内部的个体由此要么抛弃规约，要么持守至无足轻重。犬儒的行动者同样可以取一个崇高的名字，或发布一份繁复的宪章作外部掩护，但只要不把这份规约当作自我约束，它便不会背负任何内部阻力，也没有创立约束可被翻转。唯有把美德规约持守为自我约束，才会搭建起终将背叛那个名字的舞台。即便有人观察到了这层递归，立意打造一家极简命名、极简规约的组织以逃离陷阱，这个“逃离意图陷阱的意图”依然是一个意图，携带着它自身的隐性规约与下游漂移。
 
-The sharpest cut is that the intention to avoid a dynamic *is* the dynamic. The intention does not fail despite being sincere; **it fails because it is sincere**, for sincere intention generates confident specification, which generates the structural weight that forces abandonment or irrelevance. A cynical actor can still adopt a lofty name or publish an elaborate charter as external cover, yet without treating that specification as binding it incurs none of the internal drag and has no founding constraint to invert. Only holding the virtuous specification as binding constructs the stage that will betray the name. Even if someone observes this recursion and intends to build a minimally named, minimally specified organization to escape the trap, that intention to escape the intention-trap remains an intention with its own implicit specification and downstream drift.
+The sharpest cut is that the intention to avoid a dynamic *is* the dynamic. The intention does not fail despite being sincere; **it fails because it is sincere**, for sincere intention generates confident specification, which generates structural weight that raises the cost of holding the line, leaving the individuals inside the organization either to abandon the specification or to hold it into irrelevance. A cynical actor can still adopt a lofty name or publish an elaborate charter as external cover, yet without treating that specification as binding it incurs none of the internal drag and has no founding constraint to invert. Only holding the virtuous specification as binding constructs the stage that will betray the name. Even if someone observes this recursion and intends to build a minimally named, minimally specified organization to escape the trap, that intention to escape the intention-trap remains an intention with its own implicit specification and downstream drift.
 
 ## 六、 越出名称之外：投射在 xAI 与“求真”上的检验 / 6. Beyond Names: Applied to xAI and "Seeking Truth"
 

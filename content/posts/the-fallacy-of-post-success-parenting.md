@@ -1,6 +1,6 @@
 # 成功之后的育儿谬误 / The Fallacy of Post-Success Parenting
 
-*能力在直面摩擦的决定里炼成；把盈余当作公式、把孩子隔绝在外，就会将它拆毁。 / Capability forms in decisions under friction; making surplus a formula and insulating children dismantles it.*
+*能力在直面摩擦的决定里炼成；把盈余当作公式、把孩子隔绝在外，便缓冲了这份摩擦。 / Capability forms in decisions under friction; making surplus a formula and insulating children buffers that friction.*
 
 模仿成功者养育孩子的习惯，这个常见的冲动带着一次干净的因果倒置：它把成功之后对累积盈余的消费，与当初创造能力的生成引擎混为一谈。旁观者指着硅谷高管限制屏幕时间、推迟给孩子智能手机、为孩子定制低技术的教育，把这当作成功的蓝图，就把累积财富带来的保护性红利，误认成了能力的原因。
 
@@ -42,9 +42,9 @@ This overconfidence limits itself. As both [On Education, Resonance, and Giving 
 
 ## 四、 复制路径的陷阱 / 4. The Path-Cloning Trap
 
-与过度自信一起来的，是一种长期的复制路径的倾向：期望孩子复制父母具体的轨迹，上同样的精英学校，进认可的职业，采纳父母的世界观。父母过去的路带来了不容否认的财富与声望，孩子的任何偏离，就不被看作自主的探索，而被看作不理性的偏差：孩子想在一个没铺好路、高方差的领域里走出自己的方向时，会遇到微妙的否定、焦虑或公开的反对；父母要求服从一张历史的地图，没认出地形已经变了；孩子自己的好奇被放在维护家族既有社会地位之下。[好奇先行](../curiosity-first-the-hidden-engine-of-talent-and-development/)说过，切身的能力只沿着一个人自己好奇的敞开前沿复利。父母把孩子塞进继承来的模板，就阻断了那份推动深度精通的好奇探索，换上空洞而顺从的文凭主义。
+与过度自信一起来的，是一种长期的复制路径的倾向：期望孩子复制父母具体的轨迹，上同样的精英学校，进认可的职业，采纳父母的世界观。父母过去的路带来了不容否认的财富与声望，孩子的任何偏离，就不被看作自主的探索，而被看作不理性的偏差：孩子想在一个没铺好路、高方差的领域里走出自己的方向时，会遇到微妙的否定、焦虑或公开的反对；父母要求服从一张历史的地图，没认出地形已经变了；孩子自己的好奇被放在维护家族既有社会地位之下。[好奇先行](../curiosity-first-the-hidden-engine-of-talent-and-development/)说过，切身的能力只沿着一个人自己好奇的敞开前沿复利。若父母把孩子推向继承来的模板，而孩子顺从下来，那份推动深度精通的好奇探索便会停滞，空洞而顺从的文凭主义随之取而代之。
 
-Along with overconfidence comes a chronic tendency to clone the path: expecting the child to replicate the parent's specific trajectory, attend the same elite institutions, enter approved professions and adopt the parent's worldview. Because the parent's past path brought undeniable wealth and prestige, any divergence by the child is seen not as self-directed exploration but as an irrational deviation: when the child wants to make a direction of their own in an unpaved, high-variance field, they meet subtle invalidation, anxiety or open resistance; the parent demands compliance with a historical map, not recognising that the terrain has already changed; the child's own curiosity is placed beneath preserving the family's established social standing. As [Curiosity First](../curiosity-first-the-hidden-engine-of-talent-and-development/) puts it, lived capability compounds only along the open frontier of a person's own curiosity. A parent who forces a child into an inherited template stalls the following of the curiosity that drives deep mastery and puts hollow, compliant credentialism in its place.
+Along with overconfidence comes a chronic tendency to clone the path: expecting the child to replicate the parent's specific trajectory, attend the same elite institutions, enter approved professions and adopt the parent's worldview. Because the parent's past path brought undeniable wealth and prestige, any divergence by the child is seen not as self-directed exploration but as an irrational deviation: when the child wants to make a direction of their own in an unpaved, high-variance field, they meet subtle invalidation, anxiety or open resistance; the parent demands compliance with a historical map, not recognising that the terrain has already changed; the child's own curiosity is placed beneath preserving the family's established social standing. As [Curiosity First](../curiosity-first-the-hidden-engine-of-talent-and-development/) puts it, lived capability compounds only along the open frontier of a person's own curiosity. Where a parent presses a child toward an inherited template and the child complies, the following of the curiosity that drives deep mastery stalls and hollow, compliant credentialism takes its place.
 
 ## 五、 依赖的陷阱 / 5. The Reliance Trap
 
@@ -65,9 +65,9 @@ flowchart TD
         direction TB
         R1["看到脆弱，觉得更需要监督与控制"]
     end
-    P1 ==>|"拿走摩擦"| C1
+    P1 ==>|"缓冲摩擦；孩子倚靠垫子"| C1
     C1 ==>|"被看作脆弱"| R1
-    R1 ==>|"加强隔离"| C2
+    R1 ==>|"加强隔离；孩子倚靠庇护"| C2
     C2 --> P1
     style S_Insulate fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style S_Child fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -95,9 +95,9 @@ flowchart TD
         direction TB
         R1["Seeing fragility, more supervision feels justified"]
     end
-    P1 ==>|"removes friction"| C1
+    P1 ==>|"buffers friction; child relies on cushion"| C1
     C1 ==>|"read as fragility"| R1
-    R1 ==>|"insulation intensified"| C2
+    R1 ==>|"insulation intensified; child leans on shelter"| C2
     C2 --> P1
     style S_Insulate fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style S_Child fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -108,15 +108,15 @@ flowchart TD
     style R1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-[自我价值感与所有权](../ownership-and-self-worthiness/)与[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)都表明，自我价值与韧性只在认领自己结果的闭合反馈回路里生成。财富与父母的管理吸收了错误决定的全部冲击，心智就缺少磨利内部能力所需的误差信号。[价值、货币与财富的生成机制](../the-generative-mechanics-of-value-money-and-wealth/)把这一点形式化：非自己挣来的盈余使控制论的损失函数饱和，让个人能力的发展沉睡。
+[自我价值感与所有权](../ownership-and-self-worthiness/)与[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)都表明，自我价值与韧性只在认领自己结果的闭合反馈回路里生成。财富与父母的管理吸收了错误决定的全部冲击，心智借以磨利内部能力的外部误差信号便被缓冲掉了。[价值、货币与财富的生成机制](../the-generative-mechanics-of-value-money-and-wealth/)把这一点形式化：非自己挣来的盈余使外部的控制论损失函数饱和，而继承人若倚靠这层垫子以替代直接后果，个人能力的发展便会沉睡。
 
-As both [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) and [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) show, self-worth and resilience are generated only in the closed feedback loop of owning one's outcomes. When wealth and parental management absorb the full impact of poor decisions, the Mind lacks the error signals it needs to sharpen inner competence. [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) formalises this: unearned surplus saturates the cybernetic loss function and puts the development of personal capability to sleep.
+As both [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) and [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) show, self-worth and resilience are generated only in the closed feedback loop of owning one's outcomes. When wealth and parental management absorb the full impact of poor decisions, the external error signals against which the Mind sharpens inner competence are buffered away. [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) formalises this: unearned surplus saturates the external cybernetic loss function, and where the heir relies on that cushion in place of direct consequence, the development of personal capability goes to sleep.
 
 ## 六、 自我加强的回路与舒适的错觉 / 6. The Self-Reinforcing Loop and the Illusion of Comfort
 
-这个动态建立起一个自我加强的回路，被物质的舒适遮住，多半看不见：父母把孩子挡在无缓冲的挣扎之外；孩子发展不出稳健的问题解决能力与独立能力；看到孩子的脆弱，父母觉得加强监督与控制理所当然；孩子更加依赖，退回父母庇护的舒适安全里——[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)追溯的正是同一条自我确证的控制回路。一个人可以过一种非常舒适、有教养的生活，作为一场过去胜利的附属，而不是在自己的因果前沿锻造能力；得到了一切物质优势，却被挡在唯一能建立能力的接触之外：在没铺好的地面上不加缓冲地挣扎与失败。父母急于清除的环境约束，并不是自由的失去，而是孩子的选择借以建立因果杠杆的摩擦——而感到的约束，则在能动性向后调转、去守护过去的胜利时生出，正如[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)所展示的那样。
+这个动态建立起一个自我加强的回路，被物质的舒适遮住，多半看不见：父母把孩子挡在无缓冲的挣扎之外；孩子若接受这层垫子而非认领直接后果，稳健的问题解决能力与独立能力便发展不出来；看到孩子的脆弱，父母觉得加强监督与控制理所当然；而孩子若进一步倚靠这份庇护，依赖便在父母家业的舒适安全里加深——[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)追溯的正是同一条自我确证的控制回路。一个人可以过一种非常舒适、有教养的生活，作为一场过去胜利的附属，而不是在自己的因果前沿锻造能力；得到了一切物质优势，却被挡在唯一能建立能力的接触之外：在没铺好的地面上不加缓冲地挣扎与失败。父母急于清除的环境约束，并不是自由的失去，而是孩子的选择借以建立因果杠杆的摩擦——而感到的约束，则在能动性向后调转、去守护过去的胜利时生出，正如[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)所展示的那样。
 
-This dynamic sets up a self-reinforcing loop that, masked by material comfort, mostly goes unseen: the parent keeps the child from unbuffered struggle; the child fails to develop robust problem-solving and independent capability; seeing the child's fragility, the parent feels more supervision and control are justified; and the child grows more dependent, retreating into the comfortable safety of the parental estate—the same self-confirming control loop traced in [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/). A person can live a very comfortable, cultured life as an appendage of a past victory rather than forging capability at their own causal edge, given every material advantage while shielded from the one contact that builds it: unbuffered struggle and failure on unpaved ground. The environmental constraints parents rush to clear away are not a loss of freedom, but the friction against which a child's choices build causal leverage—whereas felt constraint sets in when agency is turned backward to guard a past victory, as [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/) shows.
+This dynamic sets up a self-reinforcing loop that, masked by material comfort, mostly goes unseen: the parent keeps the child from unbuffered struggle; where the child accepts that cushion instead of claiming direct consequence, robust problem-solving and independent capability fail to develop; seeing the child's fragility, the parent feels more supervision and control are justified; and where the child leans further on that shelter, dependence deepens in the comfortable safety of the parental estate—the same self-confirming control loop traced in [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/). A person can live a very comfortable, cultured life as an appendage of a past victory rather than forging capability at their own causal edge, given every material advantage while shielded from the one contact that builds it: unbuffered struggle and failure on unpaved ground. The environmental constraints parents rush to clear away are not a loss of freedom, but the friction against which a child's choices build causal leverage—whereas felt constraint sets in when agency is turned backward to guard a past victory, as [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/) shows.
 
 ## 七、 越过镀金的笼子 / 7. Beyond the Gilded Cage
 
@@ -124,9 +124,9 @@ This dynamic sets up a self-reinforcing loop that, masked by material comfort, m
 
 In the end, responsibility for a person's life stays with that person. Growing up in a carefully arranged, high-expectation household does not remove an adult's authorship; it only adds an ironic burden: instead of developmental support, the child often has to spend great cognitive and emotional energy getting past the unnecessary, artificial constraints the parents imposed. Parental blueprints, cloned paths and gilded micromanagement are not support at all, but friction dressed as protection.
 
-任何想推翻、替代或预先决定个人能动性的干预，按其机制都是适得其反的：能动性是人的能力的生成引擎，从外面绕过它，产生的是发展上的萎缩；多少金钱资本、社会杠杆或父母的好意，都补不上亲身经历、自己书写的试错的缺席。成功者的孩子要成熟起来、越过自己的出身，最终得做父母当年做过的事：完整认领自己的选择，不让父母的过度自信决定自己的目的地，迎着走自己的路那份原始、不加缓冲的挣扎。
+任何想推翻、替代或预先决定个人能动性的干预，按其机制都是适得其反的：能动性是人的能力的生成引擎，因此，只要一个人倚靠外部替代而非亲自行使这份能动性，发展上的萎缩便随之而来；多少金钱资本、社会杠杆或父母的好意，都补不上亲身经历、自己书写的试错的缺席。成功者的孩子要成熟起来、越过自己的出身，最终得做父母当年做过的事：完整认领自己的选择，不让父母的过度自信决定自己的目的地，迎着走自己的路那份原始、不加缓冲的挣扎。
 
-Any intervention that tries to override, replace or predetermine a person's agency works against itself by its mechanism: agency is the generating engine of human capability, bypassing it from outside produces developmental atrophy, and no amount of financial capital, social leverage or parental good intention makes up for the absence of first-hand, self-written trial and error. To mature and move beyond their origins, the children of the successful eventually have to do what their parents once did: fully own their choices, refuse to let parental overconfidence decide their destination, and meet the raw, unbuffered struggle of making their own way.
+Any intervention that tries to override, replace or predetermine a person's agency works against itself by its mechanism: agency is the generating engine of human capability, so wherever a person relies on outside substitution in place of exercising it, developmental atrophy follows, and no amount of financial capital, social leverage or parental good intention makes up for the absence of first-hand, self-written trial and error. To mature and move beyond their origins, the children of the successful eventually have to do what their parents once did: fully own their choices, refuse to let parental overconfidence decide their destination, and meet the raw, unbuffered struggle of making their own way.
 
 ## 八、 能力的来源 / 8. The Source of Capability
 
