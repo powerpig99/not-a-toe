@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-04T05:53:36.701Z",
+    "generated_at": "2026-12-04T07:20:04.551Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -114,7 +114,7 @@
       "content/posts/ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao.md": "4cb2c56d2367",
       "content/posts/ge-wu-zhi-zhi-yu-xin-xi-fu-za-du-de-ben-zhi.md": "2a2a5bf21735",
       "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "28ad932596bf",
-      "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md": "14faa72aa2b5",
+      "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md": "566d9b4ce0aa",
       "content/posts/grok-420-framework-drift.md": "8bdca7e537fb",
       "content/posts/growing-the-solver-not-solving-the-child.md": "6ca985c7f4ab",
       "content/posts/guan-yu-gui-yin.md": "ce3be54d282b",
@@ -196,7 +196,7 @@
       "content/posts/pessimism-is-the-shadow-of-optimism.md": "aa49b94c3914",
       "content/posts/platform-decision-capture.md": "ce7664f30d1c",
       "content/posts/po-chu-gai-nian-de-jian-yue.md": "0538aea23bb9",
-      "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md": "f3f2eff5b8ac",
+      "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md": "4fb45f766fbf",
       "content/posts/potential-infinity-and-the-temporary-closures-of-mathematical-thought.md": "970f15f5bad3",
       "content/posts/power-law-is-the-long-term-consequence-of-normal-distribution.md": "1cf801f571a8",
       "content/posts/precision-and-resolution.md": "6a62412fc47d",
@@ -372,10 +372,10 @@
       "content/posts/the-mirror-handshake-of-power.md": "3fdbf6e17ecc",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
       "content/posts/the-model-never-becomes-a-second-edge.md": "38effa4dff35",
-      "content/posts/the-moral-reversal-and-the-scripted-subject.md": "bd310f1afc83",
+      "content/posts/the-moral-reversal-and-the-scripted-subject.md": "ad2638492526",
       "content/posts/the-myth-of-population-collapse-explained.md": "4117d5bf3cab",
       "content/posts/the-myth-of-the-four-dimensional-deer-and-the-present-model.md": "8a7e42b480b4",
-      "content/posts/the-name-revolution-files-a-life-as-evidence.md": "857fb92e6fb8",
+      "content/posts/the-name-revolution-files-a-life-as-evidence.md": "b168446c5c74",
       "content/posts/the-non-definitive-definition-of-intelligence.md": "3f5ac44b93cc",
       "content/posts/the-npc-impression-is-structural.md": "92059b2e7f46",
       "content/posts/the-observational-cut-in-ai-debates.md": "7df2fc299ebb",
@@ -468,7 +468,7 @@
       "content/posts/two-failures-of-trace.md": "8820b8f28d9b",
       "content/posts/two-phase-sleep-and-deep-sleep-continual-learning.md": "6ce604fb8a71",
       "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md": "2e3abee9dae2",
-      "content/posts/war-revolution-and-the-fall-of-empires.md": "b943c12139d6",
+      "content/posts/war-revolution-and-the-fall-of-empires.md": "303314603114",
       "content/posts/what-always-listens-cannot-originate.md": "93fe420e8807",
       "content/posts/what-cannot-be-kept.md": "fe98c1938dfa",
       "content/posts/what-hinton-failed-to-understand.md": "9ec52c575b25",
@@ -516,10 +516,10 @@
     },
     "stats": {
       "posts": 489,
-      "edges": 15452,
-      "unique_directed": 7603,
+      "edges": 15462,
+      "unique_directed": 7608,
       "missing_targets": 0,
-      "one_way": 1835,
+      "one_way": 1830,
       "isolated": 0,
       "posts_with_outbound": 489,
       "book_pages": 16,
@@ -3648,9 +3648,9 @@
       "slug": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
       "path": "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md",
       "title": "善恶是硬币的两面与那一刀 / Good and Evil Are the Two Sides of the Coin and the Cut",
-      "hash": "14faa72aa2b5",
+      "hash": "566d9b4ce0aa",
       "in_degree": 16,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "evil-as-the-minds-own-creation",
         "pessimism-is-the-shadow-of-optimism",
@@ -3659,6 +3659,7 @@
         "preference-clusters-and-the-language-of-judgment",
         "moral-language-dilutes-the-feedback-that-scales-freedom",
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
+        "the-binary-of-egg-and-wall",
         "mei-you-pu-du-zhi-you-zi-du",
         "your-codebase-is-memory",
         "beyond-the-projection",
@@ -6101,9 +6102,9 @@
       "slug": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "path": "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md",
       "title": "政客是责任扩散的显性症状 / Politicians Are Visible Symptoms of Responsibility Diffusion",
-      "hash": "f3f2eff5b8ac",
+      "hash": "4fb45f766fbf",
       "in_degree": 25,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "ownership-and-self-worthiness",
         "the-causal-order-of-private-residuals-and-social-surplus",
@@ -6113,6 +6114,7 @@
         "individual-choices-as-the-only-causal-levers",
         "public-spending-does-not-create-capital",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "the-binary-of-egg-and-wall",
         "agency-contradiction-and-the-relocation-of-power",
         "sowell-observed-the-surface-problem",
         "moral-language-dilutes-the-feedback-that-scales-freedom",
@@ -7659,7 +7661,7 @@
       "path": "content/posts/the-binary-of-egg-and-wall.md",
       "title": "鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating",
       "hash": "9eadce78067e",
-      "in_degree": 0,
+      "in_degree": 5,
       "out_degree": 17,
       "links_out": [
         "the-residue-of-exercise-and-the-stabilization-of-politics",
@@ -10828,9 +10830,9 @@
       "slug": "the-moral-reversal-and-the-scripted-subject",
       "path": "content/posts/the-moral-reversal-and-the-scripted-subject.md",
       "title": "道德倒错与被脚本化的主体 / The Moral Reversal and the Scripted Subject",
-      "hash": "bd310f1afc83",
+      "hash": "ad2638492526",
       "in_degree": 8,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-name-revolution-files-a-life-as-evidence",
         "liberation-rhetoric-begins-by-defining-captivity",
@@ -10840,6 +10842,7 @@
         "the-balcony-disciplinary-overstep-and-the-unproxyable-act",
         "the-capability-reversal-of-empathy-and-the-contest-of-boundaries",
         "the-coin-of-good-and-evil-and-the-road-to-hell",
+        "the-binary-of-egg-and-wall",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "the-receptionist-parable-and-the-causal-inversion-of-absence",
         "your-codebase-is-memory"
@@ -10901,9 +10904,9 @@
       "slug": "the-name-revolution-files-a-life-as-evidence",
       "path": "content/posts/the-name-revolution-files-a-life-as-evidence.md",
       "title": "革命之名把生活收成证据 / The Name Revolution Files a Life as Evidence",
-      "hash": "857fb92e6fb8",
+      "hash": "b168446c5c74",
       "in_degree": 12,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-mind-as-vector-and-coordinate-system",
         "the-moral-reversal-and-the-scripted-subject",
@@ -10916,6 +10919,7 @@
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "beyond-the-projection",
         "your-codebase-is-memory",
+        "the-binary-of-egg-and-wall",
         "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
         "openness-is-consistency",
         "the-summary-first-reversal-and-the-command-of-yields"
@@ -13374,9 +13378,9 @@
       "slug": "war-revolution-and-the-fall-of-empires",
       "path": "content/posts/war-revolution-and-the-fall-of-empires.md",
       "title": "战争、革命与帝国的衰落 / War, Revolution, and the Fall of Empires",
-      "hash": "b943c12139d6",
+      "hash": "303314603114",
       "in_degree": 7,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-mirror-handshake-of-power",
         "the-name-revolution-files-a-life-as-evidence",
@@ -13385,6 +13389,7 @@
         "beyond-the-projection",
         "dynamic-resnet-of-skill-loops",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+        "the-binary-of-egg-and-wall",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
         "your-codebase-is-memory",
@@ -34605,6 +34610,18 @@
     },
     {
       "from": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "鸡蛋与墙的二分维持自我形象并停止更新"
+    },
+    {
+      "from": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
+    },
+    {
+      "from": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
       "to": "mei-you-pu-du-zhi-you-zi-du",
       "rel": "points_to",
       "label": "没有普渡，只有自渡的无限可能"
@@ -52473,9 +52490,21 @@
     },
     {
       "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "鸡蛋与墙的二分维持自我形象并停止更新"
+    },
+    {
+      "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "能动性、矛盾与权力的移置"
+    },
+    {
+      "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
     },
     {
       "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
@@ -83757,6 +83786,18 @@
     },
     {
       "from": "the-moral-reversal-and-the-scripted-subject",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "鸡蛋与墙的二分维持自我形象并停止更新"
+    },
+    {
+      "from": "the-moral-reversal-and-the-scripted-subject",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
+    },
+    {
+      "from": "the-moral-reversal-and-the-scripted-subject",
       "to": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
       "rel": "points_to",
       "label": "主权抉择的双面性与观察的客体化"
@@ -84237,6 +84278,12 @@
     },
     {
       "from": "the-name-revolution-files-a-life-as-evidence",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "鸡蛋与墙的二分维持自我形象并停止更新"
+    },
+    {
+      "from": "the-name-revolution-files-a-life-as-evidence",
       "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
       "rel": "points_to",
       "label": "外部归因是个人进步的障碍"
@@ -84252,6 +84299,12 @@
       "to": "the-summary-first-reversal-and-the-command-of-yields",
       "rel": "points_to",
       "label": "宏观参数、微观抉择与利率的命令"
+    },
+    {
+      "from": "the-name-revolution-files-a-life-as-evidence",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
     },
     {
       "from": "the-name-revolution-files-a-life-as-evidence",
@@ -101535,6 +101588,12 @@
     },
     {
       "from": "war-revolution-and-the-fall-of-empires",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "鸡蛋与墙的二分维持自我形象并停止更新"
+    },
+    {
+      "from": "war-revolution-and-the-fall-of-empires",
       "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "rel": "points_to",
       "label": "政客是责任扩散的显性症状"
@@ -101544,6 +101603,12 @@
       "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "rel": "points_to",
       "label": "The Pseudo-Causality of Emergence"
+    },
+    {
+      "from": "war-revolution-and-the-fall-of-empires",
+      "to": "the-binary-of-egg-and-wall",
+      "rel": "points_to",
+      "label": "The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
     },
     {
       "from": "war-revolution-and-the-fall-of-empires",
