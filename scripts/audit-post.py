@@ -15,7 +15,7 @@ Checks:
   3. Historical Mermaid inline dark-theme styling (#161b22, #0d1117, semantic color borders)
   4. Bilingual diagram parallelism (Chinese/English paired diagrams)
   5. Relative internal cross-links resolution (all ../slug/ exist; no absolute URLs)
-  6. Banned words & essentialist cliches (advisory in context: barred where the prose describes or evaluates with them, allowed where they name the object)
+  6. Banned words, essentialist cliches & English absolute linguistic decorations (advisory in context: barred where the prose describes or evaluates with them, allowed where they name an analyzed object)
   7. LaTeX syntax prohibition (0 $ or $$ math delimiters; currency $ before a digit allowed; Unicode math only)
   8. Walkthrough structure (canonical live URL header, cover embed, Mermaid inventory, cuts; no fake domains)
   9. (Retired 2026-10-12: companion prompt checks removed)
@@ -39,6 +39,14 @@ BANNED_WORDS = [
     '某种意义上', '降维重构', '本质', '根本', '自始至终', '缰绳',
     '物理现实', '平庸', '物理意志'
 ]
+
+EN_ABSOLUTE_DECORATIONS = [
+    'sole', 'solely', 'merely', 'strictly', 'purely', 'wholly',
+    'entirely', 'utterly', 'literally', 'undivided', 'precisely',
+    'identically', 'exact', 'exactly', 'absolutely', 'completely',
+    'totally', 'uniquely', 'outright'
+]
+EN_ABS_RE = re.compile(r'\b(?:' + '|'.join(EN_ABSOLUTE_DECORATIONS) + r')\b', re.IGNORECASE)
 
 ZH_CHAR_RE = re.compile(r'[\u4e00-\u9fff]')
 EN_WORD_RE = re.compile(r'[a-zA-Z]{2,}')
@@ -366,6 +374,26 @@ def audit_post(file_path, allow_lists=False, walkthrough_path=None):
                   for m in re.finditer(p, prose)]
     if probe_hits:
         warnings.append(f"View-from-nowhere probes ({len(probe_hits)}): re-read each in context: " + ' '.join(probe_hits))
+
+    # Contextual advisory for English absolute linguistic decorations implying a view from nowhere
+    # (strip markdown links and Mermaid CSS style lines so target post H1 anchors and CSS are not flagged).
+    if draft_lang != 'zh':
+        en_decor_prose = re.sub(r'\[[^\]]*\]\([^)]*\)', '', content)
+        en_decor_prose = '\n'.join(
+            ln for ln in en_decor_prose.splitlines()
+            if not ln.strip().startswith('style ')
+        )
+        en_abs_hits = [
+            f"「{en_decor_prose[max(0, m.start() - 14):m.end() + 14].replace(chr(10), ' ')}」"
+            for m in EN_ABS_RE.finditer(en_decor_prose)
+        ]
+        if en_abs_hits:
+            warnings.append(
+                f"English absolute-decoration advisories ({len(en_abs_hits)}): remove unless naming an analyzed object (implies a view from nowhere): "
+                + ' '.join(en_abs_hits)
+            )
+        else:
+            passes.append("English absolute-decoration check (0 decorative absolutes)")
 
     # 2. LaTeX dollar audit
     # A $ opening or closing LaTeX math; a currency sign ($ followed by a digit) is not one
