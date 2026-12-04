@@ -389,7 +389,7 @@ def audit_post(file_path, allow_lists=False, walkthrough_path=None):
         ]
         if en_abs_hits:
             warnings.append(
-                f"English absolute-decoration advisories ({len(en_abs_hits)}): remove unless naming an analyzed object (implies a view from nowhere): "
+                f"English absolute-decoration advisories ({len(en_abs_hits)}): re-read each in context; drop ungrounded absolutist framing in new/edited prose unless naming an analyzed object (do not swap in an identical synonym or open DELTA for pre-existing stylistic modifiers without an ontological inversion): "
                 + ' '.join(en_abs_hits)
             )
         else:
