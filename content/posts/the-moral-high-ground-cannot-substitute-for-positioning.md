@@ -136,28 +136,34 @@ Projecting that internal conflict onto others is why the grievance cannot be rec
 
 What surfaces publicly as a recurring sentiment of aggrieved dignity is no passive consequence of falling behind; enacted repeatedly by living centers, that posture operates as the maintenance mechanism. Treating a relative coordinate as an affront that calls for a demand for respect converts an open distance into a standing grievance—one insulated from resolution because even outward compliance cannot dissolve the projected internal conflict. Each iteration of the demand reaffirms that the relevant adjustment lies with the observer's posture rather than with the actor's next move. In the same pattern [Surplus, Local Gradients, and Moral Compensation](../surplus-local-gradients-and-moral-compensation/) traces—where moralizing acts as compensatory currency when a local seeing falls short of actualized generative yield—appealing to the moral high ground attempts to substitute symbolic leverage for missing execution. Likewise, as [Relative Differentials and the Comparison of Compounding](../relative-differentials-and-the-compounding-of-comparison/) shows when holding a comparative frame lagged binds grievance leverage to sustained dissatisfaction while compounding trajectories pull further apart, keeping attention locked on policing another's tone and testing displays of respect starves the quieter `+1` execution that would shift the underlying coordinates.
 
-这条轨迹并无必然性。约束变化、领导层更替或资本流动会改变周遭场域，但把改变视作外力所为——即便把个体突破框定为从看台上旁观的事件——便重演了同样的形象滞后：将其当作第三人称观察，会把第一人称发起的行动变成又一个外部因素。改写相对定位的驱动力是第一人称的主动行动——直接作用于坐标差距——这一步很少有人迈出，已将自身置于低位者更是如此，尽管它在每一步都保持敞开。然而，当活的中心仍把这种高地姿态维持为回应可见差距的主导方式时，它便作为局部稳定器运作。历经一轮又一轮循环，选择效应不断复利：话语权、声望与制度带宽流向阐发道德主张与纠察他者语气，而拉近距离那类并不光鲜的实务工作，分得的投入却日益缩减。坐标于是停留在原地，其他轨迹则继续向前复利；最终沦为不被注意的概率随之攀升，因为那些本能牵动注意的动作未被迈出。滑向无关的趋势，并非由冷漠的外部观察者自外强加，而是借由一次次宁可护卫保留的自我形象、也不去拉近差距的抉择，从内部得以维系。
+这条轨迹并无必然性。约束变化、领导层更替或资本流动会改变周遭场域，但把改变视作外力所为——即便把个体突破框定为从看台上旁观的事件——便重演了同样的形象滞后：将其当作第三人称观察，会把第一人称发起的行动变成又一个外部因素。改写相对定位的驱动力是第一人称的主动行动——直接作用于坐标差距——这一步很少有人迈出，已将自身置于低位者更是如此，尽管它在每一步都保持敞开。
+
+The trajectory carries no inevitability. Shifting constraints, leadership turnover, or capital flows alter the surrounding field, but treating change as the work of outside forces—even framing individual breakthroughs as events watched from the stands—replays the same Image lag: casting it as a third-person observation turns an initiating first-person act into one more external factor. The driver that alters relative positioning is first-person initiative—acting directly on the coordinate gap—a move rarely taken, especially by those who have assumed a downward position, though open at each step.
+
+道德姿态从不是非此即彼的状态，也无需先将其全盘放弃，进步才能开始。等待这种姿态先行消散再行动，本身便是形象滞后：收窄过量滞后关乎方向，而非抵达清空状态；由于有限的注意力在离散行动之间分配，`+1` 定位动作早已可以与残留的姿态并行推进。然而，频率至关重要，因为每一次离散行动都在为下一次行动塑形场域，而复利双向运转。活的中心面对观察到的差距时，越频繁地施行这种高地姿态，它作为局部稳定器的复利效应就越强：一边加固预设的低位视角，一边把话语权、声望与制度带宽引向阐发道德主张与纠察他者语气，而拉近距离那类并不光鲜的实务工作，分得的投入则日益缩减。其他轨迹继续向前复利，坐标于是进一步落后，差距跨周期拉大；由于那些本可牵动注意的动作未被迈出，最终沦为不被注意的概率也随之攀升——滑向无关的趋势由此从内部得以维系，而非由冷漠的外部观察者自外强加。反过来，越频繁地对准差距施行第一人称的主动行动——即便尚未先把姿态全盘放下——它朝另一方向产生的复利就越强：付诸实施的结果作为自有材料重新进入中心自身的场域，过量的形象滞后一步步收窄，保留的自我形象牵制渐松，不请自来的分量跨周期不断积聚。
 
 ```mermaid
 flowchart TD
-    subgraph S_Loop["自我维系的滞后回路（投射冲突与局部稳定器）"]
+    subgraph S_Loop["姿态复利回路（投射冲突与局部稳定器）"]
         direction TB
         L1["内部冲突：预设的低位视角与渴望尚未赢得的尊重相撞"]
         L2["投射他者居高临下：内部撕裂被外化为对方吝于尊重"]
         L3["无从调和的索求：即便外在尊重也未触动冲突，不被读作“真诚”"]
         L4["带宽分流：注意力流向不满声讨与语气纠察，不事声张的 +1 执行持续匮乏"]
-        L5["复利式分化：前沿继续推进而坐标滞留原地，不被注意愈发可能"]
+        L5["复利式分化：前沿继续推进而差距拉大，不被注意愈发可能"]
         L1 --> L2 --> L3 --> L4 --> L5
-        L5 -.->|"在第一人称主动行动依然敞开之际跨周期维系滞后"| L1
+        L5 -.->|"姿态施行越频繁，滞后跨周期复利越强"| L1
     end
-    subgraph S_Return["回到活的边缘的第一人称归位"]
+    subgraph S_Return["定位复利回路（渐进式第一人称归位）"]
         direction TB
-        R1["撤回投射：在自身场域内看见低位视角与渴望尚未赢得的尊重"]
-        R2["认领坐标：将滞后读作平实的定位信号，不再把他者姿态当作变量"]
-        R3["活的 +1 抉择：拉近距离、开辟正交轴线，或利落退出该尺度"]
-        R1 --> R2 --> R3
+        R1["渐进转向：在自身场域内看见投射冲突，无需等待清空状态"]
+        R2["认领坐标：将滞后读作平实的定位信号，他者姿态渐失分量"]
+        R3["实施 +1 执行：拉近距离、开辟正交轴线，或利落退出该尺度"]
+        R4["复利分量：自有结果收窄过量滞后、松动保留的自我形象并积聚不请自来的分量"]
+        R1 --> R2 --> R3 --> R4
+        R4 ==>|"越频繁施行 +1 行动，能力与感知到的肇始者身份复利越强"| R1
     end
-    L2 ==>|"在自身场域内收回这场冲突"| R1
+    L2 ==>|"渐进转向在任一步皆敞开，可与残留姿态并行"| R1
     style S_Loop fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Return fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style L1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
@@ -168,30 +174,33 @@ flowchart TD
     style R1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style R3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style R4 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The trajectory carries no inevitability. Shifting constraints, leadership turnover, or capital flows alter the surrounding field, but treating change as the work of outside forces—even framing individual breakthroughs as events watched from the stands—replays the same Image lag: casting it as a third-person observation turns an initiating first-person act into one more external factor. The driver that alters relative positioning is first-person initiative—acting directly on the coordinate gap—a move rarely taken, especially by those who have assumed a downward position, though open at each step. Yet where living centers maintain this high-ground posture as their dominant response to observed gaps, it acts as a local stabilizer. Across repeated cycles, the selection effect compounds: voice, prestige, and institutional bandwidth flow toward articulating moral claims and policing another's tone, while the unglamorous work of closing distance receives shrinking allocation. Coordinates therefore remain where they stood while other trajectories continue compounding ahead, and the likelihood of eventual non-attention rises because the moves that would compel attention stay untaken. Rather than being imposed from outside by an indifferent observer, the trend toward irrelevance is conserved from within by each repeated choice to protect a retained self-image over closing the gap.
+Moral posturing is never an all-or-nothing state, nor must it be abandoned wholesale before progress can begin. Waiting for posturing to disappear before acting is itself Image lag: narrowing excess lag is directional rather than arrival at a cleared state, and because finite attention allocates across discrete acts, `+1` positioning moves can already proceed alongside residual posturing. Yet frequency matters because each discrete act shapes the field for the next, and compounding runs both ways. The more often living centers exercise this high-ground posture in response to observed gaps, the more strongly it compounds as a local stabilizer: reinforcing the assumed downward view while voice, prestige, and institutional bandwidth flow toward articulating moral claims and policing another's tone, leaving the unglamorous work of closing distance with shrinking allocation. Coordinates therefore fall further behind as other trajectories continue compounding ahead, widening the gap across cycles while the likelihood of eventual non-attention rises because the moves that would compel attention stay untaken—conserving the trend toward irrelevance from within rather than having it imposed from outside by an indifferent observer. Conversely, the more often first-person initiative is exercised on the gap—even without abandoning posturing in full first—the more it compounds in the other direction: enacted outcomes re-enter the center's own field as owned material, excess Image lag narrows step by step, the grip of the retained self-image loosens, and unforced weight builds across cycles.
 
 ```mermaid
 flowchart TD
-    subgraph S_Loop["Self-Conserving Lag Loop (Projected Conflict & Local Stabilizer)"]
+    subgraph S_Loop["Posturing Compounding Loop (Projected Conflict & Local Stabilizer)"]
         direction TB
         L1["Internal Conflict: Assumed down-below vantage collides with desire for unearned respect"]
         L2["Projected Condescension: Internal split externalized as another's withheld respect"]
         L3["Irreconcilable Demand: Even outward respect leaves conflict intact and does not read as 'genuine'"]
         L4["Bandwidth Diverted: Attention flows into grievance and tone-policing while quieter +1 execution starves"]
-        L5["Compounding Divergence: Coordinates hold still as frontier advances; non-attention grows likelier"]
+        L5["Compounding Divergence: Gap widens as frontier advances; non-attention grows likelier"]
         L1 --> L2 --> L3 --> L4 --> L5
-        L5 -.->|"Conserves lag across cycles while first-person initiative stays open"| L1
+        L5 -.->|"More frequent posturing compounds lag across cycles"| L1
     end
-    subgraph S_Return["First-Person Return at the Living Edge"]
+    subgraph S_Return["Positioning Compounding Loop (Incremental First-Person Return)"]
         direction TB
-        R1["Withdrawn Projection: Down-below vantage and desire for unearned respect seen inside own field"]
-        R2["Owned Coordinates: Lag read as plain position signal; another's posture dropped as a variable"]
-        R3["Live +1 Choice: Close distance, open an orthogonal axis, or exit the measure cleanly"]
-        R1 --> R2 --> R3
+        R1["Incremental Turn: Projected conflict seen inside own field without waiting for a cleared state"]
+        R2["Owned Coordinates: Lag read as plain position signal; another's posture loses weight"]
+        R3["Enacted +1 Execution: Close distance, open an orthogonal axis, or exit the measure cleanly"]
+        R4["Compounding Weight: Owned outcomes narrow excess lag, loosen retained self-image, and build unforced weight"]
+        R1 --> R2 --> R3 --> R4
+        R4 ==>|"More frequent +1 acts compound capacity & felt authorship"| R1
     end
-    L2 ==>|"Reclaiming the conflict inside own field"| R1
+    L2 ==>|"Incremental turn open at any step alongside residual posturing"| R1
     style S_Loop fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Return fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style L1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
@@ -202,8 +211,9 @@ flowchart TD
     style R1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style R3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style R4 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-一旦心智认出被看低之感是自身的内部撕裂，并将被指出的滞后直接读作坐标信息而非价值裁决，这一稳定器便会瓦解。在自身场域之内收回预设的低位视角与渴望尚未赢得的尊重后，过量的形象滞后随之收窄，他者的姿态——无论是批评还是顺应——也退出需要协商的变量之列。正如[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的，当结果作为自身的原材料——而非他人欠付的债务——重新进入回路时，心智便让能力与感知到的肇始者身份一同复利。放下道德高地，有限的注意力便回到因果转向的边缘：迈出下一个 `+1` 步骤，沿着那把尺度拉近距离；开辟一条能构筑独特价值的正交轴线；或者利落走出那把不再要紧的尺度，无需再请高处任何人调整目光。
+心智每迈出一步，认出被看低之感是自身的内部撕裂，并将被指出的滞后直接读作坐标信息而非价值裁决，这一稳定器便随之松动一分。姿态无需先悉数消散，`+1` 步骤便可开始复利：每次在自身场域之内收回预设的低位视角与渴望尚未赢得的尊重，过量的形象滞后便进一步收窄，他者的姿态——无论是批评还是顺应——作为需要协商的变量也渐失分量。正如[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的，当结果作为自身的原材料——而非他人欠付的债务——重新进入回路时，心智便让能力与感知到的肇始者身份一同复利；这一转向施行得越频繁，残留姿态尚存的牵引力就越弱。走下道德高地的每一步，都将有限的注意力带回因果转向的边缘：迈出下一个 `+1` 步骤，沿着那把尺度拉近距离；开辟一条能构筑独特价值的正交轴线；或者利落走出那把不再要紧的尺度，无需再请高处任何人调整目光。
 
-That stabilizer breaks once a Mind recognizes perceived condescension as its own internal split and reads a noted lag directly as coordinate information rather than as a verdict on worth. Once the assumed down-below vantage and the desire for unearned respect are reclaimed inside this field, excess Image lag narrows and another's posture—whether critical or accommodating—drops out as a variable to negotiate. As [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) traces, a Mind compounds both capability and felt authorship when outcomes re-enter as its own material rather than as debts owed from elsewhere. Setting down the moral high ground returns finite attention to the edge where causality turns: executing the next `+1` step to close distance along that measure, opening an orthogonal axis where distinct value can be built, or walking cleanly off a measure that no longer matters without asking anyone above to adjust their gaze.
+That stabilizer loosens with each step where a Mind recognizes perceived condescension as its own internal split and reads a noted lag directly as coordinate information rather than as a verdict on worth. Posturing need not vanish wholesale before `+1` steps begin to compound: each time the assumed down-below vantage and the desire for unearned respect are reclaimed inside this field, excess Image lag narrows further and another's posture—whether critical or accommodating—loses weight as a variable to negotiate. As [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) traces, a Mind compounds both capability and felt authorship when outcomes re-enter as its own material rather than as debts owed from elsewhere; the more often that turn is exercised, the less pull residual posturing retains. Each step taken off the moral high ground returns finite attention to the edge where causality turns: executing the next `+1` step to close distance along that measure, opening an orthogonal axis where distinct value can be built, or walking cleanly off a measure that no longer matters without asking anyone above to adjust their gaze.
