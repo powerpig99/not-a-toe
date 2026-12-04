@@ -30,7 +30,7 @@ Each dimension generates its own feedback. The production dimension's signal is 
 
 Yet signals from one dimension are interpreted through the logic of the dimension an observer inhabits. The production-axis signal is read through interpretive or normative logic and inverts: lower standing in production is registered as evidence of superiority along the home axis, whether as greater moral sensitivity, deeper insight, or refined critique. Within the interpretive dimension's own metric, work on expressive and interpretive axes stands on its own terms and enriches civilization; lower standing in production simply marks optimizing elsewhere, not a break in coherence. Yet registering lower production standing as evidence of moral or critical superiority already collapses orthogonal axes onto an inverse scale, casting production itself as suspect.
 
-这一倒置在一个具体位置上演变为显性的跨边界断裂：要求将在某一个维度上自称的优势，折算为以另一个维度计价的回报。阐释上的卓越不会在生产轴线上登记，正交的维度之间也不存在客观的汇率。然而，这一跨越依然发生了——人们以自身在阐释、规范建构或批判中的地位为凭据，将物质支持、制度权威与分配优先权当作理所应当的权益来索取。一个人无法在逻辑自洽的前提下，一边淡化某个维度的纪律约束，一边又以自己在另一个维度上的地位为依据，将前者的产出作为权利来索取。那个本可支撑开放多元主义的信号——即承认正交维度之间无法自动换算——被重新包装成了跨边界索取的凭证。
+这一倒置在一个具体位置上演变为显性的跨边界断裂：要求将在某一个维度上自称的优势，折算为以另一个维度计价的回报。阐释上的卓越不会在生产轴线上登记，正交的维度之间也不存在客观的汇率。然而，这一跨越依然发生了——人们以自身在阐释、规范建构或批判中的地位为凭据，将物质支持、制度权威与分配优先权当作理所应当的权益来索取。一个人无法在逻辑自洽的前提下，一边淡化某个维度的纪律约束，一边又以自己在另一个维度上的地位为依据，将前者的产出作为权利来索取。那个本可支撑开放多元主义的信号——即承认正交维度之间无法自动换算——被重新包装成了跨边界索取的凭证，而这一索取正是[剩余、局部斜率与道德补偿](../surplus-local-gradients-and-moral-compensation/)所追溯的补偿性支取：借道德化动用先前产出。
 
 ```mermaid
 flowchart TD
@@ -58,7 +58,7 @@ flowchart TD
     style I_Loop fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-That inversion becomes an overt cross-boundary fracture at a specific location: the demand to convert claimed superiority in one dimension into rewards denominated in another. Excellence in interpretation does not register on the production axis, and there is no objective exchange rate between orthogonal dimensions. Yet the move is made—demanding material support, institutional authority, and distributional priority as entitlements warranted by standing in interpretation, normative construction, or critique. One cannot coherently de-emphasize a dimension's discipline while claiming its outputs as a right justified by standing in a different dimension. The signal that could support open pluralism—acknowledging that orthogonal dimensions do not automatically convert—is reframed as a warrant for extraction across the boundary.
+That inversion becomes an overt cross-boundary fracture at a specific location: the demand to convert claimed superiority in one dimension into rewards denominated in another. Excellence in interpretation does not register on the production axis, and there is no objective exchange rate between orthogonal dimensions. Yet the move is made—demanding material support, institutional authority, and distributional priority as entitlements warranted by standing in interpretation, normative construction, or critique. One cannot coherently de-emphasize a dimension's discipline while claiming its outputs as a right justified by standing in a different dimension. The signal that could support open pluralism—acknowledging that orthogonal dimensions do not automatically convert—is reframed as a warrant for extraction across the boundary, the same compensatory moral draw on prior output traced in [Surplus, Local Gradients, and Moral Compensation](../surplus-local-gradients-and-moral-compensation/).
 
 ```mermaid
 flowchart TD
