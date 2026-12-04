@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-04T10:17:35.079Z",
+    "generated_at": "2026-12-04T11:12:34.742Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -373,6 +373,7 @@
       "content/posts/the-mirror-handshake-of-power.md": "3fdbf6e17ecc",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
       "content/posts/the-model-never-becomes-a-second-edge.md": "38effa4dff35",
+      "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md": "5d5aac08b379",
       "content/posts/the-moral-reversal-and-the-scripted-subject.md": "ad2638492526",
       "content/posts/the-myth-of-population-collapse-explained.md": "4117d5bf3cab",
       "content/posts/the-myth-of-the-four-dimensional-deer-and-the-present-model.md": "8a7e42b480b4",
@@ -501,14 +502,14 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "d8fd3e01152f",
+      "content/book/index-of-premises.md": "aa4065731433",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "9351550fc27c",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "eccaadfbe9d4",
-      "content/book/morality.md": "e2657be4e674",
+      "content/book/morality.md": "c00476cf4094",
       "content/book/physics.md": "e218252c34ac",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "d37a7cb0470b",
@@ -516,16 +517,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 490,
-      "edges": 15500,
-      "unique_directed": 7627,
+      "posts": 491,
+      "edges": 15524,
+      "unique_directed": 7639,
       "missing_targets": 0,
-      "one_way": 1841,
+      "one_way": 1853,
       "isolated": 0,
-      "posts_with_outbound": 490,
+      "posts_with_outbound": 491,
       "book_pages": 16,
-      "book_edges": 1840,
-      "posts_reached_by_book": 490
+      "book_edges": 1847,
+      "posts_reached_by_book": 491
     }
   },
   "hubs_in": [
@@ -563,7 +564,7 @@
     },
     {
       "slug": "ownership-and-self-worthiness",
-      "in_degree": 63
+      "in_degree": 64
     },
     {
       "slug": "causality-stays-at-the-edge-that-steers",
@@ -591,7 +592,7 @@
     },
     {
       "slug": "the-allocation-of-causal-power-in-validation",
-      "in_degree": 43
+      "in_degree": 44
     },
     {
       "slug": "clarity-isnt-a-state-you-arrive-at",
@@ -3625,7 +3626,7 @@
       "path": "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md",
       "title": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement",
       "hash": "28ad932596bf",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 14,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -3941,7 +3942,7 @@
       "path": "content/posts/held-beliefs-and-the-non-updating-of-world-models.md",
       "title": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models",
       "hash": "eecf164709df",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 14,
       "links_out": [
         "the-boundary-of-refusal-and-the-imposition-of-standards",
@@ -3990,7 +3991,7 @@
       "path": "content/posts/hierarchy-from-individual-difference.md",
       "title": "来自个体差异的层级 / Hierarchy from Individual Difference",
       "hash": "645cded83cfc",
-      "in_degree": 35,
+      "in_degree": 36,
       "out_degree": 32,
       "links_out": [
         "the-generative-contradiction",
@@ -4994,7 +4995,7 @@
       "path": "content/posts/moral-language-as-projection.md",
       "title": "道德语言作为投影 / Moral Language as Projection",
       "hash": "ce16717ab85f",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 12,
       "links_out": [
         "ones-potential-as-threat-or-inspiration",
@@ -5844,7 +5845,7 @@
       "path": "content/posts/ownership-and-self-worthiness.md",
       "title": "自我价值感与所有权 / Ownership and Self-Worthiness",
       "hash": "cd1875cb6ca7",
-      "in_degree": 63,
+      "in_degree": 64,
       "out_degree": 57,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
@@ -6559,7 +6560,7 @@
       "path": "content/posts/relative-differentials-and-the-compounding-of-comparison.md",
       "title": "相对差异与复利比较 / Relative Differentials and the Comparison of Compounding",
       "hash": "fd12c5bc620e",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 14,
       "links_out": [
         "agency-compounding-and-the-argument-over-ai-feudalism",
@@ -6775,7 +6776,7 @@
       "path": "content/posts/self-image-speaks-as-if-from-nowhere.md",
       "title": "自我形象仿佛从无处发声 / Self-Image Speaks as if from Nowhere",
       "hash": "9569dcee1d98",
-      "in_degree": 37,
+      "in_degree": 38,
       "out_degree": 28,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
@@ -7213,7 +7214,7 @@
       "path": "content/posts/surplus-local-gradients-and-moral-compensation.md",
       "title": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation",
       "hash": "a7872f82f94c",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 15,
       "links_out": [
         "order-surplus-and-the-moral-intercept",
@@ -7429,7 +7430,7 @@
       "path": "content/posts/the-allocation-of-causal-power-in-validation.md",
       "title": "验证中因果权能的分配 / The Allocation of Causal Power in Validation",
       "hash": "aae13d14b2ec",
-      "in_degree": 43,
+      "in_degree": 44,
       "out_degree": 44,
       "links_out": [
         "the-reality-distortion-field-names-the-closed-map",
@@ -9224,7 +9225,7 @@
       "path": "content/posts/the-frame-that-conceals-improvement.md",
       "title": "遮蔽进步的框架 / The Frame That Conceals Improvement",
       "hash": "a22a1f8db49b",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 9,
       "links_out": [
         "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
@@ -10426,7 +10427,7 @@
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
       "hash": "6ff28be127c3",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 15,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
@@ -10852,6 +10853,30 @@
         "the-inversion-of-reading-and-the-order-of-inference",
         "the-walking-tangent-and-the-stumbling-sphere",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere"
+      ]
+    },
+    {
+      "id": "post:the-moral-high-ground-cannot-substitute-for-positioning",
+      "kind": "post",
+      "slug": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "path": "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md",
+      "title": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning",
+      "hash": "5d5aac08b379",
+      "in_degree": 0,
+      "out_degree": 12,
+      "links_out": [
+        "hierarchy-from-individual-difference",
+        "the-frame-that-conceals-improvement",
+        "moral-language-as-projection",
+        "the-allocation-of-causal-power-in-validation",
+        "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+        "self-image-speaks-as-if-from-nowhere",
+        "held-beliefs-and-the-non-updating-of-world-models",
+        "generation-beyond-the-boundary-and-internal-rearrangement",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "surplus-local-gradients-and-moral-compensation",
+        "relative-differentials-and-the-compounding-of-comparison",
+        "ownership-and-self-worthiness"
       ]
     },
     {
@@ -13381,7 +13406,7 @@
       "path": "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md",
       "title": "外部归因是个人进步的障碍 / External Attribution Is the Obstacle to Personal Growth",
       "hash": "2e3abee9dae2",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 18,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -83925,6 +83950,150 @@
       "label": "Causality is Irreducible; The Physical is a View from Nowhere"
     },
     {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "hierarchy-from-individual-difference",
+      "rel": "points_to",
+      "label": "来自个体差异的层级"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "hierarchy-from-individual-difference",
+      "rel": "points_to",
+      "label": "Hierarchy from Individual Difference"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "the-frame-that-conceals-improvement",
+      "rel": "points_to",
+      "label": "遮蔽进步的框架"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "moral-language-as-projection",
+      "rel": "points_to",
+      "label": "道德语言作为投影"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "the-frame-that-conceals-improvement",
+      "rel": "points_to",
+      "label": "The Frame That Conceals Improvement"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "moral-language-as-projection",
+      "rel": "points_to",
+      "label": "Moral Language as Projection"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "the-allocation-of-causal-power-in-validation",
+      "rel": "points_to",
+      "label": "验证中因果权能的分配"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "rel": "points_to",
+      "label": "外部归因是个人进步的障碍"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "the-allocation-of-causal-power-in-validation",
+      "rel": "points_to",
+      "label": "The Allocation of Causal Power in Validation"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "rel": "points_to",
+      "label": "External Attribution Is the Obstacle to Personal Growth"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "self-image-speaks-as-if-from-nowhere",
+      "rel": "points_to",
+      "label": "自我形象仿佛从无处发声"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "持有的信念与世界模型的不更新"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "self-image-speaks-as-if-from-nowhere",
+      "rel": "points_to",
+      "label": "Self-Image Speaks as if from Nowhere"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "Held Beliefs and the Non-Updating of World Models"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "rel": "points_to",
+      "label": "边界之外的生成与内部重排"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "rel": "points_to",
+      "label": "Generation Beyond the Boundary and Internal Rearrangement"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "relative-differentials-and-the-compounding-of-comparison",
+      "rel": "points_to",
+      "label": "相对差异与复利比较"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "Surplus, Local Gradients, and Moral Compensation"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "relative-differentials-and-the-compounding-of-comparison",
+      "rel": "points_to",
+      "label": "Relative Differentials and the Comparison of Compounding"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "自我价值感与所有权"
+    },
+    {
+      "from": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "Ownership and Self-Worthiness"
+    },
+    {
       "from": "the-moral-reversal-and-the-scripted-subject",
       "to": "the-name-revolution-files-a-life-as-evidence",
       "rel": "points_to",
@@ -107240,8 +107409,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "d8fd3e01152f",
-        "out_degree": 490
+        "hash": "aa4065731433",
+        "out_degree": 491
       },
       {
         "id": "book:intelligence",
@@ -107303,8 +107472,8 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与共情陷阱 / Moral Boundaries and the Empathy Trap",
-        "hash": "e2657be4e674",
-        "out_degree": 32
+        "hash": "c00476cf4094",
+        "out_degree": 33
       },
       {
         "id": "book:physics",
@@ -111789,6 +111958,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+        "rel": "collects",
+        "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "everything-is-changing-as-always",
         "rel": "collects",
         "label": "万物一如既往地流变 / Everything Is Changing, as Always"
@@ -111876,6 +112051,12 @@
         "to": "shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi",
         "rel": "collects",
         "label": "选择看见而非搜寻影子 / Choosing to See Rather Than Searching for Shadows"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+        "rel": "collects",
+        "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
       },
       {
         "from": "book:index-of-premises",
@@ -112950,6 +113131,12 @@
         "to": "surplus-local-gradients-and-moral-compensation",
         "rel": "collects",
         "label": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+        "rel": "collects",
+        "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
       },
       {
         "from": "book:index-of-premises",
@@ -115209,6 +115396,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+        "rel": "collects",
+        "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-boundary-of-perception-and-the-infinity-of-understanding",
         "rel": "collects",
         "label": "感知的界限与理解的无限 / The Boundary of Perception and the Infinity of Understanding"
@@ -116178,6 +116371,18 @@
         "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "rel": "collects",
         "label": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-frame-that-conceals-improvement",
+        "rel": "collects",
+        "label": "遮蔽进步的框架 / The Frame That Conceals Improvement"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+        "rel": "collects",
+        "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
       },
       {
         "from": "book:intelligence",
@@ -117474,6 +117679,12 @@
         "to": "the-binary-of-egg-and-wall",
         "rel": "collects",
         "label": "鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
+      },
+      {
+        "from": "book:morality",
+        "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+        "rel": "collects",
+        "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
       },
       {
         "from": "book:physics",
