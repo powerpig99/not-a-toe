@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-04T19:08:40.444Z",
+    "generated_at": "2026-12-04T19:49:55.377Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -286,6 +286,7 @@
       "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "2e16e49b3005",
       "content/posts/the-density-of-judgment.md": "50501dd4b282",
       "content/posts/the-descent-that-doesnt-know-where-its-going.md": "1886c3b32d27",
+      "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md": "9da39d949fbe",
       "content/posts/the-deterministic-machine.md": "b6531e536cdf",
       "content/posts/the-digital-god-and-the-horizon-jump.md": "61519becdf29",
       "content/posts/the-dilution-of-the-causal-loop-and-the-misallocation-of-agency.md": "3d8a7fa92a78",
@@ -502,7 +503,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "21858e9e097a",
+      "content/book/index-of-premises.md": "d0da54a6a27d",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -510,23 +511,23 @@
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "eccaadfbe9d4",
       "content/book/morality.md": "c00476cf4094",
-      "content/book/physics.md": "e218252c34ac",
+      "content/book/physics.md": "b384d528db61",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "d37a7cb0470b",
       "content/book/success-and-the-self.md": "0eac71cda038",
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 491,
-      "edges": 15544,
-      "unique_directed": 7649,
+      "posts": 492,
+      "edges": 15564,
+      "unique_directed": 7659,
       "missing_targets": 0,
-      "one_way": 1853,
+      "one_way": 1863,
       "isolated": 0,
-      "posts_with_outbound": 491,
+      "posts_with_outbound": 492,
       "book_pages": 16,
-      "book_edges": 1851,
-      "posts_reached_by_book": 491
+      "book_edges": 1861,
+      "posts_reached_by_book": 492
     }
   },
   "hubs_in": [
@@ -544,7 +545,7 @@
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 106
+      "in_degree": 107
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -1250,7 +1251,7 @@
       "path": "content/posts/all-that-can-be-spoken-is-the-product-of-the-unspeakable.md",
       "title": "凡可言说皆不可言说之产物 / All That Can Be Spoken Is the Product of the Unspeakable",
       "hash": "af589533097b",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 11,
       "links_out": [
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
@@ -2283,7 +2284,7 @@
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
       "hash": "4994f8ccb1a1",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 8,
       "links_out": [
         "an-observation-by-its-own-standard",
@@ -2303,7 +2304,7 @@
       "path": "content/posts/consciousness-never-appears-as-data-among-data.md",
       "title": "意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data",
       "hash": "433e56595d8d",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 27,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
@@ -2814,7 +2815,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "cc7a2a062fba",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 14,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -5411,7 +5412,7 @@
       "path": "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md",
       "title": "观察、区分活动与心智的开放地基 / Observation, Distinguishing Activity, and the Open Ground of Mind",
       "hash": "8fc5e53baab7",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 19,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
@@ -5692,7 +5693,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "de9e7ea03986",
-      "in_degree": 106,
+      "in_degree": 107,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -7838,7 +7839,7 @@
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
       "hash": "db1a01a5bd96",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 17,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -8504,7 +8505,7 @@
       "path": "content/posts/the-cut-moves-but-never-vanishes.md",
       "title": "割点可移不可除 / The Cut Moves but Never Vanishes",
       "hash": "f64a6a74cf6b",
-      "in_degree": 33,
+      "in_degree": 34,
       "out_degree": 9,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -8633,6 +8634,28 @@
         "the-irreducible-observer",
         "your-codebase-is-memory",
         "the-dynamically-discovered-loss-function-and-the-conversion-of-error"
+      ]
+    },
+    {
+      "id": "post:the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "kind": "post",
+      "slug": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "path": "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md",
+      "title": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut",
+      "hash": "9da39d949fbe",
+      "in_degree": 0,
+      "out_degree": 10,
+      "links_out": [
+        "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+        "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+        "consciousness-never-appears-as-data-among-data",
+        "the-cut-moves-but-never-vanishes",
+        "consciousness-ascription-and-the-quantum-cut",
+        "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+        "openness-is-consistency",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+        "observation-distinguishing-activity-and-the-open-ground-of-mind"
       ]
     },
     {
@@ -11368,7 +11391,7 @@
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
       "hash": "315cc6ca1f16",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 8,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -12382,7 +12405,7 @@
       "path": "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md",
       "title": "“物理学才是定律”的障眼法 / The Sleight of Hand in \"Physics Is the Law\"",
       "hash": "3b7a13c8fc46",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 22,
       "links_out": [
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
@@ -69416,6 +69439,126 @@
       "label": "The Dynamically Discovered Loss Function and the Conversion of Residual Error"
     },
     {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+      "rel": "points_to",
+      "label": "“物理学才是定律”的障眼法"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+      "rel": "points_to",
+      "label": "The Sleight of Hand in \"Physics Is the Law\""
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "rel": "points_to",
+      "label": "算符的潜无限与记录的有限边界"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "consciousness-never-appears-as-data-among-data",
+      "rel": "points_to",
+      "label": "意识从不作为数据出现在数据之中"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "rel": "points_to",
+      "label": "The Potential Infinity of Operators and the Finite Horizon of Records"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "consciousness-never-appears-as-data-among-data",
+      "rel": "points_to",
+      "label": "Consciousness Never Appears as Data Among Data"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-cut-moves-but-never-vanishes",
+      "rel": "points_to",
+      "label": "割点可移不可除"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-cut-moves-but-never-vanishes",
+      "rel": "points_to",
+      "label": "The Cut Moves but Never Vanishes"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "意识归属与量子割点"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "Consciousness Ascription and the Quantum Cut"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+      "rel": "points_to",
+      "label": "凡可言说皆不可言说之产物"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+      "rel": "points_to",
+      "label": "All That Can Be Spoken Is the Product of the Unspeakable"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "rel": "points_to",
+      "label": "观察、区分活动与心智的开放地基"
+    },
+    {
+      "from": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "rel": "points_to",
+      "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
+    },
+    {
       "from": "the-deterministic-machine",
       "to": "the-continuum-of-the-fold",
       "rel": "points_to",
@@ -107539,8 +107682,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "21858e9e097a",
-        "out_degree": 491
+        "hash": "d0da54a6a27d",
+        "out_degree": 492
       },
       {
         "id": "book:intelligence",
@@ -107611,8 +107754,8 @@
         "slug": "physics",
         "path": "content/book/physics.md",
         "title": "物理即定律的迷思 / The Myth of Physics Is the Law",
-        "hash": "e218252c34ac",
-        "out_degree": 23
+        "hash": "b384d528db61",
+        "out_degree": 24
       },
       {
         "id": "book:preface",
@@ -108800,6 +108943,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "subtracting-consciousness-at-the-source",
         "rel": "collects",
         "label": "集聚与人造主体性 / Collective and Artificial Subjectivity"
@@ -108995,6 +109144,12 @@
         "to": "consciousness-ascription-and-the-quantum-cut",
         "rel": "collects",
         "label": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
       },
       {
         "from": "book:index-of-premises",
@@ -110696,6 +110851,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "rel": "collects",
         "label": "时间之箭的伪悖论与对称模拟的边界 / The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation"
@@ -111020,9 +111181,21 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "rel": "collects",
         "label": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
       },
       {
         "from": "book:index-of-premises",
@@ -111047,6 +111220,12 @@
         "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "rel": "collects",
         "label": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
       },
       {
         "from": "book:index-of-premises",
@@ -115880,6 +116059,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-form-of-enlightenment-and-the-inversion-of-gates",
         "rel": "collects",
         "label": "开悟的相与门槛的倒置 / The Form of Enlightenment and the Inversion of Gates"
@@ -115889,6 +116074,12 @@
         "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "rel": "collects",
         "label": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
       },
       {
         "from": "book:index-of-premises",
@@ -116537,6 +116728,12 @@
         "to": "the-moral-high-ground-cannot-substitute-for-positioning",
         "rel": "collects",
         "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
       },
       {
         "from": "book:intelligence",
@@ -117977,6 +118174,12 @@
         "to": "the-scale-difference-and-the-illusion-of-occupying-two-points-of-time",
         "rel": "collects",
         "label": "尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once"
+      },
+      {
+        "from": "book:physics",
+        "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "rel": "collects",
+        "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
       },
       {
         "from": "book:preface",
