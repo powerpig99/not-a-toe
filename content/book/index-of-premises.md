@@ -164,11 +164,11 @@ Peirce's evolutionary synechism holds that 'matter is effete mind, inveterate ha
 ### 查理·芒格 / Charlie Munger
 `经济 / Economic`
 
-芒格建议寻找“愚蠢的竞争对手”——即既有参与者看似远不如前沿技术专家那样难缠的行业——这在筛选对既定估值框架而言现金流与失效模式保持透明、下行风险有界的企业时有用；一旦把有界的可读性包装成竞争对手的愚蠢，而非迭代速率（Δt）、目标对齐方向与正和博弈结构上的差异，并由此诱发以牺牲乘法级前沿后果量级为代价的保守倾向，他的这句格言便到达了边界。
+芒格建议寻找“愚蠢的竞争对手”——即既有参与者看似远不如前沿技术专家那样难缠的行业——并在《穷查理宝典》中援引《小红母鸡》以标明既有建制失灵时的自力更生，这在筛选现金流保持透明、下行风险有界的企业以及在稀缺条件下追溯付出与产出的直接联结时有用；一旦把有界的可读性包装成竞争对手的愚蠢，而非迭代速率（Δt）、目标对齐方向与正和结构上的差异，或者当集中剩余将分享的表观边际成本拉向零点、把寓言的道德几何翻转为协调转移的索取主张时，这些框架便到达了边界。
 
-Munger advises seeking "dumb competition"—industries where legacy actors appear less formidable than frontier technologists—which is of use in selecting bounded-downside businesses whose cash flows and failure modes stay transparent to an established valuation frame; his maxim reaches its boundary when bounded legibility is packaged as competitor foolishness rather than differences in iteration speed (Δt), target alignment, and positive-sum game structure, inducing a conservatism that trades away multiplicative frontier consequence magnitude.
+Munger advises seeking "dumb competition"—industries where legacy actors appear less formidable than frontier technologists—and invokes *The Little Red Hen* in *Poor Charlie's Almanack* to mark self-reliance when institutions fall short, which is of use in selecting bounded-downside businesses whose cash flows stay transparent and in tracing direct effort-to-yield links under scarcity; these framings reach their boundary when bounded legibility is packaged as competitor foolishness rather than differences in iteration speed (Δt), target alignment, and positive-sum structure, or when concentrated surplus drops the apparent marginal cost of sharing toward zero and flips the fable's moral geometry into coordinated transfer claims.
 
-→ [消解芒格的愚蠢竞争论 / Dissolving Munger's Dumb Competition](../../posts/munger-dumb-competition-refined/)
+→ [消解芒格的愚蠢竞争论 / Dissolving Munger's Dumb Competition](../../posts/munger-dumb-competition-refined/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
 
 ### 克劳德·香农 / Claude Shannon
 `数学 / Mathematical`
@@ -1156,11 +1156,11 @@ Equilibrium analysis assumes agents' internal maps of value and risk are interch
 ### 一般均衡与福利经济学定理 / General Equilibrium and Welfare Theorems
 `经济 / Economic`
 
-数学均衡与福利最优模型在价格接受、信息对称、零外部性与完备市场这一理想化框架内证明市场效率，在既定前提下充当检验局部权衡的条件地图时有用；当信息不全或不均、当效率只勾勒出一条相对于初始禀赋且彼此无法兼得的分配前沿而非单一标准，以及当把分散的个人偏好汇总为统一连贯的集体排序须在选择之上安设外部裁决权威时，这些模型便到达了边界。
+数学均衡与福利最优模型在价格接受、信息对称、零外部性与完备市场这一理想化框架内证明市场效率，在既定前提下充当检验局部权衡的条件地图时有用；当信息不全或不均、当效率只勾勒出一条相对于初始禀赋且彼此无法兼得的分配前沿而非单一标准、当把分散的个人偏好汇总为统一连贯的集体排序须在选择之上安设外部裁决权威，以及当转移支付动力学既不停泊于优化目标也不停靠于静止状态，而是沿着被读作互不相容局部斜率的持续因果方向推进直至触及生产能力与生产意愿时，这些模型便到达了边界。
 
-Mathematical equilibrium and welfare-optimality models prove market efficiency inside an idealized frame of price-taking, symmetric information, zero externalities, and complete markets, which is of use as a conditional map for checking local trade-offs inside stated premises; they reach their boundary where information stays incomplete or uneven, where efficiency defines only an endowment-relative frontier of incompatible allocations rather than a single standard, and where aggregating dispersed personal preferences into one consistent collective ordering requires installing an exterior deciding authority above choice.
+Mathematical equilibrium and welfare-optimality models prove market efficiency inside an idealized frame of price-taking, symmetric information, zero externalities, and complete markets, which is of use as a conditional map for checking local trade-offs inside stated premises; they reach their boundary where information stays incomplete or uneven, where efficiency defines only an endowment-relative frontier of incompatible allocations rather than a single standard, where aggregating dispersed personal preferences into one consistent collective ordering requires installing an exterior deciding authority above choice, and where transfer dynamics settle neither at an optimizer's target nor at a resting state but move along an ongoing causal direction read as incompatible local gradients until meeting productive capacity and willingness to produce.
 
-→ [表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice](../../posts/apparent-regulation-and-the-primacy-of-choice/)
+→ [表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice](../../posts/apparent-regulation-and-the-primacy-of-choice/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
 
 ### 广义相对论 / General Relativity
 `科学 / Scientific`
@@ -1468,6 +1468,15 @@ Panpsychism attributes conscious awareness to fundamental particles such as elec
 
 → [当电子开始思考 / When Electrons Think](../../posts/when-electrons-think/) · [折叠的连续谱 / The Continuum of the Fold](../../posts/the-continuum-of-the-fold/) · [碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension](../../posts/carbon-form-as-residual-path-silicon-as-extension/) · [硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment](../../posts/three-distinctions-in-the-silicon-misalignment/)
 
+### 视角相对主义 / Perspectival Relativism
+`哲学 / Philosophical`
+
+视角相对主义假定，既然每个中心都从自身的第一人称主角栖木出发叙事，一切局部读数便具有同等效力，这在消解特权上帝视角与工整的道德角色划分时有用；一旦将视角的对称混同于效力的等价，丢掉了不可逆接触摩擦之下实在生成产出的非对称检验，这一立场便到达了边界。
+
+Perspectival relativism presumes that because every center narrates from its own first-person protagonist perch, all local readings carry equal validity, which is of use in dissolving privileged God's-eye casts and neat moral divisions; it reaches its boundary when symmetry of perspective is conflated with equivalence of validity, dropping the asymmetric test of actualized generative yield under irreversible contact friction.
+
+→ [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
+
 ### 物理主义 / Physicalism
 `哲学 / Philosophical`
 
@@ -1507,11 +1516,11 @@ The problem of other minds presumes that attributing consciousness beyond one's 
 ### 生产剩余与意识形态消费 / Productive Surplus and Ideology
 `经济 / Economic`
 
-后稀缺文化批判假定不断充裕的物质剩余将道德与意识形态评判从物质约束中解放出来、从而可居高临下地审视生产，在登记丰裕如何拓宽非生存带宽时有用；一旦由持续生产剩余资助并放大的价值取向把这份剩余当成自动维系的背景，反过来围剿支撑自身的风险承担型生产，便到达了边界。
+后稀缺文化批判假定不断充裕的物质剩余将道德与意识形态评判从物质约束中解放出来、从而可居高临下地审视生产，在登记丰裕如何拓宽非生存带宽时有用；一旦集中剩余将分享的表观边际成本拉向零点——引来索取方将保留产出改写为冷酷并协调强制转移——以及由持续生产剩余资助并放大的价值取向把这份剩余当成自动维系的背景，反过来围剿支撑自身的风险承担型生产，便到达了边界。
 
-Post-scarcity cultural critique presumes that rising material surplus liberates moral and ideological evaluation from physical constraints so production can be judged from above, which is of use in registering how abundance widens non-survival bandwidth; it reaches its boundary when orientations funded and amplified by ongoing productive surplus treat that surplus as self-maintaining background and campaign against the risk-bearing production that sustains them.
+Post-scarcity cultural critique presumes that rising material surplus liberates moral and ideological evaluation from physical constraints so production can be judged from above, which is of use in registering how abundance widens non-survival bandwidth; it reaches its boundary when concentrated surplus drops the apparent marginal cost of sharing toward zero—inviting claimants to reframe retention as cruelty and coordinate compulsory transfer—and when orientations funded and amplified by ongoing productive surplus treat that surplus as self-maintaining background and campaign against the risk-bearing production that sustains them.
 
-→ [生产创造自己的意识形态消费 / Production Creates Its Own Ideological Consumption](../../posts/fate-loves-irony-refined/)
+→ [生产创造自己的意识形态消费 / Production Creates Its Own Ideological Consumption](../../posts/fate-loves-irony-refined/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
 
 ### 理性选择理论 / Rational Choice Theory
 `经济 / Economic`
@@ -3516,11 +3525,11 @@ Dispositional moral attribution passes verdicts on others' rises and falls—suc
 ### 道德语言与价值判断 / Moral Language and Value Judgment
 `哲学 / Philosophical`
 
-道德词汇预设善恶在描述后果，在协调一个群体的行动时有用；它在此到了边界：它在行动者与原始结果之间插入评价层，稀释了让所有权复利的反馈。
+道德词汇预设善恶在描述后果，在协调一个群体的行动时有用；它在此到了边界：它在行动者与原始结果之间插入评价层——稀释了让所有权复利的反馈——并在局部看见未能换得实在生成产出时作为补偿性通货运作，不必支付更新的摩擦便护住了主角的自我形象。
 
-Moral vocabulary presumes good and evil describe consequences, which is of use in coordinating a group’s action; it reaches its boundary in that it inserts evaluative overlays between agent and raw outcome, diluting the feedback that compounds ownership.
+Moral vocabulary presumes good and evil describe consequences, which is of use in coordinating a group's action; it reaches its boundary in that it inserts evaluative overlays between agent and raw outcome—diluting the feedback that compounds ownership—and operates as compensatory currency when a local seeing falls short of actualized generative yield, shielding the protagonist self-image without paying the friction of updating.
 
-→ [道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom](../../posts/moral-language-dilutes-the-feedback-that-scales-freedom/) · [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/) · [让渡主权的幂律法则 / The Power-Law of Surrendered Agency](../../posts/the-power-law-of-surrendered-agency/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/)
+→ [道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom](../../posts/moral-language-dilutes-the-feedback-that-scales-freedom/) · [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/) · [让渡主权的幂律法则 / The Power-Law of Surrendered Agency](../../posts/the-power-law-of-surrendered-agency/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
 
 ### 道德实在论 / Moral Realism
 `哲学 / Philosophical`
