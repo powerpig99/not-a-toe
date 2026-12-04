@@ -2,9 +2,9 @@
 
 *以道德高地索要尊重无法自洽：定位所赢的尊重无需高地，执持此姿态本身维持差距而非拉近距离。 / Demanding respect from the moral high ground is logically incoherent: respect earned by positioning needs no high ground, and holding that posture maintains the gap rather than closing distance.*
 
-除非宁愿不被看见，否则沿着同一尺度走在前头的人，低头才能看见落在后面的人。若把这一视线角度归咎为观察者的过错，而非读作自身定位的坐标，落后一方就会转向道德高地，在那里，索要尊重便登记出已展现的执行尚未赢得这份尊重。当来自美国的声音指出相对定位上的差距时，欧洲常给出的熟悉回应——“你们需要尊重我们，而不是看低我们”——便以区域口音上演着这一替代：在差距尚未缩小之前，护卫参与者自我模型的中心宁可留在向下的目光里，也不愿滑入无关，因为指控仍把观察者留在框架之内。然而，更深的矛盾运行在这一姿态之下：被看低之感由预设的低位视角渲染而出，这一视角无法跨出自身去核实他者的内在态度，并将一场内部冲突——渴望一份内心自感尚未赢得的尊重——投射到他人身上，以致即便对方表现出外在的尊重，也无法消除内里的冲突，因而不会被登记为“真诚”。这份无从调和的不满一再施行，便将有限的注意力从缩小差距上引开，维系了那份滞后，让走向不被注意的趋势得以延续。
+除非不被看见，否则沿着同一尺度走在前头的人，低头才能看见落在后面的人。若把这一视线角度归咎为观察者的过错，而非读作自身定位的坐标，落后一方就会转向道德高地，在那里，索要尊重便登记出已展现的执行尚未赢得这份尊重。当来自美国的声音指出相对定位上的差距时，欧洲常给出的熟悉回应——“你们需要尊重我们，而不是看低我们”——便以区域口音上演着这一替代：渴望尊重却未经赢得便加以索要，会生出一重矛盾，将索求者留在原地，使其置身于预设的低位视角，假定他人正在俯视自己；走在前头的人则不受牵制，在继续向前疾进之际，或局部回应，或不作回应，直至落后的姿态淡出视野、滑入无关。身处这一预设的低位视角之内，没有心智能够跨出自身闭环去核实他者的内在态度；将内部冲突——渴望一份内心自感尚未赢得的尊重——投射到他人身上，以致即便外在表现出尊重，也无法消除内里的冲突，亦无从登记为“真诚”。这份无从调和的不满一再施行，便将有限的注意力从缩小差距上引开，维系了那份滞后，让走向不被注意的趋势得以延续。
 
-Unless one prefers to go unseen, those ahead along a shared measure must look down to see those behind. Treating that angle of sight as an observer's fault rather than as a coordinate of one's own positioning turns a trailing participant toward the moral high ground, where the demand for respect registers that demonstrated execution has yet to compel it. The familiar European reply when American voices point out gaps in relative positioning—"you need to respect us, not look down on us"—enacts this substitution under a regional accent: short of closing the gap, a center defending a participant self-model prefers downward gaze to irrelevance because accusation still keeps the observer inside the frame. Yet a deeper contradiction runs beneath that posture: perceived condescension is rendered from assuming a down-below perspective that cannot step outside itself to verify another's interior attitude, projecting an internal conflict—the desire for respect felt internally as unearned—onto others so that even outward displays of respect cannot remove the conflict inside and do not register as "genuine." Enacted repeatedly, that irreconcilable grievance diverts finite attention away from closing the gap and conserves the lag that sustains the trend toward non-attention.
+Short of going unseen, those ahead along a shared measure must look down to see those behind. Treating that angle of sight as an observer's fault rather than as a coordinate of one's own positioning turns a trailing participant toward the moral high ground, where the demand for respect registers that demonstrated execution has yet to compel it. The familiar European reply when American voices point out gaps in relative positioning—"you need to respect us, not look down on us"—enacts this substitution under a regional accent: desiring respect yet demanding it without earning it creates a contradiction that holds the claimant in place inside an assumed downward view presuming others look down, while those ahead remain unbound—engaging partially or not at all as they keep charging forward—until the trailing posture drops out of view into irrelevance. Inside that assumed downward view, no Mind can step outside its own closed loop to verify another's interior attitude; projecting the internal conflict—the desire for respect felt internally as unearned—onto others leaves even outward displays of respect unable to remove the conflict inside or register as "genuine." Enacted repeatedly, that irreconcilable grievance diverts finite attention away from closing the gap and conserves the lag that sustains the trend toward non-attention.
 
 ## 一、 高地作为替代的不相容 / 1. The Incompatibility of High Ground as Substitute
 
@@ -24,17 +24,17 @@ The substitution breaks on two distinct grounds at once. On evidential grounds, 
 
 On causal grounds, the substitution attempts what no center can perform across another's boundary. Each Mind's recursion stays internal; between centers there is availability-patterning—traces that another Mind may take up, weigh, or pass by—not direct completion of another's registration from outside. Treating the direction of an observer's gaze as a variable to adjust by moral demand relocates causal weight from the actor's own subsequent movement onto the observer's posture. On paper, declaring that another owes respect is a zero-cost symbolic maneuver (`1 + 1 = 2`) that rearranges moral rank without absorbing physical friction; closing distance on an observable sequence is an irreversible `+1` intervention that absorbs effort, iteration, and concrete constraint. That relocation reproduces the outward allocation traced in [The Allocation of Causal Power in Validation](../the-allocation-of-causal-power-in-validation/), where continuation is tethered to external ratification that another center cannot complete for this one, and relinquishes the internal lever traced in [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/), where booking a gap to another's fault leaves the actor's own grip unused. Because finite attention is spent contesting the angle of another's gaze, the `+1` moves that would close the distance stay unselected, and the gap remains open by construction.
 
-## 二、 被看低优于无关 / 2. Being Looked Down Upon Preferable to Irrelevance
+## 二、 将自身留在原地与淡出视野 / 2. Holding Oneself in Place and Dropping Out of View
 
-当一道可度量的差距沿着共享序列敞开时，摆在眼前的有三种运作状态。落后一方可以将力气投入 `+1` 动作，用以拉近距离或开辟拥有独立杠杆的正交轴线；它可以继续落后却仍留在观察者的视野框架之内，而这在几何上就要求走在前头的人低头去看；又或者它继续落后，而前头的人把有限的注意力转向别处，使落后一方落入无关之境。沿着向下的视线保持可见，便把双方留在同一框架内：哪怕身处较低坐标，这份可见性仍将落后中心登记为进入交互的活跃参与者。无关，则是这一框架不再将其纳入其中。若一个心智的自我模型系于“自己仍是主张颇具分量的参与者”，那么不被注意便是更尖锐的损失：漠然不提供着力面，无从转化为针对对方的道德指控。指责观察者居高临下或欠缺尊重，至少能把对方绑在争议之内——拉回解释、反驳与外交带宽——沉默却不给指控留下立足之处。
+在此运作的渴望是获得尊重，而非有意识地偏爱被看低。然而，不经由定位赢得尊重便伸手索要，会生出一重矛盾，将自身留在原地。为了发出这一索求，落后的心智先在视角中将自身置于低位，假定前头的人正在俯视自己——不论对方是否在俯视。由于没有中心能够跨越边界去强迫另一个中心，这一索求将索求者钉在原地，却留不住他人，除非对方选择回应。即便走在前头的人选择回应——给出解释、外交礼节或反驳——也不会倾力投入；他们的主要容量仍在运作前沿上继续向前疾进。当索求者在这重矛盾中停留在原地，而前头的人——不论是局部回应还是拒绝回应——继续向前推进，落后的姿态最终便会淡出视野、落入无关。
 
-When a measurable gap stands open along a shared sequence, three operational states remain in view. A trailing participant can expend effort on `+1` moves that narrow the distance or open an orthogonal axis of independent leverage; it can remain behind while staying visible inside the observer's frame, which geometrically requires those ahead to look down; or it can remain behind while those ahead redirect their finite attention elsewhere, leaving the trailing participant in irrelevance. Staying visible along a downward line of sight keeps both parties inside the same frame: visibility, even across a lower coordinate, still registers the trailing center as an active participant whose presence enters the exchange. Irrelevance is the frame ceasing to include that participant. For any Mind whose self-model rests on remaining a participant whose claims carry weight, non-attention is the sharper loss, because indifference provides no surface to convert into a moral indictment against the other party. Charging an observer with condescension or disrespect at least binds the observer inside the dispute—pulling back explanations, counter-arguments, and diplomatic bandwidth—whereas silence offers nothing to accuse.
+The desire operating here is to be respected, rather than a conscious preference for being looked down upon. Yet demanding respect without earning it through positioning creates a contradiction that holds oneself in place. To issue that demand, the trailing Mind assumes a downward position within a view that presumes others ahead are looking down—regardless of whether those ahead look down or not. Because no center compels another across its boundary, that demand pins the claimant without holding others in place unless they choose to engage. Even when those ahead choose to engage—offering explanations, diplomatic courtesies, or counter-arguments—they do not engage fully; their primary capacity keeps charging ahead along the operative frontier. As the claimant holds in place inside that contradiction while those ahead keep advancing—whether engaging partially or declining to engage—the trailing posture eventually drops out of view and becomes irrelevant.
 
-因此，护卫那套保留自我模型的中心，宁可感到被看低，也不愿被忽略。这个做出抉择的心智，把早先那幅“对等地位”的肖像保存过了它所属的那一步，抗拒对照可观察的落差去更新内部坐标，转而要求观察者推翻自己的读数——要求对方在底层序列登记着滞后之处，照旧汇报对等。正如[自我形象仿佛从无处发声](../self-image-speaks-as-if-from-nowhere/)所追溯的，保留的自我形象一旦被抬升得仿佛从关系场域之外发声，便会把早先那幅肖像当作既定地基，并照此给场域打分；又如[持有的信念与世界模型的不更新](../held-beliefs-and-the-non-updating-of-world-models/)所展示的，当心智把世界模型持守为既定定论，而非当作开放待修的器具来栖居时，证伪性的接触就会被向外记作对方的冒犯，而非向内读作坐标信号。然而，观察者运作于有限的注意力与容量之中。若与落后一方的互动能带来互补执行或可用杠杆，注意力自会无需催促地回流；若互动一再撞上语气纠察、一再被要求在缺乏实绩支撑下调整姿态，继续留在争议之中，对照别处活跃的前沿摩擦，回报便愈发稀薄。当索求无法留住观察者的投入，注意力便迁往仍在持续复利的工作之处，剩下的便是无关——它不是自上而下施加的外部惩罚，而是有限注意力移步别处后未经刻意选择的残余。
+心智将自我形象保存过了它所属的那一步，便持续被钉在这一预设的低位视角之内。这个做出抉择的心智执持着早先那幅“对等地位”的肖像，抗拒对照可观察的落差去更新内部坐标，转而坚持要他人在底层序列登记着滞后之处，照旧汇报对等。正如[自我形象仿佛从无处发声](../self-image-speaks-as-if-from-nowhere/)所追溯的，保留的自我形象一旦被抬升得仿佛从关系场域之外发声，便会把早先那幅肖像当作既定地基，并照此给场域打分；又如[持有的信念与世界模型的不更新](../held-beliefs-and-the-non-updating-of-world-models/)所展示的，当心智把世界模型持守为既定定论，而非当作开放待修的器具来栖居时，证伪性的接触就会被向外记作对方的冒犯，而非向内读作坐标信号。与此同时，走在前头的人运作于有限的注意力与容量之中。若与另一中心的接触能带来互补执行或可用杠杆，持续的注意力自会无需催促地回流；若接触一再撞上语气纠察、一再被要求在缺乏实绩支撑下调整姿态，即便愿意回应的对方，也把边际带宽分给这场交互，而将主要力气留在持续复利的前沿工作上。随着这一前沿继续推进，停在原地的索求者便滑出活跃交互的地平线；由此留下的无关并非自上而下施加的惩罚，而是一方将自身留在原地之际、有限注意力继续前行后的下游残余。
 
-A center defending that retained self-model therefore prefers feeling looked down upon to being ignored. Holding an earlier portrait of peer standing past its step, the choosing Mind resists updating its internal coordinates against the observable shortfall and instead demands that the observer override its own reading—asking the observer to report parity where the underlying sequence registers lag. As [Self-Image Speaks as if from Nowhere](../self-image-speaks-as-if-from-nowhere/) traces, a retained self-image elevated as if speaking from outside the relational field treats its own earlier portrait as settled ground while scoring the field against it; and as [Held Beliefs and the Non-Updating of World Models](../held-beliefs-and-the-non-updating-of-world-models/) shows, when a Mind holds a world model as settled rather than inhabiting it as an instrument open to revision, disconfirming contact is booked outward as the other party's offense rather than read inward as a coordinate signal. Yet an observer operates with finite attention and capacity. Where engagement with a trailing participant brings complementary execution or usable leverage, attention returns without prompting; where engagement repeatedly meets tone-policing and demands for unearned posture adjustments, staying inside the dispute yields diminishing return against active frontier friction elsewhere. When the demand fails to hold the observer's engagement, attention migrates to where work still compounds, and irrelevance is what remains—not an external punishment handed down from above, but the unchosen residue of finite attention moving on.
+A Mind stays pinned inside that assumed downward view by preserving a self-image past its step. Holding an earlier portrait of peer standing, the choosing Mind resists updating its internal coordinates against the observable shortfall and instead insists that others report parity where the underlying sequence registers lag. As [Self-Image Speaks as if from Nowhere](../self-image-speaks-as-if-from-nowhere/) traces, a retained self-image elevated as if speaking from outside the relational field treats its own earlier portrait as settled ground while scoring the field against it; and as [Held Beliefs and the Non-Updating of World Models](../held-beliefs-and-the-non-updating-of-world-models/) shows, when a Mind holds a world model as settled rather than inhabiting it as an instrument open to revision, disconfirming contact is booked outward as the other party's offense rather than read inward as a coordinate signal. Meanwhile, those ahead operate with finite attention and capacity. Where contact with another center brings complementary execution or usable leverage, sustained attention returns unforced; where contact repeatedly meets tone-policing and demands for unearned posture adjustments, even willing counterparts devote marginal bandwidth to the exchange while keeping their main effort on frontier work that compounds. As that frontier advances, the stationary claimant falls past the horizon of active engagement, leaving irrelevance not as a punishment handed down from above, but as the downstream residue of finite attention moving ahead while one holds oneself in place.
 
-跨大西洋之间反复上演的交锋，在洲际尺度上呈现着这一分岔。当来自美国的声音指出双方在前沿人工智能算力、云基础设施、成长期资本或防务战备上不断拉大的差距——这些能力账本已见于[边界之外的生成与内部重排](../generation-beyond-the-boundary-and-internal-rearrangement/)，并伴随[保护表象与竞争力的逻辑不相容](../the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)所剖析的监管自我抵消——欧洲政界与舆论的反射式回应便从能力转向语气：要求对等尊重，抗议对方居高临下的口吻。将差距框定为外交礼仪的失范，能够把美国的注意力留在熟悉的争论场内，在那里道德词汇依然掌握话语权；因为美国的战略漠然——当前沿决策在他处尘埃落定，自己沦为事后才顺带想起的余项——与“平等伙伴”的保留自我模型相撞，比直白批评更为剧烈。欧洲的回应，是一道跨尺度不变的几何结构在区域上的口音：在保留的自我形象撞上尚未缩小的差距之处，同一结构会在个人、团队、企业与国家之间重现。
+跨大西洋之间反复上演的交锋，在洲际尺度上呈现着这一不对称。当来自美国的声音指出双方在前沿人工智能算力、云基础设施、成长期资本或防务战备上不断拉大的差距——这些能力账本已见于[边界之外的生成与内部重排](../generation-beyond-the-boundary-and-internal-rearrangement/)，并伴随[保护表象与竞争力的逻辑不相容](../the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)所剖析的监管自我抵消——欧洲政界与舆论的反射式回应便从能力转向语气：要求对等尊重，抗议对方居高临下的口吻。从能力转向礼仪，并不能将美国的建设者或战略家留在原地：它把发出索求的一方钉在预设的低位视角里争执礼节——不论前头的人是否在俯视——而身处前沿运作的人则继续向前疾进。即便美国的官员或评论者选择回应这场关于语气的争执，这份投入也停留在局部——给出外交答复或反驳，同时主要力气继续向前推进——直至落后的姿态逐渐淡出前沿决策落定之处的视野。欧洲的回应，是一道跨尺度不变的几何结构在区域上的口音：在保留的自我形象撞上尚未缩小的差距之处，同一结构会在个人、团队、企业与国家之间重现。
 
 ```mermaid
 flowchart TD
@@ -46,11 +46,11 @@ flowchart TD
     end
     subgraph S_High["高地替代（护卫保留的自我形象）"]
         direction TB
-        H1["索要尊重：将差距向外记作观察者失礼"]
-        H2["争议中的向下目光：指责将观察者留于框架内"]
-        H3["注意力转向：有限的观察者容量移往前沿摩擦，留下无关"]
+        H1["预设的低位视角：索要尚未赢得的尊重假定他者正在俯视，将自身留在原地"]
+        H2["不受牵制的前沿：前头的人拒绝回应或局部回应，同时继续向前疾进"]
+        H3["淡出视野：差距拉大使落后姿态滑入无关"]
         H1 --> H2
-        H2 -.->|"索求未能产出杠杆"| H3
+        H2 -.->|"差距跨周期拉大"| H3
     end
     subgraph S_Pos["在抉择边缘重建定位"]
         direction TB
@@ -59,7 +59,7 @@ flowchart TD
         P3["不请自来的分量：已展现的能力无需恳请便牵动注意"]
         P1 --> P2 --> P3
     end
-    G2 ==>|"将差距外化为观察者姿态"| H1
+    G2 ==>|"将差距外化为他者姿态"| H1
     G2 ==>|"在自身抉择边缘收回差距"| P1
     H3 ==>|"放下道德高地以恢复能动性"| P1
     style S_Gap fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -67,15 +67,15 @@ flowchart TD
     style S_Pos fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style G1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style G2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
-    style H1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style H2 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style H1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style H2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style H3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style P1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style P2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style P3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The recurring transatlantic exchange exhibits this fork at continental scale. When American voices point to widening gaps in frontier artificial intelligence compute, cloud infrastructure, scaleup capital, or defense readiness—ledgers traced in [Generation Beyond the Boundary and Internal Rearrangement](../generation-beyond-the-boundary-and-internal-rearrangement/) alongside the regulatory self-cancellation examined in [The Logical Incompatibility of the Appearance of Protection and Competitiveness](../the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)—the reflexive political and public reply pivots from capability to tone: demanding equal respect and objecting to being talked down to. Framing the gap as a breach of diplomatic manners keeps American attention inside a familiar argument where moral vocabulary still holds the floor, because American strategic indifference—being treated as an afterthought while frontier decisions settle elsewhere—collides more sharply with a retained self-model of equal partnership than blunt criticism does. The European reply is one regional accent of a scale-invariant geometry that recurs among individuals, teams, firms, and states where a retained self-image collides with an unclosed gap.
+The recurring transatlantic exchange exhibits this asymmetry at continental scale. When American voices point to widening gaps in frontier artificial intelligence compute, cloud infrastructure, scaleup capital, or defense readiness—ledgers traced in [Generation Beyond the Boundary and Internal Rearrangement](../generation-beyond-the-boundary-and-internal-rearrangement/) alongside the regulatory self-cancellation examined in [The Logical Incompatibility of the Appearance of Protection and Competitiveness](../the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)—the reflexive political and public reply pivots from capability to tone: demanding equal respect and objecting to being talked down to. Pivoting from capability to manners does not hold American builders or strategists in place: it pins those issuing the demand inside an assumed downward view debating protocol—whether those ahead look down or not—while those operating at the frontier keep charging ahead. Even when American officials or commentators choose to engage the dispute over tone, that engagement stays partial—offering diplomatic replies or rebuttals while primary effort keeps advancing—until the trailing posture drops progressively out of view of where frontier decisions settle. The European reply is one regional accent of a scale-invariant geometry that recurs among individuals, teams, firms, and states where a retained self-image collides with an unclosed gap.
 
 ```mermaid
 flowchart TD
@@ -87,11 +87,11 @@ flowchart TD
     end
     subgraph S_High["High-Ground Substitute (Defending Retained Self-Image)"]
         direction TB
-        H1["Respect Demand: Gap booked outward as observer's failure of manners"]
-        H2["Downward Gaze Inside Dispute: Reproach keeps observer engaged in the frame"]
-        H3["Redirected Attention: Finite observer capacity moves to frontier friction; irrelevance remains"]
+        H1["Assumed Downward View: Demanding unearned respect presumes others look down, holding oneself in place"]
+        H2["Unbound Frontier: Those ahead decline to engage or engage partially while charging ahead"]
+        H3["Dropped Out of View: Widening gap leaves the trailing posture irrelevant"]
         H1 --> H2
-        H2 -.->|"Demand fails to yield leverage"| H3
+        H2 -.->|"Widening gap across cycles"| H3
     end
     subgraph S_Pos["Positioning at the Choosing Edge"]
         direction TB
@@ -100,7 +100,7 @@ flowchart TD
         P3["Unforced Weight: Demonstrated capability shifts attention without petition"]
         P1 --> P2 --> P3
     end
-    G2 ==>|"Externalizes gap onto observer's posture"| H1
+    G2 ==>|"Externalizes gap onto another's posture"| H1
     G2 ==>|"Reclaims gap at own choosing edge"| P1
     H3 ==>|"Setting down the high ground restores agency"| P1
     style S_Gap fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -108,8 +108,8 @@ flowchart TD
     style S_Pos fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style G1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style G2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
-    style H1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style H2 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style H1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style H2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style H3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style P1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style P2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -118,9 +118,9 @@ flowchart TD
 
 ## 三、 被看低之感作为内部冲突的投射 / 3. Perceived Condescension as Projected Internal Conflict
 
-在围绕语气的角力之下，还有一层运行于第一人称感知内部的矛盾。心智并不离开第一人称的原点；正如[距离的幻觉与尺度的双向投影](../the-illusion-of-distance-and-the-dual-ruler/)所追溯的，比较中的纵向距离、高度，以及俯视与仰视，都是在自身感知场内递归展开的投影。要让“被看低”得以登记，感知中的心智必须先预设一个低位视角——将自身站位放低到尺度之下，并把对方渲染在上方俯视。然而，正如[表征的闭环](../the-closed-loop-of-representation/)所确立的，没有心智能够跨出自身表征、步入另一中心的内部，因此从这一视角登记到的“看低”，对这份感知而言并非可供核实的外部事实。外在痕迹——直白的评估、差距账本、生硬的口吻——作为印迹抵达共享场域；将这些印迹转化为居高临下的内在态度，发生在接收者自身的回路之内，并从它早已预设的低位出发。
+探入这一预设的低位视角，便能看见所假定的居高临下为何既无从核实，也无法从外部化解。心智并不离开第一人称的原点；正如[距离的幻觉与尺度的双向投影](../the-illusion-of-distance-and-the-dual-ruler/)所追溯的，比较中的纵向距离、高度，以及俯视与仰视，都是在自身感知场内递归展开的投影。在这一场域之内，一旦感知中的心智将自身站位放到尺度之下，并把对方渲染在上方俯视，“被看低”便由此登记。然而，正如[表征的闭环](../the-closed-loop-of-representation/)所确立的，没有心智能够跨出自身表征、步入另一中心的内部，因此从这一视角登记到的“看低”，对这份感知而言并非可供核实的外部事实。外在痕迹——直白的评估、差距账本、生硬的口吻——作为印迹抵达共享场域；将这些印迹转化为居高临下的内在态度，发生在接收者自身的回路之内，并从它早已预设的低位出发。
 
-Beneath the contest over tone sits an added contradiction that runs inside first-person perception. A Mind does not leave its first-person origin; vertical distance, height, and looking down or up along a comparison are projections unfolded recursively within its own perceptual field, as [The Illusion of Distance and the Dual Projections of the Ruler](../the-illusion-of-distance-and-the-dual-ruler/) traces. For "being looked down upon" to register, the perceiving Mind must first assume a down-below perspective—placing its own standing underneath the measure and rendering the other party above, peering downward. Yet because no Mind can step outside its own representation into another center's interior, as [The Closed Loop of Representation](../the-closed-loop-of-representation/) establishes, the "looking down" registered from that vantage is not a verifiable external fact available to that perception. Outward traces—a blunt assessment, a ledger of gaps, a brusque tone—arrive in the shared field as marks; converting those marks into an interior attitude of condescension occurs inside the receiver's loop from the down-below position it has already assumed.
+Looking inside that assumed downward view exposes why the presumed condescension can neither be verified nor settled from outside. A Mind does not leave its first-person origin; vertical distance, height, and looking down or up along a comparison are projections unfolded recursively within its own perceptual field, as [The Illusion of Distance and the Dual Projections of the Ruler](../the-illusion-of-distance-and-the-dual-ruler/) traces. Inside that field, "being looked down upon" registers once the perceiving Mind places its own standing underneath the measure and renders the other party above, peering downward. Yet because no Mind can step outside its own representation into another center's interior, as [The Closed Loop of Representation](../the-closed-loop-of-representation/) establishes, the "looking down" registered from that vantage is not a verifiable external fact available to that perception. Outward traces—a blunt assessment, a ledger of gaps, a brusque tone—arrive in the shared field as marks; converting those marks into an interior attitude of condescension occurs inside the receiver's loop from the down-below position it has already assumed.
 
 在这道闭环之内，缺乏尊重之感并非来自另一心智独立撤回尊重。这场张力的两端皆生于同一中心内部：预设的低位视角在内部登记出，当下的执行尚未承载所声称的分量；与此同时，保留的自我形象却索要未经这份执行支撑的尊重——渴望一份内心自感尚未应得的尊重。缺乏尊重之感由这份渴望生成：一面将自己登记在尺度之下，一面又想得到定位尚未产出的敬重，两相碰撞，便生出这份缺失。当已展现的定位已有分量，或不再索要未经支撑的敬重时，这类内部亏空便无从形成，也不会被登记为他者吝于给予。那份以“外部轻慢”自呈的感受，是将一场切身内部冲突——一面守着低位坐标，一面索要该坐标尚未赢得的尊重——投射到了他人身上。正如[投射中的自画像](../the-self-portrait-in-the-projection/)所追溯的，给另一心智指派既定的内在姿态，并未从那个活的中心采得实测信息；它画出的是一幅自画像，描摹投射者自身场域中活跃的冲突。
 
