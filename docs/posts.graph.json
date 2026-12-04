@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-04T18:30:14.719Z",
+    "generated_at": "2026-12-04T19:08:40.444Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -410,7 +410,7 @@
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "f05119489494",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "932e4725e971",
-      "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "c122f5c4b143",
+      "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "e685ac64478b",
       "content/posts/the-returning-signal-and-its-claim.md": "7ce2a7df84d2",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "eac491539bc9",
       "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "fd392a973f5c",
@@ -502,7 +502,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "02735eb90de2",
+      "content/book/index-of-premises.md": "21858e9e097a",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "573ddb01c140",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -518,14 +518,14 @@
     },
     "stats": {
       "posts": 491,
-      "edges": 15540,
-      "unique_directed": 7647,
+      "edges": 15544,
+      "unique_directed": 7649,
       "missing_targets": 0,
-      "one_way": 1851,
+      "one_way": 1853,
       "isolated": 0,
       "posts_with_outbound": 491,
       "book_pages": 16,
-      "book_edges": 1847,
+      "book_edges": 1851,
       "posts_reached_by_book": 491
     }
   },
@@ -1332,7 +1332,7 @@
       "path": "content/posts/apparent-regulation-and-the-primacy-of-choice.md",
       "title": "表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice",
       "hash": "5e6d80555130",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 12,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -6561,7 +6561,7 @@
       "path": "content/posts/relative-differentials-and-the-compounding-of-comparison.md",
       "title": "相对差异与复利比较 / Relative Differentials and the Comparison of Compounding",
       "hash": "59a66237ac24",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 14,
       "links_out": [
         "agency-compounding-and-the-argument-over-ai-feudalism",
@@ -11858,13 +11858,15 @@
       "slug": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
       "path": "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md",
       "title": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations",
-      "hash": "c122f5c4b143",
+      "hash": "e685ac64478b",
       "in_degree": 8,
-      "out_degree": 14,
+      "out_degree": 16,
       "links_out": [
+        "apparent-regulation-and-the-primacy-of-choice",
         "individual-choices-as-the-only-causal-levers",
         "the-mark-and-the-act",
         "surplus-local-gradients-and-moral-compensation",
+        "relative-differentials-and-the-compounding-of-comparison",
         "the-average-is-residue-not-the-engine",
         "exceptionality-perception-and-the-self-limiting-field-of-problems",
         "the-summary-first-reversal-and-the-command-of-yields",
@@ -90751,6 +90753,12 @@
     },
     {
       "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "apparent-regulation-and-the-primacy-of-choice",
+      "rel": "points_to",
+      "label": "表面调节与选择的优先性"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -90760,6 +90768,12 @@
       "to": "the-mark-and-the-act",
       "rel": "points_to",
       "label": "印迹与行动"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "apparent-regulation-and-the-primacy-of-choice",
+      "rel": "points_to",
+      "label": "Apparent Regulation and the Primacy of Choice"
     },
     {
       "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
@@ -90781,9 +90795,21 @@
     },
     {
       "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "relative-differentials-and-the-compounding-of-comparison",
+      "rel": "points_to",
+      "label": "相对差异与复利比较"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
       "to": "surplus-local-gradients-and-moral-compensation",
       "rel": "points_to",
       "label": "Surplus, Local Gradients, and Moral Compensation"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "relative-differentials-and-the-compounding-of-comparison",
+      "rel": "points_to",
+      "label": "Relative Differentials and the Comparison of Compounding"
     },
     {
       "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
@@ -107513,7 +107539,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "02735eb90de2",
+        "hash": "21858e9e097a",
         "out_degree": 491
       },
       {
@@ -110205,6 +110231,30 @@
         "to": "when-abundance-looks-like-scarcity",
         "rel": "collects",
         "label": "当丰裕看起来像稀缺 / When Abundance Looks Like Scarcity"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+        "rel": "collects",
+        "label": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "individual-choices-as-the-only-causal-levers",
+        "rel": "collects",
+        "label": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "apparent-regulation-and-the-primacy-of-choice",
+        "rel": "collects",
+        "label": "表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "rel": "collects",
+        "label": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
       },
       {
         "from": "book:index-of-premises",

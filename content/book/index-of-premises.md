@@ -1369,6 +1369,15 @@ The lump-of-labor thesis presumes a fixed quantum of useful work in an economy, 
 
 → [当丰裕看起来像稀缺 / When Abundance Looks Like Scarcity](../../posts/when-abundance-looks-like-scarcity/)
 
+### 方法论个人主义 / Methodological Individualism
+`经济 / Economic`
+
+方法论个人主义将宏观规律追溯回个体行动而非自主集体实体，以此解释社会与经济结构，在消解社会学整体主义、使记账锚定于具体行动者时有用；每当它将继承下来的偏好、风险态度、信念或约束建模为驱动选择的外生因果变量，而非过往切割的惰性残余时，便到达了边界：这些残余在当下抉择边缘依然是可借用、可改写的参照，而在此边缘上，多数人的顺从与少数人的改写同样是自由作出的选择。
+
+Methodological individualism explains social and economic structures by tracing macro regularities back to individual action rather than autonomous collective entities, which is of use in dissolving sociological holism and keeping accounting tethered to concrete actors; it reaches its boundary whenever inherited preferences, risk attitudes, beliefs, or constraints are modeled as exogenous causal variables driving choice rather than as inert residues of earlier cuts that remain borrowable and revisable references at the present choosing edge, where majority conformity and minority revision are equally freely made choices.
+
+→ [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/) · [个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers](../../posts/individual-choices-as-the-only-causal-levers/) · [表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice](../../posts/apparent-regulation-and-the-primacy-of-choice/) · [微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../../posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)
+
 ### 现代投资组合理论 / Modern Portfolio Theory
 `经济 / Economic`
 
