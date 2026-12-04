@@ -136,7 +136,7 @@ Projecting that internal conflict onto others is why the grievance cannot be rec
 
 What surfaces publicly as a recurring sentiment of aggrieved dignity is no passive consequence of falling behind; enacted repeatedly by living centers, that posture operates as the maintenance mechanism. Treating a relative coordinate as an affront that calls for a demand for respect converts an open distance into a standing grievance—one insulated from resolution because even outward compliance cannot dissolve the projected internal conflict. Each iteration of the demand reaffirms that the relevant adjustment lies with the observer's posture rather than with the actor's next move. In the same pattern [Surplus, Local Gradients, and Moral Compensation](../surplus-local-gradients-and-moral-compensation/) traces—where moralizing acts as compensatory currency when a local seeing falls short of actualized generative yield—appealing to the moral high ground attempts to substitute symbolic leverage for missing execution. Likewise, as [Relative Differentials and the Comparison of Compounding](../relative-differentials-and-the-compounding-of-comparison/) shows when holding a comparative frame lagged binds grievance leverage to sustained dissatisfaction while compounding trajectories pull further apart, keeping attention locked on policing another's tone and testing displays of respect starves the quieter `+1` execution that would shift the underlying coordinates.
 
-这条轨迹并无必然性：外部约束的变化、领导层的骤然更替、资本的重新配置，或个别建设者未经预设的突破，都能够且确实会改写相对定位。然而，当活的中心仍把这种高地姿态维持为回应可见差距的主导方式时，它便作为局部稳定器运作。历经一轮又一轮循环，选择效应不断复利：话语权、声望与制度带宽流向阐发道德主张与纠察他者语气，而拉近距离那类并不光鲜的实务工作，分得的投入却日益缩减。坐标于是停留在原地，其他轨迹则继续向前复利；最终沦为不被注意的概率随之攀升，因为那些本能牵动注意的动作未被迈出。滑向无关的趋势，并非由冷漠的外部观察者自外强加，而是借由一次次宁可护卫保留的自我形象、也不去拉近差距的抉择，从内部得以维系。
+这条轨迹并无必然性。约束变化、领导层更替或资本流动会改变周遭场域，但把改变视作外力所为——即便把个体突破框定为从看台上旁观的事件——便重演了同样的形象滞后：将其当作第三人称观察，会把第一人称发起的行动变成又一个外部因素。改写相对定位的驱动力是第一人称的主动行动——直接作用于坐标差距——这一步很少有人迈出，已将自身置于低位者更是如此，尽管它在每一步都保持敞开。然而，当活的中心仍把这种高地姿态维持为回应可见差距的主导方式时，它便作为局部稳定器运作。历经一轮又一轮循环，选择效应不断复利：话语权、声望与制度带宽流向阐发道德主张与纠察他者语气，而拉近距离那类并不光鲜的实务工作，分得的投入却日益缩减。坐标于是停留在原地，其他轨迹则继续向前复利；最终沦为不被注意的概率随之攀升，因为那些本能牵动注意的动作未被迈出。滑向无关的趋势，并非由冷漠的外部观察者自外强加，而是借由一次次宁可护卫保留的自我形象、也不去拉近差距的抉择，从内部得以维系。
 
 ```mermaid
 flowchart TD
@@ -148,7 +148,7 @@ flowchart TD
         L4["带宽分流：注意力流向不满声讨与语气纠察，不事声张的 +1 执行持续匮乏"]
         L5["复利式分化：前沿继续推进而坐标滞留原地，不被注意愈发可能"]
         L1 --> L2 --> L3 --> L4 --> L5
-        L5 -.->|"在其余因素依然敞开之际跨周期维系滞后"| L1
+        L5 -.->|"在第一人称主动行动依然敞开之际跨周期维系滞后"| L1
     end
     subgraph S_Return["回到活的边缘的第一人称归位"]
         direction TB
@@ -170,7 +170,7 @@ flowchart TD
     style R3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The trajectory carries no inevitability: shifts in external constraints, sudden leadership changes, capital re-allocations, or unscripted breakthroughs by individual builders can and do alter relative positioning. Yet where living centers maintain this high-ground posture as their dominant response to observed gaps, it acts as a local stabilizer. Across repeated cycles, the selection effect compounds: voice, prestige, and institutional bandwidth flow toward articulating moral claims and policing another's tone, while the unglamorous work of closing distance receives shrinking allocation. Coordinates therefore remain where they stood while other trajectories continue compounding ahead, and the likelihood of eventual non-attention rises because the moves that would compel attention stay untaken. Rather than being imposed from outside by an indifferent observer, the trend toward irrelevance is conserved from within by each repeated choice to protect a retained self-image over closing the gap.
+The trajectory carries no inevitability. Shifting constraints, leadership turnover, or capital flows alter the surrounding field, but treating change as the work of outside forces—even framing individual breakthroughs as events watched from the stands—replays the same Image lag: casting it as a third-person observation turns an initiating first-person act into one more external factor. The driver that alters relative positioning is first-person initiative—acting directly on the coordinate gap—a move rarely taken, especially by those who have assumed a downward position, though open at each step. Yet where living centers maintain this high-ground posture as their dominant response to observed gaps, it acts as a local stabilizer. Across repeated cycles, the selection effect compounds: voice, prestige, and institutional bandwidth flow toward articulating moral claims and policing another's tone, while the unglamorous work of closing distance receives shrinking allocation. Coordinates therefore remain where they stood while other trajectories continue compounding ahead, and the likelihood of eventual non-attention rises because the moves that would compel attention stay untaken. Rather than being imposed from outside by an indifferent observer, the trend toward irrelevance is conserved from within by each repeated choice to protect a retained self-image over closing the gap.
 
 ```mermaid
 flowchart TD
@@ -182,7 +182,7 @@ flowchart TD
         L4["Bandwidth Diverted: Attention flows into grievance and tone-policing while quieter +1 execution starves"]
         L5["Compounding Divergence: Coordinates hold still as frontier advances; non-attention grows likelier"]
         L1 --> L2 --> L3 --> L4 --> L5
-        L5 -.->|"Conserves lag across cycles while other factors stay open"| L1
+        L5 -.->|"Conserves lag across cycles while first-person initiative stays open"| L1
     end
     subgraph S_Return["First-Person Return at the Living Edge"]
         direction TB
