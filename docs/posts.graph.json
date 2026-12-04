@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-04T19:49:55.377Z",
+    "generated_at": "2026-12-04T23:53:59.066Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -61,8 +61,8 @@
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "17a74ad09c6c",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "3a6161418c29",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
-      "content/posts/consciousness-ascription-and-the-quantum-cut.md": "4994f8ccb1a1",
-      "content/posts/consciousness-never-appears-as-data-among-data.md": "433e56595d8d",
+      "content/posts/consciousness-ascription-and-the-quantum-cut.md": "a4869191f122",
+      "content/posts/consciousness-never-appears-as-data-among-data.md": "643e013e00f7",
       "content/posts/constraints_are_ground.md": "ca74036b260a",
       "content/posts/context-engineering-essay.md": "b551944fbba4",
       "content/posts/continuous-learning-as-expression-and-simulation.md": "b44756982153",
@@ -255,7 +255,7 @@
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
       "content/posts/the-boundary-crossing-of-choice.md": "12aa8439805f",
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "6be320d56fc1",
-      "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "db1a01a5bd96",
+      "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "825e850d5f7c",
       "content/posts/the-boundary-of-the-frame.md": "4961d7b8da4c",
@@ -281,7 +281,7 @@
       "content/posts/the-continuum-is-a-modeling-convenience.md": "d66f156e0379",
       "content/posts/the-continuum-of-the-fold.md": "dc9ba2141c6b",
       "content/posts/the-coordinators-category-error.md": "e388e54f75fc",
-      "content/posts/the-cut-moves-but-never-vanishes.md": "f64a6a74cf6b",
+      "content/posts/the-cut-moves-but-never-vanishes.md": "3a8eea79723a",
       "content/posts/the-defining-seat.md": "da67e82244e3",
       "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "2e16e49b3005",
       "content/posts/the-density-of-judgment.md": "50501dd4b282",
@@ -393,7 +393,7 @@
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "684fdc1b54f9",
       "content/posts/the-path-drawn-one-step-at-a-time.md": "d1225d8c19d6",
       "content/posts/the-perceiver-and-the-trace.md": "519d034d5194",
-      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "315cc6ca1f16",
+      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "d923921604f3",
       "content/posts/the-power-law-of-surrendered-agency.md": "39a10e28e9cc",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "9112e95e2719",
       "content/posts/the-price-of-closing-optionality.md": "2e6b852253cf",
@@ -519,10 +519,10 @@
     },
     "stats": {
       "posts": 492,
-      "edges": 15564,
-      "unique_directed": 7659,
+      "edges": 15574,
+      "unique_directed": 7664,
       "missing_targets": 0,
-      "one_way": 1863,
+      "one_way": 1858,
       "isolated": 0,
       "posts_with_outbound": 492,
       "book_pages": 16,
@@ -2283,15 +2283,16 @@
       "slug": "consciousness-ascription-and-the-quantum-cut",
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
-      "hash": "4994f8ccb1a1",
+      "hash": "a4869191f122",
       "in_degree": 9,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "an-observation-by-its-own-standard",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
         "asymmetry-of-ascription",
         "the-cut-moves-but-never-vanishes",
         "the-grammar-of-finding-and-the-fading-observer",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "your-codebase-is-memory",
         "the-fermi-paradox-reified-agency-and-the-great-filter"
@@ -2303,9 +2304,9 @@
       "slug": "consciousness-never-appears-as-data-among-data",
       "path": "content/posts/consciousness-never-appears-as-data-among-data.md",
       "title": "意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data",
-      "hash": "433e56595d8d",
+      "hash": "643e013e00f7",
       "in_degree": 29,
-      "out_degree": 27,
+      "out_degree": 28,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
         "causality-all-the-way",
@@ -2318,6 +2319,7 @@
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
         "an-observation-by-its-own-standard",
         "complexity-obscures-emergence-as-the-act-of-mind",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "individual-choices-as-the-only-causal-levers",
         "the-rational-choice-postulate-is-the-original-sin",
         "openness-is-consistency",
@@ -7838,9 +7840,9 @@
       "slug": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
-      "hash": "db1a01a5bd96",
+      "hash": "3537e796ecc4",
       "in_degree": 12,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
         "failure-as-information",
@@ -7854,6 +7856,7 @@
         "openness-is-consistency",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "the-open-question-is-determinisms-demand",
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -8504,13 +8507,14 @@
       "slug": "the-cut-moves-but-never-vanishes",
       "path": "content/posts/the-cut-moves-but-never-vanishes.md",
       "title": "割点可移不可除 / The Cut Moves but Never Vanishes",
-      "hash": "f64a6a74cf6b",
+      "hash": "3a8eea79723a",
       "in_degree": 34,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "objects-are-stabilized-relationships",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "consciousness-ascription-and-the-quantum-cut",
         "dimensions-are-projections",
         "the-invisible-gods-eye",
@@ -8643,7 +8647,7 @@
       "path": "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md",
       "title": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut",
       "hash": "9da39d949fbe",
-      "in_degree": 0,
+      "in_degree": 5,
       "out_degree": 10,
       "links_out": [
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -11390,15 +11394,16 @@
       "slug": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
-      "hash": "315cc6ca1f16",
+      "hash": "d923921604f3",
       "in_degree": 11,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "objects-are-stabilized-relationships",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "the-cut-moves-but-never-vanishes",
         "consciousness-ascription-and-the-quantum-cut",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "potential-infinity-and-the-temporary-closures-of-mathematical-thought",
         "your-codebase-is-memory"
@@ -25772,6 +25777,18 @@
     },
     {
       "from": "consciousness-ascription-and-the-quantum-cut",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "consciousness-ascription-and-the-quantum-cut",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
+    },
+    {
+      "from": "consciousness-ascription-and-the-quantum-cut",
       "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "rel": "points_to",
       "label": "算符的潜无限与记录的有限边界"
@@ -25934,9 +25951,21 @@
     },
     {
       "from": "consciousness-never-appears-as-data-among-data",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "consciousness-never-appears-as-data-among-data",
       "to": "complexity-obscures-emergence-as-the-act-of-mind",
       "rel": "points_to",
       "label": "Complexity Obscures Emergence as the Act of Mind"
+    },
+    {
+      "from": "consciousness-never-appears-as-data-among-data",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
     },
     {
       "from": "consciousness-never-appears-as-data-among-data",
@@ -64340,6 +64369,18 @@
     },
     {
       "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
+    },
+    {
+      "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
       "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "rel": "points_to",
       "label": "观察、区分活动与心智的开放地基"
@@ -68510,6 +68551,12 @@
     },
     {
       "from": "the-cut-moves-but-never-vanishes",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "the-cut-moves-but-never-vanishes",
       "to": "consciousness-ascription-and-the-quantum-cut",
       "rel": "points_to",
       "label": "意识归属与量子割点"
@@ -68519,6 +68566,12 @@
       "to": "objects-are-stabilized-relationships",
       "rel": "points_to",
       "label": "Objects Are Stabilized Relationships"
+    },
+    {
+      "from": "the-cut-moves-but-never-vanishes",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
     },
     {
       "from": "the-cut-moves-but-never-vanishes",
@@ -87512,6 +87565,12 @@
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "to": "the-cut-moves-but-never-vanishes",
       "rel": "points_to",
       "label": "The Cut Moves but Never Vanishes"
@@ -87521,6 +87580,12 @@
       "to": "consciousness-ascription-and-the-quantum-cut",
       "rel": "points_to",
       "label": "Consciousness Ascription and the Quantum Cut"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
