@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-04T13:30:49.985Z",
+    "generated_at": "2026-12-04T18:30:14.719Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -188,7 +188,7 @@
       "content/posts/openness-is-consistency.md": "de9e7ea03986",
       "content/posts/order-surplus-and-the-moral-intercept.md": "b67ca60194b8",
       "content/posts/overfitting-as-the-follower-mode.md": "775fad0ee9d3",
-      "content/posts/ownership-and-self-worthiness.md": "cd1875cb6ca7",
+      "content/posts/ownership-and-self-worthiness.md": "124ce8173b3b",
       "content/posts/ownership-cost-freezes-lagged-averages-as-vehicle-property.md": "75a4f4b296e2",
       "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md": "09b3896bb81e",
       "content/posts/perception-perspective-refined.md": "ea1ae6a3aa20",
@@ -211,7 +211,7 @@
       "content/posts/reality-is-the-minds-ongoing-realization.md": "e40048ba870e",
       "content/posts/rebellion-as-symptom-not-property.md": "173dbf1aeb71",
       "content/posts/recursive-contradiction-of-entrusted-morality.md": "a1a865aa2e91",
-      "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "fd12c5bc620e",
+      "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "59a66237ac24",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "f8b8da084e06",
       "content/posts/residual-control-recedes-to-the-edge.md": "d4bca69dd806",
       "content/posts/residual-individualism.md": "a64f093fc7a1",
@@ -236,12 +236,12 @@
       "content/posts/studying-the-effect-of-ai-relocates-causality.md": "235d0a733c03",
       "content/posts/subtracting-consciousness-at-the-source.md": "755f983f64a4",
       "content/posts/successive-reading-and-the-negotiated-boundary-of-language.md": "40a6bd563544",
-      "content/posts/surplus-local-gradients-and-moral-compensation.md": "52ee4d6f2dcf",
+      "content/posts/surplus-local-gradients-and-moral-compensation.md": "dac83e702755",
       "content/posts/sympathy-is-a-placeholder-for-lack-of-clarity.md": "e20330f1108c",
       "content/posts/symptom-and-cause-in-the-narratives-of-progress.md": "48a6ebe3511f",
       "content/posts/technology-is-residual-of-human-compounding.md": "4877c4cef76d",
       "content/posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony.md": "8c529cbcbda1",
-      "content/posts/the-allocation-of-causal-power-in-validation.md": "aae13d14b2ec",
+      "content/posts/the-allocation-of-causal-power-in-validation.md": "3c3a7d34638b",
       "content/posts/the-arithmetic-of-the-register.md": "a9558f19723c",
       "content/posts/the-artifacts-of-self-amplification.md": "c3902dfa45fb",
       "content/posts/the-asymmetry-of-understanding.md": "d1398dff66a5",
@@ -308,7 +308,7 @@
       "content/posts/the-flywheel-of-the-mind.md": "8023c6735d6f",
       "content/posts/the-folded-self-image-and-the-bound-of-simulation.md": "9f3bcd4b3012",
       "content/posts/the-form-of-enlightenment-and-the-inversion-of-gates.md": "d245e5c4f9aa",
-      "content/posts/the-frame-that-conceals-improvement.md": "a22a1f8db49b",
+      "content/posts/the-frame-that-conceals-improvement.md": "9601726f2969",
       "content/posts/the-free-mind-is-displaced-by-what-claims-to-protect-it.md": "3de5c6b1311f",
       "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md": "fc14c3de534d",
       "content/posts/the-freedom-of-will-to-deny-itself.md": "24aae37b4569",
@@ -424,7 +424,7 @@
       "content/posts/the-scaffolding-we-forget.md": "c1628ffd356a",
       "content/posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time.md": "099c305b1c56",
       "content/posts/the-scaling-loop.md": "ed2e2e229a98",
-      "content/posts/the-self-portrait-in-the-projection.md": "8b723ba53e3e",
+      "content/posts/the-self-portrait-in-the-projection.md": "e18e2350183c",
       "content/posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts.md": "0a7849872fd9",
       "content/posts/the-shadow-and-the-infinite.md": "b4d18457deec",
       "content/posts/the-shadow-has-no-loss.md": "c9a68313bd0b",
@@ -518,10 +518,10 @@
     },
     "stats": {
       "posts": 491,
-      "edges": 15530,
-      "unique_directed": 7642,
+      "edges": 15540,
+      "unique_directed": 7647,
       "missing_targets": 0,
-      "one_way": 1856,
+      "one_way": 1851,
       "isolated": 0,
       "posts_with_outbound": 491,
       "book_pages": 16,
@@ -634,7 +634,7 @@
     },
     {
       "slug": "ownership-and-self-worthiness",
-      "out_degree": 57
+      "out_degree": 58
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
@@ -646,7 +646,7 @@
     },
     {
       "slug": "the-allocation-of-causal-power-in-validation",
-      "out_degree": 44
+      "out_degree": 45
     },
     {
       "slug": "a-creation-cannot-replace-its-source",
@@ -5844,9 +5844,9 @@
       "slug": "ownership-and-self-worthiness",
       "path": "content/posts/ownership-and-self-worthiness.md",
       "title": "自我价值感与所有权 / Ownership and Self-Worthiness",
-      "hash": "cd1875cb6ca7",
+      "hash": "124ce8173b3b",
       "in_degree": 64,
-      "out_degree": 57,
+      "out_degree": 58,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
         "when-need-stops-being-the-measure",
@@ -5860,6 +5860,7 @@
         "having-more-is-never-the-cause",
         "the-generative-mechanics-of-value-money-and-wealth",
         "you-tiao-jian-de-zi-you",
+        "the-moral-high-ground-cannot-substitute-for-positioning",
         "token-efficiency-emulation-and-the-unclosable-gap",
         "what-always-listens-cannot-originate",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -6559,7 +6560,7 @@
       "slug": "relative-differentials-and-the-compounding-of-comparison",
       "path": "content/posts/relative-differentials-and-the-compounding-of-comparison.md",
       "title": "相对差异与复利比较 / Relative Differentials and the Comparison of Compounding",
-      "hash": "fd12c5bc620e",
+      "hash": "59a66237ac24",
       "in_degree": 6,
       "out_degree": 14,
       "links_out": [
@@ -7213,9 +7214,9 @@
       "slug": "surplus-local-gradients-and-moral-compensation",
       "path": "content/posts/surplus-local-gradients-and-moral-compensation.md",
       "title": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation",
-      "hash": "52ee4d6f2dcf",
+      "hash": "dac83e702755",
       "in_degree": 5,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "order-surplus-and-the-moral-intercept",
         "fate-loves-irony-refined",
@@ -7230,6 +7231,7 @@
         "the-binary-of-egg-and-wall",
         "no-outside-scorekeeper",
         "moral-language-as-projection",
+        "the-moral-high-ground-cannot-substitute-for-positioning",
         "held-beliefs-and-the-non-updating-of-world-models",
         "ownership-and-self-worthiness"
       ]
@@ -7429,9 +7431,9 @@
       "slug": "the-allocation-of-causal-power-in-validation",
       "path": "content/posts/the-allocation-of-causal-power-in-validation.md",
       "title": "验证中因果权能的分配 / The Allocation of Causal Power in Validation",
-      "hash": "aae13d14b2ec",
+      "hash": "3c3a7d34638b",
       "in_degree": 44,
-      "out_degree": 44,
+      "out_degree": 45,
       "links_out": [
         "the-reality-distortion-field-names-the-closed-map",
         "performative-hindsight-that-pretends-to-be-foresight",
@@ -7454,6 +7456,7 @@
         "causality-all-the-way",
         "causality-stays-at-the-edge-that-steers",
         "hierarchy-from-individual-difference",
+        "the-moral-high-ground-cannot-substitute-for-positioning",
         "individual-choices-as-the-only-causal-levers",
         "therapy-opens-the-feedback-loop",
         "the-meaning-of-life-is-in-the-drafting",
@@ -9224,9 +9227,9 @@
       "slug": "the-frame-that-conceals-improvement",
       "path": "content/posts/the-frame-that-conceals-improvement.md",
       "title": "遮蔽进步的框架 / The Frame That Conceals Improvement",
-      "hash": "a22a1f8db49b",
+      "hash": "9601726f2969",
       "in_degree": 9,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
         "the-reversal-of-verification",
@@ -9234,6 +9237,7 @@
         "hierarchy-from-individual-difference",
         "performative-hindsight-that-pretends-to-be-foresight",
         "the-unexamined-critic",
+        "the-moral-high-ground-cannot-substitute-for-positioning",
         "your-codebase-is-memory",
         "the-paradoxical-nature-of-bystander-insights",
         "closed-reality-in-benchmark-maxing"
@@ -10862,7 +10866,7 @@
       "path": "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md",
       "title": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning",
       "hash": "9dbd63ad08b1",
-      "in_degree": 0,
+      "in_degree": 5,
       "out_degree": 15,
       "links_out": [
         "hierarchy-from-individual-difference",
@@ -12283,14 +12287,15 @@
       "slug": "the-self-portrait-in-the-projection",
       "path": "content/posts/the-self-portrait-in-the-projection.md",
       "title": "投射中的自画像 / The Self-Portrait in the Projection",
-      "hash": "8b723ba53e3e",
+      "hash": "e18e2350183c",
       "in_degree": 11,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-projection-of-ranking-and-the-recession-of-self-awareness",
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
         "moral-language-as-projection",
         "empathy-as-projection-collapse",
+        "the-moral-high-ground-cannot-substitute-for-positioning",
         "one-cannot-escape-ones-own-mind",
         "the-mind-that-statistics-cannot-reveal",
         "rationality-never-travels-across-the-mind",
@@ -50582,6 +50587,12 @@
     },
     {
       "from": "ownership-and-self-worthiness",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "道德高地无法替代定位"
+    },
+    {
+      "from": "ownership-and-self-worthiness",
       "to": "token-efficiency-emulation-and-the-unclosable-gap",
       "rel": "points_to",
       "label": "Token 效率、模拟与无法弥合的间隙"
@@ -50591,6 +50602,12 @@
       "to": "what-always-listens-cannot-originate",
       "rel": "points_to",
       "label": "总在倾听者无法发起"
+    },
+    {
+      "from": "ownership-and-self-worthiness",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "The Moral High Ground Cannot Substitute for Positioning"
     },
     {
       "from": "ownership-and-self-worthiness",
@@ -60200,6 +60217,12 @@
     },
     {
       "from": "surplus-local-gradients-and-moral-compensation",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "道德高地无法替代定位"
+    },
+    {
+      "from": "surplus-local-gradients-and-moral-compensation",
       "to": "held-beliefs-and-the-non-updating-of-world-models",
       "rel": "points_to",
       "label": "持有的信念与世界模型的不更新"
@@ -60209,6 +60232,12 @@
       "to": "moral-language-as-projection",
       "rel": "points_to",
       "label": "Moral Language as Projection"
+    },
+    {
+      "from": "surplus-local-gradients-and-moral-compensation",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "The Moral High Ground Cannot Substitute for Positioning"
     },
     {
       "from": "surplus-local-gradients-and-moral-compensation",
@@ -61460,6 +61489,12 @@
     },
     {
       "from": "the-allocation-of-causal-power-in-validation",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "道德高地无法替代定位"
+    },
+    {
+      "from": "the-allocation-of-causal-power-in-validation",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -61469,6 +61504,12 @@
       "to": "hierarchy-from-individual-difference",
       "rel": "points_to",
       "label": "Hierarchy from Individual Difference"
+    },
+    {
+      "from": "the-allocation-of-causal-power-in-validation",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "The Moral High Ground Cannot Substitute for Positioning"
     },
     {
       "from": "the-allocation-of-causal-power-in-validation",
@@ -73472,9 +73513,21 @@
     },
     {
       "from": "the-frame-that-conceals-improvement",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "道德高地无法替代定位"
+    },
+    {
+      "from": "the-frame-that-conceals-improvement",
       "to": "the-unexamined-critic",
       "rel": "points_to",
       "label": "The Unexamined Critic"
+    },
+    {
+      "from": "the-frame-that-conceals-improvement",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "The Moral High Ground Cannot Substitute for Positioning"
     },
     {
       "from": "the-frame-that-conceals-improvement",
@@ -93878,6 +93931,12 @@
     },
     {
       "from": "the-self-portrait-in-the-projection",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "道德高地无法替代定位"
+    },
+    {
+      "from": "the-self-portrait-in-the-projection",
       "to": "moral-language-as-projection",
       "rel": "points_to",
       "label": "Moral Language as Projection"
@@ -93887,6 +93946,12 @@
       "to": "empathy-as-projection-collapse",
       "rel": "points_to",
       "label": "Empathy as Projection Collapse"
+    },
+    {
+      "from": "the-self-portrait-in-the-projection",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "The Moral High Ground Cannot Substitute for Positioning"
     },
     {
       "from": "the-self-portrait-in-the-projection",
