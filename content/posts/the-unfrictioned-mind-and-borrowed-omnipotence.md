@@ -20,7 +20,7 @@ flowchart TD
     direction TB
     P_TRAUMA["未消解的往昔创伤<br/>第一人称因果立足点稀薄化"]
     P_COMPRESS["公共模板与坐标轴压缩<br/>将同胞打闹坍缩为成人侵害"]
-    P_GHOST["替身式接管孩子的回路<br/>动用家长权威谋求追溯性胜利"]
+    P_GHOST["替身式接管现场互动<br/>动用家长权威谋求追溯性胜利"]
   end
   subgraph S_REAL["厨房现场的同胞边界互动"]
     direction TB
@@ -30,7 +30,7 @@ flowchart TD
   P_TRAUMA --> P_COMPRESS --> P_GHOST
   P_GHOST ==>|"投射为加害者替身"| R_BROTHER
   P_GHOST ==>|"投射为无助受害者"| R_SISTER
-  R_BROTHER <-.->|"阻断平级校准与关系修复"| R_SISTER
+  R_BROTHER <-.->|"当场校准被抢先替代"| R_SISTER
   style S_PAR fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
   style S_REAL fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
   style P_TRAUMA fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
@@ -48,7 +48,7 @@ flowchart TD
     direction TB
     P_TRAUMA["Unresolved Historical Trauma<br/>Thinning of First-Person Causal Footing"]
     P_COMPRESS["Public Template and Axis Compression<br/>Sibling Teasing Collapsed into Adult Predation"]
-    P_GHOST["Proxy Takeover of the Child's Loop<br/>Wielding Parental Authority for Retroactive Victory"]
+    P_GHOST["Proxy Takeover of the Exchange<br/>Wielding Parental Authority for Retroactive Victory"]
   end
   subgraph S_REAL["Sibling Boundary Dynamics in the Kitchen"]
     direction TB
@@ -58,7 +58,7 @@ flowchart TD
   P_TRAUMA --> P_COMPRESS --> P_GHOST
   P_GHOST ==>|"Casts as Proxy Predator"| R_BROTHER
   P_GHOST ==>|"Casts as Helpless Victim"| R_SISTER
-  R_BROTHER <-.->|"Preempts Horizontal Calibration and Repair"| R_SISTER
+  R_BROTHER <-.->|"In-the-Moment Calibration Preempted"| R_SISTER
   style S_PAR fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
   style S_REAL fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
   style P_TRAUMA fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
@@ -74,7 +74,7 @@ flowchart TD
 
 The immediate consequence of this generational projection is the functional alienation of language. Between two autonomous Minds, the word "stop" is a communicative signal used to state preferences, test responsiveness, and calibrate relational boundaries in context. Once authority figures turn that word into an unconditional decree that automatically triggers adult enforcement, "stop" is severed from its interactive context and converted into an administrative token that summons institutional power. The child invoking the token no longer needs to read her brother's posture, adjust her vocal tone or physical stance, or learn how to negotiate, push back, or maneuver around an obstacle. She releases the verbal token, and parental enforcement descends to clear the path on her behalf.
 
-这种权力外包绕过了两个孩子各自需要练习的自主协商。喊出令牌的一方体验到了召唤借来的力量以压倒对手的杠杆效应，另一方则被剥夺了结合语境作出解释或进行双向边界试探的一切通道，在沉默中积聚怨恨。双方都被塞进加害者与受害者的二元剧本，失去了在实践中分辨玩笑打闹与蓄意伤害、评估肢体风险以及靠自身努力恢复平衡的历练。正如[帮助是问题的一半](../help-is-half-the-problem/)所追溯的，当外部权威预先代偿了本属于当事人的摩擦成本时，这种干预产生的净成长位移为零，反而让它声称要保护的关系能力失去了滋养。僵硬的强制抹平了性情、年龄与情境的差异，只是转移了摩擦，却未能培育出判断力。
+这种权力外包绕过了两个孩子各自需要练习的自主协商。喊出令牌的一方体验到了召唤借来的力量以压倒对手的杠杆效应，而裁判庭在这场互动中不给另一方留出结合语境作出解释或双向试探边界的空间，由此招致无声的怨恨、被动顺从或暗中规避。双方都被置入加害者与受害者的二元剧本；他们若接过这套剧本而不直接磨合限度，便会失去心智借以分辨玩笑打闹与蓄意伤害、评估肢体风险并靠自身努力恢复平衡的历练。正如[帮助是问题的一半](../help-is-half-the-problem/)所追溯的，外部权威预先代偿本属于当事人的摩擦成本，提供了零位移回路的一半——而当事人若倚赖这套强制执行而不直接协商、补上另一半，整条回路便会让它声称要保护的关系能力得不到历练。僵硬的强制抹平了性情、年龄与情境的差异，转移了摩擦，却未能培育出判断力。
 
 ```mermaid
 flowchart TD
@@ -88,9 +88,9 @@ flowchart TD
     direction TB
     T_WORD["抛出强制性言辞令牌"] ==> T_SUMMON["召唤即时家长裁判庭"]
     T_SUMMON ==> T_CRUSH["外部权威强行压制对方"]
-    T_CRUSH ==> T_RESENT["中止审辨并积聚怨恨"]
+    T_CRUSH ==> T_RESENT["令互动未经校准<br/>招致依赖、怨恨或规避"]
   end
-  N_ADJUST -.->|"被即时强制执行切断"| T_SUMMON
+  N_ADJUST -.->|"令牌替代协商时被绕过"| T_SUMMON
   style S_NAT fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
   style S_TOKEN fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
   style N_SIG fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -103,7 +103,7 @@ flowchart TD
   style T_RESENT fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This outsourcing of power bypasses the self-directed negotiation that both children need to practice. The child who utters the token experiences the leverage of summoning borrowed force to flatten an opponent, while the other is denied any avenue for contextual explanation or reciprocal boundary testing, accumulating unspoken resentment. Both are funneled into a binary script of offender and victim, forfeiting the practice through which a Mind distinguishes playful banter from deliberate harm, gauges physical stakes, and restores equilibrium through its own effort. As traced in [Help Is Half the Problem](../help-is-half-the-problem/), when an external authority preemptively absorbs the friction costs that belong to the participants themselves, that intervention produces zero net developmental displacement and starves the relational capacity it claims to protect. Rigid enforcement flattens differences of temperament, age, and context, displacing friction rather than cultivating judgment.
+This outsourcing of power bypasses the self-directed negotiation that both children need to practice. The child who utters the token experiences the leverage of summoning borrowed force to flatten an opponent, while the tribunal leaves the other no room inside that exchange for contextual explanation or reciprocal boundary testing, inviting unspoken resentment, passive compliance, or covert evasion. Both are cast into a binary script of offender and victim; where they take up that script instead of working out limits directly, they forfeit the practice through which a Mind distinguishes playful banter from deliberate harm, gauges physical stakes, and restores equilibrium through its own effort. As traced in [Help Is Half the Problem](../help-is-half-the-problem/), an external authority that preemptively absorbs the friction costs belonging to the participants supplies half of a zero-displacement circuit—and where the participants supply the other half by leaning on that enforcement instead of negotiating directly, the loop leaves unpracticed the relational capacity it claims to protect. Rigid enforcement flattens differences of temperament, age, and context, displacing friction rather than cultivating judgment.
 
 ```mermaid
 flowchart TD
@@ -117,9 +117,9 @@ flowchart TD
     direction TB
     T_WORD["Utters Mandatory Verbal Token"] ==> T_SUMMON["Summons Instant Parental Tribunal"]
     T_SUMMON ==> T_CRUSH["External Authority Overrides Counterparty"]
-    T_CRUSH ==> T_RESENT["Aborts Discernment and Accumulates Resentment"]
+    T_CRUSH ==> T_RESENT["Leaves Exchange Uncalibrated<br/>Invites Reliance, Resentment, or Evasion"]
   end
-  N_ADJUST -.->|"Severed by Instant Enforcement"| T_SUMMON
+  N_ADJUST -.->|"Bypassed Where Token Replaces Negotiation"| T_SUMMON
   style S_NAT fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
   style S_TOKEN fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
   style N_SIG fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -210,17 +210,17 @@ flowchart TD
 
 ## 四、 医源性脆弱与第一人称因果的回归 / 4. Iatrogenic Fragility and the Return to First-Person Causality
 
-将成长中的心智与直接摩擦隔绝开来，会产生医源性脆弱。正如[重新审视反脆弱](../a-new-deeper-look-at-antifragility/)所追溯的，自主心智并非可以从外部加固的惰性容器，它只能在摩擦中通过动态试错与承重反馈来建立结构稳定性。在无风密室中培育的树木无法生成抵御机械风荷载所需的木质化应力木，一旦暴露在寻常微风中便会折断。当现代育儿动用心理监控与微观管理，将青少年日常生活中的每一丝不适悉数剥离时，这套保护装置恰恰抽空了成长中心智发展内在结构完整性所必需的承重反馈。
+将家庭场域与直接摩擦隔绝开来，成长中的心智只要安于这层缓冲垫之中，便会招致医源性脆弱。正如[重新审视反脆弱](../a-new-deeper-look-at-antifragility/)所追溯的，自主心智并非可以从外部加固的惰性容器，它只能在摩擦中通过动态试错与承重反馈来建立结构稳定性。就像无风密室中培育的树木无法生成抵御机械风荷载所需的木质化应力木、在寻常微风中便会折断一样，从未遭遇无缓冲阻力的心智，同样建立不起属于自己的承重立足点。与封在玻璃后的树木不同，年轻的心智无法被家规封隔；然而，当现代育儿动用心理监控与微观管理来清除家庭日常生活中的不适时，便缓冲了可及的场域，使得倚赖这套保护装置的青少年，在发展内在结构完整性所必需的承重反馈中得不到历练。
 
-Insulating growing Minds from direct friction produces iatrogenic fragility. As traced in [A New Deeper Look at Antifragility](../a-new-deeper-look-at-antifragility/), an autonomous Mind is not an inert vessel that can be reinforced from the outside; it builds structural stability only through dynamic trial, error, and load-bearing feedback under friction. A tree cultivated in a windless chamber fails to generate the lignified reaction wood needed to withstand mechanical wind load, snapping when exposed to an ordinary breeze. When modern parenting deploys psychological surveillance and micromanagement to strip every trace of discomfort from an adolescent's daily life, the protective apparatus starves the growing Mind of the load-bearing feedback required to develop internal structural integrity.
+Insulating the domestic arena from direct friction invites iatrogenic fragility wherever a growing Mind settles inside that cushion. As traced in [A New Deeper Look at Antifragility](../a-new-deeper-look-at-antifragility/), an autonomous Mind is not an inert vessel that can be reinforced from the outside; it builds structural stability only through dynamic trial, error, and load-bearing feedback under friction. Just as a tree cultivated in a windless chamber fails to generate the lignified reaction wood needed to withstand mechanical wind load and snaps in an ordinary breeze, a Mind that never meets unbuffered resistance builds no load-bearing footing of its own. Unlike a tree sealed behind glass, a young Mind cannot be sealed off by household rules; yet when modern parenting deploys psychological surveillance and micromanagement to clear discomfort from daily domestic life, it buffers the accessible arena so that an adolescent who leans on that protective apparatus goes unpracticed in the load-bearing feedback required to develop internal structural integrity.
 
-这种结构性悖论又因历史错位而进一步加剧。按照更早时代的尺度——生产劳动、公共参与和家庭贡献——这个年纪的年轻人早已承担起成年人的责任，当代青少年也拥有成熟成年人水准的信息摄取量，然而社会规范与家长焦虑却将童年无限期延长。家长投射出自身未消解的创伤或对未来的焦虑，将原本具备行动能力的年轻人当成需要持续监护的无助幼童来管理。不断扩张的创伤词汇催生出更严密的巡查；更严密的巡查消灭了允许犯错与修复的低代价场域；由此造成的实践能力稀薄，反过来又被家长解读为孩子无法离开监护独立应对的证据。正如[赋权确立权力的集中](../empowerment-establishes-the-centralization-of-power/)所追溯的，承诺提供保护与赋权的框架，最终会将权威收拢并巩固在负责执行这套框架的监管中心手中。
+这种结构性悖论又因历史错位而进一步加剧。按照更早时代的尺度——生产劳动、公共参与和家庭贡献——这个年纪的年轻人早已承担起成年人的责任，当代青少年也拥有成熟成年人水准的信息摄取量，然而社会规范与家长焦虑却将童年无限期延长。家长投射出自身未消解的创伤或对未来的焦虑，将原本具备行动能力的年轻人当成需要持续监护的无助幼童来管理。不断扩张的创伤词汇催生出更严密的巡查；更严密的巡查收窄了处于监控之下、允许犯错与修复的低代价场域；而年轻人若留在那道受监护的围栏之内，由此造成的实践能力稀薄，反过来又被家长解读为孩子无法离开监护独立应对的证据。正如[赋权确立权力的集中](../empowerment-establishes-the-centralization-of-power/)所追溯的，在承诺保护与赋权的框架下，每一次给予与请求都会将权威收拢并巩固在负责执行这套框架的监管中心手中。
 
-This structural paradox is compounded by a historical mismatch. By the metrics of earlier eras—productive labor, civic participation, and household contribution—young people of this age already carried adult responsibilities, and contemporary adolescents command the information diet of mature adults, yet social norms and parental anxiety prolong childhood indefinitely. Projecting their own unresolved wounds or future anxieties, parents manage capable young people as if they were helpless infants requiring continuous surveillance. Expanded trauma vocabularies breed tighter policing; tighter policing eliminates the low-stakes arenas where mistakes can be made and repaired; and the resulting thinness of practical competence is then read back by the parent as proof that the child cannot manage unchaperoned. As [Empowerment Establishes the Centralization of Power](../empowerment-establishes-the-centralization-of-power/) traces, frameworks that promise protection and empowerment consolidate authority at the supervisory center that administers them.
+This structural paradox is compounded by a historical mismatch. By the metrics of earlier eras—productive labor, civic participation, and household contribution—young people of this age already carried adult responsibilities, and contemporary adolescents command the information diet of mature adults, yet social norms and parental anxiety prolong childhood indefinitely. Projecting their own unresolved wounds or future anxieties, parents manage capable young people as if they were helpless infants requiring continuous surveillance. Expanded trauma vocabularies breed tighter policing; tighter policing contracts the monitored low-stakes arenas where mistakes can be made and repaired; and where a young person stays inside that chaperoned perimeter, the resulting thinness of practical competence is read back by the parent as proof that the child cannot manage unchaperoned. As [Empowerment Establishes the Centralization of Power](../empowerment-establishes-the-centralization-of-power/) traces, each offer and appeal made under frameworks promising protection and empowerment consolidates authority at the supervisory center that administers them.
 
-微观管理孩子因果回路的冲动，源于抚育者此前早已将自身的审辨力外包。当一个人把个人判断、情感修复与生活定向交由公共领域的疗愈模板与算法共识代管时，其自身的第一人称因果立足点便随之稀薄。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，外化的规则与承袭的创伤脚本只是过往边界留下的记录痕迹，从不能替代活生生的心智在当下前沿作出区分。由于无法在自己的生活中完成因果闭环，抚育者便试图通过自上而下工程化改造孩子的回路来寻求代偿——一边顺从外部脚本，一边在后代面前扮演说一不二的宗主。被剥夺了试错与复原空间的受控孩子在现实中表现出迷茫失措，而焦虑的家长则将其当作世界充满掠夺性、孩子缺乏生存能力的佐证，进而筑起更紧密的围栏——[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)追溯的正是这种自我确证的强制执行闭环。
+微观管理孩子因果回路的冲动，源于抚育者此前早已将自身的审辨力外包。当一个人把个人判断、情感修复与生活定向交由公共领域的疗愈模板与算法共识代管时，其自身的第一人称因果立足点便随之稀薄。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，外化的规则与承袭的创伤脚本只是过往边界留下的记录痕迹，从不能替代活生生的心智在当下前沿作出区分。由于无法在自己的生活中完成因果闭环，抚育者便试图通过自上而下工程化改造孩子的回路来寻求代偿——一边顺从外部脚本，一边在后代面前扮演说一不二的宗主。孩子若倚赖那道受管控的围栏、在无剧本遭遇中步履踉跄——或以违抗与暗中规避作出反弹——焦虑的家长便会将这些回返的残余吸收为佐证，认定世界充满掠夺性、孩子尚未做好准备，进而筑起更紧密的围栏：[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)所追溯的那套自我确证的强制执行闭环。
 
-The drive to micromanage a child's causal loop stems from the caregiver's prior outsourcing of their own discernment. When an individual hands over personal judgment, emotional repair, and orientation to public-sphere therapeutic templates and algorithmic consensus, their own first-person causal footing thins out. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, externalized rules and inherited trauma scripts are only recorded traces of prior boundaries, never a substitute for the living Mind distinguishing at the present edge. Unable to close their own causal loops within their own lives, caregivers seek compensation by engineering the child's loop from above—deferring to external scripts while acting as an absolute sovereign over their offspring. Stripped of room to err and recover, the over-managed child displays a disorientation that anxious parents seize upon as confirmation that the world is predatory and the child incompetent, prompting an even tighter perimeter—the self-confirming enforcement loop traced in [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/).
+The drive to micromanage a child's causal loop stems from the caregiver's prior outsourcing of their own discernment. When an individual hands over personal judgment, emotional repair, and orientation to public-sphere therapeutic templates and algorithmic consensus, their own first-person causal footing thins out. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, externalized rules and inherited trauma scripts are only recorded traces of prior boundaries, never a substitute for the living Mind distinguishing at the present edge. Unable to close their own causal loops within their own lives, caregivers seek compensation by engineering the child's loop from above—deferring to external scripts while acting as an absolute sovereign over their offspring. Where a child leans on that managed perimeter and stumbles in unscripted encounters—or pushes back with defiance and covert evasion—anxious parents absorb those returning residuals as confirmation that the world is predatory and the child unready, prompting an even tighter perimeter: the self-confirming enforcement loop traced in [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/).
 
 自主的心智无法按照第三人称的工程蓝图被制造出来。行为遗传学与收养研究的记录表明，刻意的家庭工程化塑造对成年人格变异的解释比例，远不及生物禀赋与无剧本的非共享经验——这正印证了家长的蓝图从不能从外部书写品格，即便那些方差分解所度量的，也只是具身约束与无剧本遭遇在群体层面的相关性，而非取代那个做选择的心智。家庭巡查实际改变的，是家庭内部的收益场：当抚育者把这片场域隔绝起来，孩子又顺势倚赖那套受庇护的脚本、不再经由直接反制试探限度时，未经校准的习惯便会持续留存，直到家门之外的无剧本遭遇迎面撞上它们。要学会清晰而有分寸地守住边界，必须亲历言辞失效的时刻，感受抵抗与退让之间的肢体拉锯，并在破裂与修复的循环中找到自己的立足点。把受保护沙盒中的无摩擦顺遂错当成持久的能力，便犯下了[独见者的自反困境与必然性的后验投射](../the-reflexive-dilemma-of-unique-insight/)所追溯的倒置——将阻力的移除混淆为承重的能力。而正如[隐性自由变量与权力的事后幻相](../the-free-variable-and-the-retrospective-illusion-of-power/)所阐明的，主体性从来不是由外部赐予的预设庇护，而是在当下前沿承担不可逆后果、行使未被标绘的自由变量；如果年轻的心智从未在试错与承担后果中完成属于自己的闭环，借来的全能就始终只是纸糊的盔甲。家长的职责是守住防止灾难性伤害的底线围栏，同时把关系沙盒向直接摩擦敞开——放下抽象的公共模板与昨日的幽灵，让眼前的年轻心智用自己的双脚去迎受生活的重力与侧风。
 

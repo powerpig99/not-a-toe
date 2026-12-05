@@ -174,7 +174,7 @@ Tracing causal sequence exposes a different geometry: **power is the willingness
 
 Generative power originates in an orthogonal dimension: it arises when a living Mind refuses to be bounded by existing equations and introduces a free variable into an unmapped boundary of the system. At its onset, this variable is invisible. Current sensors cannot detect it, management dashboards possess no column for its measurement, markets have assigned it no price tag, and legal codes offer it no category. Precisely because it is invisible, **the system cannot provide insurance, consensus, or institutional shelter**. The actor injecting this free variable must stake their own cognitive bandwidth, standing, and survival, shouldering all the turbulence unleashed when an unmodeled degree of freedom strikes the incumbent machine. As established in [The Isomorphism of Free Variables and Prior Sovereignty](../zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan/) and [The Residue and the Free Variable](../the-residue-and-the-free-variable/), this constitutes the initiating step of causal power.
 
-当这一隐性自由变量在系统内部持续激荡，使既有方程无法维持原有的均衡时，整个装置便被迫发生宏观相变，围绕这个闯入者重新组织与结晶。直到此时，原本隐性的自由度才被登记为交互主体的事实。在这一节点上，官僚体系建立部门来管理它，监管机构起草法规来约束它，商学院编写案例来解释它，传记作家则挥笔写下辉煌的胜利篇章。相变之后竖立起的显赫席位，只是为了容纳这个已被驯化的变量而打造的镀金笼子。看客们争相抢夺笼子，却忽略了主权权力在自由变量注入未测绘边界、尚无记录的那一刻，便已完成了它的因果运作。
+当这一隐性自由变量在系统内部持续激荡，其不断累积的残余令原有均衡承压，抬高维系既有方程的代价——却并不强制任何中心采纳这一转向，在位者要么固守旧框架直至无足轻重，要么对照这些公共痕迹重画各自的前提。当场域中足够多的中心重画前提并重新对齐，宏观相变便由它们已落地的抉择定出，围绕这个闯入者结晶——即[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的不对称：公共痕迹作为可供取用的参照而非命令进入每一颗心智。直到此时，原本隐性的自由度才被登记为交互主体的事实。在这一节点上，官僚体系建立部门来管理它，监管机构起草法规来约束它，商学院编写案例来解释它，传记作家则挥笔写下辉煌的胜利篇章。相变之后竖立起的显赫席位，只是为了容纳这个已被驯化的变量而打造的镀金笼子。看客们争相抢夺笼子，却忽略了主权权力在自由变量注入未测绘边界、尚无记录的那一刻，便已完成了它的因果运作。
 
 ```mermaid
 flowchart TD
@@ -188,8 +188,8 @@ flowchart TD
     end
     subgraph S_PhaseShift["【系统演化：相变与重新结晶】"]
         direction TB
-        InternalTurmoil["打破既有约束<br>方程失效，迫使系统重组"]
-        MacroscopicPhaseShift["宏观系统相变<br>围绕新自由度重新组织"]
+        InternalTurmoil["打破既有约束<br>方程承压；维系代价抬高，并无强制"]
+        MacroscopicPhaseShift["宏观相变<br>当足够多的中心重画前提并重新对齐"]
         CrystallizedSeats["显赫席位的制度化<br>设立部门、起草法规、铸造宝座"]
         InternalTurmoil --> MacroscopicPhaseShift
         MacroscopicPhaseShift --> CrystallizedSeats
@@ -211,7 +211,7 @@ flowchart TD
     style SpectatorCovet fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-As this invisible free variable reverberates through the system, rendering existing equations incapable of preserving equilibrium, the entire apparatus is forced into a macroscopic phase transition, reorganizing and crystallizing around the intruder. Only then does the once-invisible degree of freedom register as an intersubjective fact. At that juncture, bureaucracies erect departments to manage it, regulatory bodies draft statutes to govern it, business schools construct case studies to explain it, and biographers write glowing accounts of the triumph. The prominent seat erected post-transition is a gilded cage designed to house an already-domesticated variable. Spectators contend to claim the cage, overlooking that sovereign power completed its operative work at the unrecorded instant when the free variable was injected into the unmapped boundary.
+As this invisible free variable reverberates through the system, its accumulating residues strain the old equilibrium and raise the cost of holding existing equations—yet they compel no center to adopt the shift, leaving incumbents either to defend the old frame into irrelevance or to re-draw their premises against those public traces. Where enough centers across the field re-draw their premises and realign, their enacted choices determine a macroscopic phase transition that crystallizes around the intruder—the asymmetry traced in [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/), where public traces enter each Mind as an available reference rather than a command. Only then does the once-invisible degree of freedom register as an intersubjective fact. At that juncture, bureaucracies erect departments to manage it, regulatory bodies draft statutes to govern it, business schools construct case studies to explain it, and biographers write glowing accounts of the triumph. The prominent seat erected post-transition is a gilded cage designed to house an already-domesticated variable. Spectators contend to claim the cage, overlooking that sovereign power completed its operative work at the unrecorded instant when the free variable was injected into the unmapped boundary.
 
 ```mermaid
 graph TD
@@ -225,8 +225,8 @@ graph TD
     end
     subgraph S_PhaseShift_EN["[System Evolution: Phase Shift & Re-Crystallization]"]
         direction TB
-        InternalTurmoil_EN["Disrupting Existing Constraints<br>Equations Break Down, Forcing Realignment"]
-        MacroscopicPhaseShift_EN["Macroscopic System Phase Shift<br>Reorganizing Around the New Degree of Freedom"]
+        InternalTurmoil_EN["Disrupting Existing Constraints<br>Equations Strain; Holding Costs Rise Without Compulsion"]
+        MacroscopicPhaseShift_EN["Macroscopic Phase Shift<br>Where Enough Centers Re-Draw Premises and Realign"]
         CrystallizedSeats_EN["Institutionalization of Prominent Seats<br>Offices Created, Codes Written, Thrones Cast"]
         InternalTurmoil_EN --> MacroscopicPhaseShift_EN
         MacroscopicPhaseShift_EN --> CrystallizedSeats_EN

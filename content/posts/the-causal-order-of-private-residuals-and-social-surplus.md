@@ -60,12 +60,12 @@ Sustaining the commitment of scarce capital and effort across high-failure-rate 
 
 ```mermaid
 flowchart TD
-    subgraph S_SEQ["因果分岔：前置诱因与源头截断"]
-        ANTE["前置预期私人回报"] --> EVAL{"覆盖风险与成本？"}
-        EVAL -- "是 (未受惩罚性压缩)" --> COMM["启动研发与商业化试错"]
-        COMM --> FLOW["释放超额社会增量 (45倍放大)"]
-        EVAL -- "否 (源头税负或强制稀释)" --> ABORT["项目在起点被放弃"]
-        ABORT --> ZERO["既无私人回报亦无社会剩余"]
+    subgraph S_SEQ["因果分岔：第0步门槛与未实现的剩余"]
+        ANTE["预期私人残差（扣除源头课征后）"] --> EVAL{"跨过创新者的风险与成本门槛？"}
+        EVAL -- "是（仍跨过门槛）" --> COMM["创新者投入研发与规模化推进"]
+        COMM --> FLOW["下游社会剩余（约为留存残差的45倍）"]
+        EVAL -- "否（压至门槛之下）" --> ABORT["创新者在第0步放弃下注"]
+        ABORT --> ZERO["无私人回报，社会剩余未能实现"]
     end
     style S_SEQ fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style ANTE fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -80,12 +80,12 @@ Any policy proposal attempting to excise this private residual through punitive 
 
 ```mermaid
 flowchart TD
-    subgraph S_SEQ["Causal Bifurcation: Antecedent Inducement vs Upstream Abort"]
-        ANTE["Expected Ex-Ante Private Residual"] --> EVAL{"Covers Risk and Cost?"}
-        EVAL -- "Yes (Uncompressed)" --> COMM["Commitment to R&D and Scaling"]
-        COMM --> FLOW["Release of 45x Downstream Social Surplus"]
-        EVAL -- "No (Upstream Tax or Equity Seizure)" --> ABORT["Project Aborted at Step Zero"]
-        ABORT --> ZERO["Zero Private Return and Zero Social Gain"]
+    subgraph S_SEQ["Causal Bifurcation: Step 0 Threshold and Forgone Surplus"]
+        ANTE["Expected Private Residual (Net of Upstream Levies)"] --> EVAL{"Clears Innovator's Risk-and-Cost Threshold?"}
+        EVAL -- "Yes (Still Clears Threshold)" --> COMM["Innovator Commits to R&D and Scaling"]
+        COMM --> FLOW["Downstream Social Surplus (Roughly 45x Retained Residual)"]
+        EVAL -- "No (Compressed Below Threshold)" --> ABORT["Innovator Declines Wager at Step 0"]
+        ABORT --> ZERO["No Private Return and Unrealized Social Surplus"]
     end
     style S_SEQ fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style ANTE fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -96,9 +96,9 @@ flowchart TD
     style ZERO fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-97.8%与2.2%之间四十五比一的悬殊比例，登记下了这一源头杠杆的非对称规模。由于创新者留存的每一单位私人回报都伴随着下游大约四十五单位的公共剩余，打着均等主义旗号抹去一单位的预期回报，便在源头扼杀了约四十五单位的消费者剩余。正如[财富转移政策与价格下限中的原因错置](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/)与[秩序、剩余与道德拦截](../order-surplus-and-the-moral-intercept/)所追溯的，自上而下的行政拦截无法凭道德法令变出可供享用的剩余；当规划者以为自己正在分割既成奖品时，他们抹去的是未来更低物价、更广普及与复利生产力的到来。
+97.8%与2.2%之间四十五比一的悬殊比例，登记下了这一源头杠杆的非对称规模。打着均等主义旗号压缩预期私人回报，通过改变第0步的回报场域发挥作用，使每项探索取决于创新者自身的风险与成本门槛：若项目在课征后的预期回报仍能跨过这一门槛，便会继续推进；而凡是压缩将净预期收益压至门槛之下、且创新者放弃不确定下注之处，那次下注原本会释放的下游消费者剩余——大约是其本可留存私人残差的四十五倍——便无从诞生。正如[财富转移政策与价格下限中的原因错置](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/)与[秩序、剩余与道德拦截](../order-surplus-and-the-moral-intercept/)所追溯的，自上而下的行政拦截无法凭道德法令变出可供享用的剩余；当规划者以为自己正在分割既成奖品时，创新者每在预期残差跌破自身门槛后放弃一笔潜在下注，便使未来更低物价、更广普及与复利生产力的到来未能实现。
 
-The forty-five-to-one ratio between 97.8 percent and 2.2 percent registers the asymmetric scale of this upstream leverage. Because each unit of private return retained by an innovator accompanies approximately forty-five units of downstream public surplus, wiping out one unit of expected payoff under the banner of egalitarianism forecloses some forty-five units of consumer surplus at the origin. As [The Misallocation of Cause in Wealth-Transfer Policies and Price Floors](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/) and [Order, Surplus, and the Moral Intercept](../order-surplus-and-the-moral-intercept/) trace, top-down administrative intercepts cannot conjure consumable surplus out of moral decrees; while planners believe they are dividing an existing prize, they are erasing the future arrival of lower prices, wider access, and compounded productivity.
+The forty-five-to-one ratio between 97.8 percent and 2.2 percent registers the asymmetric scale of this upstream leverage. Compressing expected private return under the banner of egalitarianism acts by shifting the Step 0 payoff field, leaving each venture conditional on the innovator's own risk-and-cost threshold: projects whose post-levy expected return still clears that threshold proceed, whereas wherever compression pushes net expected payoff below it and the innovator declines the uncertain wager, the downstream consumer surplus that wager would have released—roughly forty-five times the private residual it would have retained—never comes into being. As [The Misallocation of Cause in Wealth-Transfer Policies and Price Floors](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/) and [Order, Surplus, and the Moral Intercept](../order-surplus-and-the-moral-intercept/) trace, top-down administrative intercepts cannot conjure consumable surplus out of moral decrees; while planners believe they are dividing an existing prize, every prospective wager an innovator declines once its expected residual drops below their threshold leaves unrealized the future arrival of lower prices, wider access, and compounded productivity.
 
 ## 四、 将相对度量读作固定存量与留存消费的不对称 / 4. Reading Relative Measures as Fixed Stock and the Retention-Consumption Asymmetry
 
