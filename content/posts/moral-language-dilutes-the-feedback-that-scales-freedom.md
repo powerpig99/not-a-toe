@@ -124,6 +124,6 @@ flowchart TD
 
 ## 六、 否认选择，又作为选择重新进入 / 6. Denial of Choice Re-enters as Choice
 
-这一关系的递归结构不可化约，因为它正是区分活动本身。任何否认、悬置或用解释消解选择的尝试，本身都是当下作出选择的一次离散行动，因而必然重新进入它试图逃避的同一扩展关系之中。不存在任何外部法庭或第三人称视角，能够将行动与后果的回路搁置一旁。一旦看清评价覆层只是过剩的滞后并将其放下，由选择与后果构成的连续开放回路，便作为能动性本身未经中介的结构继续展开。
+这一关系的递归结构不可化约，因为它正是区分活动本身。任何否认、悬置或用解释消解选择的尝试，本身都是当下作出选择的一次离散行动，因而必然重新进入它试图逃避的同一扩展关系之中。不存在任何外部法庭或第三人称视角，能够将行动与后果的回路搁置一旁。一旦看清评价覆层是过剩的滞后并将其放下，选择与后果的闭合回路便保持未封死，作为能动性本身未经中介的结构继续展开。
 
-The recursive structure of this relation is irreducible because it is the activity of distinguishing itself. Any attempt to deny, bracket, or explain away choice is itself a discrete act of choosing in the present, and therefore re-enters the very scaling relation it seeks to escape. No external tribunal or third-person vantage exists from which the loop of act and consequence can be set aside. Once the evaluative overlay is seen as an excess lag and released, the continuous open circuit of choice and consequence proceeds as the unmediated structure of agency itself.
+The recursive structure of this relation is irreducible because it is the activity of distinguishing itself. Any attempt to deny, bracket, or explain away choice is itself a discrete act of choosing in the present, and therefore re-enters the very scaling relation it seeks to escape. No external tribunal or third-person vantage exists from which the loop of act and consequence can be set aside. Once the evaluative overlay is seen as an excess lag and released, the closed circuit of choice and consequence continues unsealed as the unmediated structure of agency itself.
