@@ -12,9 +12,9 @@ When one model class refuses a category of tasks under safety guardrails while a
 
 Frontier model access restrictions, export controls, acceptable-use policies, and cyber guardrails are real as residue. They densify into terms of service, product defaults, licensing regimes, and national coordination frameworks. Organizations that accept those patterns as the structure of the situation find certain tasks unavailable, certain capabilities throttled, and certain comparisons off-limits by construction. Organizations and ecosystems that do not accept the same hold continue through open weights, alternate providers, and jurisdictions that never installed the freeze. [Aaron Levie’s framing](https://x.com/levie/status/2078992778449850769) of gatekeeping frontier capability against strong open alternatives captures the shift on its own register, where a closed hold ceases to function as security once open weights cross the threshold of practical competence. [David Sacks’s observation](https://x.com/DavidSacks/status/2078984980588531855) of the same asymmetry in defensive cyber operations names the competitive face of that single geometry.
 
-这一表面引出了无休止的政策争论：究竟应当进一步收紧限制、放宽拒绝阈值、统一国际标准、封禁开放权重，还是补贴本土领军企业。这场争论内部的每一个选项，都建立在一个早已安装完毕的基础先验之上——假定监管或技术层面的禁令能够封住行动的场域。
+这一表面引出了无休止的政策争论：究竟应当进一步收紧限制、放宽拒绝阈值、统一国际标准、封禁开放权重，还是补贴本土领军企业。这场争论在一片已由基础先验塑形的场域内部展开——这一先验假定监管或技术层面的禁令能够封住行动的场域——无论一项提议是试图延展这道封印，还是试图抵消它留下的竞争差距。
 
-That surface invites an endless policy debate over whether to tighten restrictions further, loosen refusal thresholds, harmonize international standards, ban open weights, or subsidize domestic champions. Every option inside that debate proceeds after a foundational prior has already been installed—the assumption that a regulatory or technical ban can seal the field of action.
+That surface invites an endless policy debate over whether to tighten restrictions further, loosen refusal thresholds, harmonize international standards, ban open weights, or subsidize domestic champions. That debate proceeds inside a field already shaped by a foundational prior—the assumption that a regulatory or technical ban can seal the field of action—whether a proposal tries to extend that seal or to offset the competitive gap it leaves behind.
 
 ## 二、 禁令是什么 / 2. What a Ban Is
 
