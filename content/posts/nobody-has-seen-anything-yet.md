@@ -16,9 +16,9 @@ Current tools already demonstrate this shift: embed an AI system in a knowledge 
 
 At close resolution, this is human plus tool—a person directing a system; at wider resolution, the tool is itself crystallized human iteration, built by humans, trained on human output, and extending patterns humans established. The boundary between "human capability" and "tool capability" depends on where the frame is drawn, while what remains invariant across frames is that iteration is happening and its cycle time has compressed.
 
-但相对于这一轨迹所指向的前方，眼下依然只是早期阶段——好比透过一道狭窄孔隙瞥见的原型。今日的循环仍受制于手动挑选上下文、会话重置、以文本为主的交互以及由人逐次发起的回合；系统等待着人去提示它，尚不能自主探查整座知识图谱中的不自洽、针对悬而未决的问题运行模拟、主动摄取消除歧义的文献，或在闲置时段重构整片知识结构。
+但相对于这一轨迹所指向的前方，眼下依然只是早期阶段——好比透过一道狭窄孔隙瞥见的原型。今日的循环仍受制于手动组装上下文、缺乏外部存储而丢弃未持久化状态的会话、以文本为主的交互以及逐轮手动提示；系统等待着每一次提示，而非在人类检查点之间、依操作者设定的边界运行无人值守的巡检——探查知识图谱中的不自洽、针对悬而未决的问题运行模拟、拉取消除歧义的资料，或在闲置时段提出知识结构的重构方案。
 
-Yet this remains early-phase relative to where the trajectory leads—a prototype glimpsed through a narrow aperture. Today's loops are still bounded by manual context selection, session resets, text-dominant interaction, and human-initiated turns; the system waits for the human to prompt it and cannot yet probe inconsistencies across an entire knowledge graph autonomously, run simulations on open questions, ingest sources that resolve ambiguities, or refactor knowledge structures during downtime.
+Yet this remains early-phase relative to where the trajectory leads—a prototype glimpsed through a narrow aperture. Today's loops are still bounded by manual context assembly, unbacked sessions that drop unpersisted state, text-dominant interaction, and manual per-turn prompting; the system waits for each prompt instead of running unattended sweeps between human checkpoints under operator-set bounds—probing inconsistencies across a knowledge graph, running simulations on open questions, pulling sources that resolve ambiguities, or proposing refactors of knowledge structures during downtime.
 
 然而这些边界正在逐层消融：每一次发布都在移除一道约束，每一次集成都在收紧一重回路。从过程内部看，这是连续的消融；而所谓“离散拐点”的表象本身只是一种观测伪影——一段在时间距离之外细微到无法分辨的渐变，在远观时被感知为陡峭的跃迁。那些从轨迹更远处回望的人，或者落在后面向前张望的人，会看到一道分界线；而身处过程内部的人，只看到脚下的下一次迭代。
 
@@ -122,9 +122,9 @@ Moreover, direction-setting is itself inside the loop. Humans do not merely grad
 
 The dynamics are autocatalytic: each iteration produces not only output, but refined interpretive structure—tighter models of the domain, cleaner compression of prior patterns, and more precise actualization of what sensing provides. The rate of iteration rises with each pass as acceleration compounds.
 
-大多数讨论把这一切框定为“生产力的提升”，这低估了其中的几何结构。真正改变的是**实现得以延展的速率**：无论知识属于个人还是机构，动力学都按同一方式运转，由回路的紧密度决定速率。迭代回路覆盖整个学科文献的研究者，会与停留在基线速率的研究者分道扬镳；在代码库上运转快速回路的工程师，会以截然不同的方式复利累积架构洞见；迭代得以延展的法务团队，则会让慢速下看不见的区分浮现出来。
+大多数讨论把这一切框定为“生产力的提升”，这低估了其中的几何结构。真正改变的是**实现得以延展的速率**：无论面向个人语料还是机构语料，这一速率都由回路的紧密度决定——尽管机构语料本身没有聚合感知中心，它依然经由各个活生生的心智，跨越不同一的先验彼此协调而推进。迭代回路覆盖整个学科文献的研究者，会与停留在基线速率的研究者分道扬镳；在代码库上运转快速回路的工程师，会以截然不同的方式复利累积架构洞见；成员围绕共享记录运转紧密回路的法务团队，则会让慢速下看不见的区分浮现出来。
 
-Most discussions frame this as improved productivity, which understates the geometry. What changes is the **rate at which actualization extends**: the dynamics operate identically whether the knowledge is personal or institutional, and loop tightness governs the rate. A researcher whose iteration loop spans a field's literature diverges from one operating at baseline; an engineer running rapid loops on a codebase compounds architectural insight differently; a legal team with extended iteration surfaces distinctions invisible at slower rates.
+Most discussions frame this as improved productivity, which understates the geometry. What changes is the **rate at which actualization extends**, governed by loop tightness across personal and institutional corpora alike—even though an institutional corpus has no aggregate sensing center of its own and still moves through individual living minds coordinating across non-identical priors. A researcher whose iteration loop spans a field's literature diverges from one operating at baseline; an engineer running rapid loops on a codebase compounds architectural insight differently; a legal team whose members run tight loops over shared records surfaces distinctions invisible at slower rates.
 
 这种分化早已肉眼可见：面对同一套工具入口，产出的结果却天差地别——有人在几天内构建出完整系统，有人只榨取到边际便利便停滞不前。这种方差并非传统意义上的技能高低，而是**迭代能力实际延展的程度**——它取决于投入的深度、与计算介质的融合度，以及是否愿意将认知视为分布于回路之中而非幽闭在单一颅骨之内。每一位活生生的观察者都已在无中介的第一人称感知中与现实照面；在相同的工具入口之下，真正分化的是每位观察者经由回路将那份接触实现了多少，从而在彼此交叠的公共起点上结出不同的已实现世界。
 
@@ -136,17 +136,17 @@ As constraints continue to dissolve, this variance compounds into trajectories t
 
 ## 四、 为什么还没有人见过任何东西 / 4. Why Nobody Has Seen Anything Yet
 
-还没有人见过任何东西，是因为边界仍在持续消融。眼下所瞥见的样貌，依然受制于逐轮手动推进的步调——提示词开销、会话边界，以及周边习惯与工作流的缓慢重组；随着后台计算回路压缩到这一回合间隔之下，加速还将进一步加剧，限制因素也随之从外部回路的周转转向具身整合：即活生生的心智重新渲染自身框架、并围绕返回的结果重整自身的步频。
+还没有人见过任何东西，是因为运作边界仍在持续消融。眼下所瞥见的样貌，依然受制于逐轮手动推进的步调——提示词开销、在未持久化会话之间手动重述背景，以及周边习惯与工作流的缓慢重组；随着后台计算回路压缩到这一回合间隔之下，加速还将进一步加剧，限制因素也随之从外部回路的周转转向具身整合：即活生生的心智重新渲染自身框架、并围绕返回的结果重整自身的步频。
 
-Nobody has seen anything yet because bounds continue dissolving. Current glimpses are still gated by turn-by-turn manual pacing—prompting overhead, session boundaries, and the slow reorganization of surrounding habits and workflows—and the acceleration intensifies as background compute loops compress below that turn-interval, shifting the limiting factor from external loop turnaround to embodied integration: the pace at which a living mind can re-render its frames and reorganize around what returns.
+Nobody has seen anything yet because operational bounds continue dissolving. Current glimpses are still gated by turn-by-turn manual pacing—prompting overhead, manual re-briefing across unpersisted sessions, and the slow reorganization of surrounding habits and workflows—and the acceleration intensifies as background compute loops compress below that turn-interval, shifting the limiting factor from external loop turnaround to embodied integration: the pace at which a living mind can re-render its frames and reorganize around what returns.
 
 更深一层说，**没有任何人能够事先看见它**：看见需要解释，解释需要框架，而框架只能从感知所及之处作选择性实现。宣称早已看见这一切将通向何方，就是用一张静态快照去替代一个持续展开的过程——并在作出这一替代的同时制造出盲区，因为继续向前推进的，恰恰是当前框架尚无法实现出来的部分。
 
 And at a deeper level, **nobody can see it in advance**: seeing requires interpretation, interpretation requires a frame, and a frame actualizes selectively from what sensing provides. Claiming to have seen where this leads substitutes a static snapshot for an ongoing process—and in making that substitution, creates the blind spot, since what continues is precisely what the current frame cannot yet actualize.
 
-过程正在推进：更长的上下文、更紧密的工具回路、更广的模态与更深的外化记忆，正沿着一条复利轨迹逐一移除约束，在这条轨迹上，变化到来的速度远超线性外推的预测。相对于任何静态框架，落差都在持续拉大——不是因为准备失效，而是因为“做准备”所依赖的正是正在经历延展的那套解释能力，你无法在框架扩张的同时从内部将它稳住。
+过程正在推进：更紧密的工具回路、更广的模态与更锐利的外化记忆——围绕活跃检查点重新切分与修剪，并加载进全新的有界上下文，而非堆叠进单向追加、会增厚为滞后的会话历史——正沿着一条复利轨迹逐一移除运作约束，在这条轨迹上，变化到来的速度远超线性外推的预测。相对于任何静态框架，落差都在持续拉大——不是因为准备失效，而是因为“做准备”所依赖的正是正在经历延展的那套解释能力，你无法在框架扩张的同时从内部将它稳住。
 
-The process is underway: longer contexts, tighter tool loops, expanded modalities, and deeper externalized memory remove one constraint after another along a compounding trajectory where change arrives faster than linear extrapolation predicts. The gap against any static frame keeps widening—not because preparation fails, but because preparation relies on the very interpretive capacity undergoing extension, and you cannot stabilize a frame from inside while it expands.
+The process is underway: tighter tool loops, expanded modalities, and sharper externalized memory—re-cut and pruned around the live checkpoint and loaded into fresh bounded contexts rather than piled into append-only session histories that thicken into lag—remove one operational constraint after another along a compounding trajectory where change arrives faster than linear extrapolation predicts. The gap against any static frame keeps widening—not because preparation fails, but because preparation relies on the very interpretive capacity undergoing extension, and you cannot stabilize a frame from inside while it expands.
 
 正如[你的代码库即是记忆](../your-codebase-is-memory/)所阐明的，代码库、文献语料或决策档案都是心智持续栖居并重构的外化记忆；当第一人称感知前沿（`+1`）以计算速度与这些外化痕迹紧密耦合时，区分便在回路最紧密的地方复利生长。轨迹更远处将浮现出什么，无法从此处描摹——不是因为它神秘莫测，而是因为描述要求共享的已实现分辨率；当实现速率拉开差距，分化便随之发生，向来如此。
 
