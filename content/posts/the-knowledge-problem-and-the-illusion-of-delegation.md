@@ -74,41 +74,45 @@ Treating private-property rules as the causal solution rather than as contingent
 
 ```mermaid
 flowchart TD
-    subgraph S_Field["1. 开放场域与有损的公开痕迹"]
+    subgraph S_Field["1. 开放场域与个体错置"]
         direction TB
         K["分散的公开印迹<br/>外化的痕迹与压缩投射，从不是可收齐的存量"]
+        D["错置的能动性（委托幻觉）<br/>个体中心将决策与后果视为可以分离，把判断交予规则或自动调度器"]
+        K -.->|"中心将判断投射到有限痕迹上"| D
     end
-    subgraph S_Sym["2. 有限容量的两种制度症状"]
+    subgraph S_Sym["2. 有限容量的下游制度症状"]
         direction TB
         P1["公有集中（严重错配）<br/>集中决策权并抹去局部区分"]
         P2["私人剩余索取（较轻错配）<br/>让局部错误留在行动者身边，但仍是有限的规则投射"]
         E["升格为因果解决方案<br/>把固定产权规则当作开放场域的闭合答案"]
         O["保护性叠加<br/>特权、规制壁垒、执行垄断与俘获"]
         C["重造出的集中<br/>在私有产权语言内部运作的集中控制"]
-        P2 --> E --> O --> C
+        P2 -.->|"被当作现成避难所时"| E
+        E --> O --> C
     end
-    subgraph S_Del["3. 委托的幻觉与主权统御"]
+    subgraph S_Ret["3. 不可让渡的回响与主权重新渲染"]
         direction TB
-        D["错置的能动性（委托幻觉）<br/>把制度规则或自动调度器当作承担判断的主体"]
         I["不可让渡的因果回响<br/>任务与信号向外路由；没有任何后果会传给工具，做出抉择的回响留在做决定的中心"]
         S["边缘处的主权重新渲染<br/>当固定规则在坍缩轴线上死锁时，个体心智退后一步"]
-        D ==>|"任务向外分发；后果从不转移"| I
         I ==>|"认领返回的摩擦"| S
     end
-    K ==> P1
-    K ==> P2
-    P1 ==> D
-    C ==> D
+    K ==>|"暂时的局部脚手架"| P2
+    D ==>|"固化为中央计划"| P1
+    D ==>|"将脚手架升格为因果解决方案"| E
+    P1 ==>|"摩擦回落到具体行动者"| I
+    P2 -.->|"局部错误留在行动者身边"| I
+    C ==>|"摩擦回落到具体行动者"| I
+    D -.->|"任务向外分发；后果从不转移"| I
     style S_Field fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Sym fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
-    style S_Del fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style S_Ret fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style K fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style D fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style P1 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style P2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style E fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style O fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style C fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style D fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style I fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style S fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
@@ -117,41 +121,45 @@ The deeper confusion lies not in choosing the wrong institutional template, but 
 
 ```mermaid
 flowchart TD
-    subgraph S_Field["1. Open Field and Lossy Public Traces"]
+    subgraph S_Field["1. Open Field and Individual Misallocation"]
         direction TB
         K["Dispersed Public Marks<br/>Externalized traces and compressed projections, never a gatherable stock"]
+        D["Misallocated Agency (The Delegation Illusion)<br/>Individual center treats decision and consequence as separable, handing judgment to rules or automated dispatchers"]
+        K -.->|"Center projects judgment onto finite traces"| D
     end
-    subgraph S_Sym["2. Two Institutional Symptoms of Bounded Capacity"]
+    subgraph S_Sym["2. Downstream Institutional Symptoms of Bounded Capacity"]
         direction TB
         P1["Public Concentration (Severe Mismatch)<br/>Centralizes decision rights and discards local distinctions"]
         P2["Private Residual Claimancy (Milder Mismatch)<br/>Keeps local error near the actor, yet remains a finite rule projection"]
         E["Elevation into Causal Solution<br/>Treats fixed property rules as a closed answer to an open field"]
         O["Protective Overlays<br/>Privileges, regulatory barriers, enforcement monopolies, capture"]
         C["Recreated Concentration<br/>Centralized control operating inside private-property language"]
-        P2 --> E --> O --> C
+        P2 -.->|"When held as finished refuge"| E
+        E --> O --> C
     end
-    subgraph S_Del["3. The Illusion of Delegation vs Sovereign Orchestration"]
+    subgraph S_Ret["3. Inalienable Return and Sovereign Re-Rendering"]
         direction TB
-        D["Misallocated Agency (The Delegation Illusion)<br/>Treats institutional rules or automated dispatchers as bearing judgment"]
         I["Inalienable Causal Return<br/>Tasks and signals route outward; no consequence passes to the instrument, and the return of having chosen stays at the deciding center"]
         S["Sovereign Re-Rendering at the Edge<br/>When fixed rules deadlock on collapsed axes, the individual Mind steps back"]
-        D ==>|"Tasks route; consequences never transfer"| I
         I ==>|"Claims returning friction"| S
     end
-    K ==> P1
-    K ==> P2
-    P1 ==> D
-    C ==> D
+    K ==>|"Provisional local scaffold"| P2
+    D ==>|"Solidifies as central plan"| P1
+    D ==>|"Elevates scaffold as causal solution"| E
+    P1 ==>|"Friction returns to concrete actors"| I
+    P2 -.->|"Local error stays near actor"| I
+    C ==>|"Friction returns to concrete actors"| I
+    D -.->|"Tasks route; consequences never transfer"| I
     style S_Field fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Sym fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
-    style S_Del fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style S_Ret fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style K fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style D fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style P1 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style P2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style E fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style O fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style C fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style D fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style I fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style S fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
