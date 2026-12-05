@@ -1790,7 +1790,7 @@ The convergent-series resolution of Achilles and the tortoise presumes continuou
 
 Bohmian mechanics introduces a nonlocal guiding field and continuous particle trajectories across configuration space to restore formal determinism to the quantum domain, which is of use as a consistent mathematical counterpoint showing that standard quantum predictions do not uniquely force orthodox wave-collapse imagery; it reaches its boundary in remaining empirically indistinguishable from standard quantum mechanics while relocating the observer's measurement horizon into unobservable initial particle configurations.
 
-→ [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/)
+→ [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/)
 
 ### 多世界诠释 / Many-Worlds Interpretation
 `哲学 / Philosophical`
@@ -1799,7 +1799,7 @@ Bohmian mechanics introduces a nonlocal guiding field and continuous particle tr
 
 The Many-Worlds Interpretation presumes that the linear unitary evolution of the Schrödinger equation holds as an exhaustive physical reality where every unobserved mutually exclusive branch co-exists, which is of use for eliminating ad hoc collapse postulates inside formal quantum calculation; it reaches its boundary in replacing the uniqueness of macroscopic records with an indexical fact of observer location without deriving the appearance of a particular outcome or irreversible step from prior local facts.
 
-→ [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/) · [时间之箭的伪悖论与对称模拟的边界 / The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation](../../posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation/) · [令人彻夜难眠的四个追问与投射的边界 / Four Questions That Keep You Up at Night](../../posts/four-night-questions/) · [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/)
+→ [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [时间之箭的伪悖论与对称模拟的边界 / The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation](../../posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation/) · [令人彻夜难眠的四个追问与投射的边界 / Four Questions That Keep You Up at Night](../../posts/four-night-questions/) · [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/)
 
 ### 超决定论 / Superdeterminism
 `科学 / Scientific`
@@ -1808,7 +1808,7 @@ The Many-Worlds Interpretation presumes that the linear unitary evolution of the
 
 Superdeterminism posits that primordial initial conditions pre-correlate hidden variables with every future experimenter's detector settings so Bell correlations preserve formal locality and determinism, which is of use in mapping the logical extreme required to retain local hidden variables; it reaches its boundary by retrospectively inserting setting-correlated initial data to halt the demand for prior causes at an arbitrary origin marker no finite record delivers, while undermining the statistical independence of experimental inquiry on which empirical science itself relies.
 
-→ [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/)
+→ [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/)
 
 ### 技术先锋主义 / Technological Vanguardism
 `意识形态 / Ideological`
