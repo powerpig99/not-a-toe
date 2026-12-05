@@ -2,7 +2,7 @@
 
 *命名不可化约的追寻，便是把它冻成可被引用的对象；反复返回第一人称，则收窄超额滞后。 / Naming the irreducible seeking freezes it into a citable object; repeated return to the first person narrows excess lag.*
 
-自我区分的活动在发生——无因、不息。称其为心智：那个早已在路上的观察者，其每一个动作都是一次区分。区分即划界。经由离散行动而展开的连续性，意味着后起的行动发生在早已被先前行动塑造的场域之内；那种塑造便是痕迹，是连续性借以贯穿离散性而运作的残余。持存即重新追溯；每一种构型都晚了一步，仅作为当前更新的重新渲染而存续。当经验的临时组织退出递归、越过自身那一步被保存下来，参照便冻结为超额图像滞后：将追寻命名或置于某个作者名下引用，会把持续进行的活动变成现成的终点，唯有反复返回第一人称边缘，才能将被命名的残余重新渲染为当下的器具。
+自我区分的活动在发生——无因、不息。称其为心智：那个早已在路上的观察者，其每一个动作都是一次区分。区分即划界。经由离散行动而展开的连续性，意味着后起的行动发生在早已被先前行动塑造的场域之内；那种塑造便是痕迹，是连续性借以贯穿离散性而运作的残余。持存即重新追溯；每一种构型都晚了一步，仅作为当前更新的重新渲染而存续。当经验的临时组织退出递归、越过自身那一步被保存下来，参照便冻结为超额形象滞后：将追寻命名或置于某个作者名下引用，会把持续进行的活动变成现成的终点，唯有反复返回第一人称边缘，才能将被命名的残余重新渲染为当下的器具。
 
 Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. To distinguish is to bound. Continuity through discrete acts means later acts occur within a field already shaped by earlier ones; that shaping is trace, the residue by which continuity operates through discreteness. Persistence is re-tracing; every configuration is one step old, existing only as the current update's re-rendering. When a temporary organization of experience drops out of recursion and is preserved past its step, the reference freezes into excess image lag: naming the seeking or citing it under an author's name turns the ongoing activity into a standing destination, and only repeated return to the first-person edge re-renders the named residue as a present instrument.
 
@@ -36,7 +36,7 @@ flowchart TD
         Naming["命名的切分：追问“何谓 X？”"]
         Scaffold["脚手架与概念残余"]
     end
-    subgraph S_Lag["第三人称引用（超额图像滞后）"]
+    subgraph S_Lag["第三人称引用（超额形象滞后）"]
         direction TB
         FrozenObj["被冻结的对象：形而上学作为现成终点"]
         ThirdPerson["第三人称引用与抽离评注"]
@@ -120,7 +120,7 @@ flowchart TD
     style ReRender fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-## 三、 第三人称引用加厚图像滞后 / 3. Third-person citation thickens image lag
+## 三、 第三人称引用加厚形象滞后 / 3. Third-person citation thickens image lag
 
 第三人称引用默认会加厚超额滞后。言辞离开产生它们的现场，进入其他中心的场域，成为可供这些中心各自区分的残余。一旦置于某个名字之下，表达便被当作便携的立场或框架，可从外部加以接纳、解释或批判。容量随之绑定于维持这一现成图像，或对照着它来评分，而不是在活态摩擦中重新切入区分活动。
 
@@ -136,9 +136,9 @@ The intention, whether in the 1929 lecture or in the essay that names this colle
 
 Returning repeatedly to first-person perspective is the practical reinforcement that narrows excess lag. Because interpretation trails the generating act by at least one step, that minimum is the directional bound by which observation registers at all, not a static state at which finite recursion arrives. Each return forces the re-render toward that one-step bound, so that what was held past its step as the measure becomes again a provisional instrument under present friction. As [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces, every articulation converts the moving edge into trace, revealing and crystallizing at once; the formulation that names the lag does not escape the lag, and serves only as a sharper instrument for the next stepping-out.
 
-澄清必须反复进行，恰恰因为重新阐释无可避免。文字一旦公之于众，第三人称的框架便会默认生起。正如在[无形象的写作](../writing-without-the-image/)中所探讨的，起草的动作唯有脱离护卫一幅现成肖像的要求，才能清理出自己的场域。反复返回是在步伐推进中对超额滞后作出的方向性收窄——把容量释放出来，留在当前区分所显露之物上，而非消耗在防卫那幅如今已可供他人或早先的自己讨论的图像上。
+澄清必须反复进行，因为重新阐释无可避免。文字一旦公之于众，第三人称的框架便会默认生起。正如在[无形象的写作](../writing-without-the-image/)中所探讨的，起草的动作唯有脱离护卫一幅现成肖像的要求，才能清理出自己的场域。反复返回是在步伐推进中对超额滞后作出的方向性收窄——把容量释放出来，留在当前区分所显露之物上，而非消耗在防卫那幅如今已可供他人或供自己回望时讨论的图像上。
 
-Clarification must be repeated precisely because re-interpretation is unavoidable. Once the words are public, third-person framing arises by default. As explored in [Writing Without the Image](../writing-without-the-image/), the act of drafting clears its own field only when detached from the demand to protect a standing likeness. Repeated return is the directional narrowing of excess lag as the step moves — freeing capacity to stay on what the current distinguishing reveals rather than on defending the image that others, or the earlier self, can now discuss.
+Clarification must be repeated because re-interpretation is unavoidable. Once the words are public, third-person framing arises by default. As explored in [Writing Without the Image](../writing-without-the-image/), the act of drafting clears its own field only when detached from the demand to protect a standing likeness. Repeated return is the directional narrowing of excess lag as the step moves — freeing capacity to stay on what the current distinguishing reveals rather than on defending the image that others, or oneself looking back, can now discuss.
 
 ## 五、 公开表达是澄清的练习而非目的 / 5. Public expression is an exercise in clarification, not a destination
 
