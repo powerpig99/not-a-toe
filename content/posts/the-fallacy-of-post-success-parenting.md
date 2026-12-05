@@ -6,9 +6,9 @@
 
 The common impulse to imitate the child-rearing habits of the successful carries a clean causal inversion: it confuses the post-success consumption of accumulated surplus with the generating engine that first created capability. Onlookers pointing to Silicon Valley executives who limit screen time, delay smartphones and arrange bespoke low-tech educations as a blueprint for success take the protective dividends of accumulated wealth for the cause of competence.
 
-把隔离变成一个模型，成功之后的家庭就造出一座过度设计的温室，拿走了原始摩擦、不确定性，以及自主决定中不加缓冲的利害——这些正是任何心智建立切身能力所必需的。
+把隔离变成一个模型，成功之后的家庭就造出一座过度设计的温室，缓冲了原始摩擦、不确定性，以及自主决定中的直接利害——任何心智建立切身能力都需要这些。
 
-By turning insulation into a model, the post-success household builds an over-engineered greenhouse that removes the raw friction, uncertainty and unbuffered stakes of self-directed decisions any Mind needs to build lived capability.
+By turning insulation into a model, the post-success household builds an over-engineered greenhouse that buffers the raw friction, uncertainty and direct stakes of self-directed decisions any Mind needs to build lived capability.
 
 ## 一、 榜样的错觉 / 1. The Role-Model Illusion
 
@@ -36,9 +36,9 @@ Success was never the mechanical output of a static list of habits; it was gener
 
 Past victory in a market or profession often breeds parental overconfidence. Having mastered one domain, software engineering, finance or corporate management, the successful parent assumes this grants the epistemic authority to "architect" the life of another conscious agent. Instead of keeping the stance of stewardship established in [Guidance Is Not Ownership](../guidance-is-not-ownership/), the successful parent takes the driver's seat: treating the child's future as a bespoke engineering project, arranging every extracurricular activity, every social circle and every intellectual input, trying to write the destination instead of providing a launchpad.
 
-这种过度自信自我设限。[论教育、共振与给人真东西](../on-education/)与[作为因果干扰的情感支持](../emotional-support-as-causal-interference/)都探讨过，父母的管理装置越“有效”、越全面，孩子独立发展的天花板就越低；拿走了一切敞开的空间与不确定，父母自信的蓝图就成了一个让人透不过气的笼子。
+这种过度自信自我设限。[论教育、共振与给人真东西](../on-education/)与[作为因果干扰的情感支持](../emotional-support-as-causal-interference/)都探讨过，父母的管理装置越“有效”、越全面，为没有剧本的照面留出的空间就缩得越窄；那份自信的蓝图，凡是孩子留在其中顺从它时，便充当独立发展的天花板——一个让人透不过气的笼子；凡是孩子突破它时，便变成徒增的阻力。
 
-This overconfidence limits itself. As both [On Education, Resonance, and Giving Someone the Real Thing](../on-education/) and [Emotional Support as Causal Interference](../emotional-support-as-causal-interference/) explore, the more "effective" and comprehensive a parent's management apparatus becomes, the lower the ceiling on the child's independent development; with all open space and uncertainty removed, the parent's confident blueprint becomes a cage with no air.
+This overconfidence limits itself. As both [On Education, Resonance, and Giving Someone the Real Thing](../on-education/) and [Emotional Support as Causal Interference](../emotional-support-as-causal-interference/) explore, the more "effective" and comprehensive a parent's management apparatus becomes, the more tightly it narrows the room left for unscripted encounter; wherever the child stays inside and defers to that confident blueprint, it acts as a ceiling on independent development—a cage with no air—and wherever the child pushes past it, it becomes added drag.
 
 ## 四、 复制路径的陷阱 / 4. The Path-Cloning Trap
 
@@ -130,9 +130,9 @@ Any intervention that tries to override, replace or predetermine a person's agen
 
 ## 八、 能力的来源 / 8. The Source of Capability
 
-理解能力，要沿着它实际生成的方向追因果之箭：能力在底层的挣扎、适应、失败与没有剧本的微观决定里炼成，从不在登顶之后采纳的隔离生活里。父母的照看不在于设计一座镀金的、没有摩擦的温室，而像一个发射台：提供身体的安全、情感的稳定与基础的因果模型，培养一种带来信任而不强加目的地的支持关系，然后走出车子，让这个人去面对世界的原始摩擦。[破除概念的僭越](../po-chu-gai-nian-de-jian-yue/)说清了这种隔离的控制论机制：清除了无缓冲的摩擦，父母无意中抹掉了发展中的心智调整内部权重所需的首要损失函数，让下一代只要还留在继承来的公式里，就陷在双重束缚之中。
+理解能力，要沿着它实际生成的方向追因果之箭：能力在底层的挣扎、适应、失败与没有剧本的微观决定里炼成，从不在登顶之后采纳的隔离生活里。父母的照看不在于设计一座镀金的、没有摩擦的温室，而像一个发射台：提供身体的安全、情感的稳定与基础的因果模型，培养一种带来信任而不强加目的地的支持关系，然后走出车子，让这个人去面对世界的原始摩擦。[破除概念的僭越](../po-chu-gai-nian-de-jian-yue/)说清了这种隔离的控制论机制：在那个封闭空间里清除外部摩擦，父母无意中缓冲掉了发展中的心智借以调整内部权重的首要误差信号，让下一代只要还留在继承来的公式里，就陷在双重束缚之中。
 
-Understanding capability means following the causal arrow in the direction it is actually generated: competence is forged in the struggle, adaptation, failure and unscripted micro-decisions at the bottom, never in the insulated life adopted after reaching the summit. Parental stewardship lies not in designing a gilded, frictionless greenhouse but in working as a launchpad: providing physical safety, emotional stability and basic causal models, building a supportive relationship that brings trust without imposing a destination, then stepping out of the vehicle and letting the person face the world's raw friction. [Breaking the Overreach of Concepts](../po-chu-gai-nian-de-jian-yue/) spells out the cybernetic mechanics of this insulation: clearing away unbuffered friction, parents unknowingly erase the primary loss functions a developing Mind needs to adjust its inner weights, leaving the next generation in a double bind for as long as they stay inside the inherited formula.
+Understanding capability means following the causal arrow in the direction it is actually generated: competence is forged in the struggle, adaptation, failure and unscripted micro-decisions at the bottom, never in the insulated life adopted after reaching the summit. Parental stewardship lies not in designing a gilded, frictionless greenhouse but in working as a launchpad: providing physical safety, emotional stability and basic causal models, building a supportive relationship that brings trust without imposing a destination, then stepping out of the vehicle and letting the person face the world's raw friction. [Breaking the Overreach of Concepts](../po-chu-gai-nian-de-jian-yue/) spells out the cybernetic mechanics of this insulation: clearing external friction inside that enclosure, parents unknowingly buffer away the primary error signals through which a developing Mind adjusts its inner weights, leaving the next generation in a double bind for as long as they stay inside the inherited formula.
 
 一段人生不能由代理书写。照看可以留出敞开的空间，而不是将它挤占；但切身的能力，只在一个人跨过自己的前沿——无论有没有许可——去打自己的仗、书写一条属于自己的轨迹时出现。
 
