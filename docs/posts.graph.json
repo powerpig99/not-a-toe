@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-05T06:07:51.074Z",
+    "generated_at": "2026-12-05T06:44:10.990Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -253,7 +253,7 @@
       "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "437fd0f25522",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
-      "content/posts/the-boundary-crossing-of-choice.md": "12aa8439805f",
+      "content/posts/the-boundary-crossing-of-choice.md": "a8f66c0d6ccf",
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "6be320d56fc1",
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
@@ -283,7 +283,7 @@
       "content/posts/the-coordinators-category-error.md": "e388e54f75fc",
       "content/posts/the-cut-moves-but-never-vanishes.md": "3a8eea79723a",
       "content/posts/the-defining-seat.md": "da67e82244e3",
-      "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "2e16e49b3005",
+      "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "4af987f55ab4",
       "content/posts/the-density-of-judgment.md": "50501dd4b282",
       "content/posts/the-descent-that-doesnt-know-where-its-going.md": "1886c3b32d27",
       "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md": "9da39d949fbe",
@@ -519,10 +519,10 @@
     },
     "stats": {
       "posts": 492,
-      "edges": 15576,
-      "unique_directed": 7665,
+      "edges": 15580,
+      "unique_directed": 7667,
       "missing_targets": 0,
-      "one_way": 1859,
+      "one_way": 1861,
       "isolated": 0,
       "posts_with_outbound": 492,
       "book_pages": 16,
@@ -7795,14 +7795,16 @@
       "slug": "the-boundary-crossing-of-choice",
       "path": "content/posts/the-boundary-crossing-of-choice.md",
       "title": "抉择的跨界 / The Boundary Crossing of Choice",
-      "hash": "12aa8439805f",
+      "hash": "a8f66c0d6ccf",
       "in_degree": 10,
-      "out_degree": 9,
+      "out_degree": 11,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
         "the-irreducible-observer",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
+        "the-cut-moves-but-never-vanishes",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "the-digital-god-and-the-horizon-jump",
         "your-codebase-is-memory",
         "the-perceiver-and-the-trace",
@@ -8508,7 +8510,7 @@
       "path": "content/posts/the-cut-moves-but-never-vanishes.md",
       "title": "割点可移不可除 / The Cut Moves but Never Vanishes",
       "hash": "3a8eea79723a",
-      "in_degree": 34,
+      "in_degree": 35,
       "out_degree": 10,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -8552,7 +8554,7 @@
       "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "path": "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md",
       "title": "任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences",
-      "hash": "2e16e49b3005",
+      "hash": "4af987f55ab4",
       "in_degree": 45,
       "out_degree": 35,
       "links_out": [
@@ -8647,7 +8649,7 @@
       "path": "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md",
       "title": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut",
       "hash": "9da39d949fbe",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 10,
       "links_out": [
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -64019,6 +64021,30 @@
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "Determinism is the Statistical Signature of Micro-Indeterminism"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
+      "to": "the-cut-moves-but-never-vanishes",
+      "rel": "points_to",
+      "label": "割点可移不可除"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
+      "to": "the-cut-moves-but-never-vanishes",
+      "rel": "points_to",
+      "label": "The Cut Moves but Never Vanishes"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
     },
     {
       "from": "the-boundary-crossing-of-choice",

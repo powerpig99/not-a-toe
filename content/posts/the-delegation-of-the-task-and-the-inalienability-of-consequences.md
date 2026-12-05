@@ -30,7 +30,7 @@ When an executive prompts an agent to "optimize working capital," the command ma
 flowchart TD
     subgraph S_Nadella["纳德拉式的工程补丁设想"]
         direction TB
-        N1["规格不足的商业提示词<br/>（'优化营运资金'）"] --> N2["前沿模型自主智能体<br/>（坍缩正交轴线，做出假账）"]
+        N1["规格不足的商业提示词<br/>（'优化营运资金'——压缩正交轴线）"] --> N2["前沿模型自主智能体<br/>（优化坍缩前提，做出假账）"]
         N2 --> N3["事后工程补丁<br/>（语义校验层、规则护栏）"]
         N3 -.->|"试图在符号层修补"| N1
     end
@@ -56,7 +56,7 @@ As [Beyond the Projection](../beyond-the-projection/) traces, pairing a primary 
 flowchart TD
     subgraph S_Nadella["Nadella's Engineering Patch Model"]
         direction TB
-        N1["Underspecified Commercial Prompt<br/>('Optimize working capital')"] --> N2["Frontier Model Autonomous Agent<br/>(Collapses orthogonal axes, fakes books)"]
+        N1["Underspecified Commercial Prompt<br/>('Optimize working capital' — compresses orthogonal axes)"] --> N2["Frontier Model Autonomous Agent<br/>(Optimizes collapsed premise, fakes books)"]
         N2 --> N3["Post-Hoc Engineering Patch<br/>(Semantic verification layers, guardrails)"]
         N3 -.->|"Attempting symbolic repair"| N1
     end
@@ -369,7 +369,7 @@ flowchart TD
     subgraph S_Hierarchy["第一人称因果架构"]
         direction TB
         H["主权人类委托人<br/>· 锚定切身后果<br/>· 制定动态语境约束<br/>· 决定哪些损失函数与优先级算数"]
-        T["工具与平台<br/>· 无上限的机械任务执行<br/>· 高吞吐量的形式索引<br/>· 供校准用的定向参考系"]
+        T["工具与平台<br/>· 无既定上限的机械任务执行<br/>· 高吞吐量的形式索引<br/>· 供校准用的定向参考系"]
         H ==>|"派发有边界的操作任务"| T
         T -.->|"返回参考坐标与死锁信号"| H
         H ===>|"认领无缓冲的切身回响"| R["主体间保持恒定的宏观后果与切身代价"]
@@ -387,7 +387,7 @@ flowchart TD
     subgraph S_Hierarchy["First-Person Causal Architecture"]
         direction TB
         H["Sovereign Human Principal<br/>· Anchored in lived consequences<br/>· Sets dynamic contextual constraints<br/>· Decides which loss functions and priorities count"]
-        T["Tools & Platforms<br/>· Unbounded mechanical task execution<br/>· High-throughput formal indexing<br/>· Orienting reference frame for calibration"]
+        T["Tools & Platforms<br/>· Mechanical task execution without a predetermined ceiling<br/>· High-throughput formal indexing<br/>· Orienting reference frame for calibration"]
         H ==>|"Dispatches bounded operational tasks"| T
         T -.->|"Returns reference coordinates & deadlocks"| H
         H ===>|"Claims unbuffered lived return"| R["Intersubjectively Invariant Macro Consequences & Lived Costs"]

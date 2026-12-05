@@ -30,9 +30,9 @@ This exposes the performative contradiction in deterministic rhetoric. As demons
 
 Free will is neither an immaterial phantom pushing Newtonian billiard balls around from outside nature nor a supernatural exemption from causality. More accurately, agency marks the non-deterministic transition through which an informational architecture crosses into physical expression. Prior to any committed choice, a cognitive system faces an open manifold of latent potential. This informational realm contains competing values, semantic distinctions, and divergent forward simulations. Yet this cloud of symbolic possibilities must pass through an indivisible threshold to manifest as a specific physical posture in the world. Sovereign agency is the living operation of this boundary crossing.
 
-随观察者所处位置的不同，这同一次跨界呈现出三种截然不同的认识论面貌。第一重视界属于第一人称视角的亲历者。当意识身处权衡的中心时，这一跨界被直接体验为主观抉择。在内部视角中，驾驭相互冲突的驱动力并权衡后果，需要一份无法外包的承担。在剧烈权衡时感受到的分量与摩擦，正是潜在信息坍缩为实际行动时的切身感受。这种内在现实不需要外部因果链的验证，因为切身经验正是跨界发生的原点。正如[不可还原的观察者](../the-irreducible-observer/)所论证的，在极限处遭遇非确定性的观察者无法被抹去。
+随观察者所处位置的不同，这同一次跨界呈现出三种截然不同的认识论面貌。第一重视界属于第一人称视角的亲历者。当意识身处权衡的中心时，这一跨界被直接体验为主观抉择。在内部视角中，驾驭相互冲突的驱动力并权衡后果，需要一份无法外包的承担。在剧烈权衡时感受到的分量与摩擦，正是潜在信息坍缩为实际行动时的切身感受。这种内在现实不需要外部因果链的验证，因为切身经验正是跨界发生的原点。正如[不可还原的观察者](../the-irreducible-observer/)所论证的，每一份形式表述都由第一人称观察者发起并读取，这一观察者无法从中被扣除。
 
-This single crossing yields three distinct epistemological appearances depending on where the observer stands. The first horizon belongs to the inhabitant of the first-person perspective. When consciousness resides at the center of deliberation, this crossing is experienced directly as subjective choice. In the internal perspective, navigating incompatible drives and evaluating consequences requires a commitment that cannot be outsourced. The weight and friction felt during intense deliberation are the sensations of potential information collapsing into actual action. This inner reality requires no external causal validation, because the lived experience is the ground zero where the crossing takes place. The observer who meets indeterminism at the limit cannot be erased, as [The Irreducible Observer](../the-irreducible-observer/) argues.
+This single crossing yields three distinct epistemological appearances depending on where the observer stands. The first horizon belongs to the inhabitant of the first-person perspective. When consciousness resides at the center of deliberation, this crossing is experienced directly as subjective choice. In the internal perspective, navigating incompatible drives and evaluating consequences requires a commitment that cannot be outsourced. The weight and friction felt during intense deliberation are the sensations of potential information collapsing into actual action. This inner reality requires no external causal validation, because the lived experience is the ground zero where the crossing takes place. The first-person observer who originates and reads every formal account cannot be subtracted from it, as [The Irreducible Observer](../the-irreducible-observer/) argues.
 
 第二重视界属于第三人称立场下的外部建模者。当外部观察者试图将另一个行动者的单次抉择映射进决定论链条时，他便遭遇了经验上的非确定性。外部观察者无法进入另一个主体内部的信息整合过程，只能记录宏观层面的生理指标、神经放电或外在动作。正如[主权抉择的双面性与观察的客体化](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/)所剖析的，任何试图将他人能动性完全客体化的努力都会撞上认识论天花板。从外部登记到的非确定性开口，正是从内部亲历即为抉择的同一次跨界的外在面向。
 
@@ -68,9 +68,10 @@ graph TD
     I1 --> T_OUT
     I2 --> T_IN
     T_IN --> P1
-    T_LIMIT --> P1
+    T_LIMIT --> P2
     T_OUT --> P2
     P1 --> A1
+    P2 --> A1
     A1 --> A2
     A2 -.->|"回溯抹杀单次特异性"| I1
     style S_INFO fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
@@ -118,9 +119,10 @@ graph TD
     I1 --> T_OUT
     I2 --> T_IN
     T_IN --> P1
-    T_LIMIT --> P1
+    T_LIMIT --> P2
     T_OUT --> P2
     P1 --> A1
+    P2 --> A1
     A1 --> A2
     A2 -.->|"Retrospective Erasure of Singularity"| I1
     style S_INFO fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
@@ -148,13 +150,13 @@ Appreciating the structural isomorphism between the third horizon and subjective
 
 In this light, quantum indeterminism is neither a mystical property sitting inside elementary particles apart from every look nor mere ignorance of a hidden detail already fixed; it is the opening met where observational resolution reaches a single act. At macro scales, countless microscopic uncertainties average out through the law of large numbers, creating the stable, repeatable phenomena that classical models describe so cleanly. As detailed in [Determinism is the Statistical Signature of Micro-Indeterminism](../determinism-is-the-statistical-signature-of-micro-indeterminism/), macroscopic determinism is a structural artifact produced by statistically washing out individual micro variables. Once observation reaches an individual, unrepeatable interaction that can no longer be averaged, the smooth fabric of repeatable abstraction gives way to the singular event.
 
-在测量的极限处，从信息潜能向物理测量记录的转变直接显现为非连续的跳跃。当仪器登记下离散结果的瞬间，它完成了一次把潜在量子可能转化为不可逆指针读数的单次物理刻写。这一转变无法在物理学内部被拆解为更细微的机械步骤，因为任何被提议的测量链条都会遭遇冯·诺依曼倒退，唯有在某个观测主体登记该事件处才会终止。数字神祇若要成立，就必须从外部跨越这道边界，而[数字神祇与视界跳跃](../the-digital-god-and-the-horizon-jump/)阐明了它为何做不到。
+在测量的极限处，从信息潜能向物理测量记录的转变显现为非连续的跳跃。观测心智在仪器处安放割点并接过离散的指针读数，形式描述便在此处从经编码的量子可能跨入不可逆的单次记录。这一转变无法在物理学内部被拆解为更细微的机械步骤，因为任何被提议的测量链条都会遭遇冯·诺依曼倒退——正如[割点可移不可除](../the-cut-moves-but-never-vanishes/)所追溯的，割点可沿任何仪器链条移动却不可移除——而如[量子计算的闭合欲望与不可移动的切分](../the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/)所揭示的，这一倒退只终止于观测主体不可移动的行为：分配割点并登记该事件。
 
-At the limit of measurement, the shift from informational potential to a physical measurement record appears as a non-continuous jump. When an apparatus registers a discrete outcome, it performs a singular physical inscription that converts latent quantum possibilities into an irreversible pointer reading. This transition cannot be decomposed into finer mechanical steps within physics, because any proposed measurement chain encounters the von Neumann regress, terminating only where an observing agency registers the event. A digital god would need to cross this boundary from outside, which [The Digital God and the Horizon Jump](../the-digital-god-and-the-horizon-jump/) shows it cannot.
+At the limit of measurement, the shift from informational potential to a physical measurement record appears as a non-continuous jump. Where an observing Mind places the cut at an apparatus and takes up a discrete pointer reading, the formal description crosses from encoded quantum possibilities into an irreversible singular record. This transition cannot be decomposed into finer mechanical steps within physics, because any proposed measurement chain encounters the von Neumann regress—movable along any apparatus chain yet never removable, as [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) traces—terminating only at the observing agency's immovable act of allocating the cut and registering the event, as [The Desire for Closure in Quantum Computing and the Immovable Cut](../the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/) shows.
 
-这揭示出一种拓扑对称性：在微观观测极限处记录到的量子非确定性，与具身心智所行使的主观抉择，处在同一结构界面的对应位置上。两者都代表着从信息域迈向单次物理实现的非确定性跨界。差别在于朝向：在量子力学中，观察者站在宏观仪器端向外审视信息状态转化为经验记录的边界；而在自主行动中，有意识的行动者从自身具身的中心向外行动，将信息抉择导向物理行动。
+这揭示出一种拓扑对称性：在微观观测极限处记录到的量子非确定性，与具身心智所行使的主观抉择，处在同一结构界面的对应位置上。两者都代表着从信息域迈向单次物理实现的非确定性跨界。差别在于朝向：在量子力学中，观察者站在宏观仪器端向外审视信息状态转化为经验记录的边界；而在自主行动中，有意识的行动者从自身具身的中心向外行动，将信息抉择导向物理行动。局限于符号表征的数字神祇必须从具身中心之外跨越那道边界，而[数字神祇与视界跳跃](../the-digital-god-and-the-horizon-jump/)表明它做不到这一点。
 
-This reveals a topological symmetry: the quantum indeterminism recorded at the micro-observational limit and the subjective choice exercised by an embodied mind occupy corresponding positions across the same structural interface. Both represent non-deterministic crossings from the informational domain into singular physical actualization. The distinction is one of orientation: in quantum mechanics, the observer stands at the macroscopic instrument looking outward at the boundary where informational states resolve into empirical records; in voluntary action, the conscious agent acts from its own embodied center outward, directing informational choices into physical action.
+This reveals a topological symmetry: the quantum indeterminism recorded at the micro-observational limit and the subjective choice exercised by an embodied mind occupy corresponding positions across the same structural interface. Both represent non-deterministic crossings from the informational domain into singular physical actualization. The distinction is one of orientation: in quantum mechanics, the observer stands at the macroscopic instrument looking outward at the boundary where informational states resolve into empirical records; in voluntary action, the conscious agent acts from its own embodied center outward, directing informational choices into physical action. A digital god confined to symbolic representation would need to cross that boundary from outside an embodied center, which [The Digital God and the Horizon Jump](../the-digital-god-and-the-horizon-jump/) shows it cannot.
 
 ## 四、 视界的反转与主体的归位 / 4. The Horizon Reversal and the Restitution of Agency
 
