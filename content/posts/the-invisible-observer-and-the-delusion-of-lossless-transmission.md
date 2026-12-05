@@ -1,6 +1,6 @@
 # 观察者的隐身与无损传递的妄念 / The Invisible Observer and the Delusion of Lossless Transmission
 
-*抹杀观察者的无损神话抽空理论底座，接纳损耗方能达成最高保真 / Erasing the observer hollows theory; embracing loss yields peak fidelity.*
+*抹杀观察者的无损神话抽空理论底座，接纳损耗方能达成最高保真 / Erasing the observer hollows theory; only embracing loss makes peak fidelity possible.*
 
 人们习惯于将世界粗暴地割裂为两个对立的阵营：一端是置身风暴中央、承受不确定性碾磨的行动者，另一端则是端坐在洁净看台上、冷静记录规律的看客。这种看似无法逾越的本体论鸿沟，并非源于实在自身的天然阻隔，而是源于认知建制对观察者与观察动作的强制剥离。当一套理论试图宣称自己拥有凌驾于所有主观心智之上的普适客观性时，它暗中植入了一个致命的妄念：跨越心智边界的无损传递是可能实现的。
 
@@ -38,7 +38,7 @@ flowchart TD
     end
     subgraph S_collapse ["底座坍塌"]
         direction TB
-        E["观察者被隐形<br/>因果责任消解"] --> F["理论失去经验底座<br/>退化为无源自旋"]
+        E["观察者被隐形<br/>因果锚点断裂"] --> F["理论失去经验底座<br/>退化为无源自旋"]
     end
     D ==> E
     style S_delusion fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -63,7 +63,7 @@ flowchart TD
     end
     subgraph S_collapse ["Collapse of Ground"]
         direction TB
-        E["Observer Rendered Invisible<br/>Causal Responsibility Dissolves"] --> F["Theory Loses Empirical Seat<br/>Degenerates into Source-Free Spin"]
+        E["Observer Rendered Invisible<br/>Causal Anchors Severed"] --> F["Theory Loses Empirical Seat<br/>Degenerates into Source-Free Spin"]
     end
     D ==> E
     style S_delusion fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922

@@ -76,9 +76,9 @@ Third-person onlookers who see effortless ease tend to take the absence of visib
 
 Friction between people works the same way. Each person starts from a first-person coordinate system and moves through a landscape of constraints of their own. At an impasse, a social standoff, a family obligation, a creative dilemma, the straight path to the goal is often blocked entirely. To move on, they play a bank shot: they put their effort into an indirect boundary, an awkward pause, a detour in a career, a counterintuitive concession, only to get the rebound that leads to the actual aim.
 
-从另一个身体与心理角度看过去的旁观者，只看到那一杆打在空着的库边上。重建不了对方的几何，就把这个举动判为不理性、恶意或愚蠢。人与人的冲突大多不是对现实的争执，而是没有看到决定对方路线的那些库边与反射角。[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)分析的正是这个感知陷阱：外部的观察者把约束之下的适应性导航，误认为乱来，或误认为能动性的丧失。
+从另一个身体与心理角度看过去的旁观者，只看到那一杆打在空着的库边上。重建不了对方的几何，就把这个举动判为不理性、恶意或愚蠢。人与人的冲突大多不是对现实的争执，而是没有看到决定对方路线的那些库边与反射角。[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)分析了一个平行的感知陷阱：外部观察者把共享约束之内的稳健导航，误认为能动性的丧失。
 
-Onlookers seeing it from a different physical and psychological angle see only the stroke at the empty cushion. Unable to reconstruct the other person's geometry, they judge the act irrational, malicious or foolish. Most conflict between people is not a dispute over reality but a failure to see the cushions and angles of reflection that set the other person's path. [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/) analyses exactly this trap of perception: an outside observer taking adaptive navigation under constraint for erratic behaviour, or for a loss of agency.
+Onlookers seeing it from a different physical and psychological angle see only the stroke at the empty cushion. Unable to reconstruct the other person's geometry, they judge the act irrational, malicious or foolish. Most conflict between people is not a dispute over reality but a failure to see the cushions and angles of reflection that set the other person's path. [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/) analyses a parallel trap of perception: an outside observer taking steady navigation within shared constraints for a loss of agency.
 
 ## 四、 预判的翻袋与后见之明 / 4. The Anticipatory Bank Shot and Hindsight
 
