@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-05T09:12:30.120Z",
+    "generated_at": "2026-12-05T09:26:13.839Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -381,7 +381,7 @@
       "content/posts/the-name-revolution-files-a-life-as-evidence.md": "b168446c5c74",
       "content/posts/the-non-definitive-definition-of-intelligence.md": "3f5ac44b93cc",
       "content/posts/the-npc-impression-is-structural.md": "a46ff48f5303",
-      "content/posts/the-observational-cut-in-ai-debates.md": "7df2fc299ebb",
+      "content/posts/the-observational-cut-in-ai-debates.md": "a7258e5d6d4f",
       "content/posts/the-only-coherent-uncaused-effect.md": "9bb0f0e4b26a",
       "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "80b70769ffe5",
       "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "bf94e4e12692",
@@ -519,10 +519,10 @@
     },
     "stats": {
       "posts": 492,
-      "edges": 15580,
-      "unique_directed": 7667,
+      "edges": 15582,
+      "unique_directed": 7668,
       "missing_targets": 0,
-      "one_way": 1861,
+      "one_way": 1862,
       "isolated": 0,
       "posts_with_outbound": 492,
       "book_pages": 16,
@@ -6677,7 +6677,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "3ab5c1e56d12",
-      "in_degree": 27,
+      "in_degree": 28,
       "out_degree": 24,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -11080,13 +11080,14 @@
       "slug": "the-observational-cut-in-ai-debates",
       "path": "content/posts/the-observational-cut-in-ai-debates.md",
       "title": "AI 争论中的观察划界 / The Observational Cut in AI Debates",
-      "hash": "7df2fc299ebb",
+      "hash": "a7258e5d6d4f",
       "in_degree": 9,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "the-question-that-installs-the-war",
         "why-explanation-fails",
         "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
+        "restriction-is-a-selective-tax",
         "the-risk-is-the-belief-in-oversight-itself",
         "your-codebase-is-memory",
         "agi-and-asi-are-temporary-goalposts",
@@ -85504,9 +85505,21 @@
     },
     {
       "from": "the-observational-cut-in-ai-debates",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "the-observational-cut-in-ai-debates",
       "to": "the-risk-is-the-belief-in-oversight-itself",
       "rel": "points_to",
       "label": "风险在于对监管本身的迷信"
+    },
+    {
+      "from": "the-observational-cut-in-ai-debates",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
     },
     {
       "from": "the-observational-cut-in-ai-debates",
