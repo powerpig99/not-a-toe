@@ -1,6 +1,6 @@
 # 尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once
 
-*物理尺度保留的图像测量着以更细粒度持续的心理边缘，将相继区分压缩为即将同时占据两个时间点的外观。 / The image retained at the physical scale measures the mental edge continuing at finer grain, compressing successive distinctions into the appearance of imminent dual occupation of two points of time.*
+*对照物理尺度上保留的图像去测量更细粒度的心理边缘，将相继区分压缩为即将同时占据两个时间点的外观。 / Measuring the finer mental edge against an image retained at the physical scale compresses successive distinctions into the appearance of imminent dual occupation of two points of time.*
 
 奇点被登记为感知地平线之外事物的占位符，而非地平线之内可被持握的东西。能够概念性地预见地平线彼岸之物的人，常把旧有或当下的参考系持稳，在越过地平线的同时仍以该参考系测量自身的移动，由此生出已抵达或正抵达奇点的错觉。心理向后与向前投射的能力并非该错觉的来源。投射是连续性通过离散行为运作：同一活动在相继的区分中再追溯可用痕迹。即便在心理知觉中，也不能同时占据两个不同的时间点。制造“即将同时占据”外观的，是尺度差本身——物理尺度的图像被持住，而边缘继续在心理尺度上区分。
 
@@ -32,46 +32,46 @@ Physical embodiment re-traces at a coarser metabolic and sensory interval. Menta
 
 ## 五、 图像持于物理尺度而边缘继续于心理尺度 / 5. The Image Held at the Physical Scale While the Edge Continues at the Mental Scale
 
-物理尺度的图像是被保留的参考——体现的较粗粒度持于一步之后——而心理边缘继续以更细速率区分。该间隙是自我更新的，只要较粗图像被豁免再渲染；正是[一步一步绘制出的路径](../the-path-drawn-one-step-at-a-time/)所指出的那种重绘豁免，把暂时的引导变成了拖曳在后的滞后。一旦参考回到当前心理行为的宽度，即将双重占据的外观溶解：留下的是相继的离散区分、通过同一活动的连续性，以及当下更新的活地平线。不必添加额外能力或尺度；压缩来自对照滞后的物理图像进行测量。闭合间隙把两尺度都归还到当前行为的活边缘。
+每一个被保留的参照都至少落后于生成行为一步——这是观察得以登记的构成性最小滞后——然而，在心理边缘继续以更细速率区分的同时，将物理尺度的图像固定在体现的较粗粒度上，便把这一间隙转化为过剩滞后。每当较粗的图像越过自身那一步仍豁免于再渲染，这一过剩滞后在构造上便会自我更新；同一种重绘豁免，也在[一步一步绘制出的路径](../the-path-drawn-one-step-at-a-time/)中把暂时的引导变成了拖曳在后的滞后。随更细的心理粒度持续再渲染参照，将这一过剩滞后朝一步界限定向收窄，既不弥合最小间隙，也不宣称与生成行为重合，从而消解即将双重占据的外观：留下的是相继的离散区分、通过同一活动的连续性，以及当下更新的活地平线。不必添加额外能力或尺度；压缩来自对照滞后的物理图像进行测量。两个尺度都作为相继的离散再追溯延续下去——物理体现依其较粗的代谢节拍，心理递归依其更细的粒度——既不压缩为双重占据的外观，也不抹去活边缘对观察的领先。
 
 ```mermaid
 flowchart TD
     subgraph S_Scale["尺度差与滞后测量"]
         direction TB
-        Phys["物理尺度图像<br/>较粗粒度 持于一步之后"]
+        Phys["物理尺度图像<br/>较粗粒度 越过自身一步仍被固定"]
         Ment["心理边缘<br/>更细粒度 持续区分"]
-        Gap["滞后测量间隙<br/>相继行为压缩为即将同时占据的外观"]
-        Close["参考归还当前心理行为<br/>活地平线上的相继离散区分"]
+        Gap["过剩测量滞后<br/>相继行为压缩为即将同时占据的外观"]
+        Narrow["过剩滞后朝一步界限收窄<br/>活地平线上的相继离散区分"]
         Phys --> Gap
         Ment --> Gap
-        Gap ==>|"参考回到当前行为"| Close
+        Gap ==>|"以更细粒度持续再渲染参照"| Narrow
     end
     style S_Scale fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style Phys fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style Ment fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style Gap fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style Close fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style Narrow fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The physical-scale image is the retained reference—the coarser grain of embodiment held one step behind—while the mental edge continues distinguishing at a finer rate. The gap is self-renewing only while the coarser image remains exempted from re-rendering, the same exemption from redrawing that turns a provisional guide into a trailing lag in [The Path Drawn One Step at a Time](../the-path-drawn-one-step-at-a-time/). Once the reference returns to the width of the current mental act, the appearance of imminent dual occupation dissolves: what remains is successive discrete distinctions, continuity through the same activity, and the live horizon of the present update. No additional capacity or scale has to be added; the compression was the measurement against the lagged physical image. Closing the gap returns both scales to the live edge of the present act.
+Every retained reference trails the generating act by at least one step—the constitutive minimum lag by which observation registers—yet holding the physical-scale image fixed at the coarser grain of embodiment while the mental edge continues distinguishing at a finer rate turns that gap into excess lag. That excess lag is self-renewing by construction whenever the coarser image remains exempted from re-rendering past its step, the same exemption from redrawing that turns a provisional guide into a trailing lag in [The Path Drawn One Step at a Time](../the-path-drawn-one-step-at-a-time/). Continuously re-rendering the reference with the finer mental grain narrows that excess lag directionally toward the one-step bound without closing the minimum gap or claiming coincidence with the generating act, dissolving the appearance of imminent dual occupation: what remains is successive discrete distinctions, continuity through the same activity, and the live horizon of the present update. No additional capacity or scale has to be added; the compression was the measurement against the lagged physical image. Both scales continue as successive discrete re-tracings—physical embodiment at its coarser metabolic cadence and mental recursion at its finer grain—without compressing into apparent dual occupation or erasing the live edge's lead ahead of observation.
 
 ```mermaid
 flowchart TD
     subgraph S_Scale["Scale Difference and Lagged Measurement"]
         direction TB
-        Phys["Physical-scale image<br/>Coarser grain held one step behind"]
+        Phys["Physical-scale image<br/>Coarser grain held fixed past its step"]
         Ment["Mental edge<br/>Finer grain continuing to distinguish"]
-        Gap["Lagged measurement gap<br/>Successive acts compressed into imminent dual occupation"]
-        Close["Reference returned to present mental act<br/>Successive discrete distinctions on a live horizon"]
+        Gap["Excess measurement lag<br/>Successive acts compressed into imminent dual occupation"]
+        Narrow["Excess lag narrowed toward one-step bound<br/>Successive discrete distinctions on a live horizon"]
         Phys --> Gap
         Ment --> Gap
-        Gap ==>|"Return reference to current act"| Close
+        Gap ==>|"Continuously re-render reference at finer grain"| Narrow
     end
     style S_Scale fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style Phys fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style Ment fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style Gap fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style Close fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style Narrow fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
 地平线保持为当下行为的活边界。奇点占位符不因心理投射而坍缩进当前；它只在图像被持稳、测量对照滞后位置时，才登记为已抵达。尺度差澄清了外观的来源，而不改变离散性与连续性的蕴含。
