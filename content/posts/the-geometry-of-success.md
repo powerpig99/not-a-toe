@@ -12,7 +12,7 @@ Seen epistemically, the narrative reverses cause and effect. It looks back at an
 
 ## 一、 目的地的模型 / 1. The Destination Model
 
-成功不是赢下一场共享的、事先存在的比赛，而是在别人觉得有趣之前，到达一片物质或思想的地带。一次突破的轨迹经过四个阶段。第一是独自的漂移：目的地对众人看不见或毫无趣味时，开路的人离开熟悉的起点，并不事先知道人们终会在意，只是沿着好奇、用处与试错的局部梯度走。第二是落脚与价值的结晶：凭各自的努力到达那片未绘图的坐标，开路的人建起局部的基础设施，做出可见的东西；价值稳定之后，周围的世界才抬头看。第三是淘金热：这片坐标一旦被证明可行，后来者从各个方向汇聚过来，有的步行，有的开车，有的坐火车。
+成功不是赢下一场共享的、事先存在的比赛，而是在别人觉得有趣之前，到达一片物质或思想的地带。一次突破的轨迹经过四个阶段。第一是独自的漂移：目的地对众人看不见或毫无趣味时，开路的人离开熟悉的起点，并不事先知道人们终会在意，只是沿着好奇、用处与试错的局部梯度走。第二是落脚与价值的结晶：凭自己的努力到达那片未绘图的坐标，开路的人建起局部的基础设施，做出可见的东西；价值稳定之后，周围的世界才抬头看。第三是淘金热：这片坐标一旦被证明可行，后来者从各个方向汇聚过来，有的步行，有的开车，有的坐火车。
 
 Success is not winning a shared, pre-existing contest but arriving at a material or intellectual territory before anyone else finds it interesting. A breakthrough's trajectory passes through four stages. First is solitary drift: when the destination is invisible or uninteresting to everyone, the one who opens the way leaves the familiar origin, not knowing in advance that people will one day care, simply following a local gradient of curiosity, use and trial and error. Second is settlement and the crystallising of value: having reached the unmapped coordinates by their own effort, the one who opened the way builds local infrastructure and makes something visible; only after the value stabilises does the surrounding world look up. Third is the gold rush: once the coordinates prove viable, latecomers converge from every direction, some on foot, some by car, some by train.
 
@@ -104,9 +104,9 @@ Bodily movement meets actual ground reaction force, and the Mind updates its inn
 
 ## 四、 工具崇拜与路径依赖的冻结 / 4. Tool Worship and the Freeze of Path Dependence
 
-从甲点到乙点，需要一套特定的工具与动作；从乙点到丙点，又要与陌生的地面重新打交道。把最初的突破归功于那辆车，公式、文凭或某个具体的制度漏洞，而不是自己探索未绘图空间的适应能力，就成了先前成功的人质。[遗忘的脚手架](../the-scaffolding-we-forget/)详述了这个认知陷阱：经验的组织作为世界脱落，却仍是竖起它的那条前沿的工具。赢家停在乙点的车里，拼命想把四周的沼泽变成一条铺好的高速公路，不肯丢下当初让自己成功的工具，于是确保了自己最终的过时。
+从甲点到乙点，需要一套特定的工具与动作；从乙点到丙点，又要与陌生的地面重新打交道。把最初的突破归功于那辆车，公式、文凭或某个具体的制度漏洞，而不是自己探索未绘图空间的适应能力，就成了先前成功的人质。[遗忘的脚手架](../the-scaffolding-we-forget/)追溯了这个认知陷阱如何形成：经验的组织在承载自身那一步时从递归中退出，好让后续行动得以落地；可一旦越过那一步仍被保存下来，而非在边缘前移时放下，就会冻结为过剩滞后。赢家停在乙点的车里，拼命想把四周的沼泽变成一条铺好的高速公路，不肯丢下当初让自己成功的工具，于是确保了自己最终的过时。
 
-Getting from A to B takes a particular set of tools and moves; getting from B to C means dealing with unfamiliar ground all over again. Crediting the first breakthrough to the vehicle, a formula, a credential, a particular institutional loophole, rather than to one's own adaptive capacity to explore unmapped space, makes one a hostage of previous success. [The Scaffolding We Forget](../the-scaffolding-we-forget/) details this cognitive trap: organisations of experience drop out as world while remaining instruments of the edge that put them up. The winner stays parked in the vehicle at B, trying hard to turn the surrounding swamp into a paved highway, unwilling to let go of the tool that brought success in the first place, and so ensures eventual obsolescence.
+Getting from A to B takes a particular set of tools and moves; getting from B to C means dealing with unfamiliar ground all over again. Crediting the first breakthrough to the vehicle, a formula, a credential, a particular institutional loophole, rather than to one's own adaptive capacity to explore unmapped space, makes one a hostage of previous success. [The Scaffolding We Forget](../the-scaffolding-we-forget/) traces how this cognitive trap forms: organisations of experience drop out of recursion while carrying their step so further action can land, yet freeze into excess lag when preserved past that step instead of being set down as the edge moves on. The winner stays parked in the vehicle at B, trying hard to turn the surrounding swamp into a paved highway, unwilling to let go of the tool that brought success in the first place, and so ensures eventual obsolescence.
 
 [路口的转向与地平说的行动悖论](../lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun/)、[高维信息的离散折射与认知分层](../gao-wei-xin-xi-de-li-san-zhe-she/)与[自由变量的同构与先验主权](../zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan/)都确立了：因果的杠杆从不在外部的器物、静止的坐标或别人的评判里，源头总是在每一个未绘图的路口实时做出微观决定的第一人称行动者。
 
