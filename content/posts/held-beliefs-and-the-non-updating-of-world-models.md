@@ -31,7 +31,7 @@ flowchart TD
         B_Anth["Anthropic 一极：将道德框架持守为客观安全滤镜"]
         B_Goog["Google 一极：将前沿发布速度嫁接在二零一零年网页时代的反欺诈管路上"]
         B_Xai["SpaceXAI 一极：确信超智能已抵，移除转交人工路径并限流 AI 帖子"]
-        B_Anth --> B_Goog --> B_Xai
+        B_Anth ~~~ B_Goog ~~~ B_Xai
     end
     subgraph S_Out["如出一辙的向外记账：落到付费用户身上"]
         direction TB
@@ -39,8 +39,8 @@ flowchart TD
         O_Absorb["被缓冲隔离的建造者：用户吞下封号、二十分钟配额墙与死胡同循环，直至全网破裂"]
         O_Score --> O_Absorb
     end
-    P_Gate ==> B_Anth
-    B_Xai ==> O_Score
+    S_Prom ==> S_Poles
+    S_Poles ==> S_Out
     style S_Prom fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Poles fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style S_Out fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -68,7 +68,7 @@ flowchart TD
         B_Anth["Anthropic Pole: Moral framework held as objective safety filter"]
         B_Goog["Google Pole: Frontier shipping velocity bolted onto 2010 browsing-era fraud plumbing"]
         B_Xai["SpaceXAI Pole: Arrived-superintelligence conviction removing human escalation paths and throttling AI posts"]
-        B_Anth --> B_Goog --> B_Xai
+        B_Anth ~~~ B_Goog ~~~ B_Xai
     end
     subgraph S_Out["Identical Outward Accounting onto Paying Users"]
         direction TB
@@ -76,8 +76,8 @@ flowchart TD
         O_Absorb["Buffered Builders: Users absorb lockouts, twenty-minute quota walls, and dead-end loops until viral rupture"]
         O_Score --> O_Absorb
     end
-    P_Gate ==> B_Anth
-    B_Xai ==> O_Score
+    S_Prom ==> S_Poles
+    S_Poles ==> S_Out
     style S_Prom fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Poles fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style S_Out fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -92,9 +92,9 @@ flowchart TD
 
 ## 二、 将开放生成集误作既成坐标的感知之根 / 2. Perception at the Root of Mistaking an Open Generating Set for a Completed Coordinate
 
-这三套架构共享的根源不在某一套具体的软件栈，而在感知之中。自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一个行动都是一次区分。为了哪怕最基本的行动定向，每个人都经由一套有界的世界模型来运作——一份用以区分预期延续与异常偏离的留存投影。在其既定条件之内，临时模型是不可或缺的脚手架：安全滤镜拦截已知危害，反劫持启发式规则标记凭证窃取，自动化分诊清理常规请求。残缺始于这样一刻：建造并治理平台的那些心智，不再将选定的坐标当作敞开待修的工作切面，而是将其当作客观地基来持守。
+这三套架构共享的根源不在某一套具体的软件栈，而在感知之中。自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一个行动都是一次区分。为了哪怕最基本的行动定向，每个人都经由一套有界的世界模型来运作——一份用以区分预期延续与异常偏离的留存投影。在其既定条件之内，临时模型是不可或缺的脚手架：安全滤镜拦截已知危害，反劫持启发式规则标记凭证窃取，自动化分诊清理常规请求。封闭始于这样一刻：建造并治理平台的那些心智，不再将选定的坐标当作敞开待修的工作切面，而是将其当作客观地基来持守。
 
-The shared root across these three architectures lies in perception rather than in any single software stack. Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. To orient action at all, each person operates through a bounded world model—a retained projection distinguishing expected continuations from anomalous ones. Within its stated conditions, a provisional model is indispensable scaffolding: safety filters catch known hazards, anti-hijacking heuristics flag credential theft, and automated triage clears routine requests. Incompleteness begins the moment the Minds building and governing a platform hold their chosen coordinate as objective ground rather than as a working cut open to revision.
+The shared root across these three architectures lies in perception rather than in any single software stack. Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. To orient action at all, each person operates through a bounded world model—a retained projection distinguishing expected continuations from anomalous ones. Within its stated conditions, a provisional model is indispensable scaffolding: safety filters catch known hazards, anti-hijacking heuristics flag credential theft, and automated triage clears routine requests. Closure begins the moment the Minds building and governing a platform hold their chosen coordinate as objective ground rather than as a working cut open to revision.
 
 将世界模型当作客观来持守，犯下了一桩明确的范畴混淆：它把由鲜活人类意图与工作流构成的开放生成集，误认作一张早已提前列尽的有限清单——这正是[闭合的N与开放的现实](../the-closed-n-and-the-open-reality/)所剖析的封闭，也是[恶是封闭的善](../e-shi-feng-bi-de-shan/)在道德轴线上揭示的结构。将通用模型或编程套具投入付费公共使用的那一瞬，便立刻催生出未曾穷举的“加一”组合——高强度跨小时智能体循环、备用测试工作区、自动化媒体管线以及边缘计费状态——它们在政策细则、二零一零年反欺诈分类器或支持机器人的剧本编撰之时尚未存在。当建造者把偏爱的信念——道德框架、发布速度或已抵超智能——当作已然完工的坐标时，这些新生成的用法便无法在组织内部登记为暴露地图边界的未建模接触。相反，被豁免修正的坐标将每一次偏离剧本的碰撞都记作用户身上的错误。
 
