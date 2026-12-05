@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-05T14:57:05.180Z",
+    "generated_at": "2026-12-05T15:15:19.082Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -503,9 +503,9 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "efe766165fc8",
+      "content/book/index-of-premises.md": "eb19b41543bc",
       "content/book/intelligence.md": "1f2661b5c238",
-      "content/book/knowledge-and-learning.md": "573ddb01c140",
+      "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
@@ -526,7 +526,7 @@
       "isolated": 0,
       "posts_with_outbound": 492,
       "book_pages": 16,
-      "book_edges": 1858,
+      "book_edges": 1876,
       "posts_reached_by_book": 492
     }
   },
@@ -107799,7 +107799,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "efe766165fc8",
+        "hash": "eb19b41543bc",
         "out_degree": 492
       },
       {
@@ -107817,7 +107817,7 @@
         "slug": "knowledge-and-learning",
         "path": "content/book/knowledge-and-learning.md",
         "title": "知识建制与认知探索 / Institutional Knowledge and Cognitive Inquiry",
-        "hash": "573ddb01c140",
+        "hash": "8b7cdd7e3aac",
         "out_degree": 38
       },
       {
@@ -108916,6 +108916,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "eternally-wrong-questions-that-haunt-practice",
+        "rel": "collects",
+        "label": "终极错问与实践萦绕 / Eternally Wrong Questions That Haunt Practice"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "hassabis-einstein-test",
         "rel": "collects",
         "label": "爱因斯坦测试与通用人工智能的范畴谬误 / The Einstein Test and the AGI Category Error"
@@ -109342,6 +109348,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "why-mathematics-can-never-be-solved",
+        "rel": "collects",
+        "label": "为何数学永远解不完 / Why Mathematics Can Never Be Solved"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-built-in-infinity-of-integers-and-the-backgrounded-choice",
         "rel": "collects",
         "label": "整数的内建无限与背景化的选择 / The Built-in Infinity of Integers and the Backgrounded Choice"
@@ -109435,6 +109447,12 @@
         "to": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "rel": "collects",
         "label": "主权抉择的双面性与观察的客体化 / The Two-Sided Nature of Sovereign Choice and the Objectification of Observation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-reality-distortion-field-inverts-the-baseline",
+        "rel": "collects",
+        "label": "现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline"
       },
       {
         "from": "book:index-of-premises",
@@ -110704,6 +110722,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-blind-spot-of-the-frame",
+        "rel": "collects",
+        "label": "框架的盲区 / The Blind Spot of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "time-is-causality-not-a-dimension",
         "rel": "collects",
         "label": "时间是因果的不可逆方向与离散步长 / Time Is the Irreversible Direction and Discrete Step of Causality"
@@ -111064,6 +111088,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "eternally-wrong-questions-that-haunt-practice",
+        "rel": "collects",
+        "label": "终极错问与实践萦绕 / Eternally Wrong Questions That Haunt Practice"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "complexity-obscures-emergence-as-the-act-of-mind",
         "rel": "collects",
         "label": "复杂性遮蔽了涌现之为心智的行动 / Complexity Obscures Emergence as the Act of Mind"
@@ -111235,6 +111265,12 @@
         "to": "the-mark-and-the-act",
         "rel": "collects",
         "label": "印迹与行动 / The Mark and the Act"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "manifesto-of-not-a-theory-of-everything",
+        "rel": "collects",
+        "label": "非万物之理 / Not a Theory of Everything"
       },
       {
         "from": "book:index-of-premises",
@@ -111739,6 +111775,12 @@
         "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
         "rel": "collects",
         "label": "数字残余的无摩擦与物理重新对应的代价 / The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-digital-god-and-the-horizon-jump",
+        "rel": "collects",
+        "label": "数字神祇与视界跳跃 / The Digital God and the Horizon Jump"
       },
       {
         "from": "book:index-of-premises",
@@ -112756,6 +112798,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
+        "rel": "collects",
+        "label": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "fidelity-not-optimality",
         "rel": "collects",
         "label": "保真度而非最优化 / Fidelity, Not Optimality"
@@ -112849,6 +112897,12 @@
         "to": "coordinates-in-flux-negation-and-self-anchoring",
         "rel": "collects",
         "label": "流动中的坐标 / Coordinates in Flux"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "name-negation-tendency",
+        "rel": "collects",
+        "label": "名称背反倾向 / The Name-Negation Tendency"
       },
       {
         "from": "book:index-of-premises",
@@ -112996,6 +113050,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "curiosity-first-the-hidden-engine-of-talent-and-development",
+        "rel": "collects",
+        "label": "好奇先行 / Curiosity First"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "moral-language-as-projection",
         "rel": "collects",
         "label": "道德语言作为投影 / Moral Language as Projection"
@@ -113113,6 +113173,12 @@
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
         "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "overfitting-as-the-follower-mode",
+        "rel": "collects",
+        "label": "过拟合作为追随者模式 / Overfitting as the Follower Mode"
       },
       {
         "from": "book:index-of-premises",
@@ -113251,6 +113317,12 @@
         "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "rel": "collects",
         "label": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-velocity-of-visibility",
+        "rel": "collects",
+        "label": "可见性的速度差 / The Velocity of Visibility"
       },
       {
         "from": "book:index-of-premises",
@@ -113665,6 +113737,12 @@
         "to": "manifesto-of-not-a-theory-of-everything",
         "rel": "collects",
         "label": "非万物之理 / Not a Theory of Everything"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-unclosable-trace",
+        "rel": "collects",
+        "label": "无法闭合的痕迹 / The Unclosable Trace"
       },
       {
         "from": "book:index-of-premises",
@@ -114514,12 +114592,6 @@
       },
       {
         "from": "book:index-of-premises",
-        "to": "when-the-effect-authors-the-frame",
-        "rel": "collects",
-        "label": "当效果主宰了框架的叙事 / When the Effect Authors the Frame"
-      },
-      {
-        "from": "book:index-of-premises",
         "to": "the-strategy-that-wasnt",
         "rel": "collects",
         "label": "从未作为战略的副业 / The Strategy That Wasn't"
@@ -114676,6 +114748,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "grok-420-framework-drift",
+        "rel": "collects",
+        "label": "当模型在表演一套框架而非从基底推演 / When an AI Performs a Framework Instead of Operating From It"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-knowledge-problem-and-the-illusion-of-delegation",
         "rel": "collects",
         "label": "知识问题与委托的幻觉 / The Knowledge Problem and the Illusion of Delegation"
@@ -114799,6 +114877,12 @@
         "to": "the-tide-of-residual-error-and-the-competitive-correction",
         "rel": "collects",
         "label": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "ontos-is-a-method-agent",
+        "rel": "collects",
+        "label": "呈现Ontos，一个方法智能体 / Presenting Ontos, a Method Agent"
       },
       {
         "from": "book:index-of-premises",
@@ -115078,6 +115162,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-digital-god-and-the-horizon-jump",
+        "rel": "collects",
+        "label": "数字神祇与视界跳跃 / The Digital God and the Horizon Jump"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "data-is-local-intelligence-is-allocated",
         "rel": "collects",
         "label": "数据是局部的，智能是分配的 / Data Is Local, Intelligence Is Allocated"
@@ -115351,6 +115441,12 @@
         "to": "the-comparison-that-relocates-the-cause",
         "rel": "collects",
         "label": "转移原因的比较 / The Comparison That Relocates the Cause"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "ontos-is-a-method-agent",
+        "rel": "collects",
+        "label": "呈现Ontos，一个方法智能体 / Presenting Ontos, a Method Agent"
       },
       {
         "from": "book:index-of-premises",
@@ -115894,6 +115990,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-blind-spot-of-the-frame",
+        "rel": "collects",
+        "label": "框架的盲区 / The Blind Spot of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "you-tiao-jian-de-zi-you",
         "rel": "collects",
         "label": "有条件的自由 / Conditional Freedom"
@@ -116023,6 +116125,12 @@
         "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
         "rel": "collects",
         "label": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-myth-of-population-collapse-explained",
+        "rel": "collects",
+        "label": "人口崩溃神话的拆解 / The Myth of Population Collapse Explained"
       },
       {
         "from": "book:index-of-premises",
