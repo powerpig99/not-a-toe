@@ -2935,7 +2935,7 @@ Global optimization assumes the minimum it seeks can be computed and recognized 
 
 Holding one's own good as a completed coordinate is of use where action must be decisive; it reaches its boundary in that it exempts good from re-examination, while good is a temporary alignment within ongoing distinction, and this closure is evil.
 
-→ [恶是封闭的善 / Evil Is Closed Good](../../posts/e-shi-feng-bi-de-shan/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
+→ [恶是封闭的善 / Evil Is Closed Good](../../posts/e-shi-feng-bi-de-shan/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
 
 ### AI基准测试中的古德哈特定律 / Goodhart's Law in AI Benchmarks
 `技术 / Technological`
