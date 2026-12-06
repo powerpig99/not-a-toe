@@ -41,4 +41,4 @@ The essays collected in this part trace how this method took shape and unfolded.
 - [何谓形而上学？作为将追寻命名为目的的一刀 / What Is Metaphysics? As the Cut That Names the Seeking as Destination](../../posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination/)
 - [精度与分辨率 / Precision and Resolution](../../posts/precision-and-resolution/)
 - [区分活动与否定的显现 / Differentiation and the Appearance of Negation](../../posts/differentiation-and-the-appearance-of-negation/)
-- [窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism](../../posts/the-discipline-of-narrowness-and-the-breadth-of-mechanism/)
+- [守住边界与机制广度 / Staying Within Bounds and the Breadth of Mechanism](../../posts/the-discipline-of-narrowness-and-the-breadth-of-mechanism/)

@@ -1,139 +1,135 @@
-# 窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism
+# 守住边界与机制广度 / Staying Within Bounds and the Breadth of Mechanism
 
-*不越界的约束使观察覆盖自身而不豁免 / The constraint of not overstepping lets the observation cover itself without exemption*
+*守住适用语境、不添额外预设，使描述跨层连贯并覆盖自身 / Adding no extra assumptions within the applicable context keeps a pattern coherent across layers and itself*
 
-工具在技术场域内扩展执行能力；评论则在技术领域之外的公共介质中命名这一扩展，却从未走出它所描述的活动本身。两者都承担着具体的操作工作——形式工具核验证明、显露缺口，评论澄清错置的预设——且两者皆可服务于同一断言倾向。评论者一旦附加“看得更清”的声称，或将言说席位从所命名的模式中豁免出去，这一越界便竖起一道隔断，在收缩机制覆盖范围的同时，于第二重语域里重演同一倾向。将关于言说者的声称守在窄处，并非对范围设限，而是使机制跨过每一层而保持完整的条件——包括书写与发布这条观察本身。
+当 AI 辅助形式化这类新技术器具进入一门学科，它在场域内扩展了执行能力，而发起、择取与框定仍留在掌舵的活心智手中。点出这一模式的公共评论，在同一种自我区分活动中经由第二种介质运转：脱离源头的文字符号无法让人直触写作者的内部姿态，公共语言与任何技术工具一样，皆可供宣示相对位次。若超出语境所提供的条件另添额外预设——把证明内核当作自主裁判，将形式化工作化约为地位之争，或把观察者自己的席位豁免在外——便会设下一道人为区隔，打断逻辑连贯，把跨介质的普遍模式收缩成局部的脸谱化刻画。不添额外预设，不是有意的语言缓和；守住适用语境的边界，才使这一机制在工具、公共评论以及撰写本文这一动作本身之间保持连贯。
 
-A tool expands execution capacity inside a technical field; commentary names that expansion from a public medium outside that technical domain, without ever stepping outside the activity it describes. Both serve operational work—formal tools checking proofs and surfacing gaps, commentary clarifying misplaced assumptions—and both can serve the same tendency of assertion. When a commentator adds a claim of clearer sight or exempts the speaking seat from the pattern named, that overstep installs a partition that shrinks the mechanism's reach while repeating the tendency in a second register. Holding claims about the speaker narrow is not a restriction on scope; it is the condition that keeps the mechanism intact across every layer, including the writing and posting of the observation itself.
+When a new technical instrument such as AI-assisted formalization enters a discipline, it expands execution capacity inside that field while leaving initiation, selection, and framing with the living Minds directing it. Public commentary that names this pattern operates in a second medium inside the same self-distinguishing activity, where detached textual marks give no access to internal posture and public language remains as available for asserting relative standing as any technical tool. Adding extra assumptions beyond what the context warrants—treating a proof kernel as an autonomous judge, reducing formal work to status contest, or exempting the observer's own seat—installs an artificial partition that breaks logical coherence and shrinks a general cross-medium pattern into a local caricature. Declining to add extra assumptions is not an intentional linguistic hedge; staying within the bounds of the applicable context is what keeps the mechanism coherent across tools, public commentary, and the act of writing this essay itself.
 
-## 一、 场域内的能力断言 / 1. Assertion of Capability Inside the Field
+## 一、 新工具在场域内改变了什么 / 1. What a New Tool Changes Inside a Field
 
-创建并使用工具的人将能力嵌入具体介质，在该介质所定义的场域中直接移动位置。一套形式化系统——例如将证明助手与自动搜索或证明生成相结合——把先前难以核验的数学陈述转化为可编译、可机检的步骤；这一转化本身便构成可比较的成果。这项工作在场域内带来操作收益：隐含预设浮出水面，脆弱的跳跃通不过编译，非形式论证得以在明确规则下接受检视。
+将自动证明搜索、语言模型与 Lean 这类证明助手结合起来，改变了数学家与工具构建者在技术场域内能够执行的事项。以非形式化行文写就的已发表论文，可以转译为明确的形式化定义与经机器检验的证明步骤，把从前靠人工非形式化核验的论证，转化为可编译、可复现的制品。借助这份扩展后的执行能力，实践者把隐含引理明文写出，在某一步未能通过类型检查时暴露未言明的附加条件，使非形式化跳跃里的缺口可供检视，也让各自独立的论证得以在共享的形式化库中直接比照。
 
-Those who create and use a tool embed capability in a concrete medium and move position directly inside the field that medium defines. A formalization system—such as a proof assistant paired with automated search or proof generation—converts previously hard-to-check mathematical statements into compilable, machine-checked steps; the conversion itself becomes a comparable result. That work delivers operational gains inside the field: unstated assumptions surface, fragile leaps fail to compile, and informal arguments become inspectable under explicit rules.
+Pairing automated proof search and language models with a proof assistant such as Lean changes what mathematicians and tool-builders can execute inside a technical field. Published papers written in informal prose can be translated into explicit formal definitions and machine-checked proof steps, turning arguments previously checked informally by hand into compilable, reproducible artifacts. Through that expanded execution capacity, practitioners state tacit lemmas explicitly, expose unstated side conditions when a step fails to type-check, make gaps in informal leaps inspectable, and render separate arguments directly comparable against a shared formal library.
 
-自我区分的活动发生着——无因，不息。称之为心智：观察者早已在途，它的每一个行动都是一次区分。每一个形式内核、定理库或自动证明器，都是过往区分外化进更致密介质的持久残余，它们扩展了带宽与触达范围，却并未将发起移入器物之中——[智能只属于心智](../intelligence-belongs-only-to-the-mind/)与[攀登从未离开地面](../climbing-does-not-leave-the-ground/)追溯了这道边界。即便公共讨论将某项大型形式化工程框定为一个自主系统在检验数学家有没有把数学做对，硅片内部并无独立运转的裁判。挑选哪些定理予以形式化、规定定义、解读编译报错，以及呈现一处出入意味着什么，依然都是手持器械的活态心智所施行的行动。表面上看作对整门学科的自动裁决，仍是人借新工具彼此核查工作。
+自我区分的活动发生着——无因，不息。称之为心智：已在进行中的观察者，它的每一个动作都是一次区分。证明内核、形式化数学库与 AI 证明生成器，都是先前区分外化进更密介质后留下的持久残余；它们延伸了触及范围与带宽，却没有把发起迁入制品——这道边界在[智能只属于心智](../intelligence-belongs-only-to-the-mind/)与[攀登从未离开地面](../climbing-does-not-leave-the-ground/)中已有追溯。在这一介质之内，形式内核相对于所输入的公理、形式化定义、数学库约定与形式化命题，检验内部一致性。内核无法独立确证某条形式化定义契合非形式化论文的数学意图。它也不挑选要对哪些已发表论文进行形式化，不决定转译过程中保留还是删去哪些限定条件或边界假设，也不框定形式化差异意味着什么。把内核通过或报错的输出当作凌驾于人类判断之上的独立裁决，便上演了[验证的倒置](../the-reversal-of-verification/)所追溯的反转：选定形式持守之内的内部一致性被奉为自立的权威，而择取、转译与框定这些动作却淡出了视野。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every formal kernel, library, or automated prover is durable residue of prior distinctions externalized into a denser medium, expanding bandwidth and reach without relocating initiation into the artifact—the boundary traced in [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) and [Climbing Does Not Leave the Ground](../climbing-does-not-leave-the-ground/). Even when public discussion frames a large formalization effort as an autonomous system checking whether mathematicians got the math right, no independent judge operates inside the silicon. Selecting which theorems to formalize, specifying definitions, interpreting compiler failures, and presenting what a discrepancy signifies remain acts of the living Minds holding the instrument. What appears as automated adjudication over a discipline is still humans checking each other's work with a new tool.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. A proof kernel, a formalized mathematical library, and an AI proof generator are durable residue of prior distinctions externalized into a denser medium, extending reach and bandwidth without relocating initiation into the artifact—the boundary traced in [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) and [Climbing Does Not Leave the Ground](../climbing-does-not-leave-the-ground/). Inside that medium, a formal kernel checks internal consistency relative to the axioms, formal definitions, library conventions, and formalized statements supplied to it. The kernel does not independently certify that a formal definition matches the informal paper's mathematical intent. Nor does it select which published papers to formalize, decide which caveats or boundary assumptions stay in or drop out during translation, or frame what a formalization discrepancy signifies. Treating a passing or failing kernel output as an independent verdict above human judgment enacts the inversion traced in [The Reversal of Verification](../the-reversal-of-verification/): internal consistency within a chosen formal hold is taken as a self-standing authority while the acts of selection, translation, and framing drop out of view.
 
-可编译成果的呈现、优先级的主张以及方法优越性的暗示，皆直接发生在该介质所定义的场域内部。将工具通过验证的输出读作凌驾于人类判断之上的无偏法庭，便施行了[验证的倒置](../the-reversal-of-verification/)所追溯的反转：一份经核验的证明，确认的是相对于所选公理与受信任组件的内部一致，而目标选取、问题框定以及一切相对位次的断言，仍留在指挥工具的心智一侧。工具构建与形式验证不可化约为相对位次的断言——同一次运行也可服务于发现疏漏、共建严谨或技术求知——但借由新器械扩展执行能力，从未将发起、方向与断言倾向从持有工具的心智中移除。
+每当一件引人注目的新器具进入某个领域，公共话语在框定此事时，很容易略去操作它的活心智，转而说成是 AI 在检验数学家有没有把数学做对。把掌舵的活心智放回视野，既不贬低工具，也不减损形式化检验的严谨，而是点出场域内实际运作之事：人借助一件新器具彼此核验工作。由于掌舵这件器具的是活心智，同一技术介质会同时承载多种指向。论文形式化可以服务于发现疏漏、强化方法严谨与厘清共享基础，同一套工作流也同样可用于优先权主张、方法比较，以及在学科内部宣示相对位次。借由自动形式化扩展执行能力，让介质变得更密，却不会把发起、框定或宣示相对位次的倾向从持握它的心智身上剥离。
 
-The presentation of a compilable result, the claim of priority, and the implication of methodological superiority all occur directly inside the field that medium defines. Reading a tool's successful verification output as an impartial tribunal above human judgment enacts the inversion traced in [The Reversal of Verification](../the-reversal-of-verification/): a checked proof confirms internal consistency relative to chosen axioms and trusted components, while leaving target selection, framing, and any assertion of relative standing with the Mind directing it. Tool-building and formal verification are not reducible to assertion of relative standing—the same run can serve error discovery, shared rigor, or technical curiosity—yet extending execution capacity through a new instrument never removes origination, direction, or the tendency of assertion from the Mind that holds it.
+Whenever a striking new instrument enters a domain, public framing readily drops the living Minds operating it and speaks of AI checking whether mathematicians got the math right. Restoring those directing Minds neither dismisses the tool nor diminishes the rigor of formal checking; it names what operates inside the field: humans checking one another's work with a new instrument. Because living Minds steer that instrument, the same technical medium carries several directions at once. Formalizing papers can serve error discovery, methodological rigor, and clearer shared foundations, and the same workflow remains equally available for priority claims, methodological comparison, and asserting relative standing inside the discipline. Expanding execution capacity through automated formalization densifies the medium without removing origination, framing, or the tendency of relative assertion from the Minds holding it.
 
-## 二、 场域外的识别断言 / 2. Assertion of Identification Outside the Field
+## 二、 评论作为同一场域中的第二种介质 / 2. Commentary as a Second Medium in the Same Field
 
-将上述活动诊断为断言倾向的陈述，运作在技术场域之外——置身公共语言而非形式证明器内部——却依然留在心智的同一自我区分活动之中。步入评论可以澄清错置的机器自主宣称，让人看见掌舵工具的仍是活态心智。然而这一陈述一旦进入同一公共空间，自身便成为一个可被读取的位置，两种不同的现象也在这一门槛处清晰分开。
+用公共语言指出 AI 辅助形式化依然是人彼此核验工作、新器具在检验之外也可服务于宣示相对位次——这一观察跨出了形式化实践者的技术介质，却仍留在同一片公共空间，以及心智的同一自我区分活动之中。公共评论并不占据凌驾于技术实践之上的外部高地；它作为第二种介质，在同一片连续场域中运转。在学科内部，实践者经由定义、证明脚本与内核输出来检验推理链条；在共享话语中，写作者经由公共语言、讨论串落位与诊断性框定展开工作，评论借此可以厘清对机器自主性的错置归因，把注意力带回掌舵工具的心智。
 
-A statement that diagnoses the preceding activity as a tendency of assertion operates outside the technical field—in public language rather than inside a formal prover—while remaining inside the same self-distinguishing activity of Mind. Stepping into commentary can clarify a misplaced claim of machine autonomy, making visible that living Minds steer the tool. Yet once that statement enters the same public space, it becomes a readable position of its own, and two distinct phenomena separate cleanly at that threshold.
+Observing in public language that AI-assisted formalization remains humans checking one another's work—and that a new instrument can serve relative assertion alongside verification—steps outside the formalizer's technical medium while staying inside the same public space and the same self-distinguishing activity of Mind. Public commentary does not occupy an exterior ground above technical practice; it operates as a second medium inside one continuous field. Inside a discipline, practitioners work through definitions, proof scripts, and kernel outputs to test inferential chains; inside shared discourse, writers work through public language, thread placement, and diagnostic framing, where commentary can clarify misplaced attributions of machine autonomy and return attention to the Minds directing the tool.
 
-第一种是实际发生的第二层断言。当评论者越过对机制的描述，进而声称自己看得更清、更加超然，或较之工具构建者占有俯瞰之位时，言说者便在使用可获得的介质——平台、语言或诊断框架——来相对抬升位置。言说者不再于场域内借形式化工具断言能力，而是在技术场域之外借识别断言位次，坐上了[定义者的席位与离地的幻觉](../the-defining-seat/)所剖析的高台。以针对参与者的二阶判词，置换技术领域内的一阶竞逐，同一种比较姿态便在更高一重语域里继续运转，落入[止步于评判，是认知的歧途](../zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu/)所追溯的停滞。
+一次观察一旦发入公共信息流——无论是回复串、文章还是讨论区——随即作为脱离源头的文字符号流转。另一个心智遇上这些符号时，接触到的是字面措辞与它在讨论串中的位置，无从直触写作者的内部姿态或校准过程。放出的文本不具跨心智因果力，无法传送写作者持守这句评述的方式；它改变的是接收心智可供取用的材料，每个接收者皆依自身先验重构意义——这一通道边界在[信任读者是最后的越界](../trusting-the-reader-is-the-last-overstep/)中已有追溯。一旦脱离生成它的思考脉络，一句简短的诊断评述就成了一层低维表面，供各异的模型把各自的读法映射其上，正如[登记共鸣的表面](../the-surface-that-registers/)所显示的。由于评论在结构上是从第二层指向技术层内发生的活动，用公共语言点出宣示相对位次的模式，从外部看来便与在操作工具者之上声称占据更高视角无从分辨。与此同时，由于评论也由同一场域内的活心智掌舵，平台触达、公共语言与诊断性框定同样可供承载宣示相对位次的倾向，犹如形式化工具在学科内部也能承载它一样。两种介质皆不豁免于这一倾向，也皆不化约为这一倾向。
 
-The first is actual second-layer assertion. When a commentator moves past describing the mechanism to claim clearer sight, superior detachment, or altitude over the tool-builders, the speaker uses an available medium—platform, language, or diagnostic frame—to elevate relative position. Rather than asserting capability through a formalizer inside the field, the speaker asserts standing through identification outside the technical field, occupying the elevated perch dissected in [The Defining Seat](../the-defining-seat/). Trading a first-order contest inside the technical domain for a second-order verdict over its participants leaves the same comparative posture running in a higher register, the stall traced in [Stopping at Judgment Is a Wrong Turn of Cognition](../zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu/).
+Once an observation is posted into a public stream—a reply thread, an article, or a discussion forum—it circulates as detached textual marks. Another Mind encountering those marks meets the written phrasing and its thread slot without direct access to the writer's internal posture or calibration. Released text carries no cross-mind causal power to transmit how the writer held the remark; it alters the materials available to receiving Minds, each of which reconstructs meaning from its own priors, the channel bound traced in [Trusting the Reader Is the Last Overstep](../trusting-the-reader-is-the-last-overstep/). Detached from the line of thinking that produced it, a concise diagnostic remark sits as a low-dimensional surface onto which diverse models map their own readings, as [The Surface That Registers](../the-surface-that-registers/) shows. Because commentary points structurally from a second layer at activity occurring inside a technical layer, naming a pattern of relative assertion in public language looks from outside indistinguishable from claiming a higher vantage over the people operating the tool. At the same time, because commentary is steered by a living Mind inside the same field, platform reach, public language, and diagnostic framing remain available for the same tendency of relative assertion that a formal tool can serve inside a discipline. Neither medium is exempt from that tendency, and neither medium reduces to it.
 
-第二种现象是公共放置之下的外部不可区分性：即便写作者收住了任何“看得更清”或观察者豁免的声称，它依然会发生。将一句诊断放入回复串中，这一放置动作在结构上便将句子置于第二层——即指向第一层动作的评论——并把它作为脱离原境的文本残余释放进共享通道。由于没有任何心智能够直接触达另一心智的内在姿态，接收方的心智面对的是公共印迹及其所处的对话位置，无从接触写作者的内部校准，从而从各自的既有框架出发重建含义——[信任读者是最后的越界](../trusting-the-reader-is-the-last-overstep/)追溯了这道通道边界。脱离生成工作的一句短评，是一层薄薄的表面，多样的先验都容易投射其上，如[登记共鸣的表面](../the-surface-that-registers/)所示。从外部看，既然无从触及写作者内在的收束，一条克制的诊断印迹便可能与争夺第二层高位的举动以同样的方式被读取。平台与公共放置既不强迫这种读法，也不替写作者安插动机；提供诠释框架的是每一个接收方心智，而已释放的印迹无力替产生它的姿态作证。
+## 三、 守住边界作为普遍覆盖的条件 / 3. Staying Within Bounds as the Condition of General Reach
 
-The second phenomenon is external indistinguishability under public placement, which occurs even when the writer withholds every claim of superior sight or observer exemption. Placing a diagnostic line in a reply thread situates that line structurally in the second layer—commentary pointing at a first-layer move—and releases it into the shared channel as detached textual residue. Because no Mind has direct access to another Mind's internal posture, receiving minds encounter the public marks and their thread placement without access to the writer's calibration, rebuilding meaning from their own prior frames—the channel bound traced in [Trusting the Reader Is the Last Overstep](../trusting-the-reader-is-the-last-overstep/). A brief remark detached from its generating work sits as a thin surface onto which diverse priors project readily, as [The Surface That Registers](../the-surface-that-registers/) shows. From outside, without access to what the writer withheld, a restrained diagnostic mark can register in the same way as a bid for second-layer elevation. Neither the platform nor public placement compels that reading or supplies a motive to the writer; each receiving Mind supplies its own interpretive frame, while the released marks carry no power to certify the posture that produced them.
+拒绝把主张推到适用语境之外，容易被误认为有意的语言缓和——仿佛刻意收紧或柔化措辞，好显得谨慎、谦逊，或营造出人为的普遍感。这两种做法分岔于前提。语言缓和与修辞保底，先从一个仿佛立在活动之外的过度主张出发，再往措辞里垫入限定语，以减少破绽或表演克制。守住适用边界既不柔化语气，也不为修辞安全而缩减陈述；它直接道出眼前语境中实际运作的机制，拒绝添上语境并未提供的额外预设。
 
-## 三、 窄度作为广度的条件 / 3. Narrowness as the Condition of Breadth
+Refusing to push a claim beyond its applicable context is easily mistaken for an intentional linguistic hedge—deliberately narrowing or softening phrasing to sound cautious, modest, or artificially general. The two moves differ at the premise. A linguistic hedge starts from an overextended claim pitched as if from outside the activity and pads its wording with qualifiers to reduce exposure or perform restraint. Staying within bounds neither softens tone nor shrinks a statement for rhetorical safety; it states directly what operates inside the context at hand and declines to add extra assumptions that the context does not supply.
 
-把窄度与广度当作同一把标尺上彼此消长的两端——仿佛收窄关于言说者的声称势必缩小论述涵盖的疆域，而要覆盖更广就得提出更高的声称——是将两条正交的轴线压扁成了一条：一条轴是言说者为自身发声位置主张了多少位次，另一条轴是所命名的机制在不触及自我豁免边界的前提下，能够持续覆盖多少层活动。
+在适用语境之外另添额外预设，在场域两侧都会打断逻辑连贯，把一次追溯收缩为封闭批评或局部的脸谱化刻画。在工具一侧，添上“AI 独立裁决数学”这一预设，略去了人挑选论文、将非形式化命题转译为形式化定义以及框定差异的动作；一旦追溯掌舵的心智，这一说法随即失去连贯。朝相反方向越界——把形式化工作化约为地位之争或我执——则会撞上借由器具实际完成的操作检验、隐含假设暴露与错误发现。在评论一侧，对某一阵营的隐蔽动机另添预设，或将观察者自己的席位豁免于所命名的模式之外，便在一片连续场域中设下一道人为区隔。这道区隔标出了被观察的内部，却将观察框架本身留作未标示之处——[框架的边界](../the-boundary-of-the-frame/)追溯过这种未经审视的框架起源，[未经自我审视的批判者](../the-unexamined-critic/)则追溯过这种自我豁免的视角。这道区隔一旦设下，就把跨介质模式收缩成针对某一群体的封闭批评，同时违背自身前提：自我区分活动不存在可供任何一层获得豁免的外部立足点，这道边界已在[没有外部](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/)中追溯。
 
-Treating narrowness and breadth as competing ends of one scale—as though narrowing claims about the speaker must shrink the ground covered, while wider coverage demands a higher claim—collapses two orthogonal axes: how much standing a speaker claims for the vantage of speech, and how many layers of activity the named mechanism continues to cover without hitting a self-exempting boundary.
+Adding extra assumptions beyond the applicable context breaks logical coherence and contracts a tracing into a closed critique or local caricature on both sides of the field. On the tool side, adding the assumption that AI independently adjudicates mathematics omits the human acts of selecting papers, translating informal claims into formal definitions, and framing discrepancies; the claim loses coherence the moment the directing Minds are traced. Overclaiming in the opposite direction—reducing formalization work to status contest or ego—breaks against the operational checking, assumption-surfacing, and error detection carried out through the instrument. On the commentary side, adding extra assumptions about one faction's hidden motives, or exempting the observer's own seat from the pattern named, installs an artificial partition across a single field. That partition marks an observed interior while leaving the observing frame unmarked—the unexamined frame-origin traced in [The Boundary of the Frame](../the-boundary-of-the-frame/) and the self-exempting vantage traced in [The Unexamined Critic](../the-unexamined-critic/). Once installed, the partition shrinks a cross-medium pattern into a closed critique of one group while contradicting its own premise, since self-distinguishing activity has no exterior stand from which any layer can be exempted—the bound traced in [No Outside](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/).
 
-一旦评论者在第一条轴上越界——声称自己比技术场域内的行动者看得更清，将某一侧单独标为陷入相对断言的一方，或把诊断高台从模式中抽离出来——每多添一项声称，便在场域中切出一道隔断。技术领域内的行动者被划在机制之内，观察者的评论高台则被摆在机制之外。这道隔断把机制的适用范围从一般的跨介质模式收缩成对某一派别的局部指控，而评论者本人则在评论介质中，施行着被排除于那座高台之外的同一种相对位次断言——即[未经自我审视的批判者](../the-unexamined-critic/)所检视的自我豁免闭合，以及[框架的边界](../the-boundary-of-the-frame/)所追溯的未标明框架原点。
-
-When a commentator oversteps on the first axis—claiming clearer sight than those inside the technical field, marking one side alone as caught in relative assertion, or extracting the diagnostic perch from the pattern—each added claim carves a partition across the field. The actors inside the technical domain are placed inside the mechanism, while the observer's commentary perch is placed outside the mechanism. That partition contracts the mechanism's scope from a general cross-medium pattern into a local indictment of one faction, and the commentator enacts, in the commentary medium, the same assertion of relative standing excluded from that perch—the self-exempting closure examined in [The Unexamined Critic](../the-unexamined-critic/) and the unmarked frame-origin traced in [The Boundary of the Frame](../the-boundary-of-the-frame/).
-
-反之，当书写的心智践行窄度——把自身的行动留在它所描述的同一活动场域之内，既不为言说者声称看得更清，也不将某一侧单独标为过错，亦不将自身从模式中抽出——由此写出的句子便保持了机制的一般性。这种主动的收束是窄度：写作者让切分自行立住，不在其上再叠一层关于言说者位次的声称。因为没有添加任何庇护言说者的东西，就没有隔断将被观察的内部与享有特权的外部割开，描述所覆盖的范围也不因豁免而缩小。同一种断言倾向可以借由任何当前可用的介质运作——形式证明助手、基准排行榜、社交平台或诊断性评论——因为自我区分的活动没有可供豁免某一层的外部立足点，如[没有外部](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/)所追溯的边界。窄度不是加在机制范围上的限制，而是一种主动的约束：它把观察者自身的行动留在场域之内，使机制的范围不致坍缩为自我豁免。
+撇去这些额外预设，广度随之而来。一旦将附加前提与结构覆盖范围分开，守住边界与达成普遍覆盖之间看似存在的权衡便不复存在。当一份描述守住适用语境的边界——不添上硅基自主裁决的预设，不假定过错单归某一阵营，也不为发声席位预设豁免权——场域之中便不会横生人为区隔。逻辑连贯因此保持开放，不被无根据的前提封死，这种关系见于[开放即一致](../openness-is-consistency/)的追溯。由于没有附加预设去围出享有特权的外部，也没有将某一群体脸谱化，这份描述保持连贯，自然横跨工具、语境与层级，同时覆盖技术器具、公共评论以及陈述这一模式本身的动作。
 
 ```mermaid
 flowchart TD
-    subgraph S_Media["跨越两种介质的同一活动"]
+    subgraph S_Context["具体语境（跨越两种介质的同一活动）"]
         direction TB
-        L1["第一层（技术场域内）：工具扩展执行，心智也可借此断言能力或优先级"]
-        L2["第二层（评论介质中）：在技术场域之外命名该模式，仍处心智活动之内"]
-        L1 --> L2
+        C1["技术介质：新工具扩展执行能力，活心智掌舵择取、转译与框定"]
+        C2["评论介质：公共评论在同一场域的第二层点出该模式"]
+        C3["共享场域：两种介质皆承载探究与工艺，也皆可供宣示相对位次"]
+        C1 --> C2 --> C3
     end
-    subgraph S_Overstep["言说者声称越界（虚设外部）"]
+    subgraph S_Overclaim["越界主张（添加额外预设）"]
         direction TB
-        O1["附加声称：看得更清、单方归咎或观察者豁免"]
-        O2["人为隔断：将被观察的行动者与未标明的高台割开"]
-        O3["范围收缩：机制退化为局部指控，评论者自身重演断言"]
+        O1["附加前提：机器自主裁判、化约为地位之争，或观察者豁免视角"]
+        O2["人为区隔：封闭批评或局部脸谱化，将某一群体与未标示外部割裂"]
+        O3["范围收缩：模式适用范围收紧，额外预设打断逻辑连贯"]
         O1 --> O2 --> O3
     end
-    subgraph S_Narrow["窄度纪律（收束言说者声称）"]
+    subgraph S_Bounded["守住边界（不添额外预设）"]
         direction TB
-        N1["主动约束：心智将自身行动留在所描述的场域内，不附加额外位次"]
-        N2["无豁免层：机制在工具、平台与诊断语言间保持开放"]
-        N3["自身覆盖完整：观察覆盖其书写与发布，成为持续的第一人称纪律"]
-        N1 --> N2 --> N3
+        B1["有界描述：直接陈述语境中运作之机制，无语言缓和亦无附加前提"]
+        B2["零人为区隔：技术工具与评论介质皆不被豁免，也不被脸谱化"]
+        B3["普遍覆盖：逻辑连贯的模式跨越工具、语境、层级并覆盖自身"]
+        B1 --> B2 --> B3
     end
-    L2 -.->|"附加位次或豁免声称"| O1
-    L2 ==>|"守住言说者声称的边界"| N1
-    N3 ==>|"折返作用于下一次书写与发布"| L2
-    style S_Media fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-    style S_Overstep fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
-    style S_Narrow fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
-    style L1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style L2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    C3 -.->|"超出语境添入预设"| O1
+    C3 ==>|"不添额外预设"| B1
+    B3 ==>|"回折覆盖陈述动作本身"| C2
+    style S_Context fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
+    style S_Overclaim fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
+    style S_Bounded fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style C1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
+    style C2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style C3 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style O1 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style O2 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style O3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style N1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
-    style N2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
-    style N3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style B1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style B2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style B3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-When the writing Mind instead practices narrowness—keeping its own act seated inside the same field of activity it describes, neither claiming clearer sight for the speaker, nor marking one side alone as at fault, nor extracting itself from the pattern—the resulting sentences preserve the generality of the mechanism. That active restraint is the narrowness: the writer lets the cut stand without stacking a further claim of speaker standing above it. Because nothing is added to shelter the speaker, no partition splits an observed interior from a privileged exterior, and the range covered by the description does not shrink through exemption. The same tendency of assertion can operate through any currently available medium—a formal proof assistant, a benchmark leaderboard, a social platform, or diagnostic commentary—because self-distinguishing activity has no exterior stand from which to exempt a layer, the bound traced in [No Outside](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/). Narrowness is not a restriction placed on the mechanism's range; it is the active constraint that keeps the observer's own act inside the field so the mechanism's range does not collapse into self-exemption.
+Breadth follows when those extra assumptions are left out. The seeming trade-off between staying bounded and achieving general reach disappears once added premises are separated from structural scope. When a description stays within the bounds of its applicable context—adding no extra assumption about autonomous silicon adjudication, exclusive fault in one camp, or immunity for the speaking seat—no artificial partition cuts across the field. Logical coherence is held open rather than sealed by an ungrounded premise, the relation traced in [Openness Is Consistency](../openness-is-consistency/). Because nothing added fences off a privileged exterior or caricatures one group, the description remains coherent and naturally spans tools, contexts, and layers, covering technical instruments, public commentary, and the act of stating the pattern itself.
 
 ```mermaid
 flowchart TD
-    subgraph S_Media["One Activity Across Two Media"]
+    subgraph S_Context["Concrete Context (One Activity Across Two Media)"]
         direction TB
-        L1["Layer 1 (Inside Technical Field): Tool expands execution; Mind can also assert capability or priority"]
-        L2["Layer 2 (Commentary Medium): Naming the pattern from outside the technical field, still inside Mind's activity"]
-        L1 --> L2
+        C1["Technical Medium: New tool expands execution while living Minds direct selection, translation, and framing"]
+        C2["Commentary Medium: Public commentary names the pattern in a second layer inside the same field"]
+        C3["Shared Field: Both media carry inquiry and craft, and both remain available for relative assertion"]
+        C1 --> C2 --> C3
     end
-    subgraph S_Overstep["Overstepping on Speaker-Claims (False Exterior)"]
+    subgraph S_Overclaim["Overclaiming (Added Assumptions)"]
         direction TB
-        O1["Added Claim: Superior sight, one-sided fault, or observer exemption"]
-        O2["Artificial Partition: Splits observed actors from an unmarked perch"]
-        O3["Contracted Scope: Mechanism shrinks into local indictment while commentator enacts assertion"]
+        O1["Added Premises: Autonomous machine judge, reduction to status contest, or observer-exempt vantage"]
+        O2["Artificial Partition: Closed critique or local caricature separating one group from an unmarked exterior"]
+        O3["Contracted Scope: Pattern narrows while added assumptions break logical coherence"]
         O1 --> O2 --> O3
     end
-    subgraph S_Narrow["Discipline of Narrowness (Bounded Speaker-Claims)"]
+    subgraph S_Bounded["Staying Within Bounds (No Added Assumptions)"]
         direction TB
-        N1["Active Restraint: Mind keeps its own act seated inside the described field with no added standing"]
-        N2["No Exempt Layer: Mechanism holds open across tools, platforms, and diagnostic language"]
-        N3["Intact Self-Coverage: Observation covers its own writing and posting as ongoing first-person discipline"]
-        N1 --> N2 --> N3
+        B1["Bounded Description: States what operates in context without linguistic hedging or extra premises"]
+        B2["Zero Partition: Neither technical tools nor commentary media are exempted or caricatured"]
+        B3["General Reach: Logically coherent pattern spans tools, contexts, layers, and itself"]
+        B1 --> B2 --> B3
     end
-    L2 -.->|"Adds claim of standing or exemption"| O1
-    L2 ==>|"Holds speaker-claims bounded"| N1
-    N3 ==>|"Folds back onto each next act of writing and posting"| L2
-    style S_Media fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-    style S_Overstep fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
-    style S_Narrow fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
-    style L1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style L2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    C3 -.->|"Adds assumptions beyond context"| O1
+    C3 ==>|"Adds no extra assumptions"| B1
+    B3 ==>|"Applies to the stating act itself"| C2
+    style S_Context fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
+    style S_Overclaim fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
+    style S_Bounded fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style C1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
+    style C2 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style C3 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style O1 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style O2 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style O3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style N1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
-    style N2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
-    style N3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style B1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style B2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style B3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-## 四、 自身覆盖的保持 / 4. The Maintenance of Self-Coverage
+## 四、 跨语境的开放连贯与自身覆盖 / 4. Open Coherence Across Contexts and Self-Coverage
 
-窄度与广度因此作为正交坐标同时成立，而非彼此消长的数量。文本在对言说者的声称上保持有限，在所识别模式的范围上保持无限。这里的“无限”并非穷尽式的断语，并不把构建工具、数学形式化或发表评论的每一次行动都判作相对位次的断言；每一种介质同样承载着探究与技艺。它指的是跨层无界、不设自我豁免的截断点：无论在何处，只要心智将可用介质弯折去谋求相对位次，这一机制便持续适用，不会撞上一道受庇护的底界。对言说者声称的有限约束，使这种跨层无界得以成立。写作者一旦豁免言说席位、跨出这道边界，观察便会在自身生产处停住，再也无法覆盖写作与发布这一活动。
+预设上的有界与覆盖上的广度，因此同为一条逻辑推论，而非彼此拉扯的压力。守住适用语境，并不主张每一次使用证明助手或每一句公共评述都等同于宣示相对位次；技术工具与公共语言都持续承载着探究、检验、工艺与澄清。跨层级保持开放的，是这一模式本身：凡是心智将手边介质扭向相对位次之处——无论经由形式化流水线、评测基准、制度凭证还是公共评论——同一结构皆成立，不会撞上任何豁免的底板，因为没有任何额外预设将哪一层与其他各层封隔开来。
 
-Narrowness and breadth therefore hold together as orthogonal coordinates rather than competing quantities. The text stays limited in its claims about the speaker and unlimited in the range of the pattern it identifies. Unlimited here does not mean an exhaustive decree that every act of building tools, formalizing mathematics, or offering commentary amounts to assertion of relative standing; each medium also carries inquiry and craft. It means unbounded across layers without a self-exempting cutoff: wherever a Mind bends an available medium toward relative standing, the mechanism continues to apply without hitting a protected floor. The limitation on speaker-claims is what makes that unboundedness across layers possible. Once the writer steps past that bound by exempting the speaking seat, the observation stops at the threshold of its own production and can no longer cover the activity of writing and posting.
+Boundedness in assumptions and breadth in reach therefore hold together as one logical consequence rather than competing pressures. Staying within context does not assert that every use of a proof assistant or every public remark amounts to asserting relative standing; both technical tools and public language continue to carry inquiry, verification, craft, and clarification. What stays open across layers is the pattern itself: wherever Minds bend an available medium toward relative standing—through formalization pipelines, benchmarks, institutional credentials, or public commentary—the same structure holds without hitting an exempted floor, because no added assumption sealed any layer off from the rest.
 
-这一刀随即折返到这篇文章自身。起草、修订并发表一篇关于窄度的分析，本身是在借由论述文体与交叉链接结构，将又一件器物放入公共空间。从外部看，任何读者在索引或信息流中遇上这些段落，面对的都是脱离源头的印迹，接触不到背后的私下校准，因而可以将这篇分析读作第三层的竞逐——把克制本身用作更隐蔽的筹码，以声称自己看得更清。如果写作者试图先发制人地替这篇文章背书，证明它不涉其中或豁免于相对位次的断言，这份背书便直接施行了它所描述的越界：既如[无形象的写作](../writing-without-the-image/)所追溯，冻结出一幅留存的克制肖像；又如[当观察变成表演](../when-observation-becomes-performance/)所剖析，将私下校准化作台前姿态。写作者的克制同样不向任何读者发出必须接受这一框定的要求——可能的采纳保持敞开，要求采纳的范围则始终为空，这道边界见于[“共享”的两种读法与观察的边界](../the-two-readings-of-shared-and-the-observational-bound/)。观察之所以能够覆盖自身，在于书写与发布它的行动，与它所检视的工具和评论同处一片开放场域。
+同一追溯也覆盖本文。写下并发布这些段落，是将静态文字符号置入公共语境之中，与它们所描述的工具和评论并列。读者遇上这些字句，仍经由自身先验加以重构；可能的采纳向所有觉得这一区分有用的人敞开，要求采纳的范围则保持为空——这道观察边界已在[“共享”的两种读法与观察的边界](../the-two-readings-of-shared-and-the-observational-bound/)中追溯。从外部看，一篇分析如何守住边界的文章，依然可以被读作又一次抢占高阶框定的尝试；静态文字中写下的任何表述，都无法确证自身豁免于它所描述的模式。若另加免责声明来证明并非如此，反而会引入观察者豁免的预设，打断连贯。本文保持连贯，在于没有任何额外预设把这一层安置在它所描述的场域之外，从而让此后每一次遇上新工具、评论流或新语境时，皆可从眼前的具体条件重新追溯，不再添入那些条件并未承载的前提。
 
-That cut turns back at once onto this essay. Drafting, editing, and publishing an analysis of narrowness places another artifact into public space through analytical prose and cross-linked structure. From outside, any reader meeting these paragraphs in an index or feed encounters detached marks without access to the private calibration behind them, and can read the analysis as a third-layer bid—using restraint itself as a subtler claim to superior clarity. If the writer attempts to preempt that reading by certifying the essay as uninvolved or exempt from assertion of relative standing, that certification enacts the overstep it describes, freezing a retained portrait of restraint as traced in [Writing Without the Image](../writing-without-the-image/) and converting private calibration into staged posture as traced in [When Observation Becomes Performance](../when-observation-becomes-performance/). Nor does the writer's restraint issue a requirement that any reader accept this framing—possible uptake stays open while required uptake stays empty, the bound traced in [The Two Readings of Shared and the Observational Bound](../the-two-readings-of-shared-and-the-observational-bound/). The observation covers itself because the acts of writing and posting it remain seated inside the same open field as the tools and comments it examines.
-
-没有任何句子能把窄度封存进文本，使之成为常驻凭据，也无法替它挡住外部的读法。文字一经发出，即成静态残余；上一段守住的克制，对下一段并不自动生效。这份纪律只活在心智持续不断的第一人称行动之中——拒绝将自身从机制里取出，在组织一句评语、回复一条帖子或发表一篇文章的每一步上，检视是否有一座无言的高台或一条多余的“看得更清”声称悄然攀上观察之上，并放手让那份冗余脱落，使切分守住边界。跨层的广度，是这份持续纪律的直接后果。机制在层与层之间保持完整，因为在写作与发布的每一步上，没有任何一层被声明为外部。
-
-No sentence can seal narrowness into text as a standing credential or shield it against outside reading. Once posted, prose is static residue; restraint held in one paragraph carries no automatic authority over the next. The discipline lives only in the ongoing first-person act of the Mind declining to extract itself from the mechanism—checking, at each step of framing a remark, answering a thread, or publishing an essay, whether an unspoken pedestal or an extra claim to clearer sight has crept above the observation, and letting that excess drop so the cut remains bounded. Breadth across layers is the direct consequence of that continuing discipline. The mechanism remains intact across layers because, at every step of writing and posting, no layer is declared external.
+The same tracing covers this essay. Writing and publishing these paragraphs places static textual marks into a public context alongside the tools and comments they describe. Readers meeting these lines reconstruct them through their own priors; possible uptake stays open to anyone who finds the distinction useful, while required uptake stays empty—the observational bound traced in [The Two Readings of Shared and the Observational Bound](../the-two-readings-of-shared-and-the-observational-bound/). From outside, an analysis of staying within bounds can still be read as another bid for elevated framing, and nothing encoded in static prose certifies immunity from the pattern it describes. Adding a disclaimer to prove otherwise would introduce the observer-exempt assumption that breaks coherence. The essay stays coherent because no extra assumption sets this layer outside the field it describes, leaving each encounter with a new tool, commentary stream, or context to be traced anew from the concrete conditions at hand, without adding premises those conditions do not carry.
