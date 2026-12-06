@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-06T15:32:02.556Z",
+    "generated_at": "2026-12-06T18:12:55.716Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -126,7 +126,7 @@
       "content/posts/hassabis-einstein-test.md": "1981264d4571",
       "content/posts/hassabis-frontier-agi-premise.md": "541fc0653aa1",
       "content/posts/having-more-is-never-the-cause.md": "fff7b1e393f6",
-      "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "6ae37a915a2a",
+      "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31903eec26ec",
       "content/posts/help-is-half-the-problem.md": "f5e19ffbc7d2",
       "content/posts/hierarchy-from-individual-difference.md": "645cded83cfc",
       "content/posts/how-belief-actually-changes.md": "568917ae28a4",
@@ -229,7 +229,7 @@
       "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md": "298b4694832b",
       "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md": "f4ad932e3902",
       "content/posts/simplicity-ultimate-sophistication.md": "a18c33f3764a",
-      "content/posts/sovereignty-belief-and-regulatory-structures.md": "02551c9b66e1",
+      "content/posts/sovereignty-belief-and-regulatory-structures.md": "21b398f86e8f",
       "content/posts/sovereignty-essay.md": "6d9d5e4776da",
       "content/posts/sowell-observed-the-surface-problem.md": "2e05a3324cf6",
       "content/posts/stability-and-excess.md": "3716de403f10",
@@ -254,7 +254,7 @@
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
       "content/posts/the-boundary-crossing-of-choice.md": "a8f66c0d6ccf",
-      "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "6be320d56fc1",
+      "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "0cb2f8168792",
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "a97ac815893a",
@@ -337,14 +337,14 @@
       "content/posts/the-illusion-of-multi-agent-collaboration.md": "5a11e77db2cc",
       "content/posts/the-illusion-of-the-shared-sandbox.md": "7ee1a3a906bf",
       "content/posts/the-illusion-of-the-tool-and-the-inversion-of-time.md": "a4367acb47eb",
-      "content/posts/the-illusion-of-the-unmediated.md": "3a7b1f425845",
+      "content/posts/the-illusion-of-the-unmediated.md": "e56f7c535937",
       "content/posts/the-imagining-of-ai-risk.md": "7523e057a868",
       "content/posts/the-initial-distinction.md": "b22b4ebc4f7e",
       "content/posts/the-insider-presumption-and-the-causal-inversion-of-reactive-containment.md": "c4013341a276",
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
       "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "63fa2193ecb4",
-      "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "c0a516c0371c",
-      "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "5e4b9499f5ca",
+      "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "a70888fb86b4",
+      "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "76705d92b4cb",
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
       "content/posts/the-invisible-gods-eye.md": "3a71b3b4492b",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "d2458571524b",
@@ -371,7 +371,7 @@
       "content/posts/the-mind-that-statistics-cannot-reveal.md": "041063b10844",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "d48bea7daf3f",
-      "content/posts/the-mirror-handshake-of-power.md": "3fdbf6e17ecc",
+      "content/posts/the-mirror-handshake-of-power.md": "d0134987c1b7",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
       "content/posts/the-model-never-becomes-a-second-edge.md": "6184b04f52cb",
       "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md": "452fbfb7af70",
@@ -413,11 +413,11 @@
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "932e4725e971",
       "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "e685ac64478b",
       "content/posts/the-returning-signal-and-its-claim.md": "1e4c4881e0af",
-      "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "eac491539bc9",
+      "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "9ff2be4e3095",
       "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "fd392a973f5c",
       "content/posts/the-reversal-of-education-and-science.md": "398e07a2eab1",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
-      "content/posts/the-reversal-of-verification.md": "1b33f27dfc6f",
+      "content/posts/the-reversal-of-verification.md": "115bf9572492",
       "content/posts/the-risk-is-the-belief-in-oversight-itself.md": "5528957ac596",
       "content/posts/the-risk-you-delegate-is-the-risk-you-create.md": "d7088e000268",
       "content/posts/the-scaffolding-that-keeps-growing.md": "df17e8a60163",
@@ -478,7 +478,7 @@
       "content/posts/what-hinton-failed-to-understand.md": "9ec52c575b25",
       "content/posts/what-information-is.md": "6dfe3dacfd1d",
       "content/posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination.md": "d6f0096dc813",
-      "content/posts/what-works-is-the-belief.md": "b1355ba1df49",
+      "content/posts/what-works-is-the-belief.md": "8bbb0fb469cd",
       "content/posts/whatever-is-one-prompt-away.md": "51d373eda38d",
       "content/posts/when-abundance-looks-like-scarcity.md": "e9da391398e9",
       "content/posts/when-electrons-think.md": "14d1d9b3becb",
@@ -520,10 +520,10 @@
     },
     "stats": {
       "posts": 493,
-      "edges": 15622,
-      "unique_directed": 7688,
+      "edges": 15642,
+      "unique_directed": 7698,
       "missing_targets": 0,
-      "one_way": 1882,
+      "one_way": 1872,
       "isolated": 0,
       "posts_with_outbound": 493,
       "book_pages": 16,
@@ -3945,15 +3945,16 @@
       "slug": "held-beliefs-and-the-non-updating-of-world-models",
       "path": "content/posts/held-beliefs-and-the-non-updating-of-world-models.md",
       "title": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models",
-      "hash": "6ae37a915a2a",
+      "hash": "31903eec26ec",
       "in_degree": 7,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-boundary-of-refusal-and-the-imposition-of-standards",
         "accelerating-replacement-and-image-lag",
         "the-folded-self-image-and-the-bound-of-simulation",
         "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor",
         "the-judgment-that-classifies-the-complaint",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-closed-n-and-the-open-reality",
         "e-shi-feng-bi-de-shan",
         "the-model-never-becomes-a-second-edge",
@@ -7043,9 +7044,9 @@
       "slug": "sovereignty-belief-and-regulatory-structures",
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
-      "hash": "02551c9b66e1",
+      "hash": "21b398f86e8f",
       "in_degree": 35,
-      "out_degree": 30,
+      "out_degree": 31,
       "links_out": [
         "hassabis-frontier-agi-premise",
         "the-knowledge-problem-and-the-illusion-of-delegation",
@@ -7060,6 +7061,7 @@
         "the-risk-you-delegate-is-the-risk-you-create",
         "sovereignty-essay",
         "agency-contradiction-and-the-relocation-of-power",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "what-works-is-the-belief",
         "the-orthogonal-refusal",
         "the-risk-is-the-belief-in-oversight-itself",
@@ -7819,15 +7821,16 @@
       "slug": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
       "path": "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md",
       "title": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale",
-      "hash": "6be320d56fc1",
+      "hash": "0cb2f8168792",
       "in_degree": 6,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
         "price-as-utterance-understanding-as-trade",
         "production-consumption-and-the-minds-distinction",
         "the-ultimate-constraint-of-the-net-producer",
         "agency-relocated-into-the-formal-model",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-mirror-handshake-of-power",
         "empowerment-establishes-the-centralization-of-power",
         "the-illusion-of-the-unmediated",
@@ -9954,9 +9957,9 @@
       "slug": "the-illusion-of-the-unmediated",
       "path": "content/posts/the-illusion-of-the-unmediated.md",
       "title": "“非中介化”的幻象 / The Illusion of the Unmediated",
-      "hash": "3a7b1f425845",
+      "hash": "e56f7c535937",
       "in_degree": 8,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "empowerment-establishes-the-centralization-of-power",
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
@@ -9972,6 +9975,7 @@
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "choice-itself-has-no-inherent-weight",
         "dynamic-resnet-of-skill-loops",
         "the-mirror-handshake-of-power",
@@ -10092,14 +10096,15 @@
       "slug": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
       "path": "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md",
       "title": "框架的倒置与驾驶位的主权非对称 / The Inversion of the Harness and the Sovereignty of the Driver's Seat",
-      "hash": "c0a516c0371c",
+      "hash": "a70888fb86b4",
       "in_degree": 29,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "the-scaffolding-we-forget",
         "intelligence-belongs-only-to-the-mind",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "the-insider-presumption-and-the-causal-inversion-of-reactive-containment",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
         "coordinates-in-flux-negation-and-self-anchoring",
         "the-mind-as-vector-and-coordinate-system",
@@ -10125,10 +10130,11 @@
       "slug": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
       "path": "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md",
       "title": "规程的倒置与因果回路的消声 / The Inversion of the Protocol and the Silencing of the Causal Loop",
-      "hash": "5e4b9499f5ca",
+      "hash": "76705d92b4cb",
       "in_degree": 14,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-causal-inversion-of-partnership",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "the-average-is-residue-not-the-engine",
@@ -10782,15 +10788,16 @@
       "slug": "the-mirror-handshake-of-power",
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
-      "hash": "3fdbf6e17ecc",
+      "hash": "d0134987c1b7",
       "in_degree": 16,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
         "agency-compounding-and-the-argument-over-ai-feudalism",
         "conscience-power-delegation",
         "agency-contradiction-and-the-relocation-of-power",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-power-law-of-surrendered-agency",
         "the-capability-reversal-of-empathy-and-the-contest-of-boundaries",
@@ -11944,9 +11951,9 @@
       "slug": "the-reversal-from-defensible-claim-to-dogma",
       "path": "content/posts/the-reversal-from-defensible-claim-to-dogma.md",
       "title": "从可辩护的主张到教条的反转 / The Reversal from Defensible Claim to Dogma",
-      "hash": "eac491539bc9",
+      "hash": "9ff2be4e3095",
       "in_degree": 21,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "expertise-as-reference-not-replacement",
         "closed-reality-in-benchmark-maxing",
@@ -11963,6 +11970,7 @@
         "e-shi-feng-bi-de-shan",
         "openness-is-consistency",
         "beyond-the-projection",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-comparison-that-relocates-the-cause",
         "individual-choices-as-the-only-causal-levers",
         "when-observation-becomes-performance",
@@ -12046,9 +12054,9 @@
       "slug": "the-reversal-of-verification",
       "path": "content/posts/the-reversal-of-verification.md",
       "title": "验证的倒置 / The Reversal of Verification",
-      "hash": "1b33f27dfc6f",
+      "hash": "115bf9572492",
       "in_degree": 47,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "openness-is-consistency",
         "no-system-can-be-kept-closed",
@@ -12061,7 +12069,8 @@
         "the-comment-is-not-the-code",
         "cybersecurity-arms-race",
         "whatever-is-one-prompt-away",
-        "precision-and-resolution"
+        "precision-and-resolution",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility"
       ]
     },
     {
@@ -12917,7 +12926,7 @@
       "path": "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md",
       "title": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility",
       "hash": "78e0b6ef7c04",
-      "in_degree": 0,
+      "in_degree": 10,
       "out_degree": 20,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -13695,9 +13704,9 @@
       "slug": "what-works-is-the-belief",
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
-      "hash": "b1355ba1df49",
+      "hash": "8bbb0fb469cd",
       "in_degree": 33,
-      "out_degree": 31,
+      "out_degree": 32,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
         "agency-contradiction-and-the-relocation-of-power",
@@ -13728,6 +13737,7 @@
         "symptom-and-cause-in-the-narratives-of-progress",
         "the-reversal-from-defensible-claim-to-dogma",
         "what-cannot-be-kept",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "clarity-isnt-a-state-you-arrive-at",
         "causality-all-the-way"
       ]
@@ -36518,6 +36528,18 @@
     },
     {
       "from": "held-beliefs-and-the-non-updating-of-world-models",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "held-beliefs-and-the-non-updating-of-world-models",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
+    },
+    {
+      "from": "held-beliefs-and-the-non-updating-of-world-models",
       "to": "the-closed-n-and-the-open-reality",
       "rel": "points_to",
       "label": "闭合的N与开放的现实"
@@ -59222,6 +59244,12 @@
     },
     {
       "from": "sovereignty-belief-and-regulatory-structures",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "sovereignty-belief-and-regulatory-structures",
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "起作用的是信念"
@@ -59231,6 +59259,12 @@
       "to": "the-orthogonal-refusal",
       "rel": "points_to",
       "label": "正交的拒绝"
+    },
+    {
+      "from": "sovereignty-belief-and-regulatory-structures",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "sovereignty-belief-and-regulatory-structures",
@@ -64199,6 +64233,18 @@
       "to": "agency-relocated-into-the-formal-model",
       "rel": "points_to",
       "label": "Agency Relocated into the Formal Model"
+    },
+    {
+      "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
@@ -78296,6 +78342,12 @@
     },
     {
       "from": "the-illusion-of-the-unmediated",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-illusion-of-the-unmediated",
       "to": "choice-itself-has-no-inherent-weight",
       "rel": "points_to",
       "label": "抉择本身并不沉重"
@@ -78305,6 +78357,12 @@
       "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
       "rel": "points_to",
       "label": "The Boundary of Bitcoin as a Value-Storage Fairytale"
+    },
+    {
+      "from": "the-illusion-of-the-unmediated",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "the-illusion-of-the-unmediated",
@@ -79034,6 +79092,18 @@
     },
     {
       "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
+    },
+    {
+      "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
       "to": "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
       "rel": "points_to",
       "label": "数字火箭、同行审查与因果闭环的稀释"
@@ -79235,6 +79305,18 @@
       "to": "the-illusion-of-the-unmediated",
       "rel": "points_to",
       "label": "The Illusion of the Unmediated"
+    },
+    {
+      "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
@@ -83390,9 +83472,21 @@
     },
     {
       "from": "the-mirror-handshake-of-power",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
       "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "rel": "points_to",
       "label": "政客是责任扩散的显性症状"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "the-mirror-handshake-of-power",
@@ -91574,6 +91668,18 @@
     },
     {
       "from": "the-reversal-from-defensible-claim-to-dogma",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-reversal-from-defensible-claim-to-dogma",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
+    },
+    {
+      "from": "the-reversal-from-defensible-claim-to-dogma",
       "to": "the-comparison-that-relocates-the-cause",
       "rel": "points_to",
       "label": "转移原因的比较"
@@ -92183,6 +92289,18 @@
       "to": "precision-and-resolution",
       "rel": "points_to",
       "label": "Precision and Resolution"
+    },
+    {
+      "from": "the-reversal-of-verification",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "the-reversal-of-verification",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "the-risk-is-the-belief-in-oversight-itself",
@@ -104303,6 +104421,18 @@
       "to": "what-cannot-be-kept",
       "rel": "points_to",
       "label": "What Cannot Be Kept"
+    },
+    {
+      "from": "what-works-is-the-belief",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "what-works-is-the-belief",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
     },
     {
       "from": "what-works-is-the-belief",

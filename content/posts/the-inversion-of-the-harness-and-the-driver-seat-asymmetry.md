@@ -16,7 +16,7 @@ Traditional software engineering rests on determinate causality and static contr
 
 These harnesses have solid uses; tests, sandboxes and validation make results checkable and block a good deal of damage. The boundary appears when the harness is expected to carry the judgment. [The Scaffolding We Forget](../the-scaffolding-we-forget/) and [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) give the derivation: rules, contracts and frameworks are scaffolding a Mind puts up to manage local cognitive load, traces left by choices already made, and a trace makes no new choice in the present. Expecting a perfect harness to deliver frictionless, fully automatic delegation is giving up the first-person driver's seat. The agent takes the task, the driver keeps the consequence, as [The Delegation of the Task and the Inalienability of Consequences](../the-delegation-of-the-task-and-the-inalienability-of-consequences/) shows. Placing the center of control in an external harness, and then guarding against the model as an internal adversary, is an inversion whose extension into enterprise governance appears in [The Insider Presumption and the Causal Inversion of Reactive Containment](../the-insider-presumption-and-the-causal-inversion-of-reactive-containment/).
 
-驾驶位让出之后，能力发生反转。使用者不再直接碰到现实的摩擦，接到的是框架过滤后的信号，感知的边界于是被工具写定的逻辑锚住，超出预设模式的做法会被安全机制判为异常而拦下。工具越强，自动化的程度越高，离开接触面的时间越长，排查边缘故障的手感退得越快，遇到未曾预设的失效时也就越难应对。
+驾驶位让出之后，能力发生反转——每当确定性被投射到有限系统之上，效用便如此反转，[系统的终极化与效用的反转](../the-ultimateization-of-systems-and-the-inversion-of-utility/)追溯了这一点。使用者不再直接碰到现实的摩擦，接到的是框架过滤后的信号，感知的边界于是被工具写定的逻辑锚住，超出预设模式的做法会被安全机制判为异常而拦下。工具越强，自动化的程度越高，离开接触面的时间越长，排查边缘故障的手感退得越快，遇到未曾预设的失效时也就越难应对。
 
 ```mermaid
 flowchart TD
@@ -40,7 +40,7 @@ flowchart TD
     style Atrophy fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-After the driver's seat is given up, capability reverses. The user no longer meets the friction of reality directly and receives signals already filtered by the harness, so the boundary of perception is anchored to the logic written into the tool, and anything outside the preset patterns is ruled an anomaly by the safety mechanism and stopped. The stronger the tool and the higher the degree of automation, the longer the time away from the contact surface, the faster the feel for tracing edge failures fades, and the harder an unforeseen failure is to handle.
+After the driver's seat is given up, capability reverses—the utility inversion [The Ultimateization of Systems and the Inversion of Utility](../the-ultimateization-of-systems-and-the-inversion-of-utility/) traces whenever certainty is projected onto a bounded system. The user no longer meets the friction of reality directly and receives signals already filtered by the harness, so the boundary of perception is anchored to the logic written into the tool, and anything outside the preset patterns is ruled an anomaly by the safety mechanism and stopped. The stronger the tool and the higher the degree of automation, the longer the time away from the contact surface, the faster the feel for tracing edge failures fades, and the harder an unforeseen failure is to handle.
 
 ```mermaid
 flowchart TD

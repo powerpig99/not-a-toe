@@ -16,9 +16,9 @@ Over the past several years, the popularization of neurobiology led by figures s
 
 When these regimens move from audio broadcasts into daily existence, however, acute friction appears. Even when executed with strict discipline, the promised gains rarely register with the advertised clarity; in their place, mental rigidity, disrupted rhythms, and persistent fatigue frequently accumulate.
 
-这种摩擦并非源于个别传播者的恶意，而是源于对实证科学能为活态中心提供什么的范畴错置。当从群体样本中提炼出的观测结果被奉为必须服从的规程，而非留作对照直接感知加以核验的参考坐标时，其功能便发生了倒置。服从清单非但没有磨砺个体自身的因果反馈回路，反而压过有机体即时的躯体遥测信号，并令其消声。
+这种摩擦并非源于个别传播者的恶意，而是源于对实证科学能为活态中心提供什么的范畴错置。当从群体样本中提炼出的观测结果被奉为必须服从的规程，而非留作对照直接感知加以核验的参考坐标时，其功能便发生了倒置，正如[系统的终极化与效用的反转](../the-ultimateization-of-systems-and-the-inversion-of-utility/)在各类有限系统中所追溯的。服从清单非但没有磨砺个体自身的因果反馈回路，反而压过有机体即时的躯体遥测信号，并令其消声。
 
-This friction does not stem from the bad faith of any individual communicator; it arises from a category error regarding what empirical science can deliver to a living center. When observations distilled from population samples are canonized as protocols to be obeyed rather than held as references to be tested against direct perception, their function inverts. Instead of sharpening an individual's own causal feedback loop, obeying the checklist overrides and silences the organism's immediate somatic telemetry.
+This friction does not stem from the bad faith of any individual communicator; it arises from a category error regarding what empirical science can deliver to a living center. When observations distilled from population samples are canonized as protocols to be obeyed rather than held as references to be tested against direct perception, their function inverts, as traced across bounded systems in [The Ultimateization of Systems and the Inversion of Utility](../the-ultimateization-of-systems-and-the-inversion-of-utility/). Instead of sharpening an individual's own causal feedback loop, obeying the checklist overrides and silences the organism's immediate somatic telemetry.
 
 ## 二、 低维投射与具身复杂度 / 2. Low-Dimensional Projections and Embodied Complexity
 

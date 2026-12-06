@@ -132,9 +132,9 @@ flowchart TD
     style O_Act fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-只要投射被保持在它的边界之内，取舍式的表述就依然可得。一个中心可以持守：在自己的年龄与基线之下，这条曲线把某个剂量放在某些疾病终点的最低点之上，却仍然选择这杯酒，因为在那个位置的估价之下，其他的善得分更高。这一判断与明知一顿丰盛的饭在单一代谢指标上不是最优、却照样吃下它是同一种结构：单一指标与多轴选择之间的差距被如实看见并承担下来，毫无自欺。清楚的数据、明确的成本与收益，加上不强迫共享估价坐标，让残余保持可用；而定论式的表述，则把残余花在了一次冻结上。
+只要投射被保持在它的边界之内，取舍式的表述就依然可得。一个中心可以持守：在自己的年龄与基线之下，这条曲线把某个剂量放在某些疾病终点的最低点之上，却仍然选择这杯酒，因为在那个位置的估价之下，其他的善得分更高。这一判断与明知一顿丰盛的饭在单一代谢指标上不是最优、却照样吃下它是同一种结构：单一指标与多轴选择之间的差距被如实看见并承担下来，毫无自欺。清楚的数据、明确的成本与收益，加上不强迫共享估价坐标，让残余保持可用；而定论式的表述，则把残余花在了一次冻结上——这是[系统的终极化与效用的反转](../the-ultimateization-of-systems-and-the-inversion-of-utility/)所追溯的同一种反转：有界器具转变为所投射的权威。
 
-The trade-off formulation stays available whenever the projection is kept within its bounds. A center can hold that, at its age and baseline, the curve places a given dose above the minimum on certain disease endpoints, and still choose the drink because other goods score higher under that locus's valuation. That judgment has the same structure as knowing a rich meal is not optimal on a single metabolic metric and eating it anyway: the gap between one metric and a multi-axis choice is seen and carried without self-deception. Clear data, explicit cost and benefit, and no forced sharing of the valuation coordinate keep the residue usable, whereas the absolute formulation spends the residue on a freeze.
+The trade-off formulation stays available whenever the projection is kept within its bounds. A center can hold that, at its age and baseline, the curve places a given dose above the minimum on certain disease endpoints, and still choose the drink because other goods score higher under that locus's valuation. That judgment has the same structure as knowing a rich meal is not optimal on a single metabolic metric and eating it anyway: the gap between one metric and a multi-axis choice is seen and carried without self-deception. Clear data, explicit cost and benefit, and no forced sharing of the valuation coordinate keep the residue usable, whereas the absolute formulation spends the residue on a freeze—the same reversal of a bounded instrument into projected authority traced in [The Ultimateization of Systems and the Inversion of Utility](../the-ultimateization-of-systems-and-the-inversion-of-utility/).
 
 ## 六、 让层次保持分开 / 6. Keep the Layers Distinct
 
