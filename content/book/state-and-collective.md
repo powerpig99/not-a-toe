@@ -48,3 +48,4 @@ The essays in this part examine the vector sum of coercion, the belief in oversi
 - [行使的残余与政治的稳定 / The Residue of Exercise and the Stabilization of Politics](../../posts/the-residue-of-exercise-and-the-stabilization-of-politics/)
 - [“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound](../../posts/the-two-readings-of-shared-and-the-observational-bound/)
 - [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/)
+- [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)

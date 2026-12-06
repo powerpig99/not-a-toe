@@ -931,11 +931,11 @@ Attributing human behaviour to genes, hormones and neural circuitry is of use in
 ### 比特币作为价值储存 / Bitcoin as Store of Value
 `经济 / Economic`
 
-比特币起初是一件在国家法币轨道之外行使能动性的开放工具，作为增量交换媒介有用；将该工具冻结为不可质疑的价值储存，在此到达边界：其协议维持的供应上限位于持续账本共识下游而非共识外的摩擦或现金流，在持续机会成本下抽离生产资本并由法币支撑的稳定币承接日常转移，将开放工具倒转为由加杠杆新来者与转任正统守门人的早期采用者坐镇的封闭牢笼，也令名义市值在新增流入枯竭或信念减弱时暴露于压缩式杠杆平仓。
+比特币起初是一件在国家法币轨道之外行使能动性的开放工具，作为增量交换媒介有用；将该工具冻结为不可质疑的价值储存，在此到达边界：其协议维持的供应上限位于持续账本共识下游而非共识外的摩擦或现金流，在持续机会成本下抽离生产资本并由法币支撑的稳定币承接日常转移，将开放工具倒转为由加杠杆新来者与转任正统守门人的早期采用者坐镇的封闭牢笼，令名义市值在新增流入枯竭或信念减弱时暴露于压缩式杠杆平仓，且即便工程升级推移了特定的密码学边界，这一由终局投射撑起的杠杆依然原封不动。
 
-Bitcoin began as an open instrument for exercising agency outside state fiat rails, of use as an incremental medium of exchange; freezing that tool into an unchallengeable store of value is where it reaches its boundary, since its protocol-enforced supply cap stays downstream of ongoing ledger consensus rather than consensus-independent friction or cash flows, drains productive capital under continuous opportunity cost while fiat-backed stablecoins absorb routine transfers, reverses the open instrument into a closed cage presided over by leveraged newcomers and early adopters turned orthodox gatekeepers, and leaves headline market capitalization exposed to compressed leveraged unwind once fresh inflows deplete or belief weakens.
+Bitcoin began as an open instrument for exercising agency outside state fiat rails, of use as an incremental medium of exchange; freezing that tool into an unchallengeable store of value is where it reaches its boundary, since its protocol-enforced supply cap stays downstream of ongoing ledger consensus rather than consensus-independent friction or cash flows, drains productive capital under continuous opportunity cost while fiat-backed stablecoins absorb routine transfers, reverses the open instrument into a closed cage presided over by leveraged newcomers and early adopters turned orthodox gatekeepers, leaves headline market capitalization exposed to compressed leveraged unwind once fresh inflows deplete or belief weakens, and keeps that projected-finality leverage intact even as engineering upgrades move specific cryptographic boundaries.
 
-→ [自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success](../../posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/)
+→ [自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success](../../posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
 
 ### 块状宇宙世界线理论 / Block Universe Worldline
 `科学 / Scientific`
@@ -3471,11 +3471,11 @@ Mandated wage floors assume the measured wage is an independent cause of welfare
 ### 制度主权论 / Institutional Sovereignty
 `哲学 / Philosophical`
 
-制度主权论将统治权威安放在法律国家、公司科层或党派集体之中，作为公共管辖与争议裁决的协调惯例时有用；一旦代理结构被当成主权的源头便到达了边界，因为主权不可还原地驻留于每一颗抉择在何处授予、保留或撤回顺从的活态心智。
+制度主权论将统治权威安放在法律国家、公司科层或党派集体之中，作为公共管辖与争议裁决的协调惯例时有用；一旦代理结构被赋予终局性并被当成主权的源头——将可预测性反转为规则援引者的杠杆——便到达了边界，而主权不可还原地驻留于每一颗抉择在何处授予、保留或撤回顺从的活态心智。
 
-Institutional sovereignty theory locates governing authority in legal states, corporate hierarchies, or partisan collectives, which is of use as a coordinating convention for public jurisdiction and dispute settlement; it reaches its boundary when proxy structures are taken as the origin of sovereignty, which resides irreducibly at each living Mind choosing where to grant, withhold, or withdraw compliance.
+Institutional sovereignty theory locates governing authority in legal states, corporate hierarchies, or partisan collectives, which is of use as a coordinating convention for public jurisdiction and dispute settlement; it reaches its boundary when proxy structures are invested with finality and taken as the origin of sovereignty—inverting predictability into leverage for those who invoke the rules—whereas sovereignty resides irreducibly at each living Mind choosing where to grant, withhold, or withdraw compliance.
 
-→ [臣服作为错位的主权 / Surrender as Misaligned Sovereignty](../../posts/sovereignty-essay/) · [行使的残余与政治的稳定 / The Residue of Exercise and the Stabilization of Politics](../../posts/the-residue-of-exercise-and-the-stabilization-of-politics/) · [主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures](../../posts/sovereignty-belief-and-regulatory-structures/)
+→ [臣服作为错位的主权 / Surrender as Misaligned Sovereignty](../../posts/sovereignty-essay/) · [行使的残余与政治的稳定 / The Residue of Exercise and the Stabilization of Politics](../../posts/the-residue-of-exercise-and-the-stabilization-of-politics/) · [主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures](../../posts/sovereignty-belief-and-regulatory-structures/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
 
 ### AI 对齐 / AI Alignment
 `技术 / Technological`
@@ -3925,7 +3925,7 @@ The claim of inherent risk presumes that AI risk is a property of the system, in
 
 Many individualists assume designed legal or cultural systems make freedom possible, which is of use as coordination; it reaches its boundary in that it relocates causal power onto the system, which stays secondary to the choosing acts it summarizes.
 
-→ [剩余个人主义 / Residual Individualism](../../posts/residual-individualism/) · [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/)
+→ [剩余个人主义 / Residual Individualism](../../posts/residual-individualism/) · [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
 
 ### 涌现的伪因果倒错 / Pseudo-Causality of Emergence
 `科学 / Scientific`
@@ -4677,11 +4677,11 @@ Presumes that agent harnesses and model capabilities carry judgment or elevate c
 ### 协议去中介化 / Protocol Disintermediation
 `意识形态 / Ideological`
 
-协议去中介化预设去中心化代码能够消除人类中介与权威，在自动化执行规则与移除单方把关者时有用；它在此到了边界：代码执行的仍是先前的人类抉择，将协议奉为中立权威的用户只是把判断与责任归属外包给了协议的设计者与治理机制，而实际后果仍不可让渡。
+协议去中介化预设去中心化代码能够消除人类中介与权威，在自动化执行规则与移除单方把关者时有用；它在此到了边界：代码执行的仍是先前的人类抉择，向协议投射中立性或终局性的用户把判断外包给协议的设计者、解释者与守护者，由此反转了协议降低摩擦的效用，而实际后果仍不可让渡。
 
-Protocol disintermediation presumes that decentralized code eliminates human intermediaries and authority, which is of use in automating rule execution and removing single-party gatekeepers; it reaches its boundary in that code executes prior human choices and users who treat the protocol as neutral authority outsource judgment and the attribution of responsibility to its designers and governance while actual consequences remain inalienable.
+Protocol disintermediation presumes that decentralized code eliminates human intermediaries and authority, which is of use in automating rule execution and removing single-party gatekeepers; it reaches its boundary in that code executes prior human choices, and users who project neutrality or finality onto the protocol invert its friction-reducing utility by outsourcing judgment to its designers, interpreters, and guardians while actual consequences remain inalienable.
 
-→ [“非中介化”的幻象 / The Illusion of the Unmediated](../../posts/the-illusion-of-the-unmediated/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/)
+→ [“非中介化”的幻象 / The Illusion of the Unmediated](../../posts/the-illusion-of-the-unmediated/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
 
 ### 权力的单向强制观 / Coercive Unilateralism of Power
 `哲学 / Philosophical`
