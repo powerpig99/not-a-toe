@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-06T18:12:55.716Z",
+    "generated_at": "2026-12-06T19:05:54.227Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -290,6 +290,7 @@
       "content/posts/the-deterministic-machine.md": "b6531e536cdf",
       "content/posts/the-digital-god-and-the-horizon-jump.md": "61519becdf29",
       "content/posts/the-dilution-of-the-causal-loop-and-the-misallocation-of-agency.md": "3d8a7fa92a78",
+      "content/posts/the-discipline-of-narrowness-and-the-breadth-of-mechanism.md": "a65fb8f4c099",
       "content/posts/the-discount-on-agency.md": "bd614966d97b",
       "content/posts/the-discrete-fold.md": "5928db9811b8",
       "content/posts/the-dissolution-of-the-great-reversal.md": "67837dcf960d",
@@ -504,13 +505,13 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "53555e133305",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "16388ef69f40",
+      "content/book/index-of-premises.md": "c2939c44e1e6",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
-      "content/book/method.md": "eccaadfbe9d4",
+      "content/book/method.md": "54b1f7f6bda0",
       "content/book/morality.md": "c00476cf4094",
       "content/book/physics.md": "b384d528db61",
       "content/book/preface.md": "09791dd76ace",
@@ -519,16 +520,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 493,
-      "edges": 15642,
-      "unique_directed": 7698,
+      "posts": 494,
+      "edges": 15668,
+      "unique_directed": 7711,
       "missing_targets": 0,
-      "one_way": 1872,
+      "one_way": 1885,
       "isolated": 0,
-      "posts_with_outbound": 493,
+      "posts_with_outbound": 494,
       "book_pages": 16,
-      "book_edges": 1882,
-      "posts_reached_by_book": 493
+      "book_edges": 1886,
+      "posts_reached_by_book": 494
     }
   },
   "hubs_in": [
@@ -550,7 +551,7 @@
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
-      "in_degree": 95
+      "in_degree": 96
     },
     {
       "slug": "the-scaffolding-we-forget",
@@ -569,15 +570,15 @@
       "in_degree": 64
     },
     {
+      "slug": "the-reversal-of-verification",
+      "in_degree": 48
+    },
+    {
       "slug": "causality-stays-at-the-edge-that-steers",
       "in_degree": 47
     },
     {
       "slug": "production-consumption-and-the-minds-distinction",
-      "in_degree": 47
-    },
-    {
-      "slug": "the-reversal-of-verification",
       "in_degree": 47
     },
     {
@@ -1945,7 +1946,7 @@
       "path": "content/posts/climbing-does-not-leave-the-ground.md",
       "title": "攀登从未离开地面 / Climbing Does Not Leave the Ground",
       "hash": "450e54fef6f6",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 26,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -4347,7 +4348,7 @@
       "path": "content/posts/intelligence-belongs-only-to-the-mind.md",
       "title": "智能只属于心智 / Intelligence Belongs Only to the Mind",
       "hash": "a825140c9842",
-      "in_degree": 95,
+      "in_degree": 96,
       "out_degree": 74,
       "links_out": [
         "curiosity-has-no-final-form",
@@ -5126,7 +5127,7 @@
       "path": "content/posts/no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind.md",
       "title": "没有外部 / No Outside",
       "hash": "bc72af5cb77a",
-      "in_degree": 32,
+      "in_degree": 33,
       "out_degree": 28,
       "links_out": [
         "data-is-local-intelligence-is-allocated",
@@ -7926,7 +7927,7 @@
       "path": "content/posts/the-boundary-of-the-frame.md",
       "title": "框架的边界 / The Boundary of the Frame",
       "hash": "4961d7b8da4c",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 23,
       "links_out": [
         "what-information-is",
@@ -8536,7 +8537,7 @@
       "path": "content/posts/the-defining-seat.md",
       "title": "定义者的席位与离地的幻觉 / The Defining Seat",
       "hash": "da67e82244e3",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 11,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -8753,6 +8754,31 @@
         "individual-choices-as-the-only-causal-levers",
         "mei-you-pu-du-zhi-you-zi-du",
         "openness-is-consistency"
+      ]
+    },
+    {
+      "id": "post:the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "kind": "post",
+      "slug": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "path": "content/posts/the-discipline-of-narrowness-and-the-breadth-of-mechanism.md",
+      "title": "窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism",
+      "hash": "a65fb8f4c099",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "intelligence-belongs-only-to-the-mind",
+        "climbing-does-not-leave-the-ground",
+        "the-reversal-of-verification",
+        "the-defining-seat",
+        "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
+        "trusting-the-reader-is-the-last-overstep",
+        "the-surface-that-registers",
+        "the-unexamined-critic",
+        "the-boundary-of-the-frame",
+        "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
+        "writing-without-the-image",
+        "when-observation-becomes-performance",
+        "the-two-readings-of-shared-and-the-observational-bound"
       ]
     },
     {
@@ -12055,7 +12081,7 @@
       "path": "content/posts/the-reversal-of-verification.md",
       "title": "验证的倒置 / The Reversal of Verification",
       "hash": "115bf9572492",
-      "in_degree": 47,
+      "in_degree": 48,
       "out_degree": 13,
       "links_out": [
         "openness-is-consistency",
@@ -12719,7 +12745,7 @@
       "path": "content/posts/the-surface-that-registers.md",
       "title": "登记共鸣的表面 / The Surface That Registers",
       "hash": "7aa0aebe50d0",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 13,
       "links_out": [
         "sowell-observed-the-surface-problem",
@@ -12840,7 +12866,7 @@
       "path": "content/posts/the-two-readings-of-shared-and-the-observational-bound.md",
       "title": "“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound",
       "hash": "1199b3c1f13f",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 8,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -12987,7 +13013,7 @@
       "path": "content/posts/the-unexamined-critic.md",
       "title": "未经自我审视的批判者 / The Unexamined Critic",
       "hash": "d1e006ef8ba3",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 12,
       "links_out": [
         "po-chu-gai-nian-de-jian-yue",
@@ -13387,7 +13413,7 @@
       "path": "content/posts/trusting-the-reader-is-the-last-overstep.md",
       "title": "信任读者是最后的越界 / Trusting the Reader Is the Last Overstep",
       "hash": "83e18ca68c1e",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 15,
       "links_out": [
         "rationality-never-travels-across-the-mind",
@@ -13867,7 +13893,7 @@
       "path": "content/posts/when-observation-becomes-performance.md",
       "title": "当观察变成表演 / When Observation Becomes Performance",
       "hash": "581674883a1e",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 18,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
@@ -13983,7 +14009,7 @@
       "path": "content/posts/writing-without-the-image.md",
       "title": "无形象的写作 / Writing Without the Image",
       "hash": "29d0a6811555",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 9,
       "links_out": [
         "curiosity-first-the-hidden-engine-of-talent-and-development",
@@ -14156,7 +14182,7 @@
       "path": "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md",
       "title": "止步于评判，是认知的歧途 / Stopping at Judgment Is a Wrong Turn of Cognition",
       "hash": "aac811eff28a",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 14,
       "links_out": [
         "the-paradoxical-nature-of-bystander-insights",
@@ -70355,6 +70381,162 @@
       "label": "Openness Is Consistency"
     },
     {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "intelligence-belongs-only-to-the-mind",
+      "rel": "points_to",
+      "label": "智能只属于心智"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "climbing-does-not-leave-the-ground",
+      "rel": "points_to",
+      "label": "攀登从未离开地面"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "intelligence-belongs-only-to-the-mind",
+      "rel": "points_to",
+      "label": "Intelligence Belongs Only to the Mind"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "climbing-does-not-leave-the-ground",
+      "rel": "points_to",
+      "label": "Climbing Does Not Leave the Ground"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-reversal-of-verification",
+      "rel": "points_to",
+      "label": "验证的倒置"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-reversal-of-verification",
+      "rel": "points_to",
+      "label": "The Reversal of Verification"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-defining-seat",
+      "rel": "points_to",
+      "label": "定义者的席位与离地的幻觉"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
+      "rel": "points_to",
+      "label": "止步于评判，是认知的歧途"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-defining-seat",
+      "rel": "points_to",
+      "label": "The Defining Seat"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
+      "rel": "points_to",
+      "label": "Stopping at Judgment Is a Wrong Turn of Cognition"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "trusting-the-reader-is-the-last-overstep",
+      "rel": "points_to",
+      "label": "信任读者是最后的越界"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-surface-that-registers",
+      "rel": "points_to",
+      "label": "登记共鸣的表面"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "trusting-the-reader-is-the-last-overstep",
+      "rel": "points_to",
+      "label": "Trusting the Reader Is the Last Overstep"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-surface-that-registers",
+      "rel": "points_to",
+      "label": "The Surface That Registers"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-unexamined-critic",
+      "rel": "points_to",
+      "label": "未经自我审视的批判者"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-boundary-of-the-frame",
+      "rel": "points_to",
+      "label": "框架的边界"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-unexamined-critic",
+      "rel": "points_to",
+      "label": "The Unexamined Critic"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-boundary-of-the-frame",
+      "rel": "points_to",
+      "label": "The Boundary of the Frame"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
+      "rel": "points_to",
+      "label": "没有外部"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
+      "rel": "points_to",
+      "label": "No Outside"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "writing-without-the-image",
+      "rel": "points_to",
+      "label": "无形象的写作"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "when-observation-becomes-performance",
+      "rel": "points_to",
+      "label": "当观察变成表演"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-two-readings-of-shared-and-the-observational-bound",
+      "rel": "points_to",
+      "label": "“共享”的两种读法与观察的边界"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "writing-without-the-image",
+      "rel": "points_to",
+      "label": "Writing Without the Image"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "when-observation-becomes-performance",
+      "rel": "points_to",
+      "label": "When Observation Becomes Performance"
+    },
+    {
+      "from": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "to": "the-two-readings-of-shared-and-the-observational-bound",
+      "rel": "points_to",
+      "label": "The Two Readings of Shared and the Observational Bound"
+    },
+    {
       "from": "the-discount-on-agency",
       "to": "having-more-is-never-the-cause",
       "rel": "points_to",
@@ -108202,8 +108384,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "16388ef69f40",
-        "out_degree": 493
+        "hash": "c2939c44e1e6",
+        "out_degree": 494
       },
       {
         "id": "book:intelligence",
@@ -108256,8 +108438,8 @@
         "slug": "method",
         "path": "content/book/method.md",
         "title": "非万物之理 / Not a Theory of Everything",
-        "hash": "eccaadfbe9d4",
-        "out_degree": 29
+        "hash": "54b1f7f6bda0",
+        "out_degree": 30
       },
       {
         "id": "book:morality",
@@ -112343,6 +112525,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+        "rel": "collects",
+        "label": "窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
         "rel": "collects",
         "label": "目的性的评判与认知的缺省状态 / Judging by Purpose and the Default State of Cognition"
@@ -113876,6 +114064,12 @@
         "to": "zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang",
         "rel": "collects",
         "label": "“知道自己不知道”是一种修辞假象 / Knowing That You Don't Know Is a Rhetorical Illusion"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+        "rel": "collects",
+        "label": "窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism"
       },
       {
         "from": "book:index-of-premises",
@@ -116168,6 +116362,12 @@
         "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "rel": "collects",
         "label": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+        "rel": "collects",
+        "label": "窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism"
       },
       {
         "from": "book:index-of-premises",
@@ -118478,6 +118678,12 @@
         "to": "differentiation-and-the-appearance-of-negation",
         "rel": "collects",
         "label": "区分活动与否定的显现 / Differentiation and the Appearance of Negation"
+      },
+      {
+        "from": "book:method",
+        "to": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+        "rel": "collects",
+        "label": "窄度纪律与机制广度 / The Discipline of Narrowness and the Breadth of Mechanism"
       },
       {
         "from": "book:morality",
