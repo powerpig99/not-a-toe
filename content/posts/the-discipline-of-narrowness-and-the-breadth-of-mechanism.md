@@ -1,10 +1,10 @@
 # 守住边界与机制广度 / Staying Within Bounds and the Breadth of Mechanism
 
-*守住适用语境、不添额外预设，使描述跨层连贯并覆盖自身 / Adding no extra assumptions within the applicable context keeps a pattern coherent across layers and itself*
+*守住适用边界则无需额外预设，使模式跨层连贯并覆盖自身 / Staying within the applicable boundary leaves no need for extra assumptions, keeping a pattern coherent across layers and itself*
 
-当 AI 辅助形式化这类新技术器具进入一门学科，它在场域内扩展了执行能力，而发起、择取与框定仍留在掌舵的活心智手中。点出这一模式的公共评论，在同一种自我区分活动中经由第二种介质运转：脱离源头的文字符号无法让人直触写作者的内部姿态，公共语言与任何技术工具一样，皆可供宣示相对位次。若超出语境所提供的条件另添额外预设——把证明内核当作自主裁判，将形式化工作化约为地位之争，或把观察者自己的席位豁免在外——便会设下一道人为区隔，打断逻辑连贯，把跨介质的普遍模式收缩成局部的脸谱化刻画。不添额外预设，不是有意的语言缓和；守住适用语境的边界，才使这一机制在工具、公共评论以及撰写本文这一动作本身之间保持连贯。
+当 AI 辅助形式化这类新技术器具进入一门学科，它在场域内扩展了执行能力，而发起、择取与框定仍留在掌舵的活心智手中。点出这一模式的公共评论，在同一种自我区分活动中经由第二种介质运转：脱离源头的文字符号无法让人直触写作者的内部姿态，公共语言与任何技术工具一样，皆可供宣示相对位次。跨出语境所承载的范围，便须另添额外预设来撑住主张——把证明内核当作自主裁判，将形式化工作化约为地位之争，或把观察者自己的席位豁免在外——而这些附加前提会设下一道人为区隔，打断逻辑连贯，把跨介质的普遍模式收缩成局部的脸谱化刻画。守住适用语境的边界，既非有意的语言缓和，也非另作一次克制不添预设的选择；直接道出眼前条件中实际运作之事，便无需额外预设，这一机制由此在工具、公共评论以及更进一步的描述层级之间保持连贯。
 
-When a new technical instrument such as AI-assisted formalization enters a discipline, it expands execution capacity inside that field while leaving initiation, selection, and framing with the living Minds directing it. Public commentary that names this pattern operates in a second medium inside the same self-distinguishing activity, where detached textual marks give no access to internal posture and public language remains as available for asserting relative standing as any technical tool. Adding extra assumptions beyond what the context warrants—treating a proof kernel as an autonomous judge, reducing formal work to status contest, or exempting the observer's own seat—installs an artificial partition that breaks logical coherence and shrinks a general cross-medium pattern into a local caricature. Declining to add extra assumptions is not an intentional linguistic hedge; staying within the bounds of the applicable context is what keeps the mechanism coherent across tools, public commentary, and the act of writing this essay itself.
+When a new technical instrument such as AI-assisted formalization enters a discipline, it expands execution capacity inside that field while leaving initiation, selection, and framing with the living Minds directing it. Public commentary that names this pattern operates in a second medium inside the same self-distinguishing activity, where detached textual marks give no access to internal posture and public language remains as available for asserting relative standing as any technical tool. Stepping past what the context supports requires extra assumptions to prop the claim up—treating a proof kernel as an autonomous judge, reducing formal work to status contest, or exempting the observer's own seat—and those added premises install an artificial partition that breaks logical coherence and shrinks a general cross-medium pattern into a local caricature. Staying within the bounds of the applicable context is neither an intentional linguistic hedge nor a separate choice to withhold assumptions; stating what operates inside the conditions at hand leaves no need for extra assumptions, so the mechanism holds coherently across tools, public commentary, and further layers of description.
 
 ## 一、 新工具在场域内改变了什么 / 1. What a New Tool Changes Inside a Field
 
@@ -32,15 +32,15 @@ Once an observation is posted into a public stream—a reply thread, an article,
 
 ## 三、 守住边界作为普遍覆盖的条件 / 3. Staying Within Bounds as the Condition of General Reach
 
-拒绝把主张推到适用语境之外，容易被误认为有意的语言缓和——仿佛刻意收紧或柔化措辞，好显得谨慎、谦逊，或营造出人为的普遍感。这两种做法分岔于前提。语言缓和与修辞保底，先从一个仿佛立在活动之外的过度主张出发，再往措辞里垫入限定语，以减少破绽或表演克制。守住适用边界既不柔化语气，也不为修辞安全而缩减陈述；它直接道出眼前语境中实际运作的机制，拒绝添上语境并未提供的额外预设。
+守住主张的适用语境，容易被误认为有意的语言缓和——仿佛刻意收紧或柔化措辞，好显得谨慎、谦逊，或营造出人为的普遍感。这两种做法分岔于前提。语言缓和先从一个仿佛立在活动之外的过度主张出发，再往措辞里垫入限定语，以减少破绽或表演克制。守住适用边界既不为修辞安全而柔化语气，也并非另作一次克制不添预设的选择；直接道出眼前语境中实际运作的机制，便无需语境并未提供的额外预设。
 
-Refusing to push a claim beyond its applicable context is easily mistaken for an intentional linguistic hedge—deliberately narrowing or softening phrasing to sound cautious, modest, or artificially general. The two moves differ at the premise. A linguistic hedge starts from an overextended claim pitched as if from outside the activity and pads its wording with qualifiers to reduce exposure or perform restraint. Staying within bounds neither softens tone nor shrinks a statement for rhetorical safety; it states directly what operates inside the context at hand and declines to add extra assumptions that the context does not supply.
+Staying within a claim's applicable context is easily mistaken for an intentional linguistic hedge—deliberately narrowing or softening phrasing to sound cautious, modest, or artificially general. The two moves differ at the premise. A linguistic hedge starts from an overextended claim pitched as if from outside the activity and pads its wording with qualifiers to reduce exposure or perform restraint. Staying within bounds neither softens tone for rhetorical safety nor consists in a separate choice to withhold assumptions; by stating directly what operates inside the context at hand, it leaves no need for additional assumptions that the context does not supply.
 
-在适用语境之外另添额外预设，在场域两侧都会打断逻辑连贯，把一次追溯收缩为封闭批评或局部的脸谱化刻画。在工具一侧，添上“AI 独立裁决数学”这一预设，略去了人挑选论文、将非形式化命题转译为形式化定义以及框定差异的动作；一旦追溯掌舵的心智，这一说法随即失去连贯。朝相反方向越界——把形式化工作化约为地位之争或我执——则会撞上借由器具实际完成的操作检验、隐含假设暴露与错误发现。在评论一侧，对某一阵营的隐蔽动机另添预设，或将观察者自己的席位豁免于所命名的模式之外，便在一片连续场域中设下一道人为区隔。这道区隔标出了被观察的内部，却将观察框架本身留作未标示之处——[框架的边界](../the-boundary-of-the-frame/)追溯过这种未经审视的框架起源，[未经自我审视的批判者](../the-unexamined-critic/)则追溯过这种自我豁免的视角。这道区隔一旦设下，就把跨介质模式收缩成针对某一群体的封闭批评，同时违背自身前提：自我区分活动不存在可供任何一层获得豁免的外部立足点，这道边界已在[没有外部](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/)中追溯。
+主张一旦跨出适用语境，便需要额外预设来撑住自身，而这些附加前提在场域两侧都会打断逻辑连贯，把一次追溯收缩为封闭批评或局部的脸谱化刻画。在工具一侧，把内核执行延伸为独立的数学裁决，就需要“AI 自主评判”这一预设，略去了人挑选论文、将非形式化命题转译为形式化定义以及框定差异的动作；一旦追溯掌舵的心智，这一说法随即失去连贯。朝相反方向越界——把形式化工作化约为地位之争或我执——则会撞上借由器具实际完成的操作检验、隐含假设暴露与错误发现。在评论一侧，越过公共文字符号去推断某一阵营的隐蔽动机，或将观察者自己的席位置于所命名的模式之外，都需要额外预设，由这些预设在一片连续场域中设下一道人为区隔。这道区隔标出了被观察的内部，却将观察框架本身留作未标示之处——[框架的边界](../the-boundary-of-the-frame/)追溯过这种未经审视的框架起源，[未经自我审视的批判者](../the-unexamined-critic/)则追溯过这种自我豁免的视角。这道区隔一旦设下，就把跨介质模式收缩成针对某一群体的封闭批评，同时违背自身前提：自我区分活动不存在可供任何一层获得豁免的外部立足点，这道边界已在[没有外部](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/)中追溯。
 
-Adding extra assumptions beyond the applicable context breaks logical coherence and contracts a tracing into a closed critique or local caricature on both sides of the field. On the tool side, adding the assumption that AI independently adjudicates mathematics omits the human acts of selecting papers, translating informal claims into formal definitions, and framing discrepancies; the claim loses coherence the moment the directing Minds are traced. Overclaiming in the opposite direction—reducing formalization work to status contest or ego—breaks against the operational checking, assumption-surfacing, and error detection carried out through the instrument. On the commentary side, adding extra assumptions about one faction's hidden motives, or exempting the observer's own seat from the pattern named, installs an artificial partition across a single field. That partition marks an observed interior while leaving the observing frame unmarked—the unexamined frame-origin traced in [The Boundary of the Frame](../the-boundary-of-the-frame/) and the self-exempting vantage traced in [The Unexamined Critic](../the-unexamined-critic/). Once installed, the partition shrinks a cross-medium pattern into a closed critique of one group while contradicting its own premise, since self-distinguishing activity has no exterior stand from which any layer can be exempted—the bound traced in [No Outside](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/).
+Once a claim steps past the applicable context, it needs extra assumptions to prop itself up, and those added premises break logical coherence and contract a tracing into a closed critique or local caricature on both sides of the field. On the tool side, extending kernel execution into independent mathematical adjudication requires the assumption that AI judges on its own, omitting the human acts of selecting papers, translating informal claims into formal definitions, and framing discrepancies; the claim loses coherence the moment the directing Minds are traced. Overclaiming in the opposite direction—reducing formalization work to status contest or ego—breaks against the operational checking, assumption-surfacing, and error detection carried out through the instrument. On the commentary side, reaching past the public marks to infer one faction's hidden motives, or setting the observer's own seat outside the pattern named, needs extra assumptions that install an artificial partition across a single field. That partition marks an observed interior while leaving the observing frame unmarked—the unexamined frame-origin traced in [The Boundary of the Frame](../the-boundary-of-the-frame/) and the self-exempting vantage traced in [The Unexamined Critic](../the-unexamined-critic/). Once installed, the partition shrinks a cross-medium pattern into a closed critique of one group while contradicting its own premise, since self-distinguishing activity has no exterior stand from which any layer can be exempted—the bound traced in [No Outside](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/).
 
-撇去这些额外预设，广度随之而来。一旦将附加前提与结构覆盖范围分开，守住边界与达成普遍覆盖之间看似存在的权衡便不复存在。当一份描述守住适用语境的边界——不添上硅基自主裁决的预设，不假定过错单归某一阵营，也不为发声席位预设豁免权——场域之中便不会横生人为区隔。逻辑连贯因此保持开放，不被无根据的前提封死，这种关系见于[开放即一致](../openness-is-consistency/)的追溯。由于没有附加预设去围出享有特权的外部，也没有将某一群体脸谱化，这份描述保持连贯，自然横跨工具、语境与层级，同时覆盖技术器具、公共评论以及陈述这一模式本身的动作。
+广度直接来自守住边界，因为在边界之内无需额外预设。一旦将附加前提与结构覆盖范围分开，守住边界与达成普遍覆盖之间看似存在的权衡便不复存在。当一份描述守住适用语境的边界——无需硅基自主裁决、过错单归某一阵营或发声席位享有豁免这类前提——场域之中便不会横生人为区隔。逻辑连贯因此保持开放，不被无根据的前提封死，这种关系见于[开放即一致](../openness-is-consistency/)的追溯。由于守住边界不留多余前提去围出享有特权的外部，也不致将某一群体脸谱化，这份描述保持连贯，自然横跨工具、语境与层级，同时覆盖技术器具、公共评论以及陈述这一模式本身的动作。
 
 ```mermaid
 flowchart TD
@@ -51,22 +51,22 @@ flowchart TD
         C3["共享场域：两种介质皆承载探究与工艺，也皆可供宣示相对位次"]
         C1 --> C2 --> C3
     end
-    subgraph S_Overclaim["越界主张（添加额外预设）"]
+    subgraph S_Overclaim["越界主张（跨出适用边界）"]
         direction TB
-        O1["附加前提：机器自主裁判、化约为地位之争，或观察者豁免视角"]
+        O1["所需额外前提：机器自主裁判、化约为地位之争，或观察者豁免视角"]
         O2["人为区隔：封闭批评或局部脸谱化，将某一群体与未标示外部割裂"]
-        O3["范围收缩：模式适用范围收紧，额外预设打断逻辑连贯"]
+        O3["范围收缩：模式适用范围收紧，附加前提打断逻辑连贯"]
         O1 --> O2 --> O3
     end
-    subgraph S_Bounded["守住边界（不添额外预设）"]
+    subgraph S_Bounded["守住边界（无需额外预设）"]
         direction TB
-        B1["有界描述：直接陈述语境中运作之机制，无语言缓和亦无附加前提"]
+        B1["有界描述：直接陈述语境中运作之机制，无需语言缓和亦无需附加前提"]
         B2["零人为区隔：技术工具与评论介质皆不被豁免，也不被脸谱化"]
         B3["普遍覆盖：逻辑连贯的模式跨越工具、语境、层级并覆盖自身"]
         B1 --> B2 --> B3
     end
-    C3 -.->|"超出语境添入预设"| O1
-    C3 ==>|"不添额外预设"| B1
+    C3 -.->|"跨出语境，需添额外前提"| O1
+    C3 ==>|"守住边界，无需额外前提"| B1
     B3 ==>|"回折覆盖陈述动作本身"| C2
     style S_Context fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Overclaim fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -82,7 +82,7 @@ flowchart TD
     style B3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-Breadth follows when those extra assumptions are left out. The seeming trade-off between staying bounded and achieving general reach disappears once added premises are separated from structural scope. When a description stays within the bounds of its applicable context—adding no extra assumption about autonomous silicon adjudication, exclusive fault in one camp, or immunity for the speaking seat—no artificial partition cuts across the field. Logical coherence is held open rather than sealed by an ungrounded premise, the relation traced in [Openness Is Consistency](../openness-is-consistency/). Because nothing added fences off a privileged exterior or caricatures one group, the description remains coherent and naturally spans tools, contexts, and layers, covering technical instruments, public commentary, and the act of stating the pattern itself.
+Breadth follows directly from staying inside the boundary, because no extra assumptions are needed there. The seeming trade-off between staying bounded and achieving general reach disappears once added premises are separated from structural scope. When a description stays within the bounds of its applicable context—needing no premise of autonomous silicon adjudication, exclusive fault in one camp, or immunity for the speaking seat—no artificial partition cuts across the field. Logical coherence is held open rather than sealed by an ungrounded premise, the relation traced in [Openness Is Consistency](../openness-is-consistency/). Because staying within bounds leaves nothing extra to fence off a privileged exterior or caricature one group, the description remains coherent and naturally spans tools, contexts, and layers, covering technical instruments, public commentary, and the act of stating the pattern itself.
 
 ```mermaid
 flowchart TD
@@ -93,22 +93,22 @@ flowchart TD
         C3["Shared Field: Both media carry inquiry and craft, and both remain available for relative assertion"]
         C1 --> C2 --> C3
     end
-    subgraph S_Overclaim["Overclaiming (Added Assumptions)"]
+    subgraph S_Overclaim["Overclaiming (Stepping Past Bounds)"]
         direction TB
-        O1["Added Premises: Autonomous machine judge, reduction to status contest, or observer-exempt vantage"]
+        O1["Required Extra Premises: Autonomous machine judge, reduction to status contest, or observer-exempt vantage"]
         O2["Artificial Partition: Closed critique or local caricature separating one group from an unmarked exterior"]
-        O3["Contracted Scope: Pattern narrows while added assumptions break logical coherence"]
+        O3["Contracted Scope: Pattern narrows while added premises break logical coherence"]
         O1 --> O2 --> O3
     end
-    subgraph S_Bounded["Staying Within Bounds (No Added Assumptions)"]
+    subgraph S_Bounded["Staying Within Bounds (No Extra Assumptions Needed)"]
         direction TB
-        B1["Bounded Description: States what operates in context without linguistic hedging or extra premises"]
+        B1["Bounded Description: States what operates in context, leaving no need for linguistic hedges or extra premises"]
         B2["Zero Partition: Neither technical tools nor commentary media are exempted or caricatured"]
         B3["General Reach: Logically coherent pattern spans tools, contexts, layers, and itself"]
         B1 --> B2 --> B3
     end
-    C3 -.->|"Adds assumptions beyond context"| O1
-    C3 ==>|"Adds no extra assumptions"| B1
+    C3 -.->|"Steps past context, needing extra premises"| O1
+    C3 ==>|"Stays within bounds, needing no extra premises"| B1
     B3 ==>|"Applies to the stating act itself"| C2
     style S_Context fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Overclaim fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -126,10 +126,10 @@ flowchart TD
 
 ## 四、 跨语境的开放连贯与自身覆盖 / 4. Open Coherence Across Contexts and Self-Coverage
 
-预设上的有界与覆盖上的广度，因此同为一条逻辑推论，而非彼此拉扯的压力。守住适用语境，并不主张每一次使用证明助手或每一句公共评述都等同于宣示相对位次；技术工具与公共语言都持续承载着探究、检验、工艺与澄清。跨层级保持开放的，是这一模式本身：凡是心智将手边介质扭向相对位次之处——无论经由形式化流水线、评测基准、制度凭证还是公共评论——同一结构皆成立，不会撞上任何豁免的底板，因为没有任何额外预设将哪一层与其他各层封隔开来。
+守住边界与覆盖广度，因此同为一条逻辑推论，而非彼此拉扯的压力。守住适用语境，并不主张每一次使用证明助手或每一句公共评述都等同于宣示相对位次；技术工具与公共语言都持续承载着探究、检验、工艺与澄清。跨层级保持开放的，是这一模式本身：凡是心智将手边介质扭向相对位次之处——无论经由形式化流水线、评测基准、制度凭证还是公共评论——同一结构皆成立，不会撞上任何豁免的底板，因为守住边界不留额外预设，不会将哪一层与其他各层封隔开来。
 
-Boundedness in assumptions and breadth in reach therefore hold together as one logical consequence rather than competing pressures. Staying within context does not assert that every use of a proof assistant or every public remark amounts to asserting relative standing; both technical tools and public language continue to carry inquiry, verification, craft, and clarification. What stays open across layers is the pattern itself: wherever Minds bend an available medium toward relative standing—through formalization pipelines, benchmarks, institutional credentials, or public commentary—the same structure holds without hitting an exempted floor, because no added assumption sealed any layer off from the rest.
+Staying within the boundary and breadth in reach therefore hold together as one logical consequence rather than competing pressures. Staying within context does not assert that every use of a proof assistant or every public remark amounts to asserting relative standing; both technical tools and public language continue to carry inquiry, verification, craft, and clarification. What stays open across layers is the pattern itself: wherever Minds bend an available medium toward relative standing—through formalization pipelines, benchmarks, institutional credentials, or public commentary—the same structure holds without hitting an exempted floor, because staying within bounds leaves no added assumption sealing any layer off from the rest.
 
-同一追溯也覆盖本文。写下并发布这些段落，是将静态文字符号置入公共语境之中，与它们所描述的工具和评论并列。读者遇上这些字句，仍经由自身先验加以重构；可能的采纳向所有觉得这一区分有用的人敞开，要求采纳的范围则保持为空——这道观察边界已在[“共享”的两种读法与观察的边界](../the-two-readings-of-shared-and-the-observational-bound/)中追溯。从外部看，一篇分析如何守住边界的文章，依然可以被读作又一次抢占高阶框定的尝试；静态文字中写下的任何表述，都无法确证自身豁免于它所描述的模式。若另加免责声明来证明并非如此，反而会引入观察者豁免的预设，打断连贯。本文保持连贯，在于没有任何额外预设把这一层安置在它所描述的场域之外，从而让此后每一次遇上新工具、评论流或新语境时，皆可从眼前的具体条件重新追溯，不再添入那些条件并未承载的前提。
+撰写并发布一篇分析，是将静态文字符号置入公共语境之中，与它所描述的工具和评论并列。读者遇上这些符号，仍经由自身先验加以重构；可能的采纳向所有觉得这一区分有用的人敞开，要求采纳的范围则保持为空——这道观察边界已在[“共享”的两种读法与观察的边界](../the-two-readings-of-shared-and-the-observational-bound/)中追溯。从外部看，一篇分析如何守住边界的文章，依然可以被读作又一次抢占高阶框定的尝试；静态文字中写下的任何表述，都无法确证自身豁免于它所描述的模式。若另加免责声明来证明并非如此，便跨出了静态文字所能确证的范围，并引入观察者豁免的预设，打断连贯。当一份陈述留在它所描述的场域之内，便没有额外预设将它所在的一层区隔开来；每一次遇上新工具、评论流或新语境，皆保持开放，可从眼前的具体条件重新追溯，无需那些条件并未承载的前提。
 
-The same tracing covers this essay. Writing and publishing these paragraphs places static textual marks into a public context alongside the tools and comments they describe. Readers meeting these lines reconstruct them through their own priors; possible uptake stays open to anyone who finds the distinction useful, while required uptake stays empty—the observational bound traced in [The Two Readings of Shared and the Observational Bound](../the-two-readings-of-shared-and-the-observational-bound/). From outside, an analysis of staying within bounds can still be read as another bid for elevated framing, and nothing encoded in static prose certifies immunity from the pattern it describes. Adding a disclaimer to prove otherwise would introduce the observer-exempt assumption that breaks coherence. The essay stays coherent because no extra assumption sets this layer outside the field it describes, leaving each encounter with a new tool, commentary stream, or context to be traced anew from the concrete conditions at hand, without adding premises those conditions do not carry.
+Writing and publishing an analysis places static textual marks into a public context alongside the tools and comments it describes. Readers meeting those marks reconstruct them through their own priors; possible uptake stays open to anyone who finds the distinction useful, while required uptake stays empty—the observational bound traced in [The Two Readings of Shared and the Observational Bound](../the-two-readings-of-shared-and-the-observational-bound/). From outside, an analysis of staying within bounds can still be read as another bid for elevated framing, and nothing encoded in static prose certifies immunity from the pattern it describes. Adding a disclaimer to prove otherwise steps past what static prose can certify and introduces the observer-exempt assumption that breaks coherence. When an account stays inside the field it describes, no extra assumption sets its layer apart; each encounter with a new tool, commentary stream, or context remains open to be traced anew from the concrete conditions at hand, without needing premises those conditions do not carry.
