@@ -46,3 +46,4 @@ The essays here trace how externalized virtue turns into its opposite, how emoti
 - [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/)
 - [道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning](../../posts/the-moral-high-ground-cannot-substitute-for-positioning/)
 - [对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest](../../posts/the-suspension-of-curiosity-toward-those-closest/)
+- [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/)

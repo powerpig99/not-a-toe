@@ -3351,6 +3351,15 @@ Market capitalization prices the present value of expected net free-cash-flow su
 
 → [生产性基础的市场重定价 / The Market Repricing of Productive Base](../../posts/the-market-repricing-of-productive-base/) · [建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation](../../posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/)
 
+### 婚姻 / Marriage
+`哲学 / Philosophical`
+
+婚姻把一段稳定化的亲密纽带形式化为社会与法律义务，在作为共同财产、子女、医疗身份与家庭日常事务的持久协调脚手架时有用；当这份形式化义务被误认作关闭离场选项的独立因果效力时，便到达了边界——留下由此化为窒息，向外突围则成为不息分化尚存的路径。
+
+Marriage formalizes a stabilized intimate bond into a social and legal obligation, which is of use as durable coordination scaffolding for shared property, children, medical standing, and household logistics; it reaches its boundary when the formal obligation is mistaken for independent causal power that closes the option to leave, turning staying into suffocation and leaving breakout as the remaining path for unceasing differentiation.
+
+→ [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/)
+
 ### 人生总图规划论 / Master Life Blueprint
 `哲学 / Philosophical`
 
@@ -3511,7 +3520,7 @@ Moral dualism presumes that good and evil are standalone forces contending in th
 
 Moral duty takes an ought binding across persons as shared obligation, which is of use in coordinating what many people expect of one another; it reaches its boundary in that the ought is the densified residue of countless private hand-overs of consequence, reinforced and stabilized collectively, while each consequence still lands at the deciding locus—and both negative prohibitions and compulsory positive duties rest on a definitional cut that installs arbitrating authority, with compulsory positive duty collapsing nearly the whole surrounding space of action and intent into offense.
 
-→ [如何在一瞬间修正你的整个人生 / How to Fix Your Whole Life in One Split Second](../../posts/how-to-fix-your-whole-life-in-one-split-second/) · [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/)
+→ [如何在一瞬间修正你的整个人生 / How to Fix Your Whole Life in One Split Second](../../posts/how-to-fix-your-whole-life-in-one-split-second/) · [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/) · [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/)
 
 ### 对成就的完美主义苛责 / Perfectionist Critique of Achievement
 `哲学 / Philosophical`
@@ -4087,7 +4096,7 @@ Regulatory and technical prohibition presume that a ban or guardrail seals the f
 
 Reifying institutions presumes that organizations hold independent consciousness, will, and causal standing, which is of use as macroscopic shorthand for summarizing recurring behavioral convergence and coordinating conventions under finite bandwidth; it reaches its boundary when that shorthand is mistaken for a governing agent rather than pre-patterned constraint terrain across which only living individuals initiate action.
 
-→ [约束即基底与作为平台的个体 / Constraints Are Ground](../../posts/constraints_are_ground/) · [米塞斯论国家与强制力的向量和 / Mises on the State and the Vector Sum of Coercion](../../posts/mises-state-analysis/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/)
+→ [约束即基底与作为平台的个体 / Constraints Are Ground](../../posts/constraints_are_ground/) · [米塞斯论国家与强制力的向量和 / Mises on the State and the Vector Sum of Coercion](../../posts/mises-state-analysis/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/) · [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/)
 
 ### 伴侣关系的客体化实体 / Reification of Partnership
 `哲学 / Philosophical`
@@ -4096,7 +4105,7 @@ Reifying institutions presumes that organizations hold independent consciousness
 
 Treating a partnership as a third entity above both parties, with causal claims of its own, is of use as a shorthand for coordinating legal agreements and shared commitments; it reaches its boundary where the shorthand is taken as a cause whose upkeep each partner owes, since that holds joint calibration as an arena neither may leave and obscures each center's non-transferable causal locus and the open exit that keeps continued calibration chosen.
 
-→ [契约的因果倒置 / The Causal Inversion of Partnership](../../posts/the-causal-inversion-of-partnership/)
+→ [契约的因果倒置 / The Causal Inversion of Partnership](../../posts/the-causal-inversion-of-partnership/) · [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/)
 
 ### 相对贫困线 / Relative Poverty Line
 `经济 / Economic`

@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-07T14:17:06.316Z",
+    "generated_at": "2026-12-07T19:05:29.645Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -490,6 +490,7 @@
       "content/posts/when-observation-becomes-performance.md": "581674883a1e",
       "content/posts/when-the-effect-authors-the-frame.md": "42b3834829db",
       "content/posts/why-explanation-fails.md": "fb221bc72dfe",
+      "content/posts/why-marriage-becomes-the-tomb-of-love.md": "86925bbddfeb",
       "content/posts/why-mathematics-can-never-be-solved.md": "72891eea1ab4",
       "content/posts/writing-without-the-image.md": "29d0a6811555",
       "content/posts/xian-shi-de-bian-jie.md": "0860daca9923",
@@ -507,14 +508,14 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "b2b0022567f0",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "2b5eb40a17d3",
+      "content/book/index-of-premises.md": "dc446065a51c",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "fac18ff44aa3",
-      "content/book/morality.md": "ac371f25af4f",
+      "content/book/morality.md": "6649328334d6",
       "content/book/physics.md": "b384d528db61",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "664b88f0cce6",
@@ -522,22 +523,22 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 496,
-      "edges": 15722,
-      "unique_directed": 7738,
+      "posts": 497,
+      "edges": 15748,
+      "unique_directed": 7751,
       "missing_targets": 0,
-      "one_way": 1898,
+      "one_way": 1911,
       "isolated": 0,
-      "posts_with_outbound": 496,
+      "posts_with_outbound": 497,
       "book_pages": 16,
-      "book_edges": 1898,
-      "posts_reached_by_book": 496
+      "book_edges": 1903,
+      "posts_reached_by_book": 497
     }
   },
   "hubs_in": [
     {
       "slug": "your-codebase-is-memory",
-      "in_degree": 415
+      "in_degree": 416
     },
     {
       "slug": "beyond-the-projection",
@@ -545,7 +546,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 123
+      "in_degree": 124
     },
     {
       "slug": "openness-is-consistency",
@@ -560,12 +561,12 @@
       "in_degree": 87
     },
     {
-      "slug": "the-model-never-becomes-a-second-edge",
+      "slug": "no-system-can-be-kept-closed",
       "in_degree": 80
     },
     {
-      "slug": "no-system-can-be-kept-closed",
-      "in_degree": 79
+      "slug": "the-model-never-becomes-a-second-edge",
+      "in_degree": 80
     },
     {
       "slug": "ownership-and-self-worthiness",
@@ -3536,7 +3537,7 @@
       "path": "content/posts/freedom-as-ground.md",
       "title": "自由即地基 / Freedom as Ground",
       "hash": "98b125df9ca8",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 16,
       "links_out": [
         "zuo-jian-bu-shi-zi-fu",
@@ -4195,7 +4196,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 123,
+      "in_degree": 124,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -5216,7 +5217,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "da575ebd8a52",
-      "in_degree": 79,
+      "in_degree": 80,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -5421,7 +5422,7 @@
       "path": "content/posts/objects-are-stabilized-relationships.md",
       "title": "对象是被稳定化的关系 / Objects Are Stabilized Relationships",
       "hash": "fddc37bcb510",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 10,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -6546,7 +6547,7 @@
       "path": "content/posts/rebellion-as-symptom-not-property.md",
       "title": "叛逆是症状而非属性 / Rebellion as Symptom, Not Property",
       "hash": "173dbf1aeb71",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 16,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -7072,7 +7073,7 @@
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
       "hash": "21b398f86e8f",
-      "in_degree": 35,
+      "in_degree": 36,
       "out_degree": 31,
       "links_out": [
         "hassabis-frontier-agi-premise",
@@ -8166,7 +8167,7 @@
       "path": "content/posts/the-causal-inversion-of-partnership.md",
       "title": "契约的因果倒置 / The Causal Inversion of Partnership",
       "hash": "aad61055cc08",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 15,
       "links_out": [
         "choice-itself-has-no-inherent-weight",
@@ -11279,7 +11280,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 34,
+      "in_degree": 35,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -12796,7 +12797,7 @@
       "path": "content/posts/the-suspension-of-curiosity-toward-those-closest.md",
       "title": "对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest",
       "hash": "6fb6a4af12e4",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 12,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -13784,7 +13785,7 @@
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
       "hash": "8bbb0fb469cd",
-      "in_degree": 33,
+      "in_degree": 34,
       "out_degree": 32,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -13924,7 +13925,7 @@
       "path": "content/posts/when-need-stops-being-the-measure.md",
       "title": "当被需要不再是尺度 / When Need Stops Being the Measure",
       "hash": "8fb9603a309e",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 10,
       "links_out": [
         "emotional-support-as-causal-interference",
@@ -14015,6 +14016,31 @@
         "how-belief-actually-changes",
         "the-observational-cut-in-ai-debates",
         "not-a-theory-of-everything"
+      ]
+    },
+    {
+      "id": "post:why-marriage-becomes-the-tomb-of-love",
+      "kind": "post",
+      "slug": "why-marriage-becomes-the-tomb-of-love",
+      "path": "content/posts/why-marriage-becomes-the-tomb-of-love.md",
+      "title": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love",
+      "hash": "86925bbddfeb",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "objects-are-stabilized-relationships",
+        "when-need-stops-being-the-measure",
+        "the-causal-inversion-of-partnership",
+        "your-codebase-is-memory",
+        "sovereignty-belief-and-regulatory-structures",
+        "what-works-is-the-belief",
+        "the-orthogonal-refusal",
+        "the-suspension-of-curiosity-toward-those-closest",
+        "no-system-can-be-kept-closed",
+        "rebellion-as-symptom-not-property",
+        "individual-choices-as-the-only-causal-levers",
+        "you-tiao-jian-de-zi-you",
+        "freedom-as-ground"
       ]
     },
     {
@@ -14169,7 +14195,7 @@
       "path": "content/posts/you-tiao-jian-de-zi-you.md",
       "title": "有条件的自由 / Conditional Freedom",
       "hash": "65de879a2952",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 8,
       "links_out": [
         "freedom-as-ground",
@@ -14207,7 +14233,7 @@
       "path": "content/posts/your-codebase-is-memory.md",
       "title": "你的代码库即是记忆 / Your Codebase Is Memory",
       "hash": "89d64a78d4b7",
-      "in_degree": 415,
+      "in_degree": 416,
       "out_degree": 16,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -106230,6 +106256,162 @@
       "label": "Not a Theory of Everything"
     },
     {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "objects-are-stabilized-relationships",
+      "rel": "points_to",
+      "label": "对象是被稳定化的关系"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "objects-are-stabilized-relationships",
+      "rel": "points_to",
+      "label": "Objects Are Stabilized Relationships"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "when-need-stops-being-the-measure",
+      "rel": "points_to",
+      "label": "当被需要不再是尺度"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "when-need-stops-being-the-measure",
+      "rel": "points_to",
+      "label": "When Need Stops Being the Measure"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "the-causal-inversion-of-partnership",
+      "rel": "points_to",
+      "label": "契约的因果倒置"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "the-causal-inversion-of-partnership",
+      "rel": "points_to",
+      "label": "The Causal Inversion of Partnership"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "主权、信念与规制结构的生成"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "起作用的是信念"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "What Works Is the Belief"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "对最亲近者好奇的中断"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "The Suspension of Curiosity Toward Those Closest"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "rebellion-as-symptom-not-property",
+      "rel": "points_to",
+      "label": "叛逆是症状而非属性"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "rebellion-as-symptom-not-property",
+      "rel": "points_to",
+      "label": "Rebellion as Symptom, Not Property"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "you-tiao-jian-de-zi-you",
+      "rel": "points_to",
+      "label": "有条件的自由"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "you-tiao-jian-de-zi-you",
+      "rel": "points_to",
+      "label": "Conditional Freedom"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "freedom-as-ground",
+      "rel": "points_to",
+      "label": "自由即地基"
+    },
+    {
+      "from": "why-marriage-becomes-the-tomb-of-love",
+      "to": "freedom-as-ground",
+      "rel": "points_to",
+      "label": "Freedom as Ground"
+    },
+    {
       "from": "why-mathematics-can-never-be-solved",
       "to": "closed-reality-in-benchmark-maxing",
       "rel": "points_to",
@@ -108761,8 +108943,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "2b5eb40a17d3",
-        "out_degree": 496
+        "hash": "dc446065a51c",
+        "out_degree": 497
       },
       {
         "id": "book:intelligence",
@@ -108824,8 +109006,8 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与共情陷阱 / Moral Boundaries and the Empathy Trap",
-        "hash": "ac371f25af4f",
-        "out_degree": 34
+        "hash": "6649328334d6",
+        "out_degree": 35
       },
       {
         "id": "book:physics",
@@ -114396,6 +114578,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "why-marriage-becomes-the-tomb-of-love",
+        "rel": "collects",
+        "label": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-path-drawn-one-step-at-a-time",
         "rel": "collects",
         "label": "一步一步绘制出的路径 / The Path Drawn One Step at a Time"
@@ -114603,6 +114791,12 @@
         "to": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
         "rel": "collects",
         "label": "强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "why-marriage-becomes-the-tomb-of-love",
+        "rel": "collects",
+        "label": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love"
       },
       {
         "from": "book:index-of-premises",
@@ -115572,9 +115766,21 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "why-marriage-becomes-the-tomb-of-love",
+        "rel": "collects",
+        "label": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-causal-inversion-of-partnership",
         "rel": "collects",
         "label": "契约的因果倒置 / The Causal Inversion of Partnership"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "why-marriage-becomes-the-tomb-of-love",
+        "rel": "collects",
+        "label": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love"
       },
       {
         "from": "book:index-of-premises",
@@ -119331,6 +119537,12 @@
         "to": "the-suspension-of-curiosity-toward-those-closest",
         "rel": "collects",
         "label": "对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest"
+      },
+      {
+        "from": "book:morality",
+        "to": "why-marriage-becomes-the-tomb-of-love",
+        "rel": "collects",
+        "label": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love"
       },
       {
         "from": "book:physics",
