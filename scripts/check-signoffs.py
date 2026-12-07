@@ -21,7 +21,10 @@ Checks for each `work/<slug>/` node:
   4. With `--record-batch <m> --commit <sha> <slug1> ...`, deterministically updates
      `work/wave.md` checkboxes, prunes completed items and appends `DELTA (propagates)`
      and `### For work/todo.md` items in `work/todo.md`, and writes `work/_logs/batch-<m>.md`.
-  5. With `--clean-sleep [--dry-run]`, deterministically harvests any unrecorded
+  5. With `--clean-sleep [--dry-run]`, first checks `work/_logs/` for any active
+     `recap.md` / `*-recap.md` carrying `STATUS: IN_PROGRESS` (without `RECAP: confirmed`),
+     deferring cleanup with `CLEAN_SLEEP_DEFERRED` (exit 0) while a `/recap` is actively
+     reading `work/`; otherwise deterministically harvests any unrecorded
      open `### For work/todo.md` items (skipping `- [x]` resolved items) from the
      directories to be deleted into `work/todo.md` and deletes completed `[x]` `/sleep` node
      and sweep directories recorded in `work/wave.md` (`_plan-consolidation`,
@@ -1424,6 +1427,30 @@ _RECAP_STATUS_OPEN_RE = re.compile(
     r"^\s*(?:[-*]\s+|#+\s+.*)?(?:(?:\*\*)?[Ss]tatus[\*`]*\s*[:=][\*`]*\s+)?[\*`]*STATUS:\s*OPEN_ISSUES\b",
     flags=re.MULTILINE,
 )
+_RECAP_CONFIRMED_RE = re.compile(r"^RECAP:\s*confirmed\b", flags=re.MULTILINE)
+_RECAP_STATUS_IN_PROGRESS_RE = re.compile(
+    r"^\s*STATUS:\s*IN_PROGRESS\b",
+    flags=re.MULTILINE,
+)
+
+
+def find_active_recap_logs(logs_dir: pathlib.Path) -> list[pathlib.Path]:
+    if not logs_dir.is_dir() or logs_dir.is_symlink():
+        return []
+    active: list[pathlib.Path] = []
+    for entry in sorted(logs_dir.iterdir()):
+        if not entry.is_file() or entry.is_symlink():
+            continue
+        if not (entry.name == "recap.md" or entry.name.endswith("-recap.md")):
+            continue
+        try:
+            text = entry.read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            active.append(entry)
+            continue
+        if not _RECAP_CONFIRMED_RE.search(text) and _RECAP_STATUS_IN_PROGRESS_RE.search(text):
+            active.append(entry)
+    return active
 
 
 def find_unsettled_recap_logs(logs_dir: pathlib.Path) -> list[pathlib.Path]:
@@ -1609,7 +1636,17 @@ def _is_settled_prior_wave_orphan(
 
 
 def clean_sleep(dry_run: bool = False) -> int:
-    wave_path = ROOT / "work" / "wave.md"
+    work_root = ROOT / "work"
+    active_recaps = find_active_recap_logs(work_root / "_logs")
+    if active_recaps:
+        active_rel = [str(p.relative_to(ROOT)) for p in active_recaps]
+        if dry_run:
+            print(f"CLEAN_SLEEP_DRY_RUN: deferred=1 active_recap=[{', '.join(active_rel)}]")
+        else:
+            print(f"CLEAN_SLEEP_DEFERRED: active_recap=[{', '.join(active_rel)}]")
+        return 0
+
+    wave_path = work_root / "wave.md"
     if not wave_path.is_file():
         print("ERROR: work/wave.md not found", file=sys.stderr)
         return 1
@@ -1645,7 +1682,6 @@ def clean_sleep(dry_run: bool = False) -> int:
             if slug not in checked_slugs:
                 checked_slugs.append(slug)
 
-    work_root = ROOT / "work"
     eligible_names: list[str] = []
     skipped_wave_slugs: list[str] = []
     orphan_slugs: list[str] = []
