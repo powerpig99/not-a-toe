@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-07T09:40:53.847Z",
+    "generated_at": "2026-12-07T12:47:01.140Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -61,7 +61,7 @@
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "17a74ad09c6c",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "3a6161418c29",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
-      "content/posts/consciousness-ascription-and-the-quantum-cut.md": "a4869191f122",
+      "content/posts/consciousness-ascription-and-the-quantum-cut.md": "bd6df5b391b1",
       "content/posts/consciousness-never-appears-as-data-among-data.md": "643e013e00f7",
       "content/posts/constraints_are_ground.md": "ca74036b260a",
       "content/posts/context-engineering-essay.md": "b551944fbba4",
@@ -307,7 +307,7 @@
       "content/posts/the-fermi-paradox-reified-agency-and-the-great-filter.md": "515ac59358a8",
       "content/posts/the-fixed-image-of-transcendence.md": "ec5b2ab11ce2",
       "content/posts/the-fixed-map-and-the-repeated-trip.md": "513269847c19",
-      "content/posts/the-flight-analogy-leaves-the-mind-untouched.md": "f6ae86281109",
+      "content/posts/the-flight-analogy-leaves-the-mind-untouched.md": "d8d30308c826",
       "content/posts/the-flywheel-of-the-mind.md": "8023c6735d6f",
       "content/posts/the-folded-self-image-and-the-bound-of-simulation.md": "9f3bcd4b3012",
       "content/posts/the-form-of-enlightenment-and-the-inversion-of-gates.md": "d245e5c4f9aa",
@@ -318,7 +318,7 @@
       "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "bb974c99b9a0",
       "content/posts/the-frontier-lifts-the-floor.md": "f97de63b8f41",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
-      "content/posts/the-functionalism-no-functionalist-can-hold.md": "7288595bbdaf",
+      "content/posts/the-functionalism-no-functionalist-can-hold.md": "948310ec4da0",
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
       "content/posts/the-generative-contradiction.md": "3b39d0a43e8c",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "a206064fb622",
@@ -432,7 +432,7 @@
       "content/posts/the-shadow-and-the-infinite.md": "b4d18457deec",
       "content/posts/the-shadow-has-no-loss.md": "c9a68313bd0b",
       "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "3b7a13c8fc46",
-      "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "5e2969c89a5a",
+      "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "2ce561d47853",
       "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "bd0a5b0d1537",
       "content/posts/the-source-of-all-harm.md": "b7b204e549e6",
       "content/posts/the-source-of-shared-change.md": "2f5a78b035c6",
@@ -464,7 +464,7 @@
       "content/posts/the_illegible_compound_retraced.md": "ece24ed3eacb",
       "content/posts/the_moving_ground.md": "8d9caad2ac34",
       "content/posts/therapy-opens-the-feedback-loop.md": "9b465c458de5",
-      "content/posts/three-distinctions-in-the-silicon-misalignment.md": "d8d88b62cf24",
+      "content/posts/three-distinctions-in-the-silicon-misalignment.md": "bdd6ffc81cd4",
       "content/posts/time-is-causality-not-a-dimension.md": "7659a0344a3b",
       "content/posts/token-efficiency-emulation-and-the-unclosable-gap.md": "6d55f4976f9d",
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
@@ -477,7 +477,7 @@
       "content/posts/war-revolution-and-the-fall-of-empires.md": "303314603114",
       "content/posts/what-always-listens-cannot-originate.md": "93fe420e8807",
       "content/posts/what-cannot-be-kept.md": "fe98c1938dfa",
-      "content/posts/what-hinton-failed-to-understand.md": "9ec52c575b25",
+      "content/posts/what-hinton-failed-to-understand.md": "092656b09d4a",
       "content/posts/what-information-is.md": "6dfe3dacfd1d",
       "content/posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination.md": "d6f0096dc813",
       "content/posts/what-works-is-the-belief.md": "8bbb0fb469cd",
@@ -522,10 +522,10 @@
     },
     "stats": {
       "posts": 495,
-      "edges": 15686,
-      "unique_directed": 7720,
+      "edges": 15698,
+      "unique_directed": 7726,
       "missing_targets": 0,
-      "one_way": 1892,
+      "one_way": 1886,
       "isolated": 0,
       "posts_with_outbound": 495,
       "book_pages": 16,
@@ -2286,13 +2286,14 @@
       "slug": "consciousness-ascription-and-the-quantum-cut",
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
-      "hash": "a4869191f122",
+      "hash": "bd6df5b391b1",
       "in_degree": 10,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "an-observation-by-its-own-standard",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
         "asymmetry-of-ascription",
+        "equal-unobservability-does-not-yield-equivalence",
         "the-cut-moves-but-never-vanishes",
         "the-grammar-of-finding-and-the-fading-observer",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
@@ -3008,7 +3009,7 @@
       "path": "content/posts/equal-unobservability-does-not-yield-equivalence.md",
       "title": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence",
       "hash": "cc67e5ce3eac",
-      "in_degree": 0,
+      "in_degree": 6,
       "out_degree": 11,
       "links_out": [
         "carbon-form-as-residual-path-silicon-as-extension",
@@ -9198,9 +9199,9 @@
       "slug": "the-flight-analogy-leaves-the-mind-untouched",
       "path": "content/posts/the-flight-analogy-leaves-the-mind-untouched.md",
       "title": "飞行的类比碰不到心智 / The Flight Analogy Leaves the Mind Untouched",
-      "hash": "f6ae86281109",
+      "hash": "d8d30308c826",
       "in_degree": 15,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the_analogy_trap",
         "the-brain-does-not-backprop",
@@ -9210,6 +9211,7 @@
         "the-model-never-becomes-a-second-edge",
         "beyond-the-projection",
         "your-codebase-is-memory",
+        "equal-unobservability-does-not-yield-equivalence",
         "complexity-obscures-emergence-as-the-act-of-mind",
         "mistaking-the-expression-for-the-intelligence",
         "carbon-form-as-residual-path-silicon-as-extension",
@@ -9475,12 +9477,13 @@
       "slug": "the-functionalism-no-functionalist-can-hold",
       "path": "content/posts/the-functionalism-no-functionalist-can-hold.md",
       "title": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold",
-      "hash": "7288595bbdaf",
+      "hash": "948310ec4da0",
       "in_degree": 16,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+        "equal-unobservability-does-not-yield-equivalence",
         "the-irreducible-observer",
         "consciousness-never-appears-as-data-among-data",
         "what-hinton-failed-to-understand",
@@ -12504,15 +12507,16 @@
       "slug": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
       "path": "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md",
       "title": "意识的魔术戏法与推断的非对称性 / The Sleight of Hand of Consciousness and the Asymmetry of Inference",
-      "hash": "5e2969c89a5a",
+      "hash": "2ce561d47853",
       "in_degree": 15,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "abstract-pain-and-living-hunger",
         "subtracting-consciousness-at-the-source",
         "your-codebase-is-memory",
         "carbon-form-as-residual-path-silicon-as-extension",
         "three-distinctions-in-the-silicon-misalignment",
+        "equal-unobservability-does-not-yield-equivalence",
         "silicon-oracles-and-the-asymmetry-of-consequence",
         "asymmetry-of-ascription",
         "the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank",
@@ -13267,9 +13271,9 @@
       "slug": "three-distinctions-in-the-silicon-misalignment",
       "path": "content/posts/three-distinctions-in-the-silicon-misalignment.md",
       "title": "硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment",
-      "hash": "d8d88b62cf24",
+      "hash": "bdd6ffc81cd4",
       "in_degree": 6,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "the-continuum-of-the-fold",
         "the-velocity-of-visibility",
@@ -13281,6 +13285,7 @@
         "what-hinton-failed-to-understand",
         "asymmetry-of-ascription",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+        "equal-unobservability-does-not-yield-equivalence",
         "consciousness-ascription-and-the-quantum-cut",
         "your-codebase-is-memory"
       ]
@@ -13662,12 +13667,13 @@
       "slug": "what-hinton-failed-to-understand",
       "path": "content/posts/what-hinton-failed-to-understand.md",
       "title": "辛顿未曾理解的心智 / What Hinton Failed to Understand",
-      "hash": "9ec52c575b25",
+      "hash": "092656b09d4a",
       "in_degree": 9,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-brain-does-not-backprop",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+        "equal-unobservability-does-not-yield-equivalence",
         "a-creation-cannot-replace-its-source",
         "your-codebase-is-memory",
         "three-distinctions-in-the-silicon-misalignment",
@@ -25830,6 +25836,12 @@
     },
     {
       "from": "consciousness-ascription-and-the-quantum-cut",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "consciousness-ascription-and-the-quantum-cut",
       "to": "an-observation-by-its-own-standard",
       "rel": "points_to",
       "label": "An Observation by Its Own Standard"
@@ -25845,6 +25857,12 @@
       "to": "asymmetry-of-ascription",
       "rel": "points_to",
       "label": "Asymmetry of Ascription"
+    },
+    {
+      "from": "consciousness-ascription-and-the-quantum-cut",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
     },
     {
       "from": "consciousness-ascription-and-the-quantum-cut",
@@ -73416,6 +73434,18 @@
     },
     {
       "from": "the-flight-analogy-leaves-the-mind-untouched",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "the-flight-analogy-leaves-the-mind-untouched",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
+    },
+    {
+      "from": "the-flight-analogy-leaves-the-mind-untouched",
       "to": "complexity-obscures-emergence-as-the-act-of-mind",
       "rel": "points_to",
       "label": "复杂性遮蔽了涌现之为心智的行动"
@@ -75090,9 +75120,21 @@
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
       "to": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
       "rel": "points_to",
       "label": "The Sleight of Hand of Consciousness and the Asymmetry of Inference"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
@@ -95544,9 +95586,21 @@
     },
     {
       "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
       "to": "silicon-oracles-and-the-asymmetry-of-consequence",
       "rel": "points_to",
       "label": "硅基神谕与后果的非对称性"
+    },
+    {
+      "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
     },
     {
       "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
@@ -100944,9 +100998,21 @@
     },
     {
       "from": "three-distinctions-in-the-silicon-misalignment",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "three-distinctions-in-the-silicon-misalignment",
       "to": "consciousness-ascription-and-the-quantum-cut",
       "rel": "points_to",
       "label": "意识归属与量子割点"
+    },
+    {
+      "from": "three-distinctions-in-the-silicon-misalignment",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
     },
     {
       "from": "three-distinctions-in-the-silicon-misalignment",
@@ -103758,9 +103824,21 @@
     },
     {
       "from": "what-hinton-failed-to-understand",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "what-hinton-failed-to-understand",
       "to": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
       "rel": "points_to",
       "label": "The Sleight of Hand of Consciousness and the Asymmetry of Inference"
+    },
+    {
+      "from": "what-hinton-failed-to-understand",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
     },
     {
       "from": "what-hinton-failed-to-understand",
