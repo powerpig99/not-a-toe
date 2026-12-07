@@ -1,12 +1,35 @@
 #!/usr/bin/env bash
 # Deterministic GitHub Actions deployment watcher for not-a-toe.
-# Polls until the workflow run for the target commit (default: HEAD) is registered,
-# then polls run status to completion with interactive prompts disabled and
-# bounded retries on transient GitHub API errors.
+# Polls with a bounded registration wait until the workflow run for the target
+# commit (default: HEAD) is registered, then polls run status to completion with
+# interactive prompts disabled, bounded retries on transient GitHub API errors,
+# and bounded queue/total wait timeouts (exiting 124 on timeout, 1 on failure).
 
 set -euo pipefail
 
 export GH_PROMPT_DISABLED=1
+
+require_uint() {
+  local name="$1"
+  local value="$2"
+  local min_val="${3:-0}"
+  if [[ ! "$value" =~ ^[0-9]+$ ]] || (( value < min_val )); then
+    echo "Error: $name must be an integer >= $min_val (got '$value')." >&2
+    exit 1
+  fi
+}
+
+REGISTER_TIMEOUT_SECS="${WATCH_DEPLOY_REGISTER_TIMEOUT_SECS:-60}"
+REGISTER_POLL_SECS="${WATCH_DEPLOY_REGISTER_POLL_SECS:-3}"
+POLL_INTERVAL="${WATCH_DEPLOY_POLL_SECS:-5}"
+QUEUE_TIMEOUT_SECS="${WATCH_DEPLOY_QUEUE_TIMEOUT_SECS:-180}"
+MAX_WAIT_SECS="${WATCH_DEPLOY_TIMEOUT_SECS:-600}"
+
+require_uint WATCH_DEPLOY_REGISTER_TIMEOUT_SECS "$REGISTER_TIMEOUT_SECS" 0
+require_uint WATCH_DEPLOY_REGISTER_POLL_SECS "$REGISTER_POLL_SECS" 1
+require_uint WATCH_DEPLOY_POLL_SECS "$POLL_INTERVAL" 1
+require_uint WATCH_DEPLOY_QUEUE_TIMEOUT_SECS "$QUEUE_TIMEOUT_SECS" 0
+require_uint WATCH_DEPLOY_TIMEOUT_SECS "$MAX_WAIT_SECS" 0
 
 TARGET_REF="${1:-HEAD}"
 if ! COMMIT="$(git rev-parse --verify --end-of-options "${TARGET_REF}^{commit}" 2>/dev/null)"; then
@@ -23,35 +46,58 @@ if ! git diff-tree --no-commit-id --name-only -r "$COMMIT" | grep -qE "$SITE_PAT
   fi
 fi
 
-MAX_ATTEMPTS=15
-SLEEP_SECS=2
+ERR_FILE="$(mktemp)"
+trap 'rm -f "$ERR_FILE"' EXIT
+
+clean_err() {
+  tr '\r\n\t' '   ' < "$ERR_FILE" | tr -s ' ' | sed 's/^ //; s/ $//'
+}
+
 RUN_ID=""
+LAST_REG_ERR=""
+REG_START="$SECONDS"
 
-for ((i = 1; i <= MAX_ATTEMPTS; i++)); do
-  RUN_ID="$(gh run list --commit "$COMMIT" --limit 1 --json databaseId --jq '.[0].databaseId // empty' </dev/null || true)"
-  if [[ -n "$RUN_ID" ]]; then
-    break
+while true; do
+  RUN_ID=""
+  : > "$ERR_FILE"
+  if RUN_ID="$(gh run list --commit "$COMMIT" --limit 1 --json databaseId --jq '.[0].databaseId // empty' </dev/null 2>"$ERR_FILE")"; then
+    LAST_REG_ERR=""
+    if [[ -n "$RUN_ID" ]]; then
+      break
+    fi
+  else
+    RUN_ID=""
+    LAST_REG_ERR="$(clean_err)"
   fi
-  sleep "$SLEEP_SECS"
-done
 
-if [[ -z "$RUN_ID" ]]; then
-  echo "Error: No GitHub Actions workflow run registered for commit $COMMIT after $((MAX_ATTEMPTS * SLEEP_SECS))s." >&2
-  exit 1
-fi
+  REG_ELAPSED=$((SECONDS - REG_START))
+  if (( REG_ELAPSED >= REGISTER_TIMEOUT_SECS )); then
+    echo "Error: No GitHub Actions workflow run registered for commit $COMMIT after ${REG_ELAPSED}s (webhook delivery may be delayed or GitHub Actions degraded; check 'gh run list --commit $COMMIT' before triggering manually)${LAST_REG_ERR:+ [last API error: $LAST_REG_ERR]}." >&2
+    exit 124
+  fi
+
+  SLEEP_FOR="$REGISTER_POLL_SECS"
+  REMAINING=$((REGISTER_TIMEOUT_SECS - REG_ELAPSED))
+  if (( SLEEP_FOR > REMAINING )); then
+    SLEEP_FOR="$REMAINING"
+  fi
+  if (( SLEEP_FOR > 0 )); then
+    sleep "$SLEEP_FOR"
+  fi
+done
 
 echo "Watching GitHub Actions run $RUN_ID for commit $COMMIT..."
 
-POLL_INTERVAL="${WATCH_DEPLOY_POLL_SECS:-5}"
 MAX_API_ERRORS=6
 CONSECUTIVE_API_ERRORS=0
-ERR_FILE="$(mktemp)"
-trap 'rm -f "$ERR_FILE"' EXIT
+WATCH_START="$SECONDS"
+STALLED_SINCE=""
 
 while true; do
   STATUS=""
   CONCLUSION=""
   RUN_URL=""
+  : > "$ERR_FILE"
 
   if RUN_INFO="$(gh run view "$RUN_ID" --json status,conclusion,url --jq '[.status, (.conclusion // "none"), (.url // "")] | join("|")' </dev/null 2>"$ERR_FILE")"; then
     IFS='|' read -r STATUS CONCLUSION RUN_URL <<< "$RUN_INFO"
@@ -59,14 +105,25 @@ while true; do
 
   if [[ -z "$STATUS" ]]; then
     CONSECUTIVE_API_ERRORS=$((CONSECUTIVE_API_ERRORS + 1))
-    ERR_MSG="$(tr '\r\n\t' '   ' < "$ERR_FILE" | tr -s ' ' | sed 's/^ //; s/ $//')"
+    ERR_MSG="$(clean_err)"
     if (( CONSECUTIVE_API_ERRORS >= MAX_API_ERRORS )); then
       echo "Error: Failed to query GitHub Actions run $RUN_ID after $CONSECUTIVE_API_ERRORS consecutive API errors${ERR_MSG:+: $ERR_MSG}" >&2
       exit 1
     fi
+    ELAPSED=$((SECONDS - WATCH_START))
+    if (( ELAPSED >= MAX_WAIT_SECS )); then
+      echo "Error: Timed out after ${ELAPSED}s waiting for GitHub Actions run $RUN_ID (last query failed${ERR_MSG:+: $ERR_MSG})." >&2
+      exit 124
+    fi
     BACKOFF_SECS=$((POLL_INTERVAL * CONSECUTIVE_API_ERRORS))
+    REMAINING=$((MAX_WAIT_SECS - ELAPSED))
+    if (( BACKOFF_SECS > REMAINING )); then
+      BACKOFF_SECS="$REMAINING"
+    fi
     echo "Warning: Transient error querying run $RUN_ID ($CONSECUTIVE_API_ERRORS/$MAX_API_ERRORS)${ERR_MSG:+: $ERR_MSG}; retrying in ${BACKOFF_SECS}s..." >&2
-    sleep "$BACKOFF_SECS"
+    if (( BACKOFF_SECS > 0 )); then
+      sleep "$BACKOFF_SECS"
+    fi
     continue
   fi
 
@@ -82,5 +139,42 @@ while true; do
     exit 1
   fi
 
-  sleep "$POLL_INTERVAL"
+  NOW="$SECONDS"
+  ELAPSED=$((NOW - WATCH_START))
+
+  case "$STATUS" in
+    queued|requested|waiting|pending)
+      if [[ -z "$STALLED_SINCE" ]]; then
+        STALLED_SINCE="$NOW"
+      fi
+      QUEUE_ELAPSED=$((NOW - STALLED_SINCE))
+      if (( QUEUE_ELAPSED >= QUEUE_TIMEOUT_SECS )); then
+        echo "Error: GitHub Actions run $RUN_ID remained '$STATUS' for ${QUEUE_ELAPSED}s (limit ${QUEUE_TIMEOUT_SECS}s)${RUN_URL:+ ($RUN_URL)}; GitHub Actions queue/runners appear degraded." >&2
+        exit 124
+      fi
+      ;;
+    *)
+      STALLED_SINCE=""
+      ;;
+  esac
+
+  if (( ELAPSED >= MAX_WAIT_SECS )); then
+    echo "Error: Timed out after ${ELAPSED}s waiting for GitHub Actions run $RUN_ID to complete (last status: '$STATUS', limit ${MAX_WAIT_SECS}s)${RUN_URL:+ ($RUN_URL)}." >&2
+    exit 124
+  fi
+
+  SLEEP_FOR="$POLL_INTERVAL"
+  REMAINING=$((MAX_WAIT_SECS - ELAPSED))
+  if (( SLEEP_FOR > REMAINING )); then
+    SLEEP_FOR="$REMAINING"
+  fi
+  if [[ -n "$STALLED_SINCE" ]]; then
+    QUEUE_REMAINING=$((QUEUE_TIMEOUT_SECS - (NOW - STALLED_SINCE)))
+    if (( SLEEP_FOR > QUEUE_REMAINING )); then
+      SLEEP_FOR="$QUEUE_REMAINING"
+    fi
+  fi
+  if (( SLEEP_FOR > 0 )); then
+    sleep "$SLEEP_FOR"
+  fi
 done
