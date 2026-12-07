@@ -45,3 +45,4 @@ The essays here trace how externalized virtue turns into its opposite, how emoti
 - [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 - [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/)
 - [道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning](../../posts/the-moral-high-ground-cannot-substitute-for-positioning/)
+- [对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest](../../posts/the-suspension-of-curiosity-toward-those-closest/)
