@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-06T20:50:12.990Z",
+    "generated_at": "2026-12-07T08:45:53.495Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -451,7 +451,7 @@
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "d0541f934c80",
       "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "78e0b6ef7c04",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
-      "content/posts/the-unexamined-critic.md": "d1e006ef8ba3",
+      "content/posts/the-unexamined-critic.md": "abc541d04986",
       "content/posts/the-unfrictioned-mind-and-borrowed-omnipotence.md": "5f2a148cee4e",
       "content/posts/the-unobservable-driver-of-learning.md": "2f0e4408b6cf",
       "content/posts/the-utility-men-of-progress.md": "e37db505a1a4",
@@ -521,10 +521,10 @@
     },
     "stats": {
       "posts": 494,
-      "edges": 15662,
-      "unique_directed": 7708,
+      "edges": 15664,
+      "unique_directed": 7709,
       "missing_targets": 0,
-      "one_way": 1882,
+      "one_way": 1881,
       "isolated": 0,
       "posts_with_outbound": 494,
       "book_pages": 16,
@@ -8763,7 +8763,7 @@
       "path": "content/posts/the-discipline-of-narrowness-and-the-breadth-of-mechanism.md",
       "title": "守住边界与机制广度 / Staying Within Bounds and the Breadth of Mechanism",
       "hash": "f8b7d9cf78c2",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 10,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -13009,9 +13009,9 @@
       "slug": "the-unexamined-critic",
       "path": "content/posts/the-unexamined-critic.md",
       "title": "未经自我审视的批判者 / The Unexamined Critic",
-      "hash": "d1e006ef8ba3",
+      "hash": "abc541d04986",
       "in_degree": 11,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "po-chu-gai-nian-de-jian-yue",
         "the-inversion-of-reading-and-the-order-of-inference",
@@ -13021,6 +13021,7 @@
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
         "sowell-observed-the-surface-problem",
         "the-invisible-gods-eye",
+        "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
         "the-walking-tangent-and-the-stumbling-sphere",
         "the-mind-as-vector-and-coordinate-system",
         "the-closed-n-and-the-open-reality",
@@ -98948,6 +98949,18 @@
       "to": "the-invisible-gods-eye",
       "rel": "points_to",
       "label": "The Invisible God's Eye"
+    },
+    {
+      "from": "the-unexamined-critic",
+      "to": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "rel": "points_to",
+      "label": "守住边界与机制广度"
+    },
+    {
+      "from": "the-unexamined-critic",
+      "to": "the-discipline-of-narrowness-and-the-breadth-of-mechanism",
+      "rel": "points_to",
+      "label": "Staying Within Bounds and the Breadth of Mechanism"
     },
     {
       "from": "the-unexamined-critic",
