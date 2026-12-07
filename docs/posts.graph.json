@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-07T08:45:53.495Z",
+    "generated_at": "2026-12-07T09:40:53.847Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -89,6 +89,7 @@
       "content/posts/emotional-support-as-causal-interference.md": "cbe14f83121f",
       "content/posts/empathy-as-projection-collapse.md": "5cbf1eab5d16",
       "content/posts/empowerment-establishes-the-centralization-of-power.md": "be211822da62",
+      "content/posts/equal-unobservability-does-not-yield-equivalence.md": "cc67e5ce3eac",
       "content/posts/escaping-the-sandbox-stays-inside-the-hold.md": "a51e70a14209",
       "content/posts/eternally-wrong-questions-that-haunt-practice.md": "66cc7bbdddc0",
       "content/posts/every-limitation-is-self-limitation.md": "09a490648edc",
@@ -503,9 +504,9 @@
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
-      "content/book/consciousness.md": "53555e133305",
+      "content/book/consciousness.md": "b2b0022567f0",
       "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "f52a53a463ab",
+      "content/book/index-of-premises.md": "6ad361af8c84",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -520,16 +521,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 494,
-      "edges": 15664,
-      "unique_directed": 7709,
+      "posts": 495,
+      "edges": 15686,
+      "unique_directed": 7720,
       "missing_targets": 0,
-      "one_way": 1881,
+      "one_way": 1892,
       "isolated": 0,
-      "posts_with_outbound": 494,
+      "posts_with_outbound": 495,
       "book_pages": 16,
-      "book_edges": 1886,
-      "posts_reached_by_book": 494
+      "book_edges": 1893,
+      "posts_reached_by_book": 495
     }
   },
   "hubs_in": [
@@ -935,7 +936,7 @@
       "path": "content/posts/actual-infinity-born-inside-potential-infinity.md",
       "title": "实无限生于潜无限 / Actual Infinity Born Inside Potential Infinity",
       "hash": "6f688ab99507",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 14,
       "links_out": [
         "the-built-in-infinity-of-integers-and-the-backgrounded-choice",
@@ -1386,7 +1387,7 @@
       "path": "content/posts/asymmetry-of-ascription.md",
       "title": "归属的不对称 / Asymmetry of Ascription",
       "hash": "768a4b8f0ab6",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 12,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
@@ -1569,7 +1570,7 @@
       "path": "content/posts/carbon-form-as-residual-path-silicon-as-extension.md",
       "title": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension",
       "hash": "e7de4f7531e7",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 19,
       "links_out": [
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -2286,7 +2287,7 @@
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
       "hash": "a4869191f122",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 9,
       "links_out": [
         "an-observation-by-its-own-standard",
@@ -2307,7 +2308,7 @@
       "path": "content/posts/consciousness-never-appears-as-data-among-data.md",
       "title": "意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data",
       "hash": "643e013e00f7",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 28,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
@@ -2998,6 +2999,29 @@
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
         "the-belief-in-utopia-is-the-path-to-dystopia"
+      ]
+    },
+    {
+      "id": "post:equal-unobservability-does-not-yield-equivalence",
+      "kind": "post",
+      "slug": "equal-unobservability-does-not-yield-equivalence",
+      "path": "content/posts/equal-unobservability-does-not-yield-equivalence.md",
+      "title": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence",
+      "hash": "cc67e5ce3eac",
+      "in_degree": 0,
+      "out_degree": 11,
+      "links_out": [
+        "carbon-form-as-residual-path-silicon-as-extension",
+        "asymmetry-of-ascription",
+        "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+        "the-functionalism-no-functionalist-can-hold",
+        "the-flight-analogy-leaves-the-mind-untouched",
+        "actual-infinity-born-inside-potential-infinity",
+        "what-hinton-failed-to-understand",
+        "consciousness-never-appears-as-data-among-data",
+        "the-irreducible-observer",
+        "consciousness-ascription-and-the-quantum-cut",
+        "three-distinctions-in-the-silicon-misalignment"
       ]
     },
     {
@@ -9175,7 +9199,7 @@
       "path": "content/posts/the-flight-analogy-leaves-the-mind-untouched.md",
       "title": "飞行的类比碰不到心智 / The Flight Analogy Leaves the Mind Untouched",
       "hash": "f6ae86281109",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 15,
       "links_out": [
         "the_analogy_trap",
@@ -9452,7 +9476,7 @@
       "path": "content/posts/the-functionalism-no-functionalist-can-hold.md",
       "title": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold",
       "hash": "7288595bbdaf",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 10,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
@@ -10252,7 +10276,7 @@
       "path": "content/posts/the-irreducible-observer.md",
       "title": "不可还原的观察者 / The Irreducible Observer",
       "hash": "52e6ccd57980",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 19,
       "links_out": [
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
@@ -12481,7 +12505,7 @@
       "path": "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md",
       "title": "意识的魔术戏法与推断的非对称性 / The Sleight of Hand of Consciousness and the Asymmetry of Inference",
       "hash": "5e2969c89a5a",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 13,
       "links_out": [
         "abstract-pain-and-living-hunger",
@@ -13244,7 +13268,7 @@
       "path": "content/posts/three-distinctions-in-the-silicon-misalignment.md",
       "title": "硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment",
       "hash": "d8d88b62cf24",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 12,
       "links_out": [
         "the-continuum-of-the-fold",
@@ -13639,7 +13663,7 @@
       "path": "content/posts/what-hinton-failed-to-understand.md",
       "title": "辛顿未曾理解的心智 / What Hinton Failed to Understand",
       "hash": "9ec52c575b25",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 10,
       "links_out": [
         "the-brain-does-not-backprop",
@@ -30477,6 +30501,138 @@
       "to": "the-belief-in-utopia-is-the-path-to-dystopia",
       "rel": "points_to",
       "label": "The Belief in Utopia Is the Path to Dystopia"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "碳形式作为残径，硅作为延伸"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "asymmetry-of-ascription",
+      "rel": "points_to",
+      "label": "归属的不对称"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "Carbon Form as Residual Path, Silicon as Extension"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "asymmetry-of-ascription",
+      "rel": "points_to",
+      "label": "Asymmetry of Ascription"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "rel": "points_to",
+      "label": "意识的魔术戏法与推断的非对称性"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "rel": "points_to",
+      "label": "The Sleight of Hand of Consciousness and the Asymmetry of Inference"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-functionalism-no-functionalist-can-hold",
+      "rel": "points_to",
+      "label": "功能主义者无法持有的功能主义"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-flight-analogy-leaves-the-mind-untouched",
+      "rel": "points_to",
+      "label": "飞行的类比碰不到心智"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-functionalism-no-functionalist-can-hold",
+      "rel": "points_to",
+      "label": "The Functionalism No Functionalist Can Hold"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-flight-analogy-leaves-the-mind-untouched",
+      "rel": "points_to",
+      "label": "The Flight Analogy Leaves the Mind Untouched"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "actual-infinity-born-inside-potential-infinity",
+      "rel": "points_to",
+      "label": "实无限生于潜无限"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "actual-infinity-born-inside-potential-infinity",
+      "rel": "points_to",
+      "label": "Actual Infinity Born Inside Potential Infinity"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "what-hinton-failed-to-understand",
+      "rel": "points_to",
+      "label": "辛顿未曾理解的心智"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "what-hinton-failed-to-understand",
+      "rel": "points_to",
+      "label": "What Hinton Failed to Understand"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "consciousness-never-appears-as-data-among-data",
+      "rel": "points_to",
+      "label": "意识从不作为数据出现在数据之中"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-irreducible-observer",
+      "rel": "points_to",
+      "label": "不可还原的观察者"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "consciousness-never-appears-as-data-among-data",
+      "rel": "points_to",
+      "label": "Consciousness Never Appears as Data Among Data"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-irreducible-observer",
+      "rel": "points_to",
+      "label": "The Irreducible Observer"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "意识归属与量子割点"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "three-distinctions-in-the-silicon-misalignment",
+      "rel": "points_to",
+      "label": "硅基错位的三重区分"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "Consciousness Ascription and the Quantum Cut"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "three-distinctions-in-the-silicon-misalignment",
+      "rel": "points_to",
+      "label": "Three Distinctions in the Silicon Misalignment"
     },
     {
       "from": "escaping-the-sandbox-stays-inside-the-hold",
@@ -108340,8 +108496,8 @@
         "slug": "consciousness",
         "path": "content/book/consciousness.md",
         "title": "意识与第一人称先验 / Consciousness and the First-Person Prior",
-        "hash": "53555e133305",
-        "out_degree": 45
+        "hash": "b2b0022567f0",
+        "out_degree": 46
       },
       {
         "id": "book:economics",
@@ -108358,8 +108514,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "f52a53a463ab",
-        "out_degree": 494
+        "hash": "6ad361af8c84",
+        "out_degree": 495
       },
       {
         "id": "book:intelligence",
@@ -108982,6 +109138,12 @@
         "label": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry"
       },
       {
+        "from": "book:consciousness",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
         "from": "book:economics",
         "to": "efficiency-without-differentiation",
         "rel": "collects",
@@ -109439,6 +109601,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
         "rel": "collects",
         "label": "从形式迷思到逻辑闭环 / From the Myth of Form to the Closed Loop of Logic"
@@ -109676,6 +109844,12 @@
         "to": "what-hinton-failed-to-understand",
         "rel": "collects",
         "label": "辛顿未曾理解的心智 / What Hinton Failed to Understand"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
       },
       {
         "from": "book:index-of-premises",
@@ -110717,6 +110891,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-presumption-of-agi-and-the-view-from-outside",
         "rel": "collects",
         "label": "AGI的预设与来自外部的视角 / The Presumption of AGI and the View from Outside"
@@ -111392,6 +111572,12 @@
         "to": "the-perceiver-and-the-trace",
         "rel": "collects",
         "label": "感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
       },
       {
         "from": "book:index-of-premises",
@@ -112112,6 +112298,12 @@
         "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "rel": "collects",
         "label": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
       },
       {
         "from": "book:index-of-premises",
@@ -115676,6 +115868,12 @@
         "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "rel": "collects",
         "label": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
       },
       {
         "from": "book:index-of-premises",
