@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-08T05:33:55.619Z",
+    "generated_at": "2026-12-08T07:58:59.604Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -215,7 +215,7 @@
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "59a66237ac24",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "f8b8da084e06",
       "content/posts/residual-control-recedes-to-the-edge.md": "d4bca69dd806",
-      "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md": "de9e418150ad",
+      "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md": "d22443a742fe",
       "content/posts/residual-individualism.md": "a64f093fc7a1",
       "content/posts/restriction-is-a-selective-tax.md": "3ab5c1e56d12",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
@@ -509,7 +509,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "b2b0022567f0",
       "content/book/economics.md": "2d7a7a6f620a",
-      "content/book/index-of-premises.md": "6f54283e8f8e",
+      "content/book/index-of-premises.md": "59d8c746a765",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -525,10 +525,10 @@
     },
     "stats": {
       "posts": 498,
-      "edges": 15796,
-      "unique_directed": 7775,
+      "edges": 15804,
+      "unique_directed": 7779,
       "missing_targets": 0,
-      "one_way": 1919,
+      "one_way": 1923,
       "isolated": 0,
       "posts_with_outbound": 498,
       "book_pages": 16,
@@ -547,7 +547,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 124
+      "in_degree": 125
     },
     {
       "slug": "openness-is-consistency",
@@ -4198,7 +4198,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 124,
+      "in_degree": 125,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -6667,12 +6667,16 @@
       "slug": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
       "path": "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md",
       "title": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion",
-      "hash": "de9e418150ad",
+      "hash": "d22443a742fe",
       "in_degree": 0,
-      "out_degree": 16,
+      "out_degree": 20,
       "links_out": [
+        "individual-choices-as-the-only-causal-levers",
         "the-irreducible-prior-of-decision-and-consequence",
         "price-as-utterance-understanding-as-trade",
+        "the-mirror-handshake-of-power",
+        "the-residue-of-exercise-and-the-stabilization-of-politics",
+        "what-works-is-the-belief",
         "public-spending-does-not-create-capital",
         "mistaking-the-symptom-of-stability-for-its-source",
         "when-the-effect-authors-the-frame",
@@ -10874,7 +10878,7 @@
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
       "hash": "d0134987c1b7",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -11941,7 +11945,7 @@
       "path": "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md",
       "title": "行使的残余与政治的稳定 / The Residue of Exercise and the Stabilization of Politics",
       "hash": "f05119489494",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 5,
       "links_out": [
         "sovereignty-essay",
@@ -13819,7 +13823,7 @@
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
       "hash": "8bbb0fb469cd",
-      "in_degree": 34,
+      "in_degree": 35,
       "out_degree": 32,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -56626,9 +56630,21 @@
     },
     {
       "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
       "to": "the-irreducible-prior-of-decision-and-consequence",
       "rel": "points_to",
       "label": "决策与后果的不可约先验"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
     },
     {
       "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
@@ -56644,6 +56660,24 @@
     },
     {
       "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "权力的镜像握手"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
+      "rel": "points_to",
+      "label": "行使的残余与政治的稳定"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "起作用的是信念"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
       "to": "public-spending-does-not-create-capital",
       "rel": "points_to",
       "label": "公共支出不创造资本"
@@ -56653,6 +56687,24 @@
       "to": "price-as-utterance-understanding-as-trade",
       "rel": "points_to",
       "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "The Mirror Handshake of Power"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
+      "rel": "points_to",
+      "label": "The Residue of Exercise and the Stabilization of Politics"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "What Works Is the Belief"
     },
     {
       "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
@@ -109268,7 +109320,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "6f54283e8f8e",
+        "hash": "59d8c746a765",
         "out_degree": 498
       },
       {

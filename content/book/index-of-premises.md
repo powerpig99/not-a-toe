@@ -5424,8 +5424,8 @@ Revenge presumes that suffering registered after another person's choice is an u
 ### 公共品 / Public Goods
 `经济 / Economic`
 
-公共品理论预设非竞争、难排他的物品须由强制公共筹资维系质量与普遍供给，这在自愿排他面临物理摩擦的共享实体基础设施或历史上稀缺的广播频谱上具备实用价值；一旦保证资金切断自愿支付的双工反馈回路，令行动者将既往因果效果借作闭合地面，未定价残余便经由逆向选择、循环监管与滞后声誉复利累积，这一理论由此到达边界。
+公共品理论预设非竞争、难排他的物品须由强制公共筹资维系质量与普遍供给，这在自愿排他面临物理摩擦的共享实体基础设施或历史上稀缺的广播频谱上具备实用价值；当保证资金——由持续的公众接受固化而非作为独立引擎——切断自愿支付的双工反馈回路，令行动者将既往效果借作闭合地面，未定价残余随之经由自我选择、循环监管与滞后声誉复利累积、直至不可约个体抉择撤回这份接受时，这一理论便到达边界。
 
-Public-goods theory presumes that non-rivalrous, hard-to-exclude goods require compulsory public funding to sustain quality and universal provision, which holds practical utility for shared physical infrastructure or historically scarce broadcast spectrum where voluntary exclusion faces physical friction; it reaches its boundary once guaranteed funding severs voluntary payment's duplex feedback loop, leaving actors to borrow prior causal effects as closed ground while unpriced residuals compound through adverse selection, circular oversight, and lagging reputation.
+Public-goods theory presumes that non-rivalrous, hard-to-exclude goods require compulsory public funding to sustain quality and universal provision, which holds practical utility for shared physical infrastructure or historically scarce broadcast spectrum where voluntary exclusion faces physical friction; it reaches its boundary where guaranteed funding—solidified by continued public acceptance rather than acting as an independent engine—severs voluntary payment's duplex feedback loop, leaving actors to borrow prior effects as closed ground while unpriced residuals compound through self-selection, circular oversight, and lagging reputation until irreducible individual choices withdraw that acceptance.
 
 → [保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion](../../posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion/)
