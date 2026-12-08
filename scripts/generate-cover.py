@@ -6,6 +6,7 @@ Default: Ultra-wide 21:9 aspect ratio (1344x576, ~0.77 MP, 20 steps, ~3 min on M
 """
 
 import argparse
+import math
 import os
 import sys
 from pathlib import Path
@@ -107,7 +108,8 @@ def main():
     print("=== Not-a-ToE Cover Art Generation ===")
     print(f"Target Slug:  {args.slug}")
     print(f"Output File:  {out_path}")
-    print(f"Aspect Ratio: 21:9 ({args.width}x{args.height})")
+    ratio_gcd = math.gcd(args.width, args.height) or 1
+    print(f"Aspect Ratio: {args.width // ratio_gcd}:{args.height // ratio_gcd} ({args.width}x{args.height})")
     print(f"Denoise Steps:{args.steps}")
     print(f"Device:       {device} (bfloat16)")
     print(f"Prompt:\n{prompt}\n")
