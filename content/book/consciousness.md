@@ -58,3 +58,4 @@ The essays in this part explore the hard problem of consciousness, sensing prior
 - [排序的投影与自我意识的退隐 / The Projection of Ranking and the Recession of Self-Awareness](../../posts/the-projection-of-ranking-and-the-recession-of-self-awareness/)
 - [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/)
 - [同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence](../../posts/equal-unobservability-does-not-yield-equivalence/)
+- [真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame](../../posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame/)

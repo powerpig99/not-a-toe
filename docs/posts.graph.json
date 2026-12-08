@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-08T07:58:59.604Z",
+    "generated_at": "2026-12-08T08:22:57.642Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -345,6 +345,7 @@
       "content/posts/the-initial-distinction.md": "b22b4ebc4f7e",
       "content/posts/the-insider-presumption-and-the-causal-inversion-of-reactive-containment.md": "c4013341a276",
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
+      "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md": "6dbd025b4c14",
       "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "63fa2193ecb4",
       "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "a70888fb86b4",
       "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "76705d92b4cb",
@@ -507,9 +508,9 @@
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
-      "content/book/consciousness.md": "b2b0022567f0",
+      "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "2d7a7a6f620a",
-      "content/book/index-of-premises.md": "59d8c746a765",
+      "content/book/index-of-premises.md": "f86fa9875811",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -524,16 +525,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 498,
-      "edges": 15804,
-      "unique_directed": 7779,
+      "posts": 499,
+      "edges": 15826,
+      "unique_directed": 7790,
       "missing_targets": 0,
-      "one_way": 1923,
+      "one_way": 1934,
       "isolated": 0,
-      "posts_with_outbound": 498,
+      "posts_with_outbound": 499,
       "book_pages": 16,
-      "book_edges": 1911,
-      "posts_reached_by_book": 498
+      "book_edges": 1916,
+      "posts_reached_by_book": 499
     }
   },
   "hubs_in": [
@@ -551,7 +552,7 @@
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 109
+      "in_degree": 110
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -563,7 +564,7 @@
     },
     {
       "slug": "no-system-can-be-kept-closed",
-      "in_degree": 80
+      "in_degree": 81
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
@@ -603,7 +604,7 @@
     },
     {
       "slug": "clarity-isnt-a-state-you-arrive-at",
-      "in_degree": 42
+      "in_degree": 43
     },
     {
       "slug": "symptom-and-cause-in-the-narratives-of-progress",
@@ -1847,7 +1848,7 @@
       "path": "content/posts/clarity-isnt-a-state-you-arrive-at.md",
       "title": "清晰不是抵达的终点，而是运动本身 / Clarity Isn't a State You Arrive At. It's the Movement Itself.",
       "hash": "b2def21d59e6",
-      "in_degree": 42,
+      "in_degree": 43,
       "out_degree": 34,
       "links_out": [
         "why-mathematics-can-never-be-solved",
@@ -2825,7 +2826,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "cc7a2a062fba",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 14,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3280,7 +3281,7 @@
       "path": "content/posts/extension-and-shift.md",
       "title": "框内延伸与维度跃迁 / Extension and Shift",
       "hash": "7e04bad69879",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 9,
       "links_out": [
         "extended-cognition-refined",
@@ -4070,7 +4071,7 @@
       "path": "content/posts/how-belief-actually-changes.md",
       "title": "信念如何真正改变 / How Belief Actually Changes",
       "hash": "568917ae28a4",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 24,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -4313,7 +4314,7 @@
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
       "hash": "7882bbab46c7",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 23,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
@@ -5219,7 +5220,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "da575ebd8a52",
-      "in_degree": 80,
+      "in_degree": 81,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -5727,7 +5728,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "de9e7ea03986",
-      "in_degree": 109,
+      "in_degree": 110,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -6989,7 +6990,7 @@
       "path": "content/posts/shared-consciousness-is-intersecting-individualities.md",
       "title": "共享意识是个体性的交集 / Shared Consciousness Is Intersecting Individualities",
       "hash": "468f5aefde9b",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 15,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -10162,6 +10163,29 @@
       ]
     },
     {
+      "id": "post:the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "kind": "post",
+      "slug": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "path": "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md",
+      "title": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame",
+      "hash": "6dbd025b4c14",
+      "in_degree": 0,
+      "out_degree": 11,
+      "links_out": [
+        "the-strongest-belief-of-the-mind",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+        "infinity-within-the-seat",
+        "shared-consciousness-is-intersecting-individualities",
+        "the-source-of-shared-change",
+        "the-reality-distortion-field-inverts-the-baseline",
+        "how-belief-actually-changes",
+        "extension-and-shift",
+        "no-system-can-be-kept-closed",
+        "openness-is-consistency",
+        "clarity-isnt-a-state-you-arrive-at"
+      ]
+    },
+    {
       "id": "post:the-inversion-of-reading-and-the-order-of-inference",
       "kind": "post",
       "slug": "the-inversion-of-reading-and-the-order-of-inference",
@@ -11800,7 +11824,7 @@
       "path": "content/posts/the-reality-distortion-field-inverts-the-baseline.md",
       "title": "现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline",
       "hash": "0a62afd40801",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 24,
       "links_out": [
         "the-reality-distortion-field-names-the-closed-map",
@@ -12635,7 +12659,7 @@
       "path": "content/posts/the-source-of-shared-change.md",
       "title": "共同改变的本源 / The Source of Shared Change",
       "hash": "2f5a78b035c6",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 27,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
@@ -12710,7 +12734,7 @@
       "path": "content/posts/the-strongest-belief-of-the-mind.md",
       "title": "心智最坚固的信念 / The Strongest Belief of the Mind",
       "hash": "28803b7cc924",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 22,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -79693,6 +79717,138 @@
       "label": "Writing Without the Image"
     },
     {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "the-strongest-belief-of-the-mind",
+      "rel": "points_to",
+      "label": "心智最坚固的信念"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "the-strongest-belief-of-the-mind",
+      "rel": "points_to",
+      "label": "The Strongest Belief of the Mind"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "座位之内的无限进程"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "shared-consciousness-is-intersecting-individualities",
+      "rel": "points_to",
+      "label": "共享意识是个体性的交集"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "Infinity Within the Seat"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "shared-consciousness-is-intersecting-individualities",
+      "rel": "points_to",
+      "label": "Shared Consciousness Is Intersecting Individualities"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "the-source-of-shared-change",
+      "rel": "points_to",
+      "label": "共同改变的本源"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "the-source-of-shared-change",
+      "rel": "points_to",
+      "label": "The Source of Shared Change"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "the-reality-distortion-field-inverts-the-baseline",
+      "rel": "points_to",
+      "label": "现实扭曲力场颠倒了基线"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "the-reality-distortion-field-inverts-the-baseline",
+      "rel": "points_to",
+      "label": "The Reality Distortion Field Inverts the Baseline"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "how-belief-actually-changes",
+      "rel": "points_to",
+      "label": "信念如何真正改变"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "how-belief-actually-changes",
+      "rel": "points_to",
+      "label": "How Belief Actually Changes"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "extension-and-shift",
+      "rel": "points_to",
+      "label": "框内延伸与维度跃迁"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "extension-and-shift",
+      "rel": "points_to",
+      "label": "Extension and Shift"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "clarity-isnt-a-state-you-arrive-at",
+      "rel": "points_to",
+      "label": "清晰不是抵达的终点，而是运动本身"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
+    },
+    {
+      "from": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "to": "clarity-isnt-a-state-you-arrive-at",
+      "rel": "points_to",
+      "label": "Clarity Isn't a State You Arrive At. It's the Movement Itself."
+    },
+    {
       "from": "the-inversion-of-reading-and-the-order-of-inference",
       "to": "the-invisible-observer-and-the-delusion-of-lossless-transmission",
       "rel": "points_to",
@@ -109302,8 +109458,8 @@
         "slug": "consciousness",
         "path": "content/book/consciousness.md",
         "title": "意识与第一人称先验 / Consciousness and the First-Person Prior",
-        "hash": "b2b0022567f0",
-        "out_degree": 46
+        "hash": "fbc76d97877e",
+        "out_degree": 47
       },
       {
         "id": "book:economics",
@@ -109320,8 +109476,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "59d8c746a765",
-        "out_degree": 498
+        "hash": "f86fa9875811",
+        "out_degree": 499
       },
       {
         "id": "book:intelligence",
@@ -109948,6 +110104,12 @@
         "to": "equal-unobservability-does-not-yield-equivalence",
         "rel": "collects",
         "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
+        "from": "book:consciousness",
+        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+        "rel": "collects",
+        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
       },
       {
         "from": "book:economics",
@@ -115417,6 +115579,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+        "rel": "collects",
+        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "openness-is-consistency",
         "rel": "collects",
         "label": "开放即一致 / Openness Is Consistency"
@@ -115450,6 +115618,12 @@
         "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "rel": "collects",
         "label": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+        "rel": "collects",
+        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
       },
       {
         "from": "book:index-of-premises",
@@ -117415,6 +117589,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+        "rel": "collects",
+        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-closed-loop-of-representation",
         "rel": "collects",
         "label": "表征的闭环 / The Closed Loop of Representation"
@@ -118648,6 +118828,12 @@
         "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
         "rel": "collects",
         "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+        "rel": "collects",
+        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
       },
       {
         "from": "book:intelligence",
