@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-08T04:50:11.296Z",
+    "generated_at": "2026-12-08T05:33:55.619Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -215,6 +215,7 @@
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "59a66237ac24",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "f8b8da084e06",
       "content/posts/residual-control-recedes-to-the-edge.md": "d4bca69dd806",
+      "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md": "de9e418150ad",
       "content/posts/residual-individualism.md": "a64f093fc7a1",
       "content/posts/restriction-is-a-selective-tax.md": "3ab5c1e56d12",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
@@ -507,8 +508,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "b2b0022567f0",
-      "content/book/economics.md": "8ced50ffb7db",
-      "content/book/index-of-premises.md": "dc446065a51c",
+      "content/book/economics.md": "2d7a7a6f620a",
+      "content/book/index-of-premises.md": "6f54283e8f8e",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -523,16 +524,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 497,
-      "edges": 15764,
-      "unique_directed": 7759,
+      "posts": 498,
+      "edges": 15796,
+      "unique_directed": 7775,
       "missing_targets": 0,
-      "one_way": 1903,
+      "one_way": 1919,
       "isolated": 0,
-      "posts_with_outbound": 497,
+      "posts_with_outbound": 498,
       "book_pages": 16,
-      "book_edges": 1903,
-      "posts_reached_by_book": 497
+      "book_edges": 1911,
+      "posts_reached_by_book": 498
     }
   },
   "hubs_in": [
@@ -904,7 +905,7 @@
       "path": "content/posts/accelerating-replacement-and-image-lag.md",
       "title": "加速替换与形象滞后 / Accelerating Replacement and Image Lag",
       "hash": "f0d453305ff4",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 22,
       "links_out": [
         "the-scaffolding-that-keeps-growing",
@@ -2666,7 +2667,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "da2406415fe5",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 12,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -5004,7 +5005,7 @@
       "path": "content/posts/mistaking-the-symptom-of-stability-for-its-source.md",
       "title": "把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source",
       "hash": "939da9977393",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 13,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -5053,7 +5054,7 @@
       "path": "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md",
       "title": "道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom",
       "hash": "641da734cd65",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 18,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -5098,7 +5099,7 @@
       "path": "content/posts/name-negation-tendency.md",
       "title": "名称背反倾向 / The Name-Negation Tendency",
       "hash": "50d1fa7c8afd",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 5,
       "links_out": [
         "differentiation-and-the-appearance-of-negation",
@@ -5476,7 +5477,7 @@
       "path": "content/posts/observation-lag-and-the-inversion-of-optionality.md",
       "title": "观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality",
       "hash": "260873cc62a0",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 16,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -6321,7 +6322,7 @@
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
       "hash": "754a7606fb59",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 22,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -6408,7 +6409,7 @@
       "path": "content/posts/public-spending-does-not-create-capital.md",
       "title": "公共支出不创造资本 / Public Spending Does Not Create Capital",
       "hash": "6d85f20bfa83",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 20,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -6658,6 +6659,34 @@
         "the-flywheel-of-the-mind",
         "technology-is-residual-of-human-compounding",
         "hardware-locality-is-not-the-information-boundary"
+      ]
+    },
+    {
+      "id": "post:residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "kind": "post",
+      "slug": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "path": "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md",
+      "title": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion",
+      "hash": "de9e418150ad",
+      "in_degree": 0,
+      "out_degree": 16,
+      "links_out": [
+        "the-irreducible-prior-of-decision-and-consequence",
+        "price-as-utterance-understanding-as-trade",
+        "public-spending-does-not-create-capital",
+        "mistaking-the-symptom-of-stability-for-its-source",
+        "when-the-effect-authors-the-frame",
+        "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "the-tide-of-residual-error-and-the-competitive-correction",
+        "the-risk-is-the-belief-in-oversight-itself",
+        "sovereignty-belief-and-regulatory-structures",
+        "name-negation-tendency",
+        "moral-language-dilutes-the-feedback-that-scales-freedom",
+        "accelerating-replacement-and-image-lag",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "observation-lag-and-the-inversion-of-optionality",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "the-orthogonal-refusal"
       ]
     },
     {
@@ -7074,7 +7103,7 @@
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
       "hash": "21b398f86e8f",
-      "in_degree": 36,
+      "in_degree": 37,
       "out_degree": 31,
       "links_out": [
         "hassabis-frontier-agi-premise",
@@ -10316,7 +10345,7 @@
       "path": "content/posts/the-irreducible-prior-of-decision-and-consequence.md",
       "title": "决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence",
       "hash": "8b9baa73bc04",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 7,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -10524,7 +10553,7 @@
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
       "hash": "6ff28be127c3",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 15,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
@@ -11284,7 +11313,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 35,
+      "in_degree": 36,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -12136,7 +12165,7 @@
       "path": "content/posts/the-risk-is-the-belief-in-oversight-itself.md",
       "title": "风险在于对监管本身的迷信 / The Risk Is the Belief in Oversight Itself",
       "hash": "5528957ac596",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 26,
       "links_out": [
         "closed-reality-in-benchmark-maxing",
@@ -12845,7 +12874,7 @@
       "path": "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md",
       "title": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction",
       "hash": "557595ec8218",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 15,
       "links_out": [
         "when-malfunction-is-scored-as-intelligence",
@@ -13255,7 +13284,7 @@
       "path": "content/posts/the-welfare-state-illusion-cost-diffusion-and-agency-atrophy.md",
       "title": "福利国家的幻象 / The Welfare State Illusion",
       "hash": "55fcc991149f",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 12,
       "links_out": [
         "residual-individualism",
@@ -13984,7 +14013,7 @@
       "path": "content/posts/when-the-effect-authors-the-frame.md",
       "title": "当效果主宰了框架的叙事 / When the Effect Authors the Frame",
       "hash": "42b3834829db",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 18,
       "links_out": [
         "emotional-support-as-causal-interference",
@@ -56594,6 +56623,198 @@
       "to": "hardware-locality-is-not-the-information-boundary",
       "rel": "points_to",
       "label": "Hardware Locality Is Not the Information Boundary"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-irreducible-prior-of-decision-and-consequence",
+      "rel": "points_to",
+      "label": "决策与后果的不可约先验"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-irreducible-prior-of-decision-and-consequence",
+      "rel": "points_to",
+      "label": "The Irreducible Prior of Decision and Consequence"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "价格是言说，理解是交易"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "public-spending-does-not-create-capital",
+      "rel": "points_to",
+      "label": "公共支出不创造资本"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "public-spending-does-not-create-capital",
+      "rel": "points_to",
+      "label": "Public Spending Does Not Create Capital"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "把稳定的症状当作稳定的来源"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "when-the-effect-authors-the-frame",
+      "rel": "points_to",
+      "label": "当效果主宰了框架的叙事"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "when-the-effect-authors-the-frame",
+      "rel": "points_to",
+      "label": "When the Effect Authors the Frame"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "福利国家的幻象"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "The Welfare State Illusion"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-tide-of-residual-error-and-the-competitive-correction",
+      "rel": "points_to",
+      "label": "残余误差的潮汐与竞争性校正"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-tide-of-residual-error-and-the-competitive-correction",
+      "rel": "points_to",
+      "label": "The Tide of Residual Error and the Competitive Correction"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-risk-is-the-belief-in-oversight-itself",
+      "rel": "points_to",
+      "label": "风险在于对监管本身的迷信"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "主权、信念与规制结构的生成"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "name-negation-tendency",
+      "rel": "points_to",
+      "label": "名称背反倾向"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-risk-is-the-belief-in-oversight-itself",
+      "rel": "points_to",
+      "label": "The Risk Is the Belief in Oversight Itself"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "name-negation-tendency",
+      "rel": "points_to",
+      "label": "The Name-Negation Tendency"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "rel": "points_to",
+      "label": "道德语言稀释自由复利的反馈"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "rel": "points_to",
+      "label": "Moral Language Dilutes the Feedback That Scales Freedom"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "加速替换与形象滞后"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "观察滞后与选择权的倒置"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "Accelerating Replacement and Image Lag"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "Observation Lag and the Inversion of Optionality"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
     },
     {
       "from": "residual-individualism",
@@ -109038,8 +109259,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "8ced50ffb7db",
-        "out_degree": 40
+        "hash": "2d7a7a6f620a",
+        "out_degree": 41
       },
       {
         "id": "book:index-of-premises",
@@ -109047,8 +109268,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "dc446065a51c",
-        "out_degree": 497
+        "hash": "6f54283e8f8e",
+        "out_degree": 498
       },
       {
         "id": "book:intelligence",
@@ -109915,6 +110136,12 @@
         "to": "surplus-local-gradients-and-moral-compensation",
         "rel": "collects",
         "label": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation"
+      },
+      {
+        "from": "book:economics",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
       },
       {
         "from": "book:index-of-premises",
@@ -112708,6 +112935,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "rel": "collects",
         "label": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations"
@@ -113998,6 +114231,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang",
         "rel": "collects",
         "label": "“知道自己不知道”是一种修辞假象 / Knowing That You Don't Know Is a Rhetorical Illusion"
@@ -114403,6 +114642,12 @@
         "to": "the-irreducible-prior-of-decision-and-consequence",
         "rel": "collects",
         "label": "决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
       },
       {
         "from": "book:index-of-premises",
@@ -114973,6 +115218,12 @@
         "to": "the-moral-high-ground-cannot-substitute-for-positioning",
         "rel": "collects",
         "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
       },
       {
         "from": "book:index-of-premises",
@@ -115819,6 +116070,12 @@
         "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "rel": "collects",
         "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
       },
       {
         "from": "book:index-of-premises",
@@ -118204,6 +118461,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "carbon-form-as-residual-path-silicon-as-extension",
         "rel": "collects",
         "label": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension"
@@ -118327,6 +118590,12 @@
         "to": "the-suspension-of-curiosity-toward-those-closest",
         "rel": "collects",
         "label": "对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "rel": "collects",
+        "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
       },
       {
         "from": "book:intelligence",
