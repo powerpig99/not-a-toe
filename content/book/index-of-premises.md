@@ -1030,9 +1030,9 @@ The Dunning–Kruger effect presumes that the gap between confidence and compete
 ### 有效市场假说 / Efficient Market Hypothesis
 `经济 / Economic`
 
-有效市场假说预设市场价格会迅速吸收并反映一切可得信息，作为实用基准避免依赖陈旧、广为传播的公共信号时有用，因为竞争中心会迅速重新推导这类信号并收窄落差；当信息对称被当作已达成的均衡时，它便到达了边界，因为借由价格发现实现价值会消耗那道资助并激励不可逆发现做功本身的落差，同时活的中心持续注入新的独立变量，其不可抵消的残余从内部不断更新不对称。
+有效市场假说预设市场价格会迅速吸收并反映一切可得信息，作为实用基准避免依赖陈旧、广为传播的公共信号时有用，因为竞争中心会迅速重新推导这类信号并收窄落差；当信息对称被当作已达成的均衡时，它便到达了边界，因为借由价格发现实现价值会消耗落差，使发现本身不可逆的因果步进失去资助与激励，同时活的中心持续注入新的独立变量，其不可抵消的残余从内部不断更新不对称。
 
-The Efficient Market Hypothesis presumes that market prices rapidly absorb and reflect all available information, which is of use as a practical benchmark against relying on stale, widely disseminated public signals that competing centers quickly re-derive and narrow; it reaches its boundary when informational symmetry is treated as an attained equilibrium, since realizing value through price discovery consumes the differential that funds and incentivizes the irreversible work of discovery itself, while living centers continuously inject fresh independent variables whose non-cancelling residual renews asymmetry from within.
+The Efficient Market Hypothesis presumes that market prices rapidly absorb and reflect all available information, which is of use as a practical benchmark against relying on stale, widely disseminated public signals that competing centers quickly re-derive and narrow; it reaches its boundary when informational symmetry is treated as an attained equilibrium, since realizing value through price discovery consumes the differential that funds and incentivizes the irreversible causal steps of discovery itself, while living centers continuously inject fresh independent variables whose non-cancelling residual renews asymmetry from within.
 
 → [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 

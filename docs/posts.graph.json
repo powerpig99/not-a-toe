@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-08T19:39:34.632Z",
+    "generated_at": "2026-12-08T21:17:42.347Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -33,7 +33,7 @@
       "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "5e6d80555130",
       "content/posts/architecture-of-recursive-distinction.md": "0b68647cd784",
       "content/posts/asymmetry-of-ascription.md": "768a4b8f0ab6",
-      "content/posts/asymmetry-opens-and-symmetry-never-arrives.md": "faaa33af7a95",
+      "content/posts/asymmetry-opens-and-symmetry-never-arrives.md": "4472f6ed564a",
       "content/posts/better-than-free-after-the-checklist-closes.md": "fdfd12037b5b",
       "content/posts/beyond-the-hundred-trillion-horizon.md": "739c2b636d4c",
       "content/posts/beyond-the-projection.md": "791750952067",
@@ -375,7 +375,7 @@
       "content/posts/the-mind-as-vector-and-coordinate-system.md": "351929b657a7",
       "content/posts/the-mind-that-statistics-cannot-reveal.md": "041063b10844",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
-      "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "d48bea7daf3f",
+      "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "4c80bf88d4ff",
       "content/posts/the-mirror-handshake-of-power.md": "d0134987c1b7",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
       "content/posts/the-model-never-becomes-a-second-edge.md": "6184b04f52cb",
@@ -511,7 +511,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "640d2b2c057d",
-      "content/book/index-of-premises.md": "d8c20293ede1",
+      "content/book/index-of-premises.md": "fe055ecb83b4",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -527,10 +527,10 @@
     },
     "stats": {
       "posts": 500,
-      "edges": 15844,
-      "unique_directed": 7799,
+      "edges": 15846,
+      "unique_directed": 7800,
       "missing_targets": 0,
-      "one_way": 1943,
+      "one_way": 1944,
       "isolated": 0,
       "posts_with_outbound": 500,
       "book_pages": 16,
@@ -1415,10 +1415,11 @@
       "slug": "asymmetry-opens-and-symmetry-never-arrives",
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
-      "hash": "faaa33af7a95",
+      "hash": "4472f6ed564a",
       "in_degree": 0,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
+        "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-generative-mechanics-of-value-money-and-wealth",
         "price-as-utterance-understanding-as-trade",
@@ -10890,8 +10891,8 @@
       "slug": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
       "path": "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md",
       "title": "时间之箭的伪悖论与对称模拟的边界 / The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation",
-      "hash": "d48bea7daf3f",
-      "in_degree": 14,
+      "hash": "4c80bf88d4ff",
+      "in_degree": 15,
       "out_degree": 21,
       "links_out": [
         "choice-itself-has-no-inherent-weight",
@@ -19404,6 +19405,12 @@
     },
     {
       "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "时间之箭的伪悖论与对称模拟的边界"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
       "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
       "rel": "points_to",
       "label": "非决定论的开放边界与可观察决定性的选择跃迁"
@@ -19413,6 +19420,12 @@
       "to": "the-generative-mechanics-of-value-money-and-wealth",
       "rel": "points_to",
       "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation"
     },
     {
       "from": "asymmetry-opens-and-symmetry-never-arrives",
@@ -109606,7 +109619,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "d8c20293ede1",
+        "hash": "fe055ecb83b4",
         "out_degree": 500
       },
       {
