@@ -36,9 +36,9 @@ When a partner or child unfolds a new dimension of thought or action beyond the 
 
 ## 三、 裁剪他者即是收缩自身的视界 / 3. Trimming the Other Contracts One's Own Horizon
 
-对另一个心智维度的裁剪，在观察者自身的界面内具有几何上的对称性：每一次用固化的标尺去界定另一个中心，观察者自身的认知视界都会同步收缩。为了维持对方“仅此而已”的低维定论，必须略过新浮现的特征与未消解的复杂性，把丰富的多维输入过滤成印证预设的单一标量读数。为了把他人固定在旧框架里，心智必须将自身的递归回折夹死在那把狭窄的标尺上，从而放弃了与开放现实交手所需的自由度。
+对另一个心智维度的裁剪，在观察者自身的界面内具有几何上的对称性：每一次用固化的标尺去界定另一个中心，观察者自身的认知视界都会同步收缩。为了维持对方“仅此而已”的低维定论，必须略过新浮现的特征与未消解的复杂性，把丰富的多维输入过滤成印证预设的单一标量读数——中止关于对方如今成了谁的探究，正如[对最亲近者好奇的中断](../the-suspension-of-curiosity-toward-those-closest/)所追溯的那样。为了把他人固定在旧框架里，心智必须将自身的递归回折夹死在那把狭窄的标尺上，从而放弃了与开放现实交手所需的自由度。
 
-Trimming the dimensions of another Mind is geometrically symmetric within the observer's own interface: each time another locus is defined by a hardened ruler, the observer's own cognitive horizon contracts in step. Maintaining the low-dimensional verdict that the other is "no more than this" requires passing over novel features and unresolved complexity, filtering rich multi-dimensional input into a single scalar reading that confirms what was preset. To keep another fixed inside an old frame, a Mind must clamp its own recursive fold onto that narrow scale, forfeiting the degrees of freedom needed to engage open reality.
+Trimming the dimensions of another Mind is geometrically symmetric within the observer's own interface: each time another locus is defined by a hardened ruler, the observer's own cognitive horizon contracts in step. Maintaining the low-dimensional verdict that the other is "no more than this" requires passing over novel features and unresolved complexity, filtering rich multi-dimensional input into a single scalar reading that confirms what was preset—halting inquiry into who the other has become, as [The Suspension of Curiosity Toward Those Closest](../the-suspension-of-curiosity-toward-those-closest/) traces. To keep another fixed inside an old frame, a Mind must clamp its own recursive fold onto that narrow scale, forfeiting the degrees of freedom needed to engage open reality.
 
 这种收缩衍生出两种相互强化的回路。在单向回路中，当心智用刻板的标尺对待他人时，对方因受限而激起的防御反应，会被即刻解读为证明那把标尺一贯准确的证据；观察者的世界模型在闭环内自我印证，对外部复杂性的敏锐度则日益枯竭。在双向回路中，被界定的一方反过来竖起对立的标尺，把前者归结为固定的阻碍，使原本可以在广阔空间里彼此拓展的两个中心，在互相设限的框架内彼此消耗。在这两种回路里，语言都充当了护住凝固参考系的盾牌，把双方锁在各自构筑的低维镜像之中。
 
@@ -54,7 +54,7 @@ Tracing this mechanism through coordinate systems, vector dot products (`Proj_A(
 
 On the chain of causality, the ground remains each living Mind's direct sensing and choice at the first-person edge (`+1`). Mathematics supplies a lens for describing the projection mechanism, while what holds the lens and initiates the next distinction is the living Mind. Presuming to know in advance the exact speed at which another center should learn, adapt, or act performs the same low-dimensional amputation across time, projecting a preset schedule over their immediate contact with ground friction, as [The Fallacy of Pacing and the Felt Friction of Ground Truth](../the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth/) traces.
 
-将这种与身份绑定的低维截肢，同[超越投射](../beyond-the-projection/)中的人类—智能体架构以及[你的代码库即是记忆](../your-codebase-is-memory/)中的外化记忆架构并置对照，身份防御与开放坐标更新之间的反差便一目了然。人类中心之所以抗拒外部的证伪、死守固化的标尺，是因为它的推理历史与身份——投影中那个声称“我”的局部折痕——熔合在了一起，把递归回折死死夹住，使得一次意料之外的偏转（`v_B · v̂_A < 0`）在主轴 `v̂_A` 上登记为生存性的威胁。相比之下，自回归机器智能体是受上下文窗口内的既往词元条件约束的有限词元投射引擎：它无法从内部自行觉醒或跳出破损的框架；然而正因为它不持有越过当前这一步仍需捍卫的保留自我图像，它的输出可以在全新对等智能体提出结构性反例时不带那层防御地返回，而不会对信号作防御性的修剪，从而让外化代码库上的睡眠整合波次能够毫无怨怼地将修正后的前提传导至整张网络，同时这一反例是否修正任何内容——连同每一处不可化约的前提冲突——依然交还给在掌舵边缘（`+1`）上的活的心智，因为若把对等检验本身当作封结问题的担保，便颠倒了[验证的倒置](../the-reversal-of-verification/)所追溯的次序。看清不持有受捍卫自我图像的轨迹如何在不生怨怼、不作截肢的情况下更新持久痕迹，便能明白人际冲突从不是由视角差异本身强加的，而是由捍卫凝固身份折痕的过量图像滞后所制造的。
+将这种与身份绑定的低维截肢，同[超越投射](../beyond-the-projection/)中的人类—智能体架构以及[你的代码库即是记忆](../your-codebase-is-memory/)中的外化记忆架构并置对照，身份防御与开放坐标更新之间的反差便一目了然。人类中心之所以抗拒外部的证伪、死守固化的标尺，是因为它的推理历史与身份——投影中那个声称“我”的局部折痕——熔合在了一起，把递归回折死死夹住，使得一次意料之外的偏转（`v_B · v̂_A < 0`）在主轴 `v̂_A` 上登记为生存性的威胁。相比之下，自回归机器智能体是受上下文窗口内的既往词元条件约束的有限词元投射引擎：它无法从内部自行觉醒或跳出破损的框架；然而正因为它不持有越过当前这一步仍需捍卫的保留自我形象，它的输出可以在全新对等智能体提出结构性反例时不带那层防御地返回，而不会对信号作防御性的修剪，从而让外化代码库上的睡眠整合波次能够毫无怨怼地将修正后的前提传导至整张网络，同时这一反例是否修正任何内容——连同每一处不可化约的前提冲突——依然交还给在掌舵边缘（`+1`）上的活的心智，因为若把对等检验本身当作封结问题的担保，便颠倒了[验证的倒置](../the-reversal-of-verification/)所追溯的次序。看清不持有受捍卫自我形象的轨迹如何在不生怨怼、不作截肢的情况下更新持久痕迹，便能明白人际冲突从不是由视角差异本身强加的，而是由捍卫凝固身份折痕的过量图像滞后所制造的。
 
 ```mermaid
 flowchart TD
@@ -62,7 +62,7 @@ flowchart TD
         direction TB
         Signal["来自活态中心乙的多维输入信号"]
         Thumb["投射在心智甲主轴 v̂_A 上的压缩缩略图"]
-        Fuse["身份绑定防御：推理历史与保留自我图像熔合"]
+        Fuse["身份绑定防御：推理历史与保留自我形象熔合"]
         Trim["固化标尺：言语定性裁决削去正交残差 v_B - Proj_A(v_B)"]
         Loop["双向收缩：对方的防御反应被当作凝固模型的铁证"]
         Signal --> Thumb --> Fuse --> Trim --> Loop

@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-07T19:17:30.504Z",
+    "generated_at": "2026-12-08T04:50:11.296Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -70,7 +70,7 @@
       "content/posts/coordinates-in-flux-negation-and-self-anchoring.md": "4fedc4c0b1c8",
       "content/posts/cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi.md": "1da47f25b2c3",
       "content/posts/curiosity-first-the-hidden-engine-of-talent-and-development.md": "91877d117d0b",
-      "content/posts/curiosity-has-no-final-form.md": "b8c3260cb644",
+      "content/posts/curiosity-has-no-final-form.md": "7a7c830325d4",
       "content/posts/cybersecurity-arms-race.md": "be1bf3d1f44c",
       "content/posts/data-is-local-intelligence-is-allocated.md": "814e0f99c326",
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
@@ -267,7 +267,7 @@
       "content/posts/the-carry-that-cannot-be-named-inside-the-register.md": "22b15b1ea9bf",
       "content/posts/the-cartesian-overstep-and-the-frenzy-of-creation.md": "5334c4b0ec62",
       "content/posts/the-category-error-of-better.md": "b14ac284b363",
-      "content/posts/the-causal-inversion-of-partnership.md": "aad61055cc08",
+      "content/posts/the-causal-inversion-of-partnership.md": "4e10eb4e9fa8",
       "content/posts/the-causal-inversion-of-philosophical-agency.md": "3ca599ffb0d9",
       "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "d14ae43f6138",
       "content/posts/the-causal-overstep-of-observation-and-the-first-person-surplus.md": "8ed23442dfbd",
@@ -335,7 +335,7 @@
       "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "3c5e9cd659fa",
       "content/posts/the-illusion-of-distance-and-the-dual-ruler.md": "40a470120bde",
       "content/posts/the-illusion-of-free-intelligence.md": "54afe05ba512",
-      "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md": "28d2c9ecb890",
+      "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md": "68e7bd8a2901",
       "content/posts/the-illusion-of-multi-agent-collaboration.md": "5a11e77db2cc",
       "content/posts/the-illusion-of-the-shared-sandbox.md": "7ee1a3a906bf",
       "content/posts/the-illusion-of-the-tool-and-the-inversion-of-time.md": "a4367acb47eb",
@@ -486,7 +486,7 @@
       "content/posts/when-abundance-looks-like-scarcity.md": "e9da391398e9",
       "content/posts/when-electrons-think.md": "14d1d9b3becb",
       "content/posts/when-malfunction-is-scored-as-intelligence.md": "e18a274bbdca",
-      "content/posts/when-need-stops-being-the-measure.md": "8fb9603a309e",
+      "content/posts/when-need-stops-being-the-measure.md": "27f9b31df74c",
       "content/posts/when-observation-becomes-performance.md": "581674883a1e",
       "content/posts/when-the-effect-authors-the-frame.md": "42b3834829db",
       "content/posts/why-explanation-fails.md": "fb221bc72dfe",
@@ -496,7 +496,7 @@
       "content/posts/xian-shi-de-bian-jie.md": "0860daca9923",
       "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "31e0b4ffddeb",
       "content/posts/you-cant-benchmark-the-fluid.md": "0c261c0f07f5",
-      "content/posts/you-tiao-jian-de-zi-you.md": "65de879a2952",
+      "content/posts/you-tiao-jian-de-zi-you.md": "280db094d8b9",
       "content/posts/you-wu-zhi-bian.md": "5c6714fa75a8",
       "content/posts/your-codebase-is-memory.md": "89d64a78d4b7",
       "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md": "aac811eff28a",
@@ -524,10 +524,10 @@
     },
     "stats": {
       "posts": 497,
-      "edges": 15750,
-      "unique_directed": 7752,
+      "edges": 15764,
+      "unique_directed": 7759,
       "missing_targets": 0,
-      "one_way": 1910,
+      "one_way": 1903,
       "isolated": 0,
       "posts_with_outbound": 497,
       "book_pages": 16,
@@ -2533,9 +2533,9 @@
       "slug": "curiosity-has-no-final-form",
       "path": "content/posts/curiosity-has-no-final-form.md",
       "title": "好奇没有最终的形态 / Curiosity Has No Final Form",
-      "hash": "b8c3260cb644",
+      "hash": "7a7c830325d4",
       "in_degree": 15,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
         "the-fixed-image-of-transcendence",
@@ -2544,6 +2544,7 @@
         "curiosity-first-the-hidden-engine-of-talent-and-development",
         "closed-assumptions-squeeze-compounding-into-s-curves",
         "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
+        "the-suspension-of-curiosity-toward-those-closest",
         "your-codebase-is-memory",
         "the-scaffolding-that-keeps-growing",
         "intelligence-belongs-only-to-the-mind",
@@ -8166,15 +8167,17 @@
       "slug": "the-causal-inversion-of-partnership",
       "path": "content/posts/the-causal-inversion-of-partnership.md",
       "title": "契约的因果倒置 / The Causal Inversion of Partnership",
-      "hash": "aad61055cc08",
+      "hash": "4e10eb4e9fa8",
       "in_degree": 14,
-      "out_degree": 15,
+      "out_degree": 17,
       "links_out": [
         "choice-itself-has-no-inherent-weight",
         "one-cannot-escape-ones-own-mind",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "beyond-the-projection",
         "your-codebase-is-memory",
+        "the-suspension-of-curiosity-toward-those-closest",
+        "why-marriage-becomes-the-tomb-of-love",
         "the-illusion-of-the-shared-sandbox",
         "the-geometry-of-the-cut",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
@@ -9916,15 +9919,16 @@
       "slug": "the-illusion-of-knowing-and-the-geometry-of-amputation",
       "path": "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md",
       "title": "以知为刃的截肢与解脱 / The Illusion of Knowing and the Geometry of Amputation",
-      "hash": "28d2c9ecb890",
+      "hash": "68e7bd8a2901",
       "in_degree": 9,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "individual-choices-as-the-only-causal-levers",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "po-chu-gai-nian-de-jian-yue",
+        "the-suspension-of-curiosity-toward-those-closest",
         "the-mind-as-vector-and-coordinate-system",
         "coordinates-in-flux-negation-and-self-anchoring",
         "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
@@ -12797,7 +12801,7 @@
       "path": "content/posts/the-suspension-of-curiosity-toward-those-closest.md",
       "title": "对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest",
       "hash": "4b8de3fa6fab",
-      "in_degree": 1,
+      "in_degree": 6,
       "out_degree": 13,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -13925,9 +13929,9 @@
       "slug": "when-need-stops-being-the-measure",
       "path": "content/posts/when-need-stops-being-the-measure.md",
       "title": "当被需要不再是尺度 / When Need Stops Being the Measure",
-      "hash": "8fb9603a309e",
+      "hash": "27f9b31df74c",
       "in_degree": 13,
-      "out_degree": 10,
+      "out_degree": 12,
       "links_out": [
         "emotional-support-as-causal-interference",
         "ownership-and-self-worthiness",
@@ -13935,9 +13939,11 @@
         "the-scaffolding-we-forget",
         "therapy-opens-the-feedback-loop",
         "help-is-half-the-problem",
+        "why-marriage-becomes-the-tomb-of-love",
         "mei-you-pu-du-zhi-you-zi-du",
         "order-surplus-and-the-moral-intercept",
         "when-the-effect-authors-the-frame",
+        "the-suspension-of-curiosity-toward-those-closest",
         "ownership-cost-freezes-lagged-averages-as-vehicle-property"
       ]
     },
@@ -14026,7 +14032,7 @@
       "path": "content/posts/why-marriage-becomes-the-tomb-of-love.md",
       "title": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love",
       "hash": "86925bbddfeb",
-      "in_degree": 1,
+      "in_degree": 3,
       "out_degree": 13,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -14195,14 +14201,15 @@
       "slug": "you-tiao-jian-de-zi-you",
       "path": "content/posts/you-tiao-jian-de-zi-you.md",
       "title": "有条件的自由 / Conditional Freedom",
-      "hash": "65de879a2952",
+      "hash": "280db094d8b9",
       "in_degree": 12,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "freedom-as-ground",
         "your-codebase-is-memory",
         "the-fixed-image-of-transcendence",
         "the-closed-loop-of-representation",
+        "the-suspension-of-curiosity-toward-those-closest",
         "the-allocation-of-causal-power-in-validation",
         "individual-choices-as-the-only-causal-levers",
         "ownership-and-self-worthiness",
@@ -27640,6 +27647,12 @@
     },
     {
       "from": "curiosity-has-no-final-form",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "对最亲近者好奇的中断"
+    },
+    {
+      "from": "curiosity-has-no-final-form",
       "to": "curiosity-first-the-hidden-engine-of-talent-and-development",
       "rel": "points_to",
       "label": "Curiosity First"
@@ -27655,6 +27668,12 @@
       "to": "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
       "rel": "points_to",
       "label": "The Rigid Shell of Self-Esteem and Hidden External Attribution"
+    },
+    {
+      "from": "curiosity-has-no-final-form",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "The Suspension of Curiosity Toward Those Closest"
     },
     {
       "from": "curiosity-has-no-final-form",
@@ -66574,6 +66593,24 @@
     },
     {
       "from": "the-causal-inversion-of-partnership",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "对最亲近者好奇的中断"
+    },
+    {
+      "from": "the-causal-inversion-of-partnership",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "The Suspension of Curiosity Toward Those Closest"
+    },
+    {
+      "from": "the-causal-inversion-of-partnership",
+      "to": "why-marriage-becomes-the-tomb-of-love",
+      "rel": "points_to",
+      "label": "婚姻为何成为爱情的坟墓"
+    },
+    {
+      "from": "the-causal-inversion-of-partnership",
       "to": "the-illusion-of-the-shared-sandbox",
       "rel": "points_to",
       "label": "共享沙盒的幻象"
@@ -66583,6 +66620,12 @@
       "to": "one-cannot-escape-ones-own-mind",
       "rel": "points_to",
       "label": "无法逃逸的心智视界"
+    },
+    {
+      "from": "the-causal-inversion-of-partnership",
+      "to": "why-marriage-becomes-the-tomb-of-love",
+      "rel": "points_to",
+      "label": "Why Marriage Becomes the Tomb of Love"
     },
     {
       "from": "the-causal-inversion-of-partnership",
@@ -78043,6 +78086,18 @@
       "to": "po-chu-gai-nian-de-jian-yue",
       "rel": "points_to",
       "label": "Breaking the Overreach of Concepts"
+    },
+    {
+      "from": "the-illusion-of-knowing-and-the-geometry-of-amputation",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "对最亲近者好奇的中断"
+    },
+    {
+      "from": "the-illusion-of-knowing-and-the-geometry-of-amputation",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "The Suspension of Curiosity Toward Those Closest"
     },
     {
       "from": "the-illusion-of-knowing-and-the-geometry-of-amputation",
@@ -105718,6 +105773,18 @@
     },
     {
       "from": "when-need-stops-being-the-measure",
+      "to": "why-marriage-becomes-the-tomb-of-love",
+      "rel": "points_to",
+      "label": "婚姻为何成为爱情的坟墓"
+    },
+    {
+      "from": "when-need-stops-being-the-measure",
+      "to": "why-marriage-becomes-the-tomb-of-love",
+      "rel": "points_to",
+      "label": "Why Marriage Becomes the Tomb of Love"
+    },
+    {
+      "from": "when-need-stops-being-the-measure",
       "to": "mei-you-pu-du-zhi-you-zi-du",
       "rel": "points_to",
       "label": "没有普渡，只有自渡的无限可能"
@@ -105751,6 +105818,18 @@
       "to": "when-the-effect-authors-the-frame",
       "rel": "points_to",
       "label": "When the Effect Authors the Frame"
+    },
+    {
+      "from": "when-need-stops-being-the-measure",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "对最亲近者好奇的中断"
+    },
+    {
+      "from": "when-need-stops-being-the-measure",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "The Suspension of Curiosity Toward Those Closest"
     },
     {
       "from": "when-need-stops-being-the-measure",
@@ -107515,6 +107594,18 @@
       "to": "the-closed-loop-of-representation",
       "rel": "points_to",
       "label": "The Closed Loop of Representation"
+    },
+    {
+      "from": "you-tiao-jian-de-zi-you",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "对最亲近者好奇的中断"
+    },
+    {
+      "from": "you-tiao-jian-de-zi-you",
+      "to": "the-suspension-of-curiosity-toward-those-closest",
+      "rel": "points_to",
+      "label": "The Suspension of Curiosity Toward Those Closest"
     },
     {
       "from": "you-tiao-jian-de-zi-you",
