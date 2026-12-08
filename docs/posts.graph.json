@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-08T09:30:49.019Z",
+    "generated_at": "2026-12-08T19:39:34.632Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -33,6 +33,7 @@
       "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "5e6d80555130",
       "content/posts/architecture-of-recursive-distinction.md": "0b68647cd784",
       "content/posts/asymmetry-of-ascription.md": "768a4b8f0ab6",
+      "content/posts/asymmetry-opens-and-symmetry-never-arrives.md": "faaa33af7a95",
       "content/posts/better-than-free-after-the-checklist-closes.md": "fdfd12037b5b",
       "content/posts/beyond-the-hundred-trillion-horizon.md": "739c2b636d4c",
       "content/posts/beyond-the-projection.md": "791750952067",
@@ -509,8 +510,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
-      "content/book/economics.md": "2d7a7a6f620a",
-      "content/book/index-of-premises.md": "6a4794cc455b",
+      "content/book/economics.md": "640d2b2c057d",
+      "content/book/index-of-premises.md": "d8c20293ede1",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -525,16 +526,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 499,
-      "edges": 15826,
-      "unique_directed": 7790,
+      "posts": 500,
+      "edges": 15844,
+      "unique_directed": 7799,
       "missing_targets": 0,
-      "one_way": 1934,
+      "one_way": 1943,
       "isolated": 0,
-      "posts_with_outbound": 499,
+      "posts_with_outbound": 500,
       "book_pages": 16,
-      "book_edges": 1917,
-      "posts_reached_by_book": 499
+      "book_edges": 1924,
+      "posts_reached_by_book": 500
     }
   },
   "hubs_in": [
@@ -1340,7 +1341,7 @@
       "path": "content/posts/apparent-regulation-and-the-primacy-of-choice.md",
       "title": "表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice",
       "hash": "5e6d80555130",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 12,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -1406,6 +1407,27 @@
         "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
         "self-rl-for-humans",
         "the-returning-signal-and-its-claim"
+      ]
+    },
+    {
+      "id": "post:asymmetry-opens-and-symmetry-never-arrives",
+      "kind": "post",
+      "slug": "asymmetry-opens-and-symmetry-never-arrives",
+      "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
+      "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
+      "hash": "faaa33af7a95",
+      "in_degree": 0,
+      "out_degree": 9,
+      "links_out": [
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+        "the-generative-mechanics-of-value-money-and-wealth",
+        "price-as-utterance-understanding-as-trade",
+        "the-reflexive-dilemma-of-unique-insight",
+        "mistaking-the-symptom-of-stability-for-its-source",
+        "the-rational-choice-postulate-is-the-original-sin",
+        "the-generative-topology-of-free-variables",
+        "apparent-regulation-and-the-primacy-of-choice",
+        "determinism-is-the-statistical-signature-of-micro-indeterminism"
       ]
     },
     {
@@ -2692,7 +2714,7 @@
       "path": "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md",
       "title": "确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism",
       "hash": "8bf38d21adea",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 15,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -5006,7 +5028,7 @@
       "path": "content/posts/mistaking-the-symptom-of-stability-for-its-source.md",
       "title": "把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source",
       "hash": "939da9977393",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 13,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -6323,7 +6345,7 @@
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
       "hash": "754a7606fb59",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 22,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -9593,7 +9615,7 @@
       "path": "content/posts/the-generative-mechanics-of-value-money-and-wealth.md",
       "title": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth",
       "hash": "a206064fb622",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 23,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -9628,7 +9650,7 @@
       "path": "content/posts/the-generative-topology-of-free-variables.md",
       "title": "自由变量的生成拓扑 / The Generative Topology of Free Variables",
       "hash": "7d0b205243f4",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 15,
       "links_out": [
         "the-generative-atlas-of-macroscopic-phenomena",
@@ -11275,7 +11297,7 @@
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
       "hash": "bf94e4e12692",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 13,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -11726,7 +11748,7 @@
       "path": "content/posts/the-rational-choice-postulate-is-the-original-sin.md",
       "title": "理性选择公设是原罪 / The Rational Choice Postulate Is the Original Sin",
       "hash": "ceee5d9a0dbb",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 23,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -11921,7 +11943,7 @@
       "path": "content/posts/the-reflexive-dilemma-of-unique-insight.md",
       "title": "独见者的自反困境与必然性的后验投射 / The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity",
       "hash": "a1ac72e68abb",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -19379,6 +19401,114 @@
       "to": "the-returning-signal-and-its-claim",
       "rel": "points_to",
       "label": "The Returning Signal and Its Claim"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "价格是言说，理解是交易"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-reflexive-dilemma-of-unique-insight",
+      "rel": "points_to",
+      "label": "独见者的自反困境与必然性的后验投射"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-reflexive-dilemma-of-unique-insight",
+      "rel": "points_to",
+      "label": "The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "把稳定的症状当作稳定的来源"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-rational-choice-postulate-is-the-original-sin",
+      "rel": "points_to",
+      "label": "理性选择公设是原罪"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-rational-choice-postulate-is-the-original-sin",
+      "rel": "points_to",
+      "label": "The Rational Choice Postulate Is the Original Sin"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-generative-topology-of-free-variables",
+      "rel": "points_to",
+      "label": "自由变量的生成拓扑"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "apparent-regulation-and-the-primacy-of-choice",
+      "rel": "points_to",
+      "label": "表面调节与选择的优先性"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "the-generative-topology-of-free-variables",
+      "rel": "points_to",
+      "label": "The Generative Topology of Free Variables"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "apparent-regulation-and-the-primacy-of-choice",
+      "rel": "points_to",
+      "label": "Apparent Regulation and the Primacy of Choice"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "rel": "points_to",
+      "label": "确定性是微观不确定性的统计签名"
+    },
+    {
+      "from": "asymmetry-opens-and-symmetry-never-arrives",
+      "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "rel": "points_to",
+      "label": "Determinism is the Statistical Signature of Micro-Indeterminism"
     },
     {
       "from": "better-than-free-after-the-checklist-closes",
@@ -109467,8 +109597,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "2d7a7a6f620a",
-        "out_degree": 41
+        "hash": "640d2b2c057d",
+        "out_degree": 42
       },
       {
         "id": "book:index-of-premises",
@@ -109476,8 +109606,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "6a4794cc455b",
-        "out_degree": 499
+        "hash": "d8c20293ede1",
+        "out_degree": 500
       },
       {
         "id": "book:intelligence",
@@ -110356,6 +110486,12 @@
         "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
         "rel": "collects",
         "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
+      },
+      {
+        "from": "book:economics",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
       },
       {
         "from": "book:index-of-premises",
@@ -111697,6 +111833,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "agency-does-not-arise",
         "rel": "collects",
         "label": "主体性不曾涌现 / Agency Does Not Arise"
@@ -111901,6 +112043,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-boundary-of-the-frame",
         "rel": "collects",
         "label": "框架的边界 / The Boundary of the Frame"
@@ -112036,6 +112184,12 @@
         "to": "price-as-utterance-understanding-as-trade",
         "rel": "collects",
         "label": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
       },
       {
         "from": "book:index-of-premises",
@@ -112852,6 +113006,12 @@
         "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "rel": "collects",
         "label": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
       },
       {
         "from": "book:index-of-premises",
@@ -114484,6 +114644,12 @@
         "to": "the-only-coherent-uncaused-effect",
         "rel": "collects",
         "label": "唯一自洽的无因之果 / The Only Coherent Uncaused Effect"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
       },
       {
         "from": "book:index-of-premises",
@@ -118804,6 +118970,12 @@
         "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "rel": "collects",
         "label": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "asymmetry-opens-and-symmetry-never-arrives",
+        "rel": "collects",
+        "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
       },
       {
         "from": "book:index-of-premises",

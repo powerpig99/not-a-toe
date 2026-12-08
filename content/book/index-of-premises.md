@@ -1027,6 +1027,15 @@ The Dunning–Kruger effect presumes that the gap between confidence and compete
 
 → [“知道自己不知道”是一种修辞假象 / Knowing That You Don't Know Is a Rhetorical Illusion](../../posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang/) · [现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline](../../posts/the-reality-distortion-field-inverts-the-baseline/) · [智能最容易困住的正是它自己 / Intelligence Is the Thing Most Likely to Trap Itself](../../posts/intelligence-traps-itself/)
 
+### 有效市场假说 / Efficient Market Hypothesis
+`经济 / Economic`
+
+有效市场假说预设市场价格会迅速吸收并反映一切可得信息，作为实用基准避免依赖陈旧、广为传播的公共信号时有用，因为竞争中心会迅速重新推导这类信号并收窄落差；当信息对称被当作已达成的均衡时，它便到达了边界，因为借由价格发现实现价值会消耗那道资助并激励不可逆发现做功本身的落差，同时活的中心持续注入新的独立变量，其不可抵消的残余从内部不断更新不对称。
+
+The Efficient Market Hypothesis presumes that market prices rapidly absorb and reflect all available information, which is of use as a practical benchmark against relying on stale, widely disseminated public signals that competing centers quickly re-derive and narrow; it reaches its boundary when informational symmetry is treated as an attained equilibrium, since realizing value through price discovery consumes the differential that funds and incentivizes the irreversible work of discovery itself, while living centers continuously inject fresh independent variables whose non-cancelling residual renews asymmetry from within.
+
+→ [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
+
 ### 意识涌现论 / Emergence of Consciousness
 `科学 / Scientific`
 
@@ -1160,7 +1169,7 @@ Equilibrium analysis assumes agents' internal maps of value and risk are interch
 
 Mathematical equilibrium and welfare-optimality models prove market efficiency inside an idealized frame of price-taking, symmetric information, zero externalities, and complete markets, which is of use as a conditional map for checking local trade-offs inside stated premises; they reach their boundary where information stays incomplete or uneven, where efficiency defines only an endowment-relative frontier of incompatible allocations rather than a single standard, where aggregating dispersed personal preferences into one consistent collective ordering requires installing an exterior deciding authority above choice, and where transfer dynamics settle neither at an optimizer's target nor at a resting state but move along an ongoing causal direction read as incompatible local gradients until meeting productive capacity and willingness to produce.
 
-→ [表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice](../../posts/apparent-regulation-and-the-primacy-of-choice/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
+→ [表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice](../../posts/apparent-regulation-and-the-primacy-of-choice/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 
 ### 广义相对论 / General Relativity
 `科学 / Scientific`
@@ -1214,7 +1223,7 @@ The growth mindset holds that ability grows through effort rather than being a f
 
 The Hayekian price mechanism presumes the price to be a signal that coordinates dispersed knowledge without a planner, which is of use in explaining how a relative price patterns what each center finds when it reads scarcity and yield and so issues in incentives that close a shortfall; it reaches its boundary in that what travels is the print, not knowledge moving as a stock from one interior to another, each center re-derives at its own locus what the price means, and a clearing needs only opposite rankings of one good, not identity of models of value.
 
-→ [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/)
+→ [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 
 ### 希尔伯特数学大纲 / Hilbert's Program for Mathematics
 `数学 / Mathematical`
@@ -1673,7 +1682,7 @@ Stoicism presumes the ruling faculty that is one's own finds proper expression o
 
 The subjective theory of value places value in the valuations of living minds, which is of use, since first-person value has no outside scale; it reaches its boundary once value is recorded as a storable quantity and IOUs, money and assets are taken for wealth itself, when they are only lagging records left by temporal delay and wealth lies in people's real-time capability to create.
 
-→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
+→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 
 ### 技术封建主义 / Techno-Feudalism
 `经济 / Economic`
@@ -2863,7 +2872,7 @@ The quadrant ladder divides awareness into known knowns, known unknowns, and unk
 
 Closed-system models treat computational bits, artifact outputs, and stabilized institutions as self-acting structures or retrospective power laws, which is of use in tracking which instrument configuration yielded a trace, describing stabilized macro-identities, and modeling phase transitions; the premise reaches its boundary in that every bit is a downstream threshold mark, every context-injected variable becomes bound once recorded, and every macro-institution is a stabilized loop of interacting choices whose next underivable cut—uninsurable at onset and formally isomorphic to the quantum observation bound—resides strictly at each living Mind noticing an unwritten premise and bearing collision friction in the first person.
 
-→ [自由变量的同构与先验主权 / The Isomorphism of Free Variables and Prior Sovereignty](../../posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/) · [隐性自由变量与权力的事后幻相 / The Invisible Free Variable and the Retrospective Illusion of Power](../../posts/the-free-variable-and-the-retrospective-illusion-of-power/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [唯一自洽的无因之果 / The Only Coherent Uncaused Effect](../../posts/the-only-coherent-uncaused-effect/)
+→ [自由变量的同构与先验主权 / The Isomorphism of Free Variables and Prior Sovereignty](../../posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/) · [隐性自由变量与权力的事后幻相 / The Invisible Free Variable and the Retrospective Illusion of Power](../../posts/the-free-variable-and-the-retrospective-illusion-of-power/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [唯一自洽的无因之果 / The Only Coherent Uncaused Effect](../../posts/the-only-coherent-uncaused-effect/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 
 ### 自由是先于条件的空白 / Freedom as Unconditioned Blank Slate
 `哲学 / Philosophical`
@@ -5388,11 +5397,11 @@ Classical resolutions of the liar paradox and Russell's paradox ban unrestricted
 ### 信息不对称 / Information Asymmetry
 `经济 / Economic`
 
-信息不对称分析将缔约各方之间知识分布的不均建模为交易摩擦、逆向选择或信号成本，在有界契约中用于设计披露规则、质保与核验机制颇有助益；这一分析在颠倒交换的因果方向之处到达边界——误将交易在已成交轴线上对不对称的局部降低当作均衡目标——因为信息不对称源自微观层面，是任何一笔交易得以发生与新的物理不对称得以发起的必要条件，而经成交登记、在局部降低的不对称则充当可观察参照，供进一步分化生发出新的信息不对称，因而理想的均衡从不可能存在。
+信息不对称分析将缔约各方之间知识分布的不均建模为交易摩擦、逆向选择或信号成本，在有界契约中用于设计披露规则、质保与核验机制颇有助益；这一分析在颠倒交换的因果方向之处到达边界——误将交易在已成交轴线上对不对称的局部降低当作均衡目标——因为信息不对称源自微观层面，是任何一笔交易得以发生与新的物理不对称得以发起的必要条件，而借由向对称扩散来实现价值的过程会同时收窄并消耗这道落差，留下已出清的公共参照与改变后的约束条件，继而激励进一步的分化，因而理想的均衡从不可能存在。
 
-Information asymmetry analysis models uneven distribution of knowledge across contracting parties as transaction friction, adverse selection, or signaling cost, which is of use in designing disclosure rules, warranties, and verification inside bounded contracts; it reaches its boundary where it reverses the causal direction of exchange—mistaking a transaction's local reduction of asymmetry along the cleared axis for an equilibrium goal—since information asymmetry originates at the micro level as the necessary condition for any single transaction to happen and for new physical asymmetry to be initiated, while the locally reduced asymmetry registered by clearing serves as an observable reference for further differentiation that generates fresh information asymmetry, so an ideal equilibrium can never exist.
+Information asymmetry analysis models uneven distribution of knowledge across contracting parties as transaction friction, adverse selection, or signaling cost, which is of use in designing disclosure rules, warranties, and verification inside bounded contracts; it reaches its boundary where it reverses the causal direction of exchange—mistaking a transaction's local reduction of asymmetry along the cleared axis for an equilibrium goal—since information asymmetry originates at the micro level as the necessary condition for any single transaction to happen and for new physical asymmetry to be initiated, while realizing value through diffusion toward symmetry simultaneously narrows and consumes that differential, leaving a cleared public reference and altered constraints that incentivize further differentiation, so an ideal equilibrium can never exist.
 
-→ [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
+→ [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 
 ### 道德高地 / The Moral High Ground
 `哲学 / Philosophical`

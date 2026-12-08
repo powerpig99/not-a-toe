@@ -53,3 +53,4 @@ The essays in this part examine the closed premises of the rational choice postu
 - [保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness](../../posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness/)
 - [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/)
 - [保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion](../../posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion/)
+- [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
