@@ -30,9 +30,9 @@ For centuries mathematicians held a belief that had not been examined: if a curv
 
 In 1872 Karl Weierstrass constructed a function continuous everywhere and differentiable nowhere. However small the window of observation is made, it does not approach a straight line; each enlargement reveals further layers of nested teeth and folds, the slope of the secant keeps oscillating, and no derivative exists at any point. Later functional analysis showed, through the Baire category theorem, that in the space of all continuous functions the nowhere-differentiable ones are the typical case, and the smooth differentiable curves of the textbooks are a few picked out for algebraic tractability.
 
-微观的物理呼应了这一点。让·佩兰因测定布朗运动、证实原子的存在而获诺贝尔奖，他明确援引了魏尔施特拉斯的函数：花粉颗粒在水分子撞击下划出的轨迹，在空间里是连续的，在时间上处处不可导。令 dt 趋于零去求“瞬时速度”会遇到发散，因为每一个微观的间隙里都有离散的碰撞与因果的代价（+1）。
+微观的物理呼应了这一点。让·佩兰因测定布朗运动、证实原子的存在而获诺贝尔奖，他明确援引了魏尔施特拉斯的函数：花粉颗粒在水分子撞击下划出的轨迹，在空间里是连续的，在时间上处处不可导。令 dt 趋于零去求“瞬时速度”会遇到发散，因为每一个微观的间隙里都有离散的碰撞作为不可逆的因果步进（+1）发生，代价则登记在下游。
 
-Microscopic physics echoes this. Jean Perrin, awarded the Nobel Prize for measuring Brownian motion and confirming the existence of atoms, explicitly invoked Weierstrass's function: the path a grain of pollen traces under the impacts of water molecules is continuous in space and nowhere differentiable in time. Letting dt go to zero to obtain an "instantaneous velocity" meets divergence, because within every microscopic interval there are discrete collisions and a causal cost (+1).
+Microscopic physics echoes this. Jean Perrin, awarded the Nobel Prize for measuring Brownian motion and confirming the existence of atoms, explicitly invoked Weierstrass's function: the path a grain of pollen traces under the impacts of water molecules is continuous in space and nowhere differentiable in time. Letting dt go to zero to obtain an "instantaneous velocity" meets divergence, because within every microscopic interval discrete collisions occur as irreversible causal steps (+1), with cost registering downstream.
 
 ## 三、 被归为“病态例外”的边界 / 3. Boundaries Filed as "Pathological Exceptions"
 
