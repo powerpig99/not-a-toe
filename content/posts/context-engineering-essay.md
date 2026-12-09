@@ -78,15 +78,15 @@ flowchart TD
 
 Even the phrase "context engineering" carries a lingering grammatical trap if it suggests an autonomous thing (the AI) handed a separate environment (the context). Stated cleanly, there is no AI separate from its context. The model is the slowly changing part—weights crystallized across training—and the active context is the rapidly changing part—tokens varying per query. Both participate in one continuous process: determining which distinctions propagate through the projection cascade. The system does not sit outside context to interpret it; the context cascade *is* the computation.
 
-## 四、 跨有限参照系的“真”显现为共振 / 4. Truth Across Finite Frames Registers as Resonance
+## 四、 有限参照系内的求真与语境对齐 / 4. Seeking Truth Inside Finite Frames and Context Alignment
 
 认识到这场级联从上到下皆依赖语境，之所以看似威胁到了“求真”，只是因为“真”被当作一种无源之见暗中带了进来——被想象成一个独立于任何参照系的静态终点。然而，每一个被清晰表述出来的命题都是相对于特定参照系而运作的；这并不会将探究坍缩为任意的相对主义，反而澄清了探究真正在检验的对象。
 
 Recognizing that the cascade is context-dependent all the way down appears to threaten "seeking truth" only when truth is smuggled in as a view from nowhere—a static destination independent of any frame. Yet every articulated claim operates relative to a frame of reference, which does not collapse inquiry into arbitrary relativism; it clarifies what inquiry tests.
 
-在各个有限中心之间，得以被确认为客观事实的是共振：即当观察者、仪器与边界条件发生转换时，其痕迹模式依然保持不变性的投射。从结构上来理解，语境工程就是语境对齐——塑造投射空间，使跨越多重检验依然保持不变性的区分彼此强化，而不是消散为相互干扰或无根基的续写。
+所谓“客观事实”，是有界的操作简写，指称在仪器与边界条件转换时经反复摩擦稳定下来的可靠模式，而非从感知之外跨越诸观察者纵览所得的跨内在不变性。因为没有哪个心智能离开自身有限的座位，从上方检视各处内在，所以跨座位对齐经由回返的公共痕迹，在每个心智内部局部登记为“更共享”或“更少共享”——这是早先切分在何处沉淀为广泛共振的滞后记录，而非凌驾于心智鲜活投射之上的主体间标准，如[真理的内部冲突与框架的延展](../the-internal-conflict-of-truth-and-the-extension-of-the-frame/)所追溯的那样。从结构上来理解，语境工程就是语境对齐——塑造投射空间，使历经多重检验依然可靠成立的区分彼此强化，而不是消散为相互干扰或无根基的续写。
 
-Across finite centers, what registers as objective fact is resonance: projections whose trace-patterns hold invariance as observers, instruments, and boundary conditions shift. Context engineering, understood structurally, is context alignment—shaping the projection space so that distinctions holding invariance across checks reinforce each other rather than dissolving into interference or ungrounded continuation.
+What is called an "objective fact" is bounded operational shorthand for reliable patterns stabilized across recurring friction as instruments and boundary conditions shift, rather than cross-interior invariance surveyed across observers from outside perception. Because no Mind vacates its finite seat to inspect interiors from above, cross-seat alignment registers locally inside each Mind through returning public traces as "more shared" or "less shared"—a lagging record of where prior cuts settled into wide resonance rather than an intersubjective standard overriding a Mind's live projection, as [The Internal Conflict of Truth and the Extension of the Frame](../the-internal-conflict-of-truth-and-the-extension-of-the-frame/) traces. Context engineering, understood structurally, is context alignment—shaping the projection space so that distinctions holding reliably across checks reinforce each other rather than dissolving into interference or ungrounded continuation.
 
 ## 五、 通道权衡与预训练快照的承载上限 / 5. Channel Trade-Offs and the Pre-Trained Snapshot's Hold
 

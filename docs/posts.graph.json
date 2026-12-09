@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-09T06:16:26.412Z",
+    "generated_at": "2026-12-09T06:46:58.107Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -12,7 +12,7 @@
       "content/posts/a-creation-cannot-replace-its-source.md": "f2a973dd9139",
       "content/posts/a-living-external-cortex.md": "900ecb1415c7",
       "content/posts/a-new-deeper-look-at-antifragility.md": "bd61a8f502f9",
-      "content/posts/abstract-pain-and-living-hunger.md": "5467d05668bc",
+      "content/posts/abstract-pain-and-living-hunger.md": "d814b473ed3c",
       "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md": "c52d6149ba98",
       "content/posts/abstraction-determination-and-the-three-structural-flaws-of-machine-learning.md": "7da14d0c454c",
       "content/posts/accelerating-replacement-and-image-lag.md": "f0d453305ff4",
@@ -59,15 +59,15 @@
       "content/posts/closed-reality-in-the-pursuit-of-serendipity.md": "6f773894db5c",
       "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "cc404c54ab5b",
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "24464f0faac4",
-      "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "17a74ad09c6c",
+      "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "ed1e5c5a410a",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "6841516b9487",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
       "content/posts/consciousness-ascription-and-the-quantum-cut.md": "bd6df5b391b1",
       "content/posts/consciousness-never-appears-as-data-among-data.md": "643e013e00f7",
       "content/posts/constraints_are_ground.md": "ca74036b260a",
-      "content/posts/context-engineering-essay.md": "b551944fbba4",
+      "content/posts/context-engineering-essay.md": "0ae3d3568ecf",
       "content/posts/continuous-learning-as-expression-and-simulation.md": "b44756982153",
-      "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "d399e29f1ee7",
+      "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "e260e400a3d0",
       "content/posts/coordinates-in-flux-negation-and-self-anchoring.md": "4fedc4c0b1c8",
       "content/posts/cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi.md": "1da47f25b2c3",
       "content/posts/curiosity-first-the-hidden-engine-of-talent-and-development.md": "91877d117d0b",
@@ -246,7 +246,7 @@
       "content/posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony.md": "7f49e82300af",
       "content/posts/the-allocation-of-causal-power-in-validation.md": "3c3a7d34638b",
       "content/posts/the-arithmetic-of-the-register.md": "a9558f19723c",
-      "content/posts/the-artifacts-of-self-amplification.md": "c3902dfa45fb",
+      "content/posts/the-artifacts-of-self-amplification.md": "bfe7b9580fef",
       "content/posts/the-asymmetry-of-understanding.md": "d1398dff66a5",
       "content/posts/the-average-is-residue-not-the-engine.md": "eb20d962e7d1",
       "content/posts/the-balcony-disciplinary-overstep-and-the-unproxyable-act.md": "7ff6afd58c2d",
@@ -276,7 +276,7 @@
       "content/posts/the-climate-problem-registers-only-as-perception.md": "c138f1002466",
       "content/posts/the-closed-loop-of-representation.md": "0b2b42aa47e6",
       "content/posts/the-closed-n-and-the-open-reality.md": "750ed62126f9",
-      "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "1ecf953ad30f",
+      "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "6eac7078315d",
       "content/posts/the-collapsed-debate.md": "0c94fa396c05",
       "content/posts/the-comment-is-not-the-code.md": "2328fa9f9f97",
       "content/posts/the-comparison-that-relocates-the-cause.md": "b2671ed32f8b",
@@ -394,7 +394,7 @@
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "99685d400886",
       "content/posts/the-orthogonal-refusal.md": "89aa32be3b9b",
       "content/posts/the-other-coherence.md": "8dac9149aa79",
-      "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "8a5dcab5164f",
+      "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "f0bcd2f0e877",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "684fdc1b54f9",
       "content/posts/the-path-drawn-one-step-at-a-time.md": "d1225d8c19d6",
       "content/posts/the-perceiver-and-the-trace.md": "519d034d5194",
@@ -420,7 +420,7 @@
       "content/posts/the-returning-signal-and-its-claim.md": "1e4c4881e0af",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "9ff2be4e3095",
       "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "fd392a973f5c",
-      "content/posts/the-reversal-of-education-and-science.md": "398e07a2eab1",
+      "content/posts/the-reversal-of-education-and-science.md": "61a687596ed8",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
       "content/posts/the-reversal-of-verification.md": "115bf9572492",
       "content/posts/the-risk-is-the-belief-in-oversight-itself.md": "5528957ac596",
@@ -432,7 +432,7 @@
       "content/posts/the-scaling-loop.md": "ed2e2e229a98",
       "content/posts/the-self-portrait-in-the-projection.md": "e18e2350183c",
       "content/posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts.md": "0a7849872fd9",
-      "content/posts/the-shadow-and-the-infinite.md": "b4d18457deec",
+      "content/posts/the-shadow-and-the-infinite.md": "a49abb28ca0a",
       "content/posts/the-shadow-has-no-loss.md": "c9a68313bd0b",
       "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "3b7a13c8fc46",
       "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "2ce561d47853",
@@ -452,7 +452,7 @@
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "d69a7d35300c",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
-      "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "da43596999df",
+      "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "db0655f63047",
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "d0541f934c80",
       "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "78e0b6ef7c04",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
@@ -497,7 +497,7 @@
       "content/posts/why-mathematics-can-never-be-solved.md": "72891eea1ab4",
       "content/posts/writing-without-the-image.md": "29d0a6811555",
       "content/posts/xian-shi-de-bian-jie.md": "0860daca9923",
-      "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "31e0b4ffddeb",
+      "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "209e9fa57ec3",
       "content/posts/you-cant-benchmark-the-fluid.md": "0c261c0f07f5",
       "content/posts/you-tiao-jian-de-zi-you.md": "280db094d8b9",
       "content/posts/you-wu-zhi-bian.md": "5c6714fa75a8",
@@ -527,10 +527,10 @@
     },
     "stats": {
       "posts": 500,
-      "edges": 15884,
-      "unique_directed": 7819,
+      "edges": 15892,
+      "unique_directed": 7823,
       "missing_targets": 0,
-      "one_way": 1933,
+      "one_way": 1937,
       "isolated": 0,
       "posts_with_outbound": 500,
       "book_pages": 16,
@@ -808,7 +808,7 @@
       "slug": "abstract-pain-and-living-hunger",
       "path": "content/posts/abstract-pain-and-living-hunger.md",
       "title": "抽象的苦难与真实的饥饿 / Abstract Pain and Living Hunger",
-      "hash": "5467d05668bc",
+      "hash": "d814b473ed3c",
       "in_degree": 8,
       "out_degree": 13,
       "links_out": [
@@ -2229,12 +2229,13 @@
       "slug": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
       "path": "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md",
       "title": "目的性的评判与认知的缺省状态 / Judging by Purpose and the Default State of Cognition",
-      "hash": "17a74ad09c6c",
+      "hash": "ed1e5c5a410a",
       "in_degree": 15,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-mind-that-statistics-cannot-reveal",
         "the-average-is-residue-not-the-engine",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "xian-shi-de-bian-jie",
         "freedom-as-ground",
         "moral-language-as-projection",
@@ -2392,10 +2393,11 @@
       "slug": "context-engineering-essay",
       "path": "content/posts/context-engineering-essay.md",
       "title": "层层皆是语境 / Context All the Way Down",
-      "hash": "b551944fbba4",
+      "hash": "0ae3d3568ecf",
       "in_degree": 5,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-fixed-map-and-the-repeated-trip",
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
         "the-living-context",
@@ -2454,7 +2456,7 @@
       "slug": "coordinate-systems-mind-and-degrees-of-freedom",
       "path": "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md",
       "title": "坐标系、心智与自由度 / Coordinate Systems, the Mind, and Degrees of Freedom",
-      "hash": "d399e29f1ee7",
+      "hash": "e260e400a3d0",
       "in_degree": 7,
       "out_degree": 7,
       "links_out": [
@@ -7615,7 +7617,7 @@
       "slug": "the-artifacts-of-self-amplification",
       "path": "content/posts/the-artifacts-of-self-amplification.md",
       "title": "自我放大的制品 / The Artifacts of Self-Amplification",
-      "hash": "c3902dfa45fb",
+      "hash": "bfe7b9580fef",
       "in_degree": 23,
       "out_degree": 24,
       "links_out": [
@@ -8406,7 +8408,7 @@
       "slug": "the-coin-of-good-and-evil-and-the-road-to-hell",
       "path": "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md",
       "title": "善恶硬币与通往地狱的善意之路 / The Coin of Good and Evil and the Road to Hell",
-      "hash": "1ecf953ad30f",
+      "hash": "6eac7078315d",
       "in_degree": 8,
       "out_degree": 11,
       "links_out": [
@@ -10203,7 +10205,7 @@
       "path": "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md",
       "title": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame",
       "hash": "bd8e0a81a601",
-      "in_degree": 9,
+      "in_degree": 13,
       "out_degree": 11,
       "links_out": [
         "the-strongest-belief-of-the-mind",
@@ -11432,7 +11434,7 @@
       "slug": "the-paradox-of-fundamentals-is-the-unaware-switch-of-reference",
       "path": "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md",
       "title": "基本面的悖论是参照的不自觉切换 / The Paradox of Fundamentals Is the Unaware Switch of Reference",
-      "hash": "8a5dcab5164f",
+      "hash": "f0bcd2f0e877",
       "in_degree": 7,
       "out_degree": 7,
       "links_out": [
@@ -12168,7 +12170,7 @@
       "slug": "the-reversal-of-education-and-science",
       "path": "content/posts/the-reversal-of-education-and-science.md",
       "title": "教育与科学的倒置 / The Inversion of Education and Science",
-      "hash": "398e07a2eab1",
+      "hash": "61a687596ed8",
       "in_degree": 4,
       "out_degree": 5,
       "links_out": [
@@ -12531,7 +12533,7 @@
       "slug": "the-shadow-and-the-infinite",
       "path": "content/posts/the-shadow-and-the-infinite.md",
       "title": "阴影与无限 / The Shadow and the Infinite",
-      "hash": "b4d18457deec",
+      "hash": "a49abb28ca0a",
       "in_degree": 7,
       "out_degree": 9,
       "links_out": [
@@ -13040,9 +13042,9 @@
       "slug": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
       "path": "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md",
       "title": "主权抉择的双面性与观察的客体化 / The Two-Sided Nature of Sovereign Choice and the Objectification of Observation",
-      "hash": "da43596999df",
+      "hash": "db0655f63047",
       "in_degree": 25,
-      "out_degree": 26,
+      "out_degree": 27,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
@@ -13062,6 +13064,7 @@
         "the-moral-reversal-and-the-scripted-subject",
         "when-electrons-think",
         "the-explanatory-trap-of-the-ordinary-perspective",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "from-the-misallocated-sentience-of-agi-to-human-realignment",
         "your-codebase-is-memory",
         "agency-and-the-pattern",
@@ -14244,10 +14247,11 @@
       "slug": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "path": "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md",
       "title": "涌现的伪因果 / The Pseudo-Causality of Emergence",
-      "hash": "31e0b4ffddeb",
+      "hash": "209e9fa57ec3",
       "in_degree": 23,
-      "out_degree": 24,
+      "out_degree": 25,
       "links_out": [
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "the-mark-and-the-act",
         "the-mirror-handshake-of-power",
@@ -25520,6 +25524,12 @@
     },
     {
       "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
       "to": "xian-shi-de-bian-jie",
       "rel": "points_to",
       "label": "现实的边界"
@@ -25541,6 +25551,12 @@
       "to": "the-average-is-residue-not-the-engine",
       "rel": "points_to",
       "label": "The Average Is Residue, Not the Engine"
+    },
+    {
+      "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
@@ -26609,6 +26625,18 @@
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "context-engineering-essay",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "context-engineering-essay",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "context-engineering-essay",
@@ -99416,6 +99444,18 @@
     },
     {
       "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
+    },
+    {
+      "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
       "to": "from-the-misallocated-sentience-of-agi-to-human-realignment",
       "rel": "points_to",
       "label": "从AGI的“神性错置”到使用者的自我对齐"
@@ -107972,9 +108012,21 @@
     },
     {
       "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
       "rel": "points_to",
       "label": "投影的阶梯与因果的锚点"
+    },
+    {
+      "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",

@@ -478,9 +478,9 @@ The distinction between open inquiry and positional performance shows up in the 
 
 ### 3. 正交跨入高维空间 / 3. Step Orthogonally into High-Dimensional Space
 
-当一万名竞争者挤在同一条一维跑道上争夺头部百分位时，出路不是在同一条轴线上更拼命地内卷，而是**跨入一个正交维度**。正如[阴影与无限](../the-shadow-and-the-infinite/)所追溯的，心智所能开辟的正交轴线不可穷尽。当人群在饱和的范式内部微调渐进参数时，独立的观察者可以连接两个相距遥远的领域，或探究共识所忽略的反常现象——支付行动不可逆的能量代价（+1），去开辟一条竞争归零的不拥挤轴线。
+当一万名竞争者挤在同一条一维跑道上争夺头部百分位时，出路不是在同一条轴线上更拼命地内卷，而是**跨入一个正交维度**。正如[阴影与无限](../the-shadow-and-the-infinite/)所追溯的，心智所能开辟的正交轴线不可穷尽。当人群在饱和的范式内部微调渐进参数时，独立的观察者可以连接两个相距遥远的领域，或探究共识所忽略的反常现象——迈出不可逆的因果一步（+1）去开辟一条竞争归零的不拥挤轴线，而任何能量消耗都登记在下游。
 
-When ten thousand competitors crowd onto a single one-dimensional track to fight over the top percentiles, the way out is not to grind harder along the same axis, but to **step into an orthogonal dimension**. As [The Shadow and the Infinite](../the-shadow-and-the-infinite/) traces, the orthogonal axes a Mind can open are inexhaustible. Where the crowd optimizes incremental parameters inside a saturated paradigm, an independent observer can connect two distant domains or investigate an anomaly the consensus ignores—paying the irreversible energy cost of action (+1) to open an uncrowded axis where competition drops to zero.
+When ten thousand competitors crowd onto a single one-dimensional track to fight over the top percentiles, the way out is not to grind harder along the same axis, but to **step into an orthogonal dimension**. As [The Shadow and the Infinite](../the-shadow-and-the-infinite/) traces, the orthogonal axes a Mind can open are inexhaustible. Where the crowd optimizes incremental parameters inside a saturated paradigm, an independent observer can connect two distant domains or investigate an anomaly the consensus ignores—taking an irreversible causal step (+1), with any energy expenditure registering downstream, to open an uncrowded axis where competition drops to zero.
 
 ### 4. 守护作为自由游玩的探求 / 4. Protect Inquiry as Free Play
 
