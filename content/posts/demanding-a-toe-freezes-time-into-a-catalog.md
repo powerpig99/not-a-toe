@@ -26,9 +26,9 @@ Searching from the present, no warehouse storing "the past" is found, nor any re
 
 Since time is not a ready-made dimension but the irreversible unfolding of reality, the demand for a theory of everything meets a self-reference it cannot get around: conceiving a thought, writing down a set of equations, voicing the demand for "a final theory" are themselves causal events. When a physicist sits before a blackboard and the thought of closing all laws into one set of equations rises, or when the last unified operator is written on a draft, reality does not stop to wait. In the instant the thought forms and the chalk crosses the board, causality has already moved forward and reality has taken the next step (+1).
 
-这里无需罗列能量耗散或信息擦除之类的注脚。因果不可逆地向前推进，本身就是缘由。神经元的放电、热量的耗散与熵的增减，是因果的流动在下游显出的伴生症状，把这些症状列为“原因”，反而把不可化约的因果降成了局域的机械决定。
+这里无需罗列能量耗散或信息擦除之类的注脚。因果不可逆地向前推进，本身就是缘由。神经元的放电、热量的耗散与熵的增减，是因果的流动在下游显出的伴生症状，把这些症状列为“原因”，反而把不可化约的因果降成了局域的机械决定——[时间之箭的伪悖论与对称模拟的边界](../the-mirage-of-times-arrow-and-the-boundaries-of-simulation/)追溯了这一因果次序。
 
-There is no need here to list footnotes such as the dissipation of energy or the erasure of information. That causality moves forward irreversibly is itself the ground. The firing of neurons, the dissipation of heat and the rise or fall of entropy are accompanying symptoms the flow of causality shows downstream, and listing those symptoms as "causes" would instead reduce irreducible causality to local mechanical determination.
+There is no need here to list footnotes such as the dissipation of energy or the erasure of information. That causality moves forward irreversibly is itself the ground. The firing of neurons, the dissipation of heat and the rise or fall of entropy are accompanying symptoms the flow of causality shows downstream, and listing those symptoms as "causes" would instead reduce irreducible causality to local mechanical determination—the causal order traced in [The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation](../the-mirage-of-times-arrow-and-the-boundaries-of-simulation/).
 
 万物理论的初衷，是给现实制作一份穷尽全部状态与法则的静态全景，而构想与记录这个动作本身就是因果正在发生的新的一瞬。在以为终于把一切“打包封口”的那一刻，现实已经跨过门槛，所捕获的全景在落笔的第一毫秒已是留在身后的旧投影。它想用系统内部的一个局域动作去定住整个系统的流动，而这个动作的存在，正是流动不曾停下的直接见证。画不出一张盖住全部领土的地图，因为画这张地图的墨水，就是领土上正在出现的新地貌。
 

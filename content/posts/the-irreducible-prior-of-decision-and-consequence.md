@@ -120,9 +120,9 @@ flowchart TD
 
 The familiar economic pattern in which resources appear to be spent as "other people's money" until the underlying capacity is exhausted is one visible expression of this process. Within the spender's locus, the choice to deploy resources returns under an institutional description—budget, mandate, or public outlay—that keeps the residual drawdown off the spender's own ledger, so the spender's choice is not corrected at its margin. Within each contributor's locus, the resulting extraction lands on that individual's ledger as an external imposition filed apart from the contributor's own choices to fund, comply, or delegate, so no direct correction occurs at that margin either. Collective inefficiency is not the failure of a collective mind. It is the emergent result of many individual Minds optimizing under compromised signals.
 
-[公共支出不创造资本](../public-spending-does-not-create-capital/)追的是装扮成账目的同一种分裂：先是移走，后是政治的分配；“投资”这个标签把再分配冻结成仿佛有一个集体的位置写下了供给。
+[公共支出不创造资本](../public-spending-does-not-create-capital/)追的是装扮成账目的同一种分裂：先是移走，后是政治的分配；“投资”这个标签把再分配冻结成仿佛有一个集体的位置写下了供给。[保证资金下的残余误差与声誉幻觉](../residual-error-under-guaranteed-funding-and-the-reputation-illusion/)在法定筹资因公众持续接受而固化之处，追的是同一种分裂：持续合规缓冲着机构账本，行动者把既往声望借作闭合地面，未定价的残余误差随之复利累积，直至个体抉择撤回接受。
 
-[Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/) traces the same split dressed as accounts: removal first, political allocation second, and the label "investment" freezes reallocation as if a collective locus had authored the supply.
+[Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/) traces the same split dressed as accounts: removal first, political allocation second, and the label "investment" freezes reallocation as if a collective locus had authored the supply. [Residual Error under Guaranteed Funding and the Reputation Illusion](../residual-error-under-guaranteed-funding-and-the-reputation-illusion/) traces the same split under statutory funding solidified by continued public acceptance: as ongoing compliance buffers the institutional ledger, actors borrow prior standing as closed ground and unpriced residual error compounds until individual choices withdraw acceptance.
 
 ## 七、 能动性随同一个分裂变薄 / 7. Agency Thins with the Same Split
 

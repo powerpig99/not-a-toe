@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-08T21:17:42.347Z",
+    "generated_at": "2026-12-09T05:46:49.638Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -30,7 +30,7 @@
       "content/posts/all-that-can-be-spoken-is-the-product-of-the-unspeakable.md": "af589533097b",
       "content/posts/amplification-paradox.md": "cd21cf7d76ad",
       "content/posts/an-observation-by-its-own-standard.md": "b15d59b5cc11",
-      "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "5e6d80555130",
+      "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "2dab3ab8807f",
       "content/posts/architecture-of-recursive-distinction.md": "0b68647cd784",
       "content/posts/asymmetry-of-ascription.md": "768a4b8f0ab6",
       "content/posts/asymmetry-opens-and-symmetry-never-arrives.md": "4472f6ed564a",
@@ -46,7 +46,7 @@
       "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "a636be4d89dd",
       "content/posts/causality-stays-at-the-edge-that-steers.md": "18721bead0c6",
       "content/posts/cheng-gong-xue.md": "fe265e6d153f",
-      "content/posts/choice-itself-has-no-inherent-weight.md": "d294c438cd43",
+      "content/posts/choice-itself-has-no-inherent-weight.md": "4ec095f6770d",
       "content/posts/chollet-intelligence-explosion-analysis.md": "cadf65c43fd5",
       "content/posts/clarity-isnt-a-state-you-arrive-at.md": "b2def21d59e6",
       "content/posts/claudes-constitution-analysis.md": "699d25849ed7",
@@ -75,7 +75,7 @@
       "content/posts/cybersecurity-arms-race.md": "be1bf3d1f44c",
       "content/posts/data-is-local-intelligence-is-allocated.md": "814e0f99c326",
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
-      "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "be24c2041a79",
+      "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "d0d9b6431514",
       "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "da2406415fe5",
       "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "8bf38d21adea",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "f27b8e49ff65",
@@ -131,14 +131,14 @@
       "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31903eec26ec",
       "content/posts/help-is-half-the-problem.md": "f5e19ffbc7d2",
       "content/posts/hierarchy-from-individual-difference.md": "645cded83cfc",
-      "content/posts/how-belief-actually-changes.md": "568917ae28a4",
+      "content/posts/how-belief-actually-changes.md": "31e478bf2076",
       "content/posts/how-to-fix-your-whole-life-in-one-split-second.md": "7eea92222314",
       "content/posts/huberman-winners-losers.md": "1911318cef50",
       "content/posts/humans-tokens-and-the-scope-of-valuation.md": "e39cb92ef63a",
       "content/posts/immortality-final.md": "2bbeb6b8ed55",
       "content/posts/incompleteness-exhibited-twice.md": "645a4635b750",
       "content/posts/individual-choices-as-the-only-causal-levers.md": "263dcf3436a4",
-      "content/posts/infinity-within-the-seat.md": "7882bbab46c7",
+      "content/posts/infinity-within-the-seat.md": "b65cf5f390aa",
       "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "79b02a741e8d",
       "content/posts/intelligence-belongs-only-to-the-mind.md": "a825140c9842",
       "content/posts/intelligence-crisis-response.md": "ae3e106cc101",
@@ -204,7 +204,7 @@
       "content/posts/precision-and-resolution.md": "6a62412fc47d",
       "content/posts/preference-clusters-and-the-language-of-judgment.md": "c3db45c37bfc",
       "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md": "a1699ee644b4",
-      "content/posts/price-as-utterance-understanding-as-trade.md": "754a7606fb59",
+      "content/posts/price-as-utterance-understanding-as-trade.md": "5f9877870de9",
       "content/posts/production-consumption-and-the-minds-distinction.md": "32f9f790dc07",
       "content/posts/public-spending-does-not-create-capital.md": "6d85f20bfa83",
       "content/posts/qian-yin-hou-guo.md": "a4dea37ede47",
@@ -230,7 +230,7 @@
       "content/posts/shared-consciousness-is-intersecting-individualities.md": "468f5aefde9b",
       "content/posts/shared-humanity-is-never-shared.md": "2a9377fc8408",
       "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md": "298b4694832b",
-      "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md": "f4ad932e3902",
+      "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md": "f5c9a5b7e310",
       "content/posts/simplicity-ultimate-sophistication.md": "a18c33f3764a",
       "content/posts/sovereignty-belief-and-regulatory-structures.md": "21b398f86e8f",
       "content/posts/sovereignty-essay.md": "6d9d5e4776da",
@@ -256,7 +256,7 @@
       "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "437fd0f25522",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
-      "content/posts/the-boundary-crossing-of-choice.md": "a8f66c0d6ccf",
+      "content/posts/the-boundary-crossing-of-choice.md": "85d24c19a964",
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "0cb2f8168792",
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
@@ -268,7 +268,7 @@
       "content/posts/the-capability-reversal-of-empathy-and-the-contest-of-boundaries.md": "e02a94af9e7e",
       "content/posts/the-carry-that-cannot-be-named-inside-the-register.md": "22b15b1ea9bf",
       "content/posts/the-cartesian-overstep-and-the-frenzy-of-creation.md": "5334c4b0ec62",
-      "content/posts/the-category-error-of-better.md": "b14ac284b363",
+      "content/posts/the-category-error-of-better.md": "210708ccfb46",
       "content/posts/the-causal-inversion-of-partnership.md": "4e10eb4e9fa8",
       "content/posts/the-causal-inversion-of-philosophical-agency.md": "3ca599ffb0d9",
       "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "d14ae43f6138",
@@ -284,9 +284,9 @@
       "content/posts/the-continuum-is-a-modeling-convenience.md": "d66f156e0379",
       "content/posts/the-continuum-of-the-fold.md": "dc9ba2141c6b",
       "content/posts/the-coordinators-category-error.md": "e388e54f75fc",
-      "content/posts/the-cut-moves-but-never-vanishes.md": "3a8eea79723a",
+      "content/posts/the-cut-moves-but-never-vanishes.md": "d69d4e56fd62",
       "content/posts/the-defining-seat.md": "da67e82244e3",
-      "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "4af987f55ab4",
+      "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "3e8c302bfb63",
       "content/posts/the-density-of-judgment.md": "50501dd4b282",
       "content/posts/the-descent-that-doesnt-know-where-its-going.md": "1886c3b32d27",
       "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md": "9da39d949fbe",
@@ -324,7 +324,7 @@
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
       "content/posts/the-generative-contradiction.md": "3b39d0a43e8c",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "a206064fb622",
-      "content/posts/the-generative-topology-of-free-variables.md": "7d0b205243f4",
+      "content/posts/the-generative-topology-of-free-variables.md": "2f870630867d",
       "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md": "5dd6c762a993",
       "content/posts/the-geometry-of-emergence.md": "0a905d690288",
       "content/posts/the-geometry-of-mind.md": "b2df82f0f34d",
@@ -354,7 +354,7 @@
       "content/posts/the-invisible-gods-eye.md": "3a71b3b4492b",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "d2458571524b",
       "content/posts/the-irreducible-observer.md": "52e6ccd57980",
-      "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "8b9baa73bc04",
+      "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "ae009ca8d8ab",
       "content/posts/the-judgment-that-classifies-the-complaint.md": "1488e9dfcced",
       "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "638d5daf1ac7",
       "content/posts/the-ladder-of-abstraction-and-the-executable-entity.md": "745702a73ded",
@@ -389,7 +389,7 @@
       "content/posts/the-observational-cut-in-ai-debates.md": "a7258e5d6d4f",
       "content/posts/the-only-coherent-uncaused-effect.md": "9bb0f0e4b26a",
       "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "80b70769ffe5",
-      "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "bf94e4e12692",
+      "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "b4f14f44019f",
       "content/posts/the-open-question-is-determinisms-demand.md": "14645bffb4f6",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "99685d400886",
       "content/posts/the-orthogonal-refusal.md": "89aa32be3b9b",
@@ -398,7 +398,7 @@
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "684fdc1b54f9",
       "content/posts/the-path-drawn-one-step-at-a-time.md": "d1225d8c19d6",
       "content/posts/the-perceiver-and-the-trace.md": "519d034d5194",
-      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "d923921604f3",
+      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "160aa47e40ba",
       "content/posts/the-power-law-of-surrendered-agency.md": "39a10e28e9cc",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "9112e95e2719",
       "content/posts/the-price-of-closing-optionality.md": "2e6b852253cf",
@@ -406,13 +406,13 @@
       "content/posts/the-proportional-recession-of-intervention-and-the-immovable-causal-anchor.md": "9b09582b9566",
       "content/posts/the-question-that-installs-the-war.md": "abbfac881964",
       "content/posts/the-ramble-within-the-ramble.md": "b10b8988bb3d",
-      "content/posts/the-rational-choice-postulate-is-the-original-sin.md": "ceee5d9a0dbb",
+      "content/posts/the-rational-choice-postulate-is-the-original-sin.md": "4b41696cf470",
       "content/posts/the-real-lesson-from-the-consciousness-vector-paper.md": "d7e470aaf1fb",
       "content/posts/the-real-scarcity-is-not-memory-but-continuous-re-tracing.md": "e5b4c6a665d6",
-      "content/posts/the-reality-distortion-field-inverts-the-baseline.md": "0a62afd40801",
+      "content/posts/the-reality-distortion-field-inverts-the-baseline.md": "0aa54e6ea72c",
       "content/posts/the-reality-distortion-field-names-the-closed-map.md": "150840057c20",
       "content/posts/the-receptionist-parable-and-the-causal-inversion-of-absence.md": "36a5cd166dfd",
-      "content/posts/the-reflexive-dilemma-of-unique-insight.md": "a1ac72e68abb",
+      "content/posts/the-reflexive-dilemma-of-unique-insight.md": "f97e9dffee8a",
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "f05119489494",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "932e4725e971",
@@ -436,12 +436,12 @@
       "content/posts/the-shadow-has-no-loss.md": "c9a68313bd0b",
       "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "3b7a13c8fc46",
       "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "2ce561d47853",
-      "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "bd0a5b0d1537",
+      "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "991596333cbe",
       "content/posts/the-source-of-all-harm.md": "b7b204e549e6",
-      "content/posts/the-source-of-shared-change.md": "2f5a78b035c6",
+      "content/posts/the-source-of-shared-change.md": "0e16cff323ec",
       "content/posts/the-sovereign-blinding.md": "336c79e81b6c",
       "content/posts/the-strategy-that-wasnt.md": "02beb012bbb9",
-      "content/posts/the-strongest-belief-of-the-mind.md": "28803b7cc924",
+      "content/posts/the-strongest-belief-of-the-mind.md": "0a1cc1f5ce2a",
       "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "bfe9202c8f1c",
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "ae62c2b5c0fa",
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
@@ -469,7 +469,7 @@
       "content/posts/the_moving_ground.md": "8d9caad2ac34",
       "content/posts/therapy-opens-the-feedback-loop.md": "9b465c458de5",
       "content/posts/three-distinctions-in-the-silicon-misalignment.md": "bdd6ffc81cd4",
-      "content/posts/time-is-causality-not-a-dimension.md": "7659a0344a3b",
+      "content/posts/time-is-causality-not-a-dimension.md": "2376309bd90d",
       "content/posts/token-efficiency-emulation-and-the-unclosable-gap.md": "6d55f4976f9d",
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
       "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "e8ce48b91713",
@@ -527,10 +527,10 @@
     },
     "stats": {
       "posts": 500,
-      "edges": 15846,
-      "unique_directed": 7800,
+      "edges": 15884,
+      "unique_directed": 7819,
       "missing_targets": 0,
-      "one_way": 1944,
+      "one_way": 1933,
       "isolated": 0,
       "posts_with_outbound": 500,
       "book_pages": 16,
@@ -691,7 +691,7 @@
     },
     {
       "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
-      "out_degree": 35
+      "out_degree": 36
     },
     {
       "slug": "what-always-listens-cannot-originate",
@@ -1340,9 +1340,9 @@
       "slug": "apparent-regulation-and-the-primacy-of-choice",
       "path": "content/posts/apparent-regulation-and-the-primacy-of-choice.md",
       "title": "表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice",
-      "hash": "5e6d80555130",
+      "hash": "2dab3ab8807f",
       "in_degree": 6,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
         "the-observational-cut-in-ai-debates",
@@ -1354,6 +1354,7 @@
         "individual-choices-as-the-only-causal-levers",
         "the-only-coherent-uncaused-effect",
         "the-knowledge-problem-and-the-illusion-of-delegation",
+        "asymmetry-opens-and-symmetry-never-arrives",
         "no-system-can-be-kept-closed",
         "openness-is-consistency"
       ]
@@ -1416,7 +1417,7 @@
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
       "hash": "4472f6ed564a",
-      "in_degree": 0,
+      "in_degree": 6,
       "out_degree": 10,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -1827,7 +1828,7 @@
       "slug": "choice-itself-has-no-inherent-weight",
       "path": "content/posts/choice-itself-has-no-inherent-weight.md",
       "title": "抉择本身并不沉重 / Choice Itself Has No Inherent Weight",
-      "hash": "d294c438cd43",
+      "hash": "4ec095f6770d",
       "in_degree": 12,
       "out_degree": 14,
       "links_out": [
@@ -2668,11 +2669,12 @@
       "slug": "demanding-a-toe-freezes-time-into-a-catalog",
       "path": "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md",
       "title": "索求万物理论是在将当下冻结为清单 / Demanding a Theory of Everything Freezes Time into a Catalog",
-      "hash": "be24c2041a79",
+      "hash": "d0d9b6431514",
       "in_degree": 13,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
+        "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "the-twin-paradox-and-the-hidden-observer",
         "actual-infinity-born-inside-potential-infinity",
         "the-closed-n-and-the-open-reality",
@@ -4093,9 +4095,9 @@
       "slug": "how-belief-actually-changes",
       "path": "content/posts/how-belief-actually-changes.md",
       "title": "信念如何真正改变 / How Belief Actually Changes",
-      "hash": "568917ae28a4",
+      "hash": "31e478bf2076",
       "in_degree": 29,
-      "out_degree": 24,
+      "out_degree": 25,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
         "the-strongest-belief-of-the-mind",
@@ -4108,6 +4110,7 @@
         "causality-all-the-way",
         "when-the-effect-authors-the-frame",
         "how-to-fix-your-whole-life-in-one-split-second",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "openness-is-consistency",
         "beyond-the-projection",
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -4336,9 +4339,9 @@
       "slug": "infinity-within-the-seat",
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
-      "hash": "7882bbab46c7",
+      "hash": "b65cf5f390aa",
       "in_degree": 19,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
         "the-defining-seat",
@@ -4353,6 +4356,7 @@
         "the-velocity-of-visibility",
         "shared-consciousness-is-intersecting-individualities",
         "the-illusion-of-the-shared-sandbox",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "objects-are-stabilized-relationships",
         "the-cut-moves-but-never-vanishes",
         "self-image-speaks-as-if-from-nowhere",
@@ -6345,15 +6349,16 @@
       "slug": "price-as-utterance-understanding-as-trade",
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
-      "hash": "754a7606fb59",
+      "hash": "5f9877870de9",
       "in_degree": 31,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "individual-choices-as-the-only-causal-levers",
         "having-more-is-never-the-cause",
         "the-summary-first-reversal-and-the-command-of-yields",
         "the-knowledge-problem-and-the-illusion-of-delegation",
+        "asymmetry-opens-and-symmetry-never-arrives",
         "what-works-is-the-belief",
         "causality-all-the-way",
         "the-paradox-of-fundamentals-is-the-unaware-switch-of-reference",
@@ -6692,7 +6697,7 @@
       "path": "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md",
       "title": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion",
       "hash": "d22443a742fe",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 20,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -7088,14 +7093,15 @@
       "slug": "silicon-oracles-and-the-asymmetry-of-consequence",
       "path": "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md",
       "title": "硅基神谕与后果的非对称性 / Silicon Oracles and the Asymmetry of Consequence",
-      "hash": "f4ad932e3902",
+      "hash": "f5c9a5b7e310",
       "in_degree": 10,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "your-codebase-is-memory",
         "beyond-the-projection",
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-category-error-of-better",
         "the-sovereign-blinding",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -7884,13 +7890,14 @@
       "slug": "the-boundary-crossing-of-choice",
       "path": "content/posts/the-boundary-crossing-of-choice.md",
       "title": "抉择的跨界 / The Boundary Crossing of Choice",
-      "hash": "a8f66c0d6ccf",
+      "hash": "85d24c19a964",
       "in_degree": 10,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
         "the-irreducible-observer",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-cut-moves-but-never-vanishes",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
@@ -8198,13 +8205,14 @@
       "slug": "the-category-error-of-better",
       "path": "content/posts/the-category-error-of-better.md",
       "title": "「更好」的范畴谬误 / The Category Error of Better",
-      "hash": "b14ac284b363",
+      "hash": "210708ccfb46",
       "in_degree": 13,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-projection-of-ranking-and-the-recession-of-self-awareness",
         "the-irreducible-observer",
         "the-allocation-of-causal-power-in-validation",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-scaffolding-we-forget",
         "the-model-never-becomes-a-second-edge",
         "beyond-the-projection",
@@ -8601,12 +8609,13 @@
       "slug": "the-cut-moves-but-never-vanishes",
       "path": "content/posts/the-cut-moves-but-never-vanishes.md",
       "title": "割点可移不可除 / The Cut Moves but Never Vanishes",
-      "hash": "3a8eea79723a",
+      "hash": "d69d4e56fd62",
       "in_degree": 35,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
+        "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "objects-are-stabilized-relationships",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "consciousness-ascription-and-the-quantum-cut",
@@ -8646,9 +8655,9 @@
       "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "path": "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md",
       "title": "任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences",
-      "hash": "4af987f55ab4",
+      "hash": "3e8c302bfb63",
       "in_degree": 45,
-      "out_degree": 35,
+      "out_degree": 36,
       "links_out": [
         "the-summary-first-reversal-and-the-command-of-yields",
         "the-insider-presumption-and-the-causal-inversion-of-reactive-containment",
@@ -8672,6 +8681,7 @@
         "choice-itself-has-no-inherent-weight",
         "the-causal-inversion-of-partnership",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
         "individual-choices-as-the-only-causal-levers",
         "the-invisible-gods-eye",
@@ -9650,9 +9660,9 @@
       "slug": "the-generative-topology-of-free-variables",
       "path": "content/posts/the-generative-topology-of-free-variables.md",
       "title": "自由变量的生成拓扑 / The Generative Topology of Free Variables",
-      "hash": "7d0b205243f4",
+      "hash": "2f870630867d",
       "in_degree": 11,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-generative-atlas-of-macroscopic-phenomena",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
@@ -9660,6 +9670,7 @@
         "the-continuum-of-the-fold",
         "the-residue-and-the-free-variable",
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
+        "asymmetry-opens-and-symmetry-never-arrives",
         "curiosity-first-the-hidden-engine-of-talent-and-development",
         "ownership-and-self-worthiness",
         "the-geometry-of-mind",
@@ -10192,7 +10203,7 @@
       "path": "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md",
       "title": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame",
       "hash": "bd8e0a81a601",
-      "in_degree": 0,
+      "in_degree": 9,
       "out_degree": 11,
       "links_out": [
         "the-strongest-belief-of-the-mind",
@@ -10395,9 +10406,9 @@
       "slug": "the-irreducible-prior-of-decision-and-consequence",
       "path": "content/posts/the-irreducible-prior-of-decision-and-consequence.md",
       "title": "决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence",
-      "hash": "8b9baa73bc04",
+      "hash": "ae009ca8d8ab",
       "in_degree": 9,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "ownership-and-self-worthiness",
         "qian-yin-hou-guo",
@@ -10405,7 +10416,8 @@
         "the-knowledge-problem-and-the-illusion-of-delegation",
         "individual-choices-as-the-only-causal-levers",
         "your-codebase-is-memory",
-        "public-spending-does-not-create-capital"
+        "public-spending-does-not-create-capital",
+        "residual-error-under-guaranteed-funding-and-the-reputation-illusion"
       ]
     },
     {
@@ -10892,7 +10904,7 @@
       "path": "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md",
       "title": "时间之箭的伪悖论与对称模拟的边界 / The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation",
       "hash": "4c80bf88d4ff",
-      "in_degree": 15,
+      "in_degree": 18,
       "out_degree": 21,
       "links_out": [
         "choice-itself-has-no-inherent-weight",
@@ -11297,9 +11309,9 @@
       "slug": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
-      "hash": "bf94e4e12692",
+      "hash": "b4f14f44019f",
       "in_degree": 10,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -11313,7 +11325,8 @@
         "production-consumption-and-the-minds-distinction",
         "the-velocity-of-visibility",
         "the-generative-mechanics-of-value-money-and-wealth",
-        "price-as-utterance-understanding-as-trade"
+        "price-as-utterance-understanding-as-trade",
+        "asymmetry-opens-and-symmetry-never-arrives"
       ]
     },
     {
@@ -11542,13 +11555,14 @@
       "slug": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
-      "hash": "d923921604f3",
+      "hash": "160aa47e40ba",
       "in_degree": 11,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "objects-are-stabilized-relationships",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+        "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "the-cut-moves-but-never-vanishes",
         "consciousness-ascription-and-the-quantum-cut",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
@@ -11748,9 +11762,9 @@
       "slug": "the-rational-choice-postulate-is-the-original-sin",
       "path": "content/posts/the-rational-choice-postulate-is-the-original-sin.md",
       "title": "理性选择公设是原罪 / The Rational Choice Postulate Is the Original Sin",
-      "hash": "ceee5d9a0dbb",
+      "hash": "4b41696cf470",
       "in_degree": 22,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "price-as-utterance-understanding-as-trade",
@@ -11759,6 +11773,7 @@
         "studying-the-effect-of-ai-relocates-causality",
         "closed-assumptions-squeeze-compounding-into-s-curves",
         "the-reality-distortion-field-inverts-the-baseline",
+        "asymmetry-opens-and-symmetry-never-arrives",
         "apparent-regulation-and-the-primacy-of-choice",
         "your-codebase-is-memory",
         "performative-hindsight-that-pretends-to-be-foresight",
@@ -11846,15 +11861,16 @@
       "slug": "the-reality-distortion-field-inverts-the-baseline",
       "path": "content/posts/the-reality-distortion-field-inverts-the-baseline.md",
       "title": "现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline",
-      "hash": "0a62afd40801",
+      "hash": "0aa54e6ea72c",
       "in_degree": 21,
-      "out_degree": 24,
+      "out_degree": 25,
       "links_out": [
         "the-reality-distortion-field-names-the-closed-map",
         "how-belief-actually-changes",
         "the-reversal-of-verification",
         "symptom-and-cause-in-the-narratives-of-progress",
         "the-utility-men-of-progress",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "hierarchy-from-individual-difference",
         "filling-in-in-perception-and-the-single-center-that-steps-out",
         "performative-hindsight-that-pretends-to-be-foresight",
@@ -11943,12 +11959,13 @@
       "slug": "the-reflexive-dilemma-of-unique-insight",
       "path": "content/posts/the-reflexive-dilemma-of-unique-insight.md",
       "title": "独见者的自反困境与必然性的后验投射 / The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity",
-      "hash": "a1ac72e68abb",
+      "hash": "f97e9dffee8a",
       "in_degree": 5,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
         "the-surface-that-registers",
+        "asymmetry-opens-and-symmetry-never-arrives",
         "felt-resistance-and-the-speed-differential",
         "the-reversal-of-verification",
         "the-unfrictioned-mind-and-borrowed-omnipotence",
@@ -12619,7 +12636,7 @@
       "slug": "the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank",
       "path": "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md",
       "title": "造神的障眼法与隐秘阶序的说辞 / The Sleight of Hand of Synthesizing Gods and the Rhetoric of Unacknowledged Rank",
-      "hash": "bd0a5b0d1537",
+      "hash": "991596333cbe",
       "in_degree": 10,
       "out_degree": 12,
       "links_out": [
@@ -12681,9 +12698,9 @@
       "slug": "the-source-of-shared-change",
       "path": "content/posts/the-source-of-shared-change.md",
       "title": "共同改变的本源 / The Source of Shared Change",
-      "hash": "2f5a78b035c6",
+      "hash": "0e16cff323ec",
       "in_degree": 27,
-      "out_degree": 27,
+      "out_degree": 28,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
         "mei-you-pu-du-zhi-you-zi-du",
@@ -12705,6 +12722,7 @@
         "ownership-and-self-worthiness",
         "how-to-fix-your-whole-life-in-one-split-second",
         "when-observation-becomes-performance",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-paradoxical-nature-of-bystander-insights",
         "two-failures-of-trace",
         "how-belief-actually-changes",
@@ -12756,9 +12774,9 @@
       "slug": "the-strongest-belief-of-the-mind",
       "path": "content/posts/the-strongest-belief-of-the-mind.md",
       "title": "心智最坚固的信念 / The Strongest Belief of the Mind",
-      "hash": "28803b7cc924",
+      "hash": "0a1cc1f5ce2a",
       "in_degree": 21,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "causality-all-the-way",
@@ -12779,6 +12797,7 @@
         "what-works-is-the-belief",
         "restriction-is-a-selective-tax",
         "how-belief-actually-changes",
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
         "closed-assumptions-squeeze-compounding-into-s-curves",
         "abstraction-boundaries-and-the-moving-edge-of-reality"
@@ -13407,7 +13426,7 @@
       "slug": "time-is-causality-not-a-dimension",
       "path": "content/posts/time-is-causality-not-a-dimension.md",
       "title": "时间是因果的不可逆方向与离散步长 / Time Is the Irreversible Direction and Discrete Step of Causality",
-      "hash": "7659a0344a3b",
+      "hash": "2376309bd90d",
       "in_degree": 18,
       "out_degree": 16,
       "links_out": [
@@ -19054,6 +19073,18 @@
       "to": "the-knowledge-problem-and-the-illusion-of-delegation",
       "rel": "points_to",
       "label": "The Knowledge Problem and the Illusion of Delegation"
+    },
+    {
+      "from": "apparent-regulation-and-the-primacy-of-choice",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "apparent-regulation-and-the-primacy-of-choice",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
     },
     {
       "from": "apparent-regulation-and-the-primacy-of-choice",
@@ -28537,6 +28568,18 @@
     },
     {
       "from": "demanding-a-toe-freezes-time-into-a-catalog",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "时间之箭的伪悖论与对称模拟的边界"
+    },
+    {
+      "from": "demanding-a-toe-freezes-time-into-a-catalog",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation"
+    },
+    {
+      "from": "demanding-a-toe-freezes-time-into-a-catalog",
       "to": "the-twin-paradox-and-the-hidden-observer",
       "rel": "points_to",
       "label": "双生子佯谬与隐秘观察者"
@@ -37771,9 +37814,21 @@
     },
     {
       "from": "how-belief-actually-changes",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "how-belief-actually-changes",
       "to": "how-to-fix-your-whole-life-in-one-split-second",
       "rel": "points_to",
       "label": "How to Fix Your Whole Life in One Split Second"
+    },
+    {
+      "from": "how-belief-actually-changes",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "how-belief-actually-changes",
@@ -39709,6 +39764,12 @@
     },
     {
       "from": "infinity-within-the-seat",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "infinity-within-the-seat",
       "to": "objects-are-stabilized-relationships",
       "rel": "points_to",
       "label": "对象是被稳定化的关系"
@@ -39730,6 +39791,12 @@
       "to": "the-illusion-of-the-shared-sandbox",
       "rel": "points_to",
       "label": "The Illusion of the Shared Sandbox"
+    },
+    {
+      "from": "infinity-within-the-seat",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "infinity-within-the-seat",
@@ -54409,6 +54476,12 @@
     },
     {
       "from": "price-as-utterance-understanding-as-trade",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "price-as-utterance-understanding-as-trade",
       "to": "the-summary-first-reversal-and-the-command-of-yields",
       "rel": "points_to",
       "label": "Macro Parameters, Micro Choices, and the Command of Yields"
@@ -54418,6 +54491,12 @@
       "to": "the-knowledge-problem-and-the-illusion-of-delegation",
       "rel": "points_to",
       "label": "The Knowledge Problem and the Illusion of Delegation"
+    },
+    {
+      "from": "price-as-utterance-understanding-as-trade",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
     },
     {
       "from": "price-as-utterance-understanding-as-trade",
@@ -59605,6 +59684,18 @@
     },
     {
       "from": "silicon-oracles-and-the-asymmetry-of-consequence",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "silicon-oracles-and-the-asymmetry-of-consequence",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
+    },
+    {
+      "from": "silicon-oracles-and-the-asymmetry-of-consequence",
       "to": "the-category-error-of-better",
       "rel": "points_to",
       "label": "「更好」的范畴谬误"
@@ -64789,6 +64880,18 @@
     },
     {
       "from": "the-boundary-crossing-of-choice",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
+    },
+    {
+      "from": "the-boundary-crossing-of-choice",
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "确定性是微观不确定性的统计签名"
@@ -66829,6 +66932,12 @@
     },
     {
       "from": "the-category-error-of-better",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-category-error-of-better",
       "to": "the-irreducible-observer",
       "rel": "points_to",
       "label": "The Irreducible Observer"
@@ -66838,6 +66947,12 @@
       "to": "the-allocation-of-causal-power-in-validation",
       "rel": "points_to",
       "label": "The Allocation of Causal Power in Validation"
+    },
+    {
+      "from": "the-category-error-of-better",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "the-category-error-of-better",
@@ -69379,9 +69494,21 @@
     },
     {
       "from": "the-cut-moves-but-never-vanishes",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "时间之箭的伪悖论与对称模拟的边界"
+    },
+    {
+      "from": "the-cut-moves-but-never-vanishes",
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "Determinism is the Statistical Signature of Micro-Indeterminism"
+    },
+    {
+      "from": "the-cut-moves-but-never-vanishes",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation"
     },
     {
       "from": "the-cut-moves-but-never-vanishes",
@@ -69883,9 +70010,21 @@
     },
     {
       "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "to": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
       "rel": "points_to",
       "label": "The Inversion of the Protocol and the Silencing of the Causal Loop"
+    },
+    {
+      "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -76471,9 +76610,21 @@
     },
     {
       "from": "the-generative-topology-of-free-variables",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "the-generative-topology-of-free-variables",
       "to": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "rel": "points_to",
       "label": "Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems"
+    },
+    {
+      "from": "the-generative-topology-of-free-variables",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
     },
     {
       "from": "the-generative-topology-of-free-variables",
@@ -81283,9 +81434,21 @@
     },
     {
       "from": "the-irreducible-prior-of-decision-and-consequence",
+      "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "rel": "points_to",
+      "label": "保证资金下的残余误差与声誉幻觉"
+    },
+    {
+      "from": "the-irreducible-prior-of-decision-and-consequence",
       "to": "public-spending-does-not-create-capital",
       "rel": "points_to",
       "label": "Public Spending Does Not Create Capital"
+    },
+    {
+      "from": "the-irreducible-prior-of-decision-and-consequence",
+      "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "rel": "points_to",
+      "label": "Residual Error under Guaranteed Funding and the Reputation Illusion"
     },
     {
       "from": "the-judgment-that-classifies-the-complaint",
@@ -87228,6 +87391,18 @@
       "label": "Price as Utterance, Understanding as Trade"
     },
     {
+      "from": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
       "from": "the-open-question-is-determinisms-demand",
       "to": "agency-does-not-arise",
       "rel": "points_to",
@@ -88747,9 +88922,21 @@
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "时间之箭的伪悖论与对称模拟的边界"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
       "rel": "points_to",
       "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
+      "rel": "points_to",
+      "label": "The Mirage of Time's Arrow and the Boundaries of Symmetric Simulation"
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -90169,6 +90356,12 @@
     },
     {
       "from": "the-rational-choice-postulate-is-the-original-sin",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "the-rational-choice-postulate-is-the-original-sin",
       "to": "closed-assumptions-squeeze-compounding-into-s-curves",
       "rel": "points_to",
       "label": "Closed Assumptions Squeeze Compounding into S-Curves"
@@ -90178,6 +90371,12 @@
       "to": "the-reality-distortion-field-inverts-the-baseline",
       "rel": "points_to",
       "label": "The Reality Distortion Field Inverts the Baseline"
+    },
+    {
+      "from": "the-rational-choice-postulate-is-the-original-sin",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
     },
     {
       "from": "the-rational-choice-postulate-is-the-original-sin",
@@ -90889,6 +91088,12 @@
     },
     {
       "from": "the-reality-distortion-field-inverts-the-baseline",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-reality-distortion-field-inverts-the-baseline",
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "Symptom and Cause in the Narratives of Progress"
@@ -90898,6 +91103,12 @@
       "to": "the-utility-men-of-progress",
       "rel": "points_to",
       "label": "The Utility Men of Progress"
+    },
+    {
+      "from": "the-reality-distortion-field-inverts-the-baseline",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "the-reality-distortion-field-inverts-the-baseline",
@@ -91651,6 +91862,12 @@
     },
     {
       "from": "the-reflexive-dilemma-of-unique-insight",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "the-reflexive-dilemma-of-unique-insight",
       "to": "felt-resistance-and-the-speed-differential",
       "rel": "points_to",
       "label": "阻力体感与速率差"
@@ -91660,6 +91877,12 @@
       "to": "the-surface-that-registers",
       "rel": "points_to",
       "label": "The Surface That Registers"
+    },
+    {
+      "from": "the-reflexive-dilemma-of-unique-insight",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
     },
     {
       "from": "the-reflexive-dilemma-of-unique-insight",
@@ -97081,6 +97304,12 @@
     },
     {
       "from": "the-source-of-shared-change",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-source-of-shared-change",
       "to": "how-to-fix-your-whole-life-in-one-split-second",
       "rel": "points_to",
       "label": "How to Fix Your Whole Life in One Split Second"
@@ -97090,6 +97319,12 @@
       "to": "when-observation-becomes-performance",
       "rel": "points_to",
       "label": "When Observation Becomes Performance"
+    },
+    {
+      "from": "the-source-of-shared-change",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "the-source-of-shared-change",
@@ -97567,9 +97802,21 @@
     },
     {
       "from": "the-strongest-belief-of-the-mind",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-strongest-belief-of-the-mind",
       "to": "how-belief-actually-changes",
       "rel": "points_to",
       "label": "How Belief Actually Changes"
+    },
+    {
+      "from": "the-strongest-belief-of-the-mind",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "the-strongest-belief-of-the-mind",
