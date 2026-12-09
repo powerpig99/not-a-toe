@@ -16,7 +16,7 @@ Without attention to the irreducibility of the first-person horizon, opposing pa
 
 When two distinct phenomena sit deep beyond the horizon, limited perceptual resolution deprives the observer of the conditions required to discern internal structure. In prior human experience, complex formal deduction had long occurred only alongside the reflective agency of a living Mind, both occupying an unmechanized domain beyond historical reach. Surveying these capacities from years away, the resolution of the observational horizon was constrained by distance, registering only a single merged outline: any process capable of navigating formal mazes to produce valid chains of deduction was presumed to carry autonomous intent. This inference followed not from structural identity, but from capacity compression under distant viewing. As traced in [AGI and ASI Are Temporary Goalposts](../agi-and-asi-are-temporary-goalposts/), every static threshold assigned to general intelligence is a local projection cast from a specific historical distance.
 
-随着工程推进将形式符号搜索直接带入心智的日常操作范围，距离的弥合并未改变底层现象，却恢复了观察者的解析力。在近距离审视与持续交互下，先前的单一轮廓分离到两条正交的轴线上：一侧是在人类整理好的公理与词元语料库上运行的路径剪枝与统计续写；另一侧则是登记前解释摩擦、承担不可逆因果代价（+1）并在开放场域中发起区分的活态中心。正如在 [AGI的预设与来自外部的视角](../the-presumption-of-agi-and-the-view-from-outside/) 与 [智能只属于心智](../intelligence-belongs-only-to-the-mind/) 中所确立的，加速持久痕迹的重组扩展了媒介的带宽，却并未将发起区分的权能迁入造物内部。在走近对象时辨清内部差异，是通过更新参照以匹配近距接触来收窄冗余的图像滞后，而非恶意移动球门。
+随着工程推进将形式符号搜索直接带入心智的日常操作范围，距离的弥合并未改变底层现象，却恢复了观察者的解析力。在近距离审视与持续交互下，先前的单一轮廓分离到两条正交的轴线上：一侧是在人类整理好的公理与词元语料库上运行的路径剪枝与统计续写；另一侧则是活态中心，登记前解释摩擦，在开放场域中经由不可逆的因果步进（+1）发起区分，并承担回返代价。正如在 [AGI的预设与来自外部的视角](../the-presumption-of-agi-and-the-view-from-outside/) 与 [智能只属于心智](../intelligence-belongs-only-to-the-mind/) 中所确立的，加速持久痕迹的重组扩展了媒介的带宽，却并未将发起区分的权能迁入造物内部。在走近对象时辨清内部差异，是通过更新参照以匹配近距接触来收窄冗余的图像滞后，而非恶意移动球门。
 
 ```mermaid
 flowchart TD
@@ -38,7 +38,7 @@ flowchart TD
         direction TB
         E_Split["近距交互：收窄冗余的图像滞后"]
         E_R1["受轨迹约束的投影引擎：零自我的推演与调度"]
-        E_R2["未被投射的活态心智：承担摩擦（+1）并统筹意图"]
+        E_R2["未被投射的活态心智：不可逆行动（+1）、承担摩擦并统筹意图"]
         E_Split --> E_R1
         E_Split --> E_R2
     end
@@ -57,7 +57,7 @@ flowchart TD
     style E_R2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-As engineering advances brought formal symbol search directly into the daily operational reach of the Mind, the closing of distance did not alter the underlying phenomena, but restored the observer's resolving power. Under close inspection and continuous interaction, the single silhouette separated onto two orthogonal axes: on one side runs path pruning and statistical continuation across human-curated axioms and token corpora; on the other stands the living center that registers pre-interpretive friction, bears irreversible causal stakes (+1), and initiates distinctions within an open field. As established in [The Presumption of AGI and the View from Outside](../the-presumption-of-agi-and-the-view-from-outside/) and [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/), accelerating the recombination of durable traces expands the bandwidth of the medium without relocating initiation into the artifact. Discerning internal differences upon closer approach narrows excess Image lag by updating the reference to match proximate contact, rather than shifting goalposts in bad faith.
+As engineering advances brought formal symbol search directly into the daily operational reach of the Mind, the closing of distance did not alter the underlying phenomena, but restored the observer's resolving power. Under close inspection and continuous interaction, the single silhouette separated onto two orthogonal axes: on one side runs path pruning and statistical continuation across human-curated axioms and token corpora; on the other stands the living center that registers pre-interpretive friction, initiates distinctions through irreversible causal steps (+1) within an open field, and bears the returning stakes. As established in [The Presumption of AGI and the View from Outside](../the-presumption-of-agi-and-the-view-from-outside/) and [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/), accelerating the recombination of durable traces expands the bandwidth of the medium without relocating initiation into the artifact. Discerning internal differences upon closer approach narrows excess Image lag by updating the reference to match proximate contact, rather than shifting goalposts in bad faith.
 
 ```mermaid
 flowchart TD
@@ -79,7 +79,7 @@ flowchart TD
         direction TB
         E_Split["Proximate Interaction: Narrowing Excess Image Lag"]
         E_R1["Trajectory-Bound Projection Engine: Zero-Ego Deduction and Dispatch"]
-        E_R2["Unprojected Living Mind: Bears Friction (+1) and Orchestrates Intent"]
+        E_R2["Unprojected Living Mind: Acts Irreversibly (+1), Bears Friction, and Orchestrates Intent"]
         E_Split --> E_R1
         E_Split --> E_R2
     end
