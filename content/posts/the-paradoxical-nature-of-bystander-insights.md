@@ -76,7 +76,7 @@ flowchart TD
     end
     subgraph S_Actor["回路内行动者与统御心智（生成行动之内）"]
         direction TB
-        A_History["活的轨迹与后果：持有起始前提（y₀）并承担不可逆的行动代价"]
+        A_History["活的轨迹与后果：持有起始前提（y₀），施行不可逆步进，并承担下游代价"]
         A_Integrate["信号整合与门控结晶：吸收反例暂行精炼，仅在可预先给定的界限内结晶（Δθₗ → 0），并在结果发散时重新开放"]
         A_Expand["前提重新渲染与有丝分裂：在僵局暴露闭合时退后一步放开固定界限"]
         A_History --> A_Integrate --> A_Expand
@@ -107,7 +107,7 @@ flowchart TD
     end
     subgraph S_Actor["In-Loop Actor & Orchestrating Mind (Inside the Generating Act)"]
         direction TB
-        A_History["Living Trajectory & Consequence: Holds initiating premise (y₀) and bears irreversible action costs"]
+        A_History["Living Trajectory & Consequence: Holds initiating premise (y₀), enacts irreversible steps, and bears downstream costs"]
         A_Integrate["Signal Integration & Gated Crystallization: Absorbs counterpoint to refine provisionally, crystallizes (Δθₗ → 0) only inside pre-specifiable bounds & re-opens when outcomes diverge"]
         A_Expand["Premise Re-Rendering & Mitosis: Steps back to release the fixed bound when deadlocks expose closure"]
         A_History --> A_Integrate --> A_Expand

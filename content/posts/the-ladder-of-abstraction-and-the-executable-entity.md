@@ -54,7 +54,7 @@ This projection collapses the tool into its user. As [Climbing Does Not Leave th
 flowchart TD
     subgraph S_Ground["第一人称活态地面（无投射的前沿）"]
         direction TB
-        G_Sense["极限分辨率感知：当下的物理摩擦与不可逆利害"]
+        G_Sense["极限分辨率感知：不可逆因果步进及回返的物理摩擦与利害"]
         G_Climb["一阶与二阶切分：概念（石制手斧）与形式定律（纸面静态痕迹）"]
         G_Sense --> G_Climb
     end
@@ -90,7 +90,7 @@ Executability is likewise distinct from agency. An executable entity performs hi
 flowchart TD
     subgraph S_Ground["First-Person Living Ground (The Unprojected Edge)"]
         direction TB
-        G_Sense["Limit-Resolution Sensing: Immediate physical friction & irreversible stakes"]
+        G_Sense["Limit-Resolution Sensing: Irreversible causal steps with returning physical friction & stakes"]
         G_Climb["1st & 2nd Order Cuts: Concepts (handaxes) & Formal Laws (inert traces on paper)"]
         G_Sense --> G_Climb
     end

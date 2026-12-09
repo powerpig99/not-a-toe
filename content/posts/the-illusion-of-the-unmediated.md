@@ -50,7 +50,7 @@ flowchart TD
     end
     subgraph S_Sovereign["活的边缘处的融贯主权"]
         direction TB
-        S_Edge["活的心智持守未投射的意图并认领回传摩擦（+1）"]
+        S_Edge["活的心智持守未投射的意图，不可逆地行动（+1），并认领回传摩擦"]
         S_Disp["协议与框架仅作为有限的调度器与路由器运作"]
         S_Step["死锁向上呈交人类心智，拆解坍缩的正交维度"]
         S_Clear["认领不可让渡的后果，在阻力中亲手开辟自由"]
@@ -83,7 +83,7 @@ flowchart TD
     end
     subgraph S_Sovereign["Coherent Sovereignty at the Living Edge"]
         direction TB
-        S_Edge["Living Mind holds unprojected intent and claims returning friction (+1)"]
+        S_Edge["Living Mind holds unprojected intent, acts irreversibly (+1), and claims returning friction"]
         S_Disp["Protocols and harnesses serve strictly as finite dispatchers and routers"]
         S_Step["Deadlocks escalate to the human Mind to separate collapsed orthogonal axes"]
         S_Clear["Inalienable consequences claimed; freedom cleared directly in resistance"]

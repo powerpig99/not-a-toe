@@ -80,7 +80,7 @@ flowchart TD
 
 When parents urge their young children to write thank-you letters to distant billionaires, a well-intentioned mechanism of externalization solidifies within the household. The parents' conscious intent is to teach gratitude and secure favorable attention within a hierarchical social web; yet the operational function of the ritual is to install an external reference as the cause of the child's future. The child is asked to put in writing that their trajectory is a bestowed favor and that their life possibilities hinge upon a distant benefactor's grant. As [Empowerment Establishes the Centralization of Power](../empowerment-establishes-the-centralization-of-power/) traces, the framing of empowerment presumes that capacity resides at a center and must be unlocked from outside; the thank-you letter rehearses that petition, training the recipient to assign causal credit outward to reinforce the donor's preserved self-image.
 
-这种仪式化的顺从将孩子的主体性摆上账本，以稳固施惠者的地位。资本可以购买工具、购买时间、提供安全网，却无法代行唯有活生生的心智才能执行的工作：持续的专注、审辨、支付不可逆能量代价的意愿，以及在未决后果面前站立的能力。训练孩子把一张种子支票当作自身前途的缔造者，早在他们直面开放世界之前，便会把抉择的方向引向请愿：由此刻下的教训不是自身的行动能够改变可用之物，而是进阶取决于同外部把关者的对齐。[帮助是问题的一半](../help-is-half-the-problem/)追溯了这一双输入回路如何产生零净位移，在施助者对自身不可或缺的需求与受助者外化的责任之间维持平衡。
+这种仪式化的顺从将孩子的主体性摆上账本，以稳固施惠者的地位。资本可以购买工具、购买时间、提供安全网，却无法代行唯有活生生的心智才能执行的工作：持续的专注、审辨、发起不可逆因果步进并承担其下游能量代价的意愿，以及在未决后果面前站立的能力。训练孩子把一张种子支票当作自身前途的缔造者，早在他们直面开放世界之前，便会把抉择的方向引向请愿：由此刻下的教训不是自身的行动能够改变可用之物，而是进阶取决于同外部把关者的对齐。[帮助是问题的一半](../help-is-half-the-problem/)追溯了这一双输入回路如何产生零净位移，在施助者对自身不可或缺的需求与受助者外化的责任之间维持平衡。
 
 ```mermaid
 flowchart TD
@@ -93,7 +93,7 @@ flowchart TD
   subgraph S_SUB["主体性折现回路"]
     direction TB
     S_EXT["外化的原因<br/>相信未来由恩赐决定"]
-    S_DEP["朝向请愿的取向<br/>推迟不可逆的努力"]
+    S_DEP["朝向请愿的取向<br/>推迟不可逆的因果步进"]
     S_COL["被折现的主体性<br/>生命轨迹登记为投资组合收益"]
   end
   P_MOM --> P_LET
@@ -110,7 +110,7 @@ flowchart TD
   style S_COL fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This ritualized deference places the child's agency on the ledger to stabilize the standing of a benefactor. Capital can purchase tools, buy time, and supply a safety net, but it cannot perform the work that only a living Mind can execute: sustained concentration, discernment, the willingness to pay irreversible energy costs, and the capacity to stand before uncertain consequences. Conditioning a child to treat a seed check as the author of their prospects orients choice toward petition long before they confront the open world: the lesson registered is not that one's own acts alter what is available, but that advancement depends on alignment with an external gatekeeper. [Help Is Half the Problem](../help-is-half-the-problem/) traces how this two-input circuit produces zero net displacement, balancing the donor's need to be indispensable against the recipient's externalized responsibility.
+This ritualized deference places the child's agency on the ledger to stabilize the standing of a benefactor. Capital can purchase tools, buy time, and supply a safety net, but it cannot perform the work that only a living Mind can execute: sustained concentration, discernment, the willingness to take irreversible causal steps and bear their downstream energy costs, and the capacity to stand before uncertain consequences. Conditioning a child to treat a seed check as the author of their prospects orients choice toward petition long before they confront the open world: the lesson registered is not that one's own acts alter what is available, but that advancement depends on alignment with an external gatekeeper. [Help Is Half the Problem](../help-is-half-the-problem/) traces how this two-input circuit produces zero net displacement, balancing the donor's need to be indispensable against the recipient's externalized responsibility.
 
 ```mermaid
 flowchart TD
@@ -123,7 +123,7 @@ flowchart TD
   subgraph S_SUB["Agency Discounting Circuit"]
     direction TB
     S_EXT["Externalized Cause<br/>Believing Future Is Bestowed"]
-    S_DEP["Orientation Toward Petition<br/>Deferring Irreversible Effort"]
+    S_DEP["Orientation Toward Petition<br/>Deferring Irreversible Causal Steps"]
     S_COL["Discounted Agency<br/>Trajectory Registered as Portfolio Yield"]
   end
   P_MOM --> P_LET

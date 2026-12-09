@@ -18,9 +18,9 @@ That line landed on a widely circulated thread discussing the capture of Maduro 
 
 ## 二、 投射坍缩：当语言熟练度冒充行动能力 / 2. Projection Collapse: When Linguistic Fluency Registers as Operative Capacity
 
-自我区分的活动正在发生——无因、不息。称之为心智：那位已然在途的观察者，其每一次行动都是一次区分。沿着这一活动，有两个彼此独立的维度在同时运转：**语言表达的熟练度**，负责在观察者之间排布共享的参照与描述；以及**实际操作的执行力**，负责在接触摩擦下付出不可逆的代价（`+1`）以改写场域。这两者都被投射到了同一个可观测的公共表象上——制度性的日常活动。无论底下有没有执行力，会议室同样坐得满满当当，联合声明同样按时发布，正式表决票同样庄重投下；至于会议桌底下究竟有没有任何实际可动用的力量，在有人出手之前是看不见的。
+自我区分的活动正在发生——无因、不息。称之为心智：那位已然在途的观察者，其每一次行动都是一次区分。沿着这一活动，有两个彼此独立的维度在同时运转：**语言表达的熟练度**，负责在观察者之间排布共享的参照与描述；以及**实际操作的执行力**，负责以不可逆的步进（`+1`）改写场域，努力与接触摩擦则在下游登记。这两者都被投射到了同一个可观测的公共表象上——制度性的日常活动。无论底下有没有执行力，会议室同样坐得满满当当，联合声明同样按时发布，正式表决票同样庄重投下；至于会议桌底下究竟有没有任何实际可动用的力量，在有人出手之前是看不见的。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Along that activity, two independent dimensions are in play: **linguistic competence**, which arranges shared references and descriptions across observers, and **operative capacity**, which expends irreversible effort (`+1`) to alter the field under contact friction. Both project onto a single public observable—institutional activity. The conference room is full either way, the joint statements are issued on schedule, and the formal votes are cast; whether anything operative sits underneath remains invisible until someone moves.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Along that activity, two independent dimensions are in play: **linguistic competence**, which arranges shared references and descriptions across observers, and **operative capacity**, which takes irreversible steps (`+1`) to alter the field, with effort and contact friction registering downstream. Both project onto a single public observable—institutional activity. The conference room is full either way, the joint statements are issued on schedule, and the formal votes are cast; whether anything operative sits underneath remains invisible until someone moves.
 
 这是一场**投射坍缩**：两根正交的坐标轴——“你能描述什么”与“你能执行什么”——被硬塞进了同一个坐标。结果便是虚假相关：言辞的流利被登记成了功能的力量，在下游制造出三重后果。
 
