@@ -1223,7 +1223,7 @@ The growth mindset holds that ability grows through effort rather than being a f
 
 The Hayekian price mechanism presumes the price to be a signal that coordinates dispersed knowledge without a planner, which is of use in explaining how a relative price patterns what each center finds when it reads scarcity and yield and so issues in incentives that close a shortfall; it reaches its boundary in that what travels is the print, not knowledge moving as a stock from one interior to another, each center re-derives at its own locus what the price means, and a clearing needs only opposite rankings of one good, not identity of models of value.
 
-→ [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
+→ [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/) · [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
 
 ### 希尔伯特数学大纲 / Hilbert's Program for Mathematics
 `数学 / Mathematical`
@@ -1682,7 +1682,7 @@ Stoicism presumes the ruling faculty that is one's own finds proper expression o
 
 The subjective theory of value places value in the valuations of living minds, which is of use, since first-person value has no outside scale; it reaches its boundary once value is recorded as a storable quantity and IOUs, money and assets are taken for wealth itself, when they are only lagging records left by temporal delay and wealth lies in people's real-time capability to create.
 
-→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
+→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/) · [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
 
 ### 技术封建主义 / Techno-Feudalism
 `经济 / Economic`
@@ -3412,7 +3412,7 @@ The discontinuity narrative presumes that rising capability shows an independent
 
 The conduit model of communication presumes that sufficient speech naturally converges distinct minds onto identical meaning, which is of use as a working heuristic inside narrow, pre-aligned protocols; it reaches its boundary in that no two centers share an identical coordinate origin—high-dimensional intent projects onto low-dimensional public marks that each listener reconstructs from local priors, making divergent readings structurally asymmetric to functional alignment.
 
-→ [理解的非对称性 / The Asymmetry of Understanding](../../posts/the-asymmetry-of-understanding/) · [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/) · [共享沙盒的幻象 / The Illusion of the Shared Sandbox](../../posts/the-illusion-of-the-shared-sandbox/)
+→ [理解的非对称性 / The Asymmetry of Understanding](../../posts/the-asymmetry-of-understanding/) · [价格是言说，理解是交易 / Price as Utterance, Understanding as Trade](../../posts/price-as-utterance-understanding-as-trade/) · [共享沙盒的幻象 / The Illusion of the Shared Sandbox](../../posts/the-illusion-of-the-shared-sandbox/) · [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
 
 ### 数学、物理与哲学是求知的顶点 / Mathematics, Physics and Philosophy as Summit of Inquiry
 `科学 / Scientific`
@@ -3511,7 +3511,7 @@ AI alignment frameworks treat advanced language models as locus-bearing moral ag
 
 Treating money and accumulated assets as wealth is of use in recording deferred claims and exchanging across time; it reaches its boundary in that money is a standardised IOU and assets are past production minus past consumption accumulated, their value depending on living individuals' continued capability to produce, so that taking them for the source forgets the loss function and buffers the deficit signal, turning transfer into atrophy wherever recipients rely on that cushion instead of claiming the underlying gap.
 
-→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [大倒置的消解 / The Dissolution of the Great Reversal](../../posts/the-dissolution-of-the-great-reversal/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/)
+→ [价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth](../../posts/the-generative-mechanics-of-value-money-and-wealth/) · [大倒置的消解 / The Dissolution of the Great Reversal](../../posts/the-dissolution-of-the-great-reversal/) · [比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale](../../posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale/) · [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
 
 ### 善恶二元论 / Moral Dualism
 `哲学 / Philosophical`
@@ -4672,7 +4672,7 @@ The Turing test presumes that sustained indistinguishability in text conversatio
 
 The idea is that thoughts and feelings can flow unmediated from one mind to another through resonance or intimacy; from the first-person origin no such channel is found, since another person arrives only as traces and what registers is one's own re-synthesized model, which is where the idea reaches its boundary, while as a way of confirming overlapping models and coordinating action among individuals, agreement and consensus stay useful, with language functioning as a boundary stabilized by the overlap that repeated use sediments among receivers' priors and renegotiated at every uptake where those priors diverge.
 
-→ [折叠的连续谱 / The Continuum of the Fold](../../posts/the-continuum-of-the-fold/) · [接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language](../../posts/successive-reading-and-the-negotiated-boundary-of-language/) · [共享的边界，而非共享的语境 / Shared Boundaries, Not Shared Context](../../posts/shared-boundaries-not-shared-context/) · [共享沙盒的幻象 / The Illusion of the Shared Sandbox](../../posts/the-illusion-of-the-shared-sandbox/) · [感知中的填补与唯一的走出中心 / Filling-In in Perception and the Single Center That Steps Out](../../posts/filling-in-in-perception-and-the-single-center-that-steps-out/)
+→ [折叠的连续谱 / The Continuum of the Fold](../../posts/the-continuum-of-the-fold/) · [接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language](../../posts/successive-reading-and-the-negotiated-boundary-of-language/) · [共享的边界，而非共享的语境 / Shared Boundaries, Not Shared Context](../../posts/shared-boundaries-not-shared-context/) · [共享沙盒的幻象 / The Illusion of the Shared Sandbox](../../posts/the-illusion-of-the-shared-sandbox/) · [感知中的填补与唯一的走出中心 / Filling-In in Perception and the Single Center That Steps Out](../../posts/filling-in-in-perception-and-the-single-center-that-steps-out/) · [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
 
 ### 苦涩的教训（理查德·萨顿） / The Bitter Lesson (Richard Sutton)
 `技术 / Technological`
@@ -5447,3 +5447,12 @@ Public-goods theory presumes that non-rivalrous, hard-to-exclude goods require c
 Intersubjectivity treats agreement or invariance across multiple subjects as the ground of shared truth, which is of use in coordinating action across Minds without positing an observer-free substance; it reaches its boundary when "more shared" invariance is elevated into an alignment criterion above situated perception, since degree of sharedness still registers internally inside each Mind through returning traces and lags behind pre-consensus discovery.
 
 → [真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame](../../posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame/)
+
+### 内在价值 / Intrinsic Value
+`经济 / Economic`
+
+内在价值预设价值先于任何活的估值而居于物品、资产或交易介质内部，在明确给定的会计模型内折现现金流或度量重置摩擦时，将其作为局部比较速记有用；一旦把这份速记误认作独立于观察者、储存在器物内部的实体，它便触及边界，因为价值居于跨越惯例边界投射的交易心智之中，交换出清将其收束为无穷小宽度的价格边界，而非某种共享的内在价值。
+
+Intrinsic value presumes that worth resides inside a good, asset, or transaction medium prior to any living valuation, which is of use as local comparative shorthand when discounting cash flows or measuring replacement friction inside a stated accounting model; it reaches its boundary once that shorthand is mistaken for an observer-free substance stored inside the artifact, since value lives in trading Minds projecting across a conventional boundary whose clearing narrows into an infinitesimal price rather than a shared inner worth.
+
+→ [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)

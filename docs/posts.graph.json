@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-09T09:56:06.267Z",
+    "generated_at": "2026-12-09T10:56:26.549Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -474,6 +474,7 @@
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
       "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "e8ce48b91713",
       "content/posts/tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui.md": "20eedfe0c94b",
+      "content/posts/transaction-media-and-language-as-boundaries.md": "8845e6426b45",
       "content/posts/trusting-the-reader-is-the-last-overstep.md": "83e18ca68c1e",
       "content/posts/two-failures-of-trace.md": "8820b8f28d9b",
       "content/posts/two-phase-sleep-and-deep-sleep-continual-learning.md": "6ce604fb8a71",
@@ -510,8 +511,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
-      "content/book/economics.md": "640d2b2c057d",
-      "content/book/index-of-premises.md": "fe055ecb83b4",
+      "content/book/economics.md": "01dc3e6d9e60",
+      "content/book/index-of-premises.md": "366d9656db9f",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -526,22 +527,22 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 500,
-      "edges": 15892,
-      "unique_directed": 7823,
+      "posts": 501,
+      "edges": 15916,
+      "unique_directed": 7835,
       "missing_targets": 0,
-      "one_way": 1937,
+      "one_way": 1949,
       "isolated": 0,
-      "posts_with_outbound": 500,
+      "posts_with_outbound": 501,
       "book_pages": 16,
-      "book_edges": 1924,
-      "posts_reached_by_book": 500
+      "book_edges": 1931,
+      "posts_reached_by_book": 501
     }
   },
   "hubs_in": [
     {
       "slug": "your-codebase-is-memory",
-      "in_degree": 416
+      "in_degree": 417
     },
     {
       "slug": "beyond-the-projection",
@@ -1417,7 +1418,7 @@
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
       "hash": "4472f6ed564a",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 10,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -6352,7 +6353,7 @@
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
       "hash": "5f9877870de9",
-      "in_degree": 31,
+      "in_degree": 32,
       "out_degree": 23,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -6994,7 +6995,7 @@
       "path": "content/posts/shared-boundaries-not-shared-context.md",
       "title": "共享的边界，而非共享的语境 / Shared Boundaries, Not Shared Context",
       "hash": "5d2369599dc9",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 14,
       "links_out": [
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
@@ -7020,7 +7021,7 @@
       "path": "content/posts/shared-consciousness-is-intersecting-individualities.md",
       "title": "共享意识是个体性的交集 / Shared Consciousness Is Intersecting Individualities",
       "hash": "468f5aefde9b",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 15,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -7295,7 +7296,7 @@
       "path": "content/posts/successive-reading-and-the-negotiated-boundary-of-language.md",
       "title": "接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language",
       "hash": "ee04fa14f4c0",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 8,
       "links_out": [
         "self-image-speaks-as-if-from-nowhere",
@@ -7654,7 +7655,7 @@
       "path": "content/posts/the-asymmetry-of-understanding.md",
       "title": "理解的非对称性 / The Asymmetry of Understanding",
       "hash": "d1398dff66a5",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 9,
       "links_out": [
         "the-shadow-and-the-infinite",
@@ -7917,7 +7918,7 @@
       "path": "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md",
       "title": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale",
       "hash": "0cb2f8168792",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 13,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -9628,7 +9629,7 @@
       "path": "content/posts/the-generative-mechanics-of-value-money-and-wealth.md",
       "title": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth",
       "hash": "a206064fb622",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 23,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -10041,7 +10042,7 @@
       "path": "content/posts/the-illusion-of-the-shared-sandbox.md",
       "title": "共享沙盒的幻象 / The Illusion of the Shared Sandbox",
       "hash": "7ee1a3a906bf",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 11,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -10355,7 +10356,7 @@
       "path": "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md",
       "title": "观察者的隐身与无损传递的妄念 / The Invisible Observer and the Delusion of Lossless Transmission",
       "hash": "14a1c88ce77f",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -11312,7 +11313,7 @@
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
       "hash": "6cee0680df6e",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 14,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -13567,6 +13568,30 @@
       ]
     },
     {
+      "id": "post:transaction-media-and-language-as-boundaries",
+      "kind": "post",
+      "slug": "transaction-media-and-language-as-boundaries",
+      "path": "content/posts/transaction-media-and-language-as-boundaries.md",
+      "title": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries",
+      "hash": "8845e6426b45",
+      "in_degree": 0,
+      "out_degree": 12,
+      "links_out": [
+        "price-as-utterance-understanding-as-trade",
+        "the-generative-mechanics-of-value-money-and-wealth",
+        "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+        "the-illusion-of-the-shared-sandbox",
+        "the-invisible-observer-and-the-delusion-of-lossless-transmission",
+        "your-codebase-is-memory",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+        "asymmetry-opens-and-symmetry-never-arrives",
+        "successive-reading-and-the-negotiated-boundary-of-language",
+        "shared-consciousness-is-intersecting-individualities",
+        "shared-boundaries-not-shared-context",
+        "the-asymmetry-of-understanding"
+      ]
+    },
+    {
       "id": "post:trusting-the-reader-is-the-last-overstep",
       "kind": "post",
       "slug": "trusting-the-reader-is-the-last-overstep",
@@ -14344,7 +14369,7 @@
       "path": "content/posts/your-codebase-is-memory.md",
       "title": "你的代码库即是记忆 / Your Codebase Is Memory",
       "hash": "89d64a78d4b7",
-      "in_degree": 416,
+      "in_degree": 417,
       "out_degree": 16,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -103163,6 +103188,150 @@
       "label": "The Ladder of Projections and the Anchor of Causality"
     },
     {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "价格是言说，理解是交易"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "rel": "points_to",
+      "label": "比特币作为价值储存童话的边界"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "rel": "points_to",
+      "label": "The Boundary of Bitcoin as a Value-Storage Fairytale"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-illusion-of-the-shared-sandbox",
+      "rel": "points_to",
+      "label": "共享沙盒的幻象"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-invisible-observer-and-the-delusion-of-lossless-transmission",
+      "rel": "points_to",
+      "label": "观察者的隐身与无损传递的妄念"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-illusion-of-the-shared-sandbox",
+      "rel": "points_to",
+      "label": "The Illusion of the Shared Sandbox"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-invisible-observer-and-the-delusion-of-lossless-transmission",
+      "rel": "points_to",
+      "label": "The Invisible Observer and the Delusion of Lossless Transmission"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "successive-reading-and-the-negotiated-boundary-of-language",
+      "rel": "points_to",
+      "label": "接续阅读与协商中的语言边界"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "shared-consciousness-is-intersecting-individualities",
+      "rel": "points_to",
+      "label": "共享意识是个体性的交集"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "successive-reading-and-the-negotiated-boundary-of-language",
+      "rel": "points_to",
+      "label": "Successive Reading and the Negotiated Boundary of Language"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "shared-consciousness-is-intersecting-individualities",
+      "rel": "points_to",
+      "label": "Shared Consciousness Is Intersecting Individualities"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "shared-boundaries-not-shared-context",
+      "rel": "points_to",
+      "label": "共享的边界，而非共享的语境"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-asymmetry-of-understanding",
+      "rel": "points_to",
+      "label": "理解的非对称性"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "shared-boundaries-not-shared-context",
+      "rel": "points_to",
+      "label": "Shared Boundaries, Not Shared Context"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "the-asymmetry-of-understanding",
+      "rel": "points_to",
+      "label": "The Asymmetry of Understanding"
+    },
+    {
       "from": "trusting-the-reader-is-the-last-overstep",
       "to": "rationality-never-travels-across-the-mind",
       "rel": "points_to",
@@ -109909,8 +110078,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "640d2b2c057d",
-        "out_degree": 42
+        "hash": "01dc3e6d9e60",
+        "out_degree": 43
       },
       {
         "id": "book:index-of-premises",
@@ -109918,8 +110087,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "fe055ecb83b4",
-        "out_degree": 500
+        "hash": "366d9656db9f",
+        "out_degree": 501
       },
       {
         "id": "book:intelligence",
@@ -110804,6 +110973,12 @@
         "to": "asymmetry-opens-and-symmetry-never-arrives",
         "rel": "collects",
         "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
+      },
+      {
+        "from": "book:economics",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
       },
       {
         "from": "book:index-of-premises",
@@ -112505,6 +112680,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "why-mathematics-can-never-be-solved",
         "rel": "collects",
         "label": "为何数学永远解不完 / Why Mathematics Can Never Be Solved"
@@ -113324,6 +113505,12 @@
         "to": "asymmetry-opens-and-symmetry-never-arrives",
         "rel": "collects",
         "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
       },
       {
         "from": "book:index-of-premises",
@@ -115673,6 +115860,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "curiosity-has-no-final-form",
         "rel": "collects",
         "label": "好奇没有最终的形态 / Curiosity Has No Final Form"
@@ -115802,6 +115995,12 @@
         "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
         "rel": "collects",
         "label": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
       },
       {
         "from": "book:index-of-premises",
@@ -117731,6 +117930,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-scaffolding-that-keeps-growing",
         "rel": "collects",
         "label": "持续生长的脚手架 / The Scaffolding That Keeps Growing"
@@ -119324,6 +119529,12 @@
         "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "rel": "collects",
         "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "transaction-media-and-language-as-boundaries",
+        "rel": "collects",
+        "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
       },
       {
         "from": "book:intelligence",
