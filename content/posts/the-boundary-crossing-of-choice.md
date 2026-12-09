@@ -2,11 +2,11 @@
 
 *从内是主观抉择，从外是非确定性，在观测极限则是量子非确定性 / Felt within as subjective choice, observed without as indeterminism, and met at the observational limit as quantum indeterminism*
 
-当还原论断言自由意志讲不通时，它悄悄混入了一套将可理解性等同于可重复抽象的偏见。科学规律唯有剔除特定历史时刻不可重复的单次特异性才能解释现象，因而决定论模型本身是对变化的非物理抽象，不具备单次的物理分量。反过来，常被视为幻觉的主权行动，却把潜在的信息可能转化为知觉世界中具体且不可逆的物理改变。这道从信息迈向物理表达的非确定性跨界，在内部被体验为主观抉择，在外部被建模为非确定性，而在观测分辨率的前沿则呈现为量子非确定性。
+当还原论断言自由意志讲不通时，它悄悄混入了一套将可理解性等同于可重复抽象的偏见。科学规律唯有剔除特定历史时刻不可重复的单次特异性才能解释现象，因而决定论模型本身是对变化的非物理抽象，不具备单次的因果分量。反过来，常被视为幻觉的主权行动，经由单次、不可逆的因果步进落定潜在的信息可能，其痕迹在下游登记为知觉世界中具体的物理改变。这道从信息迈向物理表达的非确定性跨界，在内部被体验为主观抉择，在外部被建模为非确定性，而在观测分辨率的前沿则呈现为量子非确定性。
 
-When reductionism declares that free will makes no sense, it quietly smuggles in a bias that equates intelligibility with repeatable abstraction. A scientific law can explain phenomena only by stripping away the unrepeatable particularity of specific historical moments, meaning that deterministic models are themselves non-physical abstractions of change that possess no singular physical weight. Conversely, sovereign agency, often dismissed as an illusion, resolves latent informational possibilities into concrete, irreversible physical modifications within perceived reality. This non-deterministic crossing from information to physical expression is experienced from within as subjective choice, modeled from without as indeterminism, and registered at the frontier of observational resolution as quantum indeterminism.
+When reductionism declares that free will makes no sense, it quietly smuggles in a bias that equates intelligibility with repeatable abstraction. A scientific law can explain phenomena only by stripping away the unrepeatable particularity of specific historical moments, meaning that deterministic models are themselves non-physical abstractions of change that possess no singular causal weight. Conversely, sovereign agency, often dismissed as an illusion, resolves latent informational possibilities through singular, irreversible causal steps whose traces register downstream as concrete physical modifications within perceived reality. This non-deterministic crossing from information to physical expression is experienced from within as subjective choice, modeled from without as indeterminism, and registered at the frontier of observational resolution as quantum indeterminism.
 
-## 一、 意义的可重复性与物理的单次刻写 / 1. The Repeatability of Sense and the Singular Inscription of the Physical
+## 一、 意义的可重复性与行动的单次刻写 / 1. The Repeatability of Sense and the Singular Inscription of Action
 
 在围绕自由意志的争论中，机械决定论质问：如果一个选择不能证明是先前因果前件的必然结果，它如何在理智上讲得通。这一要求依赖一项未经审视的认识论前提。在实证科学中，被视为可理解或合乎理性的事物与可重复性捆绑在一起。一项观测要成为定律或客观事实，必须在相同的初始条件下经历反复检验而保持不变性。然而，可重复性是一柄双刃剑：它在赋予预测力的同时，也把任何单次事件中不可重复的历史特异性与不可逆细节剔除殆尽。
 
@@ -16,13 +16,13 @@ In debates surrounding free will, mechanistic determinism asks how a choice can 
 
 The equations of motion and state-transition models formulated by physics are never identical to physical actuality itself. They are informational representations constructed by cognitive agents to secure stable invariants within the flux of experience. Newton's laws do not register the singular acoustic snap of a specific falling leaf, nor does thermodynamics track the individual collisions of particular gas molecules. What physical laws capture are symmetries and conservation quantities deliberately abstracted away from any singular physical occurrence. The deterministic necessity invoked by reductionism consists of non-physical conceptual abstractions. These models operate as mathematical relations held by Minds, delineating statistical equivalence classes over conceivable trajectories.
 
-还原论立场的倒置正在此处显现。当决定论者声称自由意志讲不通时，他们真正反对的是主观抉择无法被收编进这套非物理的可重复图式之中。回到行动者的切身经验，这一关系便倒转过来。主权行动下的每一次抉择都不是抽象概念，而是直接向知觉世界引入不可逆的物理改变。当行动者决定开口说话、伸手握住工具、或者签下名字时，运动神经元的协同放电、肌肉组织的收缩、空气波的压缩以及纤维的形变，共同构成了独一无二、不可重复的物理刻写。
+还原论立场的倒置正在此处显现。当决定论者声称自由意志讲不通时，他们真正反对的是主观抉择无法被收编进这套非物理的可重复图式之中。回到行动者的切身经验，这一关系便倒转过来。主权行动下的每一次抉择都不是抽象概念，而是施行一次不可逆的因果步进，其痕迹在下游登记为知觉世界中的物理改变。当行动者决定开口说话、伸手握住工具、或者签下名字时，这一付诸实施的抉择单次且不可重复，而运动神经元的协同放电、肌肉组织的收缩、空气波的压缩以及纤维的形变，则在下游登记为其具体的物理印记。
 
-Here the inversion in the reductionist stance appears. When determinists claim that free will makes no sense, they are objecting that subjective choice cannot be subsumed within this non-physical, repeatable schema. Returned to the lived experience of the agent, the relation reverses. Every choice made under sovereign agency is not an abstract concept; it introduces an irreversible physical alteration directly into perceived reality. When an agent decides to speak, reaches out to grasp a tool, or inscribes a signature, the coordinated firing of motor neurons, the contraction of muscle tissue, the compression of air waves, and the deformation of fibers constitute a singular, unrepeatable physical inscription.
+Here the inversion in the reductionist stance appears. When determinists claim that free will makes no sense, they are objecting that subjective choice cannot be subsumed within this non-physical, repeatable schema. Returned to the lived experience of the agent, the relation reverses. Every choice made under sovereign agency is not an abstract concept; it enacts an irreversible causal step whose traces register downstream as physical alterations within perceived reality. When an agent decides to speak, reaches out to grasp a tool, or inscribes a signature, that enacted choice is singular and unrepeatable, with the coordinated firing of motor neurons, the contraction of muscle tissue, the compression of air waves, and the deformation of fibers registering downstream as its concrete physical marks.
 
-这暴露了决定论修辞中的自我指涉矛盾。正如[自由意志的自否自由](../the-freedom-of-will-to-deny-itself/)所揭示的，当一位学者对着麦克风论证自由意志只是生物幻觉时，他正调动庞大的生理机制去完成精密的生物做功。他吸入空气、振动声带、把周围空气压缩为结构化的声波，向房间投射出物理痕迹。这一发声动作本身是一件不可磨灭的具体物理事件，而声波所传递的语义主张却坚称产生它们的行动能力并不存在。决定论者耗费不可替代的物理做功，去论证一套非物理的可重复抽象，而这套抽象否认的恰是其自身表达的单次实在性。
+这暴露了决定论修辞中的自我指涉矛盾。正如[自由意志的自否自由](../the-freedom-of-will-to-deny-itself/)所揭示的，当一位学者对着麦克风论证自由意志只是生物幻觉时，他正调动庞大的生理机制去完成精密的生物做功。他吸入空气、振动声带、把周围空气压缩为结构化的声波，向房间投射出物理痕迹。这一发声动作本身是单次、不可逆的因果步进，那些身体运动与声波在下游登记为具体的物理印记。然而，这些声波所传递的语义主张却坚称产生它们的行动能力并不存在。决定论者迈出不可重复的因果一步——并在下游耗费物理做功——去论证一套非物理的可重复抽象，而这套抽象否认的，是其自身表达的单次实在性。
 
-This exposes the performative contradiction in deterministic rhetoric. As demonstrated in [The Freedom of Will to Deny Itself](../the-freedom-of-will-to-deny-itself/), when an intellectual speaks into a microphone to argue that free will is a biological illusion, they mobilize vast physiological machinery to perform meticulous biological work. They draw breath, vibrate their vocal cords, compress ambient air into structured acoustic waves, and project physical marks into the room. This act of vocalization is an indelible, concrete physical event. Yet the semantic claim conveyed by those waves insists that the agency producing them is nonexistent. The determinist expends irreplaceable physical work to argue for a non-physical abstraction of repeatability that denies the singular actuality of their own expression.
+This exposes the performative contradiction in deterministic rhetoric. As demonstrated in [The Freedom of Will to Deny Itself](../the-freedom-of-will-to-deny-itself/), when an intellectual speaks into a microphone to argue that free will is a biological illusion, they mobilize vast physiological machinery to perform meticulous biological work. They draw breath, vibrate their vocal cords, compress ambient air into structured acoustic waves, and project physical marks into the room. This act of vocalization is itself a singular, irreversible causal step, with those bodily movements and acoustic waves registering downstream as concrete physical marks. Yet the semantic claim conveyed by those waves insists that the agency producing them is nonexistent. The determinist enacts an unrepeatable causal step—and expends downstream physical work—to argue for a non-physical abstraction of repeatability that denies the singular actuality of their own expression.
 
 ## 二、 跨界界面的三重视界 / 2. The Three Horizons of the Boundary Crossing
 
@@ -53,10 +53,10 @@ graph TD
         T_LIMIT["观测能力极限<br/>量子非确定性"]
         T_OUT["第三人称外视<br/>经验非确定性模型"]
     end
-    subgraph S_PHYS ["知觉世界中的物理刻写"]
+    subgraph S_PHYS ["知觉世界中的下游物理痕迹"]
         direction TB
-        P1["单次具身物理改变"]
-        P2["不可逆的知觉扰动"]
+        P1["单次具身抉择的物理印记"]
+        P2["已登记记录与知觉扰动"]
     end
     subgraph S_ABSTRACT ["非物理规律抽象"]
         direction TB
@@ -104,10 +104,10 @@ graph TD
         T_LIMIT["Observational Limit<br/>Quantum Indeterminism"]
         T_OUT["Third-Person Without<br/>Empirical Indeterminism Model"]
     end
-    subgraph S_PHYS ["Physical Inscription in Perceived Reality"]
+    subgraph S_PHYS ["Downstream Physical Traces in Perceived Reality"]
         direction TB
-        P1["Singular Embodied Physical Change"]
-        P2["Irreversible Perceived Perturbation"]
+        P1["Physical Marks of Singular Embodied Choice"]
+        P2["Registered Record and Perceived Perturbation"]
     end
     subgraph S_ABSTRACT ["Non-Physical Law Abstraction"]
         direction TB
