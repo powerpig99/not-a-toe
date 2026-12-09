@@ -86,7 +86,7 @@ Communication across distinct minds is inherently subject to topological distort
 
 The antidote to this impasse lies in recognizing the internal isomorphism uniting the observer and the act of observation. Epistemic institutions routinely categorize the observer as an operating agent and the observation as an extracted product, nurturing the fantasy that the product can be preserved intact while the agent is discarded. Yet these are not sequential links in a linear chain; like causality and the first-person perspective, they constitute the two indivisible faces of a single cognitive coin.
 
-从正面审视，它是第一人称的具身遭遇：观察者投射注意力、迎击阻力并吸纳摩擦的主权轨迹。从反面审视，它显现为被度量、被记录并在不同观察者间达成统计不变性的痕迹。正如[主权抉择的双面性与观察的客体化](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/)所阐述的，脱离了主权抉择的客观规律只是一纸空文，而脱离了客观阻力的主观意志则沦为白日梦。要求保留观察却抹杀观察者，等同于要求保留硬币背面却削去正面。进一步地，正如[寻觅的语法与淡出的观察者](../the-grammar-of-finding-and-the-fading-observer/)所论证的，两面无法被同时捕捉源于观察朝向的几何排他性，而非本体论上的断裂；观察者在敞开观察场域时的自然淡出，恰恰证明了它是使观察得以可能的先验基底，而非可有可无的冗余。
+从正面审视，它是第一人称的具身遭遇：观察者投射注意力、迎击阻力并吸纳摩擦的主权轨迹。从反面审视，它显现为被度量、被记录的痕迹——经反复摩擦稳定下来的可靠模式，其跨观察者的对齐在每个心智内部借由回返的公共痕迹得以局部登记，而非从感知之外检视到的统计不变性。正如[主权抉择的双面性与观察的客体化](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/)所阐述的，脱离了主权抉择的客观规律只是一纸空文，而脱离了反复摩擦的主观意志则沦为白日梦。要求保留观察却抹杀观察者，等同于要求保留硬币背面却削去正面。进一步地，正如[寻觅的语法与淡出的观察者](../the-grammar-of-finding-and-the-fading-observer/)所论证的，两面无法被同时捕捉源于观察朝向的几何排他性，而非本体论上的断裂；观察者在敞开观察场域时的自然淡出，恰恰证明了它是使观察得以可能的先验基底，而非可有可无的冗余。
 
 ```mermaid
 flowchart TD
@@ -100,7 +100,7 @@ flowchart TD
         subgraph S_trace ["客体化痕迹"]
             direction TB
             OBSN["观察产物<br/>经由摩擦留存的数据与模型"]
-            REG["客观规律<br/>跨观察者的统计不变性"]
+            REG["客观规律<br/>经摩擦稳定的模式；借回返痕迹局部对齐"]
         end
     end
     subgraph S_fidelity ["校准保真"]
@@ -121,7 +121,7 @@ flowchart TD
     style CALIB fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
 ```
 
-Viewed from the front, it is an embodied first-person encounter: the sovereign trajectory wherein an observer projects attention, collides with resistance, and absorbs friction. Viewed from the reverse, it manifests as the measured, recorded trace that achieves statistical invariance across observers. As articulated in [The Two-Sided Nature of Sovereign Choice and the Objectification of Observation](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/), an objective regularity severed from sovereign choice is a dead letter, while subjective volition divorced from objective resistance is mere daydreaming. Demanding observation while erasing the observer is identical to demanding the reverse of a coin while shaving away its obverse. Furthermore, as demonstrated in [The Grammar of Finding and the Fading Observer](../the-grammar-of-finding-and-the-fading-observer/), the impossibility of simultaneous capture stems from the geometric exclusivity of viewing orientations rather than an ontological fracture; the observer's natural fading as it opens the observational field proves its status as an enabling prior ground rather than an optional redundancy.
+Viewed from the front, it is an embodied first-person encounter: the sovereign trajectory wherein an observer projects attention, collides with resistance, and absorbs friction. Viewed from the reverse, it manifests as the measured, recorded trace—a reliable pattern stabilized across recurring friction, whose alignment across observers registers locally inside each Mind through returning public traces rather than as statistical invariance surveyed from outside perception. As articulated in [The Two-Sided Nature of Sovereign Choice and the Objectification of Observation](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/), an objective regularity severed from sovereign choice is a dead letter, while subjective volition divorced from recurring friction is daydreaming. Demanding observation while erasing the observer is identical to demanding the reverse of a coin while shaving away its obverse. Furthermore, as demonstrated in [The Grammar of Finding and the Fading Observer](../the-grammar-of-finding-and-the-fading-observer/), the impossibility of simultaneous capture stems from the geometric exclusivity of viewing orientations rather than an ontological fracture; the observer's natural fading as it opens the observational field proves its status as an enabling prior ground rather than an optional redundancy.
 
 ```mermaid
 flowchart TD
@@ -135,7 +135,7 @@ flowchart TD
         subgraph S_trace ["Objectified Trace"]
             direction TB
             OBSN["Observation Artifact<br/>Data and Models Preserved via Friction"]
-            REG["Objective Regularity<br/>Statistical Invariance across Observers"]
+            REG["Objective Regularity<br/>Friction-Stabilized Patterns; Local Alignment via Returning Traces"]
         end
     end
     subgraph S_fidelity ["Calibrated Fidelity"]

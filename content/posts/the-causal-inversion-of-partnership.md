@@ -32,9 +32,9 @@ That dimensional compression inflicts an immediate recoil upon the center that p
 
 ## 三、 错把涌现果实当入场费的合伙人隐喻伪造 / 3. Forging the Co-Founder Metaphor by Mistaking Emergent Fruits for Entry Fees
 
-当代伴侣叙事频繁借用创业隐喻，将择偶称为寻找人生的联合创始人。这一措辞虽暗示着对等的抱负，但将其套入参数清单的做法却颠倒了联合创立的因果序列。在初创期的共同创立中，联合创始人走到一起，从不是因为对方已经手握上市后的流动性资产、跑通了零风险的营收模型并天然免疫一切运营危机。联合创立意味着结伴踏入未勘探的未决之境：投入判断力，吸收试错过程中不可逆的能量消耗，并在同盟之前未曾存在的地方生成连贯性。
+当代伴侣叙事频繁借用创业隐喻，将择偶称为寻找人生的联合创始人。这一措辞虽暗示着对等的抱负，但将其套入参数清单的做法却颠倒了联合创立的因果序列。在初创期的共同创立中，联合创始人走到一起，从不是因为对方已经手握上市后的流动性资产、跑通了零风险的营收模型并天然免疫一切运营危机。联合创立意味着结伴踏入未勘探的未决之境：投入判断力，在试错中发起不可逆的因果步进（+1）——连同下游随之而来的任何摩擦与能量消耗——并在同盟之前未曾存在的地方生成连贯性。
 
-Contemporary partnership discourse frequently borrows the startup metaphor of seeking a co-founder for life. While the phrase suggests equal-footed ambition, its checklist application inverts the causal sequence of co-founding. In early-stage venture building, co-founders do not join forces because the counterparty already holds post-IPO liquidity, a de-risked revenue model, and immunity from operational crises. Co-founding means stepping into unmapped uncertainty together: committing judgment, absorbing the irreversible energy costs of trial and error, and generating coherence that did not exist prior to the alliance.
+Contemporary partnership discourse frequently borrows the startup metaphor of seeking a co-founder for life. While the phrase suggests equal-footed ambition, its checklist application inverts the causal sequence of co-founding. In early-stage venture building, co-founders do not join forces because the counterparty already holds post-IPO liquidity, a de-risked revenue model, and immunity from operational crises. Co-founding means stepping into unmapped uncertainty together: committing judgment, taking the irreversible causal steps (+1) of trial and error—with whatever downstream friction and energy costs follow—and generating coherence that did not exist prior to the alliance.
 
 参数清单则逆转了这一时间之箭，要求潜在伴侣在入场之初便已备齐财务独立、情绪无懈可击与稳固庇护。它把数十年共同摩擦与相互修复所沉淀的下游痕迹，错当成了上游的准入门票。正如[任务的移交与后果的不可让渡](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)所确立的，机械筛查与符号推演固然可以委托给外部过滤器，但具身承受的后果以及累积为信任的因果担当却永不可让渡。顺此延伸，[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)共同阐明，任何显式规则、规格参数表、婚姻誓言或制度章程，皆只是有限的低维投射与外化的记忆代码库，仅用于记录既往对齐切分的存档点：这件制品固然能分拣表层属性或留存早期共识的残余形态，但残余本身从不会重启区分活动，亦不会变成能够承担损失函数的第二个心智。一段正式联结唯有在伴侣双方持续于鲜活边缘重描、重新核验并更新这些条款时，方能维系连贯；反之，将核查清单或冻结的文本视作同盟的起因，便是错把下游残余当成了源发活动——在春播之日索要秋收的粮仓，却拒绝培育韧性的迭代土壤。
 
@@ -51,7 +51,7 @@ flowchart TD
     subgraph S_Coherent["共同创立的鲜活因果边缘（主权共振）"]
         direction TB
         E_Locus["不可让渡的第一人称位点<br/>（各中心自主承担损失函数与未决性）"]
-        E_Inject["注入抉择作为自由变量<br/>（在共同迭代中吸收不可逆的 +1 摩擦代价）"]
+        E_Inject["注入抉择作为自由变量<br/>（在共同迭代中迈出不可逆的 +1 步伐，承受下游摩擦）"]
         E_Resonance["涌现的双向共振<br/>（信任与默契作为下游痕迹累积）"]
         E_Exit["离场的主权自由<br/>（使持续校准始终出于主动选择，并在其关闭时恢复清晰边界）"]
         E_Locus --> E_Inject --> E_Resonance --> E_Exit
@@ -85,7 +85,7 @@ flowchart TD
     subgraph S_Coherent["The Living Causal Edge of Co-Founding (Sovereign Resonance)"]
         direction TB
         E_Locus["Inalienable First-Person Locus<br/>(Each center claims its own loss function and uncertainty)"]
-        E_Inject["Injecting Choice as Free Variable<br/>(Absorbing irreversible +1 friction through shared iteration)"]
+        E_Inject["Injecting Choice as Free Variable<br/>(Taking irreversible +1 steps through shared iteration, absorbing downstream friction)"]
         E_Resonance["Emergent Mutual Resonance<br/>(Trust and stability compounded as downstream trace)"]
         E_Exit["Sovereign Freedom to Walk Away<br/>(Keeps ongoing calibration chosen and restores clean boundaries when it closes)"]
         E_Locus --> E_Inject --> E_Resonance --> E_Exit
