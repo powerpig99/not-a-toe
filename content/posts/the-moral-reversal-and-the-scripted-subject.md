@@ -36,7 +36,7 @@ When an outside observer—or an activist speaking as an observer—claims that 
 graph TD
     subgraph S_LivingReal ["具身经验的离散因果架构"]
         direction TB
-        LR1["第一人称主权心智<br/>递归书写内在状态与注意朝向"] --> LR2["具身选择与行动展开<br/>穿行局部摩擦并承担不可逆代价（+1）"]
+        LR1["第一人称主权心智<br/>递归书写内在状态与注意朝向"] --> LR2["具身选择与行动展开<br/>施行不可逆步进（+1），直面下游摩擦与代价"]
         LR3["外部信号、物理约束与总体参照<br/>他人行动、具体躯体、空间几何与统计先验"] -.->|"界定可选范围或提供先验参考而不代写内在状态"| LR1
     end
     subgraph S_StagedInversion ["意识形态的因果篡位机制"]
@@ -71,7 +71,7 @@ This causal reallocation leads to a glaring structural paradox: by blaming men f
 graph TD
     subgraph S_LivingReal ["Discrete Causal Architecture of Lived Experience"]
         direction TB
-        LR1["First-Person Sovereign Mind<br/>Recursively authors inner states and attention"] --> LR2["Embodied Choice and Action Execution<br/>Navigates local friction and bears irreversible costs (+1)"]
+        LR1["First-Person Sovereign Mind<br/>Recursively authors inner states and attention"] --> LR2["Embodied Choice and Action Execution<br/>Enacts irreversible steps (+1), meeting downstream friction and costs"]
         LR3["External Signals, Physical Constraints, and Aggregate References<br/>Others' acts, local bodies, geometry, and statistical priors"] -.->|"Bound options or inform priors without authoring state"| LR1
     end
     subgraph S_StagedInversion ["Ideological Causal Usurpation Mechanism"]
@@ -186,6 +186,6 @@ Treating a staged vignette as an external cause incurs costs far beyond theoreti
 
 A first-person life is not an evidentiary proof for an abstract system. As demonstrated in [The Two-Sided Nature of Sovereign Choice and the Objectification of Observation](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/), life is an unbroken sequence of interpretations, evaluations, and actions undertaken within hard physical constraints. Activism that cannot leave the authorship of experience in the hands of the person living it will continuously manufacture the victims it requires, blaming an opposing collective for feelings scripted by the ideologue. The moral equation runs backward: the ideology does not answer to experience; experience is forced to answer to the ideology.
 
-拆解这重障眼法，需要从预设的剧场布景中撤回信念。正如[前台的寓言与缺席的因果倒置](../the-receptionist-parable-and-the-causal-inversion-of-absence/)所观察到的，观察者惯于将自身内部的心智投射误判为外部世界中运转的原初导因。物理约束与环境摩擦界定了可选行动的范围，统计差异严格只作为总体参照进入场域，但没有任何外部群体或预先排练的意识形态剧本能够绕过第一人称认知去代写行动者的内在状态；正如[你的代码库即是记忆](../your-codebase-is-memory/)所确立的，外化的剧本与制度档案只是封存过往切分的记忆痕迹，若无鲜活心智在当下的驾驶边缘重新追溯并采纳它们，这些痕迹便始终处于惰性状态。警觉与恐惧是用以穿行局部摩擦的内部预测读数，而非对手全能威力的机械产出。当个体重新收回对自身诠释与抉择不可让渡的因果担当时，那间剧场式的房间便随之消解：主权能动性安驻于自身，诠释归属于作出渲染的心智，而自由始于拒绝将一份行动主义辩护状当作自身内在生活来重演的那一刻。
+拆解这重障眼法，需要从预设的剧场布景中撤回信念。正如[前台的寓言与缺席的因果倒置](../the-receptionist-parable-and-the-causal-inversion-of-absence/)所观察到的，观察者惯于将自身内部的心智投射误判为外部世界中运转的原初导因。物理约束与环境摩擦界定了可选行动的范围，统计差异严格只作为总体参照进入场域，但没有任何外部群体或预先排练的意识形态剧本能够绕过第一人称认知去代写行动者的内在状态；正如[你的代码库即是记忆](../your-codebase-is-memory/)所确立的，外化的剧本与制度档案只是封存过往切分的记忆痕迹，若无鲜活心智在当下的掌舵边缘重新追溯并采纳它们，这些痕迹便始终处于惰性状态。警觉与恐惧是用以穿行局部摩擦的内部预测读数，而非对手全能威力的机械产出。当个体重新收回对自身诠释与抉择不可让渡的因果担当时，那间剧场式的房间便随之消解：主权能动性安驻于自身，诠释归属于作出渲染的心智，而自由始于拒绝将一份行动主义辩护状当作自身内在生活来重演的那一刻。
 
 Dismantling this deception requires withdrawing belief from the staged tableau. As observed in [The Receptionist Parable and the Causal Inversion of Absence](../the-receptionist-parable-and-the-causal-inversion-of-absence/), observers routinely mistake their internal mental projections for primary causes operating in the external world. Physical constraints and environmental friction bound the available options while statistical disparities enter strictly as aggregate references, yet no external collective or rehearsed ideological script can bypass first-person cognition to author an agent's internal state; as [Your Codebase Is Memory](../your-codebase-is-memory/) establishes, externalized scripts and institutional archives are stored memory traces of prior cuts that remain inert until a living mind re-traces and adopts them at the present steering edge. Alertness and fear are internal predictive readings calibrated to navigate local friction, not mechanical outputs of an adversary's omnipotence. When an individual reclaims non-transferable causal accountability for their interpretations and choices, the theatrical room dissolves: sovereign agency rests at home, interpretations belong to the mind that renders them, and freedom begins the moment one refuses to re-run an activist brief as one's own inner life.
