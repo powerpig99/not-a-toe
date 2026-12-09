@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-09T19:42:33.358Z",
+    "generated_at": "2026-12-09T21:08:22.553Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -139,6 +139,7 @@
       "content/posts/incompleteness-exhibited-twice.md": "645a4635b750",
       "content/posts/individual-choices-as-the-only-causal-levers.md": "263dcf3436a4",
       "content/posts/infinity-within-the-seat.md": "ef0fc123dca4",
+      "content/posts/information-asymmetry-destroyed-before-locking.md": "1f5ed98aad2e",
       "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "ca539677b288",
       "content/posts/intelligence-belongs-only-to-the-mind.md": "a825140c9842",
       "content/posts/intelligence-crisis-response.md": "ae3e106cc101",
@@ -511,8 +512,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
-      "content/book/economics.md": "01dc3e6d9e60",
-      "content/book/index-of-premises.md": "f44df4b6d4a0",
+      "content/book/economics.md": "81404da11d67",
+      "content/book/index-of-premises.md": "d59d6378a69c",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -527,16 +528,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 501,
-      "edges": 15924,
-      "unique_directed": 7839,
+      "posts": 502,
+      "edges": 15940,
+      "unique_directed": 7847,
       "missing_targets": 0,
-      "one_way": 1953,
+      "one_way": 1961,
       "isolated": 0,
-      "posts_with_outbound": 501,
+      "posts_with_outbound": 502,
       "book_pages": 16,
-      "book_edges": 1931,
-      "posts_reached_by_book": 501
+      "book_edges": 1935,
+      "posts_reached_by_book": 502
     }
   },
   "hubs_in": [
@@ -968,7 +969,7 @@
       "path": "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md",
       "title": "要求他人开放是对自我封闭的渴望 / Advocating Openness of Others Is a Desire for Closure of the Self",
       "hash": "0367fb766eaf",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 15,
       "links_out": [
         "mei-you-pu-du-zhi-you-zi-du",
@@ -1418,7 +1419,7 @@
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
       "hash": "4472f6ed564a",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 10,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -4373,6 +4374,26 @@
       ]
     },
     {
+      "id": "post:information-asymmetry-destroyed-before-locking",
+      "kind": "post",
+      "slug": "information-asymmetry-destroyed-before-locking",
+      "path": "content/posts/information-asymmetry-destroyed-before-locking.md",
+      "title": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking",
+      "hash": "1f5ed98aad2e",
+      "in_degree": 0,
+      "out_degree": 8,
+      "links_out": [
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+        "asymmetry-opens-and-symmetry-never-arrives",
+        "advocating-openness-of-others-is-a-desire-for-closure-of-the-self",
+        "price-as-utterance-understanding-as-trade",
+        "the-market-repricing-of-productive-base",
+        "transaction-media-and-language-as-boundaries",
+        "observation-lag-and-the-inversion-of-optionality",
+        "the-reflexive-dilemma-of-unique-insight"
+      ]
+    },
+    {
       "id": "post:inheritance-as-residue-and-the-need-for-extraction",
       "kind": "post",
       "slug": "inheritance-as-residue-and-the-need-for-extraction",
@@ -5508,7 +5529,7 @@
       "path": "content/posts/observation-lag-and-the-inversion-of-optionality.md",
       "title": "观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality",
       "hash": "260873cc62a0",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 16,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -6353,7 +6374,7 @@
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
       "hash": "5f9877870de9",
-      "in_degree": 32,
+      "in_degree": 33,
       "out_degree": 23,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -10776,7 +10797,7 @@
       "path": "content/posts/the-market-repricing-of-productive-base.md",
       "title": "生产性基础的市场重定价 / The Market Repricing of Productive Base",
       "hash": "c2663c772f62",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 12,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -11313,7 +11334,7 @@
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
       "hash": "6cee0680df6e",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 14,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -11963,7 +11984,7 @@
       "path": "content/posts/the-reflexive-dilemma-of-unique-insight.md",
       "title": "独见者的自反困境与必然性的后验投射 / The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity",
       "hash": "f97e9dffee8a",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 12,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -13574,7 +13595,7 @@
       "path": "content/posts/transaction-media-and-language-as-boundaries.md",
       "title": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries",
       "hash": "eba52fe28347",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 16,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -39974,6 +39995,102 @@
       "to": "the-boundary-of-perception-and-the-infinity-of-understanding",
       "rel": "points_to",
       "label": "The Boundary of Perception and the Infinity of Understanding"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "advocating-openness-of-others-is-a-desire-for-closure-of-the-self",
+      "rel": "points_to",
+      "label": "要求他人开放是对自我封闭的渴望"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "advocating-openness-of-others-is-a-desire-for-closure-of-the-self",
+      "rel": "points_to",
+      "label": "Advocating Openness of Others Is a Desire for Closure of the Self"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "价格是言说，理解是交易"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "the-market-repricing-of-productive-base",
+      "rel": "points_to",
+      "label": "生产性基础的市场重定价"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "transaction-media-and-language-as-boundaries",
+      "rel": "points_to",
+      "label": "交易介质与语言皆为边界"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "the-market-repricing-of-productive-base",
+      "rel": "points_to",
+      "label": "The Market Repricing of Productive Base"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "transaction-media-and-language-as-boundaries",
+      "rel": "points_to",
+      "label": "Transaction Media and Language as Boundaries"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "观察滞后与选择权的倒置"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "Observation Lag and the Inversion of Optionality"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "the-reflexive-dilemma-of-unique-insight",
+      "rel": "points_to",
+      "label": "独见者的自反困境与必然性的后验投射"
+    },
+    {
+      "from": "information-asymmetry-destroyed-before-locking",
+      "to": "the-reflexive-dilemma-of-unique-insight",
+      "rel": "points_to",
+      "label": "The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity"
     },
     {
       "from": "inheritance-as-residue-and-the-need-for-extraction",
@@ -110130,8 +110247,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "01dc3e6d9e60",
-        "out_degree": 43
+        "hash": "81404da11d67",
+        "out_degree": 44
       },
       {
         "id": "book:index-of-premises",
@@ -110139,8 +110256,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "f44df4b6d4a0",
-        "out_degree": 501
+        "hash": "d59d6378a69c",
+        "out_degree": 502
       },
       {
         "id": "book:intelligence",
@@ -111031,6 +111148,12 @@
         "to": "transaction-media-and-language-as-boundaries",
         "rel": "collects",
         "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
+      },
+      {
+        "from": "book:economics",
+        "to": "information-asymmetry-destroyed-before-locking",
+        "rel": "collects",
+        "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
       },
       {
         "from": "book:index-of-premises",
@@ -115858,6 +115981,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "information-asymmetry-destroyed-before-locking",
+        "rel": "collects",
+        "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "why-marriage-becomes-the-tomb-of-love",
         "rel": "collects",
         "label": "婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love"
@@ -119548,6 +119677,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "information-asymmetry-destroyed-before-locking",
+        "rel": "collects",
+        "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-frame-that-conceals-improvement",
         "rel": "collects",
         "label": "遮蔽进步的框架 / The Frame That Conceals Improvement"
@@ -119587,6 +119722,12 @@
         "to": "transaction-media-and-language-as-boundaries",
         "rel": "collects",
         "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "information-asymmetry-destroyed-before-locking",
+        "rel": "collects",
+        "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
       },
       {
         "from": "book:intelligence",
