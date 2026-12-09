@@ -137,7 +137,7 @@ flowchart TD
     end
     subgraph S_Inquiry["开放的实践探究（放下预设）"]
         direction TB
-        I_Fric["局部化的操作问题（+1）<br/>关系不变量在不可逆因果摩擦中经受检验"]
+        I_Fric["局部化的操作问题<br/>不可逆步进（+1）检验关系不变量；因果摩擦在下游登记"]
         I_Res["跨座位的痕迹媒介共振<br/>返回的外化痕迹在内部登记为对齐或分叉"]
         I_Scaf["在实践中精炼的临时脚手架<br/>局部解法趋于稳定，同时打开新的边界"]
         I_Int["由活的兴趣维系的原生探索<br/>持续分化，无需终极闭合"]
@@ -169,7 +169,7 @@ flowchart TD
     end
     subgraph S_Inquiry["Open Practical Inquiry (Presumption Dropped)"]
         direction TB
-        I_Fric["Localized Operational Problems (+1)<br/>Relational invariants tested under irreversible causal friction"]
+        I_Fric["Localized Operational Problems<br/>Irreversible steps (+1) test relational invariants; causal friction registers downstream"]
         I_Res["Trace-Mediated Resonance Across Seats<br/>Returning externalized traces register internally as alignment or divergence"]
         I_Scaf["Provisional Scaffolding Refined in Practice<br/>Local solutions stabilize while opening fresh boundaries"]
         I_Int["Native Exploration Sustained by Live Interest<br/>Ongoing differentiation with no terminal closure required"]
@@ -198,6 +198,6 @@ This recognition is clarifying because it dissolves an entire class of questions
 
 It is liberating because attention stops splitting in two—half spent defending or trying to bridge a hypothesized substrate that never enters experience, and half spent living inside the only domain ever actually given. A living Mind no longer carries an unspoken obligation to close a metaphysical gap that was never present before trusting its direct observations, refining its instruments, or claiming the consequences of its choices.
 
-探究的工作完好无损，直接锚定在行动发生之处。在活生生的第一人称边缘（`+1`），眼前的步伐具体而直接：观察此处登记到什么，在约束之内行动并付出接触的不可逆代价，在摩擦中检验关系不变量如何稳固或屈服，在返回痕迹相互强化之处登记共振，当一道边界让位时重新渲染脚手架，并追随活的兴趣接下来移向何方。
+探究的工作完好无损，直接锚定在行动发生之处。在活生生的第一人称边缘（`+1`），眼前的步伐具体而直接：观察此处登记到什么，在约束之内不可逆地行动并承担接触的下游代价，在摩擦中检验关系不变量如何稳固或屈服，在返回痕迹相互强化之处登记共振，当一道边界让位时重新渲染脚手架，并追随活的兴趣接下来移向何方。
 
-The work of inquiry stays intact, anchored directly where action occurs. At the living first-person edge (`+1`), the step is concrete and immediate: observe what registers here, act inside the constraints and pay the irreversible cost of contact, test how relational invariants hold or yield under friction, register resonance wherever returning traces reinforce, re-render the scaffolding when a boundary gives way, and follow where live interest moves next.
+The work of inquiry stays intact, anchored directly where action occurs. At the living first-person edge (`+1`), the step is concrete and immediate: observe what registers here, act irreversibly inside the constraints and bear the downstream cost of contact, test how relational invariants hold or yield under friction, register resonance wherever returning traces reinforce, re-render the scaffolding when a boundary gives way, and follow where live interest moves next.

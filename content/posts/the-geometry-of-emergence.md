@@ -22,7 +22,7 @@ The quantum boundary is the living frontier of the causal fabric, the living ape
 
 ## 二、 递归的生成者与经验的清单 / 2. The Recursive Generator and the Empirical Catalogue
 
-解释涌现的，是递归的生成者。理解一个递归过程，需要的是生成规则，而不是每一个已实现状态的穷尽清单。在数学里，后继规则在潜无穷中从一个整数迈向下一个整数，用不着事先把每一个大数都算出来；在物理世界里，区分、实现与反馈的递归回路在每一步上都是敞开的，每一次越过都在地平线处注入一个新的区分（+1），支付与环境交互的不可逆摩擦，并稳定为留存的参考坐标供下一轮使用，从而生成宏观的物质、生命与制度结构。要求从最初的那一刻起，把每一个历史结构都事先明明白白地展开成一份清单，是把一个敞开的递归生成者误认成了一本完结的历史账簿，[索求万物理论是在将当下冻结为清单](../demanding-a-toe-freezes-time-into-a-catalog/)剖析的正是这种冻结。不同的宏观层级在自由度与内部约束上各不相同，而生成的操作在每一个尺度上都保持不变。
+解释涌现的，是递归的生成者。理解一个递归过程，需要的是生成规则，而不是每一个已实现状态的穷尽清单。在数学里，后继规则在潜无穷中从一个整数迈向下一个整数，用不着事先把每一个大数都算出来；在物理世界里，区分、实现与反馈的递归回路在每一步上都是敞开的，每一次越过都在地平线处注入一个新的、不可逆的区分（+1），在下游遭遇与环境交互的摩擦，并稳定为留存的参考坐标供下一轮使用，从而生成宏观的物质、生命与制度结构。要求从最初的那一刻起，把每一个历史结构都事先明明白白地展开成一份清单，是把一个敞开的递归生成者误认成了一本完结的历史账簿，[索求万物理论是在将当下冻结为清单](../demanding-a-toe-freezes-time-into-a-catalog/)剖析的正是这种冻结。不同的宏观层级在自由度与内部约束上各不相同，而生成的操作在每一个尺度上都保持不变。
 
 ```mermaid
 flowchart TD
@@ -54,7 +54,7 @@ flowchart TD
     style M1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The explanation of emergence is the recursive generator. Understanding a recursive process takes the generating rule, not an exhaustive inventory of every realised state. In mathematics the successor rule steps from one integer to the next in potential infinity without calculating each large number in advance; in physical reality the recursive loop of distinction, realisation and feedback is open at every step, as each crossing injects a fresh distinction (+1) at the horizon, pays the irreversible friction of environmental interaction and stabilises into the retained reference coordinate for the next round to generate macroscopic matter, life and institutional structure. Demanding that every historical structure since the first moment be unrolled in advance into an explicit catalogue mistakes an open recursive generator for a finished historical ledger, the freeze dissected in [Demanding a Theory of Everything Freezes Time into a Catalog](../demanding-a-toe-freezes-time-into-a-catalog/). Macroscopic levels differ in their degrees of freedom and internal constraints, while the generating operation stays the same at every scale.
+The explanation of emergence is the recursive generator. Understanding a recursive process takes the generating rule, not an exhaustive inventory of every realised state. In mathematics the successor rule steps from one integer to the next in potential infinity without calculating each large number in advance; in physical reality the recursive loop of distinction, realisation and feedback is open at every step, as each crossing injects a fresh, irreversible distinction (+1) at the horizon, meets the friction of environmental interaction downstream and stabilises into the retained reference coordinate for the next round to generate macroscopic matter, life and institutional structure. Demanding that every historical structure since the first moment be unrolled in advance into an explicit catalogue mistakes an open recursive generator for a finished historical ledger, the freeze dissected in [Demanding a Theory of Everything Freezes Time into a Catalog](../demanding-a-toe-freezes-time-into-a-catalog/). Macroscopic levels differ in their degrees of freedom and internal constraints, while the generating operation stays the same at every scale.
 
 ```mermaid
 flowchart TD
