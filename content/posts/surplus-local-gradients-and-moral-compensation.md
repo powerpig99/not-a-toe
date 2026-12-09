@@ -2,9 +2,9 @@
 
 *剩余催生无均衡的因果方向，被读作互不相容的局部斜率；实在回馈检验每次看见，道德化补偿其中落差 / Surplus drives a non-equilibrium causal direction read as incompatible local gradients, where actualized reward tests each seeing and moralizing compensates for the shortfall*
 
-改变《小红母鸡》中的产出尺度，其道德几何便随之翻转：在稀缺之下，留下那条面包直接显现为自保；一旦出现集中的剩余，分享的表观边际成本趋近于零，索取方由此获得开口，将保留产出改写为冷酷，并借此协调强制转移。支配这一演进的，既不是外在的优化者，也不是静止的均衡；宏观尺度上所见，是过往抉择留下的持续因果方向，它在当下充当参照点，供身处各自处境的心智读出互不相容的局部斜率，不断重估生产与消费之间的权衡。放下农场之外的叙述者栖木，寓言里工整的角色分工便消解为彼此重叠的第一人称主角，却不因此将各方主张抹平为相对主义。自我叙事不受约束，接触却伴随着不可逆的摩擦；实在产出由此标示出局部看见与生产约束的对齐程度，而道德化则作为补偿性通货介入，用以弥补生成回报上的落差。
+改变《小红母鸡》中的产出尺度，其道德几何便随之翻转：在稀缺之下，留下那条面包直接显现为自保；一旦出现集中的剩余，分享的表观边际成本趋近于零，索取方由此获得开口，将保留产出改写为冷酷，并借此协调强制转移。支配这一演进的，既不是外在的优化者，也不是静止的均衡；宏观尺度上所见，是过往抉择留下的持续因果方向，它在当下充当参照点，供身处各自处境的心智读出互不相容的局部斜率，不断重估生产与消费之间的权衡。放下农场之外的叙述者栖木，寓言里工整的角色分工便消解为彼此重叠的第一人称主角，却不因此将各方主张抹平为相对主义。自我叙事不受约束，付诸实施的步骤却不可逆，且直面下游摩擦；实在产出由此标示出局部看见与生产约束的对齐程度，而道德化则作为补偿性通货介入，用以弥补生成回报上的落差。
 
-Changing the scale of output in *The Little Red Hen* flips its moral geometry: under scarcity, keeping the loaf registers directly as self-preservation, whereas concentrated surplus lowers the apparent marginal cost of sharing toward zero and opens the channel for claimants to reframe retention as cruelty and coordinate compulsory transfer. No outside optimizer or resting equilibrium governs that movement; what appears at the macro scale is an ongoing causal direction left behind by prior choices, entering the present as a reference point against which situated minds read incompatible local gradients and re-price production against consumption. Dropping the narrator's perch outside the barnyard dissolves the fable's tidy cast into overlapping first-person protagonists without flattening their claims into relativism. Because self-narration runs unconstrained while contact carries irreversible friction, actualized yield marks the alignment of a local seeing with productive constraints, and moralizing enters as compensatory currency for the generative shortfall.
+Changing the scale of output in *The Little Red Hen* flips its moral geometry: under scarcity, keeping the loaf registers directly as self-preservation, whereas concentrated surplus lowers the apparent marginal cost of sharing toward zero and opens the channel for claimants to reframe retention as cruelty and coordinate compulsory transfer. No outside optimizer or resting equilibrium governs that movement; what appears at the macro scale is an ongoing causal direction left behind by prior choices, entering the present as a reference point against which situated minds read incompatible local gradients and re-price production against consumption. Dropping the narrator's perch outside the barnyard dissolves the fable's tidy cast into overlapping first-person protagonists without flattening their claims into relativism. Because self-narration runs unconstrained while enacted steps are irreversible and meet downstream friction, actualized yield marks the alignment of a local seeing with productive constraints, and moralizing enters as compensatory currency for the generative shortfall.
 
 ## 一、 稀缺、剩余与道德几何的翻转 / 1. Scarcity, Surplus, and the Shift in Moral Geometry
 
@@ -164,9 +164,9 @@ Once that privileged narrator's perch is dropped, the fable's neat cast of chara
 
 Recognizing that every center stands at the origin of its own story dissolves the fable's privileged narrator without sliding into perspectival relativism. That every mind narrates itself as the protagonist establishes **symmetry of perspective**, not **equivalence of validity**.
 
-自我叙事不受约束，与底层约束的接触却受约束。农场之上并无场外裁判，按一个心智自我感觉有多像主角来打分——这是[没有外部记账员](../no-outside-scorekeeper/)所确立的边界。每一步付诸实施的行动（`+1`）都消耗不可逆的努力并留下单向痕迹，无论其后果是否迎合被保留的自我形象，都会落地。道德化的联盟在短期内能够攫取面包，但那是派生支取，所动用的是先前生产业已造出的面包；再分配提取的是已经生成的剩余，自身不生出一条。在生成轴线上，**实在回馈**登记出每一种局部看见的相对对齐度——亦即相对的“正确性”——标示它在摩擦之中多大程度上切中了能够带来产出的条件。当一种看见生成堆积如山的面包，另一种看见自身却一无所出时，两者并不等价：前者与生产约束咬合，后者落了空。
+自我叙事不受约束，与底层约束的接触却受约束。农场之上并无场外裁判，按一个心智自我感觉有多像主角来打分——这是[没有外部记账员](../no-outside-scorekeeper/)所确立的边界。每一步付诸实施的行动（`+1`）都不可逆，连带下游的努力付出并留下单向痕迹，无论其后果是否迎合被保留的自我形象，都会落地。道德化的联盟在短期内能够攫取面包，但那是派生支取，所动用的是先前生产业已造出的面包；再分配提取的是已经生成的剩余，自身不生出一条。在生成轴线上，**实在回馈**登记出每一种局部看见的相对对齐度——亦即相对的“正确性”——标示它在摩擦之中多大程度上切中了能够带来产出的条件。当一种看见生成堆积如山的面包，另一种看见自身却一无所出时，两者并不等价：前者与生产约束咬合，后者落了空。
 
-Self-narration runs unconstrained; contact with underlying constraints does not. No outside judge stands above the barnyard to grade how earnestly a mind feels itself to be the protagonist—the boundary established in [No Outside Scorekeeper](../no-outside-scorekeeper/). Every enacted step (`+1`) expends irreversible effort and leaves one-way traces whose consequences land whether or not they flatter a retained self-image. A moralized coalition can capture bread in the short run, yet as a derivative draw against loaves prior production already brought into existence; redistribution draws on surplus already generated and creates no loaf of its own. On the generative axis, the **actualized reward** registers the relative alignment—the relative "correctness"—of each local seeing with what produces output under friction. When one seeing generates a mountain of bread and another produces nothing on its own, the two seeings are not equivalent: one aligned with productive constraints, and the other missed.
+Self-narration runs unconstrained; contact with underlying constraints does not. No outside judge stands above the barnyard to grade how earnestly a mind feels itself to be the protagonist—the boundary established in [No Outside Scorekeeper](../no-outside-scorekeeper/). Every enacted step (`+1`) is irreversible, carrying downstream effort and leaving one-way traces whose consequences land whether or not they flatter a retained self-image. A moralized coalition can capture bread in the short run, yet as a derivative draw against loaves prior production already brought into existence; redistribution draws on surplus already generated and creates no loaf of its own. On the generative axis, the **actualized reward** registers the relative alignment—the relative "correctness"—of each local seeing with what produces output under friction. When one seeing generates a mountain of bread and another produces nothing on its own, the two seeings are not equivalent: one aligned with productive constraints, and the other missed.
 
 至此，道德化的运作功能一目了然。它并非凌驾于生产之上的独立真理源头，而是针对局部看见与实在生成回馈之间落差的**补偿**。正如[道德语言作为投影](../moral-language-as-projection/)所追溯的，道德词汇投射的是运作站位，而非描述独立于观察者的世界属性。当一种局部读数自身未能带来产出，索取方便动用道德语言作为补偿性通货，以社会杠杆顶替缺失的生成回报——亦即[道德高地无法替代定位](../the-moral-high-ground-cannot-substitute-for-positioning/)所追溯的同一替代：以道德站位取代已展现的定位。这一手既保住了主角的自我形象，同时又向更敏锐看见所结出的果实主张份额——让索取方把落差向外记作他人的冷酷，而不必认领这份摩擦去更新自身区分，即[持有的信念与世界模型的不更新](../held-beliefs-and-the-non-updating-of-world-models/)所追溯的防御性向外记账。
 
@@ -181,7 +181,7 @@ flowchart TD
     subgraph S_Sym["二、 视角对称而不等于效力等价"]
         direction TB
         Y1["不受约束的自我叙事：每个中心皆立于自身故事的原点"]
-        Y2["受约束的接触（+1）：落地行动遭遇不可逆摩擦，并无外部记账员"]
+        Y2["受约束的接触：不可逆的落地行动（+1）直面下游摩擦，并无外部记账员"]
         Y1 --> Y2
     end
     subgraph S_Comp["三、 生成落差与道德补偿"]
@@ -229,7 +229,7 @@ flowchart TD
     subgraph S_Sym["2. Symmetry of Perspective Without Equivalence of Validity"]
         direction TB
         Y1["Unconstrained Self-Narration: Every center stands at the origin of its own story"]
-        Y2["Constrained Contact (+1): Enacted steps meet irreversible friction with no outside scorekeeper"]
+        Y2["Constrained Contact: Irreversible enacted steps (+1) meet downstream friction with no outside scorekeeper"]
         Y1 --> Y2
     end
     subgraph S_Comp["3. Generative Shortfall and Moral Compensation"]

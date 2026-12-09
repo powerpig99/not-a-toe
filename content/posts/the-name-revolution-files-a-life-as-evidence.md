@@ -18,7 +18,7 @@ Across the narrative record, the paths of these four women remain vivid and dist
 flowchart TD
     subgraph S_LivingAgents ["高维生命向量（第一人称因果边缘）"]
         direction TB
-        AE1["四段不可替代的生命轨迹：进厂、互助、求学与致电乡里"] --> AE2["自锚定的坐标基底：以真切代价（+1）穿行本地通道"]
+        AE1["四段不可替代的生命轨迹：进厂、互助、求学与致电乡里"] --> AE2["自锚定的坐标基底：以不可逆步进（+1）穿行本地通道，承担下游代价"]
     end
     subgraph S_RevolutionFraming ["内向点积坍缩与修辞倒置"]
         direction TB
@@ -55,7 +55,7 @@ The causal impetus of every step taken by these women originates within their ow
 flowchart TD
     subgraph S_LivingAgents ["High-Dimensional Lived Vectors (First-Person Causal Edge)"]
         direction TB
-        AE1["Four Irreplaceable Lived Trajectories: Factory Labor, Mutual Aid, Study, and the Homeward Call"] --> AE2["Self-Anchored Coordinate Basis: Navigating Local Channels at Cost (+1)"]
+        AE1["Four Irreplaceable Lived Trajectories: Factory Labor, Mutual Aid, Study, and the Homeward Call"] --> AE2["Self-Anchored Coordinate Basis: Navigating Local Channels in Irreversible Steps (+1), Bearing Downstream Cost"]
     end
     subgraph S_RevolutionFraming ["Inward Dot-Product Collapse and Rhetorical Inversion"]
         direction TB

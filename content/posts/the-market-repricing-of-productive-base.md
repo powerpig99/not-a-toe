@@ -214,9 +214,9 @@ Precision on composition clarifies what this bottom-up ranking captures. Because
 
 ## 四、 单一区分中心与回归第一人称原点 / 4. One Center of Distinction and Returning to the First-Person Origin
 
-自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一个动作都是一次区分。先前的动作留下持久痕迹，且只沿单一方向塑形后续动作可得的场域。在经济生活中，生产性能力从不生发于按人头摊平的集体均值，也不生发于回溯性的宏观账簿；它诞生于离散的鲜活中心直面不可逆物理摩擦（+1）、检验新构型之时——这些中心外化出芯片架构、编译器、晶圆制造编排与散热系统等持久痕迹，进而为无数其他中心拓宽了可行选择的场域。
+自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一个动作都是一次区分。先前的动作留下持久痕迹，且只沿单一方向塑形后续动作可得的场域。在经济生活中，生产性能力从不生发于按人头摊平的集体均值，也不生发于回溯性的宏观账簿；它诞生于离散的鲜活中心施行不可逆的因果步进（+1）之处——这些中心在下游摩擦中检验新构型，并外化出芯片架构、编译器、晶圆制造编排与散热系统等持久痕迹，进而为无数其他中心拓宽可行选择的场域。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Earlier acts leave durable traces that pattern what is available to later acts in one direction only. In economic life, productive capacity never originates in collective headcount averages or retrospective macroeconomic ledgers; it originates where discrete living centers test new configurations against irreversible physical friction (+1) and externalize durable traces—chip architectures, compilers, fabrication choreography, thermal systems—that widen the field of viable choices for countless other centers.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Earlier acts leave durable traces that pattern what is available to later acts in one direction only. In economic life, productive capacity never originates in collective headcount averages or retrospective macroeconomic ledgers; it originates where discrete living centers enact irreversible causal steps (+1), testing new configurations against downstream friction and externalizing durable traces—chip architectures, compilers, fabrication choreography, thermal systems—that widen the field of viable choices for countless other centers.
 
 在一项跨企业反复显现的经验规律中，黄仁勋 2026 年 11 月的离职与复职正处于全经济尺度的极端位置。德克·延特、叶戈尔·马特维耶夫与卢卡斯·罗斯考察了 449 起美国首席执行官突发离世事件，发现表面温和的 −2.32% 三日平均异常收益背后，隐藏着按前瞻战略能力剧烈分化的反差：较年轻创始人兼首席执行官的突发离世平均引发 −8.82% 的市值损失，而年迈且固守权位的创始人突发离世则平均带来 +5.26% 的正收益。分散投资者重定价的，是难以替代的前瞻区分能力，从不是一张抽象的企业头衔。
 
