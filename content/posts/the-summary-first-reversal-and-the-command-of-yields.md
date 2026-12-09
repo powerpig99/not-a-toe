@@ -26,9 +26,9 @@ A second register surfaces whenever the same text begins assigning tasks to othe
 
 ## 二、 统计读数不具备发起的因果力 / 2. Statistical Prints Lack Initiating Causal Power
 
-宏观经济参数之所以容易诱发这种规范性的滑移，是因为它们呈现在终端屏幕上时带着宛如铁律的视觉终局感。百分之五点三的收益率读数、数万亿美元的赤字或消费者物价指数，各自呈现为一个看似统摄全局的单一标量数字。然而，自我区分的活动只发生在个体中心的鲜活边缘；统计汇总并不具备任何发起的因果力。每一个宏观经济参数，都是无数微观层面的抉择——储蓄、消费、借贷或承销——在经历不可逆的物理摩擦（+1）并完成出清之后，在下游汇总沉淀的残余。没有任何事后汇总的读数，对任何一个中心的下一步区分握有立法权。
+宏观经济参数之所以容易诱发这种规范性的滑移，是因为它们呈现在终端屏幕上时带着宛如铁律的视觉终局感。百分之五点三的收益率读数、数万亿美元的赤字或消费者物价指数，各自呈现为一个看似统摄全局的单一标量数字。然而，自我区分的活动只发生在个体中心的鲜活边缘；统计汇总并不具备任何发起的因果力。每一个宏观经济参数，都是无数微观层面的抉择——储蓄、消费、借贷或承销——作为不可逆的因果步进（+1）落地施行、在下游摩擦中完成出清之后，汇总沉淀的下游残余。没有任何事后汇总的读数，对任何一个中心的下一步区分握有立法权。
 
-Macroeconomic parameters invite that prescriptive shift because they appear on terminal screens with the visual finality of hard law. A 5.3 percent yield print, a multi-trillion-dollar deficit, or a consumer price index presents a single scalar figure that seems to govern the field. Yet self-distinguishing activity occurs only at the living edge of individual centers; a statistical aggregate possesses zero initiating causal power. Every macroeconomic parameter is a downstream residue tallied after countless micro-level choices—to save, consume, lend, or underwrite—have already cleared through irreversible physical friction (+1). No summary print holds legislative authority over any center's next distinction.
+Macroeconomic parameters invite that prescriptive shift because they appear on terminal screens with the visual finality of hard law. A 5.3 percent yield print, a multi-trillion-dollar deficit, or a consumer price index presents a single scalar figure that seems to govern the field. Yet self-distinguishing activity occurs only at the living edge of individual centers; a statistical aggregate possesses zero initiating causal power. Every macroeconomic parameter is a downstream residue tallied after countless micro-level choices—to save, consume, lend, or underwrite—have already been enacted as irreversible causal steps (+1), clearing against downstream friction. No summary print holds legislative authority over any center's next distinction.
 
 一个公布出来的债券收益率或央行的利率调整，确实会触发立竿见影的短期仓位重调，因为市场参与者会读取这一数字并重新核算资产负债表的边际空间。这种反应之所以发生，并非因为指标号令了市场，而是因为鲜活的心智将这一公告登记为局部环境中的一道新痕迹，并据此调整各自的运行轨迹——把这一读数视作场域中可供取用的参照，正如[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的那样。行政性的利率压制若被当作规定长期出清条件的杠杆，便会将名义读数强行压向决策者所瞄准的区间，却无法触动底层的资本稀缺度、生产力与时间偏好。
 
@@ -50,7 +50,7 @@ Reifying a retrospective summary into an upstream authority seats a macroscopic 
 flowchart TD
     subgraph S_Edge["鲜活边缘：多维微观抉择与统筹"]
         direction TB
-        M1["个体心智作为状态向量与基底生成器"] --> M2["不可逆摩擦（+1）下的离散微观抉择"]
+        M1["个体心智作为状态向量与基底生成器"] --> M2["不可逆的离散微观抉择（+1）直面下游摩擦"]
         M2 --> M3["公开市场出清与价格发现"]
     end
     subgraph S_Trace["下游残余：有限标量投影"]
@@ -87,7 +87,7 @@ Treasury buybacks and fundamental-talk are not symmetric in how they treat the s
 flowchart TD
     subgraph S_Edge["Living Edge: Multi-Dimensional Micro-Choices & Orchestration"]
         direction TB
-        M1["Individual Minds as State Vectors & Basis Generators"] --> M2["Discrete Micro-Choices Under Irreversible Friction (+1)"]
+        M1["Individual Minds as State Vectors & Basis Generators"] --> M2["Irreversible Discrete Micro-Choices (+1) Meeting Downstream Friction"]
         M2 --> M3["Open-Market Clearing & Price Discovery"]
     end
     subgraph S_Trace["Downstream Residue: Finite Scalar Projection"]
