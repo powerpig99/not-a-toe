@@ -74,13 +74,13 @@ All incoherence is created by the separation of the first-person perspective fro
 
 A structural gulf separates symbolic systems from physical action.
 
-纸面上的 `1 + 1 = 2` 是一道静止、对称、零能耗的同义反复。在符号空间内，推演在瞬间完成，无需耗费能量，亦不承担任何物理后果。
+纸面上的 `1 + 1 = 2` 是一道静止、对称、零代价的同义反复。在符号空间内，这一形式等价在纸面上成立，既不迈出不可逆的一步，亦不承担因果后果。
 
-On paper, `1 + 1 = 2` is a static, symmetric, zero-cost tautology. Within symbolic space, deductions resolve instantaneously, requiring no energy and bearing no physical consequence.
+On paper, `1 + 1 = 2` is a static, symmetric, zero-cost tautology. Within symbolic space, the formal equivalence holds on the page without taking an irreversible step or bearing causal consequence.
 
-然而在物理因果中，`+1` 是一次单向、不可逆的介入。它需要耗费生物能量、穿过摩擦，并吸纳鲜活世界的不确定性。
+然而在切身因果中，`+1` 是一次单向、不可逆的介入，会留下痕迹。这一行动遇上鲜活世界的不确定性时，任何生物能量消耗与摩擦都登记在下游。
 
-In physical causality, however, `+1` is a unidirectional, irreversible intervention. It requires expending biological energy, navigating friction, and absorbing the unpredictability of the living world.
+In lived causality, however, `+1` is a unidirectional, irreversible intervention that leaves a trace. Any biological energy expenditure and friction register downstream as the act meets the unpredictability of the living world.
 
 在起点 `1` 上的无尽心算，无法替代迈出那一步。正如 [破除概念的僭越](../po-chu-gai-nian-de-jian-yue/) 所审视的，理解是在与粗粝世界的摩擦中校准的：渔网拉起碎屑，只需清理渔网、调整姿态、再次撒网。将摩擦与误差视作来自现实的一阶损失信号，身体便在当下执行那个直接的 `+1`。
 

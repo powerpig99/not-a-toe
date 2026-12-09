@@ -60,7 +60,7 @@ flowchart TD
         C_Bound["边界测绘：定位工具成立与吃紧的精确前提"]
         C_Signal["摩擦即信号：借反例与死锁暴露坍缩的维度轴"]
         C_Steer["第一人称统御：退回未投射意图并重新渲染前提"]
-        C_Act["知行合一：在微观决策中支付物理 +1 的能量成本"]
+        C_Act["知行合一：在微观决策中执行不可逆的因果步进（+1）"]
         C_Bound --> C_Signal --> C_Steer --> C_Act
     end
     M_Agent ==>|"消解闭合，回归第一人称"| C_Bound
@@ -96,7 +96,7 @@ flowchart TD
         C_Bound["Boundary Mapping: Locate exact premises where a tool holds or strains"]
         C_Signal["Friction as Signal: Use counterexamples and deadlocks to expose collapsed axes"]
         C_Steer["First-Person Orchestration: Step back to unprojected intent and re-render premises"]
-        C_Act["Unity of Knowing and Acting: Pay physical +1 energy cost in micro-decisions"]
+        C_Act["Unity of Knowing and Acting: Execute the irreversible causal step (+1) in micro-decisions"]
         C_Bound --> C_Signal --> C_Steer --> C_Act
     end
     M_Agent ==>|"Dissolve closure & return to the first person"| C_Bound
@@ -132,9 +132,9 @@ Once the superstition of outer form and borrowed authority dissolves into first-
 
 Second comes dissolving the two recurring traps of study so the internal operating model updates continuously. The first trap is accumulating ornate terminology and reading quotas as a static warehouse that never touches physical friction; as [Your Codebase Is Memory](../your-codebase-is-memory/) traces across texts, models, and agent scaffolds, every recorded artifact is only a residue of prior distinctions, so hoarding unpruned history thickens the gravity well of stale framings whereas the next step turns on re-cutting the present checkpoint. The second trap is using reading as ego-defense, selecting only materials that reinforce existing priors while reflexively walling off disconfirming signals—a mechanism traced in [The Rigid Shell of Self-Esteem and Hidden External Attribution](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/). Learning introduces unexpected variables from beyond the current frame, while thinking integrates those variables into the causal model and prunes superseded assumptions until the axes cohere; as [The Unobservable Driver of Learning](../the-unobservable-driver-of-learning/) demonstrates, consuming information without updating underlying parameters is merely idling computation.
 
-最后，当第一人称的因果链条追溯得毫无割裂，知行合一便由此成形。行动上的犹豫、拖延与摇摆，无需用“意志力薄弱”之类的道德化诊断来解释。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)追溯了行动的实际机制：每一次离散抉择都自成杠杆，施行于中心在那一刻持为工作器具的操作前提之下，而非事后背诵的口号之下。声称“知道”却没有行动，表明那条原则只停留在口头层面，并未进入抉择的生效前提。[破除概念的僭越](../po-chu-gai-nian-de-jian-yue/)揭示了符号重言式与物理介入之间的落差：在纸面上，`1 + 1 = 2` 是对称、零成本的恒等式；而在物理因果中，执行 `+1` 则需要不可逆的能量消耗、具身入局的行动，以及对现实摩擦的承受。当操作前提在第一人称内部融贯而无割裂时，行动依然承担着那份不可逆的 `+1` 负荷，却作为心智自己择定的一步直接展开，而非出自勉强的自我强迫。
+最后，当第一人称的因果链条追溯得毫无割裂，知行合一便由此成形。行动上的犹豫、拖延与摇摆，无需用“意志力薄弱”之类的道德化诊断来解释。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)追溯了行动的实际机制：每一次离散抉择都自成杠杆，施行于中心在那一刻持为工作器具的操作前提之下，而非事后背诵的口号之下。声称“知道”却没有行动，表明那条原则只停留在口头层面，并未进入抉择的生效前提。[破除概念的僭越](../po-chu-gai-nian-de-jian-yue/)揭示了符号重言式与具体介入之间的落差：在纸面上，`1 + 1 = 2` 是对称、零成本的恒等式；而在鲜活的因果中，执行 `+1` 是具身入局的不可逆因果步进，摩擦与任何能量消耗都登记在下游。当操作前提在第一人称内部融贯而无割裂时，行动依然执行那不可逆的 `+1` 并吸收其下游摩擦，却作为心智自己择定的一步直接展开，而非出自勉强的自我强迫。
 
-Finally, the unity of knowing and acting takes shape when the first-person causal chain is traced without split. Hesitation, procrastination, and oscillation require no moralizing diagnosis of "weak willpower." [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) traces the actual mechanics of action: each discrete choice is its own lever, enacted under the operating premise the center holds as its working instrument at that moment rather than under a slogan recited in retrospect. Claiming to know while failing to act shows that the principle stayed at the verbal layer instead of entering the active premise of the choice. [Breaking the Overreach of Concepts](../po-chu-gai-nian-de-jian-yue/) exposes the gap between symbolic tautology and physical intervention: on paper, `1 + 1 = 2` is a symmetric, zero-cost identity, whereas in physical causality, executing `+1` demands irreversible energy expenditure, bodily entry into the field, and absorption of real-world friction. When the operating premise coheres without internal split in the first person, action still bears that irreversible `+1` load, yet it proceeds directly as the Mind's own chosen step rather than through strained self-coercion.
+Finally, the unity of knowing and acting takes shape when the first-person causal chain is traced without split. Hesitation, procrastination, and oscillation require no moralizing diagnosis of "weak willpower." [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) traces the actual mechanics of action: each discrete choice is its own lever, enacted under the operating premise the center holds as its working instrument at that moment rather than under a slogan recited in retrospect. Claiming to know while failing to act shows that the principle stayed at the verbal layer instead of entering the active premise of the choice. [Breaking the Overreach of Concepts](../po-chu-gai-nian-de-jian-yue/) exposes the gap between symbolic tautology and concrete intervention: on paper, `1 + 1 = 2` is a symmetric, zero-cost identity, whereas in lived causality, executing `+1` is an irreversible causal step of embodied entry into the field, with friction and any energy expenditure registering downstream. When the operating premise coheres without internal split in the first person, action still enacts that irreversible `+1` and absorbs its downstream friction, yet it proceeds directly as the Mind's own chosen step rather than through strained self-coercion.
 
 剥去媒介的戏剧化包装与权威借来的光环，留在演进边缘的唯有逻辑融贯：在每一个具体的当下做出抉择，认领返回的反馈，并将心智模型朝更窄的滞后重新渲染。随着认知容量在持续的微观校准中延展，笃定在因果之中生长，心智直接行使自身的主权——反之，对权威的批判若停留在单纯的谴责上，便会直接跌回[止步于评判，是认知的歧途](../zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu/)所追溯的外化回路。
 
