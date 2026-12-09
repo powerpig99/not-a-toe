@@ -22,9 +22,9 @@ This static manipulation of symbols vastly expands the horizon over which patter
 
 ## 二、 等同单元的设定 / 2. The Posit of Identical Units
 
-算术与代数的大厦立在一个因习以为常而看似不证自明的前提之上：两个单元是等同的，1 = 1，因此可以无摩擦地合并为 2。在纸面上，1 + 1 = 2 是静态、对称、零代价的同义反复；而在物理因果中，+1 是一次不可逆、耗费能量的介入，必须承受摩擦、耗散与损耗。当注意力从符号规则转向因果几何时，等同单元便显露为一项由规则引入的工具性设定，而不是被发现的本体论事实。正如莱布尼茨在不可分辨者同一原理（即同一者不可分辨原理的逆命题）中所表述的，假如两次出现在任何属性、坐标、关系或因果历史上毫无差别，它们就不是两样东西，而是同一个。只要两次出现在物理因果中同时并存，它们就占据着不同的位置，承载着不同的因果历史，处于不同的关系张力之中；正因为它们在这些轴线上存在差异，二者从不是不可分辨的。这一计数是在它们被登记时作出的；若把不可分辨性当作脱离一切呈现的数值同一标准来检验，便会预设一个位于一切系统之外的席位，仿佛人们可以脱离事物的登记方式去检视它们。
+算术与代数的大厦立在一个因习以为常而看似不证自明的前提之上：两个单元是等同的，1 = 1，因此可以无摩擦地合并为 2。在纸面上，1 + 1 = 2 是静态、对称、零代价的同义反复；而在切身因果中，+1 是不可逆的因果一步，会留下痕迹，能量消耗、摩擦、耗散与损耗则登记在下游，而非为这一方向奠基。当注意力从符号规则转向因果几何时，等同单元便显露为一项由规则引入的工具性设定，而不是被发现的本体论事实。正如莱布尼茨在不可分辨者同一原理（即同一者不可分辨原理的逆命题）中所表述的，假如两次出现在任何属性、坐标、关系或因果历史上毫无差别，它们就不是两样东西，而是同一个。只要两次出现在物理因果中同时并存，它们就占据着不同的位置，承载着不同的因果历史，处于不同的关系张力之中；正因为它们在这些轴线上存在差异，二者从不是不可分辨的。这一计数是在它们被登记时作出的；若把不可分辨性当作脱离一切呈现的数值同一标准来检验，便会预设一个位于一切系统之外的席位，仿佛人们可以脱离事物的登记方式去检视它们。
 
-The edifice of arithmetic and algebra stands on a premise so familiar it passes for self-evident: two units are identical, 1 = 1, and can therefore combine without friction into 2. On paper, 1 + 1 = 2 is a static, symmetric, zero-cost tautology; in physical causality, +1 is an irreversible, energy-consuming intervention that must absorb friction, dissipation, and loss. When attention shifts from symbolic rules to causal geometry, identical units reveal themselves as an instrumental posit introduced by rule rather than discovered as an ontological fact. As Leibniz formulated in the identity of indiscernibles—the converse of the indiscernibility of identicals—if two occurrences did not differ in any property, coordinate, relation, or causal history, they would not be two things at all, but one and the same. Wherever two occurrences coexist in physical causality, they occupy distinct positions, carry distinct causal histories, and stand in different relational tensions; because they differ across those axes, they are never indiscernible. That count is made as they register; treating indiscernibility as a test of numerical sameness outside every presentation would presuppose a seat outside every system from which things could be inspected apart from how they register.
+The edifice of arithmetic and algebra stands on a premise so familiar it passes for self-evident: two units are identical, 1 = 1, and can therefore combine without friction into 2. On paper, 1 + 1 = 2 is a static, symmetric, zero-cost tautology; in lived causality, +1 is an irreversible causal step that leaves a trace, with energy expenditure, friction, dissipation, and loss registering downstream rather than grounding that direction. When attention shifts from symbolic rules to causal geometry, identical units reveal themselves as an instrumental posit introduced by rule rather than discovered as an ontological fact. As Leibniz formulated in the identity of indiscernibles—the converse of the indiscernibility of identicals—if two occurrences did not differ in any property, coordinate, relation, or causal history, they would not be two things at all, but one and the same. Wherever two occurrences coexist in physical causality, they occupy distinct positions, carry distinct causal histories, and stand in different relational tensions; because they differ across those axes, they are never indiscernible. That count is made as they register; treating indiscernibility as a test of numerical sameness outside every presentation would presuppose a seat outside every system from which things could be inspected apart from how they register.
 
 数学的运转，靠的则是在形式语言内部将相等作为一条同余规则引入，把构成各异的人、物与事件压缩进均质、可互换的符号 1 之中。这种均质化在第一步剥离了微观区分与局部的因果张力，从而使统计汇总与代数运算成为可能。每个锚点的独特性从符号中隐去，批量运算才能毫无余数地闭合。同样的机制也支配着集合论与复杂度理论中的外延相等：如[论关于 P 与 NP 所能言说的边界](../on-the-boundaries-of-what-can-be-said-about-p-and-np/)所追溯，外延公理规定，只要成员重合即为相等；这一相等许可在公式内部于内涵有别的呈现之间进行替换（例如 P 与 NP，其成员语言分别通过确定性与非确定性多项式时间图灵机来呈现），却并不在形式系统之外确立本体的同一。
 
@@ -56,7 +56,7 @@ The inversion of time occurs when this projected geometric axis is mistaken for 
 flowchart TD
     subgraph S_Origin["第一人称因果原点（未投射的活边缘）"]
         direction TB
-        Intent["多维切身感知：承担能量代价并综合前提"]
+        Intent["多维切身感知：承担因果代价并综合前提"]
         Act["当下的自我区分行动（+1）：非零步长 δs > 0 处的不可逆抉择"]
         Intent --> Act
     end
@@ -98,7 +98,7 @@ A parallel temporal illusion appears whenever computational tools and agentic wo
 flowchart TD
     subgraph S_Origin["First-Person Causal Origin (The Unprojected Living Edge)"]
         direction TB
-        Intent["Multi-Dimensional Lived Sensing: Bears energy cost and synthesizes premises"]
+        Intent["Multi-Dimensional Lived Sensing: Bears causal cost and synthesizes premises"]
         Act["Present Self-Distinguishing Act (+1): Irreversible choice at non-zero step δs > 0"]
         Intent --> Act
     end

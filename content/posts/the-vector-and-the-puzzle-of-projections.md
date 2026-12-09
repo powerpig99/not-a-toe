@@ -40,9 +40,9 @@ Where existing categories hold, communication that carries non-zero information 
 
 Dependence on the zero-information intersection also governs public intellectual consumption. Nothing circulates more easily than compact maxims packaged as "underlying logic" or "life wisdom." Even when the speaker who coins such a maxim is summarizing firsthand experience—where behind that compressed noun in the speaker's own first-person field hang decades of high-dimensional collisions, boundary conditions, and tacit parameter adjustments—what the listener receives across the channel is only a low-dimensional shell stripped of its variables and friction. Believing that memorizing a handful of abstract nouns confers mastery over reality steps straight into the trap dissected in [From the Myth of Form to the Closed Loop of Logic](../cong-xing-shi-mi-si-dao-luo-ji-bi-huan/).
 
-生成的基底从来不是一份名词目录，而是通过离散行动持续运作的因果逻辑本身。背诵一个高深的概念，并不能免除物理做功那不可逆的能量代价（+1）。唯有顺着因果链条一环扣一环地追溯，踏进具体的摩擦之中，对照返回的信号重新渲染自身模型，理解才会生长。跳过具体参数的做功，指望靠买卖或膜拜抽象公式直接跃迁，是试图拿一团低维影子去抵付因果。
+生成的基底从来不是一份名词目录，而是通过离散行动持续运作的因果逻辑本身。背诵一个高深的概念，并不能免除实际做功那不可逆的因果步进（+1）；任何能量消耗都登记在下游。唯有顺着因果链条一环扣一环地追溯，踏进具体的摩擦之中，对照返回的信号重新渲染自身模型，理解才会生长。跳过具体参数的做功，指望靠买卖或膜拜抽象公式直接跃迁，是试图拿一团低维影子去抵付因果。
 
-The generative ground is never a catalog of nouns; the ground is causal logic itself operating through discrete acts. Reciting an elevated concept does not waive the irreversible energy cost (+1) of physical work. Understanding grows only by tracing causes link by link, stepping into concrete friction, and re-rendering one's model against the returning signal. Skipping the work of specific parameters and hoping to leap forward by trading or worshipping abstract formulas attempts to pay causality with a low-dimensional shadow.
+The generative ground is never a catalog of nouns; the ground is causal logic itself operating through discrete acts. Reciting an elevated concept does not waive the irreversible causal step (+1) of actual work, with any energy expenditure registering downstream. Understanding grows only by tracing causes link by link, stepping into concrete friction, and re-rendering one's model against the returning signal. Skipping the work of specific parameters and hoping to leap forward by trading or worshipping abstract formulas attempts to pay causality with a low-dimensional shadow.
 
 ## 四、 维度本无高低 / 4. Dimensions Have No Rank
 

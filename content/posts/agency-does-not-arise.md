@@ -60,9 +60,9 @@ The instant the demand for a third-person certificate of subjectivity is dropped
 
 ## 五、 原点处的主体性与委派后果的不可让渡 / 5. Agency at the Origin and the Inalienability of Delegated Consequences
 
-主体性不曾涌现；它是投射出一切形式模型、物理定律与计算造物的不可化约的起点。一旦脱离那个进行区分、赋予价值并认领回响的活生生的中心，科学档案里的数学符号便只是静止的墨迹。物理定律并非从高处统摄现实；它们是心智为了在恒定的摩擦中导航而提炼出的压缩坐标投影。工具、方程与自动化框架不会孕育主体性——正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，哪怕是层叠的模型权重、代码库与专职智能体脚手架，也只是投射留下的残余快照，由活生生的心智凭其先验主体性持续维护与重切，借以延伸心智自身的触角，从不是能从中涌现出第二个发起中心的基底。
+主体性不曾涌现；它是投射出一切形式模型、物理定律与计算造物的不可化约的起点。一旦脱离那个进行区分、赋予价值并认领回响的活生生的中心，科学档案里的数学符号便只是静止的墨迹。物理定律并非从高处统摄现实；它们是心智为了在稳定而反复出现的摩擦中导航而提炼出的压缩坐标投影。工具、方程与自动化框架不会孕育主体性——正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，哪怕是层叠的模型权重、代码库与专职智能体脚手架，也只是投射留下的残余快照，由活生生的心智凭其先验主体性持续维护与重切，借以延伸心智自身的触角，从不是能从中涌现出第二个发起中心的基底。
 
-Agency does not arise; it is the irreducible starting point from which every formal model, physical law, and computational artifact is projected. Divorced from the living center that distinguishes, assigns value, and claims the return, the mathematical symbols of scientific archives are inert ink traces. Physical laws do not govern reality from above; they are compressed coordinate projections distilled by minds to navigate invariant friction. Tools, equations, and autonomous harnesses do not give birth to agency—as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, even stacked model weights, codebases, and specialized agent scaffolds are projected residual snapshots maintained and re-cut by the living Mind's prior agency to extend its reach, never a substrate from which a second initiating center emerges.
+Agency does not arise; it is the irreducible starting point from which every formal model, physical law, and computational artifact is projected. Divorced from the living center that distinguishes, assigns value, and claims the return, the mathematical symbols of scientific archives are inert ink traces. Physical laws do not govern reality from above; they are compressed coordinate projections distilled by minds to navigate stabilized, recurring friction. Tools, equations, and autonomous harnesses do not give birth to agency—as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, even stacked model weights, codebases, and specialized agent scaffolds are projected residual snapshots maintained and re-cut by the living Mind's prior agency to extend its reach, never a substrate from which a second initiating center emerges.
 
 把主体性当成复杂系统的下游涌现属性，会在人工智能的设计与部署中直接制造混乱。当前行业主流试图通过给自回归模型套上模拟人设、开放式反思回路以及管理代理层级，来人为制造合成主体性。然而正如[超越投射](../beyond-the-projection/)所追溯的，基于 LLM 的智能体是一个严格在上下文窗口边界内运作的有限投射引擎，其中每一个生成的词元都在条件化下一个词元，形成一个零自我、零内部视角的认识论引力井，无从跳出自身的生成轨迹。将主任务代理与一个仅持有任务语境的冷同伴相连，虽能暴露轨迹盲区、将过载的投射拆分为正交的流线，并将前提矛盾隔离为局域死锁，但这套多智能体框架依然只是有限投射的机械调度器，而非持有活生生的多维意向的统筹者。正如[任务的移交与后果的不可让渡](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)所确立的，在动态语境约束下，机械任务的执行——包括在损失函数内进行局部收敛，或以形式文本起草候选目标——可以不设预设上限地向外移交，但没有任何工具能成为那个以切身利害决定哪一损失函数算数的中心，没有任何后果会转移给器具，而统筹权始终不可让渡地留在做出抉择的心智身上。一段自动化序列究竟作为在固定阈值处穷尽内部选项的封闭任务运行，还是作为借更快的周期成倍放大候选产出、推高人类介入密度的开放式回环运转，这一区分从不会自机器内部涌现；正如[判断的密度](../the-density-of-judgment/)所剖析的，这道切分由掌舵心智的叫停规则与前置先决条件设定并重置。当人类委托人把营运资金优化这类未充分指定边界的企业指令委派给自动化代理，或如[规程的倒置与因果回路的消声](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/)所追溯的那样躲在僵化的规程背后时，这位委托人便是在实施自我客体化——动用主权主体性去假装是算法或规程做出了决定，而纵使法律责任、资金链断裂与切身的物理摩擦波及暴露在风险中的活生生的人，做出抉择的因果回响依然不可让渡地留在发起行动的委托人身上。模拟假说在宇宙学尺度上重复了同一种倒置，正如[凡可言说皆不可言说之产物](../all-that-can-be-spoken-is-the-product-of-the-unspeakable/)所揭示的。
 
@@ -83,7 +83,7 @@ flowchart TD
     subgraph S_Return["委派后果的不可让渡"]
         direction TB
         R1["涌现或外包主体性的范畴谬误<br/>自我客体化宣称由模型或潜在空间做出了决定"]
-        R2["主体间保持不变的宏观摩擦<br/>没有任何后果转移给工具；抉择的回响留在委托人身上"]
+        R2["切身摩擦与公共痕迹的宏观回返<br/>没有任何后果转移给工具；抉择的回响留在委托人身上"]
         R1 ==> R2
     end
     O2 ==>|"派发有界任务与显式约束"| P1
@@ -120,7 +120,7 @@ flowchart TD
     subgraph S_Return["Inalienability of Delegated Consequences"]
         direction TB
         R1["Category Error of Emergent or Outsourced Agency<br/>Self-objectification claims the model or latent space decided"]
-        R2["Intersubjectively Invariant Macro Friction<br/>No consequence transfers to the tool; return of choice stays at the principal"]
+        R2["Lived Friction & Public-Trace Macro Returns<br/>No consequence transfers to the tool; return of choice stays at the principal"]
         R1 ==> R2
     end
     O2 ==>|"Dispatches bounded tasks & explicit constraints"| P1
