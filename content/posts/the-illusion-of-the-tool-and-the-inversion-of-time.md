@@ -1,6 +1,6 @@
 # 工具的幻觉与时间的倒置 / The Illusion of the Tool and the Inversion of Time
 
-*等同单元与极限归零让形式体系闭合，而每一步现实行动都支付不可逆的抉择代价。 / Identical units and vanishing limits let formalisms close, while every real step pays the irreversible cost of choice.*
+*等同单元与极限归零让形式体系闭合，而每一步实际推进都是不可逆的抉择，代价登记在下游。 / Identical units and vanishing limits let formalisms close, while every actual step is an irreversible choice, with cost registering downstream.*
 
 数学与物理模型是心智所构建的最敏锐认知工具，它们在意识内部的变换是静态、对称而可逆的。当模型被误当作比维持它的抉择更基础的独立存在时，认知的倒置便由此开始。等同的单元与趋于零的无穷小极限，是让符号系统得以闭合并运转的两项形式设定；而时间的坐标轴，则是从当下向过去与未来投射出的几何线。离散的区分使因果拓扑跨尺度保持不变，这正是数学之所以有效的根基，然而现实中的每一步推进，都唯有通过第一人称原点上不可逆的行动才能落定。
 
@@ -77,7 +77,7 @@ flowchart TD
     end
     Intent ==>|"投射有限坐标与任务规则"| Posits
     Scale ==>|"被实体化为自存的法则"| Invert
-    Act ==>|"经由物理摩擦付诸实施（+1）"| Symptom
+    Act ==>|"留下痕迹，摩擦登记在下游"| Symptom
     Scale -.->|"作为罗盘校准诸种可能"| Restore
     style S_Origin fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Project fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -119,7 +119,7 @@ flowchart TD
     end
     Intent ==>|"Projects finite coordinates and task rules"| Posits
     Scale ==>|"Reified as self-existing law"| Invert
-    Act ==>|"Enacted through physical friction (+1)"| Symptom
+    Act ==>|"Leaves traces, with friction registering downstream"| Symptom
     Scale -.->|"Calibrates possibilities as compass"| Restore
     style S_Origin fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Project fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff

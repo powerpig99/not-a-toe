@@ -76,9 +76,9 @@ flowchart TD
 
 ## 二、 从高动态的现实到黑白采样帧 / 2. From High-Dynamic Reality to the Black-and-White Sample Frame
 
-现实不是陈列在玻璃柜里的一件几何标本。在生活与物理的过程里，世界是一部正在实时向前播放的高动态范围电影，每一刻的到来都伴着不可逆的消耗、代谢的应力与新的因果区分（+1）。过去沉淀为确定的因果痕迹，未来尚未发生，能够指出来的，都在这个正在显现的当下。
+现实不是陈列在玻璃柜里的一件几何标本。在生活与物理的过程里，世界是一部正在实时向前播放的高动态范围电影，每一刻都作为一道新的不可逆因果区分（+1）到来，消耗与代谢应力则登记在下游。过去沉淀为确定的因果痕迹，未来尚未发生，能够指出来的，都在这个正在显现的当下。
 
-Reality is not a geometric specimen displayed in a glass case. In living and in physical processes the world is a high-dynamic-range film playing forward in real time, and the arrival of each moment comes with irreversible expenditure, metabolic stress and a new causal distinction (+1). The past has settled into definite causal traces, the future has not yet happened, and whatever can be pointed to is in the present now appearing.
+Reality is not a geometric specimen displayed in a glass case. In living and in physical processes the world is a high-dynamic-range film playing forward in real time, where each moment arrives as a new irreversible causal distinction (+1), with expenditure and metabolic stress registering downstream. The past has settled into definite causal traces, the future has not yet happened, and whatever can be pointed to is in the present now appearing.
 
 理论物理的建模对它作了一次大幅的降维。它收集这部电影里最相邻的若干帧，时间尺度极短，画面高度平稳。随后是一次关键的平均：把相邻的帧作统计上的平滑，抹平微观的涨落与起伏，熔成一张高度稳定的“平均帧”。这张平均帧被设为一个自足而孤立的“封闭宇宙”。为了让它能被微积分与线性代数处理，画面里的色彩、主观的经验与代谢的流动被抽去，脱色为抽象的黑白几何网格。
 
@@ -90,7 +90,7 @@ The modeling of theoretical physics performs a large reduction of dimension upon
 flowchart TD
     subgraph S_Frame["从电影到采样帧"]
         direction TB
-        Film["实时向前的现实电影：不可逆的代谢流动 +1"]
+        Film["实时向前的现实电影：不可逆的因果区分 +1"]
         Adjacent["采集相邻的几帧：曝光极短，画面稳定"]
         Average["平均为一张稳定的帧：抹平微观的涨落"]
         Closed["设为孤立的封闭宇宙"]
@@ -117,7 +117,7 @@ On this black-and-white sample frame only isolated points, coordinate axes and n
 flowchart TD
     subgraph S_Frame["From the Film to the Sample Frame"]
         direction TB
-        Film["The film of reality moving forward in real time: irreversible metabolic flow +1"]
+        Film["The film of reality moving forward in real time: irreversible causal distinctions +1"]
         Adjacent["A few adjacent frames collected: exposure very short, picture stable"]
         Average["Averaged into one stable frame: microscopic fluctuation leveled out"]
         Closed["Set up as an isolated closed universe"]
@@ -390,6 +390,6 @@ flowchart TD
     style Step fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-从第一人称出发，找不到一张印好的四维全景胶片，也找不到一个站在万物之外审视全局的位置。能指出来的，是此刻每一个生命作出的因果决断与不可逆的代谢步进（+1），而每一张定住的帧或每一个形式方程——如同[你的代码库即是记忆](../your-codebase-is-memory/)所审视的外化痕迹库那样——都只是过去步进留下的惰性记录，而非掌舵下一刀的活的边缘。那张被脱色、定住并拉伸到无穷的黑白幻灯片仍是一张好用的地图，电影则在放映之中：因果是画布，抉择是不可约的自由变量，未来由当下的一笔一画写成。
+从第一人称出发，找不到一张印好的四维全景胶片，也找不到一个站在万物之外审视全局的位置。能指出来的，是此刻每一个生命践行的不可逆因果决断与离散步进（+1），代谢消耗则登记在下游；而每一张定住的帧或每一个形式方程——如同[你的代码库即是记忆](../your-codebase-is-memory/)所审视的外化痕迹库那样——都只是过去步进留下的惰性记录，而非掌舵下一刀的活的边缘。那张被脱色、定住并拉伸到无穷的黑白幻灯片仍是一张好用的地图，电影则在放映之中：因果是画布，抉择是不可约的自由变量，未来由当下的一笔一画写成。
 
-Starting from the first person, no printed four-dimensional panoramic film is found, nor any position standing outside all things to inspect the whole. What can be pointed to are the causal decisions each life makes in this moment and its irreversible metabolic steps (+1), while every frozen frame or formal equation—like the externalized trace repositories examined in [Your Codebase Is Memory](../your-codebase-is-memory/)—remains an inert record of past steps rather than the living edge that steers the next cut. The black-and-white slide, desaturated, held still and stretched to infinity, remains a good map to use, while the film is in the showing: causality is the canvas, choice is the irreducible free variable, and the future is written by the strokes of the present.
+Starting from the first person, no printed four-dimensional panoramic film is found, nor any position standing outside all things to inspect the whole. What can be pointed to are the irreversible causal decisions and discrete steps (+1) each life enacts in this moment, with metabolic expenditure registering downstream, while every frozen frame or formal equation—like the externalized trace repositories examined in [Your Codebase Is Memory](../your-codebase-is-memory/)—remains an inert record of past steps rather than the living edge that steers the next cut. The black-and-white slide, desaturated, held still and stretched to infinity, remains a good map to use, while the film is in the showing: causality is the canvas, choice is the irreducible free variable, and the future is written by the strokes of the present.
