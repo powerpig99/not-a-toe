@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-09T10:56:26.549Z",
+    "generated_at": "2026-12-09T16:46:07.437Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -474,7 +474,7 @@
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
       "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "e8ce48b91713",
       "content/posts/tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui.md": "20eedfe0c94b",
-      "content/posts/transaction-media-and-language-as-boundaries.md": "8845e6426b45",
+      "content/posts/transaction-media-and-language-as-boundaries.md": "a51e1a7b2e14",
       "content/posts/trusting-the-reader-is-the-last-overstep.md": "83e18ca68c1e",
       "content/posts/two-failures-of-trace.md": "8820b8f28d9b",
       "content/posts/two-phase-sleep-and-deep-sleep-continual-learning.md": "6ce604fb8a71",
@@ -512,7 +512,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "01dc3e6d9e60",
-      "content/book/index-of-premises.md": "366d9656db9f",
+      "content/book/index-of-premises.md": "cf541f82f57e",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -528,10 +528,10 @@
     },
     "stats": {
       "posts": 501,
-      "edges": 15916,
-      "unique_directed": 7835,
+      "edges": 15918,
+      "unique_directed": 7836,
       "missing_targets": 0,
-      "one_way": 1949,
+      "one_way": 1950,
       "isolated": 0,
       "posts_with_outbound": 501,
       "book_pages": 16,
@@ -2747,7 +2747,7 @@
       "path": "content/posts/differentiation-and-the-appearance-of-negation.md",
       "title": "区分活动与否定的显现 / Differentiation and the Appearance of Negation",
       "hash": "dfabd39c82e1",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 18,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -13573,9 +13573,9 @@
       "slug": "transaction-media-and-language-as-boundaries",
       "path": "content/posts/transaction-media-and-language-as-boundaries.md",
       "title": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries",
-      "hash": "8845e6426b45",
+      "hash": "a51e1a7b2e14",
       "in_degree": 0,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -13587,6 +13587,7 @@
         "asymmetry-opens-and-symmetry-never-arrives",
         "successive-reading-and-the-negotiated-boundary-of-language",
         "shared-consciousness-is-intersecting-individualities",
+        "differentiation-and-the-appearance-of-negation",
         "shared-boundaries-not-shared-context",
         "the-asymmetry-of-understanding"
       ]
@@ -103309,6 +103310,18 @@
     },
     {
       "from": "transaction-media-and-language-as-boundaries",
+      "to": "differentiation-and-the-appearance-of-negation",
+      "rel": "points_to",
+      "label": "区分活动与否定的显现"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
+      "to": "differentiation-and-the-appearance-of-negation",
+      "rel": "points_to",
+      "label": "Differentiation and the Appearance of Negation"
+    },
+    {
+      "from": "transaction-media-and-language-as-boundaries",
       "to": "shared-boundaries-not-shared-context",
       "rel": "points_to",
       "label": "共享的边界，而非共享的语境"
@@ -110087,7 +110100,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "366d9656db9f",
+        "hash": "cf541f82f57e",
         "out_degree": 501
       },
       {

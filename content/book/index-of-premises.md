@@ -5451,8 +5451,8 @@ Intersubjectivity treats agreement or invariance across multiple subjects as the
 ### 内在价值 / Intrinsic Value
 `经济 / Economic`
 
-内在价值预设价值先于任何活的估值而居于物品、资产或交易介质内部，在明确给定的会计模型内折现现金流或度量重置摩擦时，将其作为局部比较速记有用；一旦把这份速记误认作独立于观察者、储存在器物内部的实体，它便触及边界，因为价值居于跨越惯例边界投射的交易心智之中，交换出清将其收束为无穷小宽度的价格边界，而非某种共享的内在价值。
+内在价值预设价值先于任何活的估值而居于物品、资产或交易介质内部，在明确给定的会计模型内折现现金流或度量重置摩擦时，将其作为局部比较速记有用；一旦把这份速记误认作独立于观察者、储存在器物内部的实体，它便触及边界，因为价值居于交易心智之中，它们跨越货币这道价值交叠边界展开投射，而交换则沿着一道分立、宽度无穷小的价格线出清，而非依托某种共享的内在价值。
 
-Intrinsic value presumes that worth resides inside a good, asset, or transaction medium prior to any living valuation, which is of use as local comparative shorthand when discounting cash flows or measuring replacement friction inside a stated accounting model; it reaches its boundary once that shorthand is mistaken for an observer-free substance stored inside the artifact, since value lives in trading Minds projecting across a conventional boundary whose clearing narrows into an infinitesimal price rather than a shared inner worth.
+Intrinsic value presumes that worth resides inside a good, asset, or transaction medium prior to any living valuation, which is of use as local comparative shorthand when discounting cash flows or measuring replacement friction inside a stated accounting model; it reaches its boundary once that shorthand is mistaken for an observer-free substance stored inside the artifact, since value lives in trading Minds projecting across money as an overlap boundary of value while exchange clears along a distinct price line of infinitesimal width rather than a shared inner worth.
 
 → [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
