@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T23:22:39.532Z",
+    "generated_at": "2026-12-10T23:34:03.023Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -167,7 +167,7 @@
       "content/posts/mistaking-the-symptom-of-stability-for-its-source.md": "939da9977393",
       "content/posts/moral-language-as-projection.md": "ce16717ab85f",
       "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md": "641da734cd65",
-      "content/posts/munger-dumb-competition-refined.md": "7f20fb303e4b",
+      "content/posts/munger-dumb-competition-refined.md": "ea23cb5f1d33",
       "content/posts/name-negation-tendency.md": "50d1fa7c8afd",
       "content/posts/naval-separation-analysis.md": "093c5de72c75",
       "content/posts/no-genius-can-solve-the-knowledge-problem.md": "4a0587004f8d",
@@ -533,10 +533,10 @@
     },
     "stats": {
       "posts": 506,
-      "edges": 16118,
-      "unique_directed": 7934,
+      "edges": 16120,
+      "unique_directed": 7935,
       "missing_targets": 0,
-      "one_way": 1974,
+      "one_way": 1975,
       "isolated": 0,
       "posts_with_outbound": 506,
       "book_pages": 16,
@@ -5035,7 +5035,7 @@
       "path": "content/posts/mi-lv-shi-jie-guo-de-biao-xiang.md",
       "title": "幂律是结果的表象 / Power Law Is the Surface of Outcomes",
       "hash": "838280739a81",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 10,
       "links_out": [
         "qian-yin-hou-guo",
@@ -5221,12 +5221,13 @@
       "slug": "munger-dumb-competition-refined",
       "path": "content/posts/munger-dumb-competition-refined.md",
       "title": "消解芒格的愚蠢竞争论 / Dissolving Munger's Dumb Competition",
-      "hash": "7f20fb303e4b",
+      "hash": "ea23cb5f1d33",
       "in_degree": 1,
-      "out_degree": 3,
+      "out_degree": 4,
       "links_out": [
         "your-codebase-is-memory",
         "extended-cognition-refined",
+        "mi-lv-shi-jie-guo-de-biao-xiang",
         "cheng-gong-xue"
       ]
     },
@@ -46242,6 +46243,18 @@
       "to": "extended-cognition-refined",
       "rel": "points_to",
       "label": "Tools as Active Extensions of Cognition"
+    },
+    {
+      "from": "munger-dumb-competition-refined",
+      "to": "mi-lv-shi-jie-guo-de-biao-xiang",
+      "rel": "points_to",
+      "label": "幂律是结果的表象"
+    },
+    {
+      "from": "munger-dumb-competition-refined",
+      "to": "mi-lv-shi-jie-guo-de-biao-xiang",
+      "rel": "points_to",
+      "label": "Power Law Is the Surface of Outcomes"
     },
     {
       "from": "munger-dumb-competition-refined",
