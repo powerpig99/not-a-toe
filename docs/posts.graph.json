@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T13:30:14.268Z",
+    "generated_at": "2026-12-10T15:32:53.116Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -148,6 +148,7 @@
       "content/posts/intelligence-folding-back-on-itself.md": "bb47ec4b37c0",
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
+      "content/posts/irreducible-causality-and-downstream-symptoms.md": "d2e95ec294f5",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
       "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
@@ -515,8 +516,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
-      "content/book/economics.md": "fb1fa732559e",
-      "content/book/index-of-premises.md": "c8b2a1123f32",
+      "content/book/economics.md": "f376429a3809",
+      "content/book/index-of-premises.md": "266c21a48681",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -531,16 +532,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 505,
-      "edges": 16016,
-      "unique_directed": 7882,
+      "posts": 506,
+      "edges": 16046,
+      "unique_directed": 7897,
       "missing_targets": 0,
-      "one_way": 1996,
+      "one_way": 2011,
       "isolated": 0,
-      "posts_with_outbound": 505,
+      "posts_with_outbound": 506,
       "book_pages": 16,
-      "book_edges": 1962,
-      "posts_reached_by_book": 505
+      "book_edges": 1968,
+      "posts_reached_by_book": 506
     }
   },
   "hubs_in": [
@@ -554,7 +555,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 127
+      "in_degree": 128
     },
     {
       "slug": "openness-is-consistency",
@@ -614,7 +615,7 @@
     },
     {
       "slug": "symptom-and-cause-in-the-narratives-of-progress",
-      "in_degree": 41
+      "in_degree": 42
     },
     {
       "slug": "closed-reality-in-benchmark-maxing",
@@ -1346,7 +1347,7 @@
       "path": "content/posts/apparent-regulation-and-the-primacy-of-choice.md",
       "title": "表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice",
       "hash": "2dab3ab8807f",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 13,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -1713,7 +1714,7 @@
       "path": "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md",
       "title": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal",
       "hash": "01c588afb554",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 11,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -2723,7 +2724,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "da2406415fe5",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 12,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -4151,7 +4152,7 @@
       "path": "content/posts/how-belief-actually-changes.md",
       "title": "信念如何真正改变 / How Belief Actually Changes",
       "hash": "31e478bf2076",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 25,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -4280,7 +4281,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 127,
+      "in_degree": 128,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -4659,6 +4660,33 @@
         "the-model-never-becomes-a-second-edge",
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
         "the-reversal-of-verification"
+      ]
+    },
+    {
+      "id": "post:irreducible-causality-and-downstream-symptoms",
+      "kind": "post",
+      "slug": "irreducible-causality-and-downstream-symptoms",
+      "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
+      "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
+      "hash": "d2e95ec294f5",
+      "in_degree": 0,
+      "out_degree": 15,
+      "links_out": [
+        "individual-choices-as-the-only-causal-levers",
+        "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "the-ultimate-constraint-of-the-net-producer",
+        "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+        "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "the-power-law-of-surrendered-agency",
+        "sovereignty-essay",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "the-summary-first-reversal-and-the-command-of-yields",
+        "surplus-local-gradients-and-moral-compensation",
+        "symptom-and-cause-in-the-narratives-of-progress",
+        "what-works-is-the-belief",
+        "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+        "how-belief-actually-changes",
+        "apparent-regulation-and-the-primacy-of-choice"
       ]
     },
     {
@@ -7255,7 +7283,7 @@
       "path": "content/posts/sovereignty-essay.md",
       "title": "臣服作为错位的主权 / Surrender as Misaligned Sovereignty",
       "hash": "6d9d5e4776da",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 3,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -7388,7 +7416,7 @@
       "path": "content/posts/surplus-local-gradients-and-moral-compensation.md",
       "title": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation",
       "hash": "17fbbefb2034",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 16,
       "links_out": [
         "order-surplus-and-the-moral-intercept",
@@ -7440,7 +7468,7 @@
       "path": "content/posts/symptom-and-cause-in-the-narratives-of-progress.md",
       "title": "进步叙事中的症候与原因 / Symptom and Cause in the Narratives of Progress",
       "hash": "48a6ebe3511f",
-      "in_degree": 41,
+      "in_degree": 42,
       "out_degree": 34,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -11676,7 +11704,7 @@
       "path": "content/posts/the-power-law-of-surrendered-agency.md",
       "title": "让渡主权的幂律法则 / The Power-Law of Surrendered Agency",
       "hash": "39a10e28e9cc",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 6,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -12237,7 +12265,7 @@
       "path": "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md",
       "title": "财富转移政策与价格下限中的原因错置 / The Misallocation of Cause in Wealth-Transfer Policies and Price Floors",
       "hash": "fd392a973f5c",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 18,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -12929,7 +12957,7 @@
       "path": "content/posts/the-summary-first-reversal-and-the-command-of-yields.md",
       "title": "宏观参数、微观抉择与利率的命令 / Macro Parameters, Micro Choices, and the Command of Yields",
       "hash": "5c6a63f90c35",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 11,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -13178,7 +13206,7 @@
       "path": "content/posts/the-ultimate-constraint-of-the-net-producer.md",
       "title": "净生产者的最终约束 / The Ultimate Constraint of the Net Producer",
       "hash": "d0541f934c80",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 16,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -13453,7 +13481,7 @@
       "path": "content/posts/the-welfare-state-illusion-cost-diffusion-and-agency-atrophy.md",
       "title": "福利国家的幻象 / The Welfare State Illusion",
       "hash": "55fcc991149f",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 12,
       "links_out": [
         "residual-individualism",
@@ -13800,7 +13828,7 @@
       "path": "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md",
       "title": "外部归因是个人进步的障碍 / External Attribution Is the Obstacle to Personal Growth",
       "hash": "2e3abee9dae2",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 18,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -14016,7 +14044,7 @@
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
       "hash": "8bbb0fb469cd",
-      "in_degree": 35,
+      "in_degree": 36,
       "out_degree": 32,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -42229,6 +42257,186 @@
       "to": "the-reversal-of-verification",
       "rel": "points_to",
       "label": "The Reversal of Verification"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "福利国家的幻象"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "The Welfare State Illusion"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "净生产者的最终约束"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "财富转移政策与价格下限中的原因错置"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "因果单向且保持开放，闭合即启动倒置"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "The Ultimate Constraint of the Net Producer"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "让渡主权的幂律法则"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "sovereignty-essay",
+      "rel": "points_to",
+      "label": "臣服作为错位的主权"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "The Power-Law of Surrendered Agency"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "sovereignty-essay",
+      "rel": "points_to",
+      "label": "Surrender as Misaligned Sovereignty"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-summary-first-reversal-and-the-command-of-yields",
+      "rel": "points_to",
+      "label": "宏观参数、微观抉择与利率的命令"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-summary-first-reversal-and-the-command-of-yields",
+      "rel": "points_to",
+      "label": "Macro Parameters, Micro Choices, and the Command of Yields"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "Surplus, Local Gradients, and Moral Compensation"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "symptom-and-cause-in-the-narratives-of-progress",
+      "rel": "points_to",
+      "label": "进步叙事中的症候与原因"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "symptom-and-cause-in-the-narratives-of-progress",
+      "rel": "points_to",
+      "label": "Symptom and Cause in the Narratives of Progress"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "起作用的是信念"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "rel": "points_to",
+      "label": "外部归因是个人进步的障碍"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "What Works Is the Belief"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "rel": "points_to",
+      "label": "External Attribution Is the Obstacle to Personal Growth"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "how-belief-actually-changes",
+      "rel": "points_to",
+      "label": "信念如何真正改变"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "how-belief-actually-changes",
+      "rel": "points_to",
+      "label": "How Belief Actually Changes"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "apparent-regulation-and-the-primacy-of-choice",
+      "rel": "points_to",
+      "label": "表面调节与选择的优先性"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "apparent-regulation-and-the-primacy-of-choice",
+      "rel": "points_to",
+      "label": "Apparent Regulation and the Primacy of Choice"
     },
     {
       "from": "judgment-is-not-a-stock",
@@ -110777,8 +110985,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "fb1fa732559e",
-        "out_degree": 45
+        "hash": "f376429a3809",
+        "out_degree": 46
       },
       {
         "id": "book:index-of-premises",
@@ -110786,8 +110994,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "c8b2a1123f32",
-        "out_degree": 505
+        "hash": "266c21a48681",
+        "out_degree": 506
       },
       {
         "id": "book:intelligence",
@@ -111690,6 +111898,12 @@
         "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
         "rel": "collects",
         "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+      },
+      {
+        "from": "book:economics",
+        "to": "irreducible-causality-and-downstream-symptoms",
+        "rel": "collects",
+        "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
       },
       {
         "from": "book:index-of-premises",
@@ -113496,6 +113710,12 @@
         "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "rel": "collects",
         "label": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "irreducible-causality-and-downstream-symptoms",
+        "rel": "collects",
+        "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
       },
       {
         "from": "book:index-of-premises",
@@ -115605,6 +115825,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "irreducible-causality-and-downstream-symptoms",
+        "rel": "collects",
+        "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "everything-is-changing-as-always",
         "rel": "collects",
         "label": "万物一如既往地流变 / Everything Is Changing, as Always"
@@ -115908,6 +116134,12 @@
         "to": "asymmetry-opens-and-symmetry-never-arrives",
         "rel": "collects",
         "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "irreducible-causality-and-downstream-symptoms",
+        "rel": "collects",
+        "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
       },
       {
         "from": "book:index-of-premises",
@@ -118251,6 +118483,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "irreducible-causality-and-downstream-symptoms",
+        "rel": "collects",
+        "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-average-is-residue-not-the-engine",
         "rel": "collects",
         "label": "平均值是残余，不是引擎 / The Average Is Residue, Not the Engine"
@@ -120408,6 +120646,12 @@
         "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
         "rel": "collects",
         "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "irreducible-causality-and-downstream-symptoms",
+        "rel": "collects",
+        "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
       },
       {
         "from": "book:intelligence",
