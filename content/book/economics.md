@@ -56,3 +56,4 @@ The essays in this part examine the closed premises of the rational choice postu
 - [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/)
 - [交易介质与语言皆为边界 / Transaction Media and Language as Boundaries](../../posts/transaction-media-and-language-as-boundaries/)
 - [信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking](../../posts/information-asymmetry-destroyed-before-locking/)
+- [因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal](../../posts/causality-goes-one-way-and-closure-initiates-the-reversal/)

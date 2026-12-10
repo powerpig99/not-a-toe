@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T09:17:15.450Z",
+    "generated_at": "2026-12-10T13:30:14.268Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -43,6 +43,7 @@
       "content/posts/carbon-form-as-residual-path-silicon-as-extension.md": "e7de4f7531e7",
       "content/posts/causality-all-the-way.md": "17dfd83432f3",
       "content/posts/causality-and-the-irreducible-prior.md": "8ef492b53b9a",
+      "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md": "01c588afb554",
       "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "c3cc8ce753c1",
       "content/posts/causality-stays-at-the-edge-that-steers.md": "18721bead0c6",
       "content/posts/cheng-gong-xue.md": "fe265e6d153f",
@@ -514,8 +515,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
-      "content/book/economics.md": "81404da11d67",
-      "content/book/index-of-premises.md": "07e6d26e8a5f",
+      "content/book/economics.md": "fb1fa732559e",
+      "content/book/index-of-premises.md": "c8b2a1123f32",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -530,16 +531,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 504,
-      "edges": 15990,
-      "unique_directed": 7871,
+      "posts": 505,
+      "edges": 16016,
+      "unique_directed": 7882,
       "missing_targets": 0,
-      "one_way": 1985,
+      "one_way": 1996,
       "isolated": 0,
-      "posts_with_outbound": 504,
+      "posts_with_outbound": 505,
       "book_pages": 16,
-      "book_edges": 1957,
-      "posts_reached_by_book": 504
+      "book_edges": 1962,
+      "posts_reached_by_book": 505
     }
   },
   "hubs_in": [
@@ -557,7 +558,7 @@
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 110
+      "in_degree": 111
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -1421,7 +1422,7 @@
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
       "hash": "4472f6ed564a",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 10,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -1703,6 +1704,29 @@
         "reality-is-the-minds-ongoing-realization",
         "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
         "agency-does-not-arise"
+      ]
+    },
+    {
+      "id": "post:causality-goes-one-way-and-closure-initiates-the-reversal",
+      "kind": "post",
+      "slug": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "path": "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md",
+      "title": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal",
+      "hash": "01c588afb554",
+      "in_degree": 0,
+      "out_degree": 11,
+      "links_out": [
+        "the-generative-mechanics-of-value-money-and-wealth",
+        "asymmetry-opens-and-symmetry-never-arrives",
+        "surplus-local-gradients-and-moral-compensation",
+        "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+        "mistaking-the-symptom-of-stability-for-its-source",
+        "the-frontier-lifts-the-floor",
+        "openness-is-consistency",
+        "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+        "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "the-ultimate-constraint-of-the-net-producer"
       ]
     },
     {
@@ -3548,7 +3572,7 @@
       "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
       "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
       "hash": "e4f2fe7d45f3",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 13,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -5084,7 +5108,7 @@
       "path": "content/posts/mistaking-the-symptom-of-stability-for-its-source.md",
       "title": "把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source",
       "hash": "939da9977393",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 13,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -5806,7 +5830,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "de9e7ea03986",
-      "in_degree": 110,
+      "in_degree": 111,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -6748,7 +6772,7 @@
       "path": "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md",
       "title": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion",
       "hash": "d22443a742fe",
-      "in_degree": 1,
+      "in_degree": 2,
       "out_degree": 20,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -7364,7 +7388,7 @@
       "path": "content/posts/surplus-local-gradients-and-moral-compensation.md",
       "title": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation",
       "hash": "17fbbefb2034",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 16,
       "links_out": [
         "order-surplus-and-the-moral-intercept",
@@ -8130,7 +8154,7 @@
       "path": "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md",
       "title": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation",
       "hash": "c4c599ec4d02",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 20,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -9552,7 +9576,7 @@
       "path": "content/posts/the-frontier-lifts-the-floor.md",
       "title": "前沿抬升底线 / The Frontier Lifts the Floor",
       "hash": "f97de63b8f41",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 15,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -9677,7 +9701,7 @@
       "path": "content/posts/the-generative-mechanics-of-value-money-and-wealth.md",
       "title": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth",
       "hash": "a206064fb622",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 23,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -12213,7 +12237,7 @@
       "path": "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md",
       "title": "财富转移政策与价格下限中的原因错置 / The Misallocation of Cause in Wealth-Transfer Policies and Price Floors",
       "hash": "fd392a973f5c",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 18,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -13154,7 +13178,7 @@
       "path": "content/posts/the-ultimate-constraint-of-the-net-producer.md",
       "title": "净生产者的最终约束 / The Ultimate Constraint of the Net Producer",
       "hash": "d0541f934c80",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 16,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -21601,6 +21625,162 @@
       "to": "agency-does-not-arise",
       "rel": "points_to",
       "label": "Agency Does Not Arise"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "Surplus, Local Gradients, and Moral Compensation"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "财富转移政策与价格下限中的原因错置"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "把稳定的症状当作稳定的来源"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "前沿抬升底线"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "The Frontier Lifts the Floor"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "形式不可闭合与残余的强制复利累积"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "Formal Unclosability and the Forced Compounding of Residuals"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "rel": "points_to",
+      "label": "建造者的缺席与解释的自洽循环"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "rel": "points_to",
+      "label": "保证资金下的残余误差与声誉幻觉"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "rel": "points_to",
+      "label": "The Builder's Absence and the Self-Consistent Cycle of Explanation"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "rel": "points_to",
+      "label": "Residual Error under Guaranteed Funding and the Reputation Illusion"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "净生产者的最终约束"
+    },
+    {
+      "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "The Ultimate Constraint of the Net Producer"
     },
     {
       "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -110597,8 +110777,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "81404da11d67",
-        "out_degree": 44
+        "hash": "fb1fa732559e",
+        "out_degree": 45
       },
       {
         "id": "book:index-of-premises",
@@ -110606,8 +110786,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "07e6d26e8a5f",
-        "out_degree": 504
+        "hash": "c8b2a1123f32",
+        "out_degree": 505
       },
       {
         "id": "book:intelligence",
@@ -111504,6 +111684,12 @@
         "to": "information-asymmetry-destroyed-before-locking",
         "rel": "collects",
         "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
+      },
+      {
+        "from": "book:economics",
+        "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "rel": "collects",
+        "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
       },
       {
         "from": "book:index-of-premises",
@@ -113070,6 +113256,12 @@
         "to": "asymmetry-opens-and-symmetry-never-arrives",
         "rel": "collects",
         "label": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "rel": "collects",
+        "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
       },
       {
         "from": "book:index-of-premises",
@@ -117513,6 +117705,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "rel": "collects",
+        "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-arithmetic-of-the-register",
         "rel": "collects",
         "label": "寄存器的算术 / The Arithmetic of the Register"
@@ -119271,6 +119469,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "rel": "collects",
+        "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "no-genius-can-solve-the-knowledge-problem",
         "rel": "collects",
         "label": "没有天才能够解决知识问题 / No Genius Can Solve the Knowledge Problem"
@@ -120198,6 +120402,12 @@
         "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
         "rel": "collects",
         "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "rel": "collects",
+        "label": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
       },
       {
         "from": "book:intelligence",
