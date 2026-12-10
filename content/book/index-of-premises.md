@@ -1840,11 +1840,11 @@ Compatibilism redefines free will as action aligned with an agent's internal des
 ### 作为选择者的自然选择 / Natural Selection as a Selector
 `科学 / Scientific`
 
-演化适应主义常把自然选择说成一位朝着适应度雕琢性状的主动选择者，作为跨世代追踪差异化存活与繁衍的紧凑简写时依然好用；一旦这枚借自人类有意识育种却拿掉了育种者的事后统计滤网被倒读为具有前瞻意图的因果主体，该隐喻便到达了边界。
+演化适应主义常把自然选择说成一位朝着适应度雕琢性状的主动选择者，作为跨世代追踪生物性状乃至所持判断与世界模型之差异化存活与繁衍的紧凑简写时依然好用；一旦这枚借自人类有意识育种却拿掉了育种者的事后统计滤网被倒读为从外部替生物或信念打分的前瞻性因果主体，该隐喻便到达了边界。
 
-Evolutionary adaptationism often speaks of natural selection as an active chooser sculpting traits toward fitness, which stays useful as compact shorthand for tracking differential survival and reproduction across generations; the metaphor reaches its boundary when a retrospective statistical filter—borrowed from intentional human breeding with the breeder removed—is read back as a forward-looking causal agent.
+Evolutionary adaptationism often speaks of natural selection as an active chooser sculpting traits toward fitness, which stays useful as compact shorthand for tracking differential survival and reproduction—across biological traits as well as held judgments and world models—over generations; the metaphor reaches its boundary when a retrospective statistical filter—borrowed from intentional human breeding with the breeder removed—is read back as a forward-looking causal agent grading organisms or beliefs from outside.
 
-→ [悬而未决是决定论的索求 / The Open Question Is Determinism's Demand](../../posts/the-open-question-is-determinisms-demand/) · [隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open](../../posts/boundary-of-the-isolation-idealization-and-the-non-closable-open/)
+→ [悬而未决是决定论的索求 / The Open Question Is Determinism's Demand](../../posts/the-open-question-is-determinisms-demand/) · [隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open](../../posts/boundary-of-the-isolation-idealization-and-the-non-closable-open/) · [判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages](../../posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages/)
 
 ### 联合嵌入预测架构（JEPA） / Joint-Embedding Predictive Architecture (JEPA)
 `技术 / Technological`
@@ -2562,11 +2562,11 @@ The democratization of intelligence presumes that near-zero-marginal-cost fluent
 ### 人口崩溃论 / Demographic Population Collapse
 `科学 / Scientific`
 
-人口崩溃论假定生育率下降是由技术、资源或机会匮乏造成的永久终局，在唤起对人口代际变迁的关注时有用；它在此到了边界：在剩余充裕的条件下，生育率走低是经转移支付强化的能动性外置的延迟登记，用更多转移支付回应警报只会加深同一回路，而差异化繁衍会复利放大那些持续践行能动性或重新认领回返后果以重建剩余条件的边缘所占的份额。
+人口崩溃论假定生育率下降是由技术、资源或机会匮乏造成的永久终局，在唤起对人口代际变迁的关注时有用；它在此到了边界：在剩余充裕的条件下，生育率同时登记着经转移支付强化的能动性外置与所持握的生育判断——因此以更大规模的转移支付回应警报会加深依赖回路，将复合快照外推为永久末日则助推悲观框架的自我选择，而差异化繁衍会复利放大那些持续展示能动性、重新认领后果并修订自身世界模型的边缘所占的份额。
 
-Population collapse theory presumes that falling fertility is a permanent terminus caused by scarcity of technology, resources, or opportunity, which is of use in drawing attention to generational change in population; it reaches its boundary in that, under surplus, fertility is the delayed registration of externalized agency reinforced through transfers, answering the alarm with more transfers deepens the same loop, and differential reproduction compounds the share of edges that keep demonstrating agency or reclaim returning consequences to rebuild the conditions for surplus.
+Population collapse theory presumes that falling fertility is a permanent terminus caused by scarcity of technology, resources, or opportunity, which is of use in drawing attention to generational change in population; it reaches its boundary where, under surplus, fertility registers both externalized agency reinforced through transfers and held reproductive judgments—so answering the alarm with larger transfers deepens the dependency loop while extrapolating a composite snapshot into permanent doom feeds the self-selection of pessimistic frames, leaving differential reproduction to compound the share of edges that keep demonstrating agency, reclaiming consequences, and revising their world models.
 
-→ [人口崩溃神话的拆解 / The Myth of Population Collapse Explained](../../posts/the-myth-of-population-collapse-explained/)
+→ [人口崩溃神话的拆解 / The Myth of Population Collapse Explained](../../posts/the-myth-of-population-collapse-explained/) · [判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages](../../posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages/)
 
 ### 缘起性空与二谛 / Dependent Origination, Emptiness, and the Two Truths
 `哲学 / Philosophical`
@@ -5379,11 +5379,11 @@ Occam's razor and theoretical parsimony hold that simpler models avoiding gratui
 ### 世界模型 / World Model
 `哲学 / Philosophical`
 
-世界模型是心智用以区分预期延续与异常偏离的有界内部投影，只要被临时栖居并随接触重新渲染，便是不可或缺的定向脚手架；一旦持守者将身份与模型焊合，并将其坐标当作客观地基来持守，把非预设接触向外记作噪声或用户失误而不肯更新地图，这一模型便到达了边界。
+世界模型是心智用以区分预期延续与异常偏离的有界内部投影，只要被临时栖居并随接触重新渲染，便是不可或缺的定向脚手架；一旦持守者将身份与模型焊合，并将其坐标锁定为已然落定的地基，把非预设接触向外记作噪声、用户失误或世界的过错而不肯更新地图，这一模型便到达了边界——跨越代际时间，这一姿态会让锁定谱系相较于持续保持模型可修订的心智谱系日渐稀薄。
 
-A world model is the bounded internal projection through which a Mind distinguishes expected continuations from anomalies, functioning as indispensable orientation scaffolding whenever inhabited provisionally and re-rendered on contact; it reaches its boundary the moment a holder fuses identity with the model and treats its coordinate as objective ground, scoring unscripted contact outward as noise or user error rather than updating the map.
+A world model is the bounded internal projection through which a Mind distinguishes expected continuations from anomalies, functioning as indispensable orientation scaffolding whenever inhabited provisionally and re-rendered on contact; it reaches its boundary the moment a holder fuses identity with the model and locks its coordinate as settled ground, scoring unscripted contact outward as noise, user error, or fault in the world rather than updating the map—a stance that over generational time thins out locked lineages relative to those carried by Minds keeping their models revisable.
 
-→ [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/)
+→ [持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models](../../posts/held-beliefs-and-the-non-updating-of-world-models/) · [判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages](../../posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages/)
 
 ### AI 模型护城河 / AI Model Moats
 `经济 / Economic`
@@ -5483,3 +5483,21 @@ Market transparency and pre-deal disclosure norms presume that releasing process
 Wittgenstein's language games and forms of life situate linguistic meaning inside diverse rule-governed practices grounded in a pre-formal background of customs and reactions, which is of use in showing why explicit codes of legislation, adjudication, administration, and everyday speech cannot be closed in advance without leaving unabsorbed remainders; the framing reaches its boundary when "the given" or a "shared" form of life is treated as an observer-free communal bedrock prior to the Mind rather than stabilized overlapping resonance across discrete centers that retain the capacity to revise, dissent, or leave.
 
 → [接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language](../../posts/successive-reading-and-the-negotiated-boundary-of-language/) · [形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals](../../posts/formal-unclosability-and-the-forced-compounding-of-residuals/)
+
+### 自我实现预言 / Self-Fulfilling Prophecy
+`科学 / Scientific`
+
+自我实现预言命名了共享预测如何改变行为并令预期结果兑现，在追踪市场、制度与人口趋势中的反身反馈时有用；一旦流传中的预测被当作从外部强迫服从的自主因果力量，而非在个体心智将其作为活跃前提纳入自身抉择时才改写下一期数字的宏观参照，这一概念便到达了边界。
+
+The concept of a self-fulfilling prophecy names how a shared forecast alters behavior so the anticipated outcome materializes, which is of use in tracking reflexive feedback across markets, institutions, and demographic trends; it reaches its boundary when the circulating forecast is treated as an autonomous causal force compelling compliance from outside rather than a macro reference that reshapes next-period numbers whenever individual Minds take it up as an active premise inside their own choices.
+
+→ [加速的自指回环与自我实现的终结叙事 / The Loop Accelerates](../../posts/the-loop-accelerates/) · [对 AI 风险的想象 / The Imagining of AI Risk](../../posts/the-imagining-of-ai-risk/) · [判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages](../../posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages/)
+
+### 相对剥夺 / Relative Deprivation
+`经济 / Economic`
+
+相对剥夺登记的是对照抬高的同侪参照点而非历史上的绝对匮乏所生出的不足感，在解释生活水平上升为何与主观充足感下降及更高的生育感知机会成本并存时有用；一旦这道比较落差被当作外生机械原因或外部强制，而非由抉择心智内部持握的内化标准与当下状态之间的两项关系，这一概念便到达了边界。
+
+Relative deprivation registers felt insufficiency against an elevated peer reference point rather than against absolute historical scarcity, which is of use in explaining why rising living standards coincide with lower subjective sufficiency and steeper perceived opportunity costs of childbearing; it reaches its boundary when that comparative gap is treated as an exogenous mechanical cause or an external compulsion rather than the two-term relation between internalized standard and present state held inside the choosing Mind.
+
+→ [幸福是欲望与状态的关系 / Happiness Is the Relation of Desire to State](../../posts/happiness-is-the-relation-of-desire-to-state/) · [相对差异与复利比较 / Relative Differentials and the Comparison of Compounding](../../posts/relative-differentials-and-the-compounding-of-comparison/) · [判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages](../../posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages/)

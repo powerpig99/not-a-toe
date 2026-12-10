@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T07:02:25.872Z",
+    "generated_at": "2026-12-10T09:17:15.450Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -334,6 +334,7 @@
       "content/posts/the-geometry-of-the-cut.md": "1fc2cc0a5e0c",
       "content/posts/the-grammar-of-finding-and-the-fading-observer.md": "f0dd9ffb5a15",
       "content/posts/the-hard-problem-of-consciousness-is-consistent-with-learning.md": "378c02337ea2",
+      "content/posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages.md": "99180a1c3847",
       "content/posts/the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function.md": "4d132f95ab75",
       "content/posts/the-homework-exam-inversion-registers-substitution.md": "9cfe70ee3775",
       "content/posts/the-hours-ranking-freezes-adequacy-as-one-scoreboard.md": "3c5e9cd659fa",
@@ -514,10 +515,10 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "81404da11d67",
-      "content/book/index-of-premises.md": "7c6c2bbf70d5",
+      "content/book/index-of-premises.md": "07e6d26e8a5f",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
-      "content/book/life-and-statistics.md": "9351550fc27c",
+      "content/book/life-and-statistics.md": "9966abd24386",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "fac18ff44aa3",
@@ -529,16 +530,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 503,
-      "edges": 15966,
-      "unique_directed": 7860,
+      "posts": 504,
+      "edges": 15990,
+      "unique_directed": 7871,
       "missing_targets": 0,
-      "one_way": 1974,
+      "one_way": 1985,
       "isolated": 0,
-      "posts_with_outbound": 503,
+      "posts_with_outbound": 504,
       "book_pages": 16,
-      "book_edges": 1947,
-      "posts_reached_by_book": 503
+      "book_edges": 1957,
+      "posts_reached_by_book": 504
     }
   },
   "hubs_in": [
@@ -552,7 +553,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 126
+      "in_degree": 127
     },
     {
       "slug": "openness-is-consistency",
@@ -2016,7 +2017,7 @@
       "path": "content/posts/closed-assumptions-squeeze-compounding-into-s-curves.md",
       "title": "封闭的假设把复利挤成 S 曲线 / Closed Assumptions Squeeze Compounding into S-Curves",
       "hash": "fdde15a67629",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 28,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -2698,7 +2699,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "da2406415fe5",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 12,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -3902,7 +3903,7 @@
       "path": "content/posts/happiness-is-the-relation-of-desire-to-state.md",
       "title": "幸福是欲望与状态的关系 / Happiness Is the Relation of Desire to State",
       "hash": "cb2d29e8cb0d",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 10,
       "links_out": [
         "the-initial-distinction",
@@ -4032,7 +4033,7 @@
       "path": "content/posts/held-beliefs-and-the-non-updating-of-world-models.md",
       "title": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models",
       "hash": "31903eec26ec",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 15,
       "links_out": [
         "the-boundary-of-refusal-and-the-imposition-of-standards",
@@ -4126,7 +4127,7 @@
       "path": "content/posts/how-belief-actually-changes.md",
       "title": "信念如何真正改变 / How Belief Actually Changes",
       "hash": "31e478bf2076",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 25,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -4255,7 +4256,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 126,
+      "in_degree": 127,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -6125,7 +6126,7 @@
       "path": "content/posts/pessimism-is-the-shadow-of-optimism.md",
       "title": "悲观是乐观的阴影 / Pessimism Is the Shadow of Optimism",
       "hash": "aa49b94c3914",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 27,
       "links_out": [
         "causality-all-the-way",
@@ -6675,7 +6676,7 @@
       "path": "content/posts/relative-differentials-and-the-compounding-of-comparison.md",
       "title": "相对差异与复利比较 / Relative Differentials and the Comparison of Compounding",
       "hash": "59a66237ac24",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 14,
       "links_out": [
         "agency-compounding-and-the-argument-over-ai-feudalism",
@@ -9910,6 +9911,29 @@
       ]
     },
     {
+      "id": "post:the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "kind": "post",
+      "slug": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "path": "content/posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages.md",
+      "title": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages",
+      "hash": "99180a1c3847",
+      "in_degree": 0,
+      "out_degree": 11,
+      "links_out": [
+        "individual-choices-as-the-only-causal-levers",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "pessimism-is-the-shadow-of-optimism",
+        "happiness-is-the-relation-of-desire-to-state",
+        "relative-differentials-and-the-compounding-of-comparison",
+        "the-myth-of-population-collapse-explained",
+        "how-belief-actually-changes",
+        "held-beliefs-and-the-non-updating-of-world-models",
+        "the-open-question-is-determinisms-demand",
+        "closed-assumptions-squeeze-compounding-into-s-curves",
+        "when-abundance-looks-like-scarcity"
+      ]
+    },
+    {
       "id": "post:the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function",
       "kind": "post",
       "slug": "the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function",
@@ -11153,7 +11177,7 @@
       "path": "content/posts/the-myth-of-population-collapse-explained.md",
       "title": "人口崩溃神话的拆解 / The Myth of Population Collapse Explained",
       "hash": "4117d5bf3cab",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 17,
       "links_out": [
         "public-spending-does-not-create-capital",
@@ -11386,7 +11410,7 @@
       "path": "content/posts/the-open-question-is-determinisms-demand.md",
       "title": "悬而未决是决定论的索求 / The Open Question Is Determinism's Demand",
       "hash": "14645bffb4f6",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 13,
       "links_out": [
         "agency-does-not-arise",
@@ -14048,7 +14072,7 @@
       "path": "content/posts/when-abundance-looks-like-scarcity.md",
       "title": "当丰裕看起来像稀缺 / When Abundance Looks Like Scarcity",
       "hash": "e9da391398e9",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 7,
       "links_out": [
         "residual-individualism",
@@ -78219,6 +78243,150 @@
       "label": "Consciousness Never Appears as Data Among Data"
     },
     {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "pessimism-is-the-shadow-of-optimism",
+      "rel": "points_to",
+      "label": "悲观是乐观的阴影"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "pessimism-is-the-shadow-of-optimism",
+      "rel": "points_to",
+      "label": "Pessimism Is the Shadow of Optimism"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "happiness-is-the-relation-of-desire-to-state",
+      "rel": "points_to",
+      "label": "幸福是欲望与状态的关系"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "relative-differentials-and-the-compounding-of-comparison",
+      "rel": "points_to",
+      "label": "相对差异与复利比较"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "人口崩溃神话的拆解"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "happiness-is-the-relation-of-desire-to-state",
+      "rel": "points_to",
+      "label": "Happiness Is the Relation of Desire to State"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "relative-differentials-and-the-compounding-of-comparison",
+      "rel": "points_to",
+      "label": "Relative Differentials and the Comparison of Compounding"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "The Myth of Population Collapse Explained"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "how-belief-actually-changes",
+      "rel": "points_to",
+      "label": "信念如何真正改变"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "持有的信念与世界模型的不更新"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "how-belief-actually-changes",
+      "rel": "points_to",
+      "label": "How Belief Actually Changes"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "held-beliefs-and-the-non-updating-of-world-models",
+      "rel": "points_to",
+      "label": "Held Beliefs and the Non-Updating of World Models"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "the-open-question-is-determinisms-demand",
+      "rel": "points_to",
+      "label": "悬而未决是决定论的索求"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "the-open-question-is-determinisms-demand",
+      "rel": "points_to",
+      "label": "The Open Question Is Determinism's Demand"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "人口崩溃神话的拆解"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "rel": "points_to",
+      "label": "封闭的假设把复利挤成 S 曲线"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "when-abundance-looks-like-scarcity",
+      "rel": "points_to",
+      "label": "当丰裕看起来像稀缺"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "The Myth of Population Collapse Explained"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "rel": "points_to",
+      "label": "Closed Assumptions Squeeze Compounding into S-Curves"
+    },
+    {
+      "from": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+      "to": "when-abundance-looks-like-scarcity",
+      "rel": "points_to",
+      "label": "When Abundance Looks Like Scarcity"
+    },
+    {
       "from": "the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function",
       "to": "zi-you-de-ce-bu-zhun",
       "rel": "points_to",
@@ -110438,8 +110606,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "7c6c2bbf70d5",
-        "out_degree": 503
+        "hash": "07e6d26e8a5f",
+        "out_degree": 504
       },
       {
         "id": "book:intelligence",
@@ -110465,8 +110633,8 @@
         "slug": "life-and-statistics",
         "path": "content/book/life-and-statistics.md",
         "title": "生命演化与统计表象 / Living Evolution and Statistical Shadows",
-        "hash": "9351550fc27c",
-        "out_degree": 11
+        "hash": "9966abd24386",
+        "out_degree": 12
       },
       {
         "id": "book:mathematics",
@@ -114147,6 +114315,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+        "rel": "collects",
+        "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-shadow-has-no-loss",
         "rel": "collects",
         "label": "影子没有损失 / The Shadow Has No Loss"
@@ -115128,6 +115302,12 @@
         "to": "the-myth-of-population-collapse-explained",
         "rel": "collects",
         "label": "人口崩溃神话的拆解 / The Myth of Population Collapse Explained"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+        "rel": "collects",
+        "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
       },
       {
         "from": "book:index-of-premises",
@@ -119883,6 +120063,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+        "rel": "collects",
+        "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
         "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
@@ -119976,6 +120162,42 @@
         "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
         "rel": "collects",
         "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-loop-accelerates",
+        "rel": "collects",
+        "label": "加速的自指回环与自我实现的终结叙事 / The Loop Accelerates"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-imagining-of-ai-risk",
+        "rel": "collects",
+        "label": "对 AI 风险的想象 / The Imagining of AI Risk"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+        "rel": "collects",
+        "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "happiness-is-the-relation-of-desire-to-state",
+        "rel": "collects",
+        "label": "幸福是欲望与状态的关系 / Happiness Is the Relation of Desire to State"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "relative-differentials-and-the-compounding-of-comparison",
+        "rel": "collects",
+        "label": "相对差异与复利比较 / Relative Differentials and the Comparison of Compounding"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+        "rel": "collects",
+        "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
       },
       {
         "from": "book:intelligence",
@@ -120690,6 +120912,12 @@
         "to": "agency-and-the-pattern",
         "rel": "collects",
         "label": "能动性与模式 / Agency and the Pattern"
+      },
+      {
+        "from": "book:life-and-statistics",
+        "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
+        "rel": "collects",
+        "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
       },
       {
         "from": "book:mathematics",
