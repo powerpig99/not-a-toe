@@ -16,7 +16,7 @@ Assessing this assertion requires a disciplined examination of contemporary plan
 
 Yet expanding the observation window across five centuries to humanity's prior geographical leap—the opening of the Atlantic frontier—reveals that the apparent impossibility stems from treating the present baseline denominator as a fixed, exhaustive pie, the same closure dissected in [When Abundance Looks Like Scarcity](../when-abundance-looks-like-scarcity/). According to economic historian Angus Maddison's historical reconstructions, total planetary output in 1500 AD measured approximately 247 billion dollars in 1990 international Geary-Khamis dollars. The entire Western Hemisphere contributed merely 3 to 4 percent of that aggregate, with the Old World—dominated by China, the Indian subcontinent, and Western Europe—accounting for virtually the entirety of recorded economic activity. Average per-capita incomes hovered in the low hundreds of dollars, rigidly pinned to subsistence agriculture.
 
-时隔五百年，当今诸如苹果、微软或英伟达等头部科技企业，各自的股权市值徘徊在三万五千亿美元上下。单一现代企业的市值，已经是公元1500年全人类年度经济总产出的十倍以上。如果有人在公元1500年的塞维利亚或威尼斯港口向商人与金融家预言，未来会出现一家私人实体的资本价值超过当时整个已知世界年产出的整整一个数量级，这一断言在当时的日常经验下定会被斥为天方夜谭。在公元1500年的分母刻度内，这样的规模无从显影；唯有随着鲜活心智不断拓宽经济体中的生产性产能、直至文明总分母自身达到数百倍之巨，这一规模才化作跨越不同观察者保持不变的宏观事实。
+时隔五百年，当今诸如苹果、微软或英伟达等头部科技企业，各自的股权市值徘徊在三万五千亿美元上下。单一现代企业的市值，已经是公元1500年全人类年度经济总产出的十倍以上。如果有人在公元1500年的塞维利亚或威尼斯港口向商人与金融家预言，未来会出现一家私人实体的资本价值超过当时整个已知世界年产出的整整一个数量级，这一断言在当时的日常经验下定会被斥为天方夜谭。在公元1500年的分母刻度内，这样的规模无从显影；唯有随着鲜活心智不断拓宽经济体中的生产性产能、直至文明总分母自身达到数百倍之巨，这一规模才成为寻常的公开市场成交读数。
 
 ```mermaid
 flowchart TD
@@ -50,7 +50,7 @@ flowchart TD
     style S_SHIFT_ZH fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
 ```
 
-Five centuries later, leading technology enterprises such as Apple, Microsoft, and NVIDIA command individual market capitalizations hovering around 3.5 trillion dollars each. A single contemporary corporate firm is valued at more than ten times the entire annual economic output of 1500 AD humanity combined. Had an observer approached a merchant in Seville or a financier in Venice in 1500 AD and prophesied the existence of a private entity whose capital worth surpassed the annual throughput of the entire known world by an order of magnitude, the claim would have been dismissed as impossible under common experience. Within the 1500 AD denominator, such a scale could not register; it materialized into an invariant macroscopic reality across observers only as living minds widened productive capacity across the economy until the civilizational denominator itself stood hundreds of times larger.
+Five centuries later, leading technology enterprises such as Apple, Microsoft, and NVIDIA command individual market capitalizations hovering around 3.5 trillion dollars each. A single contemporary corporate firm is valued at more than ten times the entire annual economic output of 1500 AD humanity combined. Had an observer approached a merchant in Seville or a financier in Venice in 1500 AD and prophesied the existence of a private entity whose capital worth surpassed the annual throughput of the entire known world by an order of magnitude, the claim would have been dismissed as impossible under common experience. Within the 1500 AD denominator, such a scale could not register; it became a routine public market print only as living minds widened productive capacity across the economy until the civilizational denominator itself stood hundreds of times larger.
 
 ```mermaid
 flowchart TD
@@ -150,9 +150,9 @@ flowchart TD
     style S_SPACE_EN fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
 ```
 
-这种转变不是在既有航海图的边缘多画出一片大陆，而是类似于生命从海洋环境登上陆地的演化飞跃。正如[封闭的假设把复利挤成 S 曲线](../closed-assumptions-squeeze-compounding-into-s-curves/)所追踪的，固定的行星承载力会将工业复利挤压进逻辑斯蒂饱和；而迈入轨道空间则直接拓宽了寄存器本身——这正是[生产、消费与心智的区分](../production-consumption-and-the-minds-distinction/)所揭示的从封闭边界向开放区分的转换。从能量与物质的热力学通量来建模，一个直接汲取无衰减恒星辐射与小行星物质的跨行星经济体，其吞吐容量足以超越当今地表产出数个数量级。
+这种转变不是在既有航海图的边缘多画出一片大陆，而是类似于生命从海洋环境登上陆地的演化飞跃。正如[封闭的假设把复利挤成 S 曲线](../closed-assumptions-squeeze-compounding-into-s-curves/)所追踪的，把行星承载力当作固定天花板，会将工业复利挤压进逻辑斯蒂饱和；而迈入轨道空间则直接拓宽了寄存器本身——这一从封闭边界转向开放区分的转换，在[生产、消费与心智的区分](../production-consumption-and-the-minds-distinction/)中已有追踪。从能量与物质的热力学通量来建模，一个直接汲取无衰减恒星辐射与小行星物质的跨行星经济体，其吞吐容量足以超越当今地表产出数个数量级。
 
-This transition is not equivalent to drawing another continent along the perimeter of an existing nautical map; it resembles the evolutionary leap of life transitioning from marine environments onto dry land. Whereas a fixed planetary carrying capacity squeezes industrial compounding into logistic saturation, as traced in [Closed Assumptions Squeeze Compounding into S-Curves](../closed-assumptions-squeeze-compounding-into-s-curves/), stepping into orbital space widens the register itself—the shift from a sealed boundary to open differentiation traced in [Production, Consumption, and the Mind's Distinction](../production-consumption-and-the-minds-distinction/). When modeled through thermodynamic flows of energy and matter, an interplanetary economy drawing on unattenuated solar radiation and asteroidal mass possesses a throughput capacity that exceeds contemporary terrestrial output by multiple orders of magnitude.
+This transition is not equivalent to drawing another continent along the perimeter of an existing nautical map; it resembles the evolutionary leap of life transitioning from marine environments onto dry land. Whereas holding planetary carrying capacity as a fixed ceiling squeezes industrial compounding into logistic saturation, as traced in [Closed Assumptions Squeeze Compounding into S-Curves](../closed-assumptions-squeeze-compounding-into-s-curves/), stepping into orbital space widens the register itself—the shift from a sealed boundary to open differentiation traced in [Production, Consumption, and the Mind's Distinction](../production-consumption-and-the-minds-distinction/). When modeled through thermodynamic flows of energy and matter, an interplanetary economy drawing on unattenuated solar radiation and asteroidal mass possesses a throughput capacity that exceeds contemporary terrestrial output by multiple orders of magnitude.
 
 ## 三、 边疆运输的双重困局与离地价值悖论 / 3. The Dual Dilemma of Frontier Transport and the In-Space Value Paradox
 
@@ -546,6 +546,6 @@ flowchart TD
     style S_DESTINY_EN fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
 ```
 
-这一文明里程碑的意义在于，人类正从单一行星生物圈的脆弱禁锢中解放出来，迈向一个开放、能源丰沛的多行星文明。那片由光芒、矿藏与真空构筑的宇宙丰饶，将在数个世纪的跨度里持续扩散，在数十亿普通人的日常生活中得以兑现与体验。
+此处所系的文明里程碑，是鲜活心智迈出单一行星生物圈的脆弱禁锢，建起一个开放、能源丰沛的多行星文明。凡是这份离地生产性产能建构铺开之处，由此生成的剩余——汲取自光芒、矿藏与真空——便经由竞争模仿与交换，在数个世纪的跨度里向外扩散，在数十亿普通人的日常生活中得以兑现与体验。
 
-The civilizational milestone is that humanity is emancipating itself from precarious confinement within a single planetary biosphere, transitioning into an open, energy-abundant, multi-planetary civilization. That cosmic abundance of light, minerals, and vacuum will continue to diffuse across centuries, realized and experienced within the daily lives of billions of ordinary human beings.
+The civilizational milestone at stake is living minds stepping beyond precarious confinement within a single planetary biosphere to build an open, energy-abundant, multi-planetary civilization. Wherever that off-world productive capacity is built out, the resulting surplus—drawn from light, minerals, and vacuum—diffuses across centuries through competitive imitation and exchange, realized and experienced within the daily lives of billions of ordinary human beings.
