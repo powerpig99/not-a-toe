@@ -32,7 +32,7 @@ Yet when the authors claim that their agents resolve evaluation blind spots by i
 graph TD
     subgraph S_Diag["统计表层与符号目录的双重铺路结构"]
         R1["开拓未知前沿的活体心智（筑路队：延伸已知与未知的边界）"] --> R2["统计大模型（宽阔公路：高速遍历书面语料的隐式分布）"]
-        R1 --> R3["手工符号本体（清晰窄路：高速遍历九千个预编码概念三元组）"]
+        R1 --> R3["手工符号本体（清晰窄路：高速遍历约九千个预编码概念）"]
         R2 --> R4["共同边界：二者皆是在人工铺就路面上行驶的车辆，无法向前铺路"]
         R3 --> R4
     end
@@ -49,7 +49,7 @@ What is uniquely human is not advance awareness of the unknown, but the capacity
 graph TD
     subgraph S_Diag["Dual Road-Building Structure of Statistical Veneer and Symbolic Catalog"]
         R1["Living Mind Extending the Frontier (Road Crew: Extending Boundary of Known and Unknown)"] --> R2["Statistical LLMs (Wide Highway: Traversing Implicit Written Distributions at Speed)"]
-        R1 --> R3["Hand-Authored Ontology (Clear Narrow Road: Traversing 9,000 Pre-Encoded Concept Triples)"]
+        R1 --> R3["Hand-Authored Ontology (Clear Narrow Road: Traversing ~9,000 Pre-Encoded Concepts)"]
         R2 --> R4["Shared Boundary: Both Are Cars Driving on Human-Paved Roads, Unable to Pave Ahead"]
         R3 --> R4
     end
@@ -75,7 +75,7 @@ The diagnostic test for whether a stopping point has reached generative ground i
 ```mermaid
 graph TD
     subgraph S_Ground["百科全书式累加与生成性推演的分野"]
-        E1["手工符号本体：约九千个预指定属性三元组（静态百科全书）"] --> E2["随工程工时线性扩展，无法对自身进行自指递归"]
+        E1["手工符号本体：约九千个预指定概念，以属性三元组定义（静态百科全书）"] --> E2["随工程工时线性扩展，无法对自身进行自指递归"]
         G1["生成性基底：从不可化约的自指区分出发（活的语法）"] --> G2["以压缩检验清晰度，在每个具体问题的语境中从头推演"]
     end
     style S_Ground fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -90,7 +90,7 @@ Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: t
 ```mermaid
 graph TD
     subgraph S_Ground["Divergence Between Encyclopedia Accretion and Generative Derivation"]
-        E1["Hand-Authored Ontology: ~9,000 Pre-Specified Property Triples (Static Encyclopedia)"] --> E2["Scales Linearly by Engineering Hours and Cannot Recurse on Itself"]
+        E1["Hand-Authored Ontology: ~9,000 Pre-Specified Concepts Defined by Property Triples (Static Encyclopedia)"] --> E2["Scales Linearly by Engineering Hours and Cannot Recurse on Itself"]
         G1["Generative Ground: Starting from Irreducible Self-Referential Distinction (Living Grammar)"] --> G2["Tested by Compression and Derives Freshly in Each Question's Context"]
     end
     style S_Ground fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
