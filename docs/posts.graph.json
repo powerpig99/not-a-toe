@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-09T21:08:22.553Z",
+    "generated_at": "2026-12-10T05:26:30.134Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -109,6 +109,7 @@
       "content/posts/fidelity-not-optimality.md": "9b7c7f892594",
       "content/posts/filling-in-in-perception-and-the-single-center-that-steps-out.md": "dde905b69ac4",
       "content/posts/fixed-by-nothing.md": "c0fde94fda8a",
+      "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md": "f20b73b070fc",
       "content/posts/four-night-questions.md": "0dd0e30a4771",
       "content/posts/freedom-as-ground.md": "98b125df9ca8",
       "content/posts/from-the-misallocated-sentience-of-agi-to-human-realignment.md": "d99531a513de",
@@ -513,7 +514,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "81404da11d67",
-      "content/book/index-of-premises.md": "d59d6378a69c",
+      "content/book/index-of-premises.md": "e10db1dd39e8",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9351550fc27c",
@@ -523,21 +524,21 @@
       "content/book/morality.md": "6649328334d6",
       "content/book/physics.md": "b384d528db61",
       "content/book/preface.md": "09791dd76ace",
-      "content/book/state-and-collective.md": "664b88f0cce6",
+      "content/book/state-and-collective.md": "65eb8cdf1283",
       "content/book/success-and-the-self.md": "0eac71cda038",
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 502,
-      "edges": 15940,
-      "unique_directed": 7847,
+      "posts": 503,
+      "edges": 15964,
+      "unique_directed": 7859,
       "missing_targets": 0,
-      "one_way": 1961,
+      "one_way": 1973,
       "isolated": 0,
-      "posts_with_outbound": 502,
+      "posts_with_outbound": 503,
       "book_pages": 16,
-      "book_edges": 1935,
-      "posts_reached_by_book": 502
+      "book_edges": 1947,
+      "posts_reached_by_book": 503
     }
   },
   "hubs_in": [
@@ -551,7 +552,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 125
+      "in_degree": 126
     },
     {
       "slug": "openness-is-consistency",
@@ -567,7 +568,7 @@
     },
     {
       "slug": "no-system-can-be-kept-closed",
-      "in_degree": 81
+      "in_degree": 82
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
@@ -2295,7 +2296,7 @@
       "path": "content/posts/conscience-power-delegation.md",
       "title": "良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error",
       "hash": "0130fcfb3881",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 11,
       "links_out": [
         "the-orthogonal-refusal",
@@ -3468,7 +3469,7 @@
       "path": "content/posts/fidelity-not-optimality.md",
       "title": "保真度而非最优化 / Fidelity, Not Optimality",
       "hash": "9b7c7f892594",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 10,
       "links_out": [
         "minimizing-path",
@@ -3537,6 +3538,30 @@
         "the-residue-and-the-free-variable",
         "your-codebase-is-memory",
         "the-substrate-of-constraint-and-the-self-denial-of-freedom"
+      ]
+    },
+    {
+      "id": "post:formal-unclosability-and-the-forced-compounding-of-residuals",
+      "kind": "post",
+      "slug": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
+      "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
+      "hash": "f20b73b070fc",
+      "in_degree": 0,
+      "out_degree": 12,
+      "links_out": [
+        "conscience-power-delegation",
+        "the-residue-of-exercise-and-the-stabilization-of-politics",
+        "the-mirror-handshake-of-power",
+        "individual-choices-as-the-only-causal-levers",
+        "observation-lag-and-the-inversion-of-optionality",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
+        "the-orthogonal-refusal",
+        "no-system-can-be-kept-closed",
+        "the-knowledge-problem-and-the-illusion-of-delegation",
+        "fidelity-not-optimality",
+        "successive-reading-and-the-negotiated-boundary-of-language",
+        "the-two-readings-of-shared-and-the-observational-bound"
       ]
     },
     {
@@ -4229,7 +4254,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 125,
+      "in_degree": 126,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -5271,7 +5296,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "da575ebd8a52",
-      "in_degree": 81,
+      "in_degree": 82,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -5529,7 +5554,7 @@
       "path": "content/posts/observation-lag-and-the-inversion-of-optionality.md",
       "title": "观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality",
       "hash": "260873cc62a0",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 16,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -7317,7 +7342,7 @@
       "path": "content/posts/successive-reading-and-the-negotiated-boundary-of-language.md",
       "title": "接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language",
       "hash": "ee04fa14f4c0",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 8,
       "links_out": [
         "self-image-speaks-as-if-from-nowhere",
@@ -10476,7 +10501,7 @@
       "path": "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md",
       "title": "知识问题与委托的幻觉 / The Knowledge Problem and the Illusion of Delegation",
       "hash": "638d5daf1ac7",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 12,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
@@ -10961,7 +10986,7 @@
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
       "hash": "d0134987c1b7",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -11401,7 +11426,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 36,
+      "in_degree": 37,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -12033,7 +12058,7 @@
       "path": "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md",
       "title": "行使的残余与政治的稳定 / The Residue of Exercise and the Stabilization of Politics",
       "hash": "f05119489494",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 5,
       "links_out": [
         "sovereignty-essay",
@@ -13045,7 +13070,7 @@
       "path": "content/posts/the-two-readings-of-shared-and-the-observational-bound.md",
       "title": "“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound",
       "hash": "1199b3c1f13f",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 8,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -13132,7 +13157,7 @@
       "path": "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md",
       "title": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility",
       "hash": "78e0b6ef7c04",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 20,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -34235,6 +34260,150 @@
       "to": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
       "rel": "points_to",
       "label": "The Substrate of Constraint and the Self-Denial of Freedom"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "conscience-power-delegation",
+      "rel": "points_to",
+      "label": "良知、委托与管辖权错位"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
+      "rel": "points_to",
+      "label": "行使的残余与政治的稳定"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "conscience-power-delegation",
+      "rel": "points_to",
+      "label": "Conscience, Delegation, and the Jurisdiction Error"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
+      "rel": "points_to",
+      "label": "The Residue of Exercise and the Stabilization of Politics"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "权力的镜像握手"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "The Mirror Handshake of Power"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "观察滞后与选择权的倒置"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "Observation Lag and the Inversion of Optionality"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-knowledge-problem-and-the-illusion-of-delegation",
+      "rel": "points_to",
+      "label": "知识问题与委托的幻觉"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-knowledge-problem-and-the-illusion-of-delegation",
+      "rel": "points_to",
+      "label": "The Knowledge Problem and the Illusion of Delegation"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "fidelity-not-optimality",
+      "rel": "points_to",
+      "label": "保真度而非最优化"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "fidelity-not-optimality",
+      "rel": "points_to",
+      "label": "Fidelity, Not Optimality"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "successive-reading-and-the-negotiated-boundary-of-language",
+      "rel": "points_to",
+      "label": "接续阅读与协商中的语言边界"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "successive-reading-and-the-negotiated-boundary-of-language",
+      "rel": "points_to",
+      "label": "Successive Reading and the Negotiated Boundary of Language"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-two-readings-of-shared-and-the-observational-bound",
+      "rel": "points_to",
+      "label": "“共享”的两种读法与观察的边界"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-two-readings-of-shared-and-the-observational-bound",
+      "rel": "points_to",
+      "label": "The Two Readings of Shared and the Observational Bound"
     },
     {
       "from": "four-night-questions",
@@ -110256,8 +110425,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "d59d6378a69c",
-        "out_degree": 502
+        "hash": "e10db1dd39e8",
+        "out_degree": 503
       },
       {
         "id": "book:intelligence",
@@ -110346,8 +110515,8 @@
         "slug": "state-and-collective",
         "path": "content/book/state-and-collective.md",
         "title": "国家集体与权力的镜像 / The State, Collectives, and the Mirror of Power",
-        "hash": "664b88f0cce6",
-        "out_degree": 37
+        "hash": "65eb8cdf1283",
+        "out_degree": 38
       },
       {
         "id": "book:success-and-the-self",
@@ -111571,6 +111740,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "subtracting-consciousness-at-the-source",
         "rel": "collects",
         "label": "集聚与人造主体性 / Collective and Artificial Subjectivity"
@@ -111910,6 +112085,12 @@
         "to": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
         "rel": "collects",
         "label": "凡可言说皆不可言说之产物 / All That Can Be Spoken Is the Product of the Unspeakable"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
       },
       {
         "from": "book:index-of-premises",
@@ -112834,6 +113015,12 @@
         "to": "the-presumption-of-agi-and-the-view-from-outside",
         "rel": "collects",
         "label": "AGI的预设与来自外部的视角 / The Presumption of AGI and the View from Outside"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
       },
       {
         "from": "book:index-of-premises",
@@ -114010,6 +114197,18 @@
         "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
         "rel": "collects",
         "label": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "fidelity-not-optimality",
+        "rel": "collects",
+        "label": "保真度而非最优化 / Fidelity, Not Optimality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
       },
       {
         "from": "book:index-of-premises",
@@ -115801,6 +116000,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "freedom-as-ground",
         "rel": "collects",
         "label": "自由即地基 / Freedom as Ground"
@@ -116152,6 +116357,12 @@
         "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "rel": "collects",
         "label": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
       },
       {
         "from": "book:index-of-premises",
@@ -119407,6 +119618,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "happiness-is-the-relation-of-desire-to-state",
         "rel": "collects",
         "label": "幸福是欲望与状态的关系 / Happiness Is the Relation of Desire to State"
@@ -119569,6 +119786,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "carbon-form-as-residual-path-silicon-as-extension",
         "rel": "collects",
         "label": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension"
@@ -119728,6 +119951,18 @@
         "to": "information-asymmetry-destroyed-before-locking",
         "rel": "collects",
         "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "successive-reading-and-the-negotiated-boundary-of-language",
+        "rel": "collects",
+        "label": "接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
       },
       {
         "from": "book:intelligence",
@@ -121438,6 +121673,12 @@
         "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "rel": "collects",
         "label": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility"
+      },
+      {
+        "from": "book:state-and-collective",
+        "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "rel": "collects",
+        "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
       },
       {
         "from": "book:success-and-the-self",
