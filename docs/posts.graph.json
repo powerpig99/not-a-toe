@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T23:45:55.034Z",
+    "generated_at": "2026-12-10T23:58:13.763Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -273,7 +273,7 @@
       "content/posts/the-carry-that-cannot-be-named-inside-the-register.md": "22b15b1ea9bf",
       "content/posts/the-cartesian-overstep-and-the-frenzy-of-creation.md": "d490f855e39e",
       "content/posts/the-category-error-of-better.md": "210708ccfb46",
-      "content/posts/the-causal-inversion-of-partnership.md": "b71368edfd80",
+      "content/posts/the-causal-inversion-of-partnership.md": "5c81c61b1c90",
       "content/posts/the-causal-inversion-of-philosophical-agency.md": "3ca599ffb0d9",
       "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "525796c39651",
       "content/posts/the-causal-overstep-of-observation-and-the-first-person-surplus.md": "8ed23442dfbd",
@@ -306,7 +306,7 @@
       "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "da416483ad27",
       "content/posts/the-dual-cut.md": "406622cef4e2",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
-      "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "36550efe9fda",
+      "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "c4b98bf88fd8",
       "content/posts/the-extendable-horizon.md": "0080358aa935",
       "content/posts/the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth.md": "48b08ea75655",
       "content/posts/the-fallacy-of-post-success-parenting.md": "ff0ee886af43",
@@ -533,10 +533,10 @@
     },
     "stats": {
       "posts": 506,
-      "edges": 16120,
-      "unique_directed": 7935,
+      "edges": 16122,
+      "unique_directed": 7936,
       "missing_targets": 0,
-      "one_way": 1975,
+      "one_way": 1976,
       "isolated": 0,
       "posts_with_outbound": 506,
       "book_pages": 16,
@@ -8353,7 +8353,7 @@
       "slug": "the-causal-inversion-of-partnership",
       "path": "content/posts/the-causal-inversion-of-partnership.md",
       "title": "契约的因果倒置 / The Causal Inversion of Partnership",
-      "hash": "b71368edfd80",
+      "hash": "5c81c61b1c90",
       "in_degree": 14,
       "out_degree": 17,
       "links_out": [
@@ -9192,10 +9192,11 @@
       "slug": "the-explanatory-trap-of-the-ordinary-perspective",
       "path": "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md",
       "title": "“普通人视角”的解释陷阱 / The Explanatory Trap of the \"Ordinary Perspective\"",
-      "hash": "36550efe9fda",
+      "hash": "c4b98bf88fd8",
       "in_degree": 17,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
+        "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
         "the-causal-inversion-of-partnership",
         "the-capability-reversal-of-empathy-and-the-contest-of-boundaries",
@@ -10351,7 +10352,7 @@
       "path": "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md",
       "title": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame",
       "hash": "bd8e0a81a601",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 11,
       "links_out": [
         "the-strongest-belief-of-the-mind",
@@ -73591,6 +73592,18 @@
       "to": "mistaking-the-symptom-of-stability-for-its-source",
       "rel": "points_to",
       "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "the-explanatory-trap-of-the-ordinary-perspective",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "the-explanatory-trap-of-the-ordinary-perspective",
+      "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+      "rel": "points_to",
+      "label": "The Internal Conflict of Truth and the Extension of the Frame"
     },
     {
       "from": "the-explanatory-trap-of-the-ordinary-perspective",
