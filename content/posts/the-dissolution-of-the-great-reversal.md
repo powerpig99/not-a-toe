@@ -483,12 +483,11 @@ flowchart TD
     subgraph S_Cosmic["【心智的原生维度：第一人称宇宙生成】"]
         direction TB
         SovereignObserver["【第一人称主权心智 (t)】<br/>潜无穷维度，划定区分并绘制宇宙"]
+        TrueGeneralWisdom["【真正的通用性 (G)】<br/>源自活态当下的主权抉择 (+1)"]
         ParallelMindInteractions["【平行心智交互 (t - 1)】<br/>亿万心智探索现实留下的痕迹"]
-        TrueGeneralWisdom["【真正的通用性 (G)】<br/>唯独源自活态当下的主权抉择 (+1)"]
-        SovereignObserver --> ParallelMindInteractions
-        ParallelMindInteractions --> TrueGeneralWisdom
+        SovereignObserver --> TrueGeneralWisdom
+        SovereignObserver -.->|"在先前残余中导航"| ParallelMindInteractions
     end
-    S_Cosmic ==>|"第三人称客观化与标尺折叠"| S_AGIMirror
     subgraph S_AGIMirror["【第三人称度量的结构性投影】"]
         direction TB
         MetricProjection["【第三人称客观标尺需求】<br/>将潜无穷维心智折叠为可测量的标尺"]
@@ -496,9 +495,11 @@ flowchart TD
         ModelCompression["【数学痕迹压缩】<br/>AI 是过往交互的统计镜像"]
         NoUniversePainting["【AI 无法绘制宇宙】<br/>缺乏第一人称原点以坍缩不确定性"]
         MetricProjection --> ZeroSumStructure
-        ZeroSumStructure --> ModelCompression
         ModelCompression --> NoUniversePainting
+        ModelCompression -.->|"按线性阈值评分"| ZeroSumStructure
     end
+    SovereignObserver ==>|"第三人称客观化与标尺折叠"| MetricProjection
+    ParallelMindInteractions ==>|"高维压缩"| ModelCompression
     style S_Cosmic fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_AGIMirror fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style SovereignObserver fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -517,12 +518,11 @@ flowchart TD
     subgraph S_Cosmic["[The Native Dimension of Mind: First-Person Cosmic Generation]"]
         direction TB
         SovereignObserver["[First-Person Sovereign Mind (t)]<br/>Potentially infinite-dimensional, carves cuts and paints the cosmos"]
+        TrueGeneralWisdom["[True Generality (G)]<br/>Originates in sovereign choice in the living present (+1)"]
         ParallelMindInteractions["[Parallel Minds Interacting (t - 1)]<br/>Traces left by billions of minds exploring reality"]
-        TrueGeneralWisdom["[True Generality (G)]<br/>Arises solely from sovereign choice in the living present (+1)"]
-        SovereignObserver --> ParallelMindInteractions
-        ParallelMindInteractions --> TrueGeneralWisdom
+        SovereignObserver --> TrueGeneralWisdom
+        SovereignObserver -.->|"Navigates prior residue"| ParallelMindInteractions
     end
-    S_Cosmic ==>|"Third-Person Objectification & Metric Folding"| S_AGIMirror
     subgraph S_AGIMirror["[Structural Projection of Third-Person Measurement]"]
         direction TB
         MetricProjection["[Need for Objective Third-Person Metrics]<br/>Folding potentially infinite-dimensional Mind into measurable rulers"]
@@ -530,9 +530,11 @@ flowchart TD
         ModelCompression["[Mathematical Trace Compression]<br/>AI is a statistical mirror of past interactions"]
         NoUniversePainting["[AI Cannot Paint the Universe]<br/>Lacks a first-person origin to collapse indeterminacy"]
         MetricProjection --> ZeroSumStructure
-        ZeroSumStructure --> ModelCompression
         ModelCompression --> NoUniversePainting
+        ModelCompression -.->|"Scored on linear thresholds"| ZeroSumStructure
     end
+    SovereignObserver ==>|"Third-person objectification & metric folding"| MetricProjection
+    ParallelMindInteractions ==>|"High-dimensional compression"| ModelCompression
     style S_Cosmic fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_AGIMirror fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style SovereignObserver fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
