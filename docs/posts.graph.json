@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T21:23:45.743Z",
+    "generated_at": "2026-12-10T21:35:13.139Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -304,7 +304,7 @@
       "content/posts/the-distant-silhouette-and-the-inventory-from-nowhere.md": "3ddd9dc69b58",
       "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "c00b5490e42d",
       "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "da416483ad27",
-      "content/posts/the-dual-cut.md": "f749f9ebf880",
+      "content/posts/the-dual-cut.md": "406622cef4e2",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
       "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "36550efe9fda",
       "content/posts/the-extendable-horizon.md": "0080358aa935",
@@ -533,7 +533,7 @@
     },
     "stats": {
       "posts": 506,
-      "edges": 16120,
+      "edges": 16118,
       "unique_directed": 7934,
       "missing_targets": 0,
       "one_way": 1974,
@@ -9147,7 +9147,7 @@
       "slug": "the-dual-cut",
       "path": "content/posts/the-dual-cut.md",
       "title": "指令与载荷的双重切分 / The Dual Cut of Command and Payload",
-      "hash": "f749f9ebf880",
+      "hash": "406622cef4e2",
       "in_degree": 1,
       "out_degree": 7,
       "links_out": [
@@ -73401,12 +73401,6 @@
     },
     {
       "from": "the-dual-cut",
-      "to": "the-fixed-map-and-the-repeated-trip",
-      "rel": "points_to",
-      "label": "固定地图与重复的行程"
-    },
-    {
-      "from": "the-dual-cut",
       "to": "dynamic-resnet-of-skill-loops",
       "rel": "points_to",
       "label": "模块化反馈回路与动态残差网络"
@@ -73416,12 +73410,6 @@
       "to": "on-demand-contexts-keep-coherence-at-one-step",
       "rel": "points_to",
       "label": "按需语境将融贯保持在一步"
-    },
-    {
-      "from": "the-dual-cut",
-      "to": "the-fixed-map-and-the-repeated-trip",
-      "rel": "points_to",
-      "label": "The Fixed Map and the Repeated Trip"
     },
     {
       "from": "the-dual-cut",
