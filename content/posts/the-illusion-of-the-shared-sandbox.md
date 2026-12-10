@@ -80,7 +80,7 @@ flowchart TD
 
 First-person experience cannot be moved out directly, so the public vocabulary serves as a low-dimensional bridge. Two actors use the same words, "choice," "causality," "truth," while models that are not commensurable run in their respective Minds, and a local overlap of function is taken for consensus.
 
-这与金融市场的出清相应，[价格是言说，理解是交易](../price-as-utterance-understanding-as-trade/)展开过这一点。出清的价格不代表买卖双方对资产的内在价值有共同的信念。交易之所以发生，正因为双方的估值相反：买方认为资产比现金值钱，卖方认为现金比资产值钱。成交价是分歧在某个时刻达成的结构性产物。同样，“共识目标价”是相互矛盾的预测的算术平均，场内没有哪一位分析师持有这个数字。
+这与金融市场的出清相应，[价格是言说，理解是交易](../price-as-utterance-understanding-as-trade/)展开过这一点。出清的价格不代表买卖双方对资产的内在价值有共同的信念。交易之所以发生，是因为双方的估值相反：买方认为资产比现金值钱，卖方认为现金比资产值钱。成交价是分歧在某个时刻达成的结构性产物。同样，“共识目标价”是相互矛盾的预测的算术平均，场内没有哪一位分析师持有这个数字。无论在交换还是言说中，公共词语与出清价都是自身没有内在的边界，而非盛装意义或内在价值的容器，如[交易介质与语言皆为边界](../transaction-media-and-language-as-boundaries/)所追溯的。
 
 ```mermaid
 flowchart TD
@@ -104,7 +104,7 @@ flowchart TD
     style Friction fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
 ```
 
-This corresponds to clearing in financial markets, which [Price as Utterance, Understanding as Trade](../price-as-utterance-understanding-as-trade/) has laid out. A clearing price does not stand for a shared belief of buyer and seller about the intrinsic value of an asset. A trade happens precisely because the two valuations are opposed: the buyer holds the asset worth more than the cash, the seller holds the cash worth more than the asset. The transaction price is a structural product that divergence arrives at in a given moment. Likewise a "consensus price target" is the arithmetic mean of mutually contradicting forecasts, a number no analyst in the room holds.
+This corresponds to clearing in financial markets, which [Price as Utterance, Understanding as Trade](../price-as-utterance-understanding-as-trade/) has laid out. A clearing price does not stand for a shared belief of buyer and seller about the intrinsic value of an asset. A trade happens because the two valuations are opposed: the buyer holds the asset worth more than the cash, the seller holds the cash worth more than the asset. The transaction price is a structural product that divergence arrives at in a given moment. Likewise a "consensus price target" is the arithmetic mean of mutually contradicting forecasts, a number no analyst in the room holds. Across both exchange and speech, public words and clearing prices stand as boundaries with no interior of their own rather than containers of meaning or intrinsic value, as [Transaction Media and Language as Boundaries](../transaction-media-and-language-as-boundaries/) traces.
 
 ```mermaid
 flowchart TD

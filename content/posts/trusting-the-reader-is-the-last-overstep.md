@@ -12,7 +12,7 @@ Writing should be set down at the depth where the thought actually stands, witho
 
 The conclusion follows from the irreducible prior. Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Because each act is bounded to its own center, one mind has no direct causal power over another. Speech, writing, and gesture cannot place a content inside a second mind. What they can do is alter the conditions the other mind may meet. As demonstrated in [Rationality Never Travels Across the Mind](../rationality-never-travels-across-the-mind/), what one mind registers as rational arrives in another already rewritten, and [Price as Utterance, Understanding as Trade](../price-as-utterance-understanding-as-trade/) shows that a public residue has no force except how each center re-traces it into its next act. What the writer releases is residue of that kind.
 
-所以“沟通改变了对方的状态，并产生了部分重叠的区分”这个说法本身就错置了因果力。文本不改变对方的心智，它只改变对方可以取用的材料。对方是否据此改变自己，如何改变，改变到哪里，都取决于对方当下的条件与抉择。事后被称作“重叠”的东西，是两套各自生成的构型被放在一起比较的结果，而不是从一方流到另一方的效应。
+所以“沟通改变了对方的状态，并产生了部分重叠的区分”这个说法本身就错置了因果力。文本不改变对方的心智，它只改变对方可以取用的材料。对方是否据此改变自己，如何改变，改变到哪里，都取决于对方当下的条件与抉择。所谓“重叠”，既不是从一方心智流向另一方的效应，也不是置身外部、审视两套构型所作的比较；正如[交易介质与语言皆为边界](../transaction-media-and-language-as-boundaries/)所追溯的，放出的文本在场域中构成一道清晰的痕迹边界，而任何一片意义的交叠区域，都在每个心智各自的视界内本地投射而成。
 
 ```mermaid
 flowchart TD
@@ -34,27 +34,27 @@ flowchart TD
     RD_ACT["未被强迫的自改变"]
     RD_COND --> RD_ACT
   end
-  subgraph S_EXTERNAL["事后比较：无处之境的投影"]
+  subgraph S_LOCAL["每个心智内部的本地投射"]
     direction TB
-    EX_OVERLAP["所谓重叠<br/>（两套构型的事后并置，非直接传递）"]
+    LOCAL_OVERLAP["所谓重叠<br/>（单一视界内的本地投射，非直接传递）"]
   end
   W_ACT ==> R_TEXT
   R_GAP ==> RD_COND
-  RD_ACT -.-> EX_OVERLAP
+  RD_ACT -.-> LOCAL_OVERLAP
   style S_WRITER fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
   style S_RESIDUE fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
   style S_READER fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-  style S_EXTERNAL fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
+  style S_LOCAL fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
   style W_MIND fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
   style W_ACT fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
   style R_TEXT fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
   style R_GAP fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
   style RD_COND fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
   style RD_ACT fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
-  style EX_OVERLAP fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+  style LOCAL_OVERLAP fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-So the familiar phrase, that communication alters another mind's states and produces a partial overlap of distinctions, already misallocates causal power. The text does not alter the other mind; it alters the materials available to it. Whether that mind changes itself on their basis, how, and how far, rests with its present condition and its choice. What is later called "overlap" is a comparison drawn between two independently generated configurations, not an effect that flowed from one to the other.
+So the familiar phrase, that communication alters another mind's states and produces a partial overlap of distinctions, already misallocates causal power. The text does not alter the other mind; it alters the materials available to it. Whether that mind changes itself on their basis, how, and how far, rests with its present condition and its choice. What gets called "overlap" is neither an effect flowing from one mind to another nor an external comparison of two configurations surveyed from outside; as [Transaction Media and Language as Boundaries](../transaction-media-and-language-as-boundaries/) traces, the released text stands as a clear trace boundary in the field, while any overlapping region of meaning is projected locally inside each mind's own horizon.
 
 ```mermaid
 flowchart TD
@@ -76,24 +76,24 @@ flowchart TD
     RD_ACT["Uncompelled Self-Alteration"]
     RD_COND --> RD_ACT
   end
-  subgraph S_EXTERNAL["Retrospective Comparison: View from Nowhere"]
+  subgraph S_LOCAL["Local Projection Inside Each Mind"]
     direction TB
-    EX_OVERLAP["Apparent Overlap<br/>(External Juxtaposition, Not Direct Flow)"]
+    LOCAL_OVERLAP["Apparent Overlap<br/>(Projected Locally Inside One Horizon, Not Direct Flow)"]
   end
   W_ACT ==> R_TEXT
   R_GAP ==> RD_COND
-  RD_ACT -.-> EX_OVERLAP
+  RD_ACT -.-> LOCAL_OVERLAP
   style S_WRITER fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
   style S_RESIDUE fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
   style S_READER fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-  style S_EXTERNAL fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
+  style S_LOCAL fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
   style W_MIND fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
   style W_ACT fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
   style R_TEXT fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
   style R_GAP fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
   style RD_COND fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
   style RD_ACT fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
-  style EX_OVERLAP fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+  style LOCAL_OVERLAP fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
 ## 二、 视网膜上的光子也不例外 / 2. Not Even the Photon on the Retina
@@ -122,9 +122,9 @@ The more careful reply uses the difference-making test: with the laws given, var
 
 Treating those outside stipulations as an observer-free given is what creates the pose of a view from nowhere. Neither the laws nor the transferred exchange contains that starting boundary, nor can it be derived from within the system's own terms. Yet what serves as the initial condition—and therefore conditions the causal course itself—is never a view from nowhere, but a situated framing cut and starting choice brought from outside those rules. [Causality is Irreducible; The Physical is a View from Nowhere](../causality-is-irreducible-the-physical-is-a-view-from-nowhere/) already showed physicalism tucking this given starting point into "objectivity", while [Self-Image Speaks as if from Nowhere](../self-image-speaks-as-if-from-nowhere/) and [The Boundary of the Frame](../the-boundary-of-the-frame/) show that every apparently neutral verdict stands inside a frame it cannot draw for itself.
 
-一旦看清这一点，理解的可能性便落在了正确的位置。接收的心智仍有可能选择与写作者相同的初始条件，但在实践中从来不会恰好如此，因为这一选择无法由传递过去的材料来指定。读者在遇到文本的那一刻，已经带着不同的状态；材料里没有任何额外的约束能抹平这一差异——即便显式的时间标记在纸面上呈现出先后序列，正如[接续阅读与协商中的语言边界](../successive-reading-and-the-negotiated-boundary-of-language/)所追溯的，字面印迹也无法强迫接收者采纳这一次序，而非其先在取向之内可得的另一种建构。对齐若发生，是读者未被强迫的行动。这正是[理解的非对称性](../the-asymmetry-of-understanding/)所说的误解无限的来由，正如[无法逃逸的心智视界](../one-cannot-escape-ones-own-mind/)所阐明的：没有人能走出自己的心智去替另一个心智完成理解。
+一旦看清这一点，理解的可能性便落在了正确的位置。接收的心智仍可围绕文本采取自身的立框切分，却从不占据写作者的初始条件：读者在遇到文本的那一刻，已经带着不同的状态，而材料里没有任何东西能指定这一选择或抹平这一差异——即便显式的时间标记在纸面上呈现出先后序列，正如[接续阅读与协商中的语言边界](../successive-reading-and-the-negotiated-boundary-of-language/)所追溯的，字面印迹也无法强迫接收者采纳这一次序，而非其先在取向之内可得的另一种建构。对齐若登记为理解，是读者未被强迫的内部行动——在未察觉需要进一步澄清的分歧时，接纳依据那些印迹形成的本地投射，而非复现写作者的内在。这正是[理解的非对称性](../the-asymmetry-of-understanding/)所说的误解无限的来由，正如[无法逃逸的心智视界](../one-cannot-escape-ones-own-mind/)所阐明的：没有人能走出自己的心智去替另一个心智完成理解。
 
-Once this is seen, the possibility of understanding falls into its proper place. The receiving mind can still choose the same initial conditions as the writer, yet in practice never exactly, because that choice cannot be dictated by the materials transferred. At the moment of encounter the reader already carries a different state, and nothing in the materials adds a constraint that erases the difference—even when explicit temporal markers present an ordered sequence on the page, as [Successive Reading and the Negotiated Boundary of Language](../successive-reading-and-the-negotiated-boundary-of-language/) traces, the marks cannot compel the receiver to take up that order rather than another construction available within its prior orientation. When alignment happens, it is the reader's uncompelled act. This is the source of the infinite misunderstanding described in [The Asymmetry of Understanding](../the-asymmetry-of-understanding/), as [One Cannot Escape One's Own Mind](../one-cannot-escape-ones-own-mind/) establishes: no one can step out of their own mind to complete understanding on another's behalf.
+Once this is seen, the possibility of understanding falls into its proper place. The receiving mind can still adopt a framing cut of its own around the text, yet it never occupies the writer's initial conditions: at the moment of encounter the reader already carries a different state, and nothing in the materials dictates that choice or erases the difference—even when explicit temporal markers present an ordered sequence on the page, as [Successive Reading and the Negotiated Boundary of Language](../successive-reading-and-the-negotiated-boundary-of-language/) traces, the marks cannot compel the receiver to take up that order rather than another construction available within its prior orientation. When alignment registers as understanding, it is the reader's uncompelled internal act—accepting the local projection formed from those marks while noticing no divergence calling for further clarification, rather than reproducing the writer's interior. This is the source of the infinite misunderstanding described in [The Asymmetry of Understanding](../the-asymmetry-of-understanding/), as [One Cannot Escape One's Own Mind](../one-cannot-escape-ones-own-mind/) establishes: no one can step out of their own mind to complete understanding on another's behalf.
 
 ## 五、 未来的自己也是另一个读者 / 5. The Future Self Is Another Reader
 

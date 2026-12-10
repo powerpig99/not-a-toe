@@ -112,9 +112,9 @@ No external manipulation is required to maintain this state: surrendered agency 
 
 The individual who has not surrendered does not need Anthropic to hold a line, Congress to pass a statute, or macro-institutional conditions to be rearranged first. Sovereignty cannot be deposited in an institution, and they have not pinned their expectation of freedom on institutional outcomes.
 
-整场关于“如何修补体制”的公共讨论，都处在这场坍缩的下游——人们在谈判自己被圈养的条款细则，并把这场讨价还价称作政治。而从坍缩之外望过去，这一切不过是一场现场演示：心智正选择如何动用自己从未停止握有的力量。
+整场关于“如何修补体制”的公共讨论，都处在这场坍缩的下游——人们在谈判自己被圈养的条款细则，并把这场讨价还价称作政治。而从坍缩之外望过去，这是一场现场演示：心智正选择如何动用自己从未停止握有的力量——与[不可约因果与下游症状](../irreducible-causality-and-downstream-symptoms/)所追溯的是同一因果次序。
 
-The public discourse around "fixing the system" sits downstream of the collapse—participants negotiating the terms of their captivity and calling the negotiation politics. Seen from outside the collapse, it is simply a live demonstration of what minds are choosing to do with power they have never stopped holding.
+The public discourse around "fixing the system" sits downstream of the collapse—participants negotiating the terms of their captivity and calling the negotiation politics. Seen from outside the collapse, it is simply a live demonstration of what minds are choosing to do with power they have never stopped holding, the same causal order traced in [Irreducible Causality and Downstream Symptoms](../irreducible-causality-and-downstream-symptoms/).
 
 这一点无法作为操作指令被直接灌输给他人，因为唯有先把两根坐标轴拆开看清，才辨认得出自己正踩在哪一根轴上。指点可以发生，而看清要么发生、要么不发生——这两种结果同样都是主权的体现。
 

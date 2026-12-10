@@ -40,7 +40,7 @@ In spatial geometry, projecting a single three-dimensional body onto a two-dimen
 
 Once a center binds its stability to being accurately mirrored by another, the geometric skew between loci ignites a self-reinforcing escalation loop. Every utterance sent outward returns by way of the listener's response, carrying the friction of what did not transfer. As [The Returning Signal and Its Claim](../the-returning-signal-and-its-claim/) traces, that returning contact can be read from two sides: facing outward as the shape of the carrier, or facing inward as a measure of what the initiator's own formulation left open and where the initiator lodged its expectation. A center fused with its retained self-image refuses the inward claim. Treating the discrepancy as a defect in the mirror, it enters the friction under the carrier's name and faults the other person for failing to understand.
 
-为了迫使镜子对齐，感到委屈的发出者不断升级符号吞吐量——抛出更长的解释、更尖锐的辩白与更激烈的宣告。然而，向一个倾斜的坐标框架倾倒更多压缩词元，无法复原未经投射的鲜活场域。这只会为接收中心提供更多破碎的表面，任其顺着同一组倾斜的坐标轴切开，在每一轮回合中叠加失真，直到坐标之间的结构性差异被体验为蓄意的恶意。
+为了迫使镜子对齐，感到委屈的发出者不断升级符号吞吐量——抛出更长的解释、更尖锐的辩白与更激烈的宣告。然而，向一个倾斜的坐标框架倾倒更多压缩词元，无法复原未经投射的鲜活场域。正如[交易介质与语言皆为边界](../transaction-media-and-language-as-boundaries/)所追溯的，言词构成一道公开的痕迹边界，每个心智跨越它投射意义，并在自己一侧决断理解；堆叠更多词句，会为接收中心提供更多破碎的表面，任其顺着同一组倾斜的坐标轴切开，在每一轮回合中叠加失真，直到坐标之间的结构性差异被体验为蓄意的恶意。
 
 ```mermaid
 flowchart TD
@@ -89,7 +89,7 @@ flowchart TD
     style U_Open fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-To force the mirror into alignment, the aggrieved sender escalates symbolic throughput — issuing longer explanations, sharper justifications, and more emphatic declarations. Yet pouring additional compressed tokens into a tilted coordinate frame cannot restore the unprojected lived field. It only supplies the receiving center with more fragmented surfaces to slice along the same tilted axes, compounding the distortion at every turn until a structural difference of coordinates is experienced as deliberate malice.
+To force the mirror into alignment, the aggrieved sender escalates symbolic throughput — issuing longer explanations, sharper justifications, and more emphatic declarations. Yet pouring additional compressed tokens into a tilted coordinate frame cannot restore the unprojected lived field. As [Transaction Media and Language as Boundaries](../transaction-media-and-language-as-boundaries/) traces, words stand as a public trace boundary across which each Mind projects meaning and decides understanding on its own side; piling on more wording supplies the receiving center with more fragmented surfaces to slice along the same tilted axes, compounding the distortion at every turn until a structural difference of coordinates is experienced as deliberate malice.
 
 ```mermaid
 flowchart TD

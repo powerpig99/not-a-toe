@@ -196,6 +196,6 @@ flowchart TD
     style I3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-将局部相对位置安放为全局标准的坐标系——[工时排名把充足度冻结成一张记分牌](../the-hours-ranking-freezes-adequacy-as-one-scoreboard/)所剖析的记分牌冻结——把静态均衡当成了进步。分布的绝对底线，随着处于前沿的心智不断更新梯度而抬升，这梯度的盈余一路扩散到后随边缘。
+将局部相对位置安放为全局标准的坐标系——[工时排名把充足度冻结成一张记分牌](../the-hours-ranking-freezes-adequacy-as-one-scoreboard/)所剖析的记分牌冻结——把静态均衡当成了进步，经由[因果单向且保持开放，闭合即启动倒置](../causality-goes-one-way-and-closure-initiates-the-reversal/)所追溯的闭合倒置，将压平后的停滞记作平衡。分布的绝对底线，随着处于前沿的心智不断更新梯度而抬升，这梯度的盈余一路扩散到后随边缘。
 
-A coordinate system that installs local relative position as the global standard—a scoreboard freeze dissected in [The Hours Ranking Freezes Adequacy as One Scoreboard](../the-hours-ranking-freezes-adequacy-as-one-scoreboard/)—treats static equilibrium as an advance. The absolute floor of the distribution rises as Minds at the frontier renew the gradient whose surplus diffuses to the trailing edge.
+A coordinate system that installs local relative position as the global standard—a scoreboard freeze dissected in [The Hours Ranking Freezes Adequacy as One Scoreboard](../the-hours-ranking-freezes-adequacy-as-one-scoreboard/)—treats static equilibrium as an advance, scoring flattened stasis as balance through the closure reversal traced in [Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal](../causality-goes-one-way-and-closure-initiates-the-reversal/). The absolute floor of the distribution rises as Minds at the frontier renew the gradient whose surplus diffuses to the trailing edge.
