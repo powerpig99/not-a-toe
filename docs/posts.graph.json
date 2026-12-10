@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T18:39:50.104Z",
+    "generated_at": "2026-12-10T19:11:06.345Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -44,7 +44,7 @@
       "content/posts/causality-all-the-way.md": "17dfd83432f3",
       "content/posts/causality-and-the-irreducible-prior.md": "8ef492b53b9a",
       "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md": "01c588afb554",
-      "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "c3cc8ce753c1",
+      "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "ce162311c7cf",
       "content/posts/causality-stays-at-the-edge-that-steers.md": "18721bead0c6",
       "content/posts/cheng-gong-xue.md": "fe265e6d153f",
       "content/posts/choice-itself-has-no-inherent-weight.md": "4ec095f6770d",
@@ -533,10 +533,10 @@
     },
     "stats": {
       "posts": 506,
-      "edges": 16120,
-      "unique_directed": 7934,
+      "edges": 16122,
+      "unique_directed": 7935,
       "missing_targets": 0,
-      "one_way": 1974,
+      "one_way": 1975,
       "isolated": 0,
       "posts_with_outbound": 506,
       "book_pages": 16,
@@ -1741,9 +1741,9 @@
       "slug": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
       "path": "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md",
       "title": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere",
-      "hash": "c3cc8ce753c1",
+      "hash": "ce162311c7cf",
       "in_degree": 22,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
         "dimensions-are-projections",
@@ -1757,6 +1757,7 @@
         "one-cannot-escape-ones-own-mind",
         "fixed-by-nothing",
         "the-generative-atlas-of-macroscopic-phenomena",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "the-distant-silhouette-and-the-inventory-from-nowhere",
         "carbon-form-as-residual-path-silicon-as-extension",
         "the-model-never-becomes-a-second-edge",
@@ -8871,7 +8872,7 @@
       "path": "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md",
       "title": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut",
       "hash": "9da39d949fbe",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 10,
       "links_out": [
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -22047,6 +22048,12 @@
     },
     {
       "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
       "to": "the-distant-silhouette-and-the-inventory-from-nowhere",
       "rel": "points_to",
       "label": "远方的轮廓与无处之境的清单"
@@ -22056,6 +22063,12 @@
       "to": "the-generative-atlas-of-macroscopic-phenomena",
       "rel": "points_to",
       "label": "The Generative Atlas of Macroscopic Phenomena"
+    },
+    {
+      "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
     },
     {
       "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
