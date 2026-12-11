@@ -108,7 +108,7 @@ The demand for completeness therefore operates asymmetrically. A directional cau
 
 Across development economics, public finance, and social policy, research agendas, grant funding, journal publication, and institutional prestige have long selected for designs and interpretations documenting positive or non-negative effects of transfers. Findings emphasizing steep behavioral elasticities, weak human-capital translation, or persistent fiscal dependence draw less institutional sponsorship and enter review framed as secondary caveats. No conspiracy or bad faith is required to produce that skew. As [The Builder's Absence and the Self-Consistent Cycle of Explanation](../the-builders-absence-and-the-self-consistent-cycle-of-explanation/) traces for symptom-centered accounts, local individual rationality under incomplete information and peer status rewards stabilizes low-friction frames; and as [Residual Error under Guaranteed Funding and the Reputation Illusion](../residual-error-under-guaranteed-funding-and-the-reputation-illusion/) traces wherever funding streams are insulated from unbuffered market exit, reputational motives re-orient toward the committees, donors, and policy agencies that govern careers and budgets. Recognizing this institutional selection does not treat randomized trials or meta-analyses as fabricated; within their tested boundaries, individual trials remain useful for measuring short-term program mechanics and comparing delivery rules. What the selection asymmetry establishes is that the published empirical corpus is not a neutral sample of economic causality—it is disproportionately authored by researchers whose careers, grants, and prestige sit inside transfer-heavy institutions.
 
-即便在有利实证结果集中的条件性转移项目之内，已记录的证据依然沿着单向序列所预示的断层裂开。测得的入学率上升与受教育年限延长，并未同步转化为对等的学习成效与认知技能增益。随后的收入影响呈现异质性，相对于转移的财政规模仍显有限，不足以弥合底层的生产力落差、消除对体系的未来主张——而无条件消费转移将受领者转化为净生产者的比例更低。凡外部补贴伴随更高出勤率或资产积累之处，受领者的选择边缘上还会发生另一重位移：将改善路径绕经外部拨款，会把结果改写为他人赋予而非自我驱动，弱化自主付出与回报之间的切身联结，同时缓冲了[价值、货币与财富的生成机制](../the-generative-mechanics-of-value-money-and-wealth/)所追溯的赤字损失函数。这些实证模式并未推翻单向序列，而是登记于其内部。
+即便在有利实证结果集中的条件性转移项目之内，已记录的证据依然沿着单向序列所预示的断层裂开。测得的入学率上升与受教育年限延长，并未同步转化为对等的学习成效与认知技能增益。随后的收入影响呈现异质性，相对于转移的财政规模仍显有限，不足以弥合底层的生产力落差、消除对体系的未来主张——而在无条件消费转移之下，步入净生产的受领者更少。凡外部补贴伴随更高出勤率或资产积累之处，受领者的选择边缘上还会敞开另一道岔口：将改善路径绕经外部拨款，缓冲了[价值、货币与财富的生成机制](../the-generative-mechanics-of-value-money-and-wealth/)所追溯的赤字损失函数，并将外部供给者置于视野之内；因此，只要受领者倚靠这层缓冲作为收益来源，而非将其视作发展自主能力的暂定杠杆，结果便登记为他人赋予而非自我驱动，自主付出与回报之间的切身联结随之弱化。这些实证模式并未推翻单向序列，而是登记于其内部。
 
 ```mermaid
 flowchart TD
@@ -123,7 +123,7 @@ flowchart TD
         direction TB
         I1["转移密集型资助与声望：课题、期刊与职业晋升系于政策机构"]
         I2["有界试验与局部增益：入学偏离学习，有限收入未消除未来主张"]
-        I3["受领者边缘被改写：外部拨款弱化自驱联结并缓冲损失函数"]
+        I3["缓冲下的受领者边缘：外部拨款缓冲损失函数；倚靠这层缓冲则弱化自驱联结"]
         I4["倾斜的发表样本：无需恶意的局部理性将下游症状框架常态化"]
         I1 --> I2 --> I3 --> I4
     end
@@ -141,7 +141,7 @@ flowchart TD
     style I4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Even inside the conditional transfer programs where favorable empirical outcomes concentrate, the documented record splits along the fault line the one-way sequence predicts. Measured rises in school enrollment and years of attainment diverge from commensurate gains in learning and cognitive skill. Subsequent earnings impacts remain heterogeneous and modest relative to the fiscal scale of the transfers, stopping short of closing the underlying productivity differential enough to eliminate future claims on the system—and unconditional consumption transfers convert even fewer recipients into net producers. Where external subsidies coincide with higher attendance or asset accumulation, a further shift operates at the recipient's choosing edge: routing the improvement through an external grant reframes the outcome as granted rather than self-driven, weakening the felt link between self-directed effort and return while buffering the deficit loss function traced in [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/). Rather than overturning the one-way sequence, these empirical patterns register inside it.
+Even inside the conditional transfer programs where favorable empirical outcomes concentrate, the documented record splits along the fault line the one-way sequence predicts. Measured rises in school enrollment and years of attainment diverge from commensurate gains in learning and cognitive skill. Subsequent earnings impacts remain heterogeneous and modest relative to the fiscal scale of the transfers, stopping short of closing the underlying productivity differential enough to eliminate future claims on the system—and under unconditional consumption transfers, even fewer recipients move into net production. Where external subsidies coincide with higher attendance or asset accumulation, a further fork opens at the recipient's choosing edge: routing the improvement through an external grant buffers the deficit loss function traced in [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) and places an external provider in view, so wherever a recipient relies on that cushion as the source of gain rather than treating it as provisional leverage for self-directed capability, the outcome registers as granted rather than self-driven and the felt link between self-directed effort and return weakens. Rather than overturning the one-way sequence, these empirical patterns register inside it.
 
 ```mermaid
 flowchart TD
@@ -156,7 +156,7 @@ flowchart TD
         direction TB
         I1["Transfer-Heavy Funding and Prestige: Grants, journals, and careers sit inside policy agencies"]
         I2["Bounded Trials and Partial Gains: Enrollment diverges from learning; modest earnings leave claims intact"]
-        I3["Recipient Edge Reframed: External grant weakens self-driven link and buffers loss function"]
+        I3["Recipient Edge Under Buffer: External grant cushions loss function; relying on it weakens self-driven link"]
         I4["Skewed Published Sample: Local rationality without malice normalizes downstream symptom frames"]
         I1 --> I2 --> I3 --> I4
     end
@@ -176,9 +176,9 @@ flowchart TD
 
 ## 五、 停滞作为倒置的产物 / 5. Stasis as the Product of the Reversal
 
-沿任何可衡量的维度，对齐与落后都不是永久的人群种姓——正如[净生产者的最终约束](../the-ultimate-constraint-of-the-net-producer/)所追溯，净生产与净消费指称的是历次离散行动中持续变动的边际净差。它们标示的是每一步上彼此分岔的迭代姿态：与生产约束对齐的中心沿行之有效的策略持续迭代，而滞后的姿态则不断为失败策略辩解，并以错位策略加以补偿。当政策制定者将再分配抬升为首要策略，这些举措便同时切中这道分岔的两侧：对增量回报征税，令有条件扩张产能的中心激励趋弱；缓冲赤字信号，又移除了本可促使滞后姿态修订方法的即时压力。转移瞬间登记为均等化的主张，因此在随后的消费流中拉宽了底层的生产力差距——连带拉宽了财富差距。
+沿任何可衡量的维度，对齐与落后都不是永久的人群种姓——正如[净生产者的最终约束](../the-ultimate-constraint-of-the-net-producer/)所追溯，净生产与净消费指称的是历次离散行动中持续变动的边际净差。它们标示的是每一步上彼此分岔的迭代姿态：与生产约束对齐的中心沿行之有效的策略持续迭代，而处于滞后姿态的中心则不断为失败策略辩解，并以错位策略加以补偿。当政策制定者将再分配抬升为首要策略，这些举措便同时重塑这道分岔两侧的边际条件：对增量回报征税，令有条件扩张产能的中心激励趋弱；缓冲赤字信号，则缓和了即时摩擦——处于滞后姿态的中心本会在这道摩擦中直面自身缺口并修订方法。只要受领者倚靠这层缓冲、将转移而来的主张导入即时消费，转移瞬间登记为均等化的主张便会在随后的流转中拉宽底层的生产力差距——连带拉宽财富差距。
 
-Along any measurable dimension, aligning and falling behind are not permanent demographic castes—just as [The Ultimate Constraint of the Net Producer](../the-ultimate-constraint-of-the-net-producer/) traces net production and net consumption as ongoing marginal balances across discrete acts. They name divergent iterative postures at each step: centers that align with productive constraints keep iterating on working strategies, whereas lagging postures keep explaining away losing strategies and compensating with misaligned ones. When policymakers elevate redistribution into the primary strategy, those measures cut across both sides of that divergence at once: taxing the incremental return weakens the incentive for centers positioned to expand productive capacity, while cushioning the deficit signal removes the immediate pressure that would otherwise move lagging postures to revise their methods. Claims that register as equalizing at the instant of transfer therefore widen the underlying productivity gap—and with it the wealth gap—across the consumption flows that follow.
+Along any measurable dimension, aligning and falling behind are not permanent demographic castes—just as [The Ultimate Constraint of the Net Producer](../the-ultimate-constraint-of-the-net-producer/) traces net production and net consumption as ongoing marginal balances across discrete acts. They name divergent iterative postures at each step: centers that align with productive constraints keep iterating on working strategies, whereas centers in lagging postures keep explaining away losing strategies and compensating with misaligned ones. When policymakers elevate redistribution into the primary strategy, those measures reshape the margins on both sides of that divergence at once: taxing the incremental return weakens the incentive for centers positioned to expand productive capacity, while cushioning the deficit signal softens the immediate friction against which centers in lagging postures otherwise confront their shortfall and revise their methods. Wherever recipients rely on that cushion and route transferred claims into immediate consumption, claims that register as equalizing at the instant of transfer widen the underlying productivity gap—and with it the wealth gap—across the flows that follow.
 
 前方并无均衡等待抵达来平息这些动态，也没有哪本集体账本能够替代活态中心作出下一次切分。在第一人称的选择边缘上，均衡地图与政策实证试验在单向序列之内依然可作暂定工具——用于检验局部比率、界定实证幅度，而不将压缩后的方差或转移而来的主张误认作静止终点。每一步行动，或直面无缓冲的摩擦更新生产性区分，或经由补偿来捍卫陈旧参照。预设一个均衡，即启动倒置；由此产生的暂时局部稳定不是最优，而是停滞。因果单向且保持开放；将其当作可闭合，即启动倒置。
 
