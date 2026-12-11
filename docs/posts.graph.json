@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T11:28:56.029Z",
+    "generated_at": "2026-12-11T11:42:02.558Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -328,7 +328,7 @@
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
       "content/posts/the-generative-contradiction.md": "3b39d0a43e8c",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "6b2acd578ca4",
-      "content/posts/the-generative-topology-of-free-variables.md": "2f870630867d",
+      "content/posts/the-generative-topology-of-free-variables.md": "98ad0f23cfd8",
       "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md": "5dd6c762a993",
       "content/posts/the-geometry-of-emergence.md": "66ad595729d4",
       "content/posts/the-geometry-of-mind.md": "cc89e49c21e8",
@@ -489,7 +489,7 @@
       "content/posts/what-always-listens-cannot-originate.md": "93fe420e8807",
       "content/posts/what-cannot-be-kept.md": "fe98c1938dfa",
       "content/posts/what-hinton-failed-to-understand.md": "092656b09d4a",
-      "content/posts/what-information-is.md": "6dfe3dacfd1d",
+      "content/posts/what-information-is.md": "e3739473fa6e",
       "content/posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination.md": "d6f0096dc813",
       "content/posts/what-works-is-the-belief.md": "ad97146d374e",
       "content/posts/whatever-is-one-prompt-away.md": "51d373eda38d",
@@ -534,10 +534,10 @@
     },
     "stats": {
       "posts": 507,
-      "edges": 16182,
-      "unique_directed": 7965,
+      "edges": 16184,
+      "unique_directed": 7966,
       "missing_targets": 0,
-      "one_way": 1985,
+      "one_way": 1986,
       "isolated": 0,
       "posts_with_outbound": 507,
       "book_pages": 16,
@@ -9798,11 +9798,12 @@
       "slug": "the-generative-topology-of-free-variables",
       "path": "content/posts/the-generative-topology-of-free-variables.md",
       "title": "自由变量的生成拓扑 / The Generative Topology of Free Variables",
-      "hash": "2f870630867d",
+      "hash": "98ad0f23cfd8",
       "in_degree": 11,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-generative-atlas-of-macroscopic-phenomena",
+        "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "the-only-coherent-uncaused-effect",
         "the-continuum-of-the-fold",
@@ -11749,7 +11750,7 @@
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
       "hash": "160aa47e40ba",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 10,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -14054,7 +14055,7 @@
       "slug": "what-information-is",
       "path": "content/posts/what-information-is.md",
       "title": "信息是什么 / What Information Is",
-      "hash": "6dfe3dacfd1d",
+      "hash": "e3739473fa6e",
       "in_degree": 29,
       "out_degree": 32,
       "links_out": [
@@ -77813,9 +77814,21 @@
     },
     {
       "from": "the-generative-topology-of-free-variables",
+      "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "rel": "points_to",
+      "label": "算符的潜无限与记录的有限边界"
+    },
+    {
+      "from": "the-generative-topology-of-free-variables",
       "to": "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
       "rel": "points_to",
       "label": "自由变量的同构与先验主权"
+    },
+    {
+      "from": "the-generative-topology-of-free-variables",
+      "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "rel": "points_to",
+      "label": "The Potential Infinity of Operators and the Finite Horizon of Records"
     },
     {
       "from": "the-generative-topology-of-free-variables",
