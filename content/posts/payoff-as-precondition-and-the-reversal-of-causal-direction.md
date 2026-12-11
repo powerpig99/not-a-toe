@@ -1,6 +1,6 @@
 # 回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction
 
-*把下游回报装作启动前提会逆转因果方向，阻断生成活动并削弱预测与模型 / Installing downstream payoff as precondition reverses causal direction, blocking generation and degrading prediction.*
+*把下游回报设为启动前提会逆转因果方向，阻断生成活动并削弱预测 / Installing downstream payoff as precondition reverses causal direction, blocking generation and degrading prediction.*
 
 回报一旦到来便切实起作用，可若预先索求，它便会挡在通向自身的那条序列之前。把较后的结果设作较前行动的准入门槛，同一重因果逆转便在四个熟悉的场域上演：效用未获担保便停滞不前的探索、把既成成功倒读为自身起因的事后理论、行动尚未检验便先被索求的预测，以及将期望结果编码在生成条件之前的心智模型。把生成活动留在上游、结果安在下游，便在活边沿上同时恢复行动与预测，让回报作为心智所发起工作的后果落地。
 
