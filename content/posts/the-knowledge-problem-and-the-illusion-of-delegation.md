@@ -6,9 +6,9 @@
 
 A 1977 argument over the case for private property treats the question as a contest between institutional designs. Friedrich Hayek's observation that knowledge is dispersed, local, and tacit holds as far as it reaches, yet his account still pictures what appears in public as scattered pieces of a single stock. Those marks are externalized traces—finite, lossy projections left by discrete acts of distinguishing—and they do not sit in the world as knowledge that a more complete mind or a better-designed mechanism could finish gathering.
 
-公有产权下的集中，是这种永久不完备的较重症状；私人的剩余索取权，则是较轻的症状。把较轻的那种形态升格为因果上的解决方案，就宣称了同一个认识约束所不允许的完备；而为了捍卫这一设计所层层加码的保护性叠加，最终又在私有产权的形式语言内部重造出集中。看起来像委托的安排——不论是交给计划委员会、法定地权、价格体系，还是自动化调度框架——从不转移决策的后果。制度化，是始于个体中心层面的能动性错置在集体层面的表达。
+公有产权下的集中，是这种永久不完备的较重症状；私人的剩余索取权，则是较轻的症状。把较轻的那种形态升格为因果上的解决方案，就宣称了同一个认识约束所不允许的完备；而为了捍卫这一设计所层层加码的保护性叠加，最终又在私有产权的形式语言内部重造出集中。看起来像委托的安排——不论是交给计划委员会、法定地权、价格体系，还是自动化调度框架——从不转移决策的后果。将这种假想的转移制度化——把外部安排视作判断或后果的席位——是始于个体中心层面的能动性错置在集体层面的表达。
 
-Concentration under public property is the more severe symptom of that permanent incompleteness, and private residual claimancy is the milder one. Elevating the milder form into the causal solution claims a completeness the same epistemic constraint forbids, and the protective overlays added to defend the design eventually recreate concentration inside the formal language of private property. What looks like delegation—whether to a planning committee, a legal title, a price system, or an automated harness—never transfers the consequence of a decision. Institutionalization is the collective expression of a misallocation of agency that begins at the level of the individual center.
+Concentration under public property is the more severe symptom of that permanent incompleteness, and private residual claimancy is the milder one. Elevating the milder form into the causal solution claims a completeness the same epistemic constraint forbids, and the protective overlays added to defend the design eventually recreate concentration inside the formal language of private property. What looks like delegation—whether to a planning committee, a legal title, a price system, or an automated harness—never transfers the consequence of a decision. Institutionalizing that supposed transfer—treating an external arrangement as the seat of judgment or consequence—is the collective expression of a misallocation of agency that begins at the level of the individual center.
 
 ## 一、 讨论席上争的已经是设计 / 1. The Panel Already Argues over Design
 
@@ -70,7 +70,7 @@ Treating private-property rules as the causal solution rather than as contingent
 
 ## 六、 委托从不挪走负荷 / 6. Delegation Never Moves the Load
 
-更深层的混淆不在于选错了制度模板，而在于委托这一幻觉本身。后果从未从采取行动的活中心身上移走；它们总是落在具体的人身上。看起来像委托的安排——不论是交给市场机制、宪制产权法典、监管机构，还是自动化软件框架——都是一种把能动性错置到工具之中的诠释。在个体层面上，中心把决策与后果看作可以拆开的两件事，将判断的重担向外投射到外化的痕迹样式上，再把这份投射固化为制度。这并不是等待更聪明的计划者或更精密算法来攻克的二阶知识问题；制度化，不论打着何种意识形态旗号行进，都是个体试图切断第一人称抉择与其因果回响的集体固化。
+更深层的混淆不在于选错了制度模板，而在于委托这一幻觉本身。后果从未从采取行动的活中心身上移走；它们总是落在具体的人身上。经由市场机制、宪制产权法典、监管机构或自动化软件框架路由任务或信号，只要做决定的中心承担其后果责任，就作为暂时的工具运作；而把这种委托视作判断或后果的转移，则是一种把能动性错置到工具之中的诠释。在个体层面上，中心把决策与后果看作可以拆开的两件事，将判断的重担向外投射到外化的痕迹样式上，再把这份投射固化为制度。这并不是等待更聪明的计划者或更精密算法来攻克的二阶知识问题；将这份投射制度化，不论打着何种意识形态旗号行进，都是个体试图切断第一人称抉择与其因果回响的集体固化。
 
 ```mermaid
 flowchart TD
@@ -117,7 +117,7 @@ flowchart TD
     style S fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The deeper confusion lies not in choosing the wrong institutional template, but in the illusion of delegation itself. Consequences are never transferred away from the living centers that act; they always land on concrete individuals. What appears as delegation—whether to a market mechanism, a constitutional property code, a regulatory agency, or an automated software harness—is an interpretation that misallocates agency into the instrument. At the individual level, the center treats decision and consequence as separable, projecting the burden of judgment outward onto an externalized trace pattern and stabilizing that projection as an institution. This is not a second-order knowledge problem awaiting a smarter planner or a denser algorithm; institutionalization, under whatever ideological label it marches, is the collective solidification of an individual attempt to sever first-person choice from its causal return.
+The deeper confusion lies not in choosing the wrong institutional template, but in the illusion of delegation itself. Consequences are never transferred away from the living centers that act; they always land on concrete individuals. Routing tasks or signals through a market mechanism, a constitutional property code, a regulatory agency, or an automated software harness operates as a provisional instrument while the deciding center holds responsibility for its consequences; treating that delegation as a transfer of judgment or consequence is an interpretation that misallocates agency into the instrument. At the individual level, the center treats decision and consequence as separable, projecting the burden of judgment outward onto an externalized trace pattern and stabilizing that projection as an institution. This is not a second-order knowledge problem awaiting a smarter planner or a denser algorithm; institutionalizing that projection, under whatever ideological label it marches, is the collective solidification of an individual attempt to sever first-person choice from its causal return.
 
 ```mermaid
 flowchart TD

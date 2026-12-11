@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T13:30:09.680Z",
+    "generated_at": "2026-12-11T14:11:32.636Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -127,7 +127,7 @@
       "content/posts/happiness-is-the-relation-of-desire-to-state.md": "cb2d29e8cb0d",
       "content/posts/hardness-is-not-inherent-in-the-action.md": "327b78ac3374",
       "content/posts/hardware-locality-is-not-the-information-boundary.md": "1b0d3a625488",
-      "content/posts/hassabis-einstein-test.md": "1981264d4571",
+      "content/posts/hassabis-einstein-test.md": "2378a6fc0399",
       "content/posts/hassabis-frontier-agi-premise.md": "541fc0653aa1",
       "content/posts/having-more-is-never-the-cause.md": "fff7b1e393f6",
       "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31903eec26ec",
@@ -362,7 +362,7 @@
       "content/posts/the-irreducible-observer.md": "ff1bef386bc9",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "ae009ca8d8ab",
       "content/posts/the-judgment-that-classifies-the-complaint.md": "1488e9dfcced",
-      "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "1f6cdd57a3af",
+      "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "40e14d14b807",
       "content/posts/the-ladder-of-abstraction-and-the-executable-entity.md": "4c3d6191d377",
       "content/posts/the-ledger-of-the-unencountered.md": "3b73c0cfaaba",
       "content/posts/the-limitation-is-doing-work.md": "b56857be2204",
@@ -534,10 +534,10 @@
     },
     "stats": {
       "posts": 507,
-      "edges": 16184,
-      "unique_directed": 7966,
+      "edges": 16182,
+      "unique_directed": 7965,
       "missing_targets": 0,
-      "one_way": 1986,
+      "one_way": 1985,
       "isolated": 0,
       "posts_with_outbound": 507,
       "book_pages": 16,
@@ -4001,14 +4001,13 @@
       "slug": "hassabis-einstein-test",
       "path": "content/posts/hassabis-einstein-test.md",
       "title": "爱因斯坦测试与通用人工智能的范畴谬误 / The Einstein Test and the AGI Category Error",
-      "hash": "1981264d4571",
+      "hash": "2378a6fc0399",
       "in_degree": 2,
-      "out_degree": 6,
+      "out_degree": 5,
       "links_out": [
         "the-carry-that-cannot-be-named-inside-the-register",
         "agi-and-asi-are-temporary-goalposts",
         "extension-and-shift",
-        "intelligence-crisis-response",
         "intelligence-belongs-only-to-the-mind",
         "your-codebase-is-memory"
       ]
@@ -4580,7 +4579,7 @@
       "path": "content/posts/intelligence-crisis-response.md",
       "title": "度量时滞与智能成本通缩 / The Measurement Lag",
       "hash": "ae3e106cc101",
-      "in_degree": 4,
+      "in_degree": 3,
       "out_degree": 8,
       "links_out": [
         "huberman-winners-losers",
@@ -10640,7 +10639,7 @@
       "slug": "the-knowledge-problem-and-the-illusion-of-delegation",
       "path": "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md",
       "title": "知识问题与委托的幻觉 / The Knowledge Problem and the Illusion of Delegation",
-      "hash": "1f6cdd57a3af",
+      "hash": "40e14d14b807",
       "in_degree": 14,
       "out_degree": 13,
       "links_out": [
@@ -37326,12 +37325,6 @@
     },
     {
       "from": "hassabis-einstein-test",
-      "to": "intelligence-crisis-response",
-      "rel": "points_to",
-      "label": "度量时滞与智能成本通缩"
-    },
-    {
-      "from": "hassabis-einstein-test",
       "to": "agi-and-asi-are-temporary-goalposts",
       "rel": "points_to",
       "label": "AGI and ASI Are Temporary Goalposts"
@@ -37341,12 +37334,6 @@
       "to": "extension-and-shift",
       "rel": "points_to",
       "label": "Extension and Shift"
-    },
-    {
-      "from": "hassabis-einstein-test",
-      "to": "intelligence-crisis-response",
-      "rel": "points_to",
-      "label": "The Measurement Lag"
     },
     {
       "from": "hassabis-einstein-test",
