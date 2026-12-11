@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T00:54:54.712Z",
+    "generated_at": "2026-12-11T01:12:10.729Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -517,7 +517,7 @@
       "content/book/causality.md": "112f91e760ae",
       "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "f376429a3809",
-      "content/book/index-of-premises.md": "266c21a48681",
+      "content/book/index-of-premises.md": "3efb7d3c94b9",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -540,7 +540,7 @@
       "isolated": 0,
       "posts_with_outbound": 506,
       "book_pages": 16,
-      "book_edges": 1968,
+      "book_edges": 1984,
       "posts_reached_by_book": 506
     }
   },
@@ -111528,7 +111528,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "266c21a48681",
+        "hash": "3efb7d3c94b9",
         "out_degree": 506
       },
       {
@@ -113215,6 +113215,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+        "rel": "collects",
+        "label": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "present-contact-and-the-obscuration-of-desired-feeling",
         "rel": "collects",
         "label": "现成接触的因果先验与期望感受的倒置遮蔽 / Present Contact as Causal Prior and the Obscuration of Desired Feeling"
@@ -113530,6 +113536,12 @@
         "to": "boletus-compute-storm-and-promethean-fire",
         "rel": "collects",
         "label": "牛肝菌、算力风暴与普罗米修斯的火 / Boletus, the Compute Storm, and Promethean Fire"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-imagining-of-ai-risk",
+        "rel": "collects",
+        "label": "对 AI 风险的想象 / The Imagining of AI Risk"
       },
       {
         "from": "book:index-of-premises",
@@ -114550,6 +114562,12 @@
         "to": "surplus-local-gradients-and-moral-compensation",
         "rel": "collects",
         "label": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-strongest-belief-of-the-mind",
+        "rel": "collects",
+        "label": "心智最坚固的信念 / The Strongest Belief of the Mind"
       },
       {
         "from": "book:index-of-premises",
@@ -115687,6 +115705,18 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "hassabis-einstein-test",
+        "rel": "collects",
+        "label": "爱因斯坦测试与通用人工智能的范畴谬误 / The Einstein Test and the AGI Category Error"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-dissolution-of-the-great-reversal",
+        "rel": "collects",
+        "label": "大倒置的消解 / The Dissolution of the Great Reversal"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
         "rel": "collects",
         "label": "黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe"
@@ -115726,6 +115756,12 @@
         "to": "three-distinctions-in-the-silicon-misalignment",
         "rel": "collects",
         "label": "硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "equal-unobservability-does-not-yield-equivalence",
+        "rel": "collects",
+        "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
       },
       {
         "from": "book:index-of-premises",
@@ -115864,6 +115900,12 @@
         "to": "deceleration-is-the-drag-felt-when-accelerating",
         "rel": "collects",
         "label": "减速是加速时感受到的阻力 / Deceleration Is the Drag Felt When Accelerating"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "accelerating-replacement-and-image-lag",
+        "rel": "collects",
+        "label": "加速替换与形象滞后 / Accelerating Replacement and Image Lag"
       },
       {
         "from": "book:index-of-premises",
@@ -116458,6 +116500,12 @@
         "to": "the-moral-high-ground-cannot-substitute-for-positioning",
         "rel": "collects",
         "label": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-maintenance-paradox",
+        "rel": "collects",
+        "label": "自我模型维护悖论 / The Maintenance Paradox"
       },
       {
         "from": "book:index-of-premises",
@@ -118417,6 +118465,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "intelligence-folding-back-on-itself",
+        "rel": "collects",
+        "label": "智能向自身的回折 / Intelligence Folding Back on Itself"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "ontos-is-a-method-agent",
         "rel": "collects",
         "label": "呈现Ontos，一个方法智能体 / Presenting Ontos, a Method Agent"
@@ -118648,6 +118702,12 @@
         "to": "ownership-and-self-worthiness",
         "rel": "collects",
         "label": "自我价值感与所有权 / Ownership and Self-Worthiness"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-maintenance-paradox",
+        "rel": "collects",
+        "label": "自我模型维护悖论 / The Maintenance Paradox"
       },
       {
         "from": "book:index-of-premises",
@@ -119020,6 +119080,18 @@
         "to": "irreducible-causality-and-downstream-symptoms",
         "rel": "collects",
         "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-geometry-of-coexistence-and-the-dual-cut",
+        "rel": "collects",
+        "label": "共存的几何学 / The Geometry of Coexistence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-causal-overstep-of-observation-and-the-first-person-surplus",
+        "rel": "collects",
+        "label": "观察的因果僭越与第一人称的收益差 / The Causal Overstep of Observation and the First-Person Surplus"
       },
       {
         "from": "book:index-of-premises",
@@ -120961,6 +121033,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-strongest-belief-of-the-mind",
+        "rel": "collects",
+        "label": "心智最坚固的信念 / The Strongest Belief of the Mind"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "carbon-form-as-residual-path-silicon-as-extension",
         "rel": "collects",
         "label": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension"
@@ -121117,6 +121195,18 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-closed-loop-of-representation",
+        "rel": "collects",
+        "label": "表征的闭环 / The Closed Loop of Representation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-ledger-of-the-unencountered",
+        "rel": "collects",
+        "label": "未被遭遇之物的账本 / The Ledger of the Unencountered"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "transaction-media-and-language-as-boundaries",
         "rel": "collects",
         "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
@@ -121156,6 +121246,12 @@
         "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
         "rel": "collects",
         "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-causal-overstep-of-observation-and-the-first-person-surplus",
+        "rel": "collects",
+        "label": "观察的因果僭越与第一人称的收益差 / The Causal Overstep of Observation and the First-Person Surplus"
       },
       {
         "from": "book:index-of-premises",
