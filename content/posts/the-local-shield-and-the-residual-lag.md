@@ -2,9 +2,9 @@
 
 *把保护性切分当作独立发展，只是把已测绘的前沿留在边界之外，使后续选择权持续缩小。 / Treating protective cuts as independent development leaves the already-mapped frontier outside the boundary, so later optionality continues to shrink.*
 
-本地运营商表面上的成功，常是两种非对称切分的叠合：把业经验证的运营模型纳入自身使用，会扩展可执行的选择；依赖本地化的监管与准入屏障，则会把更广义的能力前沿留在边界之外。当无人驾驶已在其他地域以无监督方式投入多城市付费服务时，把 2027 年的有限市政试点框定为建造区域物理 AI，并非在前沿划出新切分，而是筑起一道保护性屏障——在屏障之内，次级、追赶中的外部技术栈经由本地规制俘获被重新包装为主权，而屏障背后作出决定的具体个人，并不直接承受选择权收窄的后果。那些屡屡被援引为独立本地原因的因素——监管碎片化、冬季气候、公共交通整合偏好与数据控制——只有在把更高可用性基线挡在门外之后才得以维持；高阻力规制体系内累积的厚重合规档案，登记的是这道屏障的下游痕迹，而非对它的反驳。把最高可用性的能力设为操作基线，并在其上重新切分本地条件，才能让后续选择权保持敞开；把受庇护的滞后改称为独立发展，则是将已完成的能力封存为惰性档案，同时放弃了前沿借力与独立的前沿建造。
+本地运营商表面上的成功，常是两种非对称切分的叠合：把业经验证的运营模型纳入自身使用，会扩展可执行的选择；依赖本地化的监管与准入屏障，则会把更广义的能力前沿留在边界之外。当无人驾驶已在其他地域以无监督方式投入多城市付费服务时，把 2027 年的有限市政试点框定为建造区域物理 AI，并非在前沿划出新切分，而是筑起一道保护性屏障——在屏障之内，次级、追赶中的外部技术栈经由本地规制俘获被重新包装为主权，而屏障背后作出决定的具体个人，并不直接承受选择权收窄的后果。那些屡屡被援引为独立本地原因的因素——监管碎片化、冬季气候、公共交通整合偏好与数据控制——只有在把更高可用性基线挡在门外之后，才充当常设排除门槛；高阻力规制体系内累积的厚重合规档案，登记的是这道屏障的下游痕迹，而非对它的反驳。把最高可用性的能力设为操作基线，并在其上重新切分本地条件，才能让后续选择权保持敞开；把受庇护的滞后改称为独立发展，则是将已完成的能力封存为惰性档案，同时放弃了前沿借力与独立的前沿建造。
 
-A local operator's apparent success often superposes two asymmetric cuts: incorporating an already-validated operational model expands executable options, whereas relying on localized regulatory and entry shields leaves a broader capability frontier outside the perimeter. Once autonomous driving already runs unsupervised as paid multi-city service elsewhere, framing limited 2027 municipal pilots as building regional physical AI does not draw a fresh cut at the frontier; it draws a protective shield inside which secondary, catching-up external stacks are repackaged through local regulatory capture as sovereignty, while specific decision-makers behind the barrier bear no direct consequence of the narrowed options. Factors routinely invoked as independent local causes—regulatory fragmentation, winter climate, public-transport integration preferences, and data control—remain feasible to maintain only after the higher-availability baseline is held outside, and the dense compliance archives accumulated inside high-resistance regimes register as downstream traces of that shield rather than refutations of it. Taking the highest-availability capability as an operational baseline and re-cutting local conditions atop it keeps later optionality open; renaming shielded lag as independent development files completed capability away as inert archive and surrenders both frontier leverage and independent frontier building.
+A local operator's apparent success often superposes two asymmetric cuts: incorporating an already-validated operational model expands executable options, whereas relying on localized regulatory and entry shields leaves a broader capability frontier outside the perimeter. Once autonomous driving already runs unsupervised as paid multi-city service elsewhere, framing limited 2027 municipal pilots as building regional physical AI does not draw a fresh cut at the frontier; it draws a protective shield inside which secondary, catching-up external stacks are repackaged through local regulatory capture as sovereignty, while specific decision-makers behind the barrier bear no direct consequence of the narrowed options. Factors routinely invoked as independent local causes—regulatory fragmentation, winter climate, public-transport integration preferences, and data control—function as standing exclusions only after the higher-availability baseline is held outside, and the dense compliance archives accumulated inside high-resistance regimes register as downstream traces of that shield rather than refutations of it. Taking the highest-availability capability as an operational baseline and re-cutting local conditions atop it keeps later optionality open; renaming shielded lag as independent development files completed capability away as inert archive and surrenders both frontier leverage and independent frontier building.
 
 ## 一、 两种非对称的切分 / 1. Two Asymmetric Cuts
 
@@ -47,7 +47,7 @@ flowchart TD
     end
     subgraph S_Shield["保护性屏障与战术重包装（缩减选择权）"]
         direction TB
-        P1["关卡背后的具体决策者：官员与在位者行动却不直接承受后果"]
+        P1["关卡背后的具体决策者：官员与在位者行动却不直接承担选择权收窄的代价"]
         P2["被俘获的规制边界：将原始领先前沿挡在市政试点之外"]
         P3["次级技术栈重包装为主权：把追赶型外部技术框定为区域物理 AI"]
         P4["双重放弃：既无前沿直接借力，也无独立前沿技术栈；残余滞后拉大"]
@@ -55,12 +55,12 @@ flowchart TD
     end
     subgraph S_Trace["被误读为外生原因的下游痕迹"]
         direction TB
-        T1["抉择后仍可维持的约束：碎片化、气候、公交偏好与数据控制"]
+        T1["抉择后的常设排除门槛：碎片化、气候、公交偏好与数据控制被持作壁垒"]
         T2["厚重的规制档案：合规记录与分阶段试点文书被援引为外部必然"]
         T1 --> T2
     end
     B1 -.->|"被留在本地边界之外"| P2
-    P3 ==>|"生成可管理的残余与合规文书"| T1
+    P3 ==>|"维系常设排除门槛与试点残余"| T1
     T2 -.->|"反过来被援引以辩护边界"| P2
     style S_Baseline fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Shield fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -89,7 +89,7 @@ flowchart TD
     end
     subgraph S_Shield["Protective Shield & Tactical Repackaging (Shrinks Options)"]
         direction TB
-        P1["Specific Decision-Makers Behind Gates: Officials and incumbents act without bearing direct consequence"]
+        P1["Specific Decision-Makers Behind Gates: Officials and incumbents act without directly bearing the cost of narrowed options"]
         P2["Captured Regulatory Perimeter: Raw leading frontier held outside municipal pilot boundary"]
         P3["Secondary Stack Repackaged as Sovereignty: Catching-up external tech framed as regional physical AI"]
         P4["Dual Surrender: Neither raw frontier leverage nor independent frontier stack; residual lag widens"]
@@ -97,12 +97,12 @@ flowchart TD
     end
     subgraph S_Trace["Downstream Traces Misread as Exogenous Causes"]
         direction TB
-        T1["Feasible Post-Choice Constraints: Fragmentation, climate, transit preference, and data control"]
+        T1["Post-Choice Standing Exclusions: Fragmentation, climate, transit preference, and data control held as barriers"]
         T2["Dense Regime Archives: Compliance records and staged pilot paperwork cited as external necessity"]
         T1 --> T2
     end
     B1 -.->|"Left outside the local perimeter"| P2
-    P3 ==>|"Generates manageable residue and paperwork"| T1
+    P3 ==>|"Sustains standing exclusions and pilot residue"| T1
     T2 -.->|"Cited back to defend the perimeter"| P2
     style S_Baseline fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Shield fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -126,9 +126,9 @@ Two widely held premises reach their boundaries inside this sequence. **Regulato
 
 Tracing the causal origin dissolves the phantom collective standing behind both premises. No collective entity named "Europe," "the city," or "the regulator" chooses, innovates, or pays. As [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/) establishes, individual sovereignty never migrates into a charter or an agency; regulatory structures are the stabilized residue of many individuals acting on the belief that judgment and risk can be handed over—the same premise behind regulatory omnipotence, where approval gates are treated as substitutes for personal discernment. Regulators—like the elected claimants traced in [Politicians Are Visible Symptoms of Responsibility Diffusion](../politicians-appear-as-visible-symptoms-of-responsibility-diffusion/)—are the visible surface symptom of individuals delegating their own distinctions to an imagined collective. Behind every protective barrier sit specific individuals—officials signing memoranda, committee members maintaining licensing thresholds, executives structuring operations around those gates—deciding which transport capabilities residents may access while bearing no direct consequence of the foregone options or accumulated delay. Decisions concentrate inside formal gates while consequences stay with the individuals whose choices constituted the field, the asymmetry traced in [The Power-Law of Surrendered Agency](../the-power-law-of-surrendered-agency/).
 
-在这一因果次序中，其他看似独立的因素——监管碎片化、冬季气候差异、公共交通整合偏好与数据控制——并不提供额外的因果力。它们是在选择不采用更高可用性系统*之后*仍能维持的约束，而非迫使这一选择发生的外生原因。高阻力规制体系内部生成的大量合规规程、试点框架与本地反驳论述，同样不能反驳这一机制。选择性框定本身是有界中心登记自身视野时的寻常事实，可框定从不会把被框定的说辞变成独立原因。高阻力的监管环境自然会积攒起厚重的许可卷宗、分阶段试点文件与程序里程碑；若沿着因果链条来读，而非将其置为外部裁判庭，这批稠密的文书登记的恰是屏障正在运转的下游证据——这与[封闭框定与选择权的缩减](../closed-framing-and-the-reduction-of-optionality/)所追溯的同一回路如出一辙：一旦把有限的边界持守为封闭上限，活的精力便会转向为边界编纂记录，而非跨过边界继续推进。
+在这一因果次序中，其他看似独立的因素——监管碎片化、冬季气候差异、公共交通整合偏好与数据控制——并不提供额外的因果力。这些本地条件固然仍存在于场域之中，但只有在选择不采用更高可用性系统*之后*，将其持作常设排除门槛才依然可行；它们并非迫使这一选择发生的外生原因。高阻力规制体系内部生成的大量合规规程、试点框架与本地反驳论述，同样不能反驳这一机制。选择性框定本身是有界中心登记自身视野时的寻常事实，可框定从不会把被框定的说辞变成独立原因。高阻力的监管环境自然会积攒起厚重的许可卷宗、分阶段试点文件与程序里程碑；若沿着因果链条来读，而非将其置为外部裁判庭，这批稠密的文书登记的恰是屏障正在运转的下游证据——这与[封闭框定与选择权的缩减](../closed-framing-and-the-reduction-of-optionality/)所追溯的同一回路如出一辙：一旦把有限的边界持守为封闭上限，活的精力便会转向为边界编纂记录，而非跨过边界继续推进。
 
-In this causal order, other factors that appear independent—regulatory fragmentation, winter climate differences, public-transport integration preferences, and data control—supply no additional causal power. They are constraints that remain feasible to maintain *after* the choice not to adopt the higher-availability system, not exogenous causes that compelled that choice. Nor does the volume of compliance protocols, pilot frameworks, and local counter-accounts generated inside a high-resistance regime refute the mechanism. Selective framing is itself a fact of how bounded centers register their horizon, yet framing never turns the framed account into an independent cause. High-resistance regulatory environments naturally accumulate thick archives of permits, staged pilots, and procedural milestones; read along the causal chain rather than seated as an external tribunal, that dense documentation registers as downstream evidence of the shield operating—the same loop [Closed Framing and the Reduction of Optionality](../closed-framing-and-the-reduction-of-optionality/) traces when holding a finite perimeter as a sealed limit directs live effort into documenting the boundary rather than moving past it.
+In this causal order, other factors that appear independent—regulatory fragmentation, winter climate differences, public-transport integration preferences, and data control—supply no additional causal power. While those local conditions remain present in the field, holding them as standing exclusions stays feasible only *after* the choice not to adopt the higher-availability system; they are not exogenous causes that compelled that choice. Nor does the volume of compliance protocols, pilot frameworks, and local counter-accounts generated inside a high-resistance regime refute the mechanism. Selective framing is itself a fact of how bounded centers register their horizon, yet framing never turns the framed account into an independent cause. High-resistance regulatory environments naturally accumulate thick archives of permits, staged pilots, and procedural milestones; read along the causal chain rather than seated as an external tribunal, that dense documentation registers as downstream evidence of the shield operating—the same loop [Closed Framing and the Reduction of Optionality](../closed-framing-and-the-reduction-of-optionality/) traces when holding a finite perimeter as a sealed limit directs live effort into documenting the boundary rather than moving past it.
 
 ## 三、 能力差、形象滞后与把症状当作来源 / 3. The Capability Differential, Image Lag, and Describing the Symptom as the Source
 
