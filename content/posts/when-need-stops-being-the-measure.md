@@ -44,7 +44,7 @@ Neither movement requires the other to die. Scaffolding that leaves is not the b
 
 Independence is not a finished product that erases the relational field. It is a new configuration inside it.
 
-一个能够自己行走、决断、谋生并承担昔日须由父母兜底之后果的孩子，并不是在昔日关系所在之处留下了一片空白。这个场依然容纳着两个中心。改变的是哪些行动通过孩子自身的递归闭环完成，哪些行动仍通过共享的可及性来排布。[自我价值感与所有权](../ownership-and-self-worthiness/)道出了这一转换中属于孩子的那一侧：后果作为孩子自己的后果重新进入回路，更新便在孩子自己的边缘复利累积。父母早先提供的动力供给，不再是这一复利运转所仰赖的轴线。
+一个能够自己行走、决断、谋生并承担昔日须由父母兜底之后果的孩子，并不是在昔日关系所在之处留下了一片空白。这个场依然容纳着两个中心。改变的是哪些行动通过孩子自身的递归闭环完成，哪些行动仍通过共享的可及性来排布。[自我价值感与所有权](../ownership-and-self-worthiness/)道出了这一转换中属于孩子的那一侧：后果作为孩子自己的后果重新进入回路，更新便在孩子自己的边缘复利累积。父母早先的脚手架，在这一复利生长期间托住了孩子尚无法承担的负荷，而这些负荷不再需要外部供给。
 
 ```mermaid
 flowchart TD
@@ -73,7 +73,7 @@ flowchart TD
     style F3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-The child who can walk, decide, earn, and carry consequences that once required the parent is not a blank where relation used to be. The field still holds two centers. What has changed is which acts complete through the child's own recursion and which still pattern through shared availability. [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) names the child's side of that shift: consequences re-enter as their own, so the update compounds at their edge. The parent's earlier supply of motion is no longer the axis on which that compounding runs.
+The child who can walk, decide, earn, and carry consequences that once required the parent is not a blank where relation used to be. The field still holds two centers. What has changed is which acts complete through the child's own recursion and which still pattern through shared availability. [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) names the child's side of that shift: consequences re-enter as their own, so the update compounds at their edge. The parent's earlier scaffolding held the loads the child could not yet carry while that compounding grew, and those loads no longer require external supply.
 
 ```mermaid
 flowchart TD
