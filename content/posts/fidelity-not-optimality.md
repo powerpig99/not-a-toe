@@ -81,20 +81,20 @@ flowchart TD
         L_Eval["沙箱保真度校验：当 d(f, p') < d(f, p)，或 d(f, p') = d(f, p) 且 |p'| < |p| 时采纳 p'"]
         L_Oracle --> L_Prop --> L_Eval
     end
-    subgraph S_Limit["不可企及的极限与充分的方向"]
+    subgraph S_Limit["不可计算的形式界限及其屏障"]
         direction TB
         B_Barriers["三道形式化屏障：有限样本、搜索爆炸、不可判定性"]
-        B_Attractor["作为数学吸引子的 K(f)：方向所指向的界限，而非可达终点"]
-        B_Barriers --> B_Attractor
+        B_Bound["作为形式下界的 K(f)：全域等价的理论参照界限，而非吸引子或可核证目标"]
+        B_Barriers -.->|"阻断逼近保证与核证"| B_Bound
     end
     L_Eval ==>|"单调保真度 + 简短偏置与体积平局决胜"| B_Barriers
     style S_Loop fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-    style S_Limit fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style S_Limit fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style L_Oracle fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style L_Prop fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style L_Eval fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style B_Barriers fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style B_Attractor fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style B_Bound fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
 The work is in the proposal mechanism, not the acceptance criterion. The selection filter is mechanical; the quality of proposals—driven by model priors, evolutionary mutations, and directed editing—determines how fast fidelity improves and what regions of program space get explored.
@@ -108,20 +108,20 @@ flowchart TD
         L_Eval["Sandbox Fidelity Check: Accept p' when d(f, p') < d(f, p), or d(f, p') = d(f, p) with |p'| < |p|"]
         L_Oracle --> L_Prop --> L_Eval
     end
-    subgraph S_Limit["The Unreachable Limit and the Sufficient Direction"]
+    subgraph S_Limit["The Uncomputable Formal Bound and Its Barriers"]
         direction TB
         B_Barriers["Three Formal Barriers: Finite samples, search explosion, undecidability"]
-        B_Attractor["K(f) as Mathematical Attractor: The bound direction points toward, never a reachable destination"]
-        B_Barriers --> B_Attractor
+        B_Bound["K(f) as Formal Lower Bound: Theoretical reference bound on full equivalence, never an attractor or certified target"]
+        B_Barriers -.->|"Bars approach guarantee or certification of"| B_Bound
     end
     L_Eval ==>|"Monotonic fidelity + brevity bias & size tie-break"| B_Barriers
     style S_Loop fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-    style S_Limit fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style S_Limit fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style L_Oracle fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style L_Prop fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style L_Eval fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style B_Barriers fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style B_Attractor fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style B_Bound fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
 ## 五、 通往 K(f) 的三道屏障 / 5. Three Barriers to K(f)
@@ -164,9 +164,9 @@ The agent never proves it reached `K(f)`. It keeps reducing `d` and trimming siz
 
 ## 八、 充分的主张 / 8. The Sufficient Claim
 
-最小化路径并不需要以 `K(f)` 的可达性作为生效前提。它所需要的，只是保真度随迭代而提升、压缩随着死脚手架的剥落而与保真度同行，并且由人类操作员对“不贴合感”的感知来提供回路内部无法自行生成的边界信号。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，代码库本身就是已做出的划界所留下的外化记忆痕迹：每一轮压缩循环都在修剪陈旧的残余，从而让身处领航边缘的鲜活心智能够读取、核验并重定向整个系统，而不至于溺死在堆积如山的脚手架中。`K(f)` 极值之所以是一个数学吸引子，在于它是这一方向所指向的界限，而非回路能够抵达或读取的终点。
+最小化路径并不需要以 `K(f)` 的可达性作为生效前提。它所需要的，只是保真度随迭代而提升、压缩随着死脚手架的剥落而与保真度同行，并且由人类操作员对“不贴合感”的感知来提供回路内部无法自行生成的边界信号。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，代码库本身就是已做出的划界所留下的外化记忆痕迹：每一轮压缩循环都在修剪陈旧的残余，从而让身处领航边缘的鲜活心智能够读取、核验并重定向整个系统，而不至于溺死在堆积如山的脚手架中。在离散形式体系内部，`K(f)` 对计算整个 `f` 的所有程序构成理论下界——既不作为吸引子施加动力学牵引，也不提供回路能够读取或核证的终点。
 
-The minimizing path does not need `K(f)` reachability to work. What it needs is that fidelity improves with iteration, compression accompanies fidelity as dead scaffolding erodes, and the human operator's sensing of misfit provides the boundary signal the loop cannot generate internally. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, the codebase itself is the externalized memory trace of the cuts already made: each compression cycle prunes stale residue so the living mind at the steering edge can read, verify, and redirect the system without drowning in accumulated scaffolding. The `K(f)` optimum is a mathematical attractor in the sense of the bound that direction points toward, never a destination the loop reaches or reads.
+The minimizing path does not need `K(f)` reachability to work. What it needs is that fidelity improves with iteration, compression accompanies fidelity as dead scaffolding erodes, and the human operator's sensing of misfit provides the boundary signal the loop cannot generate internally. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, the codebase itself is the externalized memory trace of the cuts already made: each compression cycle prunes stale residue so the living mind at the steering edge can read, verify, and redirect the system without drowning in accumulated scaffolding. Inside the discrete formalism, `K(f)` stands as a theoretical lower bound on programs computing all of `f`—exerting no dynamical pull as an attractor and offering no destination the loop can read or certify.
 
 回路不断朝向更短、更忠实的程序演进，却并不收敛于那个最短的程序。更进一步看，本文所援引的形式化框架——柯尔莫哥洛夫复杂度、所罗门诺夫归纳法、莱文搜索——本身也是投射，把收敛铸成了离散枚举。[底层表面](../the-surface-beneath/)追溯了当你察觉到这一层时的景象：鲜活的生成过程在比离散枚举模型更细腻的粒度上运作，而感知边缘在结构上始终先于任何形式化模型所能表征的对象。
 
