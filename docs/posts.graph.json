@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T10:00:25.429Z",
+    "generated_at": "2026-12-11T10:12:47.127Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -375,7 +375,7 @@
       "content/posts/the-loop-that-cant-see-itself.md": "b3830610bccd",
       "content/posts/the-maintenance-paradox.md": "5d35180e97b9",
       "content/posts/the-map-after-the-territory.md": "75f02b269267",
-      "content/posts/the-mark-and-the-act.md": "98e339f5f9b4",
+      "content/posts/the-mark-and-the-act.md": "3ddcb5e6c787",
       "content/posts/the-market-repricing-of-productive-base.md": "c2663c772f62",
       "content/posts/the-meaning-of-life-is-in-the-drafting.md": "104d4d3b68bc",
       "content/posts/the-mind-as-vector-and-coordinate-system.md": "351929b657a7",
@@ -534,10 +534,10 @@
     },
     "stats": {
       "posts": 507,
-      "edges": 16180,
-      "unique_directed": 7964,
+      "edges": 16182,
+      "unique_directed": 7965,
       "missing_targets": 0,
-      "one_way": 1984,
+      "one_way": 1985,
       "isolated": 0,
       "posts_with_outbound": 507,
       "book_pages": 16,
@@ -8070,7 +8070,7 @@
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
       "hash": "3537e796ecc4",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 18,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -10929,9 +10929,9 @@
       "slug": "the-mark-and-the-act",
       "path": "content/posts/the-mark-and-the-act.md",
       "title": "印迹与行动 / The Mark and the Act",
-      "hash": "98e339f5f9b4",
+      "hash": "3ddcb5e6c787",
       "in_degree": 24,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "complexity-obscures-emergence-as-the-act-of-mind",
         "your-codebase-is-memory",
@@ -10948,6 +10948,7 @@
         "rationality-never-travels-across-the-mind",
         "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
         "what-information-is",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "individual-choices-as-the-only-causal-levers",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
@@ -85000,9 +85001,21 @@
     },
     {
       "from": "the-mark-and-the-act",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-mark-and-the-act",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "the-mark-and-the-act",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
     },
     {
       "from": "the-mark-and-the-act",
