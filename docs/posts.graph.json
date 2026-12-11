@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T00:09:21.421Z",
+    "generated_at": "2026-12-11T00:36:07.185Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -291,7 +291,7 @@
       "content/posts/the-cut-moves-but-never-vanishes.md": "e0559da87fb3",
       "content/posts/the-defining-seat.md": "da67e82244e3",
       "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "3e8c302bfb63",
-      "content/posts/the-density-of-judgment.md": "50501dd4b282",
+      "content/posts/the-density-of-judgment.md": "92dc085cc6e7",
       "content/posts/the-descent-that-doesnt-know-where-its-going.md": "1886c3b32d27",
       "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md": "9da39d949fbe",
       "content/posts/the-deterministic-machine.md": "b6531e536cdf",
@@ -353,7 +353,7 @@
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
       "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md": "bd8e0a81a601",
       "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "a16f0140f938",
-      "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "a70888fb86b4",
+      "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "fae34656a6ab",
       "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "76705d92b4cb",
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
       "content/posts/the-invisible-gods-eye.md": "37b204698027",
@@ -533,10 +533,10 @@
     },
     "stats": {
       "posts": 506,
-      "edges": 16124,
-      "unique_directed": 7937,
+      "edges": 16128,
+      "unique_directed": 7939,
       "missing_targets": 0,
-      "one_way": 1977,
+      "one_way": 1979,
       "isolated": 0,
       "posts_with_outbound": 506,
       "book_pages": 16,
@@ -622,8 +622,8 @@
       "in_degree": 39
     },
     {
-      "slug": "causality-all-the-way",
-      "in_degree": 38
+      "slug": "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
+      "in_degree": 39
     }
   ],
   "hubs_out": [
@@ -4882,7 +4882,7 @@
       "path": "content/posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence.md",
       "title": "机器智能作为人类智能的组合反馈回路 / Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence",
       "hash": "9eeba4ce94c6",
-      "in_degree": 38,
+      "in_degree": 39,
       "out_degree": 17,
       "links_out": [
         "data-is-local-intelligence-is-allocated",
@@ -8825,9 +8825,9 @@
       "slug": "the-density-of-judgment",
       "path": "content/posts/the-density-of-judgment.md",
       "title": "判断的密度 / The Density of Judgment",
-      "hash": "50501dd4b282",
+      "hash": "92dc085cc6e7",
       "in_degree": 24,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "mistaking-the-expression-for-the-intelligence",
         "the-model-never-becomes-a-second-edge",
@@ -8841,6 +8841,7 @@
         "on-demand-contexts-keep-coherence-at-one-step",
         "dynamic-resnet-of-skill-loops",
         "mistaking-the-symptom-of-stability-for-its-source",
+        "the-folded-self-image-and-the-bound-of-simulation",
         "the-scaffolding-that-keeps-growing",
         "intelligence-folding-back-on-itself",
         "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor"
@@ -9453,7 +9454,7 @@
       "path": "content/posts/the-folded-self-image-and-the-bound-of-simulation.md",
       "title": "折返的自我形象与模拟的上界 / The Folded Self-Image and the Bound of Simulation",
       "hash": "9f3bcd4b3012",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 15,
       "links_out": [
         "stability-and-excess",
@@ -10393,9 +10394,9 @@
       "slug": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
       "path": "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md",
       "title": "框架的倒置与驾驶位的主权非对称 / The Inversion of the Harness and the Sovereignty of the Driver's Seat",
-      "hash": "a70888fb86b4",
+      "hash": "fae34656a6ab",
       "in_degree": 29,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "the-scaffolding-we-forget",
         "intelligence-belongs-only-to-the-mind",
@@ -10407,6 +10408,7 @@
         "the-mind-as-vector-and-coordinate-system",
         "your-codebase-is-memory",
         "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor",
+        "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
         "from-the-misallocated-sentience-of-agi-to-human-realignment",
         "the-illusion-of-the-tool-and-the-inversion-of-time",
@@ -71358,6 +71360,12 @@
     },
     {
       "from": "the-density-of-judgment",
+      "to": "the-folded-self-image-and-the-bound-of-simulation",
+      "rel": "points_to",
+      "label": "折返的自我形象与模拟的上界"
+    },
+    {
+      "from": "the-density-of-judgment",
       "to": "on-demand-contexts-keep-coherence-at-one-step",
       "rel": "points_to",
       "label": "On-Demand Contexts Keep Coherence at One Step"
@@ -71373,6 +71381,12 @@
       "to": "mistaking-the-symptom-of-stability-for-its-source",
       "rel": "points_to",
       "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "the-density-of-judgment",
+      "to": "the-folded-self-image-and-the-bound-of-simulation",
+      "rel": "points_to",
+      "label": "The Folded Self-Image and the Bound of Simulation"
     },
     {
       "from": "the-density-of-judgment",
@@ -81558,6 +81572,12 @@
     },
     {
       "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
+      "to": "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
+      "rel": "points_to",
+      "label": "机器智能作为人类智能的组合反馈回路"
+    },
+    {
+      "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
       "to": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
       "rel": "points_to",
       "label": "规程的倒置与因果回路的消声"
@@ -81567,6 +81587,12 @@
       "to": "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor",
       "rel": "points_to",
       "label": "The Proportional Recession of Intervention and the Immovable Causal Anchor"
+    },
+    {
+      "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
+      "to": "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
+      "rel": "points_to",
+      "label": "Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence"
     },
     {
       "from": "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
