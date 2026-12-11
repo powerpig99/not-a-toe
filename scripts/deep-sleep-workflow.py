@@ -1180,8 +1180,19 @@ async def main() -> dict:
     batches_run = 0
     stop_reason = "DONE"
 
+    clean_sleep_deferred = False
+    clean_sleep_summary: str | None = None
     if (ROOT / "work" / "wave.md").is_file():
-        await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
+        clean_proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
+        clean_lines = clean_proc.stdout.strip().splitlines()
+        clean_sleep_summary = (
+            clean_lines[0]
+            if clean_lines
+            else (tail_output(clean_proc) or f"exit {clean_proc.returncode}")
+        )
+        clean_sleep_deferred = ("CLEAN_SLEEP_DEFERRED" in clean_proc.stdout) or (clean_proc.returncode != 0)
+        if (clean_sleep_deferred or not re.search(r"\bdeleted=0\b", clean_sleep_summary)) and "log" in globals() and callable(globals()["log"]):
+            log(f"Startup --clean-sleep: {clean_sleep_summary}")
 
     while True:
         if max_batches > 0 and batches_run >= max_batches:
@@ -1270,6 +1281,8 @@ async def main() -> dict:
     return {
         "stop_reason": stop_reason,
         "batches_run": batches_run,
+        "clean_sleep_deferred": clean_sleep_deferred,
+        "clean_sleep": clean_sleep_summary,
         "batches": batches_summary,
     }
 

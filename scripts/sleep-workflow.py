@@ -1970,11 +1970,29 @@ async def main() -> dict:
 
     # Step 0: Clean prior-wave settled workspaces before starting a fresh wave (never wiping current-wave resume state)
     wave_path = ROOT / "work" / "wave.md"
+    clean_sleep_deferred = False
+    clean_sleep_summary: str | None = None
     if wave_path.is_file():
         wave_text_pre = wave_path.read_text(encoding="utf-8")
         existing_origins = parse_origins_from_wave(wave_text_pre)
-        if existing_origins != origins or not has_checked_sleep_items(wave_text_pre):
-            await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
+        is_fresh_wave = existing_origins != origins
+        if is_fresh_wave or not has_checked_sleep_items(wave_text_pre):
+            clean_proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
+            clean_lines = clean_proc.stdout.strip().splitlines()
+            clean_sleep_summary = (
+                clean_lines[0]
+                if clean_lines
+                else (tail_output(clean_proc) or f"exit {clean_proc.returncode}")
+            )
+            clean_sleep_deferred = ("CLEAN_SLEEP_DEFERRED" in clean_proc.stdout) or (clean_proc.returncode != 0)
+            if (clean_sleep_deferred or not re.search(r"\bdeleted=0\b", clean_sleep_summary)) and "log" in globals() and callable(globals()["log"]):
+                log(f"Startup --clean-sleep: {clean_sleep_summary}")
+            if is_fresh_wave and "CLEAN_SLEEP_DEFERRED" in clean_proc.stdout:
+                return {
+                    "stop_reason": "CLEAN_SLEEP_DEFERRED",
+                    "origins": origin_tokens,
+                    "detail": clean_sleep_summary,
+                }
 
     ensure_wave_initialized(origins, root=ROOT)
     wave_text = wave_path.read_text(encoding="utf-8")
@@ -2487,6 +2505,8 @@ async def main() -> dict:
     return {
         "stop_reason": stop_reason,
         "origins": origin_tokens,
+        "clean_sleep_deferred": clean_sleep_deferred,
+        "clean_sleep": clean_sleep_summary,
         "layers_run": len(layers_summary),
         "layers": layers_summary,
         "delta_slugs": wave_deltas,
