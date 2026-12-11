@@ -16,7 +16,7 @@ Emotional support targets the recipient’s felt state — distress, emotion, th
 
 When discomfort arises from a mismatch between capacity and reality, that discomfort is part of the chain. It presses back on habits, models, skills, and decisions. Reducing the felt state from outside removes or weakens that pressure. The original conditions are more likely to persist, because one of the forces acting on them has been dampened or redirected. Emotional support does not leave causes untouched. It changes the topology by managing the effect in place of resolution at the source. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces across stacked residues of prior distinctions, what alters the next trajectory is re-cutting the active configuration of habits and skills in place where it no longer coheres with live sensing; buffering or soothing the felt registration while leaving the load-bearing checkpoint untouched preserves the constraints that generated the friction.
 
-这种替代并非偶然。干预一旦把感受状态抬升为注意力的首要对象，就是把结果当成了核心问题。经过反复强化，双方都会习得通过调节感受来维系关系，而非直接切入产生这些感受的成因。提供支持的一方同样处于原发一侧：他人在这一场域中的苦恼，登记为一种要求——似乎必须由一方心智去完成唯有另一方心智才能闭合的回路。安抚的冲动正是这种要求：它不是溢出的关怀，而是试图跨越一道无法以此方式逾越的边界，去替他人完成闭环。
+这种替代并非偶然。干预一旦把感受状态抬升为注意力的首要对象，就是把结果当成了核心问题。经过反复强化，双方都会习得通过调节感受来维系关系，而非直接切入产生这些感受的成因。提供支持的一方同样处于原发一侧：他人在这一场域中的苦恼，登记为一种要求——似乎必须由一方心智去完成唯有另一方心智才能闭合的回路。安抚的冲动正是这种要求：它不是溢出的关怀，而是试图跨越一道无法以此方式逾越的边界，去替他人完成闭环。外部支持改变场域中的可得性，同时将变化留在接收者心智之内；当接收者倚靠这层缓冲时，支持便转化为干扰，正如[自我变化的不可还原与自由变量的统计表象](../the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/)所追踪的那样。
 
 ```mermaid
 flowchart TD
@@ -46,7 +46,7 @@ flowchart TD
     style C2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-That substitution is not accidental. By elevating the felt state as primary object of attention, the intervention treats the effect as the central problem. Over repeated instances, both parties learn to relate through regulation of feelings rather than through direct engagement with what generated them. The provider’s side is co-primary: another’s distress in this field registers as a demand that one mind finish what only the other mind can close. The urge to soothe is that demand — not surplus care, but completion attempted across a boundary that cannot be crossed that way.
+That substitution is not accidental. By elevating the felt state as primary object of attention, the intervention treats the effect as the central problem. Over repeated instances, both parties learn to relate through regulation of feelings rather than through direct engagement with what generated them. The provider’s side is co-primary: another’s distress in this field registers as a demand that one mind finish what only the other mind can close. The urge to soothe is that demand — not surplus care, but completion attempted across a boundary that cannot be crossed that way. External support alters what is available in the field while leaving change with the receiving mind, turning into interference where the recipient leans on that buffer, as [The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/) traces.
 
 ```mermaid
 flowchart TD

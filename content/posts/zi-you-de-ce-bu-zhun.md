@@ -102,9 +102,9 @@ At each concrete cross-section of action, the underlying structure of decision i
 
 ### 2. 正态分布的涌现 / 2. The Emergence of the Normal Distribution
 
-依二项分布的极限性质与中心极限定理，大量带着不同前提假设、各自在微观之内保持自洽的个人，做出相互独立的二元选择时，这些选择在大样本空间里被线性地叠加与平均；宏观上，系统收敛为以均值为中心的对称钟形曲线，即正态分布。这并不意味着个人在盲目地抛硬币，而是海量各异却互不相关的微观自洽模型，在统计聚合下的均值涌现。
+依二项分布的极限性质与中心极限定理，大量带着不同前提假设、各自在微观之内保持自洽的个人，做出相互独立的二元选择时，这些选择在大样本空间里被线性地叠加与平均；宏观上，系统收敛为以均值为中心的对称钟形曲线，即正态分布。这并不意味着个人在盲目地抛硬币，而是海量各异却互不相关的微观自洽模型，在统计聚合下的均值涌现——正如[自我变化的不可还原与自由变量的统计表象](../the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/)所追溯，自我发动的选择落定之后，其结果残差呈现为同一种统计表象。
 
-By the limiting properties of the binomial distribution and the central limit theorem, when large numbers of people, each carrying different premises and each consistent within the micro interior, make mutually independent binary choices, these choices are summed and averaged linearly in a large sample space; at the macro level the system converges to a symmetric bell curve centred on the mean, the normal distribution. This does not mean people are blindly tossing coins; it is the emergence of a mean from vast numbers of different but uncorrelated micro-consistent models under statistical aggregation.
+By the limiting properties of the binomial distribution and the central limit theorem, when large numbers of people, each carrying different premises and each consistent within the micro interior, make mutually independent binary choices, these choices are summed and averaged linearly in a large sample space; at the macro level the system converges to a symmetric bell curve centred on the mean, the normal distribution. This does not mean people are blindly tossing coins; it is the emergence of a mean from vast numbers of different but uncorrelated micro-consistent models under statistical aggregation—the same statistical appearance of settled outcome residuals over self-initiated choices traced in [The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/).
 
 ### 3. 幂律分布的跃迁 / 3. The Leap to the Power Law
 

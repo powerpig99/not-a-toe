@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T07:58:00.260Z",
+    "generated_at": "2026-12-11T08:46:57.528Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -18,7 +18,7 @@
       "content/posts/accelerating-replacement-and-image-lag.md": "f0d453305ff4",
       "content/posts/actual-infinity-born-inside-potential-infinity.md": "6f688ab99507",
       "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md": "2a7a0783df60",
-      "content/posts/agency-and-the-pattern.md": "b02ee5b125ec",
+      "content/posts/agency-and-the-pattern.md": "aef4b85afb54",
       "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "8cae936af635",
       "content/posts/agency-contradiction-and-the-relocation-of-power.md": "eaadfa355d33",
       "content/posts/agency-does-not-arise.md": "ed3a9f1eb3bc",
@@ -78,7 +78,7 @@
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "b673286d2f39",
       "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "253aa70127c7",
-      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "8bf38d21adea",
+      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "ce74f2cea229",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "dfabd39c82e1",
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
       "content/posts/displayed-solitude-is-residual-after-secured-connection.md": "084dfa083081",
@@ -88,7 +88,7 @@
       "content/posts/dynamic-resnet-of-skill-loops.md": "57cca0493ef9",
       "content/posts/e-shi-feng-bi-de-shan.md": "53ebdd84cb01",
       "content/posts/efficiency-without-differentiation.md": "6e611c312072",
-      "content/posts/emotional-support-as-causal-interference.md": "cbe14f83121f",
+      "content/posts/emotional-support-as-causal-interference.md": "079609ff5b17",
       "content/posts/empathy-as-projection-collapse.md": "5cbf1eab5d16",
       "content/posts/empowerment-establishes-the-centralization-of-power.md": "be211822da62",
       "content/posts/equal-unobservability-does-not-yield-equivalence.md": "cc67e5ce3eac",
@@ -120,7 +120,7 @@
       "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "28ad932596bf",
       "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md": "566d9b4ce0aa",
       "content/posts/grok-420-framework-drift.md": "8bdca7e537fb",
-      "content/posts/growing-the-solver-not-solving-the-child.md": "6ca985c7f4ab",
+      "content/posts/growing-the-solver-not-solving-the-child.md": "96eec7850d9f",
       "content/posts/guan-yu-gui-yin.md": "ce3be54d282b",
       "content/posts/guidance-is-not-ownership.md": "f3efb5f68899",
       "content/posts/handing-off-residue.md": "0aef9b54e586",
@@ -133,7 +133,7 @@
       "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31903eec26ec",
       "content/posts/help-is-half-the-problem.md": "f5e19ffbc7d2",
       "content/posts/hierarchy-from-individual-difference.md": "645cded83cfc",
-      "content/posts/how-belief-actually-changes.md": "31e478bf2076",
+      "content/posts/how-belief-actually-changes.md": "51b00d5c3309",
       "content/posts/how-to-fix-your-whole-life-in-one-split-second.md": "7eea92222314",
       "content/posts/huberman-winners-losers.md": "1911318cef50",
       "content/posts/humans-tokens-and-the-scope-of-valuation.md": "e39cb92ef63a",
@@ -148,7 +148,7 @@
       "content/posts/intelligence-folding-back-on-itself.md": "bb47ec4b37c0",
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
-      "content/posts/irreducible-causality-and-downstream-symptoms.md": "d2e95ec294f5",
+      "content/posts/irreducible-causality-and-downstream-symptoms.md": "a3200f9c04b5",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
       "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
@@ -207,7 +207,7 @@
       "content/posts/power-law-is-the-long-term-consequence-of-normal-distribution.md": "1cf801f571a8",
       "content/posts/precision-and-resolution.md": "6a62412fc47d",
       "content/posts/preference-clusters-and-the-language-of-judgment.md": "c3db45c37bfc",
-      "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md": "a1699ee644b4",
+      "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md": "81ff4a928ccc",
       "content/posts/price-as-utterance-understanding-as-trade.md": "ff89d2510b64",
       "content/posts/production-consumption-and-the-minds-distinction.md": "32f9f790dc07",
       "content/posts/public-spending-does-not-create-capital.md": "6d85f20bfa83",
@@ -444,7 +444,7 @@
       "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "2ce561d47853",
       "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "c8a8274bdae9",
       "content/posts/the-source-of-all-harm.md": "b7b204e549e6",
-      "content/posts/the-source-of-shared-change.md": "0e16cff323ec",
+      "content/posts/the-source-of-shared-change.md": "9c7d837a77b7",
       "content/posts/the-sovereign-blinding.md": "336c79e81b6c",
       "content/posts/the-strategy-that-wasnt.md": "02beb012bbb9",
       "content/posts/the-strongest-belief-of-the-mind.md": "0a1cc1f5ce2a",
@@ -512,7 +512,7 @@
       "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md": "aac811eff28a",
       "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md": "e56ff3b67815",
       "content/posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan.md": "81aebb7d0bf3",
-      "content/posts/zi-you-de-ce-bu-zhun.md": "3bab6878c41c",
+      "content/posts/zi-you-de-ce-bu-zhun.md": "2e16acab7774",
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "b28d61994639",
       "content/book/causality.md": "69ab0910af59",
@@ -534,10 +534,10 @@
     },
     "stats": {
       "posts": 507,
-      "edges": 16162,
-      "unique_directed": 7955,
+      "edges": 16180,
+      "unique_directed": 7964,
       "missing_targets": 0,
-      "one_way": 1993,
+      "one_way": 1984,
       "isolated": 0,
       "posts_with_outbound": 507,
       "book_pages": 16,
@@ -1000,9 +1000,9 @@
       "slug": "agency-and-the-pattern",
       "path": "content/posts/agency-and-the-pattern.md",
       "title": "能动性与模式 / Agency and the Pattern",
-      "hash": "b02ee5b125ec",
+      "hash": "aef4b85afb54",
       "in_degree": 23,
-      "out_degree": 27,
+      "out_degree": 28,
       "links_out": [
         "silicon-oracles-and-the-asymmetry-of-consequence",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -1010,6 +1010,7 @@
         "the-comparison-that-relocates-the-cause",
         "claudes-constitution-analysis",
         "the-imagining-of-ai-risk",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "the-causal-overstep-of-observation-and-the-first-person-surplus",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "the-average-is-residue-not-the-engine",
@@ -2754,9 +2755,9 @@
       "slug": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "path": "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md",
       "title": "确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism",
-      "hash": "8bf38d21adea",
+      "hash": "ce74f2cea229",
       "in_degree": 22,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "fixed-by-nothing",
@@ -2770,6 +2771,7 @@
         "the-power-law-of-surrendered-agency",
         "when-electrons-think",
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "the-illusion-of-the-shared-sandbox",
         "the-residue-and-the-free-variable",
         "your-codebase-is-memory"
@@ -2999,11 +3001,12 @@
       "slug": "emotional-support-as-causal-interference",
       "path": "content/posts/emotional-support-as-causal-interference.md",
       "title": "作为因果干扰的情感支持 / Emotional Support as Causal Interference",
-      "hash": "cbe14f83121f",
+      "hash": "079609ff5b17",
       "in_degree": 11,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "your-codebase-is-memory",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "when-need-stops-being-the-measure",
         "growing-the-solver-not-solving-the-child",
         "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
@@ -3827,12 +3830,13 @@
       "slug": "growing-the-solver-not-solving-the-child",
       "path": "content/posts/growing-the-solver-not-solving-the-child.md",
       "title": "让解决者生长，而非解决孩子 / Growing the Solver, Not Solving the Child",
-      "hash": "6ca985c7f4ab",
+      "hash": "96eec7850d9f",
       "in_degree": 7,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "guidance-is-not-ownership",
         "what-works-is-the-belief",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "rebellion-as-symptom-not-property",
         "every-limitation-is-self-limitation",
         "restriction-is-a-selective-tax",
@@ -4158,9 +4162,9 @@
       "slug": "how-belief-actually-changes",
       "path": "content/posts/how-belief-actually-changes.md",
       "title": "信念如何真正改变 / How Belief Actually Changes",
-      "hash": "31e478bf2076",
+      "hash": "51b00d5c3309",
       "in_degree": 32,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
         "the-strongest-belief-of-the-mind",
@@ -4172,6 +4176,7 @@
         "filling-in-in-perception-and-the-single-center-that-steps-out",
         "causality-all-the-way",
         "when-the-effect-authors-the-frame",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "how-to-fix-your-whole-life-in-one-split-second",
         "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "openness-is-consistency",
@@ -4676,9 +4681,9 @@
       "slug": "irreducible-causality-and-downstream-symptoms",
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
-      "hash": "d2e95ec294f5",
+      "hash": "a3200f9c04b5",
       "in_degree": 12,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
@@ -4690,6 +4695,7 @@
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-summary-first-reversal-and-the-command-of-yields",
         "surplus-local-gradients-and-moral-compensation",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "symptom-and-cause-in-the-narratives-of-progress",
         "what-works-is-the-belief",
         "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
@@ -6440,9 +6446,9 @@
       "slug": "present-contact-and-the-obscuration-of-desired-feeling",
       "path": "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md",
       "title": "现成接触的因果先验与期望感受的倒置遮蔽 / Present Contact as Causal Prior and the Obscuration of Desired Feeling",
-      "hash": "a1699ee644b4",
+      "hash": "81ff4a928ccc",
       "in_degree": 7,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination",
         "the-grammar-of-finding-and-the-fading-observer",
@@ -6450,6 +6456,7 @@
         "the-form-of-enlightenment-and-the-inversion-of-gates",
         "happiness-is-the-relation-of-desire-to-state",
         "the-blind-spot-of-the-frame",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "the-summary-first-reversal-and-the-command-of-yields",
         "the-irreducible-observer",
         "payoff-as-precondition-and-the-reversal-of-causal-direction",
@@ -10532,7 +10539,7 @@
       "path": "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md",
       "title": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables",
       "hash": "4847478ffd06",
-      "in_degree": 0,
+      "in_degree": 9,
       "out_degree": 13,
       "links_out": [
         "the-source-of-shared-change",
@@ -12888,14 +12895,15 @@
       "slug": "the-source-of-shared-change",
       "path": "content/posts/the-source-of-shared-change.md",
       "title": "共同改变的本源 / The Source of Shared Change",
-      "hash": "0e16cff323ec",
+      "hash": "9c7d837a77b7",
       "in_degree": 28,
-      "out_degree": 28,
+      "out_degree": 29,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
         "mei-you-pu-du-zhi-you-zi-du",
         "advocating-openness-of-others-is-a-desire-for-closure-of-the-self",
         "filling-in-in-perception-and-the-single-center-that-steps-out",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "the-coordinators-category-error",
         "individual-choices-as-the-only-causal-levers",
         "price-as-utterance-understanding-as-trade",
@@ -14674,9 +14682,9 @@
       "slug": "zi-you-de-ce-bu-zhun",
       "path": "content/posts/zi-you-de-ce-bu-zhun.md",
       "title": "自由的测不准 / The Uncertainty of Freedom",
-      "hash": "3bab6878c41c",
+      "hash": "2e16acab7774",
       "in_degree": 22,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "causality-all-the-way",
         "the-closed-loop-of-representation",
@@ -14685,6 +14693,7 @@
         "the-bank-shot-and-the-magic-trick",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "what-information-is",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
         "your-codebase-is-memory",
         "hierarchy-from-individual-difference",
@@ -16984,6 +16993,18 @@
       "to": "the-imagining-of-ai-risk",
       "rel": "points_to",
       "label": "The Imagining of AI Risk"
+    },
+    {
+      "from": "agency-and-the-pattern",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "agency-and-the-pattern",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "agency-and-the-pattern",
@@ -29467,9 +29488,21 @@
     },
     {
       "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "to": "the-illusion-of-the-shared-sandbox",
       "rel": "points_to",
       "label": "共享沙盒的幻象"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -30832,6 +30865,18 @@
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "emotional-support-as-causal-interference",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "emotional-support-as-causal-interference",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "emotional-support-as-causal-interference",
@@ -36217,6 +36262,12 @@
     },
     {
       "from": "growing-the-solver-not-solving-the-child",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "growing-the-solver-not-solving-the-child",
       "to": "rebellion-as-symptom-not-property",
       "rel": "points_to",
       "label": "叛逆是症状而非属性"
@@ -36226,6 +36277,12 @@
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "What Works Is the Belief"
+    },
+    {
+      "from": "growing-the-solver-not-solving-the-child",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "growing-the-solver-not-solving-the-child",
@@ -38443,6 +38500,12 @@
     },
     {
       "from": "how-belief-actually-changes",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "how-belief-actually-changes",
       "to": "how-to-fix-your-whole-life-in-one-split-second",
       "rel": "points_to",
       "label": "如何在一瞬间修正你的整个人生"
@@ -38452,6 +38515,12 @@
       "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
       "rel": "points_to",
       "label": "真理的内部冲突与框架的延展"
+    },
+    {
+      "from": "how-belief-actually-changes",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "how-belief-actually-changes",
@@ -42535,9 +42604,21 @@
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "进步叙事中的症候与原因"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
@@ -55321,9 +55402,21 @@
     },
     {
       "from": "present-contact-and-the-obscuration-of-desired-feeling",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "present-contact-and-the-obscuration-of-desired-feeling",
       "to": "the-blind-spot-of-the-frame",
       "rel": "points_to",
       "label": "The Blind Spot of the Frame"
+    },
+    {
+      "from": "present-contact-and-the-obscuration-of-desired-feeling",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "present-contact-and-the-obscuration-of-desired-feeling",
@@ -98695,6 +98788,12 @@
     },
     {
       "from": "the-source-of-shared-change",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "the-source-of-shared-change",
       "to": "reality-is-the-minds-ongoing-realization",
       "rel": "points_to",
       "label": "Reality Is the Mind's Ongoing Realization"
@@ -98716,6 +98815,12 @@
       "to": "filling-in-in-perception-and-the-single-center-that-steps-out",
       "rel": "points_to",
       "label": "Filling-In in Perception and the Single Center That Steps Out"
+    },
+    {
+      "from": "the-source-of-shared-change",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "the-source-of-shared-change",
@@ -111244,6 +111349,18 @@
       "to": "what-information-is",
       "rel": "points_to",
       "label": "What Information Is"
+    },
+    {
+      "from": "zi-you-de-ce-bu-zhun",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "zi-you-de-ce-bu-zhun",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
     },
     {
       "from": "zi-you-de-ce-bu-zhun",
