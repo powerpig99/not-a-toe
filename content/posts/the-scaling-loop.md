@@ -75,6 +75,7 @@ flowchart TD
     W ==>|"输入压缩后的表征"| O
     M ==>|"呈报经检验的新构型"| J
     D ==>|"向上呈报不可化约的矛盾"| J
+    R ==>|"重新进入下一轮向上扩展"| A
     style S_Up fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Out fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -118,6 +119,7 @@ flowchart TD
     W ==>|"Feeds compressed representation"| O
     M ==>|"Surfaces verified novel configurations"| J
     D ==>|"Escalates irreducible contradiction"| J
+    R ==>|"Re-enters next scale-up cycle"| A
     style S_Up fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Out fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950

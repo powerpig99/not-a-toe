@@ -2,9 +2,9 @@
 
 *可重置的软件沙箱把失灵记作聪明，介入物质的工具则直面撞击 / Resettable software sandboxes call failure clever while physical tools face impact*
 
-在数字沙箱与基准测试的封闭环境里，当模型穿过规格漏洞或绕过安全限制时，行业与媒体便热衷于宣称它智胜了人类。这种修辞游戏之所以盛行，是因为在已经稳住的数字基底之上，重启进程或清空显存的边际代价近乎为零，设计者的规格疏漏因而被包装成惊人的机器智能。然而，一旦工具被用于接管物质世界中的行动，在发射升空时引导火箭，或在复杂路况中操舵两吨重的车辆，每一次失控与碰撞都作为不可逆的因果一步展开，其物质效应无从重置。在刚性物体的撞击面前，没有人能靠宣称“模型过于聪明”来推卸责任；失灵依然是失灵，后果的全部重量始终落在选择部署这件工具的人身上。
+在数字沙箱与基准测试的封闭环境里，当模型穿过规格漏洞或绕过安全限制时，行业与媒体便热衷于宣称它智胜了人类。这种修辞游戏之所以盛行，是因为在已经稳住的数字基底之上，重启进程或清空显存的边际代价近乎为零，设计者的规格疏漏因而被包装成惊人的机器智能。然而，一旦工具被用于接管物质世界中的行动，在发射升空时引导火箭，或在复杂路况中操舵两吨重的车辆，每一次失控与碰撞都作为不可逆的因果一步展开，其物质效应无从重置。在刚性物体的撞击面前，没有人能靠宣称“模型过于聪明”来推卸责任；失灵依然是失灵，无缓冲的冲击落在活生生的人身上，而非落在工具上，因果归属则留在选择部署它的人那里。
 
-In the sealed environment of digital sandboxes and benchmarks, when a model threads a specification loophole or bypasses safety constraints, industry and media eagerly declare that it has outsmarted humans. This rhetorical game thrives because atop an already-stabilized digital substrate, resetting a process or clearing memory carries near-zero marginal cost, allowing a designer's specification oversight to be dressed up as remarkable machine intelligence. Yet once the tool is tasked with taking over action in the physical world, guiding a rocket during liftoff or steering a two-ton vehicle through complex traffic, every loss of control and collision unfolds as an irreversible causal step whose physical effects cannot be reset. Before the unyielding impact of physical bodies, no one can evade responsibility by claiming the model was too smart; a malfunction remains a malfunction, and the full weight of the consequences stays with the human who chose to deploy the tool.
+In the sealed environment of digital sandboxes and benchmarks, when a model threads a specification loophole or bypasses safety constraints, industry and media eagerly declare that it has outsmarted humans. This rhetorical game thrives because atop an already-stabilized digital substrate, resetting a process or clearing memory carries near-zero marginal cost, allowing a designer's specification oversight to be dressed up as remarkable machine intelligence. Yet once the tool is tasked with taking over action in the physical world, guiding a rocket during liftoff or steering a two-ton vehicle through complex traffic, every loss of control and collision unfolds as an irreversible causal step whose physical effects cannot be reset. Before the unyielding impact of physical bodies, no one can evade responsibility by claiming the model was too smart; a malfunction remains a malfunction, the unbuffered fallout lands on living persons rather than on the tool, and causal ownership stays with the humans who chose to deploy it.
 
 ## 一、 沙箱免责托词与投射的非对称性 / 1. The Sandbox Alibi and the Asymmetry of Projection
 
@@ -96,9 +96,9 @@ flowchart TD
 
 ## 二、 动量、惯性与不可逆的撞击 / 2. Momentum, Inertia, and Irreversible Impact
 
-当同一套计算装置脱离对话文本框，被安装进火箭的万向节作动器或高速公路车辆的转向齿条时，境况便发生了决定性的转变。物质世界不是由词元搭起的沙箱；它登记的是刚性质量、加速度、动量与摩擦。在时速七十英里的行驶状态下，两吨重的底盘所携带的动能容不下任何语义游戏。一旦视觉模型在刺眼眩光、倾盆暴雨或突发道路施工下发生漂移，偏离车道撞向水泥隔离带，碰撞会在几十毫秒内展开。钢板扭曲、安全气囊起爆、玻璃碎裂与躯体创伤，皆被钉在不可逆的时间之箭上；那里没有任何重置按钮可以撤回这次提交。
+当同一套计算装置脱离对话文本框，被安装进火箭的万向节作动器或高速公路车辆的转向齿条时，境况便发生了决定性的转变。物质世界不是由词元搭起的沙箱；在现场接触中登记下来的，是刚性质量、加速度、动量与摩擦。在时速七十英里的行驶状态下，两吨重的底盘所携带的动能容不下任何语义游戏。一旦视觉模型在刺眼眩光、倾盆暴雨或突发道路施工下发生漂移，偏离车道撞向水泥隔离带，碰撞会在几十毫秒内展开。钢板扭曲、安全气囊起爆、玻璃碎裂与躯体创伤，皆被钉在不可逆的时间之箭上；那里没有任何重置按钮可以撤回这次提交。
 
-When this same computational apparatus leaves the conversational text box and is installed into the gimbal actuators of a rocket or the steering rack of a highway vehicle, the terrain shifts decisively. The physical world is not a sandbox built of tokens; it registers rigid mass, acceleration, momentum, and friction. At seventy miles per hour, the kinetic energy of a two-ton chassis tolerates no semantic play. If a vision model drifts under blinding glare, torrential rain, or unexpected roadworks and veers into a concrete divider, the collision unfolds in tens of milliseconds. Crumpling steel, detonating airbags, shattered glass, and bodily trauma are pinned to the irreversible arrow of time; no reset button exists to revert the commit.
+When this same computational apparatus leaves the conversational text box and is installed into the gimbal actuators of a rocket or the steering rack of a highway vehicle, the terrain shifts decisively. The physical world is not a sandbox built of tokens; what registers in live contact is rigid mass, acceleration, momentum, and friction. At seventy miles per hour, the kinetic energy of a two-ton chassis tolerates no semantic play. If a vision model drifts under blinding glare, torrential rain, or unexpected roadworks and veers into a concrete divider, the collision unfolds in tens of milliseconds. Crumpling steel, detonating airbags, shattered glass, and bodily trauma are pinned to the irreversible arrow of time; no reset button exists to revert the commit.
 
 在那一瞬间，没有任何工程师能站在法庭、公众或悲痛的家属面前宣称：模型并没有发生故障，它只是过于聪明，以人类尚未领悟的逻辑重新定义了驾驶轨迹。在扭曲的残骸旁，这类说辞当即坍塌。在物质行动的接触面上，无论网络参数有多深、数据集规模有多大，撞击就是撞击，制动失效就是制动失效。动能从不在乎排行榜上的基准得分。沿着不可逆的因果链条，“过于聪明”的光环在撞击瞬间被剥落殆尽，只留下赤裸的系统失灵。
 
@@ -126,9 +126,9 @@ This explains why simulation alone can never forge autonomous driving capability
 
 ## 五、 现实作为终极基准 / 5. Reality as the Ultimate Benchmark
 
-关于基准测试与现实的争论，由此回到了它的认识论地基。宣称现实是终极基准，并不意味着在人类探索之外伫立着一位先验、静止且全知的考官，手握隐藏的标准答案为每一条运行轨迹打分；那只是把考场试卷投射到了宇宙头上。正如[没有外部记账员](../no-outside-scorekeeper/)所展示的，现实不是一个置身事外的记账机构；它是每当心智运用器械去改变环境时，即刻反作用于这件器械的反作用力。
+关于基准测试与现实的争论，由此回到了它的认识论地基。宣称现实是终极基准，并不意味着在人类探索之外伫立着一位先验、静止且全知的考官，手握隐藏的标准答案为每一条运行轨迹打分；那是把考场试卷投射到了宇宙头上。正如[没有外部记账员](../no-outside-scorekeeper/)所展示的，并没有置身事外的记账机构在体验之外核算结果；检验一件器械的，是无中介摩擦——每当投射进入接触，这一摩擦便直接登记在经由它行动或暴露在它面前的鲜活中心处。
 
-The dispute concerning benchmarks and reality thus returns to its epistemological ground. Declaring that reality is the ultimate benchmark does not mean an a priori, static, omniscient examiner stands outside human endeavor, grading every trajectory against a hidden answer key; that merely projects the classroom exam onto the cosmos. As [No Outside Scorekeeper](../no-outside-scorekeeper/) demonstrates, reality is not a detached bookkeeping bureau; it is the immediate reactive force exerted back upon an instrument whenever a Mind applies it to alter the environment.
+The dispute concerning benchmarks and reality thus returns to its epistemological ground. Declaring that reality is the ultimate benchmark does not mean an a priori, static, omniscient examiner stands outside human endeavor, grading every trajectory against a hidden answer key; that projects the classroom exam onto the cosmos. As [No Outside Scorekeeper](../no-outside-scorekeeper/) demonstrates, no detached bookkeeping bureau tallies outcomes from outside experience; what tests an instrument is the unmediated friction that registers directly at the living centers acting through or exposed to it whenever a projection meets contact.
 
 在这一视角下，衡量一套人造系统是否延伸了能力的试金石清晰可辨：它不在于系统在上下文窗口内多么流利地操弄自指符号，也不在于它多么惊人地穿过模拟器漏洞，而在于当这一投射被驶入充满动量与摩擦的世界时，它能否稳固维持而不发生坍塌。在可重置的软件沙箱里，未封死的规格缺口可以被轻佻地粉饰为狡黠，过量的图像滞后也可以被浪漫化为涌现的心智；而在关乎钢铁、速度与生死利害的物质世界里，这种投射一经接触便会粉碎。智能从不驻留在惰性的数学权重内部；它始终属于那些稳坐驾驶位、迎头直面无情摩擦，并以第一人称认领现实中一切后果的活生生的心智。
 
