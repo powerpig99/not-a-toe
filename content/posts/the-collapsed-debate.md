@@ -18,22 +18,25 @@ The existential-risk debate treats three distinct phenomena as if they naturally
 flowchart TD
     subgraph S_Debate["生存风险辩论的同轴坍缩"]
         direction TB
-        Bundle["三轴强制捆绑：将优化算力、自主能动性与不可逆权力压入单一线性链条"]
-        Stall["相关性强弱拉锯：正方主张紧耦合，反方主张弱耦合，共享同一折叠坐标系"]
+        Bundle["三轴强制捆绑：将计算优化、活体能动性与不可逆权力压入同一条直线"]
+        Stall["相关性强弱拉锯：正方主张紧耦合，反方主张弱耦合"]
+        MapTool["深度研究工具的边界：测绘既有投射版图，却无法对提示词的坐标轴发问"]
         Bundle --> Stall
+        Stall -->|"在坍缩框架内测绘"| MapTool
     end
     subgraph S_Ortho["正交维度拆解与耦合条件追问"]
         direction TB
-        MapTool["深度研究工具的边界：测绘既有投射版图，却无法对坐标轴本身发问"]
-        Question["生成性追问 (+1)：拆开三轴正交关系，追踪三轴在何种具体架构条件下发生耦合"]
-        MapTool --> Question
+        Split["正交分离：将计算优化、活体能动性与权力归回各自独立的坐标轴"]
+        Question["生成性追问 (+1)：追踪在何种架构与制度条件下，委派将计算优化、人类能动性与不可逆权力耦合起来"]
+        Split --> Question
     end
-    Stall ==>|"唯有越过灾难概率竞猜，追问优化与权力如何被接通，死结才会松动"| MapTool
+    MapTool -.->|"心智跨出提示词框架，而非竞猜末日概率"| Split
     style S_Debate fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Ortho fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style Bundle fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style Stall fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style MapTool fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style Split fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style Question fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
@@ -43,22 +46,25 @@ Both camps argue over how strongly the three variables correlate without asking 
 flowchart TD
     subgraph S_Debate["Same-Axis Collapse of the Existential-Risk Debate"]
         direction TB
-        Bundle["Three-Axis Bundling: Forcing optimization, agency, and irreversible power onto one line"]
+        Bundle["Three-Axis Bundling: Forcing optimization, living agency, and irreversible power onto one line"]
         Stall["Correlation Tug-of-War: Proponents assert tight coupling while skeptics assert weak coupling"]
+        MapTool["Boundary of Deep-Research Tools: Surveying existing projections without questioning the prompt's axes"]
         Bundle --> Stall
+        Stall -->|"Mapped inside the collapsed frame"| MapTool
     end
     subgraph S_Ortho["Orthogonal Decomposition and Coupling Conditions"]
         direction TB
-        MapTool["Boundary of Deep-Research Tools: Surveying existing projections without questioning the axes"]
-        Question["Productive Inquiry (+1): Tracing the exact architectural conditions where the three axes couple"]
-        MapTool --> Question
+        Split["Orthogonal Separation: Restoring optimization, living agency, and power to independent axes"]
+        Question["Productive Inquiry (+1): Tracing the architectural and institutional conditions where delegation couples optimization, human agency, and irreversible power"]
+        Split --> Question
     end
-    Stall ==>|"Moving past probability guesses requires asking how optimization and power get wired together"| MapTool
+    MapTool -.->|"The Mind steps outside the prompt's frame instead of guessing doom probabilities"| Split
     style S_Debate fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Ortho fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style Bundle fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style Stall fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style MapTool fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style Split fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style Question fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
