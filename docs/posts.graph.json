@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-10T23:58:13.763Z",
+    "generated_at": "2026-12-11T00:09:21.421Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -174,7 +174,7 @@
       "content/posts/no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind.md": "bc72af5cb77a",
       "content/posts/no-outside-scorekeeper.md": "54ba6def70e5",
       "content/posts/no-system-can-be-kept-closed.md": "da575ebd8a52",
-      "content/posts/nobody-has-seen-anything-yet.md": "5377d3f316a2",
+      "content/posts/nobody-has-seen-anything-yet.md": "0592ffe11198",
       "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md": "364e8a906439",
       "content/posts/not-a-theory-of-everything.md": "5795d76570b4",
       "content/posts/not-a-toe-rewrite.md": "ba906b4a4ad1",
@@ -533,10 +533,10 @@
     },
     "stats": {
       "posts": 506,
-      "edges": 16122,
-      "unique_directed": 7936,
+      "edges": 16124,
+      "unique_directed": 7937,
       "missing_targets": 0,
-      "one_way": 1976,
+      "one_way": 1977,
       "isolated": 0,
       "posts_with_outbound": 506,
       "book_pages": 16,
@@ -4402,7 +4402,7 @@
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
       "hash": "571f3ec11e38",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 25,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
@@ -5437,12 +5437,13 @@
       "slug": "nobody-has-seen-anything-yet",
       "path": "content/posts/nobody-has-seen-anything-yet.md",
       "title": "还没有人见过任何东西 / Nobody Has Seen Anything Yet",
-      "hash": "5377d3f316a2",
+      "hash": "0592ffe11198",
       "in_degree": 1,
-      "out_degree": 4,
+      "out_degree": 5,
       "links_out": [
         "selection-contradiction-and-open-reality",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
+        "infinity-within-the-seat",
         "shared-consciousness-is-intersecting-individualities",
         "your-codebase-is-memory"
       ]
@@ -47831,9 +47832,21 @@
     },
     {
       "from": "nobody-has-seen-anything-yet",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "座位之内的无限进程"
+    },
+    {
+      "from": "nobody-has-seen-anything-yet",
       "to": "shared-consciousness-is-intersecting-individualities",
       "rel": "points_to",
       "label": "共享意识是个体性的交集"
+    },
+    {
+      "from": "nobody-has-seen-anything-yet",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "Infinity Within the Seat"
     },
     {
       "from": "nobody-has-seen-anything-yet",

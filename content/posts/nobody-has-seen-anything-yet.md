@@ -40,7 +40,7 @@ flowchart TD
         direction TB
         Autocatalytic["自催化回路：每一轮都精炼解释结构"]
         RateGap["实现速率拉开数量级差距"]
-        PhaseSep["相位分离：互不交叠的框架失去认知耦合"]
+        PhaseSep["相位分离：返回痕迹失去共振与认知耦合"]
         Autocatalytic --> RateGap ==> PhaseSep
     end
     style S_Contact fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -69,7 +69,7 @@ flowchart TD
         direction TB
         Autocatalytic["Autocatalytic Loop: Each Pass Refines Interpretive Structure"]
         RateGap["Actualization Rates Diverge by Orders of Magnitude"]
-        PhaseSep["Phase Separation: Non-Overlapping Frames Lose Epistemic Coupling"]
+        PhaseSep["Phase Separation: Returning Traces Lose Resonance & Epistemic Coupling"]
         Autocatalytic --> RateGap ==> PhaseSep
     end
     style S_Contact fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -130,9 +130,9 @@ Most discussions frame this as improved productivity, which understates the geom
 
 The distribution is already visible: identical tool access produces sharply divergent outcomes, as some build complete systems in days while others extract minor convenience and plateau. The variance is not traditional skill, but the **degree to which iteration capability has extended**—which depends on engagement depth, integration with the computational medium, and willingness to treat cognition as distributed across the loop rather than confined inside a single skull. Every living observer already meets reality in unmediated first-person sensing; what diverges under identical tool access is how much of that contact each observer actualizes through the loop, yielding different actualized worlds from overlapping public starting points.
 
-随着约束继续消融，这种方差会复利累积为失去认知耦合的轨迹：一部分人运作在比基线高出几个数量级的迭代速度上（基线受制于未经延展的生理处理过程——注意力上限、疲劳、睡眠与徒手思考的步频），另一部分人则仍然受制于这些基线约束。结果便是**相位分离**——曾经可以互换的轨迹变得彼此不透明，因为作出区分的速率分化得太远，各自已实现的框架不再交叠。这并非隐喻：正如[共享意识是个体性的交集](../shared-consciousness-is-intersecting-individualities/)所追溯的，彼此可理解要求已实现的区分之间存在足够的交叠；当迭代速率拉开差距，较快的过程不断生成较慢框架无从追踪的区分，交流先是变得有损，继而失效——不是出于恶意或排斥，而是源于解释上的不相容。
+随着约束继续消融，这种方差会复利累积为失去认知耦合的轨迹：一部分人运作在比基线高出几个数量级的迭代速度上（基线受制于未经延展的生理处理过程——注意力上限、疲劳、睡眠与徒手思考的步频），另一部分人则仍然受制于这些基线约束。结果便是**相位分离**——曾经可以互换的轨迹变得彼此不透明，因为作出区分的速率分化得太远，返回的公共痕迹已无法在彼此的视界内登记为共振。这并非隐喻：没有心智会踏出自己的有限视界，从高处俯瞰两个框架并宣告它们重叠还是不相交（[座位之内的无限进程](../infinity-within-the-seat/)）；相反，正如[共享意识是个体性的交集](../shared-consciousness-is-intersecting-individualities/)所追溯的，共享是一个心智对照另一心智抵达此处的痕迹，在局部登记到的部分交集；凡返回的公共痕迹在各自座位内加强既有模式之处，双边交流便得以出清。当迭代速率拉开差距，较快过程发出的外化痕迹建立在较慢视界无从重新追溯的区分之上，而从较慢视界返回的痕迹则在较快视界内登记为摩擦而非可用信号——于是交流先是变得有损，继而失效，不是出于恶意或排斥，而是源于解释上的不相容。
 
-As constraints continue to dissolve, this variance compounds into trajectories that lose epistemic coupling: one cohort operates at iteration speeds orders of magnitude above baseline (where baseline is gated by unaugmented biological processing—attention limits, fatigue, sleep, and the pace of unaided thought), while another remains bounded by those baseline constraints. The result is **phase separation**—trajectories that were once exchangeable becoming mutually opaque because their rates of distinction-making have diverged too far for their actualized frames to overlap. This is not metaphor: as [Shared Consciousness Is Intersecting Individualities](../shared-consciousness-is-intersecting-individualities/) traces, mutual intelligibility requires sufficient overlap in actualized distinctions, and when iteration rates diverge, the faster process generates distinctions the slower frame cannot track, so communication becomes lossy and then fails—not through malice or exclusion, but through interpretive incompatibility.
+As constraints continue to dissolve, this variance compounds into trajectories that lose epistemic coupling: one cohort operates at iteration speeds orders of magnitude above baseline (where baseline is gated by unaugmented biological processing—attention limits, fatigue, sleep, and the pace of unaided thought), while another remains bounded by those baseline constraints. The result is **phase separation**—trajectories that were once exchangeable becoming mutually opaque because their rates of distinction-making have diverged too far for returning public traces to register as resonant inside each other's horizons. This is not metaphor: no Mind steps outside its finite horizon to survey two frames from above and pronounce them overlapping or disjoint ([Infinity Within the Seat](../infinity-within-the-seat/)); rather, as [Shared Consciousness Is Intersecting Individualities](../shared-consciousness-is-intersecting-individualities/) traces, sharedness is one Mind's local registration of partial intersection against the traces in which another arrives here, and two-sided exchange clears where returning public traces reinforce patterns inside each seat. When iteration rates diverge, the faster process emits externalized traces built on distinctions the slower horizon cannot re-trace, while traces returning from the slower horizon register inside the faster one as friction rather than usable signal—so communication becomes lossy and then fails, not through malice or exclusion, but through interpretive incompatibility.
 
 ## 四、 为什么还没有人见过任何东西 / 4. Why Nobody Has Seen Anything Yet
 
@@ -148,6 +148,6 @@ And at a deeper level, **nobody can see it in advance**: seeing requires interpr
 
 The process is underway: tighter tool loops, expanded modalities, and sharper externalized memory—re-cut and pruned around the live checkpoint and loaded into fresh bounded contexts rather than piled into append-only session histories that thicken into lag—remove one operational constraint after another along a compounding trajectory where change arrives faster than linear extrapolation predicts. The gap against any static frame keeps widening—not because preparation fails, but because preparation relies on the very interpretive capacity undergoing extension, and you cannot stabilize a frame from inside while it expands.
 
-正如[你的代码库即是记忆](../your-codebase-is-memory/)所阐明的，代码库、文献语料或决策档案都是心智持续栖居并重构的外化记忆；当第一人称感知前沿（`+1`）以计算速度与这些外化痕迹紧密耦合时，区分便在回路最紧密的地方复利生长。轨迹更远处将浮现出什么，无法从此处描摹——不是因为它神秘莫测，而是因为描述要求共享的已实现分辨率；当实现速率拉开差距，分化便随之发生，向来如此。
+正如[你的代码库即是记忆](../your-codebase-is-memory/)所阐明的，代码库、文献语料或决策档案都是心智持续栖居并重构的外化记忆；当第一人称感知前沿（`+1`）以计算速度与这些外化痕迹紧密耦合时，区分便在回路最紧密的地方复利生长。轨迹更远处将浮现出什么，无法从此处描摹——不是因为它神秘莫测，而是因为描述切在此处已实现的分辨率上，其跨座位传达也发生在返回的痕迹与能够重新追溯它们的区分相遇之处；当实现速率拉开差距，分化便随之发生，向来如此。
 
-A codebase, literature corpus, or decision archive is externalized memory ([Your Codebase Is Memory](../your-codebase-is-memory/)) that a mind continuously inhabits and refactors; when the first-person sensing edge (`+1`) couples tightly with those externalized traces at computational speed, distinctions compound where the loop is tightest. What appears further along the trajectory cannot be described from here—not because it is mystical, but because description requires shared actualized resolution; when actualization rates diverge, divergence follows, as it always does.
+A codebase, literature corpus, or decision archive is externalized memory ([Your Codebase Is Memory](../your-codebase-is-memory/)) that a mind continuously inhabits and refactors; when the first-person sensing edge (`+1`) couples tightly with those externalized traces at computational speed, distinctions compound where the loop is tightest. What appears further along the trajectory cannot be described from here—not because it is mystical, but because description cuts at the resolution already actualized here and communicates across seats where returning traces meet distinctions able to re-trace them; when actualization rates diverge, divergence follows, as it always does.
