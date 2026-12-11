@@ -1,6 +1,6 @@
 # 物理即定律的迷思 / The Myth of Physics Is the Law
 
-*物理定律是跨心智保持不变的宏观现象，而非先于心智的宇宙立法者 / Physical law is a macroscopic invariance across minds, not a prior legislator*
+*物理定律记录的，是在每个心智内部经反复摩擦而稳定、并由回返的公共痕迹强化的模式；它并非先在的立法者 / Physical law records patterns stabilized inside each Mind across recurring friction and reinforced through returning public traces; it is not a prior legislator*
 
 物理学是一门关于测量与不变性的精密学科：它的方程记录了不同观察者在特定实验约束下能够稳定复现的宏观关系，在工程建造、轨道计算与受控实验内具有无可替代的效用。它的不完备始于把这套成功的测量记录倒置为先于观察者的宇宙立法者——当人们宣称“物理学才是定律，其余皆是建议”时，便把从特定割点提取出的形式模型当成了支配一切未发生现实的封闭剧本。
 

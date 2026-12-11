@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T00:36:07.185Z",
+    "generated_at": "2026-12-11T00:54:54.712Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -525,7 +525,7 @@
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "fac18ff44aa3",
       "content/book/morality.md": "6649328334d6",
-      "content/book/physics.md": "b384d528db61",
+      "content/book/physics.md": "9a7464e7e99b",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "65eb8cdf1283",
       "content/book/success-and-the-self.md": "0eac71cda038",
@@ -111600,7 +111600,7 @@
         "slug": "physics",
         "path": "content/book/physics.md",
         "title": "物理即定律的迷思 / The Myth of Physics Is the Law",
-        "hash": "b384d528db61",
+        "hash": "9a7464e7e99b",
         "out_degree": 24
       },
       {
