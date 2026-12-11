@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-11T06:11:39.675Z",
+    "generated_at": "2026-12-11T07:58:00.260Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -324,7 +324,7 @@
       "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "4b3bad1d2784",
       "content/posts/the-frontier-lifts-the-floor.md": "8523db4e9fa6",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
-      "content/posts/the-functionalism-no-functionalist-can-hold.md": "948310ec4da0",
+      "content/posts/the-functionalism-no-functionalist-can-hold.md": "ce9d221bd597",
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
       "content/posts/the-generative-contradiction.md": "3b39d0a43e8c",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "6b2acd578ca4",
@@ -518,7 +518,7 @@
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "fbc76d97877e",
       "content/book/economics.md": "f376429a3809",
-      "content/book/index-of-premises.md": "32cd677a0e29",
+      "content/book/index-of-premises.md": "dfd4324c5265",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -534,14 +534,14 @@
     },
     "stats": {
       "posts": 507,
-      "edges": 16154,
-      "unique_directed": 7952,
+      "edges": 16162,
+      "unique_directed": 7955,
       "missing_targets": 0,
-      "one_way": 1992,
+      "one_way": 1993,
       "isolated": 0,
       "posts_with_outbound": 507,
       "book_pages": 16,
-      "book_edges": 1990,
+      "book_edges": 1993,
       "posts_reached_by_book": 507
     }
   },
@@ -719,7 +719,7 @@
       "path": "content/posts/a-creation-cannot-replace-its-source.md",
       "title": "造物无法取代其源头 / A Creation Cannot Replace Its Source",
       "hash": "e74c92e3646c",
-      "in_degree": 34,
+      "in_degree": 35,
       "out_degree": 42,
       "links_out": [
         "closed-reality-in-benchmark-maxing",
@@ -1609,7 +1609,7 @@
       "path": "content/posts/carbon-form-as-residual-path-silicon-as-extension.md",
       "title": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension",
       "hash": "e7de4f7531e7",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 19,
       "links_out": [
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -1742,7 +1742,7 @@
       "path": "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md",
       "title": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere",
       "hash": "ce162311c7cf",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 23,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
@@ -9675,18 +9675,21 @@
       "slug": "the-functionalism-no-functionalist-can-hold",
       "path": "content/posts/the-functionalism-no-functionalist-can-hold.md",
       "title": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold",
-      "hash": "948310ec4da0",
+      "hash": "ce9d221bd597",
       "in_degree": 16,
-      "out_degree": 11,
+      "out_degree": 14,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
         "equal-unobservability-does-not-yield-equivalence",
+        "carbon-form-as-residual-path-silicon-as-extension",
+        "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "the-irreducible-observer",
         "consciousness-never-appears-as-data-among-data",
         "what-hinton-failed-to-understand",
         "the-scaffolding-we-forget",
         "the-flight-analogy-leaves-the-mind-untouched",
+        "a-creation-cannot-replace-its-source",
         "the-presumption-of-agi-and-the-view-from-outside",
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "your-codebase-is-memory"
@@ -76900,6 +76903,30 @@
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "碳形式作为残径，硅作为延伸"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "因果的自反性与物理的无源假定"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "Carbon Form as Residual Path, Silicon as Extension"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "Causality is Irreducible; The Physical is a View from Nowhere"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
       "to": "the-irreducible-observer",
       "rel": "points_to",
       "label": "不可还原的观察者"
@@ -76957,6 +76984,30 @@
       "to": "the-flight-analogy-leaves-the-mind-untouched",
       "rel": "points_to",
       "label": "The Flight Analogy Leaves the Mind Untouched"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "碳形式作为残径，硅作为延伸"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "a-creation-cannot-replace-its-source",
+      "rel": "points_to",
+      "label": "造物无法取代其源头"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "Carbon Form as Residual Path, Silicon as Extension"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "a-creation-cannot-replace-its-source",
+      "rel": "points_to",
+      "label": "A Creation Cannot Replace Its Source"
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
@@ -111710,7 +111761,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "32cd677a0e29",
+        "hash": "dfd4324c5265",
         "out_degree": 507
       },
       {
@@ -113814,6 +113865,24 @@
         "to": "the-unfrictioned-mind-and-borrowed-omnipotence",
         "rel": "collects",
         "label": "未历摩擦的心智与借来的全能 / The Unfrictioned Mind and Borrowed Omnipotence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-functionalism-no-functionalist-can-hold",
+        "rel": "collects",
+        "label": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "carbon-form-as-residual-path-silicon-as-extension",
+        "rel": "collects",
+        "label": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+        "rel": "collects",
+        "label": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere"
       },
       {
         "from": "book:index-of-premises",
