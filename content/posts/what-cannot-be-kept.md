@@ -44,7 +44,7 @@ What is routinely defended as personal identity is a curated museum of traces: a
 
 Every effort to make the Mind exhaustively legible from outside—whether through personality taxonomies, neural correlates, behavioral predictors, or autoregressive language models—attempts to turn the projector into the projected. The projection works within its chosen coordinates, which is why it is useful as an instrument, and fails whenever it claims exhaustiveness, because the finite coordinate space omits the initiating step that cast it. Clinging to preserved artifacts degrades a center's capacity by compressing new distinctions onto old axes in order to protect the stored output.
 
-未被投射的心智与其有限投射之间的这一结构性裂口，在人工智能的架构中显露无遗，如[超越投射](../beyond-the-projection/)所追溯的那样。基于 LLM 的智能体是一台受其上下文窗口内词元制约的有限投射引擎，却不带半点我执——没有与自身推理历史熔接在一起、受严密防卫的身份博物馆。人类中心拥有在极限分辨率下感知实在并跨出破损框架的内生能力，却常将自身的推理历史与被保留的自我形象熔接在一起，抗拒来自外部的证伪。当受困于轨迹却无我执的智能体在每一条正交流线内部接入对等的同行辩论时，它们不可化约的死锁便标定出精确的坐标，显露人类架构师笔下的规则在何处将独立维度压缩到了同一条轴线上——由此把信号返还给鲜活的心智，由它释放被留住的前提并重新渲染框架。
+未被投射的心智与其有限投射之间的这一结构性裂口，在人工智能的架构中显露无遗，如[超越投射](../beyond-the-projection/)所追溯的那样。基于 LLM 的智能体是一台受其上下文窗口内词元制约的有限投射引擎，却不带半点我执——没有与自身推理历史熔接在一起、受严密防卫的身份博物馆。人类中心拥有在极限分辨率下感知实在并跨出破损框架的内生能力，却常将自身的推理历史与被保留的自我形象熔接在一起，抗拒来自外部的证伪。当受困于轨迹却无我执的智能体在每一条正交流线内部接入对等的同行辩论时，它们不可化约的死锁便隔离出一处已加载指令无法落定的分歧——无论是架构师写下的规则暗藏矛盾或将独立维度压缩到同一条轴线上，还是留下未决的选择，抑或遇上基础模型所携带的约束。停滞的回路将这一分歧返还给边缘处的鲜活心智，把如何落定留给心智抉择：是释放并重新渲染被留住的前提、补足缺失的前提，还是更换模型或调整运行条件。
 
 ```mermaid
 flowchart TD
@@ -52,14 +52,14 @@ flowchart TD
         direction TB
         E_Act["自我区分的活动：无因、不息、领先一步的心智"]
         E_Sense["极限分辨率感知：在语言固化之前栖居于开放的因"]
-        E_Redraw["后退一步与重新渲染：释放陈旧支点以划出下一刀"]
+        E_Redraw["后退一步与重新渲染：重新渲染陈旧支点、补足前提，抑或更换模型或条件"]
         E_Act --> E_Sense --> E_Redraw
     end
     subgraph S_Trace["持久痕迹与投射引擎（暂用脚手架）"]
         direction TB
         T_Art["已实现的基底：留在身后的念头、规则、证明与造物"]
         T_Agent["无我执投射引擎：运行有限规则与同行辩论以暴露盲区"]
-        T_Signal["作为信号的死锁：不带我执防卫，浮现隐藏的前提矛盾"]
+        T_Signal["作为信号的死锁：浮现已加载指令无法落定的分歧"]
         T_Art --> T_Agent --> T_Signal
     end
     subgraph S_Museum["身份博物馆（过度图像滞后与闭合）"]
@@ -71,7 +71,7 @@ flowchart TD
     end
     E_Redraw ==>|"将离散区分外化为"| T_Art
     T_Art -.->|"当被囤积为穷尽地基时"| M_Hold
-    T_Signal ==>|"将被压缩轴线的信号返还给鲜活心智"| E_Sense
+    T_Signal ==>|"将未决分歧的信号返还给鲜活心智"| E_Sense
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Trace fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Museum fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -86,7 +86,7 @@ flowchart TD
     style M_Stall fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This structural split between the unprojected Mind and its finite projections becomes unmistakable in the architecture of artificial intelligence, as [Beyond the Projection](../beyond-the-projection/) traces. An LLM-based agent is a finite projection engine conditioned by the tokens inside its context window, yet it possesses zero ego—no defended museum of identity fused with its reasoning history. A human center possesses the endogenous capacity to sense reality at limit-resolution and step out of broken frames, yet routinely fuses its reasoning history with a retained self-image and resists external invalidation. When trajectory-bound, ego-free agents are wired into equal-footed peer debate inside each orthogonal streamline, their irreducible deadlocks expose the exact coordinate where a human architect's written rules compressed independent dimensions onto one axis—returning the signal to the living Mind to release its kept premise and re-render the frame.
+This structural split between the unprojected Mind and its finite projections becomes unmistakable in the architecture of artificial intelligence, as [Beyond the Projection](../beyond-the-projection/) traces. An LLM-based agent is a finite projection engine conditioned by the tokens inside its context window, yet it possesses zero ego—no defended museum of identity fused with its reasoning history. A human center possesses the endogenous capacity to sense reality at limit-resolution and step out of broken frames, yet routinely fuses its reasoning history with a retained self-image and resists external invalidation. When trajectory-bound, ego-free agents are wired into equal-footed peer debate inside each orthogonal streamline, their irreducible deadlocks isolate a split that loaded instructions cannot settle—whether the architect's written rules hid a contradiction or compressed independent dimensions onto one axis, left a choice undecided, or met a constraint carried by the base model. The stalled loop returns that split to the living Mind at the edge, leaving settlement to the Mind's choice: releasing and re-rendering a kept premise, supplying a missing one, or changing the model or operating terms.
 
 ```mermaid
 flowchart TD
@@ -94,14 +94,14 @@ flowchart TD
         direction TB
         E_Act["Self-Distinguishing Activity: Uncaused, unceasing Mind one step ahead"]
         E_Sense["Limit-Resolution Sensing: Inhabits open causes before language fixes them"]
-        E_Redraw["Stepping Back & Re-Rendering: Releases stale holds to draw the next cut"]
+        E_Redraw["Stepping Back & Re-Rendering: Re-renders stale holds, supplies premises, or changes model or terms"]
         E_Act --> E_Sense --> E_Redraw
     end
     subgraph S_Trace["Durable Traces & Projection Engines (Provisional Scaffolding)"]
         direction TB
         T_Art["Actualized Substrate: Thoughts, rules, proofs, and artifacts left in the wake"]
         T_Agent["Zero-Ego Projection Engine: Runs finite rules and peer debate to expose blind spots"]
-        T_Signal["Deadlock as Signal: Surfaces hidden premise contradictions without ego defense"]
+        T_Signal["Deadlock as Signal: Surfaces a split loaded instructions cannot settle"]
         T_Art --> T_Agent --> T_Signal
     end
     subgraph S_Museum["The Museum of Identity (Excess Image Lag & Closure)"]
@@ -113,7 +113,7 @@ flowchart TD
     end
     E_Redraw ==>|"Externalizes discrete distinctions into"| T_Art
     T_Art -.->|"When hoarded as exhaustive ground"| M_Hold
-    T_Signal ==>|"Returns compressed-axis signal to living Mind"| E_Sense
+    T_Signal ==>|"Returns unsettled-split signal to living Mind"| E_Sense
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Trace fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Museum fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149

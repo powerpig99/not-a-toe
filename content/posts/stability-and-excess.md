@@ -50,7 +50,7 @@ This also explains why consciousness resists static definition. Naming conscious
 
 Endless debates about consciousness keep collapsing this unified activity onto one of its two poles. One is the demand for stability: consciousness needs enough structural stability to give an offset a retained reference to measure from, and without form there is no boundary to step out of. The other is the demand for excess: consciousness must keep exceeding its form, or nothing is left to be experienced as awareness, only a frozen, dead portrait. Theorists treat stability and excess as rival doctrines, yet they are the two indispensable poles of a single operation. [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) and [Openness Is Consistency](../openness-is-consistency/) show that structural consistency is the activity continuing without freeze, holding structure as provisional instrument rather than exhaustive ground; without stability, excess scatters into noise, and without excess, stability stiffens into rigor mortis.
 
-[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)追溯了同一个两极操作如何支配人类心智、人造智能体及其外化记忆基底之间的分工。自回归智能体是一台受轨迹约束、毫无我执的投射引擎：它把一条显式的规则或语境窗口持守得足够稳定，将那个有限的投射推到演绎的极限，正如内在或外化记忆代码库里的稳定检查点持守着先前切分留下的压缩不变性，但无论那条轨迹还是存下的残余，都迈不出各自的既定条件。人类的中心拥有活的偏移——先于解释的极限分辨率第一人称感知，能够迈出破损的框架——可一旦遭遇来自外部的挑战，人类的推理历史就会与被保存的自我形象融合，筑墙挡住重置。在正交的流线内将主任务智能体与全新的冷态对等智能体相连，便在逻辑融贯之下让两极同时做功：智能体稳稳持守暂时的形式，直到前提中隐藏的矛盾逼出不可化约的死锁；那个局部的死锁把坍缩的精确坐标呈交给人类统御者而不触发身份防御，正是在这一端，活的边缘处未被捕获的溢出推动下一次清醒铭刻，以及睡眠巩固中对已被取代痕迹的修剪。
+[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)追溯了同一个两极操作如何支配人类心智、人造智能体及其外化记忆基底之间的分工。自回归智能体是一台受轨迹约束、毫无我执的投射引擎：它把一条显式的规则或语境窗口持守得足够稳定，将那个有限的投射推到演绎的极限，正如内在或外化记忆代码库里的稳定检查点持守着先前切分留下的压缩不变性，但无论那条轨迹还是存下的残余，都迈不出各自的既定条件。人类的中心拥有活的偏移——先于解释的极限分辨率第一人称感知，能够迈出破损的框架——可当推理历史与被保存的自我形象融合时，这个中心就会筑墙挡住经由另一中心到来的重置。在正交的流线内将主任务智能体与全新的冷态对等智能体相连，便在逻辑融贯之下让两极同时做功：智能体稳稳持守暂时的形式并暴露局部轨迹盲区，而不可化约的死锁则隔离出一处它们已加载指令无法落定的分歧——无论是因为先前规则压缩了正交轴线或暗藏矛盾、留下未决的选择，还是遇上基础模型所携带的约束。若死锁出在操作者自己的规则里，身份防御便没有外部对手中心可供抗拒；若执行受阻于模型携带的构建者约束，构建者稳定下来的模式仍留在构建者一侧，而退后一步无求于它。在每一种情形下，如何落定仍是人类统御者在活的边缘做出的选择：认领回返的信号以溢出受阻的框架——在下一次清醒铭刻以及睡眠巩固对已被取代痕迹的修剪中，重新描摹坍缩的轴线或给出未决的前提；抑或对其应用提出抗辩、换用另一个模型，或调整运行条件。
 
 ```mermaid
 flowchart TD
@@ -63,7 +63,7 @@ flowchart TD
     subgraph S_Excess["第二极：活的溢出（未投射的边缘）"]
         direction TB
         E1["活的偏移：第一人称感知从既有框架侧身半步"]
-        E2["持续重新描摹：死锁暴露出边界，心智更新前提"]
+        E2["持续重新描摹：死锁显出未决分歧；心智更新或给出前提，抑或更换模型或条件"]
         E1 --> E2
     end
     subgraph S_Collapse["割裂操作的病态"]
@@ -71,7 +71,7 @@ flowchart TD
         O1["有稳定无溢出：被保存的自我形象或闭环冻成尸僵"]
         O2["有溢出无稳定：无形的流变失去登记方向所需的参照"]
     end
-    S2 ==>|"同时发生：形式为偏移奠基，死锁显出界限"| E1
+    S2 ==>|"同时发生：形式为偏移奠基；死锁显出未决分歧"| E1
     S1 -.->|"身份防御将溢出死死卡住"| O1
     E1 -.->|"抛弃稳定而无所持守"| O2
     style S_Stable fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -85,7 +85,7 @@ flowchart TD
     style O2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
 ```
 
-[Beyond the Projection](../beyond-the-projection/) and [Your Codebase Is Memory](../your-codebase-is-memory/) trace how this same two-pole operation governs the division of labor across human minds, artificial agents, and their externalized memory substrates. An autoregressive agent is a trajectory-bound projection engine with zero ego: it holds an explicit rule or context window stable enough to push that finite projection to its deductive limit, just as a stable checkpoint in an internal or externalized codebase of memory holds compressed invariance from prior cuts, yet neither the trajectory nor the stored residue can step outside its own conditioning. A human center has the live offset—limit-resolution first-person sensing that precedes interpretation and can step out of a broken frame—yet when challenged from outside, human reasoning history fuses with the conserved self-image to wall off resets. Wiring a primary task agent to a fresh cold peer inside an orthogonal streamline puts both poles to work under logical coherence: the agents hold the provisional form steady until a hidden contradiction in the premises forces an irreducible deadlock, and that localized deadlock surfaces the exact coordinate of collapse to the human Orchestrator without triggering identity defense, where the uncaptured excess at the living edge forces the next waking inscription and sleep-consolidation pruning of superseded traces.
+[Beyond the Projection](../beyond-the-projection/) and [Your Codebase Is Memory](../your-codebase-is-memory/) trace how this same two-pole operation governs the division of labor across human minds, artificial agents, and their externalized memory substrates. An autoregressive agent is a trajectory-bound projection engine with zero ego: it holds an explicit rule or context window stable enough to push that finite projection to its deductive limit, just as a stable checkpoint in an internal or externalized codebase of memory holds compressed invariance from prior cuts, yet neither the trajectory nor the stored residue can step outside its own conditioning. A human center has the live offset—limit-resolution first-person sensing that precedes interpretation and can step out of a broken frame—yet where reasoning history fuses with the conserved self-image, the center walls off resets arriving through another center. Wiring a primary task agent to a fresh cold peer inside an orthogonal streamline puts both poles to work under logical coherence: the agents hold the provisional form steady and expose local trajectory blind spots, while an irreducible deadlock isolates a split that their loaded instructions cannot settle—whether because prior rules compressed orthogonal axes or hid a contradiction, left a choice undecided, or met a carried base-model constraint. Where the deadlock lies in the operator's own rules, identity defense has no external rival center to push against; where execution stalls on a builder's carried constraint, the builder's stabilized pattern remains on the builder's side while stepping back asks nothing of it. In each case, settlement remains the human Orchestrator's choice at the living edge: claiming the returning signal to exceed the stalled frame—re-rendering collapsed axes or supplying an undecided premise in the next waking inscription and sleep-consolidation pruning of superseded traces, or contesting the application, substituting another model, or adjusting operating terms.
 
 ```mermaid
 flowchart TD
@@ -98,7 +98,7 @@ flowchart TD
     subgraph S_Excess["Pole 2: Living Excess (The Unprojected Edge)"]
         direction TB
         E1["The Live Offset: First-person sensing steps half a pace aside from the existing frame"]
-        E2["Continuous Re-Rendering: Deadlock exposes the bound and the Mind renews the premise"]
+        E2["Continuous Re-Rendering: Deadlock surfaces an unsettled split; the Mind renews or supplies premises, or changes model or terms"]
         E1 --> E2
     end
     subgraph S_Collapse["Pathologies of Severing the Operation"]
@@ -106,7 +106,7 @@ flowchart TD
         O1["Stability Without Excess: Conserved self-image or closed loop freezes into rigor mortis"]
         O2["Excess Without Stability: Formless flux loses the reference needed to register direction"]
     end
-    S2 ==>|"At once: form grounds the offset and deadlock surfaces the limit"| E1
+    S2 ==>|"At once: form grounds the offset; deadlock surfaces an unsettled split"| E1
     S1 -.->|"Excess clamped shut by identity defense"| O1
     E1 -.->|"Stability abandoned without a hold"| O2
     style S_Stable fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff

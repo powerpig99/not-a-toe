@@ -30,7 +30,7 @@ Self-distinguishing activity occurs—uncaused, unceasing. Call it the Mind: the
 
 Beneficial unexpected resonance arises inside meetings, routines, family obligations, and fixed commitments just as readily as it arises in empty days, provided no plan is preserved past its step. A conversation that reorganizes a life can land at a scheduled hour, and a collision that opens a new line of work can occur under a standing obligation. What allows discovery is not the deletion of form, but the non-preservation of any reference—including the reference that says "I have no plan"—as a fixed image against which the present must measure itself. [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) traces the same remainder wherever a hold is treated as final: formal structure stays usable as an instrument, while exhaustiveness never travels with it.
 
-每一份日程、承诺，或是刻意立下的不承诺规则，都是从活的心智那超高维意图中切出的有限投射。正如[超越投射](../beyond-the-projection/)在人类与智能体工作流架构中所追溯的，有限投射发挥作用的方式，从不是伪装成无条件的整体，而是沿着既定轨迹运行，直到具体的摩擦或剧本之外的死锁暴露出先前框架压缩现实的精确坐标。当架构师或个人试图靠锁死一条单一规则——哪怕是“不设日历”的规则——来人工设计机缘时，就是错把有限投射当成了边缘处活的统筹者。冻结发现的从来不是赴约本身，而是那条被保留下来的前提，即认定赴约或赴约的缺席本身就是机会的疆域。
+每一份日程、承诺，或是刻意立下的不承诺规则，都是从活的心智那超高维意图中切出的有限投射。正如[超越投射](../beyond-the-projection/)在人类与智能体工作流架构中所追溯的，有限投射发挥作用的方式，从不是伪装成无条件的整体，而是沿着既定轨迹运行，直到具体的摩擦或剧本之外的死锁显出一处当前投射无法落定的分歧——无论是因为先前框架压缩了独立坐标轴、留下未决的选择，还是遇上模型所携带的约束——从而将决断交还给边缘处活的心智，由其重新渲染或给出前提，抑或更换模型或调整运行条件。当架构师或个人试图靠锁死一条单一规则——哪怕是“不设日历”的规则——来人工设计机缘时，就是错把有限投射当成了边缘处活的统筹者。冻结发现的从来不是赴约本身，而是那条被保留下来的前提，即认定赴约或赴约的缺席本身就是机会的疆域。
 
 ```mermaid
 flowchart TD
@@ -45,8 +45,8 @@ flowchart TD
         direction TB
         O_Edge["自我区分的活动：先于任何日程或空白日子的无因边缘"]
         O_Proj["暂时的投射：把承诺、惯例与规则作为工具持有"]
-        O_Fric["剧本之外的摩擦：碰撞与死锁暴露出先前框架的阴影"]
-        O_Step["持续的重新渲染：退回未投射的意图并收窄多余滞后"]
+        O_Fric["剧本之外的摩擦：碰撞与死锁显出当前框架无法落定的分歧"]
+        O_Step["持续的重新渲染：退回未投射的意图，重划或给出前提，抑或变更条件，收窄多余滞后"]
         O_Edge --> O_Proj --> O_Fric --> O_Step
     end
     C_Lag ==>|"看见并放开被保留的无挂碍形象"| O_Edge
@@ -61,7 +61,7 @@ flowchart TD
     style O_Step fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-Every schedule, commitment, or deliberate rule of non-commitment is a finite projection cut from the living Mind's ultra-high-dimensional intent. As [Beyond the Projection](../beyond-the-projection/) traces in the architecture of human and agent workflows, a finite projection does its work not by pretending to be an unconditioned whole, but by running along its defined trajectory until concrete friction or an unscripted deadlock exposes the exact coordinate where the prior framing compressed reality. When an architect or an individual tries to engineer serendipity by locking in a single rule—even the rule of having no calendar—they mistake a finite projection for the living orchestrator at the edge. What freezes discovery is never the appointment itself, but the retained premise that the appointment or its absence is the territory of opportunity.
+Every schedule, commitment, or deliberate rule of non-commitment is a finite projection cut from the living Mind's ultra-high-dimensional intent. As [Beyond the Projection](../beyond-the-projection/) traces in the architecture of human and agent workflows, a finite projection does its work not by pretending to be an unconditioned whole, but by running along its defined trajectory until concrete friction or an unscripted deadlock surfaces a split that the current projection cannot settle—whether because the prior framing compressed independent axes, left a choice undecided, or met a constraint carried by the model—returning the call to the living Mind at the edge to re-render or supply a premise, or to change the model or operating terms. When an architect or an individual tries to engineer serendipity by locking in a single rule—even the rule of having no calendar—they mistake a finite projection for the living orchestrator at the edge. What freezes discovery is never the appointment itself, but the retained premise that the appointment or its absence is the territory of opportunity.
 
 ```mermaid
 flowchart TD
@@ -76,8 +76,8 @@ flowchart TD
         direction TB
         O_Edge["Self-Distinguishing Activity: Uncaused edge prior to any schedule or blank day"]
         O_Proj["Provisional Projections: Commitments, routines, and rules held as instruments"]
-        O_Fric["Unscripted Friction: Collisions and deadlocks expose the shadow of the prior frame"]
-        O_Step["Continuous Re-Rendering: Steps back to unprojected intent and narrows excess lag"]
+        O_Fric["Unscripted Friction: Collisions and deadlocks surface a split the current frame cannot settle"]
+        O_Step["Continuous Re-Rendering: Steps back to unprojected intent to re-draw or supply premises, or change terms, narrowing excess lag"]
         O_Edge --> O_Proj --> O_Fric --> O_Step
     end
     C_Lag ==>|"Seeing and releasing the preserved image of purity"| O_Edge

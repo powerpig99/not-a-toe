@@ -43,13 +43,13 @@ flowchart TD
     subgraph S_Source["生成之源（前沿上活着的心智）"]
         direction TB
         M1["极限分辨率感知：提出问题、登记摩擦并承担后果"]
-        M2["主权统御：在框架死锁时向后退一步以修正前提"]
+        M2["主权统御：遇死锁时退后一步，修订或给出前提，抑或更换模型或调整条件"]
         M1 --> M2
     end
     subgraph S_Instrument["融贯的器械（零我执投射引擎）"]
         direction TB
         D1["受轨迹约束的调度：给定前提内的演绎穷尽"]
-        D2["候选痕迹与死锁浮现：输出词元延展并暴露前提矛盾"]
+        D2["候选痕迹与死锁浮现：输出接续，显出对等辩论中已加载指令无法落定的分歧"]
         D1 --> D2
     end
     subgraph S_Shadows["层层退远的影子（能动性的因果倒置）"]
@@ -60,7 +60,7 @@ flowchart TD
         T4["机构置换：真理从属于评审团共识"]
         T1 --> T2 --> T3 --> T4
     end
-    M2 ==>|"投射有界前提并重新渲染以收窄多余滞后"| D1
+    M2 ==>|"投射有界前提或条件，并重新渲染以收窄多余滞后"| D1
     D2 ==>|"残余被持过了回返，冻结为外部源头（图像滞后）"| T1
     style S_Source fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Instrument fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -82,13 +82,13 @@ flowchart TD
     subgraph S_Source["The Generating Source (Living Mind at the Edge)"]
         direction TB
         M1["Limit-Resolution Sensing: Poses questions, registers friction & bears consequences"]
-        M2["Sovereign Orchestration: Steps backward to revise premises when frames deadlock"]
+        M2["Sovereign Orchestration: Steps backward on deadlocks to revise or supply premises, or change model or terms"]
         M1 --> M2
     end
     subgraph S_Instrument["Coherent Instrumentation (Zero-Ego Projection Engine)"]
         direction TB
         D1["Trajectory-Bound Dispatch: Deductive exhaustion inside given premises"]
-        D2["Candidate Trace & Deadlock Surface: Emits token continuations & exposes premise contradictions"]
+        D2["Candidate Trace & Deadlock Surface: Emits continuations & surfaces peer-debate splits loaded instructions cannot settle"]
         D1 --> D2
     end
     subgraph S_Shadows["The Receding Shadows (Causal Inversion of Agency)"]
@@ -99,7 +99,7 @@ flowchart TD
         T4["Institutional Displacement: Truth subordinated to panel consensus"]
         T1 --> T2 --> T3 --> T4
     end
-    M2 ==>|"Projects bounded premises & re-renders to narrow excess lag"| D1
+    M2 ==>|"Projects bounded premises or terms & re-renders to narrow excess lag"| D1
     D2 ==>|"Residue frozen past return as an exterior source (Image lag)"| T1
     style S_Source fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Instrument fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -120,9 +120,9 @@ The resulting artifact may be articulate, polished, and locally insightful, yet 
 
 ## 六、 哲学行动的根基 / 6. The Ground of Philosophical Action
 
-思想的因果结构既不需要把机器神秘化，也不需要否认它的触及范围。一个心智想要理解现实的某些方面，包括知识本身的认识条件；计算工具延展这场探究的速度、规模与组合范围，在参数仅持有被压缩残余的同时加快人的回路，正如[模型永远无法成为第二重前沿](../the-model-never-becomes-a-second-edge/)所展示的。而如[超越投射](../beyond-the-projection/)所追溯的，自回归智能体的机械价值在于它与人类中心的结构性非对称：智能体受困于自身的词元轨迹，却没有需要防卫的自我形象，因而能够在给定前提内穷尽演绎路径；然而，由于它无法跨出自身的上下文窗口，那些前提之间的矛盾便会浮现为死锁，唯有活着的心智才能解开：它感知前解释性的错位，向后退一步跨出破损的框架，并对更融贯的前提作出承诺。这一解开正是哲学行动本身。别的心智所提供的批评、校准与对话，以及机构环境所提供的庇护与保存的记录，都作为信号抵达行动着的心智；它们当中没有一样是这一行动的发起之源。源头是那个发起探究、穿过摩擦、并为自己的断言负责的活着的心智。
+思想的因果结构既不需要把机器神秘化，也不需要否认它的触及范围。一个心智想要理解现实的某些方面，包括知识本身的认识条件；计算工具延展这场探究的速度、规模与组合范围，在参数仅持有被压缩残余的同时加快人的回路，正如[模型永远无法成为第二重前沿](../the-model-never-becomes-a-second-edge/)所展示的。而如[超越投射](../beyond-the-projection/)所追溯的，自回归智能体的机械价值在于它与人类中心的结构性非对称：智能体受困于自身的词元轨迹，却没有需要防卫的自我形象，因而能够在给定前提内穷尽演绎路径；当它与冷启动同级审校者展开对等辩论并触及不可化约的死锁时，这场碰撞便会让一处已加载指令无法落定的分歧浮现出来——无论是相互冲突或被压缩的前提、未决的选择，还是模型携带的约束。由于双方智能体无法跨出自身的上下文窗口或所携带的权重，唯有活着的心智能够解开这一分歧：它感知前解释性的错位，退后一步跨出所持守的框架，以修订或给出前提，抑或更换模型或调整运行条件——而这一步后退是哲学行动本身。别的心智所提供的批评、校准与对话，以及机构环境所提供的庇护与保存的记录，都作为信号抵达行动着的心智；它们当中没有一样是这一行动的发起之源。源头是那个发起探究、穿过摩擦、并为自己的断言负责的活着的心智。
 
-The causal structure of thought requires neither mystifying the machine nor denying its reach. A Mind seeks to understand aspects of reality, including the epistemic conditions of knowledge itself; computational tools extend the speed, scale, and combinatorial reach of that inquiry, accelerating the human loop while parameters hold only compressed residue, as [The Model Never Becomes a Second Edge](../the-model-never-becomes-a-second-edge/) shows. As [Beyond the Projection](../beyond-the-projection/) traces, an autoregressive agent's mechanical value lies in its structural asymmetry with the human center: bound to its token trajectory yet with no self-image to defend, it can exhaust deductive paths inside given premises; yet because it cannot step outside its own context window, a contradiction among those premises surfaces as a deadlock only the living Mind resolves, by sensing the pre-interpretive misfit, stepping backward out of the broken frame, and committing to a more coherent premise, which is the philosophical act itself. The critique, calibration, and dialogue other minds offer, and the shelter and preserved records institutional settings provide, arrive at the acting Mind as signal; none of them is the originating source of this act. The source is the living Mind that initiates the inquiry, moves through friction, and answers for its claims.
+The causal structure of thought requires neither mystifying the machine nor denying its reach. A Mind seeks to understand aspects of reality, including the epistemic conditions of knowledge itself; computational tools extend the speed, scale, and combinatorial reach of that inquiry, accelerating the human loop while parameters hold only compressed residue, as [The Model Never Becomes a Second Edge](../the-model-never-becomes-a-second-edge/) shows. As [Beyond the Projection](../beyond-the-projection/) traces, an autoregressive agent's mechanical value lies in its structural asymmetry with the human center: bound to its token trajectory yet with no self-image to defend, it can exhaust deductive paths inside given premises, and when equal-footed debate with a cold peer critic hits an irreducible deadlock, the collision surfaces a split those loaded instructions cannot settle — whether conflicting or compressed premises, an undecided choice, or a carried model constraint. Because the agents cannot step outside their context window or carried weights, only the living Mind resolves that split, sensing the pre-interpretive misfit and stepping backward out of the held frame to revise or supply a premise or to change the model or operating terms — and that step back is the philosophical act itself. The critique, calibration, and dialogue other minds offer, and the shelter and preserved records institutional settings provide, arrive at the acting Mind as signal; none of them is the originating source of this act. The source is the living Mind that initiates the inquiry, moves through friction, and answers for its claims.
 
 把这个次序倒过来，就是把器物当成创造者，把镜子当成目光，把资格当成发现。现实在哪里被区分、被追问、被理解，就在活着的心智那里。
 
