@@ -6,7 +6,7 @@
 
 Neuroscience, cognitive science, and functionalism study the mind through third-person observables, neural correlates, and input-output mappings, yielding rich local atlases for clinical diagnosis, neural engineering, and behavioral modeling. Their incompleteness begins when this third-person projection is mistaken for the ground of consciousness itself — every scientific record called "objective data" is already registered within a first-person awareness making distinctions, and any attempt to assemble experience out of subjectless parts leaves out the observer at the starting line.
 
-这里的篇目探讨了意识的难问题、先于解释的感知、自我模型的维护悖论，以及他心推断的非对称性。无论第三人称的脑图谱与意识向量刻画得多么精细，感知者与它所留下的痕迹都无法坍缩为同一物；第一人称视域始终是一切模型的先验现场。
+这里的篇目探讨了意识的难问题、先于解释的感知、自我模型的维护悖论，以及他心推断的非对称性。无论第三人称的脑图谱或激活向量刻画得多么精细，感知者与它所留下的痕迹都无法坍缩为同一物；第一人称视域始终是一切模型的先验现场。
 
 The essays in this part explore the hard problem of consciousness, sensing prior to interpretation, the maintenance paradox of self-models, and the asymmetry of inferring other minds. However finely a third-person brain atlas or activation vector is drawn, the perceiver and the trace it leaves cannot collapse into one; the first-person horizon remains the prior field within which every model appears.
 
