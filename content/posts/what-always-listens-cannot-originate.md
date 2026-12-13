@@ -60,11 +60,11 @@ flowchart TD
     subgraph S_Mind["鲜活的心智（前沿处的内生发起）"]
         direction TB
         H_Sense["极限分辨率感知：在第一人称前沿登记先于解释的摩擦"]
-        H_Break["内生框架重置：从死锁的前提向后退回未投射的意图"]
+        H_Break["内生框架重置：当规则冲突、选择未决或所携带的约束使框架停滞时，向后退回未投射的意图"]
         H_Steer["主权延续：划定边界、调度投射并承担后果"]
         H_Sense --> H_Break --> H_Steer
     end
-    H_Steer ==>|"供给发起前提并消解死锁"| M_Listen
+    H_Steer ==>|"供给或修订前提，抑或更换模型或条件"| M_Listen
     M_Update ==>|"将高密度延续与断层线作为残余浮现"| H_Sense
     style S_Model fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -93,11 +93,11 @@ flowchart TD
     subgraph S_Mind["The Living Mind (Endogenous Origination at the Edge)"]
         direction TB
         H_Sense["Limit-Resolution Sensing: Registers pre-interpretive friction at the first-person edge"]
-        H_Break["Endogenous Frame Reset: Steps backward out of deadlocked premises into unprojected intent"]
+        H_Break["Endogenous Frame Reset: Steps backward into unprojected intent when rules clash, a choice stays undecided, or a carried constraint stalls the frame"]
         H_Steer["Sovereign Continuation: Sets boundaries, dispatches projections, and bears consequences"]
         H_Sense --> H_Break --> H_Steer
     end
-    H_Steer ==>|"Supplies initiating premises and resolves deadlocks"| M_Listen
+    H_Steer ==>|"Supplies or revises premises, or changes model or terms"| M_Listen
     M_Update ==>|"Surfaces dense continuations and fault lines as residue"| H_Sense
     style S_Model fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950

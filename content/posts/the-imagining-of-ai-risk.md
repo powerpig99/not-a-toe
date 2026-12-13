@@ -27,7 +27,7 @@ flowchart TD
         direction TB
         O_Mind["边缘处活的心智：持握动态意图的无因自我区分活动"]
         O_Inst["暂时的威胁器具：在接触之下保持开放的安全论证与边界"]
-        O_Coh["连贯的实现：死锁与失败浮现以重绘前提"]
+        O_Coh["连贯的实现：死锁与失败显露投射无法落定的分歧；心智选择重绘或补足前提，抑或更换模型或变更条件"]
         O_Mind --> O_Inst --> O_Coh
     end
     P_Chain ==>|"松开封闭清单，将位置交还心智"| O_Mind
@@ -56,7 +56,7 @@ flowchart TD
         direction TB
         O_Mind["Living Mind at the Edge: Uncaused self-distinguishing activity holding dynamic intent"]
         O_Inst["Provisional Threat Instrument: Safety cases and boundaries held open under contact"]
-        O_Coh["Coherent Actualization: Deadlocks and failures surface to re-render the premise"]
+        O_Coh["Coherent Actualization: Deadlocks and failures surface splits the projection cannot settle; the Mind chooses to re-render or supply premises, or change model or terms"]
         O_Mind --> O_Inst --> O_Coh
     end
     P_Chain ==>|"Release sealed inventory & restore locus to the Mind"| O_Mind

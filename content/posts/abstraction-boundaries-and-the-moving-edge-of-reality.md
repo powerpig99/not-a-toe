@@ -30,21 +30,21 @@ Knowledge does not float free of the world it describes. It is the activity recu
 
 The informational explains aspects of the physical through this self-referential folding: the activity generating representations of itself through centers complex enough to sustain the recursion. Sense-making is not an external commentary on a finished object; it is further discrete activity inside the field it tracks. The field is informational enough to be partially known and always richer than the knowledge that arises from it. [Openness Is Consistency](../openness-is-consistency/) names the demand: force a finite registration to ground what only continues, and surface contradictions multiply, which is that demand registering itself. [What Information Is](../what-information-is/) carries this further: information is the distinction the Mind registers, not a substrate waiting in the world.
 
-同样的冻结，出现在任何一条成功的技艺界限被当作领域不可商量的结构的地方。一种陈述式的标题格式、一份内部的检查清单，或一种偏好的严谨语域，都是能成全工作的抽象；可一旦被当作可写、可知之物的穷尽根据，它就把一个实际工作中的界限变成了一个本体论的主张。[超越投射](../beyond-the-projection/)在智能体架构中追溯的正是这一几何结构：每一条显式的规则、提示词或上下文窗口，都是活态心智在边缘处投出的有限投影。运行在那条抽象边界之内的演绎智能体，会把这一投影推向其逻辑极限，直到被压缩进同一条规则里的两个独立维度迎头相撞，陷入不可化约的死锁。由于智能体受困于自身的词元轨迹，手里握住的只是被投射出来的残余，它无法走出自身的边界去消解前提矛盾；唯有处于极限分辨率感知中的活态心智，才能退回尚未投射的意图之中，拆开坍缩在一起的维度，重新划定边界。[你的代码库即是记忆](../your-codebase-is-memory/)把这一切口延伸到模型检查点与工程代码库中层叠的残余上：无论是神经网络权重还是代码库中的抽象边界，唯有把依然承重的部分折入当下的检查点，并将已被取代的中间状态——死掉的备份、过时的归档与已完结的工作分支——裁除而非囤积，才能作为有选择的记忆压缩而奏效。仅仅因为“万一用得上”而囤积已被取代的痕迹，是错把未经修剪的仓库当成了完备，这会加深引力井，让昨日的脚手架与活的边缘争夺权重，把后续的推演轨迹拉回陈旧的框架。工具依然可用，穷尽性并不随它而来。
+同样的冻结，出现在任何一条成功的技艺界限被当作领域不可商量的结构的地方。一种陈述式的标题格式、一份内部的检查清单，或一种偏好的严谨语域，都是能成全工作的抽象；可一旦被当作可写、可知之物的穷尽根据，它就把一个实际工作中的界限变成了一个本体论的主张。[超越投射](../beyond-the-projection/)在智能体架构中追溯了这一几何结构：每一条显式的规则、提示词或上下文窗口，都是活态心智在边缘处投出的有限投影。当对等演绎轨迹在那条抽象边界之内运行，把这一投影推向其逻辑极限并撞上不可化约的死锁——无论源于规则中被压缩或相互冲突的正交轴线、未决的选择，还是基础模型携带的约束——任一方智能体都无法走出自身的词元轨迹与投射出的残余，去落定这一分歧。唯有处于极限分辨率感知中的活态心智，才能退回尚未投射的意图之中，选择如何落定：拆开坍缩在一起的维度并重新划定边界，补足前提，抑或更换模型或调整运行条件。[你的代码库即是记忆](../your-codebase-is-memory/)把这一切口延伸到模型检查点与工程代码库中层叠的残余上：无论是神经网络权重还是代码库中的抽象边界，唯有把依然承重的部分折入当下的检查点，并将已被取代的中间状态——死掉的备份、过时的归档与已完结的工作分支——裁除而非囤积，才能作为有选择的记忆压缩而奏效。仅仅因为“万一用得上”而囤积已被取代的痕迹，是错把未经修剪的仓库当成了完备，这会加深引力井，让昨日的脚手架与活的边缘争夺权重，把后续的推演轨迹拉回陈旧的框架。工具依然可用，穷尽性并不随它而来。
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["现实的移动边缘（活态心智）"]
         direction TB
         Sense["极限分辨率感知：在活的边缘处尚未投射的直接接触"]
-        Redraw["从内部退出一步：拆开坍缩的维度并重划界定"]
+        Redraw["从内部退出一步：选择重划边界、补足前提，抑或更换模型或调整条件"]
         Sense --> Redraw
     end
     subgraph S_Bound["有限的抽象边界（有损投影）"]
         direction TB
         Drop["有损压缩：舍弃维度以形成可处理的规则、模型或目录"]
         Run["演绎执行：智能体与模型在边界内推演至极限"]
-        Collide["边界相撞：被塞进同一维度的正交方向陷入死锁"]
+        Collide["边界相撞：已加载边界无法落定分歧而陷入死锁"]
         Drop --> Run --> Collide
     end
     subgraph S_Freeze["本体论冻结（错把目录当成场）"]
@@ -52,7 +52,7 @@ flowchart TD
         Seal["封闭清单主张：把临时残余握持为穷尽的世界"]
     end
     Redraw ==>|"投射临时的脚手架"| Drop
-    Collide ==>|"将前提矛盾呈露给边缘"| Redraw
+    Collide ==>|"将未决分歧呈露给边缘"| Redraw
     Drop -.->|"越过当前步被握持为终局结构"| Seal
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Bound fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -65,21 +65,21 @@ flowchart TD
     style Seal fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-The same freeze appears wherever a successful craft bound is held as the non-negotiable structure of its domain. A declarative title form, a house checklist, or a preferred register of rigor is an abstraction that enables work, yet held as the exhaustive ground of what may be written or known, it turns a practical working limit into an ontological claim. [Beyond the Projection](../beyond-the-projection/) traces this exact geometry in agentic architectures: every explicit rule, prompt, or context window is a finite projection cast by the living Mind at the edge. A deductive agent running inside that abstraction boundary pushes the projection to its logical limit until two independent axes that were compressed into one rule collide in an irreducible deadlock. Because the agent is bound to its token trajectory and holds only projected residue, it cannot step outside its own boundary to resolve the premise contradiction; only the living Mind at limit-resolution sensing can step backward into unprojected intent, separate the collapsed dimensions, and redraw the boundary. [Your Codebase Is Memory](../your-codebase-is-memory/) extends this cut across the stacked residues of model checkpoints and engineering repositories: abstraction boundaries in both neural weights and codebases succeed as selective memory compression only when what still carries load is folded into the present checkpoint and superseded intermediate states—dead backups, obsolete archives, and finished working branches—are pruned rather than hoarded. Hoarding superseded traces out of mere possibility mistakes an unpruned warehouse for completeness, thickening the gravity well so that yesterday's scaffolding competes with the live edge and pulls subsequent trajectories back into stale framings. The instrument stays usable; exhaustiveness does not come with it.
+The same freeze appears wherever a successful craft bound is held as the non-negotiable structure of its domain. A declarative title form, a house checklist, or a preferred register of rigor is an abstraction that enables work, yet held as the exhaustive ground of what may be written or known, it turns a practical working limit into an ontological claim. [Beyond the Projection](../beyond-the-projection/) traces this geometry in agentic architectures: every explicit rule, prompt, or context window is a finite projection cast by the living Mind at the edge. When deductive peer trajectories running inside that abstraction boundary push the projection to its logical limit and hit an irreducible deadlock—whether from orthogonal axes compressed or conflicting in a rule, an undecided choice, or a constraint carried by the base model—neither agent can step outside its token trajectory and projected residue to settle the split. Only the living Mind at limit-resolution sensing can step backward into unprojected intent and choose how to settle it: separating collapsed dimensions and redrawing the boundary, supplying a premise, or changing the model or operating terms. [Your Codebase Is Memory](../your-codebase-is-memory/) extends this cut across the stacked residues of model checkpoints and engineering repositories: abstraction boundaries in both neural weights and codebases succeed as selective memory compression only when what still carries load is folded into the present checkpoint and superseded intermediate states—dead backups, obsolete archives, and finished working branches—are pruned rather than hoarded. Hoarding superseded traces out of mere possibility mistakes an unpruned warehouse for completeness, thickening the gravity well so that yesterday's scaffolding competes with the live edge and pulls subsequent trajectories back into stale framings. The instrument stays usable; exhaustiveness does not come with it.
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["The Moving Edge of Reality (The Living Mind)"]
         direction TB
         Sense["Limit-Resolution Sensing: Unprojected contact at the living edge"]
-        Redraw["Endogenous Stepping-Out: Separates collapsed axes & redraws the bound"]
+        Redraw["Endogenous Stepping-Out: Chooses to redraw bounds, supply premises, or change model or terms"]
         Sense --> Redraw
     end
     subgraph S_Bound["Finite Abstraction Boundary (Lossy Projection)"]
         direction TB
         Drop["Lossy Compression: Drops axes to form a tractable rule, model, or catalogue"]
         Run["Deductive Execution: Agents & models run inside the bound to its limit"]
-        Collide["Boundary Collision: Orthogonal dimensions crammed into one axis deadlock"]
+        Collide["Boundary Collision: Deadlock where loaded bounds cannot settle a split"]
         Drop --> Run --> Collide
     end
     subgraph S_Freeze["Ontological Freeze (Mistaking Catalogue for Field)"]
@@ -87,7 +87,7 @@ flowchart TD
         Seal["Sealed Inventory Claim: Holds temporary residue as the exhaustive world"]
     end
     Redraw ==>|"Projects provisional scaffolding"| Drop
-    Collide ==>|"Surfaces premise contradiction to the edge"| Redraw
+    Collide ==>|"Surfaces unsettled split to the edge"| Redraw
     Drop -.->|"Held past its step as final structure"| Seal
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Bound fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -136,7 +136,7 @@ Mere pursuit of previous positions therefore tends to stay behind. This is not b
 
 Zeno's paradox of Achilles and the tortoise captured an intuition about endless pursuit. Its mathematical resolution treats an infinite series as completable in finite time, under the assumptions of continuous motion and a static course. That resolution is powerful inside its abstracted frame. It does not by itself transfer to a generative process in which the leaders keep lengthening the course.
 
-拿这个数学解法去直接驳斥前沿的动态，就抹掉了成功的抽象与它部分追踪的更丰富现象之间的区别。固定赛道的模型是一次有用的压缩；生成的前沿并不是这个模型在承受负荷，而是活动在重画那条被模型固定住的界限。[生产、消费与心智的区分](../production-consumption-and-the-minds-distinction/)在最小的形式层面做了同一次拒绝：在一个封闭的一位寄存器里，1 + 1 溢出为 0，新的区分被边界抹去；登记保持开放时，1 + 1 得 2。级数在固定赛道上走完，一位的和却溢出，二者不是同一个形式；相同的是那次拒绝，即不把一份封闭的登记移用为开放延续的结构。照搬过来，就是以计算的面目出现的冻结。
+拿这个数学解法去直接驳斥前沿的动态，就抹掉了成功的抽象与它部分追踪的更丰富现象之间的区别。固定赛道的模型是一次有用的压缩；生成的前沿并不是这个模型在承受负荷，而是活动在重画那条被模型固定住的界限。[生产、消费与心智的区分](../production-consumption-and-the-minds-distinction/)在最小的形式层面做了同一次拒绝：在一个封闭的一位寄存器里，1 + 1 溢出为 0，新的区分被边界抹去；寄存器保持开放时，1 + 1 得 2。级数在固定赛道上走完，一位的和却溢出，二者不是同一个形式；相同的是那次拒绝，即不把一份封闭的登记移用为开放延续的结构。照搬过来，就是以计算的面目出现的冻结。
 
 Invoking the mathematical solution as a direct refutation of the frontier dynamic collapses the distinction between a successful abstraction and the richer phenomenon it partially tracks. The static-course model is a useful compression; the generative frontier is not that model under load, but activity redrawing the bound the model held fixed. [Production, Consumption, and the Mind's Distinction](../production-consumption-and-the-minds-distinction/) makes the same refusal at the smallest formal face: in a closed one-bit register, 1 + 1 overflows to 0 and the new distinction is erased by the boundary, while with the register open 1 + 1 is 2. The series completes on a fixed course and the one-bit sum overflows, so the two are not one formal face; what they share is the refusal to carry a closed registration over as the structure of open continuation. Carried over, it is the freeze in the form of calculation.
 

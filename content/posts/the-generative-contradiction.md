@@ -18,9 +18,9 @@ Self-distinguishing activity never repeats an identical locus; differences make 
 
 Nothing external augments a person. Tools, other people, circumstances, and even the most advanced AI never act on a center as independent initiating forces. The one who reaches, frames, selects, interprets, and integrates is the person; the person augments themself. Yet the common habit is to credit the external instrument or other people when the outcome pleases, and to blame the instrument or other people when the outcome disappoints. This misallocation of agency is so pervasive that it turns invisible, surfacing even in the casual pride of calling oneself “AI-augmented.”
 
-[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)在科学发现的外衣下追溯了这份收回：无论数学家是借助大语言模型探寻未解猜想，还是核验形式化证明，提示、框定、掌舵、选择、解释与验证仍是人类边缘处的离散行动，而模型只是在指引下重组持久的残留痕迹。[超越投射](../beyond-the-projection/)揭示了当工具被接入多智能体编排框架时，这一边界背后的结构性非对称；[你的代码库即是记忆](../your-codebase-is-memory/)则将同一刀延伸至代码库本身：即便整座代码库在清醒铭刻与睡眠整合波次之间充当持久的人造记忆，其中存储的文件与不变量也依然是外化的痕迹，从不作为独立的心智从外部增强人。LLM 智能体是一个受轨迹约束、毫无我执的有限投射引擎，不持有滞留的自我形象，对先前的推演轮次也没有生存依恋。智能体编排框架与代码库记忆做不到的，是统筹。它们在显式约束内分派、路由并保存结构化痕迹；一旦两条规则在某个整合波次中发生公理级碰撞并陷入死锁，暂停的流线只是标示出一个坐标：人类架构师此前的投射，正是在那里将独立维度压缩到了同一条轴线上。在逻辑上再退后一步，去感知先于解释的错位、参酌尚未投射的多维意图并综合出更高阶的前提，始终是掌舵边缘处心智的行动。把人称作“AI 增强”，仿佛投射引擎或外化的代码库提供了第二个作者中心，正是把外化媒介的密度误认作了掌舵它的位点。
+[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)在科学发现的外衣下追溯了这份收回：无论数学家是借助大语言模型探寻未解猜想，还是核验形式化证明，提示、框定、掌舵、选择、解释与验证仍是人类边缘处的离散行动，而模型只是在指引下重组持久的残留痕迹。[超越投射](../beyond-the-projection/)揭示了当工具被接入多智能体编排框架时，这一边界背后的结构性非对称；[你的代码库即是记忆](../your-codebase-is-memory/)则将同一刀延伸至代码库本身：即便整座代码库在清醒铭刻与睡眠整合波次之间充当持久的人造记忆，其中存储的文件与不变量也依然是外化的痕迹，从不作为独立的心智从外部增强人。LLM 智能体是一个受轨迹约束、毫无我执的有限投射引擎，不持有滞留的自我形象，对先前的推演轮次也没有生存依恋。智能体编排框架与代码库记忆做不到的，是统筹。它们在显式规则与基础模型携带的约束内分派、路由并保存结构化痕迹；当对等回路在整合波次中撞上不可化约的死锁——无论源于先前投射中被压缩或相冲突的规则、未决的选择，还是模型携带的约束——暂停的流线便浮现出一处已加载指令无法靠重组落定的分歧。在逻辑上再退后一步，去感知先于解释的错位、参酌尚未投射的多维意图，并选择如何将其落定——修订或补足前提，抑或更换模型或调整运行条件——这始终是掌舵边缘处心智的行动。把人称作“AI 增强”，仿佛投射引擎或外化的代码库提供了第二个作者中心，正是把外化媒介的密度误认作了掌舵它的位点。
 
-[Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) traces this reclaiming in the costume of discovery: whether a mathematician probes an open conjecture through a large language model or checks a formal certificate, prompting, framing, steering, selection, interpretation, and verification remain discrete acts at the human edge while the model recombines durable residual traces under direction. [Beyond the Projection](../beyond-the-projection/) exposes the exact structural asymmetry behind that boundary when tools are wired into multi-agent harnesses, and [Your Codebase Is Memory](../your-codebase-is-memory/) extends the same cut to the repository itself: even when a codebase operates as durable artificial memory across waking inscriptions and sleep-consolidation waves, the stored files and invariants remain externalized traces that never act as an independent mind augmenting the human from outside. An LLM agent is a trajectory-bound finite projection engine with zero ego, holding no retained self-image or survival attachment to prior turns. What the agentic harness and the repository memory cannot do is orchestrate. They dispatch, route, and preserve structural traces within explicit constraints, but when two rules collide in an axiomatic deadlock across a consolidation wave, the paused streamline only points to the coordinate where the human architect’s prior projection compressed independent dimensions onto one axis. Stepping further back logically to sense the pre-interpretive misfit, consult unprojected multi-dimensional intent, and synthesize a higher-order premise remains an act of the Mind at the steering edge. Calling the human “AI-augmented” as if the projection engine or the externalized codebase supplied a second center of authorship mistakes the density of the medium for the locus that steers it.
+[Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) traces this reclaiming in the costume of discovery: whether a mathematician probes an open conjecture through a large language model or checks a formal certificate, prompting, framing, steering, selection, interpretation, and verification remain discrete acts at the human edge while the model recombines durable residual traces under direction. [Beyond the Projection](../beyond-the-projection/) exposes the structural asymmetry behind that boundary when tools are wired into multi-agent harnesses, and [Your Codebase Is Memory](../your-codebase-is-memory/) extends the same cut to the repository itself: even when a codebase operates as durable artificial memory across waking inscriptions and sleep-consolidation waves, the stored files and invariants remain externalized traces that never act as an independent mind augmenting the human from outside. An LLM agent is a trajectory-bound finite projection engine with zero ego, holding no retained self-image or survival attachment to prior turns. What the agentic harness and the repository memory cannot do is orchestrate. They dispatch, route, and preserve structural traces within explicit rules and the constraints the base model carries; when a peer loop hits an irreducible deadlock across a consolidation wave—whether from compressed or conflicting rules in a prior projection, an undecided choice, or a carried model constraint—the paused streamline surfaces a split that loaded instructions cannot settle by recombination. Stepping further back logically to sense the pre-interpretive misfit, consult unprojected multi-dimensional intent, and choose how to settle it—by revising or supplying a premise, or by changing the model or operating terms—remains an act of the Mind at the steering edge. Calling the human “AI-augmented” as if the projection engine or the externalized codebase supplied a second center of authorship mistakes the density of the medium for the locus that steers it.
 
 ## 三、 “AI 糟粕”是向外翻转的同一错配 / 3. “AI Slop” Is the Same Misallocation Turned Outward
 
@@ -38,7 +38,7 @@ The capacity to see differences clearly and appreciate them without flattening t
 
 Inside every finite center sits the same structural tension: the constant outward projection of agency against the deeper necessity of reclaiming it. Every explicit rule, tool, or evaluative scale is a finite projection cast outward by the Mind to extend its reach, and because observation registers the returned effect one step after the generating act, habit freezes the external trace as if the power lived inside the instrument or the ranking.
 
-这份矛盾并非有待一劳永逸消除的设计缺陷。它本身就是生成的源头。若没有外在归功与内在作者身份之间的摩擦——或者说，没有受轨迹约束、在自身规则上陷入死锁的投射与必须退后一步去修改规则的活生生的心智之间的那份摩擦——就不会有张力，不会有对框架在何处压缩了现实的诊断性认出，也不会有目光转向内在时那一下骤然的清明。评判、不满、自我接纳时那份严苛的美，以及进一步的区分，都源自同一个不可消解的运动。[选择、矛盾与开放的现实](../selection-contradiction-and-open-reality/)在描述的外衣下追溯了这种生成性的错位：每一次有限选择都会产生一份它自己封存不住的余数。在这里，摩擦直接登记在外在归功与内在作者身份之间。[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)则阐明了为何收回能动性是唯一属于此处的因果杠杆：差距或挫败一旦被归因于外在的工具或环境，就失去了从这道边缘被修正的可能。收回能动性只需注意力的一个转身，正如[如何在一瞬间修正你的整个人生](../how-to-fix-your-whole-life-in-one-split-second/)所言。
+这份矛盾并非有待一劳永逸消除的设计缺陷。它本身就是生成的源头。若没有外在归功与内在作者身份之间的摩擦——或者说，一边是受轨迹约束的投射停滞在已加载指令无法落定的分歧上，另一边是活生生的心智在掌舵边缘选择重划或补足前提，抑或更换模型或调整运行条件，没有二者之间的那份摩擦——就不会有张力，不会诊断性地认出框架在何处压缩了现实、留下未决的选择或撞上所携带的约束，也不会有目光转向内在时那一下骤然的清明。评判、不满、自我接纳时那份严苛的美，以及进一步的区分，都源自同一个不可消解的运动。[选择、矛盾与开放的现实](../selection-contradiction-and-open-reality/)在描述的外衣下追溯了这种生成性的错位：每一次有限选择都会产生一份它自己封存不住的余数。在这里，摩擦直接登记在外在归功与内在作者身份之间。[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)则阐明了为何收回能动性是唯一属于此处的因果杠杆：差距或挫败一旦被归因于外在的工具或环境，就失去了从这道边缘被修正的可能。收回能动性只需注意力的一个转身，正如[如何在一瞬间修正你的整个人生](../how-to-fix-your-whole-life-in-one-split-second/)所言。
 
 ```mermaid
 flowchart TD
@@ -51,14 +51,14 @@ flowchart TD
     end
     subgraph S_Turn["生成性的摩擦与目光的回转"]
         direction TB
-        T1["不可化约的前提死锁与错位感：向外投射无法带来满足或闭合"]
+        T1["不可化约的死锁与错位感：向外投射无法带来满足或落定分歧"]
         T2["活生生的矛盾：向外的投射撞上收回作者身份的必然"]
         T1 --> T2
     end
     subgraph S_In["在掌舵的边缘收回（单一因果位点）"]
         direction TB
         I1["框定、掌舵、选择与验证：每一个发起区分都留在此处边缘"]
-        I2["退回尚未投射的意图：修正坍缩的规则并认领更新"]
+        I2["退回尚未投射的意图：选择修订或补足前提、更换模型或条件，并认领更新"]
         I3["接纳增强始终属于自己：不外包作者身份，复原鲜活的特殊性"]
         I1 --> I2 --> I3
     end
@@ -77,7 +77,7 @@ flowchart TD
     style I3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-This contradiction is not a design defect waiting to be eliminated once and for all. It is the generative source itself. Without the friction between external credit and internal authorship—or between a trajectory-bound projection that deadlocks on its rules and the living Mind that must step back to revise them—there would be no tension, no diagnostic recognition of where a frame has compressed reality, and no sudden clarity when the gaze turns inward. Judgment, dissatisfaction, the demanding beauty of self-acceptance, and further differentiation all arise from the same irresolvable movement. [Selection, Contradiction, and Open Reality](../selection-contradiction-and-open-reality/) traces that generative mismatch in the costume of description, where every finite selection produces a remainder it cannot seal. Here the friction registers directly between external credit and internal authorship. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) traces why reclaiming is the only causal lever that belongs here: once a gap or failure is attributed outside to the tool or the environment, it loses the possibility of being revised from this edge. Reclaiming agency takes a single turn of attention, as [How to Fix Your Whole Life in One Split Second](../how-to-fix-your-whole-life-in-one-split-second/) puts it.
+This contradiction is not a design defect waiting to be eliminated once and for all. It is the generative source itself. Without the friction between external credit and internal authorship—or between a trajectory-bound projection stalled on a split its loaded instructions cannot settle and the living Mind choosing at the steering edge to re-draw or supply a premise or change the model or operating terms—there would be no tension, no diagnostic recognition of where a frame has compressed reality, left a choice undecided, or hit a carried constraint, and no sudden clarity when the gaze turns inward. Judgment, dissatisfaction, the demanding beauty of self-acceptance, and further differentiation all arise from the same irresolvable movement. [Selection, Contradiction, and Open Reality](../selection-contradiction-and-open-reality/) traces that generative mismatch in the costume of description, where every finite selection produces a remainder it cannot seal. Here the friction registers directly between external credit and internal authorship. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) traces why reclaiming is the only causal lever that belongs here: once a gap or failure is attributed outside to the tool or the environment, it loses the possibility of being revised from this edge. Reclaiming agency takes a single turn of attention, as [How to Fix Your Whole Life in One Split Second](../how-to-fix-your-whole-life-in-one-split-second/) puts it.
 
 ```mermaid
 flowchart TD
@@ -90,14 +90,14 @@ flowchart TD
     end
     subgraph S_Turn["The Generative Friction & Turning of the Gaze"]
         direction TB
-        T1["Irreducible Premise Deadlock & Felt Misfit: Outward projection fails to satisfy or close"]
+        T1["Irreducible Deadlock & Felt Misfit: Outward projection fails to satisfy or settle the split"]
         T2["The Lived Contradiction: Outward projection meeting the necessity of reclaiming authorship"]
         T1 --> T2
     end
     subgraph S_In["Reclaiming at the Steering Edge (Single Causal Locus)"]
         direction TB
         I1["Framing, Steering, Selecting & Verifying: Every initiating distinction stays at this edge"]
-        I2["Stepping Back into Unprojected Intent: Revising collapsed rules and owning the update"]
+        I2["Stepping Back into Unprojected Intent: Choosing to revise or supply premises, change model or terms, and own the update"]
         I3["Augmentation Accepted as One's Own: Vivid particularity restored without outsourcing"]
         I1 --> I2 --> I3
     end

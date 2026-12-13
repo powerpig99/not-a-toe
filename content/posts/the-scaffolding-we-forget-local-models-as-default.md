@@ -34,14 +34,14 @@ At that point the act of building drops out. His post does not return to the pri
 
 This is the ordinary movement. The instrument that made the distinction usable is released from continuous re-registration of made-ness. What remains visible is the effect: local models as the coming default. Agreement with that orientation helps complete the forgetting. Because the conclusion coheres with a reader’s existing hold, construction registers as confirmation rather than as construction. The first sentence does not contradict the second. It states the condition under which the second sentence could be otherwise. Once the second is in place and working, that condition is no longer required for his post to function. The Mind that could have continued to hold the openness has freely elected to let it recede so that a determinate claim can stand.
 
-当参照越过自身那一步被保存下来，同样的隐退便冻结为图像滞后。入口被分配给了本地模型，仿佛介质可以成为任务的默认发起者；对前沿模型的控制权被归给了本地模型，仿佛发起权已经迁移进了技术栈内部。这便是把介质当成位点：介质的压实与路由被登记为新的入口，而不是仍在做选择的那道边缘之下更高带宽的持握。[超越投射](../beyond-the-projection/)追溯了为何这种分配会把机械调度与心智统御混为一谈：无论本地模型还是前沿模型，都是受上下文窗口内既有词元条件约束的有限投射引擎，在步与步之间不留存任何需要防卫的自我形象，却也无法跨出自身的轨迹。本地模型可以充当机械的调度器，沿着正交的边界拆解任务，并将全新语境路由给前沿执行模型或对等的冷审校模型；而统御——持守活的多维意图，并在规则陷入死锁时退后一步修订前提——始终专属掌舵的心智。制品并不会制造滞后；滞后是被保留的参照，它把一套可用的调度安排当成了情境本身的结构。
+当参照越过自身那一步被保存下来，同样的隐退便冻结为图像滞后。入口被分配给了本地模型，仿佛介质可以成为任务的默认发起者；对前沿模型的控制权被归给了本地模型，仿佛发起权已经迁移进了技术栈内部。这便是把介质当成位点：介质的压实与路由被登记为新的入口，而不是仍在做选择的那道边缘之下更高带宽的持握。[超越投射](../beyond-the-projection/)追溯了为何这种分配会把机械调度与心智统御混为一谈：无论本地模型还是前沿模型，都是受上下文窗口内既有词元条件约束的有限投射引擎，在步与步之间不留存任何需要防卫的自我形象，却也无法跨出自身的轨迹。本地模型可以充当机械的调度器，沿着正交的边界拆解任务，并将全新语境路由给前沿执行模型或对等的冷审校模型；而统御——持守活的多维意图——留在掌舵的心智一侧。每当被调度的回路撞上不可化约的死锁，凭已加载指令无法落定时——无论源于规则中的压缩或冲突、未决的选择，还是基础模型携带的约束——退后一步，决定是修订或补足前提，还是更换模型或调整运行条件，依然是心智自己的行动。制品并不会制造滞后；滞后是被保留的参照，它把一套可用的调度安排当成了情境本身的结构。
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["心智作为入口（未投射的统御者）"]
         direction TB
         E_Cap["开放能力：无因的自我区分活动选用器具"]
-        E_Orch["活的统御：持守动态意图并在死锁时重绘前提"]
+        E_Orch["活的统御：持守动态意图并落定死锁（前提、模型或条件）"]
         E_Cap --> E_Orch
     end
     subgraph S_Scaf["临时脚手架（可用的调度安排）"]
@@ -69,14 +69,14 @@ flowchart TD
     style L_Close fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-When the reference is preserved past its step, the same drop-out freezes into Image lag. Entry is allocated to the local model as if the medium could become the default initiator of tasks. Control is attributed to local models over frontier models as if initiation had relocated into the stack. That is medium-as-locus: densification and routing register as a new entry point rather than as a higher-bandwidth hold under the edge that still chooses. [Beyond the Projection](../beyond-the-projection/) traces why this allocation confuses dispatching with orchestrating: a model — whether local or frontier — is a finite projection engine conditioned by prior tokens inside its context window, holding no retained self-image to defend across steps, yet unable to step outside its own trajectory. A local model can serve as a mechanical dispatcher that splits tasks along orthogonal boundaries and routes fresh contexts to frontier workers or cold peer critics, while orchestration — holding living multi-dimensional intention and stepping backward to revise premises whenever rules deadlock — remains exclusively with the Mind that steers. The artifact does not perform the lag. The lag is the preserved reference that treats a usable dispatching arrangement as the structure of the situation itself.
+When the reference is preserved past its step, the same drop-out freezes into Image lag. Entry is allocated to the local model as if the medium could become the default initiator of tasks. Control is attributed to local models over frontier models as if initiation had relocated into the stack. That is medium-as-locus: densification and routing register as a new entry point rather than as a higher-bandwidth hold under the edge that still chooses. [Beyond the Projection](../beyond-the-projection/) traces why this allocation confuses dispatching with orchestrating: a model — whether local or frontier — is a finite projection engine conditioned by prior tokens inside its context window, holding no retained self-image to defend across steps, yet unable to step outside its own trajectory. A local model can serve as a mechanical dispatcher that splits tasks along orthogonal boundaries and routes fresh contexts to frontier workers or cold peer critics, while orchestration — holding living multi-dimensional intention — stays with the Mind that steers. Whenever a dispatched loop hits an irreducible deadlock that loaded instructions cannot settle — whether from compressed or conflicting rules, an undecided choice, or a carried base-model constraint — stepping backward to decide whether to revise or supply premises, or to change the model or operating terms, remains the Mind's own act. The artifact does not perform the lag. The lag is the preserved reference that treats a usable dispatching arrangement as the structure of the situation itself.
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["The Mind as Entry Point (Unprojected Orchestrator)"]
         direction TB
         E_Cap["Open Capacity: Uncaused self-distinguishing activity choosing instruments"]
-        E_Orch["Living Orchestration: Holds dynamic intent and re-renders premises on deadlock"]
+        E_Orch["Living Orchestration: Holds dynamic intent and settles deadlocks (premises, model, or terms)"]
         E_Cap --> E_Orch
     end
     subgraph S_Scaf["Provisional Scaffolding (Usable Dispatching Arrangement)"]
