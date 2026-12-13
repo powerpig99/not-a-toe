@@ -632,10 +632,14 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   const waveLines = waveText.split(/\r?\n/);
 
   const visited = new Set();
+  const visitedSectionSlugs = new Set();
   const settledVisited = new Set();
+  const checkedBatchSlugs = [];
+  const checkedBatchSeen = new Set();
   const batched = new Set();
   let lastBatchNum = 0;
   let currentBatchSection = null;
+  let inVisitedSection = false;
   const batches = new Map();
 
   for (const line of waveLines) {
@@ -643,11 +647,13 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     if (bm) {
       lastBatchNum = Math.max(lastBatchNum, Number.parseInt(bm[1], 10));
       currentBatchSection = Number.parseInt(bm[1], 10);
+      inVisitedSection = false;
       batches.set(currentBatchSection, []);
       continue;
     }
     if (/^##\s+/.test(line)) {
       currentBatchSection = null;
+      inVisitedSection = /^##\s+Visited\b/.test(line);
       continue;
     }
     const itemMatch = line.match(/^-\s+(?:\[([ xX]|HOLD[^\]]*)\]\s+)?`([^`]+)`/);
@@ -657,9 +663,16 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
       const isChecked = status === 'x' || status === 'X';
       visited.add(slug);
       if (currentBatchSection === null) {
+        if (inVisitedSection && status === null) visitedSectionSlugs.add(slug);
         if (status === null || isChecked) settledVisited.add(slug);
       } else {
-        if (isChecked) settledVisited.add(slug);
+        if (isChecked) {
+          settledVisited.add(slug);
+          if (!checkedBatchSeen.has(slug)) {
+            checkedBatchSeen.add(slug);
+            checkedBatchSlugs.push(slug);
+          }
+        }
         batched.add(slug);
         batches.get(currentBatchSection).push({ slug, checked: isChecked, rawStatus: status });
       }
@@ -705,10 +718,14 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     }
   }
 
-  // Case A: resume unchecked nodes in the latest batch if any remain (excluding slugs already settled in ## Visited)
+  // Case A: resume unchecked nodes in the latest batch if any remain
+  // (skipping slugs already settled unless an open work/todo.md item explicitly requests re-evaluation)
   const latestItems = batches.get(lastBatchNum) || [];
   const uncheckedInLatest = latestItems.filter(
-    (it) => !it.checked && !(it.rawStatus || '').startsWith('HOLD') && !settledVisited.has(it.slug),
+    (it) =>
+      !it.checked &&
+      !(it.rawStatus || '').startsWith('HOLD') &&
+      (todoPostMeta.has(it.slug) || todoBookSurfaceSet.has(it.slug) || !settledVisited.has(it.slug)),
   );
   if (uncheckedInLatest.length > 0) {
     const selected = uncheckedInLatest.map((it) => {
@@ -721,7 +738,13 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
           : pFile
             ? `content/book/${pFile}`
             : 'unknown',
-        source: meta ? meta.source : 'book_order',
+        source: meta
+          ? meta.source
+          : todoBookSurfaceSet.has(it.slug)
+            ? 'work/todo.md'
+            : it.slug.startsWith('_book:')
+              ? 'book_surface'
+              : 'book_order',
         related: meta ? meta.related : 'none',
       };
     });
@@ -790,12 +813,12 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   const remainingAfter = remPosts + remBook;
   const w = deriveConcurrency(selected.length);
 
-  if (!isDryRun && selected.length > 0 && fs.existsSync(wavePath)) {
-    const newVisitedSlugs = selected.map((x) => x.slug).filter((s) => !visited.has(s));
-    for (const s of newVisitedSlugs) visited.add(s);
-
+  if (!isDryRun && fs.existsSync(wavePath)) {
+    const newlySettledSlugs = checkedBatchSlugs.filter((s) => !visitedSectionSlugs.has(s));
     let updatedWave = waveText.trimEnd();
-    if (newVisitedSlugs.length > 0) {
+    let changed = false;
+
+    if (newlySettledSlugs.length > 0) {
       const lines = updatedWave.split(/\r?\n/);
       const visHeaderIdx = lines.findIndex((l) => /^##\s+Visited\b/.test(l));
       if (visHeaderIdx !== -1) {
@@ -803,20 +826,30 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
         while (insertAt < lines.length && lines[insertAt].startsWith('- ')) {
           insertAt += 1;
         }
-        const totalVis = (insertAt - (visHeaderIdx + 1)) + newVisitedSlugs.length;
+        const totalVis = (insertAt - (visHeaderIdx + 1)) + newlySettledSlugs.length;
         lines[visHeaderIdx] = `## Visited (${totalVis})`;
-        lines.splice(insertAt, 0, ...newVisitedSlugs.map((s) => `- \`${s}\``));
+        lines.splice(insertAt, 0, ...newlySettledSlugs.map((s) => `- \`${s}\``));
         updatedWave = lines.join('\n');
+        changed = true;
       }
     }
 
-    const batchLines = [
-      '',
-      `## Deep Sleep Batch ${nextNum} (${selected.length})`,
-      ...selected.map((x) => `- [ ] \`${x.slug}\``),
-      '',
-    ];
-    fs.writeFileSync(wavePath, updatedWave + '\n' + batchLines.join('\n'));
+    if (selected.length > 0) {
+      const batchLines = [
+        '',
+        `## Deep Sleep Batch ${nextNum} (${selected.length})`,
+        ...selected.map((x) => `- [ ] \`${x.slug}\``),
+        '',
+      ];
+      updatedWave = updatedWave + '\n' + batchLines.join('\n');
+      changed = true;
+    } else if (changed) {
+      updatedWave = updatedWave + '\n';
+    }
+
+    if (changed) {
+      fs.writeFileSync(wavePath, updatedWave);
+    }
   }
 
   console.log(
