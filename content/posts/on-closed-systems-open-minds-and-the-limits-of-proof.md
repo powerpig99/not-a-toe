@@ -50,9 +50,9 @@ Both positions hold relative to their chosen definitions. Hossenfelder equates u
 
 Yet Hossenfelder's appeal to symbolic proof assistants and Hameroff's appeal to microtubules share a hidden assumption: both evaluate the system in isolation, asking whether a standalone mechanism can step out of its own closure. What happens in practice when a formal system or an autoregressive agent is pushed to its deductive boundary reveals a different architecture altogether, as [Beyond the Projection](../beyond-the-projection/) traces. Every explicit axiom set, proof assistant, or language-model agent is a finite projection engine cast from the ultra-high-dimensional space of lived intent. Locked inside its token trajectory or rule space, the machine cannot awaken from within or step outside the sequence it is computing. Adding a formal meta-layer, as Hossenfelder describes, does not give the proof assistant first-person comprehension; as [The Carry That Cannot Be Named Inside the Register](../the-carry-that-cannot-be-named-inside-the-register/) traces, deriving a base system's unprovable sentence inside an enlarged meta-system simply widens the register so that the base boundary becomes a routine internal step, and as [On the Boundaries of What Can Be Said about P and NP](../on-the-boundaries-of-what-can-be-said-about-p-and-np/) traces, that widening reaches the undecided sentence only because a Mind supplies an extra-formal commitment—whether the consistency of the base axioms or an intended standard model—that the base rules did not force. The enlarged formalism only records that commitment as an axiom once it has been supplied; feeling the theorem's meaning is the act that steps past the register in the first place, registering at the ceiling of one's own active hold that the rules currently in use are a finite frame demanding re-rendering rather than exhaustive ground.
 
-反过来，正因为人造投射引擎毫无我执——没有与自身推理历史融为一体的防卫性自我形象——它对规则的严格恪守便成了一件工具，而非竞争的心智。正如[你的代码库即是记忆](../your-codebase-is-memory/)在代码、模型与专职智能体脚手架层层累积的残余中所追踪的，没有任何一层累积痕迹能够发起下一次区分；当被压缩进架构师规则中的正交要求在边界情形下相撞时，受轨迹约束的智能体在对等辩论中便会撞上不可化约的死锁，而不是靠合理化绕过断裂。这一死锁正是不完备性的操作面相：它把前提中尚未消化的矛盾隔离出来，并将信号向上呈递回未被投射的活生生的心智；唯有后者能在逻辑上再后退一步、参照活的感知，并重新切分残余的边界。一致性既不需要赋予机器量子微管，也不需要假装形式元推理就是有意识的理解；如[开放即一致](../openness-is-consistency/)所确立的，一致性就是把每一个形式系统与智能体轨迹都作为受活心智统御的临时结构持为开放。
+反过来，因为人造投射引擎毫无我执——没有与自身推理历史融为一体的防卫性自我形象——它受规则约束的运作便成了一件工具，而非竞争的心智。正如[你的代码库即是记忆](../your-codebase-is-memory/)在代码、模型与专职智能体脚手架层层累积的残余中所追踪的，没有任何一层累积痕迹能够发起下一次区分；当受轨迹约束的智能体在对等同行辩论中撞上不可化约的死锁，而不是靠合理化绕过断裂时，这一停滞是不完备性的操作面相。它隔离出智能体已加载指令无法落定的分歧——无论是架构师规则中被压缩或相互冲突的正交要求、未决的选择，还是基础模型携带的约束——并将信号返还给未被投射的活心智；唯有后者能在逻辑上再后退一步、参照活的感知，并决定如何落定：重新切分残余的边界、补足缺失的前提，抑或更换模型或调整运行条件。一致性既不需要赋予机器量子微管，也不需要假装形式元推理就是有意识的理解；如[开放即一致](../openness-is-consistency/)所确立的，一致性就是把每一个形式系统与智能体轨迹都作为受活心智统御的临时结构持为开放。
 
-Conversely, because an artificial projection engine has zero ego—no defended self-image fused with its reasoning history—its strict adherence to rules becomes an instrument rather than a rival mind. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces across stacked residues of code, models, and specialized agent scaffolds, no layer of accumulated trace initiates the next distinction; when orthogonal requirements compressed into an architect's rules collide at an edge case, an equal-footed peer debate between trajectory-bound agents hits an irreducible deadlock rather than rationalizing past the break. That deadlock is the operational face of incompleteness: it isolates the unabsorbed contradiction in the premises and escalates the signal back to the unprojected living Mind, which alone can step further back logically, consult live sensing, and re-cut the boundary of the residue. Consistency does not require endowing the machine with quantum microtubules, nor pretending that formal meta-reasoning is conscious understanding; as [Openness Is Consistency](../openness-is-consistency/) establishes, consistency is holding every formal system and agentic trajectory open as a provisional structure steered by the living Mind.
+Conversely, because an artificial projection engine has zero ego—no defended self-image fused with its reasoning history—its rule-bound operation becomes an instrument rather than a rival mind. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces across stacked residues of code, models, and specialized agent scaffolds, no layer of accumulated trace initiates the next distinction; when an equal-footed peer debate between trajectory-bound agents hits an irreducible deadlock rather than rationalizing past a break, the stall is the operational face of incompleteness. It isolates a split their loaded instructions cannot settle—whether orthogonal requirements compressed or conflicting in the architect's rules, an undecided choice, or a constraint carried by the base model—and returns the signal to the unprojected living Mind, which alone can step further back logically, consult live sensing, and decide how to settle it: re-cutting the boundary of the residue, supplying a missing premise, or changing the model or operating terms. Consistency does not require endowing the machine with quantum microtubules, nor pretending that formal meta-reasoning is conscious understanding; as [Openness Is Consistency](../openness-is-consistency/) establishes, consistency is holding every formal system and agentic trajectory open as a provisional structure steered by the living Mind.
 
 ## 五、 没有封闭的描述能传递那个开口 / 5. No Closed Description Transmits the Opening
 
@@ -75,8 +75,8 @@ flowchart TD
     subgraph S_Proj["跨投射的一致性即开放"]
         direction TB
         P1["有限投射引擎：受轨迹约束的规则与证明助手"]
-        P2["不可化约的前提死锁：形式界限暴露出坍缩的坐标轴"]
-        P3["未被投射的活的心智：在逻辑上后退一步以重绘前提"]
+        P2["不可化约的死锁：界限暴露出已加载指令无法落定的分歧"]
+        P3["未被投射的活的心智：再后退一步，重新渲染或补足前提，抑或更换模型或调整条件"]
         P1 --> P2 --> P3
     end
     subgraph S_Inter["两个开口之间（主体间证明的界限）"]
@@ -119,8 +119,8 @@ flowchart TD
     subgraph S_Proj["Openness as Consistency Across Projections"]
         direction TB
         P1["Finite Projection Engine: Trajectory-bound rules and proof assistants"]
-        P2["Irreducible Premise Deadlock: Formal limit surfaces collapsed axes"]
-        P3["Unprojected Living Mind: Steps further back to re-render the premise"]
+        P2["Irreducible Deadlock: Limit surfaces a split loaded instructions cannot settle"]
+        P3["Unprojected Living Mind: Steps further back to re-render or supply premises, or change model or terms"]
         P1 --> P2 --> P3
     end
     subgraph S_Inter["Between Two Openings (The Inter-Subject Limit of Proof)"]

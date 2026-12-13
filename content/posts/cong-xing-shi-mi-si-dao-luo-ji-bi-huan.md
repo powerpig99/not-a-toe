@@ -40,7 +40,7 @@ Valid knowledge requires no signature. [Expertise as Reference, Not Replacement]
 
 Every classic text or grand theory is a finite low-dimensional projection abstracted by its author under specific observational constraints and initial premises. Confronted with an established theory, a center that seeks external closure oscillates between two mirror extremes: dogmatic worship, which treats a bounded model as universal truth and applies it mechanically outside its operating conditions until reality pushes back; and nihilistic negation, which discards an entire theoretical edifice the moment a single counterexample appears, erecting the counterexample itself as a new absolute.
 
-卡尔·波普尔提出、戴维·多伊奇在《无穷的开始》中进一步延展的可错论，为走出这组二元对立打开了通路：每一次检验都是在特定时刻、凭特定证据做出的离散判断，永远晚于它所针对的过程一步，因此无论理论还是反例，都不构成终局裁决。正如[关于归因](../guan-yu-gui-yin/)所追溯的，证伪主义针对的是一个开放过程，而这道时间差，正是这一过程常被合上的地方，所沿的两条轨道恰与上述两个极端互为镜像：要么靠把反面证据解释掉来规避证伪，护住已完成的表述免受摩擦冲击；要么把证伪误用为结案定谳的法槌，凭单一反常就宣判整套理论死刑，并把对方的错误登记为自身正确的证明。这两条轨道都没有把中心自身的判断放到能被现实推翻的位置上。反例的生成性作用既不是被解释消解，也不是制造虚无，而是暴露出现有模型的前提在现实摩擦下吃紧的精确坐标，向心智给出信号，供其退后一步，综合出边界更清晰、解释力更深的新模型。[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[没有系统能被保持封闭](../no-system-can-be-kept-closed/)确立了一切形式系统的工具属性：理论是受明确条件约束的专用工具。拆解一套理论，是为了测绘其前提成立与失效的精确边界。在边界之内，可以满怀信心地调用工具；当边界之外浮现摩擦时，失效本身便成为引导心智迈向高阶综合的信号。正如[超越投射](../beyond-the-projection/)在控制论系统中所展示的，指望任何形式规则集或受限于轨迹的智能体在封闭回路内自我验证，是形式主义迷信；唯有当活的心智利用投射边界处的死锁与摩擦，退回未投射的意图并重新渲染前提时，逻辑融贯才能得以维持。
+卡尔·波普尔提出、戴维·多伊奇在《无穷的开始》中进一步延展的可错论，为走出这组二元对立打开了通路：每一次检验都是在特定时刻、凭特定证据做出的离散判断，永远晚于它所针对的过程一步，因此无论理论还是反例，都不构成终局裁决。正如[关于归因](../guan-yu-gui-yin/)所追溯的，证伪主义针对的是一个开放过程，而这道时间差，正是这一过程常被合上的地方，所沿的两条轨道恰与上述两个极端互为镜像：要么靠把反面证据解释掉来规避证伪，护住已完成的表述免受摩擦冲击；要么把证伪误用为结案定谳的法槌，凭单一反常就宣判整套理论死刑，并把对方的错误登记为自身正确的证明。这两条轨道都没有把中心自身的判断放到能被现实推翻的位置上。反例的生成性作用既不是被解释消解，也不是制造虚无，而是暴露出现有模型的前提在现实摩擦下吃紧的坐标，向心智给出信号，供其退后一步，综合出边界更清晰、解释力更深的新模型。[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[没有系统能被保持封闭](../no-system-can-be-kept-closed/)确立了一切形式系统的工具属性：理论是受明确条件约束的专用工具。拆解一套理论，是为了测绘其前提成立与失效的边界。在边界之内，可以满怀信心地调用工具；当边界之外浮现摩擦时，失效本身便成为引导心智迈向高阶综合的信号。正如[超越投射](../beyond-the-projection/)在控制论系统中所展示的，指望任何形式规则集或受限于轨迹的智能体在封闭回路内自我验证，是形式主义迷信；投射边界处不可化约的死锁，隔离出一处其已加载指令无法落定的分歧——无论源于轴线压缩或暗藏的规则矛盾、未决的选择，还是基础模型所携带的约束——而如何落定仍是活的心智在边缘的选择，由其退回未投射的意图，重新渲染或给出前提、对约束的应用提出抗辩、换用另一个模型，或调整运行条件，逻辑融贯便由此得以维持。
 
 ```mermaid
 flowchart TD
@@ -57,9 +57,9 @@ flowchart TD
     end
     subgraph S_Coherence["逻辑融贯（由活的心智锚定）"]
         direction TB
-        C_Bound["边界测绘：定位工具成立与吃紧的精确前提"]
-        C_Signal["摩擦即信号：借反例与死锁暴露坍缩的维度轴"]
-        C_Steer["第一人称统御：退回未投射意图并重新渲染前提"]
+        C_Bound["边界测绘：定位工具成立与吃紧的前提"]
+        C_Signal["摩擦即信号：借反例与死锁显出吃紧的前提或未决分歧"]
+        C_Steer["第一人称统御：退回未投射意图，更新或给出前提，抑或更换模型或条件"]
         C_Act["知行合一：在微观决策中执行不可逆的因果步进（+1）"]
         C_Bound --> C_Signal --> C_Steer --> C_Act
     end
@@ -76,7 +76,7 @@ flowchart TD
     style C_Act fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Karl Popper's fallibilism, which David Deutsch extends in *The Beginning of Infinity*, opens a way past this binary: every test is a discrete judgment made at a particular moment with particular evidence, one step behind the process it targets, so neither the theory nor the counterexample stands as a final verdict. As [On Attribution](../guan-yu-gui-yin/) traces, that gap is where the open process falsificationism addresses is routinely closed off along two grooves that mirror those two extremes: either evading falsification by explaining away counterevidence to shield a finished statement from friction, or misusing falsification as a final gavel that pronounces a whole theory dead from a single anomaly and books the other side's error as self-proof. Neither groove places the center's own judgment where reality can overturn it. The generative role of a counterexample is neither to be explained away nor to manufacture a void, but to expose the exact coordinate where an existing model's premises strain against reality, giving the Mind the signal to step back and synthesize a new model with clearer boundaries and deeper explanatory reach. [The Scaffolding That Keeps Growing](../the-scaffolding-that-keeps-growing/) and [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) establish the instrumental nature of every formal system: theories are specialized tools bound by explicit conditions. Dissecting a theory maps the exact boundary where its premises hold and where they break down. Within that boundary, the tool can be deployed with full confidence; when friction appears beyond that boundary, the breakdown itself becomes the signal that guides the Mind toward a higher-order synthesis. As [Beyond the Projection](../beyond-the-projection/) demonstrates in cybernetic systems, expecting any formal rule-set or trajectory-bound agent to self-validate inside a closed loop is formalist superstition; logical coherence is maintained only when the living Mind uses deadlock and friction at the boundary of a projection to step back into unprojected intent and re-render the premises.
+Karl Popper's fallibilism, which David Deutsch extends in *The Beginning of Infinity*, opens a way past this binary: every test is a discrete judgment made at a particular moment with particular evidence, one step behind the process it targets, so neither the theory nor the counterexample stands as a final verdict. As [On Attribution](../guan-yu-gui-yin/) traces, that gap is where the open process falsificationism addresses is routinely closed off along two grooves that mirror those two extremes: either evading falsification by explaining away counterevidence to shield a finished statement from friction, or misusing falsification as a final gavel that pronounces a whole theory dead from a single anomaly and books the other side's error as self-proof. Neither groove places the center's own judgment where reality can overturn it. The generative role of a counterexample is neither to be explained away nor to manufacture a void, but to expose the coordinate where an existing model's premises strain against reality, giving the Mind the signal to step back and synthesize a new model with clearer boundaries and deeper explanatory reach. [The Scaffolding That Keeps Growing](../the-scaffolding-that-keeps-growing/) and [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) establish the instrumental nature of every formal system: theories are specialized tools bound by explicit conditions. Dissecting a theory maps the boundary where its premises hold and where they break down. Within that boundary, the tool can be deployed with full confidence; when friction appears beyond that boundary, the breakdown itself becomes the signal that guides the Mind toward a higher-order synthesis. As [Beyond the Projection](../beyond-the-projection/) demonstrates in cybernetic systems, expecting any formal rule-set or trajectory-bound agent to self-validate inside a closed loop is formalist superstition; an irreducible deadlock at the boundary of a projection isolates a split its loaded instructions cannot settle—whether from compressed axes or hidden rule contradictions, an undecided choice, or a carried base-model constraint—and logical coherence is maintained as settlement stays the living Mind's choice at the edge, stepping back into unprojected intent to re-render or supply premises, contest a constraint's application, substitute another model, or adjust operating terms.
 
 ```mermaid
 flowchart TD
@@ -93,9 +93,9 @@ flowchart TD
     end
     subgraph S_Coherence["Logical Coherence (Anchored by the Living Mind)"]
         direction TB
-        C_Bound["Boundary Mapping: Locate exact premises where a tool holds or strains"]
-        C_Signal["Friction as Signal: Use counterexamples and deadlocks to expose collapsed axes"]
-        C_Steer["First-Person Orchestration: Step back to unprojected intent and re-render premises"]
+        C_Bound["Boundary Mapping: Locate premises where a tool holds or strains"]
+        C_Signal["Friction as Signal: Use counterexamples and deadlocks to surface strained premises or unsettled splits"]
+        C_Steer["First-Person Orchestration: Step back to unprojected intent to renew or supply premises, or change model or terms"]
         C_Act["Unity of Knowing and Acting: Execute the irreversible causal step (+1) in micro-decisions"]
         C_Bound --> C_Signal --> C_Steer --> C_Act
     end

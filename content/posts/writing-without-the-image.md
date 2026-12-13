@@ -45,13 +45,13 @@ flowchart TD
     subgraph S_Medium["媒介与有限投射（可检视的残余）"]
         direction TB
         Draft["表述出的痕迹：句子、代码与智能体规则被投出为有限投射"]
-        Signal["摩擦与穷尽：无我执的执行或草稿接触浮现出被压缩的轴线"]
+        Signal["摩擦与穷尽：无我执的执行或草稿接触显出当前投射无法落定的分歧"]
         Draft --> Signal
     end
     subgraph S_Outcome["对返回痕迹的两种分叉持守"]
         direction TB
         Portrait["冻结的肖像与苦行式抹除：审计能力，或把被抹除的自我保存过它的那一步"]
-        Movement["持续的跨出：认领信号以重画前提，而不立纪念碑"]
+        Movement["持续的跨出：认领信号以重划或给出前提，抑或更换模型或条件，而不立纪念碑"]
     end
     Heading ==>|"投入媒介而不审计行动者"| Draft
     Signal -.->|"被俘获为审判证据或超然姿态"| Portrait
@@ -80,13 +80,13 @@ flowchart TD
     subgraph S_Medium["The Medium & Finite Projection (Inspectable Residue)"]
         direction TB
         Draft["Articulated Trace: Sentences, code, and agentic rules cast as finite projections"]
-        Signal["Friction & Exhaustion: Zero-ego execution or draft contact surfaces compressed axes"]
+        Signal["Friction & Exhaustion: Zero-ego execution or draft contact surfaces a split the current projection cannot settle"]
         Draft --> Signal
     end
     subgraph S_Outcome["Two Divergent Holds on the Returning Trace"]
         direction TB
         Portrait["Frozen Portrait & Ascetic Erasure: Auditing capacity or preserving the erased self past its step"]
-        Movement["Ongoing Stepping-Out: Claiming the signal to re-draw the premise without a monument"]
+        Movement["Ongoing Stepping-Out: Claiming the signal to re-draw or supply a premise, or change model or terms, without a monument"]
     end
     Heading ==>|"Casts into the medium without auditing the actor"| Draft
     Signal -.->|"Captured as trial evidence or detached posture"| Portrait
@@ -102,6 +102,6 @@ flowchart TD
     style Movement fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-注意力留在活动所揭示的东西上，而不是行动者在这揭示中显得如何。在这种持守里，自我形象不是一座要被保存的纪念碑，而是一个经过的坐标：它在动作之后死去，又向更窄的滞后重新渲染，充当朝向，而不是一幅受保护之肖像的地基。[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)直接追踪这种运动：清晰不是抵达的状态，而是反复的跨出本身；在透镜内部，被感到的确定与正确无法区分，而每一次表述都把移动的边缘转成一条已知的痕迹，既揭示，也结晶。[超越投射](../beyond-the-projection/)在写作与编码延伸至编排智能体工作流时揭示出同一种动态：每一条显式的提示词、规则或草稿，都是从极限分辨率的感知中切出的有限投射，智能体毫无我执地运行这一投射——不在它的那一步之后保留任何自我形象——而人类中心则会把自己的推理历史与绑定身份的肖像熔接在一起，除非它借由媒介的死锁与摩擦，分离出先前的表述在何处把独立的轴线压缩到了一起。[自我形象仿佛从无处发声](../self-image-speaks-as-if-from-nowhere/)追踪多出来的滞后如何把这个经过的坐标抬升为宝座：自我形象是自我在它自己的场内被重新投射为一个有界的项，两者从不同延；当这一重新投射被保存过了它的那一步，它就仿佛从超然的外部发声，把能动性分配到残余上。从那种抬升中松开，朝向便随步伐不断重新渲染，写作也不再是写作者的一面镜子：心智压进媒介，去看它能揭示什么。
+注意力留在活动所揭示的东西上，而不是行动者在这揭示中显得如何。在这种持守里，自我形象不是一座要被保存的纪念碑，而是一个经过的坐标：它在动作之后死去，又向更窄的滞后重新渲染，充当朝向，而不是一幅受保护之肖像的地基。[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)直接追踪这种运动：清晰不是抵达的状态，而是反复的跨出本身；在透镜内部，被感到的确定与正确无法区分，而每一次表述都把移动的边缘转成一条已知的痕迹，既揭示，也结晶。[超越投射](../beyond-the-projection/)在写作与编码延伸至编排智能体工作流时揭示出同一种动态：每一条显式的提示词、规则或草稿，都是从极限分辨率的感知中切出的有限投射，智能体毫无我执地运行这一投射——不在它的那一步之后保留任何自我形象——而人类中心凡是把自己的推理历史与绑定身份的肖像熔接在一起，便会把先前的表述当作要捍卫的立场。当注意力转而留在媒介上，其中的摩擦与不可化约的死锁便会显出一处当前投射无法落定的分歧——无论是因为先前的表述压缩了独立轴线或暗藏矛盾、留下未决的选择，还是与模型所携带的约束发生碰撞——从而将决断交还给活的边缘，由其重划或给出前提，抑或更换模型或调整运行条件。[自我形象仿佛从无处发声](../self-image-speaks-as-if-from-nowhere/)追踪多出来的滞后如何把这个经过的坐标抬升为宝座：自我形象是自我在它自己的场内被重新投射为一个有界的项，两者从不同延；当这一重新投射被保存过了它的那一步，它就仿佛从超然的外部发声，把能动性分配到残余上。从那种抬升中松开，朝向便随步伐不断重新渲染，写作也不再是写作者的一面镜子：心智压进媒介，去看它能揭示什么。
 
-Attention stays on what the activity reveals, not on how the actor appears in the revealing. In this hold, the self-image is not a monument to be preserved but a passing coordinate: it dies and re-renders behind the act toward narrower lag, serving as a heading rather than the ground of a protected portrait. [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces that movement directly: clarity is not a state of arrival but the repeated stepping-out itself; from inside the lens, felt certainty and being correct are indistinguishable, and each articulation converts the moving edge into a known trace, revealing and crystallizing at once. [Beyond the Projection](../beyond-the-projection/) exposes this same dynamic when writing and coding extend into orchestrating agentic workflows: every explicit prompt, rule, or draft is a finite projection cut from limit-resolution sensing, and an agent runs that projection with zero ego—holding no self-image past its step—whereas a human center fuses its reasoning history with an identity-bound portrait unless it lets the medium's deadlocks and friction isolate where prior articulations compressed independent axes. [Self-Image Speaks as if from Nowhere](../self-image-speaks-as-if-from-nowhere/) traces how excess lag elevates the passing coordinate into a throne: the self-image is the Self re-projected as a bounded term within its own field, and the two are never coextensive; when that re-projection is preserved past its step, it speaks as if from a detached exterior, allocating agency onto residue. Released from that elevation, the heading keeps re-rendering as the step moves, and writing stops being a mirror of the writer: the Mind presses into the medium to see what it can reveal.
+Attention stays on what the activity reveals, not on how the actor appears in the revealing. In this hold, the self-image is not a monument to be preserved but a passing coordinate: it dies and re-renders behind the act toward narrower lag, serving as a heading rather than the ground of a protected portrait. [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces that movement directly: clarity is not a state of arrival but the repeated stepping-out itself; from inside the lens, felt certainty and being correct are indistinguishable, and each articulation converts the moving edge into a known trace, revealing and crystallizing at once. [Beyond the Projection](../beyond-the-projection/) exposes this same dynamic when writing and coding extend into orchestrating agentic workflows: every explicit prompt, rule, or draft is a finite projection cut from limit-resolution sensing, and an agent runs that projection with zero ego—holding no self-image past its step—whereas wherever a human center fuses its reasoning history with an identity-bound portrait, it treats prior articulations as a position to defend. When attention stays on the medium instead, its friction and irreducible deadlocks surface a split the current projection cannot settle—whether because prior articulations compressed independent axes or hid a contradiction, left a choice undecided, or collided with a carried model constraint—returning the call to the living edge to re-draw or supply a premise, or to change the model or operating terms. [Self-Image Speaks as if from Nowhere](../self-image-speaks-as-if-from-nowhere/) traces how excess lag elevates the passing coordinate into a throne: the self-image is the Self re-projected as a bounded term within its own field, and the two are never coextensive; when that re-projection is preserved past its step, it speaks as if from a detached exterior, allocating agency onto residue. Released from that elevation, the heading keeps re-rendering as the step moves, and writing stops being a mirror of the writer: the Mind presses into the medium to see what it can reveal.

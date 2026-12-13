@@ -26,20 +26,20 @@ A shift in locus occurs when attention stops treating hardened effects as the pr
 
 Inhabiting the live draft is not a special virtue installed on top of ordinary life; it is the same self-distinguishing activity registered from the causal edge rather than from the archive. At the edge, the next sentence is still wet. In the archive, only the dry pages remain, and [What Cannot Be Kept](../what-cannot-be-kept/) locates that exact threshold: once written, a sentence joins the known residue, while authorship stays exclusively with what is still being drawn. Both the archive and the edge register within the activity, yet only one is where authorship operates. Even when prose or code appears to be a single instruction away, the actual drafting has simply shifted to the upstream locus of intent and boundary-setting, as [Whatever Is One Prompt Away](../whatever-is-one-prompt-away/) explains. A living codebase of memory follows the same boundary, as [Your Codebase Is Memory](../your-codebase-is-memory/) traces: digital artifacts, graphs, and model weights are stacked residues of prior distinctions that stay alive only through continuous waking inscription, sleep consolidation that re-cuts broken edges in place, and the surgical pruning of obsolete drafts so yesterday's scaffolding does not thicken into a gravity well.
 
-系统架构可以将一份草稿中穷尽式的演绎遍历委托给受轨迹约束的无我智能体——如[超越投射](../beyond-the-projection/)所追溯的那样，让冷启动的对等回路暴露出成文规则或草稿在何处将相互独立的维度压缩到了单一轴线上。然而，委托演绎的轨迹从不会让渡前提的作者权。当对等投射在不可化约的矛盾前陷入死锁时，信号便会交回给前沿处活生生的心智；而心智的意义，恰恰生成于从冻结的框架中抽身退后、重新划定前提并承担其不可逆后果的这一步之中。
+系统架构可以将一份草稿中穷尽式的演绎遍历委托给受轨迹约束的无我智能体，如[超越投射](../beyond-the-projection/)所追溯的那样，让冷启动的对等回路暴露盲点，并隔离出已加载指令无法落定的分歧——无论成文规则或草稿是暗藏矛盾、将相互独立的维度压缩到单一轴线上，还是留下未决的选择，抑或遇上基础模型所携带的约束。然而，委托演绎的轨迹从不会让渡草稿的作者权。当对等投射陷入不可化约的死锁时，信号便会交回给前沿处活生生的心智；如何落定仍由心智抉择——退后一步重划或补足前提，抑或更换模型或调整运行条件——而意义生成于书写这一步、承担其不可逆后果的行动之中。
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["生命前沿（书写开放的原因）"]
         direction TB
         LiveDraft["墨迹未干的句子：栖居于开放抉择并承担第一人称利害"]
-        ReDraw["抽身与重绘：消解死锁并收窄多余的图像滞后"]
+        ReDraw["退后与落定：重划或补足前提、更换模型或条件，收窄多余滞后"]
         LiveDraft --> ReDraw
     end
     subgraph S_Trace["投射轨迹与外部素材（可检视的结果）"]
         direction TB
         Page["干透的纸面：写就的痕迹、完结的形态与外部结果"]
-        AgentLoop["无我演绎遍历：智能体运行有限规则以暴露被压缩的维度"]
+        AgentLoop["无我演绎遍历：智能体在冷启动对等回路中运行有限规则"]
         Page --> AgentLoop
     end
     subgraph S_Spectator["旁观者冻结（凝视而不归）"]
@@ -49,7 +49,7 @@ flowchart TD
         Gallery --> Thinning
     end
     LiveDraft ==>|"凝结为持久痕迹"| Page
-    AgentLoop ==>|"浮现盲点与前提死锁"| ReDraw
+    AgentLoop ==>|"浮现盲点与未决分歧"| ReDraw
     Page -.->|"当目光滞留而不再回归"| Gallery
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Trace fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -62,20 +62,20 @@ flowchart TD
     style Thinning fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-An architecture can delegate the exhaustive deductive passes of a draft to trajectory-bound, zero-ego agents, as [Beyond the Projection](../beyond-the-projection/) traces, letting cold peer loops expose where a written rule or draft compressed independent dimensions onto a single axis. Yet delegating the deductive trajectory never delegates the authorship of the premise. When peer projections deadlock on an irreducible contradiction, the signal returns to the living Mind at the edge, whose meaning is generated precisely in stepping back out of the frozen frame to re-draw the premise and bear its irreversible consequences.
+An architecture can delegate the exhaustive deductive passes of a draft to trajectory-bound, zero-ego agents, as [Beyond the Projection](../beyond-the-projection/) traces, letting cold peer loops surface blind spots and isolate splits their loaded instructions cannot settle—whether a written rule or draft hid a contradiction or compressed independent dimensions onto a single axis, left a choice undecided, or met a constraint carried by the base model. Yet delegating the deductive trajectory never delegates authorship of the draft. When peer projections hit an irreducible deadlock, the signal returns to the living Mind at the edge, where settlement stays the Mind's choice—stepping back to re-draw or supply a premise, or changing the model or operating terms—and meaning is generated in authoring that step and bearing its irreversible consequences.
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["The Living Edge (Authoring Open Causes)"]
         direction TB
         LiveDraft["The Wet Sentence: Inhabiting open choices and bearing first-person stake"]
-        ReDraw["Stepping Out & Re-Drawing: Resolving deadlocks and narrowing excess lag"]
+        ReDraw["Stepping Back & Settling: Re-drawing or supplying premises, changing model or terms, narrowing excess lag"]
         LiveDraft --> ReDraw
     end
     subgraph S_Trace["Projected Trajectories & Outward Material (Inspectable Effects)"]
         direction TB
         Page["The Dry Page: Written traces, completed forms, and external outcomes"]
-        AgentLoop["Zero-Ego Deductive Pass: Agents run finite rules to expose compressed axes"]
+        AgentLoop["Zero-Ego Deductive Pass: Agents run finite rules in cold peer loops"]
         Page --> AgentLoop
     end
     subgraph S_Spectator["The Spectator Freeze (Gazing Without Return)"]
@@ -85,7 +85,7 @@ flowchart TD
         Gallery --> Thinning
     end
     LiveDraft ==>|"Crystallizes into durable trace"| Page
-    AgentLoop ==>|"Surfaces blind spots and premise deadlocks"| ReDraw
+    AgentLoop ==>|"Surfaces blind spots and unsettled splits"| ReDraw
     Page -.->|"When gaze lingers without returning home"| Gallery
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Trace fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff

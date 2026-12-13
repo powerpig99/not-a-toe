@@ -105,7 +105,7 @@ flowchart TD
         direction TB
         M_Edge["边缘上活生生的心智：先于残余的无因自我区分活动"]
         M_Pair["运动与阴影：开放的绘制（乐观）积厚可辨的痕迹（悲观）"]
-        M_Step["逻辑后退一步：有限投射中的死锁暴露出前提的界限"]
+        M_Step["逻辑后退一步：死锁显出投射无法落定的分歧；心智更新或给出前提，抑或更换模型或条件"]
         M_Render["重切当下检查点：在区分继续之际修剪被取代的握持并收窄多余滞后"]
         M_Edge --> M_Pair --> M_Step --> M_Render
     end
@@ -141,7 +141,7 @@ flowchart TD
         direction TB
         M_Edge["Living Mind at the Edge: Uncaused self-distinguishing activity prior to residue"]
         M_Pair["Movement and Shadow: Open drawing (optimism) densifies the trace held legible (pessimism)"]
-        M_Step["Stepping Backward Logically: Deadlock in a finite projection exposes the premise bound"]
+        M_Step["Stepping Backward Logically: Deadlock surfaces a split the projection cannot settle; the Mind renews or supplies premises, or changes model or terms"]
         M_Render["Present-Checkpoint Re-Cutting: Prunes superseded holds & narrows excess lag as distinction continues"]
         M_Edge --> M_Pair --> M_Step --> M_Render
     end

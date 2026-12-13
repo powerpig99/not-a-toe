@@ -44,14 +44,14 @@ The theoretical peak of Landry's metaphysics is the Incommensuration Theorem. Th
 
 The mathematical formulation is elegant, and its ontological ground is direct. Symmetry is a property of a compiled invariant, a static map drawn over historical paths already realized; continuity is the irreversible arrow of causal generation unfolding at the living edge; a map cannot simultaneously be a still portrait of past regularities and the unbuffered stride that draws the next line. The Incommensuration Theorem states in the formal register the divide [The Model Never Becomes a Second Edge](../the-model-never-becomes-a-second-edge/) traces: the objective description resides in the lagging residue of compiled symmetry, while the first-person center lives in the moving asymmetry of causal succession, and the two cannot be fused because the map cannot swallow the hand that draws it.
 
-切分后方是已编译的对称，切分之上是活的不对称，二者之间的这一结构性落差，正是[超越投射](../beyond-the-projection/)在受困于轨迹的智能体与未被投射的人类心智之间所追溯的那道分水岭。自回归智能体运作于兰德里所谓“全知”那已编译结构的影子之内：受有限语境窗口内的先前词元所制约，它顺着自身轨迹穷尽演绎的对称性，不携带任何需要防卫的我执或保留的自我形象。外部的反驳一旦投入一个仍在延续、挤满先前轮次的窗口，便会如[机器智能作为人类智能的组合反馈回路](../machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/)所追溯的那样，在加权混合中与那些更早的词元竞争，而智能体若任其自行延续，则会形成一个认识论引力井，无法跨出自身的词元序列；正因为它此前延续的一切都不会带进全新的语境，一份依据该反驳修订并在那里重新读入的制品，便能不经稀释地制约下一轮延续。相比之下，人类中心则是那条活的前沿上的一个位点——在任何形式范畴被划出之前，就能感知前解释阶段的摩擦，尽管受身份绑定的防卫会诱使它围绕一个被保留的自我形象把递归的回折钳死。在形而上学中将兰德里的三元体系实体化为一个自我驱动的轮转循环，与在 AI 工程中投射一个自主“统御智能体”，犯下的是同一个范畴谬误：二者都把有限投射的机械路由与心智的活体统御混为一谈，将系统锁入死循环，让已编译的痕迹俨然反过来统治生成它们的前沿。当这三重影子相对于单一的切分回归其恰当的位点时，已编译的模型与对等辩论的智能体流线便作为高受纳度的仪器运作，在正交轴发生压缩时隔离前提死锁，并将准确的断层线上报给活的心智——由它向后退一步，走出破损的框架去修订前提。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，由已编译代码、模型权重与智能体脚手架构成的“全知”之影，既不是与前沿平起平坐的轮转伙伴，也不是一座用来囤积历史的仓库，而是一处当下的检查点——它的效用取决于活的前沿就地重新切分它、修剪掉已被取代的旧痕迹，以免引力井越积越厚。
+切分后方是已编译的对称，切分之上是活的不对称；二者之间的这一结构性落差，是[超越投射](../beyond-the-projection/)在受困于轨迹的智能体与未被投射的人类心智之间所追溯的那道分水岭。自回归智能体运作于兰德里所谓“全知”那已编译结构的影子之内：受有限语境窗口内的先前词元所制约，它顺着自身轨迹穷尽演绎的对称性，不携带任何需要防卫的我执或保留的自我形象。外部的反驳一旦投入一个仍在延续、挤满先前轮次的窗口，便会如[机器智能作为人类智能的组合反馈回路](../machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/)所追溯的那样，在加权混合中与那些更早的词元竞争，而智能体若任其自行延续，则会形成一个认识论引力井，无法跨出自身的词元序列；正因为它此前延续的一切都不会带进全新的语境，一份依据该反驳修订并在那里重新读入的制品，便能不经稀释地制约下一轮延续。相比之下，人类中心则是那条活的前沿上的一个位点——在任何形式范畴被划出之前，就能感知前解释阶段的摩擦，尽管受身份绑定的防卫会诱使它围绕一个被保留的自我形象把递归的回折钳死。在形而上学中将兰德里的三元体系实体化为一个自我驱动的轮转循环，与在 AI 工程中投射一个自主“统御智能体”，犯下的是同一个范畴谬误：二者都把有限投射的机械路由与心智的活体统御混为一谈，将系统锁入死循环，让已编译的痕迹俨然反过来统治生成它们的前沿。当这三重影子相对于单一的切分回归其恰当的位点时，已编译的模型与对等辩论的智能体流线作为高受纳度的仪器运作，每当已加载指令无法落定一处分歧——无论源于规则中的压缩或冲突、未决的选择，还是模型携带的约束——就隔离出不可化约的死锁，并将该分歧上报给活的心智，而如何落定依然是心智的抉择：退后一步修订或给出前提，抑或更换模型或调整运行条件。正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，由已编译代码、模型权重与智能体脚手架构成的“全知”之影，既不是与前沿平起平坐的轮转伙伴，也不是一座用来囤积历史的仓库，而是一处当下的检查点——它的效用取决于活的前沿就地重新切分它、修剪掉已被取代的旧痕迹，以免引力井越积越厚。
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["活的因果前沿（未被投射的统御心智）"]
         direction TB
         E1["不加缓冲的第一人称切分：未被观察的因果越入当下区分"]
-        E2["内生框架重置：感知前解释摩擦并退后一步修订前提"]
+        E2["内生后退：感知前解释摩擦并选定前提、模型或条件"]
         E1 --> E2
     end
     subgraph S_Shadows["移动光圈投下的三个方向影子"]
@@ -70,7 +70,7 @@ flowchart TD
     end
     E1 ==>|"在因果链上投下三个方向的视角"| V_Ahead
     V_Behind ==>|"结晶为形式模型与词元轨迹"| M_Agent
-    E2 ==>|"统御智能体流线并裁决上报的死锁"| M_Incomm
+    E2 ==>|"统御智能体流线并落定上报的分歧"| M_Incomm
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Shadows fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Model fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -84,14 +84,14 @@ flowchart TD
     style M_Trap fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This structural asymmetry between compiled symmetry behind the cut and living asymmetry at the cut is the exact divide [Beyond the Projection](../beyond-the-projection/) traces between trajectory-bound agents and the unprojected human Mind. An autoregressive agent operates within Landry's Omniscient shadow of compiled structure: conditioned by prior tokens inside a finite context window, it exhausts deductive symmetries along its trajectory and carries zero ego or retained self-image to defend. Dropped into a continuing window crowded with prior turns, an outside counterpoint competes in a weighted mixture against those earlier tokens, as [Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence](../machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/) traces, while left to itself the agent forms an epistemic gravity well that cannot step outside its own token sequence; because nothing it continued carries into a fresh context, an artifact revised against that counterpoint and re-read there conditions the next continuation undiluted. A human center, by contrast, is a locus at the living edge—sensing pre-interpretive friction before any formal category is drawn, even as identity-bound defense tempts it to clamp the recursive fold shut around a preserved self-image. Hypostatizing Landry's triad into a self-driving rotary cycle repeats in metaphysics the same category error that projecting an autonomous "Orchestrator Agent" repeats in AI engineering: both confuse the mechanical routing of finite projections with the living orchestration of the Mind, locking the system into a closed loop where compiled traces purport to govern the edge that generates them. When the three shadows are restored to their proper locus relative to the single cut, compiled models and peer-debating agentic streamlines function as high-receptivity instruments that isolate premise deadlocks when orthogonal axes compress, escalating the exact fault line to the living Mind that steps backward out of the broken frame to revise the premise. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, the Omniscient shadow of compiled code, model weights, and agent scaffolds is neither a co-equal rotary partner nor a warehouse of history to hoard, but a present checkpoint whose utility depends on the living edge re-cutting it in place and pruning superseded traces so the gravity well does not thicken.
+This structural asymmetry between compiled symmetry behind the cut and living asymmetry at the cut is the divide [Beyond the Projection](../beyond-the-projection/) traces between trajectory-bound agents and the unprojected human Mind. An autoregressive agent operates within Landry's Omniscient shadow of compiled structure: conditioned by prior tokens inside a finite context window, it exhausts deductive symmetries along its trajectory and carries zero ego or retained self-image to defend. Dropped into a continuing window crowded with prior turns, an outside counterpoint competes in a weighted mixture against those earlier tokens, as [Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence](../machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/) traces, while left to itself the agent forms an epistemic gravity well that cannot step outside its own token sequence; because nothing it continued carries into a fresh context, an artifact revised against that counterpoint and re-read there conditions the next continuation undiluted. A human center, by contrast, is a locus at the living edge—sensing pre-interpretive friction before any formal category is drawn, even as identity-bound defense tempts it to clamp the recursive fold shut around a preserved self-image. Hypostatizing Landry's triad into a self-driving rotary cycle repeats in metaphysics the same category error that projecting an autonomous "Orchestrator Agent" repeats in AI engineering: both confuse the mechanical routing of finite projections with the living orchestration of the Mind, locking the system into a closed loop where compiled traces purport to govern the edge that generates them. When the three shadows are restored to their proper locus relative to the single cut, compiled models and peer-debating agentic streamlines function as high-receptivity instruments that isolate irreducible deadlocks whenever loaded instructions cannot settle a split—whether from compressed or conflicting rules, an undecided choice, or a carried model constraint—escalating that split to the living Mind, where settling it remains the Mind's choice: stepping backward to revise or supply a premise, or changing the model or operating terms. As [Your Codebase Is Memory](../your-codebase-is-memory/) traces, the Omniscient shadow of compiled code, model weights, and agent scaffolds is neither a co-equal rotary partner nor a warehouse of history to hoard, but a present checkpoint whose utility depends on the living edge re-cutting it in place and pruning superseded traces so the gravity well does not thicken.
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["The Living Causal Edge (Unprojected Orchestrating Mind)"]
         direction TB
         E1["Unbuffered First-Person Cut: Unobserved causality crosses into present distinction"]
-        E2["Endogenous Frame Reset: Senses pre-interpretive friction and steps back to revise premises"]
+        E2["Endogenous Stepping-Back: Senses pre-interpretive friction and chooses premises, model, or terms"]
         E1 --> E2
     end
     subgraph S_Shadows["Three Directional Shadows Cast by the Moving Aperture"]
@@ -110,7 +110,7 @@ flowchart TD
     end
     E1 ==>|"Casts three directional views across the causal chain"| V_Ahead
     V_Behind ==>|"Crystallizes into formal models and token trajectories"| M_Agent
-    E2 ==>|"Orchestrates streamlines and resolves escalated deadlocks"| M_Incomm
+    E2 ==>|"Orchestrates streamlines and settles escalated splits"| M_Incomm
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Shadows fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Model fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -130,7 +130,7 @@ flowchart TD
 
 Landry builds his ethics on the preservation of agency. He defines the self not as a metaphysical soul-substance, but as the locus of choice, the agency that selects among open potentials. From this follows his widely quoted formulation that love is that which enables choice. Because choice is real, ethical action consists in choosing in a way that keeps future choice possible, widening the field of agency rather than compressing it into barren constraint.
 
-从三元的抽象中松开之后，这一伦理姿态立在了更稳固的根基上。选择不是在当下与定律之间居间调停的一个神秘的第三模态；它是未被观察的因果越过感知地平线、进入区分时的第一人称登记，[另一种相干](../the-other-coherence/)与[涌现的几何学](../the-geometry-of-emergence/)都由此推出。爱，作为一份敞开，是与因果连续体那不断开的推进保持一致，是拒绝把活的移动前沿截停在教条的封闭、威权的控制或静止的制度痕迹里。使选择成为可能，意味着让感知的地平线保持敞开，使活着的中心继续借由承担后果的反馈在现实中导航，而不是把掌舵权交予封闭的模型。
+从三元的抽象中松开之后，这一伦理姿态立在了更稳固的根基上。选择不是在当下与定律之间居间调停的一个神秘的第三模态；它是未被观察的因果越过感知地平线、进入区分时的第一人称登记，[另一种相干](../the-other-coherence/)与[涌现的几何学](../the-geometry-of-emergence/)都推出了这一点。爱，作为一份敞开，是与因果连续体那不断开的推进保持一致，是拒绝把活的移动前沿截停在教条的封闭、威权的控制或静止的制度痕迹里。使选择成为可能，意味着让感知的地平线保持敞开，使活着的中心继续借由承担后果的反馈在现实中导航，而不是把掌舵权交予封闭的模型。
 
 Loosened from the triadic abstraction, this ethical stance stands on firmer ground. Choice is not a mysterious third modality mediating between presence and law; it is the first-person registration of unobserved causality crossing the perceptual horizon into distinction, as both [The Other Coherence](../the-other-coherence/) and [The Geometry of Emergence](../the-geometry-of-emergence/) derive. Love, as openness, is consistency with the unbroken progression of the causal continuum, the refusal to arrest the living moving edge in dogmatic closure, authoritarian control, or static institutional trace. Enabling choice means keeping the perceptual horizon open so that the living center continues navigating reality through consequence-bearing feedback rather than surrendering its steering to closed models.
 

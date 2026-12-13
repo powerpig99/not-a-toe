@@ -44,7 +44,7 @@ Recognizing that representation operates as a closed loop has nothing in common 
 
 The coherent position that remains is disciplined epistemic restraint. An outside reality is reasonably assumed as working scaffolding because the assumption succeeds in stabilizing and organizing experience across physical friction, even though an external ground independent of mind can never be proved or disproved. Setting down that mind-independent baseline while keeping the working shorthand provisional clears away manufactured bridging questions and leaves practical inquiry open, as [Dropping the Independent-World Presumption and Open Practical Inquiry](../dropping-the-independent-world-presumption-and-open-practical-inquiry/) traces. The dogmatic realist who claims direct access to mind-independent objects and the naive idealist who dismisses reality as fiction commit the same category error by claiming a view from nowhere beyond the boundary of experience. Other minds read from outside appear random for the same structural reason—their inner models and private premises remain inside their own loci, as [The Uncertainty of Freedom](../zi-you-de-ce-bu-zhun/) establishes from the statistical side.
 
-[稳定与溢出](../stability-and-excess/)把这份认知克制直接带进了内省的机制：称意识为幻觉需要一个外部裁决庭，而表征的闭环早已将其排除；觉知是在使用一个所执形式的同时不断溢出它的敞开过程。[开放即一致](../openness-is-consistency/)为这份平衡落了锚，指出不一致正是强迫有限结构充当穷尽地基的闭合要求，而将结构持为临时结构以保持开放，就能让感知到的差异在无矛盾中继续。[攀登从未离开地面](../climbing-does-not-leave-the-ground/)在相继演进的认知工具上确认了同一种纪律：认出一切模型都是建构出来的投影，并不取消观察者所立足的切身摩擦地面。即便人们借由共享的器物与语言协调行动，每一个接收者依然在各自闭合的第一人称回路之内解读传入的印迹，而这种协调，正是这些回路借各自留在共享场域里的印迹彼此强化；耦合在一起的语言模型进程则没有属于自己的第一人称回路，因此它们的一次运行在早先人类区分所编译的参数之下，物化出来的只是那道环境反馈回路中残余的一侧，正如[印迹与行动](../the-mark-and-the-act/)所追踪的那样。而[超越投射](../beyond-the-projection/)则展示了这一结构边界如何支配当代智能体架构：运行在单一上下文窗口内的自回归模型不断加权自身的先前词元，直至掘出一口无法从内部靠推理自拔的认知引力井；受身份捆绑的人类中心则把推理历史与受防卫的自我形象黏合在一起，筑墙抗拒外部的重置。把毫无我执、能提供干净外部对位的同侪智能体，与人类心智先于解释的第一人称感知配对起来，就能把每一个有限投影的闭环转化为持续重新渲染的引擎。
+[稳定与溢出](../stability-and-excess/)把这份认知克制直接带进了内省的机制：称意识为幻觉需要一个外部裁决庭，而表征的闭环早已将其排除；觉知是在使用一个所执形式的同时不断溢出它的敞开过程。[开放即一致](../openness-is-consistency/)为这份平衡落了锚，指出不一致正是强迫有限结构充当穷尽地基的闭合要求，而将结构持为临时结构以保持开放，就能让感知到的差异在无矛盾中继续。[攀登从未离开地面](../climbing-does-not-leave-the-ground/)在相继演进的认知工具上确认了同一种纪律：认出一切模型都是建构出来的投影，并不取消观察者所立足的切身摩擦地面。即便人们借由共享的器物与语言协调行动，每一个接收者依然在各自闭合的第一人称回路之内解读传入的印迹，而这种协调，正是这些回路借各自留在共享场域里的印迹彼此强化；耦合在一起的语言模型进程则没有属于自己的第一人称回路，因此它们的一次运行在早先人类区分所编译的参数之下，物化出来的只是那道环境反馈回路中残余的一侧，正如[印迹与行动](../the-mark-and-the-act/)所追踪的那样。而[超越投射](../beyond-the-projection/)则展示了这一结构边界如何支配当代智能体架构：运行在单一上下文窗口内的自回归模型不断加权自身的先前词元，直至掘出一口无法从内部靠推理自拔的认知引力井；受身份捆绑的人类中心则把推理历史与受防卫的自我形象黏合在一起，筑墙挡住经由另一中心到来的重置。把毫无我执的冷态同侪智能体，与人类心智先于解释的第一人称感知配对起来，就能让制作者工作轨迹之外的对位发挥作用：局部盲点由此浮现，而不可化约的死锁则隔离出已加载指令无法落定的分歧——源于存在压缩或冲突的规则、未决的选择，或基础模型携带的约束。如何落定仍是心智在掌舵边缘的选择；认领回返的信号——用以更新或给出前提，抑或更换模型或调整运行条件——便能把每一个有限投影的闭环转化为持续重新渲染的引擎。
 
 ```mermaid
 flowchart TD
@@ -57,13 +57,13 @@ flowchart TD
     subgraph S_Peer["外化痕迹与同侪对位"]
         direction TB
         P1["传入痕迹或冷启动同侪审校者：信号从自我强化的回路外部抵达"]
-        P2["盲点暴露：结构性对位使被压缩的轴线与隐蔽的前提死锁浮现"]
+        P2["盲点暴露：显出局部盲点与未落定分歧——存在压缩或冲突的规则、未决选择或模型约束"]
         P1 --> P2
     end
     subgraph S_Open["认知克制与开放即一致"]
         direction TB
         O1["第一人称极限分辨率感知：先于解释的切身摩擦走在滞后解释之前"]
-        O2["自主重新渲染：将模型持守为临时工具并退后一步更新前提"]
+        O2["自主重新渲染：将模型持守为临时工具；退后一步更新或给出前提，抑或更换模型或调整条件"]
         O1 --> O2
     end
     L2 ==> P1
@@ -79,7 +79,7 @@ flowchart TD
     style O2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-[Stability and Excess](../stability-and-excess/) carries this epistemic restraint directly into the mechanics of introspection: calling consciousness an illusion demands an outside court of adjudication that the closed loop of representation already rules out, whereas awareness is the open process of exceeding a held form while using it. [Openness Is Consistency](../openness-is-consistency/) anchors this balance by showing that inconsistency is the demand for closure that forces a finite structure to serve as exhaustive ground, whereas holding structure open as provisional structure lets sensed difference continue without contradiction. [Climbing Does Not Leave the Ground](../climbing-does-not-leave-the-ground/) confirms the same discipline across successive cognitive tools: recognizing that all models are constructed projections does not abolish the ground of lived friction on which the observer stands. Even where people coordinate through shared artifacts and language, each receiver interprets incoming marks inside its own closed first-person loop, and the coordination is those loops reinforcing one another through the marks they leave in a shared field; coupled language-model processes have no first-person loop of their own, so a run of them materializes only the residue side of that environmental feedback loop under parameters compiled from earlier human distinctions, as [The Mark and the Act](../the-mark-and-the-act/) traces. And [Beyond the Projection](../beyond-the-projection/) demonstrates how this structural boundary governs contemporary agentic architectures: an autoregressive model running inside a single context window weighs its own prior tokens until it digs an epistemic gravity well that it cannot reason itself out of from within, while an identity-bound human center fuses its reasoning history with its defended self-image and walls off external resets. Pairing zero-ego peer agents that supply clean external counterpoints with the human Mind's pre-interpretive first-person sensing turns the closed loop of each finite projection into an engine of ongoing re-rendering.
+[Stability and Excess](../stability-and-excess/) carries this epistemic restraint directly into the mechanics of introspection: calling consciousness an illusion demands an outside court of adjudication that the closed loop of representation already rules out, whereas awareness is the open process of exceeding a held form while using it. [Openness Is Consistency](../openness-is-consistency/) anchors this balance by showing that inconsistency is the demand for closure that forces a finite structure to serve as exhaustive ground, whereas holding structure open as provisional structure lets sensed difference continue without contradiction. [Climbing Does Not Leave the Ground](../climbing-does-not-leave-the-ground/) confirms the same discipline across successive cognitive tools: recognizing that all models are constructed projections does not abolish the ground of lived friction on which the observer stands. Even where people coordinate through shared artifacts and language, each receiver interprets incoming marks inside its own closed first-person loop, and the coordination is those loops reinforcing one another through the marks they leave in a shared field; coupled language-model processes have no first-person loop of their own, so a run of them materializes only the residue side of that environmental feedback loop under parameters compiled from earlier human distinctions, as [The Mark and the Act](../the-mark-and-the-act/) traces. And [Beyond the Projection](../beyond-the-projection/) demonstrates how this structural boundary governs contemporary agentic architectures: an autoregressive model running inside a single context window weighs its own prior tokens until it digs an epistemic gravity well that it cannot reason itself out of from within, while an identity-bound human center fuses its reasoning history with its defended self-image and walls off resets arriving through another center. Pairing zero-ego cold peer agents with the human Mind's pre-interpretive first-person sensing puts counterpoints from outside the maker's working trajectory to work: local blind spots surface, and irreducible deadlocks isolate splits that loaded instructions cannot settle—from compressed or conflicting rules, undecided choices, or carried base-model constraints. Settlement remains the Mind's choice at the steering edge; claiming the returning signal—to renew or supply premises, or to change the model or operating terms—turns each finite projection's closed loop into an engine of ongoing re-rendering.
 
 ```mermaid
 flowchart TD
@@ -92,13 +92,13 @@ flowchart TD
     subgraph S_Peer["Externalized Traces and Peer Counterpoint"]
         direction TB
         P1["Incoming Trace or Cold Peer Critic: Signal arrives from outside the self-reinforcing loop"]
-        P2["Blind-Spot Exposure: Structural counterpoint surfaces compressed axes and hidden premise deadlocks"]
+        P2["Blind-Spot Exposure: Surfaces local blind spots and unsettled splits — compressed or conflicting rules, undecided choices, or model constraints"]
         P1 --> P2
     end
     subgraph S_Open["Epistemic Restraint and Openness as Consistency"]
         direction TB
         O1["First-Person Limit-Resolution Sensing: Pre-interpretive felt friction precedes lagging explanation"]
-        O2["Sovereign Re-Rendering: Holds the model as provisional instrument and steps back to renew the premise"]
+        O2["Sovereign Re-Rendering: Holds the model as provisional instrument; steps back to renew or supply premises, or change model or terms"]
         O1 --> O2
     end
     L2 ==> P1
