@@ -22,14 +22,14 @@ The claim that full open-source codebases must enter pretraining fixes intimate 
 
 The insistence on deep local access comes mostly from design rather than technical necessity. Computation is bound tightly to one machine, so intimate knowledge of one operating system keeps looking indispensable. That binding can be changed: higher-level interfaces, remote or attested execution, and a separation between the agent's control plane and any particular host all loosen it.
 
-自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。工具与宿主是外化的痕迹，延长了心智的触及，却并不把边缘迁入基质；重新设计过的接口与执行环境也一样，它们松开的是绑定，并不成为新的所在。[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)把框定、选择与验证留在掌舵者一侧，工具只是在指引下重组残余。[超越投射](../beyond-the-projection/)在智能体架构内部追溯了同一道结构切分：智能体是一台有限的投射引擎，能够派发子任务、跨正交的流线路由上下文，并借由冷启动对等辩论暴露盲区，然而统御——持守活的多维意图，并在规则陷入死锁时退后一步修订前提——始终留在掌舵边缘的人类心智一侧。把发起动作的位置分给本地的开放技术栈，是把媒介当成了所在：可检视的代码越来越密，看上去就像媒介成了能动性的座位，其实那只是一次带宽更高的握持，握持之上仍是那个选定界限的边缘。
+自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。工具与宿主是外化的痕迹，延长了心智的触及，却并不把边缘迁入基质；重新设计过的接口与执行环境也一样，它们松开的是绑定，并不成为新的所在。[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)把框定、选择与验证留在掌舵者一侧，工具只是在指引下重组残余。[超越投射](../beyond-the-projection/)在智能体架构内部追溯了同一道结构切分：智能体是一台有限的投射引擎，能够派发子任务、跨正交的流线路由上下文，并借由冷启动对等辩论暴露盲区，而统御——持守活的多维意图——始终留在掌舵边缘的人类心智一侧。当对等辩论撞上不可化约的死锁，凭已加载指令无法落定时——无论源于规则中的压缩或冲突、未决的选择，还是基础模型携带的约束——退后一步，决定是修订或补足前提，还是更换模型或调整运行条件，依然是心智自己的行动。把发起动作的位置分给本地的开放技术栈，是把媒介当成了所在：可检视的代码越来越密，看上去就像媒介成了能动性的座位，其实那只是一次带宽更高的握持，握持之上仍是那个选定界限的边缘。
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["掌舵的人类边缘（非投射的统御者）"]
         direction TB
         E_Intent["活的区分与意图：框定成败判据、风险界限与共享规则"]
-        E_Verify["验证与前提更新：在边缘认领返回信号并消解死锁"]
+        E_Verify["验证与边缘落定：认领返回信号并落定死锁（前提、模型或条件）"]
         E_Intent --> E_Verify
     end
     subgraph S_Bound["抽象与信息边界（开放投射层）"]
@@ -57,14 +57,14 @@ flowchart TD
     style H_Freeze fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Tools and hosts are externalized traces that extend its reach; they do not move the edge into the substrate, and neither do redesigned interfaces and execution environments, which loosen a binding without becoming a new seat. [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) keeps framing, selection, and verification with the one who steers, while the instrument recombines residue under direction. [Beyond the Projection](../beyond-the-projection/) traces the same structural split inside agentic architecture: an agent is a finite projection engine that can dispatch sub-tasks, route contexts across orthogonal streamlines, and expose blind spots through cold peer debate, yet orchestration—holding living multi-dimensional intention and stepping backward to revise premises when rules deadlock—remains with the human Mind at the steering edge. Assigning initiation to the local open stack takes the medium for the locus: as inspectable code densifies, the medium seems to become the seat of agency, when it is a higher-bandwidth hold under the edge that still chooses the bounds.
+Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Tools and hosts are externalized traces that extend its reach; they do not move the edge into the substrate, and neither do redesigned interfaces and execution environments, which loosen a binding without becoming a new seat. [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) keeps framing, selection, and verification with the one who steers, while the instrument recombines residue under direction. [Beyond the Projection](../beyond-the-projection/) traces the same structural split inside agentic architecture: an agent is a finite projection engine that can dispatch sub-tasks, route contexts across orthogonal streamlines, and expose blind spots through cold peer debate, while orchestration—holding living multi-dimensional intention—stays with the human Mind at the steering edge. When peer debate hits an irreducible deadlock that loaded instructions cannot settle—whether from compressed or conflicting rules, an undecided choice, or a carried base-model constraint—stepping backward to decide whether to revise or supply premises, or to change the model or operating terms, remains the Mind's own act. Assigning initiation to the local open stack takes the medium for the locus: as inspectable code densifies, the medium seems to become the seat of agency, when it is a higher-bandwidth hold under the edge that still chooses the bounds.
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["Steering Human Edge (Unprojected Orchestrator)"]
         direction TB
         E_Intent["Living Distinction & Intention: Frames success criteria, risk bounds, and sharing rules"]
-        E_Verify["Verification & Premise Renewal: Claims returning signals and resolves deadlocks at the edge"]
+        E_Verify["Verification & Edge Settlement: Claims returning signals and settles deadlocks (premises, model, or terms)"]
         E_Intent --> E_Verify
     end
     subgraph S_Bound["Abstraction & Information Boundary (Open Projection Layer)"]
