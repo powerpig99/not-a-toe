@@ -58,7 +58,7 @@ Test: hold “the established causality” (the abstraction treated as underlyin
 
 Causal weight drains from the external map at each step backward. Mid-chain explanations still point at what came earlier: conditions, correlations, prior abstractions. The origin is not at the far end of that chain but at the edge drawing the present step: at every link, what remains operative is the activity’s own uneven re-tracing. Earlier acts shape later ones; that shaping runs one way. Causality is the activity noticing that one-way shaping as it returns through its own path. The structure first secured and then obeyed is a later story about the same noticing, told from the side of the pattern held as source. Asking later registration to authorize that earlier shaping inverts the direction, as [Order, Surplus, and the Moral Intercept](../order-surplus-and-the-moral-intercept/) traces. [Time Is the Irreversible Direction and Discrete Step of Causality](../time-is-causality-not-a-dimension/) draws the consequence for time: it is the irreversible step of causality, not a fourth axis.
 
-[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)在工具与发起之下划出同一刀：重组之后，那道框定、选择并验证的边缘仍在原处。[超越投射](../beyond-the-projection/)把这项检验延伸至智能体架构：自回归模型获授一条明文规则——即从先前结果中划出的有限投射——便把那个结果模式一直推演到其演绎极限；当对等的同侪辩论在各个分支间触及不可化约的死锁时，恒定的规则便暴露出自身坍缩的轴线，而退后一步去重新渲染那个破裂抽象的因果步，依然留在活的心智边缘。[验证中因果权能的分配](../the-allocation-of-causal-power-in-validation/)在延续的位点上指认这种安放：哪一侧被当作提供下一步。常见的说法把供给安放在复原出的模式里。常量与变异的检验把供给交还给仍在划出其后每一次区分的那道边缘。[卓异、感知与自我设限的问题场域](../exceptionality-perception-and-the-self-limiting-field-of-problems/)在政治与移民中追溯同样的颠倒：过滤器与系统被计分为边缘的产出者，而登记已把沉积物塌缩为原因。每一个框架都是这样一种被持守的模式，而[框架的边界](../the-boundary-of-the-frame/)标出遗忘观察者在哪里把它变成教条。
+[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)在工具与发起之下划出同一刀：重组之后，那道框定、选择并验证的边缘仍在原处。[超越投射](../beyond-the-projection/)把这项检验延伸至智能体架构：自回归模型获授一条明文规则——即从先前结果中划出的有限投射——便把那个结果模式一直推演到其演绎极限；当对等的同侪辩论触及不可化约的死锁时，这次碰撞便显出一处恒定规则内部仍未落定的分歧——例如规则把正交轴线压在一起或留下未决的选择，又或执行遇上模型所携带的约束——而退后一步去重新渲染抽象、给出前提、更换模型或调整运行条件，依然是活的心智边缘上的因果步。[验证中因果权能的分配](../the-allocation-of-causal-power-in-validation/)在延续的位点上指认这种安放：哪一侧被当作提供下一步。常见的说法把供给安放在复原出的模式里。常量与变异的检验把供给交还给仍在划出其后每一次区分的那道边缘。[卓异、感知与自我设限的问题场域](../exceptionality-perception-and-the-self-limiting-field-of-problems/)在政治与移民中追溯同样的颠倒：过滤器与系统被计分为边缘的产出者，而登记已把沉积物塌缩为原因。每一个框架都是这样一种被持守的模式，而[框架的边界](../the-boundary-of-the-frame/)标出遗忘观察者在哪里把它变成教条。
 
 ```mermaid
 flowchart TD
@@ -67,7 +67,7 @@ flowchart TD
         E_Act["生成步：在当下场域中划出下一个离散标记"]
         E_Obs["观察：比动作晚一步持有其产生的结果"]
         E_Conj["猜想与抽象：跨越已持有的结果划出便携模式"]
-        E_Redraw["重新追溯与重新渲染：当分支分岔时退后一步重画模式"]
+        E_Redraw["重新追溯与重新渲染：退后一步重画模式、给出前提或重设条件"]
         E_Act --> E_Obs --> E_Conj --> E_Redraw
     end
     subgraph S_Run["临时工具与演绎穷尽（使用中的结果模式）"]
@@ -103,7 +103,7 @@ flowchart TD
     style F_Surprise fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-[Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) draws the same cut under instrument and initiation: recombination leaves the edge that frames, selects, and verifies where it was. [Beyond the Projection](../beyond-the-projection/) extends that test into agentic architectures: an autoregressive model given an explicit rule—a finite projection drawn from prior effects—runs that effect-pattern to its deductive limit, and when equal-footed peer debate hits an irreducible deadlock across branches, the constant rule exposes its own collapsed axes while the causal step that steps back to re-render the broken abstraction remains at the living Mind's edge. [The Allocation of Causal Power in Validation](../the-allocation-of-causal-power-in-validation/) names the placement at the point of continuation: which side is treated as supplying the next step. The common story places supply in the recovered pattern. The constant–variance test returns supply to the edge still drawing every following distinction. [Exceptionality, Perception, and the Self-Limiting Field of Problems](../exceptionality-perception-and-the-self-limiting-field-of-problems/) traces the same reversal in politics and immigration: filter and system scored as producer of the edge, while registration has collapsed sediment into cause. Every frame is a held pattern of this kind, and [The Boundary of the Frame](../the-boundary-of-the-frame/) marks where forgetting the observer turns it into dogma.
+[Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) draws the same cut under instrument and initiation: recombination leaves the edge that frames, selects, and verifies where it was. [Beyond the Projection](../beyond-the-projection/) extends that test into agentic architectures: an autoregressive model given an explicit rule—a finite projection drawn from prior effects—runs that effect-pattern to its deductive limit; when equal-footed peer debate hits an irreducible deadlock, the collision surfaces a split that stays unsettled inside the constant rule—as when the rule compresses orthogonal axes or leaves a choice undecided, or when execution meets a carried model constraint—while stepping back to re-render the abstraction, supply a premise, or change model or operating terms remains the causal step at the living Mind's edge. [The Allocation of Causal Power in Validation](../the-allocation-of-causal-power-in-validation/) names the placement at the point of continuation: which side is treated as supplying the next step. The common story places supply in the recovered pattern. The constant–variance test returns supply to the edge still drawing every following distinction. [Exceptionality, Perception, and the Self-Limiting Field of Problems](../exceptionality-perception-and-the-self-limiting-field-of-problems/) traces the same reversal in politics and immigration: filter and system scored as producer of the edge, while registration has collapsed sediment into cause. Every frame is a held pattern of this kind, and [The Boundary of the Frame](../the-boundary-of-the-frame/) marks where forgetting the observer turns it into dogma.
 
 ```mermaid
 flowchart TD
@@ -112,7 +112,7 @@ flowchart TD
         E_Act["Generating Step: Draws the next discrete mark in the present field"]
         E_Obs["Observation: Holds the resulting effect one step behind the act"]
         E_Conj["Conjecture & Abstraction: Draws a portable pattern across held effects"]
-        E_Redraw["Re-Tracing & Re-Rendering: Steps back to redraw the pattern when branches diverge"]
+        E_Redraw["Re-Tracing & Re-Rendering: Steps back to redraw the pattern, supply a premise, or reset terms"]
         E_Act --> E_Obs --> E_Conj --> E_Redraw
     end
     subgraph S_Run["Provisional Instrument & Deductive Exhaustion (Effect-Pattern in Use)"]

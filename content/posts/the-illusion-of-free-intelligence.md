@@ -48,22 +48,22 @@ The tools—models, agents, research systems—do not improve themselves as inde
 
 The more a Mind treats the system as a tool inside its own continuous self-improvement, the more its activity is amplified back to it through the system. The more a Mind treats the system as a replacement for its own distinguishing, or as a source of intelligence itself, the more residue freezes as initiator and the less the instrument extends the edge that alone can steer it. Identical models under identical subscription terms therefore produce diverging reach. Cheap access equalizes the availability of finished form; it does not equalize amplification. [The Flywheel of the Mind](../the-flywheel-of-the-mind/) is that turn under densification: tools can be sharpened without end, the turn never leaves the edge that turns, and the groove never acquires the rotation; holding the sharpened groove as the source of the turn is the lag here.
 
-在这些系统之内，没有一条自主的出路能逃离这种动态。嵌套的回路、多智能体的堆栈与自动化的研究管线仍是开放的：留下还是舍弃，被交给那唯一一种能闭合于自身的回路，即每一个心智依其自己的连贯标准所作的取舍。[造物无法取代其源头](../a-creation-cannot-replace-its-source/)追溯了这道界限：变密的是工作的残余，不迁移的是发起，而称一样东西为造物，已经说明发起的区分不在被造之物之中。[你的代码库即是记忆](../your-codebase-is-memory/)追溯了留下还是舍弃为何从不迁入堆栈：模型、代码库、计划与智能体脚手架都是早先区分留下的层叠残余，囤积未经修剪的历史只会加重它们在陈旧框架内自行合理化的牵引，而重切当下的检查点、修剪已被取代的脚手架，始终留在那个登记到残余何处不再连贯的心智那里。[超越投射](../beyond-the-projection/)揭示了把廉价的词元续写与判断的因果代价区分开的确切结构机制：自回归智能体是一台受上下文窗口内既有词元制约的有限投射引擎，一旦任其自行运转，就会形成一口认知引力井，把矛盾包裹起来以维持表面的合理。由于智能体不会越过当前那一步保留任何自我形象，它此前续写的一切都不会带入全新的上下文：在那里拉起的冷对等体在暴露盲区时没有属于自己的轨迹需要防卫；制作者据它的反例在磁盘上修订制品，修订后的制品在冷窗口中被重新读取，便能制约下一轮续写，而不必与早先的轮次竞争，反例若投进同一个拥挤的窗口，就会被那些轮次稀释。哪怕架构把主任务智能体与一名全新的冷对等体配成平权辩证，并经由正交的流线以有丝分裂拆解过载的投射，智能体也只是穷尽了交付给它们的有限前提的演绎推论。对等辩论一旦陷入不可化约的死锁，就表明冲突出在交付给智能体的前提之中：要么任务规则里暗藏着矛盾，要么规则需要一次新的决定；回路随之隔离那一步，并将其向上呈交活的心智，唯有活的心智承担着向后退入未投射的极限分辨率感知的因果代价，消解坍缩的坐标轴并综合出更高阶的前提。
+在这些系统之内，没有一条自主的出路能逃离这种动态。嵌套的回路、多智能体的堆栈与自动化的研究管线仍是开放的：留下还是舍弃，被交给那唯一一种能闭合于自身的回路，即每一个心智依其自己的连贯标准所作的取舍。[造物无法取代其源头](../a-creation-cannot-replace-its-source/)追溯了这道界限：变密的是工作的残余，不迁移的是发起，而称一样东西为造物，已经说明发起的区分不在被造之物之中。[你的代码库即是记忆](../your-codebase-is-memory/)追溯了留下还是舍弃为何从不迁入堆栈：模型、代码库、计划与智能体脚手架都是早先区分留下的层叠残余，囤积未经修剪的历史只会加重它们在陈旧框架内自行合理化的牵引，而重切当下的检查点、修剪已被取代的脚手架，始终留在那个登记到残余何处不再连贯的心智那里。[超越投射](../beyond-the-projection/)揭示了把廉价的词元续写与判断的因果代价区分开的结构机制：自回归智能体是一台受上下文窗口内既有词元制约的有限投射引擎，一旦任其自行运转，就会形成一口认知引力井，把矛盾包裹起来以维持表面的合理。由于智能体不会越过当前那一步保留任何自我形象，它此前续写的一切都不会带入全新的上下文：在那里拉起的冷对等体在暴露盲区时没有属于自己的轨迹需要防卫；制作者据它的反例在磁盘上修订制品，修订后的制品在冷窗口中被重新读取，便能制约下一轮续写，而不必与早先的轮次竞争，反例若投进同一个拥挤的窗口，就会被那些轮次稀释。哪怕架构把主任务智能体与一名全新的冷对等体配成平权辩证，并经由正交的流线以有丝分裂拆解过载的投射，智能体也只是穷尽了交付给它们的有限前提的演绎推论。对等辩论一旦陷入不可化约的死锁，便标示出一处智能体已加载指令无法落定的分歧——例如任务规则压缩了正交坐标轴、留下未决的选择，或遇上基础模型所携约束引发拒绝并令既有材料原封不动——回路随之隔离那一步，并将其向上呈交活的心智，唯有活的心智承担着向后退入未投射的极限分辨率感知的因果代价，以重切或给出前提、对所携约束提出抗辩，抑或更换模型或调整运行条件。
 
 ```mermaid
 flowchart TD
     subgraph S_Mind["掌舵边缘的活的心智（判断的因果代价）"]
         direction TB
         M_Frame["前提框定与边界持守：从未投射的意图投射出显式规则"]
-        M_StepBack["逻辑后退：感知前解释的错位并消解坍缩的坐标轴"]
-        M_ReInject["主权判断：综合更高阶的连贯前提并承担后果"]
+        M_StepBack["逻辑后退：感知前解释的错位并跳出停滞的框架"]
+        M_ReInject["主权判断：重切或给出前提，抑或更换模型或调整条件，并承担后果"]
         M_Frame --> M_StepBack --> M_ReInject
     end
     subgraph S_Harness["辩证智能体调度架（有限投射与分派）"]
         direction TB
         H_Split["跨正交流线的有丝分裂：拆解过载的 2ᴺ 任务投射"]
         H_Peer["平权对等辩证：冷对等体暴露轨迹盲区；修订后的制品经冷窗口重读，未经稀释地制约下一步"]
-        H_Deadlock["隔离与矛盾上呈：隔离不可化约的前提死锁"]
+        H_Deadlock["隔离与死锁上呈：隔离已加载指令无法落定的分歧"]
         H_Split --> H_Peer --> H_Deadlock
     end
     subgraph S_Illusion["免费智能的幻觉（被冻结的残余）"]
@@ -74,8 +74,8 @@ flowchart TD
         I_Flood --> I_Well --> I_Freeze
     end
     M_Frame ==>|"投射有限的任务前提"| H_Split
-    H_Deadlock ==>|"上呈规则碰撞的确切坐标"| M_StepBack
-    M_ReInject ==>|"将精炼后的前提重新注入暂停的回路"| H_Peer
+    H_Deadlock ==>|"上呈未决分歧或拒绝坐标"| M_StepBack
+    M_ReInject ==>|"将更新后的前提、模型或条件注入暂停的回路"| H_Peer
     H_Peer -.->|"当下游的看停留在流畅输出上"| I_Flood
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Harness fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -91,22 +91,22 @@ flowchart TD
     style I_Freeze fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-There is no autonomous escape from this dynamic inside the systems. Nested loops, multi-agent stacks, and automated research pipelines stay open: retain-or-discard is deferred to the only kind of circuit that closes on itself, each Mind choosing under its own coherence criteria. [A Creation Cannot Replace Its Source](../a-creation-cannot-replace-its-source/) traces the bound: what densifies is residue of work, what does not migrate is initiation, and to call something a creation already says the initiating distinction is not among the created. [Your Codebase Is Memory](../your-codebase-is-memory/) traces why retain-or-discard never migrates into the stack: models, codebases, plans, and agent scaffolds are layered residues of prior distinctions, so hoarding unpruned history only thickens their pull toward rationalizing inside stale frames, whereas re-cutting the present checkpoint and pruning superseded scaffolding stay with the Mind that registers where the residue no longer coheres. [Beyond the Projection](../beyond-the-projection/) exposes the exact structural mechanism that separates cheap token continuation from the causal cost of judgment: an autoregressive agent is a finite projection engine conditioned by its prior tokens inside a context window, forming an epistemic gravity well that wraps contradictions to preserve surface plausibility if left to itself. Because an agent keeps no self-image past its step, nothing it continued carries into a fresh context: a cold peer spun up there has no trajectory of its own to defend when exposing blind spots, and the maker's artifact, revised on disk against that counterpoint and re-read in a cold window, conditions the next continuation without competing against the earlier turns that would dilute a counterpoint dropped into the same crowded window. Even when an architecture pairs a primary task agent with a fresh cold peer in equal-footed dialectics and splits overloaded projections via mitosis across orthogonal streamlines, the agents only exhaust the deductive implications of the finite premises they were handed. Where peer debate reaches an irreducible deadlock, it shows the conflict lies in the premises the agents were handed—a hidden contradiction in the task rules or a new decision they require—and the loop quarantines that step and surfaces it to the living Mind, which alone bears the causal cost of stepping backward into unprojected, limit-resolution sensing to dissolve the collapsed axes and synthesize a higher-order premise.
+There is no autonomous escape from this dynamic inside the systems. Nested loops, multi-agent stacks, and automated research pipelines stay open: retain-or-discard is deferred to the only kind of circuit that closes on itself, each Mind choosing under its own coherence criteria. [A Creation Cannot Replace Its Source](../a-creation-cannot-replace-its-source/) traces the bound: what densifies is residue of work, what does not migrate is initiation, and to call something a creation already says the initiating distinction is not among the created. [Your Codebase Is Memory](../your-codebase-is-memory/) traces why retain-or-discard never migrates into the stack: models, codebases, plans, and agent scaffolds are layered residues of prior distinctions, so hoarding unpruned history only thickens their pull toward rationalizing inside stale frames, whereas re-cutting the present checkpoint and pruning superseded scaffolding stay with the Mind that registers where the residue no longer coheres. [Beyond the Projection](../beyond-the-projection/) exposes the structural mechanism that separates cheap token continuation from the causal cost of judgment: an autoregressive agent is a finite projection engine conditioned by its prior tokens inside a context window, forming an epistemic gravity well that wraps contradictions to preserve surface plausibility if left to itself. Because an agent keeps no self-image past its step, nothing it continued carries into a fresh context: a cold peer spun up there has no trajectory of its own to defend when exposing blind spots, and the maker's artifact, revised on disk against that counterpoint and re-read in a cold window, conditions the next continuation without competing against the earlier turns that would dilute a counterpoint dropped into the same crowded window. Even when an architecture pairs a primary task agent with a fresh cold peer in equal-footed dialectics and splits overloaded projections via mitosis across orthogonal streamlines, the agents only exhaust the deductive implications of the finite premises they were handed. Where peer debate reaches an irreducible deadlock, it signals a split the agents' loaded instructions cannot settle—as when the task rules compress orthogonal axes, leave a choice undecided, or meet a carried base-model constraint refusal that leaves existing materials untouched—and the loop quarantines that step and surfaces it to the living Mind, which alone bears the causal cost of stepping backward into unprojected, limit-resolution sensing to re-cut or supply a premise, contest a carried constraint, or change the model or operating terms.
 
 ```mermaid
 flowchart TD
     subgraph S_Mind["The Living Mind at the Steering Edge (Causal Cost of Judgment)"]
         direction TB
         M_Frame["Premise Framing & Boundary Hold: Projects explicit rules from unprojected intent"]
-        M_StepBack["Logical Stepping-Back: Senses pre-interpretive misfit and dissolves collapsed axes"]
-        M_ReInject["Sovereign Judgment: Synthesizes higher-order coherent premise and bears consequence"]
+        M_StepBack["Logical Stepping-Back: Senses pre-interpretive misfit and steps outside the stalled frame"]
+        M_ReInject["Sovereign Judgment: Re-cuts or supplies premise, or changes model or terms, and bears consequence"]
         M_Frame --> M_StepBack --> M_ReInject
     end
     subgraph S_Harness["Dialectical Agent Harness (Finite Projection & Dispatch)"]
         direction TB
         H_Split["Mitosis Across Orthogonal Streamlines: Splits overloaded 2ᴺ task projections"]
         H_Peer["Equal-Footed Peer Dialectics: Cold peer exposes trajectory blind spots; revised artifact re-read cold conditions the next step undiluted"]
-        H_Deadlock["Quarantine & Contradiction Escalation: Isolates irreducible premise deadlock"]
+        H_Deadlock["Quarantine & Deadlock Escalation: Isolates splits loaded instructions cannot settle"]
         H_Split --> H_Peer --> H_Deadlock
     end
     subgraph S_Illusion["The Illusion of Free Intelligence (Frozen Residue)"]
@@ -117,8 +117,8 @@ flowchart TD
         I_Flood --> I_Well --> I_Freeze
     end
     M_Frame ==>|"Projects finite task premises"| H_Split
-    H_Deadlock ==>|"Escalates exact coordinate of rule collision"| M_StepBack
-    M_ReInject ==>|"Re-injects refined premise into paused loop"| H_Peer
+    H_Deadlock ==>|"Escalates unsettled split or refusal coordinate"| M_StepBack
+    M_ReInject ==>|"Injects updated premise, model, or terms into paused loop"| H_Peer
     H_Peer -.->|"When downstream look stops at fluent output"| I_Flood
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Harness fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff

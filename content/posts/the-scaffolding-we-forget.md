@@ -36,7 +36,7 @@ The lag is not distinction-making. The lag is exempting the chosen frame from re
 
 The pressure that keeps the loop open is the irreducible asymmetry of trace: earlier shapes later, never the reverse. Cause does not equal effect; coincidence of the two would end the movement. That persistent non-identity registers as friction or incoherence — the felt need to revise the scaffolding. Every attempt to close the gap by adding a further layer of interpretation introduces new boundaries, new unaccounted residues, and new openings for surprise. Seeking coherence continually generates the conditions that prevent its own completion, and that continuation is the activity itself. [Observation, Distinguishing Activity, and the Open Ground of Mind](../observation-distinguishing-activity-and-the-open-ground-of-mind/) traces why each layer brings that residue with it: because every bound treats the activity's own openness as absent at the step where it is drawn, discrete existence and the demand for further account come into view together rather than from a lack in the ground. [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) names the same movement as practice: each step illuminates one face and casts a shadow across others by the same act, so non-closure is never a resting place.
 
-工具与智能体框架是最显眼的例子。一条显式规则、提示词或工作流，是为了让执行无需每一步都从头推导而竖起的脚手架。然而，留在单一轨迹之内的自回归智能体，会把自身先前的输出当作条件地面，无法迈出自己正在延展的脚手架。正如[超越投射](../beyond-the-projection/)所追溯的，让生成器与运行在隔离语境中的冷同伴配对，便会暴露出被投射的规则在何处将独立的维度压缩到了单一坐标轴上，从而把僵局交还给人类心智去重绘前提，而不是把框架冻结为自治的编排器。[呈现Ontos，一个方法智能体](../ontos-is-a-method-agent/)将这种分离直接构入器具之中，使框架保持轻持并可由先在前提重新渲染；而[以本地模型为默认是被遗忘的脚手架](../the-scaffolding-we-forget-local-models-as-default/)追溯了竖起默认的行动如何退出视野，直到一套选定的调度安排被误当作情境本身的结构，[框架的倒置与驾驶位的主权非对称](../the-inversion-of-the-harness-and-the-driver-seat-asymmetry/)则追溯了把驾驶位交给脚手架时会发生什么。
+工具与智能体框架是最显眼的例子。一条显式规则、提示词或工作流，是为了让执行无需每一步都从头推导而竖起的脚手架。然而，留在单一轨迹之内的自回归智能体，会把自身先前的输出当作条件地面，无法迈出自己正在延展的脚手架。正如[超越投射](../beyond-the-projection/)所追溯的，让生成器与运行在隔离语境中的冷同伴配对，会暴露出局部轨迹盲区，并在出现不可化约的僵局时，隔离出一处已加载指令无法落定的分歧——无论源于投射出的规则将独立维度压缩到单一坐标轴上，源于未决的选择，还是源于模型所携带的约束——从而把决断交还给人类心智，由其重绘或给出前提，抑或更换模型或调整运行条件，而不是把框架冻结为自治的编排器。[呈现Ontos，一个方法智能体](../ontos-is-a-method-agent/)将这种分离直接构入器具之中，使框架保持轻持并可由先在前提重新渲染；而[以本地模型为默认是被遗忘的脚手架](../the-scaffolding-we-forget-local-models-as-default/)追溯了竖起默认的行动如何退出视野，直到一套选定的调度安排被误当作情境本身的结构，[框架的倒置与驾驶位的主权非对称](../the-inversion-of-the-harness-and-the-driver-seat-asymmetry/)则追溯了把驾驶位交给脚手架时会发生什么。
 
 ```mermaid
 flowchart TD
@@ -49,8 +49,8 @@ flowchart TD
     subgraph S_Use["一步退出（可用的器具）"]
         direction TB
         U_Drop["使用期间的暂时放手：脚手架在该步保持稳固，好让行动推进"]
-        U_Signal["间隙登记为信号：摩擦或同伴僵局暴露出框架在何处压缩了坐标轴"]
-        U_Renew["定向的重新渲染：中心退后一步以修订前提，收窄过剩滞后"]
+        U_Signal["间隙登记为信号：摩擦或不可化约的同伴僵局显出当前框架无法落定的分歧"]
+        U_Renew["定向的重新渲染：中心退后一步，修订或给出前提、更换器具或调整条件，收窄过剩滞后"]
         U_Drop --> U_Signal --> U_Renew
     end
     subgraph S_Lag["越过那一步的保存（图像滞后）"]
@@ -75,7 +75,7 @@ flowchart TD
     style L_Compress fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Tools and agentic harnesses are the most visible case. An explicit rule, prompt, or workflow is scaffolding erected so execution can proceed without re-deriving every step from scratch. Left inside a single trajectory, however, an autoregressive agent treats its own prior outputs as conditioning ground and cannot step outside the scaffolding it is currently extending. As [Beyond the Projection](../beyond-the-projection/) traces, pairing a generator with a cold peer running in an isolated context exposes where the projected rules compressed independent dimensions onto one axis, returning the deadlock to the human Mind to re-draw the premise rather than freezing the harness as an autonomous orchestrator. [Presenting Ontos, a Method Agent](../ontos-is-a-method-agent/) builds this separation directly into the instrument so the harness stays lightly held and re-renderable from priors, whereas [Local Models as Default Is Forgotten Scaffolding](../the-scaffolding-we-forget-local-models-as-default/) traces how the act of erecting a default drops out of view until a chosen dispatching arrangement is mistaken for the structure of the situation itself, and [The Inversion of the Harness and the Sovereignty of the Driver's Seat](../the-inversion-of-the-harness-and-the-driver-seat-asymmetry/) traces what happens when the scaffolding is handed the driver's seat.
+Tools and agentic harnesses are the most visible case. An explicit rule, prompt, or workflow is scaffolding erected so execution can proceed without re-deriving every step from scratch. Left inside a single trajectory, however, an autoregressive agent treats its own prior outputs as conditioning ground and cannot step outside the scaffolding it is currently extending. As [Beyond the Projection](../beyond-the-projection/) traces, pairing a generator with a cold peer running in an isolated context exposes local trajectory blind spots and, when an irreducible deadlock occurs, isolates a split that loaded instructions cannot settle — whether from projected rules compressing independent dimensions onto one axis, an undecided choice, or a carried model constraint — returning the call to the human Mind to re-draw or supply a premise, or change model or operating terms, rather than freezing the harness as an autonomous orchestrator. [Presenting Ontos, a Method Agent](../ontos-is-a-method-agent/) builds this separation directly into the instrument so the harness stays lightly held and re-renderable from priors, whereas [Local Models as Default Is Forgotten Scaffolding](../the-scaffolding-we-forget-local-models-as-default/) traces how the act of erecting a default drops out of view until a chosen dispatching arrangement is mistaken for the structure of the situation itself, and [The Inversion of the Harness and the Sovereignty of the Driver's Seat](../the-inversion-of-the-harness-and-the-driver-seat-asymmetry/) traces what happens when the scaffolding is handed the driver's seat.
 
 ```mermaid
 flowchart TD
@@ -88,8 +88,8 @@ flowchart TD
     subgraph S_Use["One-Step Drop-Out (Usable Instrument)"]
         direction TB
         U_Drop["Temporary Release While in Use: Scaffolding holds fixed for the step so action proceeds"]
-        U_Signal["Gap Registered as Signal: Friction or peer deadlock exposes where the frame compressed axes"]
-        U_Renew["Directional Re-Rendering: Center steps back to revise the premise and narrow excess lag"]
+        U_Signal["Gap Registered as Signal: Friction or irreducible peer deadlock surfaces a split the current frame cannot settle"]
+        U_Renew["Directional Re-Rendering: Center steps back to revise or supply premises, or change instrument or terms, narrowing excess lag"]
         U_Drop --> U_Signal --> U_Renew
     end
     subgraph S_Lag["Preservation Past the Step (Image Lag)"]
