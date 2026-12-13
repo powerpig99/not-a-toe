@@ -1300,7 +1300,7 @@ def record_batch(
     todo_path = ROOT / "work" / "todo.md"
     batch_slug_set = set(slugs)
     valid_posts, valid_books = valid_corpus_targets()
-    todo_trigger_by_slug: dict[str, str] = {}
+    todo_triggers_by_slug: dict[str, set[str]] = {}
     kept_todo_lines: list[str] = []
     if todo_path.is_file():
         existing_todo_text = todo_path.read_text(encoding="utf-8")
@@ -1320,7 +1320,7 @@ def record_batch(
                 if kind in ("book", "eval_post", "general_post") and targets:
                     if is_checkbox_open and kind in ("eval_post", "general_post"):
                         for t in targets:
-                            todo_trigger_by_slug[t] = line
+                            todo_triggers_by_slug.setdefault(t, set()).add(line)
                     remaining = [t for t in targets if t not in batch_slug_set]
                     if not remaining:
                         continue
@@ -1335,14 +1335,15 @@ def record_batch(
     raw_batch_todo_items: list[str] = []
     for slug, verdict, _, _, restaters, summary in node_records:
         if verdict in ("DELTA (propagates)", "DELTA (propagates: core)") and restaters:
-            # P2(b): Apply same-batch co-movement exception
+            # P2(b): Apply same-batch co-movement exception (exact set intersection of triggering todo lines)
             queued_restaters: list[str] = []
+            slug_triggers = todo_triggers_by_slug.get(slug, set())
             for loc, is_new_claim in restaters:
                 r_slug = loc.split(":", 1)[0].removesuffix(".md")
                 if (
                     r_slug in delta_slugs_in_batch
-                    and slug in todo_trigger_by_slug
-                    and todo_trigger_by_slug.get(r_slug) == todo_trigger_by_slug.get(slug)
+                    and slug_triggers
+                    and bool(slug_triggers & todo_triggers_by_slug.get(r_slug, set()))
                     and not is_new_claim
                 ):
                     continue
@@ -1390,12 +1391,13 @@ def record_batch(
         v_cell = "`NO_DELTA`" if verdict == "NO_DELTA" else f"`{verdict}` (`{short_sha}`)"
         table_rows.append(f"| `{slug}` | {v_cell} | {s1_info} | {s2_info} | {summary} |")
 
+    deploy_label = deploy_run or ("none (no deploy)" if short_sha == "none" else "unverified")
     log_lines = [
         f"# Deep Sleep Batch {batch_num} Execution Log (`work/_logs/batch-{batch_num}.md`)",
         "",
         f"- **Batch**: `{batch_num}` (`count = {len(slugs)}`, `delta = {delta_count}`, `no_delta = {no_delta_count}`)",
         f"- **Commit**: `{short_sha}`",
-        f"- **CI Deploy**: `{deploy_run or 'verified'}`",
+        f"- **CI Deploy**: `{deploy_label}`",
         f"- **Remaining Unvisited Corpus Nodes**: `{rem}`",
         "",
         "## Node Execution Table",
@@ -1915,7 +1917,7 @@ def main(argv: list[str]) -> int:
     if "--record-batch" in argv[1:]:
         batch_num = 0
         commit_sha = "none"
-        deploy_run = "verified"
+        deploy_run = ""
         problem_note = "none"
         slugs: list[str] = []
         i = 1

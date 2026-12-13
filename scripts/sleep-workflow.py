@@ -1428,6 +1428,122 @@ async def verify_stage2_node(
     return True, verdict, zh_sha, ""
 
 
+async def is_pages_deploy_only_failure(run_id: str, *, root: Path = ROOT) -> bool:
+    """Return True iff GitHub Actions `run_id` passed `build` and failed only in `deploy`."""
+    if not run_id:
+        return False
+    proc = await run_cmd(
+        ["gh", "run", "view", run_id, "--json", "jobs"],
+        cwd=root,
+        check=False,
+    )
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return False
+    try:
+        data = json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        return False
+    jobs = {
+        str(j.get("name", "")): (str(j.get("status", "")), str(j.get("conclusion", "")))
+        for j in data.get("jobs", [])
+        if isinstance(j, dict)
+    }
+    return jobs.get("build") == ("completed", "success") and jobs.get("deploy") in (
+        ("completed", "failure"),
+        ("completed", "timed_out"),
+        ("completed", "cancelled"),
+    )
+
+
+async def watch_and_verify_deploy(
+    commit_sha: str,
+    delta_slugs: list[str],
+    *,
+    label: str,
+    root: Path = ROOT,
+) -> tuple[str, list[str]]:
+    """Watch GitHub Pages deploy, applying at most 1 fresh-SHA retry strictly on build=success, deploy=failure."""
+    problems: list[str] = []
+    watch = await run_cmd(["bash", "scripts/watch-deploy.sh"], cwd=root, check=False)
+    rm = re.search(r"Watching GitHub Actions run (\d+)", watch.stdout)
+    first_run_id = rm.group(1) if rm else ""
+
+    if watch.returncode != 0 and first_run_id and await is_pages_deploy_only_failure(first_run_id, root=root):
+        staged_now = await list_staged_paths(root=root)
+        if not staged_now:
+            if "log" in globals() and callable(globals()["log"]):
+                log(
+                    f"{label}: GitHub Pages deploy-only failure on run {first_run_id} "
+                    f"(build=success); executing bounded 1-shot fresh-SHA retry"
+                )
+            retry_commit = await run_cmd(
+                ["git", "commit", "--allow-empty", "-m", "chore(deploy): retry pages deploy"],
+                cwd=root,
+                check=False,
+            )
+            if retry_commit.returncode == 0:
+                retry_push = await run_cmd(["git", "push", "origin", "main"], cwd=root, check=False)
+                if retry_push.returncode == 0:
+                    retry_dispatch = await run_cmd(
+                        ["gh", "workflow", "run", "deploy.yml", "--ref", "main"],
+                        cwd=root,
+                        check=False,
+                    )
+                    if retry_dispatch.returncode == 0:
+                        watch_retry = await run_cmd(["bash", "scripts/watch-deploy.sh"], cwd=root, check=False)
+                        rm_retry = re.search(r"Watching GitHub Actions run (\d+)", watch_retry.stdout)
+                        retry_run_id = rm_retry.group(1) if rm_retry else ""
+                        if watch_retry.returncode == 0:
+                            deploy_run_id = (
+                                f"{retry_run_id} (retry after {first_run_id})"
+                                if retry_run_id
+                                else f"verified (retry after {first_run_id})"
+                            )
+                            bad_urls = await verify_live_urls(delta_slugs)
+                            if bad_urls:
+                                problems.append(f"{label}: Live HTTP != 200 after deploy retry: {', '.join(bad_urls)}")
+                            return deploy_run_id, problems
+                        fail_tag = (
+                            f"failed ({retry_run_id} after retry of {first_run_id})"
+                            if retry_run_id
+                            else f"failed (after retry of {first_run_id})"
+                        )
+                        problems.append(
+                            f"{label}: watch-deploy.sh failed after 1-shot Pages retry of {commit_sha} "
+                            f"(prior run {first_run_id}; {summarize_gate_error(tail_output(watch_retry))})"
+                        )
+                        return fail_tag, problems
+                    problems.append(
+                        f"{label}: watch-deploy.sh failed after push {commit_sha} (run {first_run_id}); "
+                        f"1-shot workflow_dispatch failed ({summarize_gate_error(tail_output(retry_dispatch))})"
+                    )
+                    return f"failed ({first_run_id})", problems
+                problems.append(
+                    f"{label}: watch-deploy.sh failed after push {commit_sha} (run {first_run_id}); "
+                    f"1-shot retry push failed ({summarize_gate_error(tail_output(retry_push))})"
+                )
+                return f"failed ({first_run_id})", problems
+            problems.append(
+                f"{label}: watch-deploy.sh failed after push {commit_sha} (run {first_run_id}); "
+                f"1-shot empty commit failed ({summarize_gate_error(tail_output(retry_commit))})"
+            )
+            return f"failed ({first_run_id})", problems
+
+    if watch.returncode != 0:
+        deploy_run_id = f"failed ({first_run_id})" if first_run_id else "failed"
+        problems.append(
+            f"{label}: watch-deploy.sh failed after push {commit_sha} "
+            f"({summarize_gate_error(tail_output(watch))})"
+        )
+        return deploy_run_id, problems
+
+    deploy_run_id = first_run_id or "verified"
+    bad_urls = await verify_live_urls(delta_slugs)
+    if bad_urls:
+        problems.append(f"{label}: Live HTTP != 200 after deploy: {', '.join(bad_urls)}")
+    return deploy_run_id, problems
+
+
 async def verify_live_urls(delta_slugs: list[str]) -> list[str]:
     bad: list[str] = []
     for slug in delta_slugs:
@@ -1710,18 +1826,13 @@ async def run_layer_stage3(
                 )
 
         if delta_slugs and commit_sha != "none":
-            watch = await run_cmd(["bash", "scripts/watch-deploy.sh"], check=False)
-            if watch.returncode != 0:
-                layer_problems.append(
-                    f"{layer_label}: watch-deploy.sh failed after push {commit_sha} "
-                    f"({summarize_gate_error(tail_output(watch))})"
-                )
-            else:
-                rm = re.search(r"Watching GitHub Actions run (\d+)", watch.stdout)
-                deploy_run_id = rm.group(1) if rm else "verified"
-                bad_urls = await verify_live_urls(delta_slugs)
-                if bad_urls:
-                    layer_problems.append(f"{layer_label}: Live HTTP != 200 after deploy: {', '.join(bad_urls)}")
+            deploy_run_id, deploy_problems = await watch_and_verify_deploy(
+                commit_sha,
+                delta_slugs,
+                label=layer_label,
+                root=ROOT,
+            )
+            layer_problems.extend(deploy_problems)
 
     propagating = [
         {

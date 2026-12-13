@@ -23,7 +23,9 @@ REGISTER_TIMEOUT_SECS="${WATCH_DEPLOY_REGISTER_TIMEOUT_SECS:-60}"
 REGISTER_POLL_SECS="${WATCH_DEPLOY_REGISTER_POLL_SECS:-3}"
 POLL_INTERVAL="${WATCH_DEPLOY_POLL_SECS:-5}"
 QUEUE_TIMEOUT_SECS="${WATCH_DEPLOY_QUEUE_TIMEOUT_SECS:-180}"
-MAX_WAIT_SECS="${WATCH_DEPLOY_TIMEOUT_SECS:-600}"
+# Exceeds build (~30-65s) + actions/deploy-pages@v4 default timeout (600s) + runner
+# overhead so a deploy-pages timeout reports its actual 'failure' conclusion cleanly.
+MAX_WAIT_SECS="${WATCH_DEPLOY_TIMEOUT_SECS:-720}"
 
 require_uint WATCH_DEPLOY_REGISTER_TIMEOUT_SECS "$REGISTER_TIMEOUT_SECS" 0
 require_uint WATCH_DEPLOY_REGISTER_POLL_SECS "$REGISTER_POLL_SECS" 1
@@ -51,6 +53,12 @@ trap 'rm -f "$ERR_FILE"' EXIT
 
 clean_err() {
   tr '\r\n\t' '   ' < "$ERR_FILE" | tr -s ' ' | sed 's/^ //; s/ $//'
+}
+
+run_jobs_summary() {
+  local raw
+  raw="$(gh run view "$RUN_ID" --json jobs --jq '[.jobs[] | select(.status != "completed" or .conclusion != "success") | "\(.name)=\((.conclusion | select(. != null and . != "")) // .status)" + (([.steps[]? | select(.status != "completed" or (.conclusion != "success" and .conclusion != "skipped")) | "\(.name):\((.conclusion | select(. != null and . != "")) // .status)"] | if length > 0 then "(" + join(",") + ")" else "" end))] | join(", ")' </dev/null 2>/dev/null || true)"
+  printf '%s' "$raw" | tr '\r\n\t' '   ' | tr -s ' ' | sed 's/^ //; s/ $//'
 }
 
 RUN_ID=""
@@ -134,8 +142,8 @@ while true; do
       echo "GitHub Actions run $RUN_ID completed with 'success'${RUN_URL:+ ($RUN_URL)}."
       exit 0
     fi
-    echo "Error: GitHub Actions run $RUN_ID completed with '$CONCLUSION'${RUN_URL:+ ($RUN_URL)}." >&2
-    gh run view "$RUN_ID" </dev/null >&2 || true
+    JOB_SUMMARY="$(run_jobs_summary)"
+    echo "Error: GitHub Actions run $RUN_ID completed with '$CONCLUSION'${JOB_SUMMARY:+ [$JOB_SUMMARY]}${RUN_URL:+ ($RUN_URL)}." >&2
     exit 1
   fi
 
@@ -149,7 +157,8 @@ while true; do
       fi
       QUEUE_ELAPSED=$((NOW - STALLED_SINCE))
       if (( QUEUE_ELAPSED >= QUEUE_TIMEOUT_SECS )); then
-        echo "Error: GitHub Actions run $RUN_ID remained '$STATUS' for ${QUEUE_ELAPSED}s (limit ${QUEUE_TIMEOUT_SECS}s)${RUN_URL:+ ($RUN_URL)}; GitHub Actions queue/runners appear degraded." >&2
+        JOB_SUMMARY="$(run_jobs_summary)"
+        echo "Error: GitHub Actions run $RUN_ID remained '$STATUS' for ${QUEUE_ELAPSED}s (limit ${QUEUE_TIMEOUT_SECS}s)${JOB_SUMMARY:+ [$JOB_SUMMARY]}${RUN_URL:+ ($RUN_URL)}; GitHub Actions queue/runners appear degraded." >&2
         exit 124
       fi
       ;;
@@ -159,7 +168,8 @@ while true; do
   esac
 
   if (( ELAPSED >= MAX_WAIT_SECS )); then
-    echo "Error: Timed out after ${ELAPSED}s waiting for GitHub Actions run $RUN_ID to complete (last status: '$STATUS', limit ${MAX_WAIT_SECS}s)${RUN_URL:+ ($RUN_URL)}." >&2
+    JOB_SUMMARY="$(run_jobs_summary)"
+    echo "Error: Timed out after ${ELAPSED}s waiting for GitHub Actions run $RUN_ID to complete (last status: '$STATUS', limit ${MAX_WAIT_SECS}s)${JOB_SUMMARY:+ [$JOB_SUMMARY]}${RUN_URL:+ ($RUN_URL)}." >&2
     exit 124
   fi
 
