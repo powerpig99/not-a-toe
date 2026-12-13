@@ -64,20 +64,20 @@ The instant the demand for a third-person certificate of subjectivity is dropped
 
 Agency does not arise; it is the irreducible starting point from which every formal model, physical law, and computational artifact is projected. Divorced from the living center that distinguishes, assigns value, and claims the return, the mathematical symbols of scientific archives are inert ink traces. Physical laws do not govern reality from above; they are compressed coordinate projections distilled by minds to navigate stabilized, recurring friction. Tools, equations, and autonomous harnesses do not give birth to agency—as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, even stacked model weights, codebases, and specialized agent scaffolds are projected residual snapshots maintained and re-cut by the living Mind's prior agency to extend its reach, never a substrate from which a second initiating center emerges.
 
-把主体性当成复杂系统的下游涌现属性，会在人工智能的设计与部署中直接制造混乱。当前行业主流试图通过给自回归模型套上模拟人设、开放式反思回路以及管理代理层级，来人为制造合成主体性。然而正如[超越投射](../beyond-the-projection/)所追溯的，基于 LLM 的智能体是一个严格在上下文窗口边界内运作的有限投射引擎，其中每一个生成的词元都在条件化下一个词元，形成一个零自我、零内部视角的认识论引力井，无从跳出自身的生成轨迹。将主任务代理与一个仅持有任务语境的冷同伴相连，虽能暴露轨迹盲区、将过载的投射拆分为正交的流线，并将前提矛盾隔离为局域死锁，但这套多智能体框架依然只是有限投射的机械调度器，而非持有活生生的多维意向的统筹者。正如[任务的移交与后果的不可让渡](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)所确立的，在动态语境约束下，机械任务的执行——包括在损失函数内进行局部收敛，或以形式文本起草候选目标——可以不设预设上限地向外移交，但没有任何工具能成为那个以切身利害决定哪一损失函数算数的中心，没有任何后果会转移给器具，而统筹权始终不可让渡地留在做出抉择的心智身上。一段自动化序列究竟作为在固定阈值处穷尽内部选项的封闭任务运行，还是作为借更快的周期成倍放大候选产出、推高人类介入密度的开放式回环运转，这一区分从不会自机器内部涌现；正如[判断的密度](../the-density-of-judgment/)所剖析的，这道切分由掌舵心智的叫停规则与前置先决条件设定并重置。当人类委托人把营运资金优化这类未充分指定边界的企业指令委派给自动化代理，或如[规程的倒置与因果回路的消声](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/)所追溯的那样躲在僵化的规程背后时，这位委托人便是在实施自我客体化——动用主权主体性去假装是算法或规程做出了决定，而纵使法律责任、资金链断裂与切身的物理摩擦波及暴露在风险中的活生生的人，做出抉择的因果回响依然不可让渡地留在发起行动的委托人身上。模拟假说在宇宙学尺度上重复了同一种倒置，正如[凡可言说皆不可言说之产物](../all-that-can-be-spoken-is-the-product-of-the-unspeakable/)所揭示的。
+把主体性当成复杂系统的下游涌现属性，会在人工智能的设计与部署中直接制造混乱。当前行业主流试图通过给自回归模型套上模拟人设、开放式反思回路以及管理代理层级，来人为制造合成主体性。然而正如[超越投射](../beyond-the-projection/)所追溯的，基于 LLM 的智能体是一个在上下文窗口边界内运作的有限投射引擎，其中每一个生成的词元都在条件化下一个词元，形成一个零自我、零内部视角的认识论引力井，无从跳出自身的生成轨迹。将主任务代理与仅持有任务语境的冷同伴相连，能够暴露轨迹盲区、将过载的投射拆分为正交的流线，并将已加载指令无法落定的分歧隔离为局域死锁——无论源于规则的压缩或冲突、未决的选择，还是基础模型所携带的约束。尽管如此，这套多智能体框架依然是有限投射的机械调度器，而非持有活生生多维意向的统筹者；落定上报的分歧——重划或补足前提，抑或更换模型或调整运行条件——始终是边缘处心智的抉择。正如[任务的移交与后果的不可让渡](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)所确立的，在动态语境约束下，机械任务的执行——包括在损失函数内进行局部收敛，或以形式文本起草候选目标——可以不设预设上限地向外移交，但没有任何工具能成为那个以切身利害决定哪一损失函数算数的中心，没有任何后果会转移给器具，而统筹权始终不可让渡地留在做出抉择的心智身上。一段自动化序列究竟作为在固定阈值处穷尽内部选项的封闭任务运行，还是作为借更快的周期成倍放大候选产出、推高人类介入密度的开放式回环运转，这一区分从不会自机器内部涌现；正如[判断的密度](../the-density-of-judgment/)所剖析的，这道切分由掌舵心智的叫停规则与前置先决条件设定并重置。当人类委托人把营运资金优化这类未充分指定边界的企业指令委派给自动化代理，或如[规程的倒置与因果回路的消声](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/)所追溯的那样躲在僵化的规程背后时，这位委托人便是在实施自我客体化——动用主权主体性去假装是算法或规程做出了决定，而纵使法律责任、资金链断裂与切身的物理摩擦波及暴露在风险中的活生生的人，做出抉择的因果回响依然不可让渡地留在发起行动的委托人身上。模拟假说在宇宙学尺度上重复了同一种倒置，正如[凡可言说皆不可言说之产物](../all-that-can-be-spoken-is-the-product-of-the-unspeakable/)所揭示的。
 
 ```mermaid
 flowchart TD
     subgraph S_Origin["活生生的心智作为终极统筹者（不可化约的先验）"]
         direction TB
         O1["第一人称区分边缘（无因、不息）<br/>持有多维意向并决定哪些损失函数算数"]
-        O2["退后一步并重新指定前提<br/>当下游投射陷入死锁时消解坍缩的坐标轴"]
+        O2["退后一步并落定上报分歧<br/>当投射陷入死锁时，重划或补足前提，抑或更换模型或条件"]
         O1 ==> O2
     end
     subgraph S_Projection["有限投射引擎与多智能体调度器"]
         direction TB
         P1["自回归任务代理（受限于轨迹、零自我）<br/>受上下文窗口条件化；无法跳出自身的词元链"]
-        P2["冷同伴审校者与正交有丝分裂<br/>暴露轨迹盲区并将规则冲突隔离为局域死锁"]
+        P2["冷同伴审校者与正交有丝分裂<br/>暴露轨迹盲区并将未决分歧隔离为死锁"]
         P1 ==> P2
     end
     subgraph S_Return["委派后果的不可让渡"]
@@ -86,7 +86,7 @@ flowchart TD
         R2["切身摩擦与公共痕迹的宏观回返<br/>没有任何后果转移给工具；抉择的回响留在委托人身上"]
         R1 ==> R2
     end
-    O2 ==>|"派发有界任务与显式约束"| P1
+    O2 ==>|"派发有界任务、前提、模型或条件"| P1
     P2 ==>|"上报局域死锁而不生成主体性"| O2
     P2 -.->|"当统筹权被外包给投射时"| R1
     R2 -.->|"在掌舵边缘要求主权认领"| O1
@@ -101,20 +101,20 @@ flowchart TD
     style R2 fill:#0d1117,stroke:#f85149,stroke-width:1.5px,color:#f0f6fc
 ```
 
-Treating agency as an emergent downstream property of complex systems produces immediate confusion in the design and deployment of artificial intelligence. Current industry orthodoxy attempts to manufacture synthetic agency by wrapping autoregressive models in simulated personas, open-ended reflection loops, and manager-agent hierarchies. Yet as [Beyond the Projection](../beyond-the-projection/) traces, an LLM-based agent is a finite projection engine operating strictly within the boundary of its context window, where every generated token conditions the next and forms an epistemic gravity well with zero ego and zero internal vantage point from which to step outside its own trajectory. Wiring a primary task agent to a cold peer that holds only the task context can expose trajectory blind spots, split overloaded projections across orthogonal streamlines, and quarantine premise contradictions into localized deadlocks, yet the multi-agent harness remains a mechanical Dispatcher of finite projections rather than an Orchestrator possessing living, multi-dimensional intention. As established in [The Delegation of the Task and the Inalienability of Consequences](../the-delegation-of-the-task-and-the-inalienability-of-consequences/), mechanical task execution—including local convergence within a loss function or drafting candidate objectives as formal text—can be delegated without a predetermined ceiling under dynamic contextual constraints, yet no tool can become the center whose stake decides which loss function counts, no consequence ever transfers to the instrument, and orchestration stays inalienable at the choosing Mind. Whether an automated sequence runs as a closed task that exhausts its internal choices at a fixed threshold or as an open-ended loop whose faster cycles multiply candidate outputs and raise the density of human interventions never emerges from the machine; as [The Density of Judgment](../the-density-of-judgment/) dissects, that cut is set and re-set by the directing Mind's stopping rule and front-loaded preconditions. When a human principal delegates an underspecified enterprise mandate like working-capital optimization to an automated agent, or hides behind a rigid protocol as [The Inversion of the Protocol and the Silencing of the Causal Loop](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/) traces, that principal performs self-objectification—deploying sovereign agency to pretend that the algorithm or protocol decided, while the causal return of having chosen stays inalienable at the initiating principal even as legal liability, financial insolvency, and lived physical friction spread across exposed living persons. The simulation hypothesis repeats the same inversion at a cosmological scale, as [All That Can Be Spoken Is the Product of the Unspeakable](../all-that-can-be-spoken-is-the-product-of-the-unspeakable/) shows.
+Treating agency as an emergent downstream property of complex systems produces immediate confusion in the design and deployment of artificial intelligence. Current industry orthodoxy attempts to manufacture synthetic agency by wrapping autoregressive models in simulated personas, open-ended reflection loops, and manager-agent hierarchies. Yet as [Beyond the Projection](../beyond-the-projection/) traces, an LLM-based agent is a finite projection engine operating within the boundary of its context window, where every generated token conditions the next and forms an epistemic gravity well with zero ego and zero internal vantage point from which to step outside its own trajectory. Wiring a primary task agent to a cold peer that holds only the task context can expose trajectory blind spots, split overloaded projections across orthogonal streamlines, and quarantine into localized deadlocks splits that loaded instructions cannot settle—whether from compressed or conflicting rules, an undecided choice, or a carried base-model constraint. The multi-agent harness nonetheless remains a mechanical Dispatcher of finite projections rather than an Orchestrator possessing living, multi-dimensional intention, and settling the escalated split by re-drawing or supplying premises, or by changing the model or operating terms, stays the Mind's choice at the edge. As established in [The Delegation of the Task and the Inalienability of Consequences](../the-delegation-of-the-task-and-the-inalienability-of-consequences/), mechanical task execution—including local convergence within a loss function or drafting candidate objectives as formal text—can be delegated without a predetermined ceiling under dynamic contextual constraints, yet no tool can become the center whose stake decides which loss function counts, no consequence ever transfers to the instrument, and orchestration stays inalienable at the choosing Mind. Whether an automated sequence runs as a closed task that exhausts its internal choices at a fixed threshold or as an open-ended loop whose faster cycles multiply candidate outputs and raise the density of human interventions never emerges from the machine; as [The Density of Judgment](../the-density-of-judgment/) dissects, that cut is set and re-set by the directing Mind's stopping rule and front-loaded preconditions. When a human principal delegates an underspecified enterprise mandate like working-capital optimization to an automated agent, or hides behind a rigid protocol as [The Inversion of the Protocol and the Silencing of the Causal Loop](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/) traces, that principal performs self-objectification—deploying sovereign agency to pretend that the algorithm or protocol decided, while the causal return of having chosen stays inalienable at the initiating principal even as legal liability, financial insolvency, and lived physical friction spread across exposed living persons. The simulation hypothesis repeats the same inversion at a cosmological scale, as [All That Can Be Spoken Is the Product of the Unspeakable](../all-that-can-be-spoken-is-the-product-of-the-unspeakable/) shows.
 
 ```mermaid
 flowchart TD
     subgraph S_Origin["Living Mind as Ultimate Orchestrator (The Irreducible Prior)"]
         direction TB
         O1["First-Person Distinguishing Edge (Uncaused, Unceasing)<br/>Holds multi-dimensional intention and decides which loss functions count"]
-        O2["Stepping Back & Re-Specifying Premises<br/>Resolves collapsed axes when downstream projections deadlock"]
+        O2["Stepping Back & Settling Escalated Splits<br/>Re-draws or supplies premises, or changes model or terms, when projections deadlock"]
         O1 ==> O2
     end
     subgraph S_Projection["Finite Projection Engines & Multi-Agent Dispatcher"]
         direction TB
         P1["Autoregressive Task Agent (Trajectory-Bound, Zero Ego)<br/>Conditioned by context window; cannot step outside its token chain"]
-        P2["Cold Peer Critic & Orthogonal Mitosis<br/>Exposes trajectory blind spots and isolates rule collisions into deadlocks"]
+        P2["Cold Peer Critic & Orthogonal Mitosis<br/>Exposes trajectory blind spots and isolates unsettled splits into deadlocks"]
         P1 ==> P2
     end
     subgraph S_Return["Inalienability of Delegated Consequences"]
@@ -123,7 +123,7 @@ flowchart TD
         R2["Lived Friction & Public-Trace Macro Returns<br/>No consequence transfers to the tool; return of choice stays at the principal"]
         R1 ==> R2
     end
-    O2 ==>|"Dispatches bounded tasks & explicit constraints"| P1
+    O2 ==>|"Dispatches bounded tasks, premises, model, or terms"| P1
     P2 ==>|"Escalates localized deadlock without generating agency"| O2
     P2 -.->|"When orchestration is outsourced to the projection"| R1
     R2 -.->|"Demands sovereign claim at the steering edge"| O1

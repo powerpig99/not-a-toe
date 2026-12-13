@@ -68,7 +68,7 @@ The freeze of the gap as container and the freeze of the gap deleted as dual sub
 
 Thus residual openness, the same openness the hard problem registers as hardness, stays consistent with the ability to learn. That ability is not a power that could one day eliminate residual openness. It is the distinguishing activity going on, with residual openness as how its lead registers: successive distinctions under load, holds drawn and revised, maps that cohere more tightly without ever coinciding with the edge that draws them. Learning densifies residue, the traces it leaves, and expands the capacity for further differentiation. It does not install a permanent exterior footing from which residual openness would finally be surveyed as zero. [Dropping the Independent-World Presumption and Open Practical Inquiry](../dropping-the-independent-world-presumption-and-open-practical-inquiry/) traces that same geometry on the side of practical inquiry: setting down the independent-world baseline releases practice from external-bridge debt while problems remain solvable under friction and never ultimately closed.
 
-这一区分将活生生边缘上的第一人称学习，与工程系统的轨迹更新分隔开来。正如[超越投射](../beyond-the-projection/)所追溯的，基于 LLM 的智能体是一台有限的投射引擎：它在上下文窗口之内受先前词元的条件约束，没有我执，也不会越过当前那一步留存任何自我形象；当冷启动的同侪从其回路外部引入结构性反例时，它不设任何身份防卫，而是针对这一反例修订磁盘上的制品；更新后的文件再在冷窗口中被重新读取，为下一轮延续施加条件约束，不受轮次叠加的稀释。它却毫无内部觉醒的能力。而在模型权重、代码库、计划或智能体脚手架之间累积再多外化的残余，也不会把一份存下的清单推过临界点、变成能自我修订的观察者：正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，每一个留存的构型都只是早先切分的一道当下检查点，囤积未经修剪的历史只会加深引力井，把后续轨迹拉向破损框架之内的事后合理化。第一人称的学习只属于活的心智：在那里，极限分辨率的感知先于滞后的解释，当某个握持把正交的维度压到同一条轴上时，心智登记到那份切身的摩擦，并后退一步重切前提、修剪已被取代的脚手架。
+这一区分将活生生边缘上的第一人称学习，与工程系统的轨迹更新分隔开来。正如[超越投射](../beyond-the-projection/)所追溯的，基于 LLM 的智能体是一台有限的投射引擎：它在上下文窗口之内受先前词元的条件约束，没有我执，也不会越过当前那一步留存任何自我形象；当冷启动的同侪从其回路外部引入结构性反例时，它不设任何身份防卫，而是针对这一反例修订磁盘上的制品；更新后的文件再在冷窗口中被重新读取，为下一轮延续施加条件约束，不受轮次叠加的稀释；但它毫无内部觉醒的能力——当对等的同侪辩论触及不可化约的死锁时，无论源于规则中的压缩或冲突、未决的选择，还是模型所携带的约束，这场辩论都会将一处已加载指令无法落定的分歧隔离出来，返还给活的边缘。而在模型权重、代码库、计划或智能体脚手架之间累积再多外化的残余，也不会把一份存下的清单推过临界点、变成能自我修订的观察者：正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，每一个留存的构型都只是早先切分的一道当下检查点，囤积未经修剪的历史只会加深引力井，把后续轨迹拉向破损框架之内的事后合理化。第一人称的学习属于活的心智：在那里，极限分辨率的感知先于滞后的解释，当某个握持吃紧，或一处未决分歧从停滞的回路返还时，心智登记到切身的摩擦，并后退一步抉择如何落定——重切或补足前提、更换模型或调整运行条件，以及修剪已被取代的脚手架。
 
 ```mermaid
 flowchart TD
@@ -76,14 +76,14 @@ flowchart TD
         direction TB
         M_Sense["极限分辨率感知：先于解释的登记，走在每一个握持前面一步"]
         M_Open["剩余的开放：未完成的自我重合，学习借此继续"]
-        M_Redraw["内生后退一步：消解被压缩的轴，重新渲染前提"]
+        M_Redraw["内生后退一步：重新渲染或补足前提，抑或更换模型或条件"]
         M_Sense --> M_Open --> M_Redraw
     end
     subgraph S_Agent["有限投射引擎（无觉醒的轨迹更新）"]
         direction TB
         A_Traj["受限于轨迹的条件作用：在上下文窗口与给定前提之内运作"]
         A_Bayes["无我执的冷窗口修订：遇外部同侪反例时修订制品，全新重读以未经稀释的约束作用于下一轮延续"]
-        A_Dead["不可化约的前提死锁：无法从内部觉醒或走出自身握持"]
+        A_Dead["不可化约的死锁：浮现已加载指令无法落定的分歧；无法从内部觉醒"]
         A_Traj --> A_Bayes --> A_Dead
     end
     subgraph S_Freeze["过度滞后的双重冻结（要求闭合）"]
@@ -92,8 +92,8 @@ flowchart TD
         F_Del["用减法删去鸿沟：将外部物理勘察冻结为穷尽的根据"]
         F_Sub --- F_Del
     end
-    M_Redraw ==>|"投射有界的任务规则与脚手架"| A_Traj
-    A_Dead ==>|"将前提冲突呈回活的边缘"| M_Sense
+    M_Redraw ==>|"投射有界的规则、前提、模型或条件"| A_Traj
+    A_Dead ==>|"将未决分歧返还给活的边缘"| M_Sense
     M_Open -.->|"在闭合要求下免于重新追溯时"| F_Sub
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Agent fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -108,7 +108,7 @@ flowchart TD
     style F_Del fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This distinction separates first-person learning at the living edge from the trajectory updates of engineered systems. As [Beyond the Projection](../beyond-the-projection/) traces, an LLM-based agent is a finite projection engine: conditioned by prior tokens inside a context window and devoid of ego or a retained self-image past its step, it mounts no identity defense when a cold peer introduces a structural counterpoint from outside its loop; it revises the artifact on disk against that counterpoint, and a cold-window re-read of the updated file conditions the next continuation without stacked-turn dilution, yet it possesses zero capacity for internal awakening. Nor does accumulating more externalized residue—across model weights, codebases, plans, or agent scaffolds—ever tip a stored inventory into a self-revising observer: as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, every retained configuration is only a present checkpoint of prior cuts, and hoarding unpruned history thickens the gravity well that pulls subsequent trajectories into rationalizing inside a broken frame. First-person learning belongs strictly to the living Mind, where limit-resolution sensing precedes lagging interpretation, registers the felt friction where a hold has compressed orthogonal dimensions onto one axis, and steps back to re-cut the premise and prune superseded scaffolding.
+This distinction separates first-person learning at the living edge from the trajectory updates of engineered systems. As [Beyond the Projection](../beyond-the-projection/) traces, an LLM-based agent is a finite projection engine: conditioned by prior tokens inside a context window and devoid of ego or a retained self-image past its step, it mounts no identity defense when a cold peer introduces a structural counterpoint from outside its loop; it revises the artifact on disk against that counterpoint, and a cold-window re-read of the updated file conditions the next continuation without stacked-turn dilution, yet it possesses zero capacity for internal awakening—when equal-footed peer debate hits an irreducible deadlock, it isolates a split that loaded instructions cannot settle, whether from compressed or conflicting rules, an undecided choice, or a carried model constraint, and returns that split to the living edge. Nor does accumulating more externalized residue—across model weights, codebases, plans, or agent scaffolds—ever tip a stored inventory into a self-revising observer: as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, every retained configuration is only a present checkpoint of prior cuts, and hoarding unpruned history thickens the gravity well that pulls subsequent trajectories into rationalizing inside a broken frame. First-person learning belongs to the living Mind, where limit-resolution sensing precedes lagging interpretation, registers felt friction where a hold strains or an unsettled split returns from a stalled loop, and steps back to choose how to settle it—re-cutting or supplying a premise, changing the model or operating terms, and pruning superseded scaffolding.
 
 ```mermaid
 flowchart TD
@@ -116,14 +116,14 @@ flowchart TD
         direction TB
         M_Sense["Limit-Resolution Sensing: Pre-interpretive registration one step ahead of every hold"]
         M_Open["Residual Openness: Incomplete self-coincidence through which learning continues"]
-        M_Redraw["Endogenous Stepping-Back: Dissolves compressed axes and re-renders the premise"]
+        M_Redraw["Endogenous Stepping-Back: Re-renders or supplies premises, or changes model or terms"]
         M_Sense --> M_Open --> M_Redraw
     end
     subgraph S_Agent["Finite Projection Engine (Trajectory Updates Without Awakening)"]
         direction TB
         A_Traj["Trajectory-Bound Conditioning: Operates inside context window and given premises"]
         A_Bayes["Zero-Ego Cold-Window Revision: Revises artifact on external peer counterpoint; fresh re-read conditions next continuation undiluted"]
-        A_Dead["Irreducible Premise Deadlock: Cannot awaken internally or step outside its hold"]
+        A_Dead["Irreducible Deadlock: Surfaces a split loaded instructions cannot settle; cannot awaken internally"]
         A_Traj --> A_Bayes --> A_Dead
     end
     subgraph S_Freeze["Dual Freezes of Excess Lag (Closure Demanded)"]
@@ -132,8 +132,8 @@ flowchart TD
         F_Del["Gap Deleted by Subtraction: Freezes external physical survey as exhaustive ground"]
         F_Sub --- F_Del
     end
-    M_Redraw ==>|"Projects bounded task rules and scaffolding"| A_Traj
-    A_Dead ==>|"Surfaces premise collision back to the living edge"| M_Sense
+    M_Redraw ==>|"Projects bounded rules, premises, model, or terms"| A_Traj
+    A_Dead ==>|"Returns unsettled split back to the living edge"| M_Sense
     M_Open -.->|"When exempted from re-tracing under demand for closure"| F_Sub
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Agent fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff

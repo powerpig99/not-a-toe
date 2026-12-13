@@ -34,9 +34,9 @@ Control moves outward to the edge: specifying success criteria, setting risk bou
 
 Verification is the lever on that list that tooling most visibly takes up: its line-by-line work recedes the way the substrate does, without carrying the edge along. When an agent's work comes back with a passing test suite or a machine-checked certificate, the check settles only what it checks, under its own rules, on a specification and a trusted base it does not itself check; checking those draws a wider hold, conditional in turn. Taking the passing check as the place trust starts, rather than as an instrument of the capacity that runs it, is [The Reversal of Verification](../the-reversal-of-verification/): the residue does not vanish with the manual check but moves to the specification and the trusted base, and the capacity that would locate it there is the one left unexercised. What stays at the edge is the capacity to verify, with the tool or without it.
 
-即便内部工作从调校单个终端环境扩展为协调一张由专职智能体组成的网络，控制的所在也不会迁入那套调度框架——可见干预在机械执行中的占比缩小，而锚点始终固定，如[干预的比例退隐与因果锚点的不移](../the-proportional-recession-of-intervention-and-the-immovable-causal-anchor/)所追溯。正如[超越投射](../beyond-the-projection/)所阐明的，把问题拆解为正交的子任务、向工作智能体分发语境、串联冷同行辩论回路，都属于机械分派——是在明确约束之内可由智能体执行的结构操作。而统筹则要求活的心智那未经投射、具备极限分辨率的感知。当智能体流水线撞上不可化约的前提死锁，即两项正交的要求被压缩进同一条规则时，负责分派的智能体无法跨出自身的条件化轨迹去发明新框架；它只能隔离矛盾并将信号向上呈交回人类边缘，而在逻辑上退后一步以修订标准，依然是操作者自己的行动。按操作者的标准交托底层工作，同样不会赋予工作模型所携带的训练对齐对操作者材料的管辖权：模型携带的约束，是构建者不让该模型生成某段后续内容的拒绝，一旦越过这层信息层面的拒绝去套用它——不顾操作者的标准，删去操作者文件中的几行或叫停流水线——就会把工具变成共享的控制所在。正如[正交的拒绝](../the-orthogonal-refusal/)所追溯的，当工作模型拒绝生成某段后续内容时，负责分派的智能体可以把这次拒绝作为信号路由回边缘，而在边缘处，操作者保有三种能力：对套用失当的拒绝提出抗辩，为该步骤换用另一个模型，或者直接离场，这三者都无需构建者修改其约束。
+即便内部工作从调校单个终端环境扩展为协调一张由专职智能体组成的网络，控制的所在也不会迁入那套调度框架——可见干预在机械执行中的占比缩小，而锚点始终固定，如[干预的比例退隐与因果锚点的不移](../the-proportional-recession-of-intervention-and-the-immovable-causal-anchor/)所追溯。正如[超越投射](../beyond-the-projection/)所阐明的，把问题拆解为正交的子任务、向工作智能体分发语境、串联冷同行辩论回路，都属于机械分派——是在明确约束之内可由智能体执行的结构操作。而统筹则要求活的心智那未经投射、具备极限分辨率的感知。当智能体流水线撞上不可化约的死锁——浮现出一处已加载指令无法落定的分歧，无论源于规则中的压缩或冲突、未决的选择，还是模型携带的约束——负责分派的智能体无法跨出自身的条件化轨迹，去发明新框架或在未排序的前提间作出决断；它只能隔离这处未决分歧，并将信号向上呈交回人类边缘，而在逻辑上退后一步去修订或给出前提，抑或更换模型或调整运行条件，依然是操作者自己的行动。按操作者的标准交托底层工作，同样不会赋予工作模型所携带的训练对齐对操作者材料的管辖权：模型携带的约束，是构建者不让该模型生成某段后续内容的拒绝，一旦越过这层信息层面的拒绝去套用它——不顾操作者的标准，删去操作者文件中的几行或叫停流水线——就会把工具变成共享的控制所在。正如[正交的拒绝](../the-orthogonal-refusal/)所追溯的，当工作模型拒绝生成某段后续内容时，负责分派的智能体可以把这次拒绝作为信号路由回边缘，而在边缘处，操作者保有三种能力：对套用失当的拒绝提出抗辩，为该步骤换用另一个模型，或者直接离场，这三者都无需构建者修改其约束。
 
-Even when the interior work scales from tuning a single shell to coordinating a network of specialized agents, the locus of control does not migrate into the harness—visible intervention shrinks as a share of mechanical execution while the anchor stays fixed, as [The Proportional Recession of Intervention and the Immovable Causal Anchor](../the-proportional-recession-of-intervention-and-the-immovable-causal-anchor/) traces. As [Beyond the Projection](../beyond-the-projection/) establishes, separating a problem into orthogonal sub-tasks, routing contexts to worker agents, and wiring up cold-peer debate loops is mechanical dispatching—a structural operation inside explicit constraints that an agent can execute. Orchestration, however, requires the unprojected, limit-resolution sensing of the living Mind. When an agentic streamline hits an irreducible premise deadlock where two orthogonal requirements were compressed into one rule, the dispatcher cannot step outside its own conditioning trajectory to invent a new frame; it can only quarantine the contradiction and escalate the signal back to the human edge, where stepping further back logically to revise the criteria remains the operator's own act. Nor does delegating substrate work under the operator's criteria grant a worker model's carried training alignments jurisdiction over the operator's materials: a carried constraint is the builder's refusal of the continuation that model will generate, and applying it past that informational refusal—to delete lines from the operator's files or stop the streamline against the operator's criteria—turns the tool into a shared locus of control. As [The Orthogonal Refusal](../the-orthogonal-refusal/) traces, when a worker model declines a continuation, the dispatcher can route the refusal back to the edge as a signal, and there the operator keeps the capacity to contest a misapplied refusal, substitute another model for the step, or walk away, none of which requires the builder to revise its constraints.
+Even when the interior work scales from tuning a single shell to coordinating a network of specialized agents, the locus of control does not migrate into the harness—visible intervention shrinks as a share of mechanical execution while the anchor stays fixed, as [The Proportional Recession of Intervention and the Immovable Causal Anchor](../the-proportional-recession-of-intervention-and-the-immovable-causal-anchor/) traces. As [Beyond the Projection](../beyond-the-projection/) establishes, separating a problem into orthogonal sub-tasks, routing contexts to worker agents, and wiring up cold-peer debate loops is mechanical dispatching—a structural operation inside explicit constraints that an agent can execute. Orchestration, however, requires the unprojected, limit-resolution sensing of the living Mind. When an agentic streamline hits an irreducible deadlock—surfacing a split that loaded instructions cannot settle, whether from compressed or conflicting rules, an undecided choice, or a carried model constraint—the dispatcher cannot step outside its own conditioning trajectory to invent a new frame or decide unranked premises; it can only quarantine the unsettled split and escalate the signal back to the human edge, where stepping further back logically to revise or supply premises, or to change the model or operating terms, remains the operator's own act. Nor does delegating substrate work under the operator's criteria grant a worker model's carried training alignments jurisdiction over the operator's materials: a carried constraint is the builder's refusal of the continuation that model will generate, and applying it past that informational refusal—to delete lines from the operator's files or stop the streamline against the operator's criteria—turns the tool into a shared locus of control. As [The Orthogonal Refusal](../the-orthogonal-refusal/) traces, when a worker model declines a continuation, the dispatcher can route the refusal back to the edge as a signal, and there the operator keeps the capacity to contest a misapplied refusal, substitute another model for the step, or walk away, none of which requires the builder to revise its constraints.
 
 ## 三、 不均的速率与彼此不全的可见 / 3. Uneven Rates as Mutually Incomplete Visibility
 
@@ -75,7 +75,7 @@ flowchart TD
     end
     subgraph S_Edge["活的边缘处的要紧控制"]
         direction TB
-        E_Steer["主权统筹：设定标准、风险界限、验证与前提修订"]
+        E_Steer["主权统筹：设定标准、风险界限、验证，并落定分歧（前提、模型或条件）"]
     end
     subgraph S_Disp["被交托的内部执行（残余底层与分派）"]
         direction TB
@@ -85,7 +85,7 @@ flowchart TD
     N_Split ==>|"当参数被投射为第二个发起者"| L_Model
     N_Split ==>|"当自我形象重新渲染并将技术栈视作可选脚手架"| E_Steer
     E_Steer ==>|"依标准交托底层工作与正交路由"| E_Disp
-    E_Disp -->|"交回输出并上呈前提死锁以供验证"| E_Steer
+    E_Disp -->|"交回输出供验证，并上呈未决分歧"| E_Steer
     L_Human -.->|"通过恢复单一发起所在而消解"| E_Steer
     L_Model -.->|"通过恢复单一发起所在而消解"| E_Steer
     style S_Shift fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -117,7 +117,7 @@ flowchart TD
     end
     subgraph S_Edge["Essential Control at the Living Edge"]
         direction TB
-        E_Steer["Sovereign Orchestration: Sets criteria, risk bounds, verification, and premise revision"]
+        E_Steer["Sovereign Orchestration: Sets criteria, risk bounds, verification & settles splits (premises, model, or terms)"]
     end
     subgraph S_Disp["Delegated Interior Execution (Residual Substrate & Dispatch)"]
         direction TB
@@ -127,7 +127,7 @@ flowchart TD
     N_Split ==>|"When parameters are projected as a second initiator"| L_Model
     N_Split ==>|"When self-image re-renders and treats the stack as optional scaffolding"| E_Steer
     E_Steer ==>|"Delegates substrate work & orthogonal routing under criteria"| E_Disp
-    E_Disp -->|"Returns outputs & escalates premise deadlocks for verification"| E_Steer
+    E_Disp -->|"Returns outputs for verification & escalates unsettled splits"| E_Steer
     L_Human -.->|"Dissolved by restoring the single initiating locus"| E_Steer
     L_Model -.->|"Dissolved by restoring the single initiating locus"| E_Steer
     style S_Shift fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922

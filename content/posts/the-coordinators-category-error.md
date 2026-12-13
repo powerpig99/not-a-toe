@@ -16,7 +16,7 @@ Distinguishing occurs at loci. Each center withholds, assents, generates private
 
 What densifies when people, code, workflows, and software agents are placed on one cryptographically continuous history is the medium of available residue: one searchable record, signed events, fewer seams where information drops. The change holds at the level of trace, within a strict bound. Bandwidth rises, audit trails lengthen, and agents that once could not see what humans saw in another tool may now read the same channel. Yet as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, code, workflows, and agent scaffolds are stacked residues of prior distinctions where the next step turns on re-cutting the present checkpoint and bounding which slice each trajectory conditions on; hoarding an ever-lengthening continuous history and exposing every agent to the full shared channel thickens the gravity well, pulling subsequent steps into rationalizing inside superseded framings. [The Scaffolding We Forget](../the-scaffolding-we-forget/) traces how such scaffolding works and where it freezes: it drops out of recursion so that further distinctions can land, and when that drop-out freezes into a preserved image, capacity compresses against the residue that once enabled movement.
 
-这一切都没有把发起的区分挪进账本，也没有将其挪进一个自主的管理回路。技术延伸了所及之处，降低了相互检视的成本；它并不执行那个仍须在每个中心画出的离散动作。[智能只属于心智](../intelligence-belongs-only-to-the-mind/)追溯了这一先在：智能只属于心智，能被工程化、放大或转移的，是残余。[造物无法取代其源头](../a-creation-cannot-replace-its-source/)追溯了器物被当作产生它的边缘时的同一种不对称：创造已把源头标记在被造之物之外。[超越投射](../beyond-the-projection/)追溯了这条边界在实践中如何约束智能体架构：受限于轨迹、不持有任何须被捍卫之自我形象的智能体，可以分派有界的任务、将超载的投射拆分到多条正交的流水线上，并在显式章程内通过对等的同侪辩论暴露局部盲区；反之，把回路的统御权赋予一个自主的协调器或共享基底，则是把鲜活的第一人称感知坍缩进一张单一、有限的坐标图，犯下了范畴错误。无论是同侪在章程内达成收敛，还是前提陷入死锁，统御、验证与框架重置依然留在鲜活心智的边缘。
+这一切都没有把发起的区分挪进账本，也没有将其挪进一个自主的管理回路。技术延伸了所及之处，降低了相互检视的成本；它并不执行那个仍须在每个中心画出的离散动作。[智能只属于心智](../intelligence-belongs-only-to-the-mind/)追溯了这一先在：智能只属于心智，能被工程化、放大或转移的，是残余。[造物无法取代其源头](../a-creation-cannot-replace-its-source/)追溯了器物被当作产生它的边缘时的同一种不对称：创造已把源头标记在被造之物之外。[超越投射](../beyond-the-projection/)追溯了这条边界在实践中如何约束智能体架构：受限于轨迹、不持有任何须被捍卫之自我形象的智能体，可以分派有界的任务、将超载的投射拆分到多条正交的流水线上，并在显式章程内通过对等的同侪辩论暴露局部盲区；反之，把回路的统御权赋予一个自主的协调器或共享基底，则是把鲜活的第一人称感知坍缩进一张单一、有限的坐标图，犯下了范畴错误。无论是同侪在章程内达成收敛，还是不可化约的死锁显出已加载指令无法落定的分歧——暗藏的规则矛盾、未决的选择，或基础模型携带的约束——统御、验证与落定依然留在鲜活心智的边缘，由心智修订或补足前提，抑或更换模型或调整运行条件。
 
 ```mermaid
 flowchart TD
@@ -33,10 +33,10 @@ flowchart TD
         C_Edge["边缘的鲜活心智：持守未投射的意图与私人判断"]
         C_Disp["脚手架与调度器：增密痕迹并拆分正交流水线"]
         C_Peer["不捍卫自我形象的同侪辩论：在显式规则内暴露局部盲区"]
-        C_Esc["回返边缘：将核验后的痕迹与前提死锁呈交心智"]
+        C_Esc["回返边缘：将核验后的痕迹与未落定分歧呈交心智"]
         C_Edge -->|"投射显式约束"| C_Disp
         C_Disp --> C_Peer --> C_Esc
-        C_Esc ==>|"验证产出或重置破损框架"| C_Edge
+        C_Esc ==>|"验证产出，修订或补足前提，抑或更换模型或调整条件"| C_Edge
     end
     style S_Error fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Coherent fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -50,7 +50,7 @@ flowchart TD
     style C_Esc fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-None of that relocates initiating distinction into the ledger or into an autonomous manager loop. Technology extends reach and lowers the cost of mutual inspection; it does not perform the discrete act that still has to be drawn at each center. [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) traces the prior: intelligence belongs only to the Mind, and what can be engineered, scaled, or transferred is residue. [A Creation Cannot Replace Its Source](../a-creation-cannot-replace-its-source/) traces the same asymmetry where the artifact is taken for the edge that produced it: creation already marks the source as outside the created. [Beyond the Projection](../beyond-the-projection/) traces how this boundary governs agentic architectures in practice: trajectory-bound agents holding no self-image to defend can dispatch bounded tasks, split overloaded projections across orthogonal streamlines, and expose local blind spots through equal-footed peer debate within an explicit charter, whereas endowing an autonomous orchestrator or a shared substrate with authority over the loop commits a category error by collapsing live first-person sensing into a single finite coordinate map. Both when peers converge inside their charter and when premises deadlock, orchestration, verification, and frame reset stay at the living Mind's edge.
+None of that relocates initiating distinction into the ledger or into an autonomous manager loop. Technology extends reach and lowers the cost of mutual inspection; it does not perform the discrete act that still has to be drawn at each center. [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) traces the prior: intelligence belongs only to the Mind, and what can be engineered, scaled, or transferred is residue. [A Creation Cannot Replace Its Source](../a-creation-cannot-replace-its-source/) traces the same asymmetry where the artifact is taken for the edge that produced it: creation already marks the source as outside the created. [Beyond the Projection](../beyond-the-projection/) traces how this boundary governs agentic architectures in practice: trajectory-bound agents holding no self-image to defend can dispatch bounded tasks, split overloaded projections across orthogonal streamlines, and expose local blind spots through equal-footed peer debate within an explicit charter, whereas endowing an autonomous orchestrator or a shared substrate with authority over the loop commits a category error by collapsing live first-person sensing into a single finite coordinate map. Both when peers converge inside their charter and when an irreducible deadlock surfaces a split their loaded instructions cannot settle—whether hidden rule contradictions, an undecided choice, or a carried base-model constraint—orchestration, verification, and settlement stay at the living Mind's edge, where the Mind revises or supplies premises, or changes the model or operating terms.
 
 ```mermaid
 flowchart TD
@@ -67,10 +67,10 @@ flowchart TD
         C_Edge["Living Mind at the Edge: Holds unprojected intent & private judgment"]
         C_Disp["Scaffolding & Dispatchers: Densify trace and split orthogonal streamlines"]
         C_Peer["Peer Debate Holding No Defended Image: Exposes local blind spots within explicit rules"]
-        C_Esc["Return to the Edge: Surfaces checked traces & premise deadlocks to the Mind"]
+        C_Esc["Return to the Edge: Surfaces checked traces & unsettled splits to the Mind"]
         C_Edge -->|"Projects explicit constraints"| C_Disp
         C_Disp --> C_Peer --> C_Esc
-        C_Esc ==>|"Verifies output or resets broken frame"| C_Edge
+        C_Esc ==>|"Verifies output, revises or supplies premises, or changes model or terms"| C_Edge
     end
     style S_Error fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Coherent fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
