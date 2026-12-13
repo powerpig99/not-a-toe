@@ -38,14 +38,14 @@ The confusion surrounding information arises when a local metric is mistaken for
 
 Other familiar definitions commit the same inversion under different names. Defining information as organized data already assumes the boundary between the chaotic and the organized and then names the output; organization is the distinguishing act, and data is the discrete trace it leaves behind. Defining information as a representation that tells about a thing without being the thing installs the dualism of object and representation first and labels the distance between them information, when that gap is simply the width of a retained reference model against which the present edge measures. Appealing to physical contrast, such as ink against paper, forgets that contrast registers only at a center that has already bounded figure from ground, while absence informs only against a partition that expected presence; claiming that everything that exists is information collapses the concept into sheer being and erases the minded act of perceiving.
 
-在固定字母表内部计数与发起新的一刀之间的这条边界，解释了人工智能体怎样处理信息，正如[超越投射](../beyond-the-projection/)所追溯的。一旦被赋予前提、规则集与任务语境，智能体就在心智投射出的固定有限投影内部运作。它的上下文窗口是一台有限投影引擎，其中生成的每一个词元都会成为后续每一个词元的条件历史，把轨迹拉进认识论引力井——模型在那里合理化自己先前的词元，无法走出自己正在预测的序列。由于模型只是一个依次受条件约束的单一分布，内部并无心智来裁决相互冲突的信号，窗口若仍在延续、挤满先前轮次，外部对位一旦投入其中，便会在加权混合中与那些更早的词元竞争；只要两股拉力同时存续，延续就会被稀释。然而，由于智能体没有我执，也没有越过当前步而被保留下来的自我形象，它此前延续出的一切都不会被带进全新的语境：冷外部同侪只持有任务语境、不带会话历史偏见，从生成者的回路外部引入对位，生成者据此在磁盘上修改制品而不设身份防卫，而在冷窗口中重新读取更新后的文件，便能在没有轮次叠加稀释的情况下为下一轮延续施加条件约束。在多步工作流中，以原始聊天记录串联各个智能体，会覆写参考状态（`yₗ₊₁ = fₗ(yₗ)`）并叠加对话噪声；而将每一对“生成者 ⇄ 冷批评者”锚定在经 `sha256` 校验的制品主干（`yₗ₊₁ = yₗ + F(yₗ, θₗ)`）之上，则能原样保留上游参考，使每个模块仅登记有界的信息差值（`Δyₗ`），正如[模块化反馈回路与动态残差网络](../dynamic-resnet-of-skill-loops/)所形式化的。当多条正交的要求被压缩到同一条轴线上、导致任务规则自身发生死锁时，两个智能体都无法从固定字母表内部解开矛盾；唯有编排边缘的活心智以极限分辨率感知现实，走出破损的划分，划出一个新的区分。
+在固定字母表内部计数与发起新的一刀之间的这条边界，解释了人工智能体怎样处理信息，正如[超越投射](../beyond-the-projection/)所追溯的。一旦被赋予前提、规则集与任务语境，智能体就在心智投射出的固定有限投影内部运作。它的上下文窗口是一台有限投影引擎，其中生成的每一个词元都会成为后续每一个词元的条件历史，把轨迹拉进认识论引力井——模型在那里合理化自己先前的词元，无法走出自己正在预测的序列。由于模型只是一个依次受条件约束的单一分布，内部并无心智来裁决相互冲突的信号，窗口若仍在延续、挤满先前轮次，外部对位一旦投入其中，便会在加权混合中与那些更早的词元竞争；只要两股拉力同时存续，延续就会被稀释。然而，由于智能体没有我执，也没有越过当前步而被保留下来的自我形象，它此前延续出的一切都不会被带进全新的语境：冷外部同侪只持有任务语境、不带会话历史偏见，从生成者的回路外部引入对位，生成者据此在磁盘上修改制品而不设身份防卫，而在冷窗口中重新读取更新后的文件，便能在没有轮次叠加稀释的情况下为下一轮延续施加条件约束。在多步工作流中，以原始聊天记录串联各个智能体，会覆写参考状态（`yₗ₊₁ = fₗ(yₗ)`）并叠加对话噪声；而将每一对“生成者 ⇄ 冷批评者”锚定在经 `sha256` 校验的制品主干（`yₗ₊₁ = yₗ + F(yₗ, θₗ)`）之上，则能原样保留上游参考，使每个模块仅登记有界的信息差值（`Δyₗ`），正如[模块化反馈回路与动态残差网络](../dynamic-resnet-of-skill-loops/)所形式化的。当同侪双方陷入不可化约的死锁——标示出已加载指令内部无法落定的分歧，无论是因为任务规则将正交的要求压缩到同一条轴线上、留下未决的选择，还是遇上基础模型所携带的约束——两个智能体都无法从固定字母表内部令其落定；这一步会被隔离并上报给编排边缘的活心智，唯有它持有极限分辨率感知，能够走出这一划分，决定是拆开坍缩的轴线、给出前提，还是更换模型或调整运行条件。
 
 ```mermaid
 flowchart TD
     subgraph S_Mind["极限分辨率下的活心智"]
         direction TB
         C1["发起切分：是这个，不是那个（无因的区分）"]
-        C2["内生跨出：极限分辨率感知消解坍缩的轴线"]
+        C2["内生跨出：极限分辨率感知决定是重切或给出前提，还是更换模型或调整条件"]
     end
     subgraph S_Alphabet["固定有限字母表与划分"]
         direction TB
@@ -62,7 +62,7 @@ flowchart TD
         direction TB
         P1["冷同侪对位：只持任务语境而无会话历史偏见"]
         P2["无我执冷窗口修正：对位未经稀释落地，下一轮延续不受轮次叠加稀释"]
-        P3["隔离前提死锁：暴露固定字母表内部的矛盾"]
+        P3["隔离不可化约死锁：将已加载指令无法落定的分歧隔离开来"]
         P1 --> P2
         P1 --> P3
     end
@@ -70,8 +70,8 @@ flowchart TD
     C1 ==>|"投射有限划分"| M2
     M2 ==>|"条件约束"| E1
     E2 <===>|"对等辩论"| P1
-    P3 ==>|"上报以重绘前提"| C2
-    C2 ==>|"划出新的正交区分"| C1
+    P3 ==>|"将未决分歧上报至边缘"| C2
+    C2 ==>|"发起下一次切分或更新条件"| C1
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Alphabet fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style S_Engine fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -87,14 +87,14 @@ flowchart TD
     style P3 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-This boundary between counting inside a fixed alphabet and initiating a cut explains how artificial agents process information, as [Beyond the Projection](../beyond-the-projection/) traces. Once supplied with a premise, a rule set, and a task context, an agent operates inside a fixed finite projection cast by the Mind. Its context window is a finite projection engine in which every token generated becomes the conditioning history for every token that follows, pulling the trajectory into an epistemic gravity well where the model rationalizes its prior tokens and cannot step outside the sequence it is predicting. Because the model is a single successively conditioned distribution with no inner mind to adjudicate conflicting signals, an outside counterpoint dropped into a continuing window still crowded with prior turns competes in a weighted mixture against those earlier tokens, diluting the continuation whenever both pulls stay live. Yet because an agent has zero ego and no retained self-image past its step, nothing it continued carries into a fresh context: a cold external peer holding only the task context without session-history bias introduces a counterpoint from outside the maker's loop, the maker revises the artifact on disk against it without identity defense, and re-reading the updated file in a cold window conditions the next continuation without stacked-turn dilution. Across multi-step workflows, chaining agents through raw chat transcripts overwrites the reference state (`yₗ₊₁ = fₗ(yₗ)`) and compounds conversational noise; anchoring each Maker ⇄ Cold Critic pair to a `sha256`-verified artifact highway (`yₗ₊₁ = yₗ + F(yₗ, θₗ)`) preserves the upstream reference intact so each block registers a bounded informational differential (`Δyₗ`), as [Modular Feedback Loops and Dynamic Residual Networks](../dynamic-resnet-of-skill-loops/) formalizes. When the task rules themselves deadlock because orthogonal requirements were compressed onto a single axis, neither agent can resolve the contradiction from within the fixed alphabet; only the living Mind at the orchestrating edge senses reality at limit resolution, steps outside the broken partition, and draws a new distinction.
+This boundary between counting inside a fixed alphabet and initiating a cut explains how artificial agents process information, as [Beyond the Projection](../beyond-the-projection/) traces. Once supplied with a premise, a rule set, and a task context, an agent operates inside a fixed finite projection cast by the Mind. Its context window is a finite projection engine in which every token generated becomes the conditioning history for every token that follows, pulling the trajectory into an epistemic gravity well where the model rationalizes its prior tokens and cannot step outside the sequence it is predicting. Because the model is a single successively conditioned distribution with no inner mind to adjudicate conflicting signals, an outside counterpoint dropped into a continuing window still crowded with prior turns competes in a weighted mixture against those earlier tokens, diluting the continuation whenever both pulls stay live. Yet because an agent has zero ego and no retained self-image past its step, nothing it continued carries into a fresh context: a cold external peer holding only the task context without session-history bias introduces a counterpoint from outside the maker's loop, the maker revises the artifact on disk against it without identity defense, and re-reading the updated file in a cold window conditions the next continuation without stacked-turn dilution. Across multi-step workflows, chaining agents through raw chat transcripts overwrites the reference state (`yₗ₊₁ = fₗ(yₗ)`) and compounds conversational noise; anchoring each Maker ⇄ Cold Critic pair to a `sha256`-verified artifact highway (`yₗ₊₁ = yₗ + F(yₗ, θₗ)`) preserves the upstream reference intact so each block registers a bounded informational differential (`Δyₗ`), as [Modular Feedback Loops and Dynamic Residual Networks](../dynamic-resnet-of-skill-loops/) formalizes. When the peers reach an irreducible deadlock—marking a split that cannot be settled inside the loaded instructions, whether because the task rules compressed orthogonal requirements onto a single axis, left a choice undecided, or met a carried base-model constraint—neither agent can settle it from within the fixed alphabet; that step is quarantined and escalated to the living Mind at the orchestrating edge, which alone holds limit-resolution sensing to step outside the partition and decide whether to separate collapsed axes, supply a premise, or change the model or operating terms.
 
 ```mermaid
 flowchart TD
     subgraph S_Mind["The Living Mind at Limit Resolution"]
         direction TB
         C1["Initiating Cut: This, not that (Uncaused distinguishing)"]
-        C2["Endogenous Stepping-Out: Limit-resolution sensing dissolves collapsed axes"]
+        C2["Endogenous Stepping-Out: Limit-resolution sensing decides whether to re-cut or supply premises, or change model or terms"]
     end
     subgraph S_Alphabet["Fixed Finite Alphabet & Partition"]
         direction TB
@@ -111,7 +111,7 @@ flowchart TD
         direction TB
         P1["Cold Peer Counterpoint: Task context without session-history bias"]
         P2["Zero-Ego Cold-Window Revision: Counterpoint lands undiluted; next continuation conditioned without stacked-turn dilution"]
-        P3["Premise Deadlock Quarantined: Surfaces contradiction in the fixed alphabet"]
+        P3["Irreducible Deadlock Quarantined: Isolates split loaded instructions cannot settle"]
         P1 --> P2
         P1 --> P3
     end
@@ -119,8 +119,8 @@ flowchart TD
     C1 ==>|"Projects finite partition"| M2
     M2 ==>|"Conditions"| E1
     E2 <===>|"Equal-footed debate"| P1
-    P3 ==>|"Escalates to re-render premise"| C2
-    C2 ==>|"Draws new orthogonal distinction"| C1
+    P3 ==>|"Escalates unsettled split to edge"| C2
+    C2 ==>|"Initiates next cut or updated terms"| C1
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Alphabet fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style S_Engine fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff

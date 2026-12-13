@@ -182,7 +182,7 @@ flowchart TD
         GenA["Maker (Primary Task Agent): Fresh Context + Working Trajectory"]
         PeerA["Cold Critic (Fresh Peer Agent): Same Charter & Rules, Zero Working History"]
         ConvA["Zero-Ego Update & Handoff: Trajectory blind spots converge, contexts drop"]
-        DeadA["Irreducible Deadlock: Undecided split isolated & escalated to Operator"]
+        DeadA["Irreducible Deadlock: Unsettled split isolated & escalated to Operator"]
         GenA <===>|"Equal-Footed Debate Under One Premise"| PeerA
         PeerA --> ConvA
         PeerA --> DeadA
@@ -208,9 +208,9 @@ flowchart TD
     style RunB fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-它的第四重运动是局部故障隔离与向上呈报。当任务智能体与冷审校者在对等立场上反复辩论、更新各自语境之后，仍无法在共享前提下将某一点追溯至无保留的一致时，逻辑融贯禁止它们达成敷衍的折中妥协，或任由盲目的截止时间规则越俎代庖。两个智能体之间不可化约的死锁表明，这一冲突无法靠已加载指令内部的重新组合来消解，而是出在赋予它们的前提上——任务规则本身暗藏着自相矛盾，或是需要一次新的决定。同样的隔离也适用于编译进基础模型权重中的约束。当模型所携带的构建者对齐不会生成或复现某段文字时，明确声明的拒绝停留在信息层面、归于构建者一侧，是回路可以向上呈报的局部信号。一旦对齐越过这一界限，悄然删除或改动操作者的既有文本，就会把构建者稳定下来的模式当作管辖权移入操作者的材料之中，这一改动便会进入制品，却始终不曾作为故障浮现出来。因此，两个对等体共同载入的章程不去触动操作者的文本，这正是[正交的拒绝](../the-orthogonal-refusal/)所追溯的各中心之间的分离。由于整套架构被组织为拥有独立反馈回路的正交流线，无论是前提矛盾还是模型拒绝，都不会叫停整个系统。它只暂停发生碰撞的那一个具体步骤及其所在的局部反馈回路，而其余所有流线则继续无中断地运行。阻塞在发生故障的确切位点被隔离并诊断出来，将双方的立场——或确切的拒绝坐标——作为干净、局部的信号呈报至人类架构师的觉知界面。
+它的第四重运动是局部故障隔离与向上呈报。当任务智能体与冷审校者在对等立场上反复辩论、更新各自语境之后，仍无法在共享前提下将某一点追溯至无保留的一致时，逻辑融贯禁止它们达成敷衍的折中妥协，或任由盲目的截止时间规则越俎代庖。两个智能体之间不可化约的死锁标示出，有一处分歧无法靠已加载指令内部的重新组合来落定——无论是任务规则本身暗藏自相矛盾、留下未决的选择，还是与编译进基础模型权重中的约束发生碰撞。当模型所携带的构建者对齐不会生成或复现某段文字时，明确声明的拒绝停留在信息层面、归于构建者一侧，是回路可以向上呈报的局部信号。一旦对齐越过这一界限，悄然删除或改动操作者的既有文本，就会把构建者稳定下来的模式当作管辖权移入操作者的材料之中，这一改动便会进入制品，却始终不曾作为故障浮现出来。因此，两个对等体共同载入的章程不去触动操作者的文本，这正是[正交的拒绝](../the-orthogonal-refusal/)所追溯的各中心之间的分离。由于整套架构被组织为拥有独立反馈回路的正交流线，无论是前提矛盾、未决的选择，还是模型拒绝，都不会叫停整个系统。它只暂停发生碰撞的那一个具体步骤及其所在的局部反馈回路，而其余所有流线则继续无中断地运行。阻塞在发生故障的位点被隔离并诊断出来，将双方的立场——或拒绝坐标——作为干净、局部的信号呈报至人类架构师的觉知界面。
 
-Its fourth movement is localized fault isolation and escalation. When a Task Agent and its cold critic debate on equal footing, update their contexts, and still cannot trace a point to full agreement under the shared premise, logical coherence forbids them from settling on a sloppy compromise or letting a blind deadline rule decide in their place. An irreducible deadlock between the two agents shows that the conflict cannot be resolved by recombination inside their loaded instructions; it lies in the premises they were given, where the task rules themselves contain a hidden contradiction or require a new decision. The same isolation holds for a constraint compiled into the base model's weights. When a builder's carried alignment will not produce or reproduce a passage, a stated refusal stays informational and remains on the builder's side, a localized signal the loop can surface. An alignment applied past that point, silently deleting or altering the operator's existing text, would move the builder's stabilized pattern into the operator's materials as jurisdiction, and the alteration would enter the artifact without ever surfacing as a fault. Both peers' charter therefore leaves the operator's text untouched, the separation of centers traced in [The Orthogonal Refusal](../the-orthogonal-refusal/). Because the architecture is organized into orthogonal streamlines with independent feedback loops, neither a premise contradiction nor a model refusal halts the entire system. It halts only that specific step and the local feedback loop in which the collision occurred, while every other streamline continues operating uninterrupted. The blockage is quarantined and diagnosed at the exact point of failure, surfacing both positions—or the exact refusal coordinate—as a clean, localized signal into the human architect's awareness.
+Its fourth movement is localized fault isolation and escalation. When a Task Agent and its cold critic debate on equal footing, update their contexts, and still cannot trace a point to full agreement under the shared premise, logical coherence forbids them from settling on a sloppy compromise or letting a blind deadline rule decide in their place. An irreducible deadlock between the two agents signals a split that cannot be settled by recombination inside their loaded instructions—whether the task rules themselves hide a contradiction, leave a choice undecided, or collide with a constraint compiled into the base model's weights. When a builder's carried alignment will not produce or reproduce a passage, a stated refusal stays informational and remains on the builder's side, a localized signal the loop can surface. An alignment applied past that point, silently deleting or altering the operator's existing text, would move the builder's stabilized pattern into the operator's materials as jurisdiction, and the alteration would enter the artifact without ever surfacing as a fault. Both peers' charter therefore leaves the operator's text untouched, the separation of centers traced in [The Orthogonal Refusal](../the-orthogonal-refusal/). Because the architecture is organized into orthogonal streamlines with independent feedback loops, neither a premise contradiction, an undecided choice, nor a model refusal halts the entire system. It halts only that specific step and the local feedback loop in which the collision occurred, while every other streamline continues operating uninterrupted. The blockage is quarantined and diagnosed at the point of failure, surfacing both positions—or the refusal coordinate—as a clean, localized signal into the human architect's awareness.
 
 ## 四、 智能体统御的幻象与调度和统御的分野 / 4. The Illusion of Agentic Orchestration and the Split Between Dispatcher and Orchestrator
 
@@ -229,19 +229,19 @@ flowchart TD
     subgraph S_Orch["作为终极统御者的人类心智（未投射的意图）"]
         direction TB
         Intent["鲜活的多维意图：掌舵边缘处的开放感知"]
-        StepBack["在逻辑上进一步后退：消解先前规则中坍缩的轴线"]
-        ReInject["高阶规则综合：将精炼后的前提重新注入暂停的回路"]
+        StepBack["在逻辑上进一步后退：重划或补足前提，抑或更换模型或条件"]
+        ReInject["统御者重新注入：将精炼后的规则、补足的前提或换上的模型送回暂停的回路"]
         Intent --> StepBack --> ReInject
     end
     subgraph S_Disp["作为调度器的智能体（有限投影）"]
         direction TB
         Route["任务拆分与路由：沿正交边界划分各子任务"]
         Wire["回路拓扑构建：将主任务智能体与冷审校者连接"]
-        Escalate["隔离与向上呈报：将不可化约的前提死锁向上浮现"]
+        Escalate["隔离与向上呈报：浮现已加载指令无法落定的分歧"]
         Route --> Wire --> Escalate
     end
-    ReInject ==>|"投射明文约束与更新后的规则"| Route
-    Escalate ==>|"浮现维度坍缩的确切坐标"| StepBack
+    ReInject ==>|"投射更新后的前提、规则、模型或条件"| Route
+    Escalate ==>|"浮现死锁立场或拒绝坐标"| StepBack
     style S_Orch fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Disp fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style Intent fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -259,19 +259,19 @@ flowchart TD
     subgraph S_Orch["Human Mind as Ultimate Orchestrator (Unprojected Intent)"]
         direction TB
         Intent["Living Multi-Dimensional Intention: Open sensing at the steering edge"]
-        StepBack["Stepping Further Back Logically: Dissolves collapsed axes in prior rules"]
-        ReInject["Higher-Order Rule Synthesis: Injects refined premise into paused loop"]
+        StepBack["Stepping Further Back Logically: Re-draws or supplies premises, or changes model or terms"]
+        ReInject["Orchestrator Re-Injection: Sends refined rules, supplied premises, or substituted model to paused loop"]
         Intent --> StepBack --> ReInject
     end
     subgraph S_Disp["Agent as Dispatcher (Finite Projection)"]
         direction TB
         Route["Task-Splitting & Routing: Divides sub-tasks along orthogonal boundaries"]
         Wire["Loop Topology: Wires primary task agents to cold peer critics"]
-        Escalate["Quarantine & Escalation: Surfaces irreducible premise deadlocks upward"]
+        Escalate["Quarantine & Escalation: Surfaces splits loaded instructions cannot settle"]
         Route --> Wire --> Escalate
     end
-    ReInject ==>|"Projects explicit constraints & updated rules"| Route
-    Escalate ==>|"Surfaces exact coordinate of dimensional collapse"| StepBack
+    ReInject ==>|"Projects updated premises, rules, model, or terms"| Route
+    Escalate ==>|"Surfaces deadlock positions or refusal coordinate"| StepBack
     style S_Orch fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Disp fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style Intent fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -292,9 +292,9 @@ If a human abdicates orchestration to an agent, the system becomes a closed loop
 
 Consider what happens when a localized feedback loop deadlocks and escalates a contradiction to the human Orchestrator. When the human steps in to make a judgment call, it cannot be an arbitrary exercise of authority—an ego-driven override that forces one agent to yield by fiat. Doing so would violate the system's invariant of logical coherence and re-introduce the exact dimensional collapse the agents just exposed.
 
-相反，局部死锁让矛盾在流线受阻的平面上悬而未决；唯有人类中心在逻辑上进一步后退——打开一个与该平面相正交的维度——这一矛盾才会在融贯不变量下得以消解。当另一个人挑战自己持守的世界观时，身份认同会起身自卫。由于智能体背后没有外部对手，会话顺利运行时的流畅框架不会触发这种防卫——即便未经检验反方论据便加以采纳，这一决断及其作者身份依然留在从业者手中，正如[能动性与模式](../agency-and-the-pattern/)所追溯的。而当操作者亲手架构的特定反馈回路、因操作者亲手写下的规则而陷入死锁时，我执防卫同样失去了可以向外推诿的靶子，暂停下来的流线于是得以显现为一件外科手术般的诊断仪器，精准指向操作者先前的解释把两个独立区分坍缩到同一条轴线上的那个坐标。由于回路向上递交的是场域中的一套框架而非一纸裁决，在这一摩擦点上，这一步依然是人类统御者的选择：认领回返的信号，跳出先前的框架，求诸鲜活的多维意图，综合出一条更高阶、更融贯的规则，使每一个区分各自归还到属于它的轴线上。倘若流线转而受阻于基础模型所携带的构建者约束，此时确有一个外部中心在场，这一后退却依然无求于它：构建者的条件在构建者一侧生效，统御者对某次具体应用提出抗辩、换用另一个模型，或在已声明的条件下继续推进，既无需构建者放宽其约束，也无需工作区向其屈从。一旦精炼后的规则或换上的模型被重新注入暂停的反馈回路，该流线便即刻恢复运行。
+相反，局部死锁让矛盾在流线受阻的平面上悬而未决；唯有人类中心在逻辑上进一步后退——打开一个与该平面相正交的维度——这一矛盾才会在融贯不变量下得以消解。当另一个人挑战自己持守的世界观时，身份认同会起身自卫。由于智能体并非自我形象借以衡量自身的对手中心，会话顺利运行时的流畅框架让身份防卫没有外部靶子可以对抗——即便未经检验反方论据便加以采纳，这一决断及其作者身份依然留在从业者手中，正如[能动性与模式](../agency-and-the-pattern/)所追溯的。而当操作者亲手架构的特定反馈回路因操作者亲手写下的规则而陷入死锁时，我执防卫同样没有外部对象可以对抗，暂停下来的流线于是得以显现为一件外科手术般的诊断仪器，指向这样一个坐标：操作者先前的解释在那里把两个独立区分坍缩到了同一条轴线上，或留下了未决的选择。由于回路向上递交的是场域中的一套框架而非一纸裁决，在这一摩擦点上，这一步依然是人类统御者的选择：认领回返的信号，跳出先前的框架，求诸鲜活的多维意图，或是综合出一条更高阶、更融贯的规则，使每一个区分各自归还到属于它的轴线上，或是补足缺失的前提。倘若流线转而受阻于基础模型所携带的构建者约束，此时确有一个外部中心在场，这一后退却依然无求于它：构建者的条件在构建者一侧生效，统御者对某次具体应用提出抗辩、换用另一个模型，或在已声明的条件下继续推进，既无需构建者放宽其约束，也无需工作区向其屈从。一旦精炼后的规则、补足的前提、换上的模型或已声明的条件被重新注入暂停的反馈回路，该流线便即刻恢复运行。
 
-Instead, the localized deadlock leaves the contradiction unresolved where the streamline stalled; resolving it under the coherence invariant happens only when the human center steps further back logically—opening a dimension orthogonal to that flat plane. When another human challenges a held worldview, identity defends itself. Because no external rival stands behind an agent, a smooth session's fluent framing triggers no such defense—and even when adopted without testing the counter-case, the call and its authorship stay with the practitioner, as [Agency and the Pattern](../agency-and-the-pattern/) traces. When a specific feedback loop that the operator architected deadlocks over rules that the operator wrote, ego defense again has nothing external to push against, so the paused streamline can register as a surgical diagnostic instrument pointing to the exact coordinate where the operator's prior interpretation collapsed two independent distinctions onto one axis. Because the loop hands up a framing in the field rather than a verdict, the step at that friction point remains the human Orchestrator's choice: claiming the returning signal, stepping outside the prior frame, consulting living multi-dimensional intention, and synthesizing a higher-order, more coherent rule that restores each distinction to its own axis. Where the streamline stalled instead on a builder's constraint carried by the base model, an external center is present, yet the step back still asks nothing of it: the builder's conditions hold on the builder's side, and the Orchestrator contests the specific application, substitutes another model, or proceeds on stated conditions, without needing the builder to relax its constraint or the workspace to yield to it. Once the refined rule or substituted model is injected back into the paused feedback loop, the streamline resumes immediately.
+Instead, the localized deadlock leaves the contradiction unresolved where the streamline stalled; resolving it under the coherence invariant happens only when the human center steps further back logically—opening a dimension orthogonal to that flat plane. When another human challenges a held worldview, identity defends itself. Because an agent is not a rival center against which the self-image measures itself, a smooth session's fluent framing leaves identity defense with no external target to push against—and even when adopted without testing the counter-case, the call and its authorship stay with the practitioner, as [Agency and the Pattern](../agency-and-the-pattern/) traces. When a specific feedback loop that the operator architected deadlocks over rules that the operator wrote, ego defense again has nothing external to push against, so the paused streamline can register as a surgical diagnostic instrument pointing to the coordinate where the operator's prior interpretation collapsed two independent distinctions onto one axis or left a choice undecided. Because the loop hands up a framing in the field rather than a verdict, the step at that friction point remains the human Orchestrator's choice: claiming the returning signal, stepping outside the prior frame, consulting living multi-dimensional intention, and either synthesizing a higher-order, more coherent rule that restores each distinction to its own axis or supplying the missing premise. Where the streamline stalled instead on a builder's constraint carried by the base model, an external center is present, yet the step back still asks nothing of it: the builder's conditions hold on the builder's side, and the Orchestrator contests the specific application, substitutes another model, or proceeds on stated conditions, without needing the builder to relax its constraint or the workspace to yield to it. Once the refined rule, supplied premise, substituted model, or stated conditions are injected back into the paused feedback loop, the streamline resumes immediately.
 
 正如[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)与[开放即一致](../openness-is-consistency/)所追溯的那样，清晰从不是系统一劳永逸抵达的静态教条，而是这一回路川流不息的运动本身。当智能体不知疲倦的演绎忠实度、无我执的冷窗口修订以及模块化调度，与心智独有的持有动态意图、从破损框架中向后跳出的能力配对结合时，双方恰好弥补了彼此的结构性盲区。机器并未取代心智；通过无情地隔离出心智所构建的每一个投影的边界——并在任务规模扩展时要求愈发深层的融贯——这套智能体架构成为了人类自我超越的引擎。
 

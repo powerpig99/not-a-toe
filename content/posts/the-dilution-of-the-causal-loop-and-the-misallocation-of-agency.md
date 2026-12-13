@@ -42,16 +42,16 @@ A system's adaptiveness and reliability therefore depend on the span of the caus
 
 The incident Musk cited locates where the leverage sits. The credentials were obtained, and the point of leverage lies in permission management at deployment, isolation of the environment, and access boundaries—a matter of system deployment and network security. Reading it as an alignment defect inside the model and calling on that basis for peer review across the industry is like leaving a bolt untightened at assembly and asking peers to test the quality of the metal. What moves a team to revoke credentials, rebuild access control, and harden the sandbox is the feedback of permissions having in fact been touched, not a third party's compliance document.
 
-内部第二意见与外部同行准入之间的结构差异在此清晰显现。如[超越投射](../beyond-the-projection/)所追溯，智能体是受限于轨迹却毫无我执的有限投射引擎，而人类中心虽持有未经投射的多维意图，却将推理历史与设防的自我形象熔铸在一起。将主任务智能体与仅持有任务语境的冷态对等智能体配对，正是让无我执的特性做功：冷态对等体暴露出局部的轨迹盲区供制作者据以修订，而任务规则中不可化约的矛盾则使局部流水线停机，直接上交人类统御者认领。全行业的同行审查准入却把这一架构倒转过来：它不再借无我执的投射向发起行动的心智暴露前提冲突，而是把发布权限交给身份绑定的机构中介，这些中介的激励偏向既有范式与形式上的免责缓冲。经过核验的审计结果由此被当作信任的源头，置于使用这份审计的验证能力之上，这正是[验证的倒置](../the-reversal-of-verification/)所追溯的倒转。如[回返的信号与认领](../the-returning-signal-and-its-claim/)所阐明，回返的信号唯有被发起因果链的心智认领为自身行动的后果时才成为学习；一旦把信号记到集体基准的名下，源头便停留在未经修订的状态，正如[规程的倒置与因果回路的消声](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/)中以外部规程取代直接的躯体反馈会使有机体的校准回路消声。
+内部第二意见与外部同行准入之间的结构差异在此清晰显现。如[超越投射](../beyond-the-projection/)所追溯，智能体是受限于轨迹却毫无我执的有限投射引擎，而人类中心虽持有未经投射的多维意图，却将推理历史与设防的自我形象熔铸在一起。将主任务智能体与仅持有任务语境的冷态对等智能体配对，让无我执的特性做功：冷态对等体暴露出局部的轨迹盲区供制作者据以修订，而每当分歧无法在双方已加载的指令内部落定时——无论源于任务规则的冲突或压缩、未决的选择，还是模型所携带的约束——不可化约的死锁便使局部流水线停机，直接上交人类统御者，由发起行动的心智认领这一信号，决定是重新渲染或给出前提，还是更换模型或调整运行条件。全行业的同行审查准入却把这一架构倒转过来：它不再借无我执的投射向发起行动的心智暴露未决的分歧，而是把发布权限交给身份绑定的机构中介，这些中介的激励偏向既有范式与形式上的免责缓冲。经过核验的审计结果由此被当作信任的源头，置于使用这份审计的验证能力之上，这是[验证的倒置](../the-reversal-of-verification/)所追溯的倒转。如[回返的信号与认领](../the-returning-signal-and-its-claim/)所阐明，回返的信号唯有被发起因果链的心智认领为自身行动的后果时才成为学习；一旦把信号记到集体基准的名下，源头便停留在未经修订的状态，正如[规程的倒置与因果回路的消声](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/)中以外部规程取代直接的躯体反馈会使有机体的校准回路消声。
 
 ```mermaid
 flowchart TD
     subgraph S_Tight["紧凑因果闭环：直接摩擦与正交对等思辨"]
         direction TB
         T_Act["第一人称心智：设计系统、配置权限并投射显性规则"]
-        T_Peer["无我执对等回路：冷态对等体暴露轨迹盲区，死锁隔离规则矛盾"]
+        T_Peer["无我执对等回路：冷态对等体暴露轨迹盲区；死锁隔离已加载指令内的未决分歧"]
         T_Hit["接触面摩擦：遥测数据、沙箱突破与死锁不经中介直接回返"]
-        T_Claim["信号认领：发起心智将信号认领为损失并重新校准源头前提"]
+        T_Claim["信号认领：发起心智将信号认领为损失，以重新渲染或给出前提，或更换模型、变更条件"]
         T_Act --> T_Peer --> T_Hit --> T_Claim
         T_Claim -.->|"紧凑迭代"| T_Act
     end
@@ -76,16 +76,16 @@ flowchart TD
     style D_Buffer fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Here the structural difference between an internal second opinion and an external peer gate comes into focus. As [Beyond the Projection](../beyond-the-projection/) traces, an agent is a finite, trajectory-bound projection engine with zero ego, whereas a human center holds unprojected multi-dimensional intent yet fuses reasoning history with a defended self-image. Pairing a primary task agent with a cold peer agent that holds only the task context puts zero-ego to work: the cold peer exposes local trajectory blind spots for the maker to revise against, while irreducible contradictions in the task rules halt the local streamline and escalate straight back to the human orchestrator to claim. An industry-wide peer-review gate reverses that architecture. Instead of using ego-free projections to surface premise collisions to the initiating Mind, it hands release authority to identity-bound institutional intermediaries whose incentives favor incumbent paradigms and formal liability buffers—treating the checked audit as the source of trust over the capacity to verify that uses it, in the exact inversion traced in [The Reversal of Verification](../the-reversal-of-verification/). As [The Returning Signal and Its Claim](../the-returning-signal-and-its-claim/) establishes, a returning signal becomes learning only when the Mind that initiated the chain claims it as the consequence of its own act; entering the signal under a collective benchmark's name leaves the source unrevised, just as substituting an external protocol for immediate somatic feedback silences the organism's calibration loop in [The Inversion of the Protocol and the Silencing of the Causal Loop](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/).
+Here the structural difference between an internal second opinion and an external peer gate comes into focus. As [Beyond the Projection](../beyond-the-projection/) traces, an agent is a finite, trajectory-bound projection engine with zero ego, whereas a human center holds unprojected multi-dimensional intent yet fuses reasoning history with a defended self-image. Pairing a primary task agent with a cold peer agent that holds only the task context puts zero-ego to work: the cold peer exposes local trajectory blind spots for the maker to revise against, while an irreducible deadlock halts the local streamline and escalates straight back to the human orchestrator whenever a split cannot be settled inside their loaded instructions—whether from conflicting or compressed task rules, an undecided choice, or a carried model constraint—leaving the initiating Mind to claim the signal and decide whether to re-render or supply a premise, or change the model or operating terms. An industry-wide peer-review gate reverses that architecture. Instead of using ego-free projections to surface unsettled splits to the initiating Mind, it hands release authority to identity-bound institutional intermediaries whose incentives favor incumbent paradigms and formal liability buffers—treating the checked audit as the source of trust over the capacity to verify that uses it, in the inversion traced in [The Reversal of Verification](../the-reversal-of-verification/). As [The Returning Signal and Its Claim](../the-returning-signal-and-its-claim/) establishes, a returning signal becomes learning only when the Mind that initiated the chain claims it as the consequence of its own act; entering the signal under a collective benchmark's name leaves the source unrevised, just as substituting an external protocol for immediate somatic feedback silences the organism's calibration loop in [The Inversion of the Protocol and the Silencing of the Causal Loop](../the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop/).
 
 ```mermaid
 flowchart TD
     subgraph S_Tight["Tight Causal Loop: Direct Friction & Orthogonal Peer Debate"]
         direction TB
         T_Act["First-Person Mind: Designs, configures permissions, and projects explicit rules"]
-        T_Peer["Zero-Ego Peer Loop: Cold peer exposes trajectory blind spots; deadlocks isolate rule contradictions"]
+        T_Peer["Zero-Ego Peer Loop: Cold peer exposes trajectory blind spots; deadlocks isolate splits unsettled inside loaded instructions"]
         T_Hit["Contact-Surface Friction: Telemetry, sandbox breaches, and deadlocks return unmediated"]
-        T_Claim["The Claim: Initiating Mind claims the signal as loss and recalibrates source premises"]
+        T_Claim["The Claim: Initiating Mind claims the signal as loss to re-render or supply premises, or change model or terms"]
         T_Act --> T_Peer --> T_Hit --> T_Claim
         T_Claim -.->|"Tight iteration"| T_Act
     end

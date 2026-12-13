@@ -92,8 +92,8 @@ flowchart TD
         direction TB
         D1["第一人称统御：掌舵边缘处尚未投射的意图与主权 +1 抉择"]
         D2["无我执的投射：形式模型与对等智能体穷尽推演轨迹"]
-        D3["精准遥测：发射台爆炸与前提死锁隔离出坍缩的维度"]
-        D4["开放融贯：心智向后退一步，重绘框架并认领后果"]
+        D3["精准遥测：发射台爆炸暴露未建模的摩擦；对等体死锁显露已加载指令无法落定的分歧"]
+        D4["开放融贯：心智向后退一步，重绘框架、给出前提或变更条件，并认领后果"]
         D1 --> D2 --> D3 --> D4
     end
     S4 ==>|"将位置从实体化的定律归还给鲜活心智"| D1
@@ -125,8 +125,8 @@ flowchart TD
         direction TB
         D1["First-Person Orchestration: Unprojected intent and sovereign +1 choice at the steering edge"]
         D2["Ego-Free Projections: Formal models and peer agents exhaust deductive trajectories"]
-        D3["Surgical Telemetry: Pad explosions and premise deadlocks isolate collapsed axes"]
-        D4["Open Coherence: The Mind steps back, re-renders the frame, and claims the consequence"]
+        D3["Surgical Telemetry: Pad explosions expose unmodeled friction; peer deadlocks surface splits loaded instructions cannot settle"]
+        D4["Open Coherence: The Mind steps back to re-render the frame, supply premises, or change terms, and claims the consequence"]
         D1 --> D2 --> D3 --> D4
     end
     S4 ==>|"Restoring locus from reified law to the living Mind"| D1
@@ -142,9 +142,9 @@ flowchart TD
     style D4 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-当工程师把形式物理学实体化为外部的主权定律，或指望自动化智能体框架接管统御并吸纳责任——即[任务的移交与后果的不可让渡](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)所剖析的退位——这两种做法都在重复同一个范畴谬误：它们空出了驾驶位，指望由有限的投射去统治开放的现实。反过来，当人类心智留在掌舵边缘担任统御者，并在正交的流线上配对无我执的投射时，物理试飞与多智能体对等辩论便都能充当精准的诊断工具。正如主任务智能体与冷态对等智能体之间不可化约的死锁，会暴露出人类架构师的规则在哪个具体坐标上把两个正交维度压缩到了同一根轴上，火箭在发射台上的解体，也会暴露出既有数学模型在哪个具体坐标上遗漏了鲜活的自由度。
+当工程师把形式物理学实体化为外部的主权定律，或指望自动化智能体框架接管统御并吸纳责任——即[任务的移交与后果的不可让渡](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)所剖析的退位——这两种做法都在重复同一个范畴谬误：它们空出了驾驶位，指望由有限的投射去统治开放的现实。反过来，当人类心智留在掌舵边缘担任统御者，并在正交的流线上配对无我执的投射时，物理试飞与多智能体对等辩论便都能充当精准的诊断工具。正如主任务智能体与冷态对等智能体之间不可化约的死锁，会显露出已加载指令无法落定的分歧——无论源于规则对正交坐标轴的压缩、未决的选择，还是模型所携带的约束——火箭在发射台上的解体，也会暴露出既有数学模型在何处遗漏了鲜活的自由度。两种投射都无法从内部化解这一断裂；它们都将尚未落定的边界交还给边缘处的心智，由其重绘框架、给出前提，抑或更换模型或调整运行条件。
 
-When an engineer reifies formal physics into an external sovereign law, or expects an automated agent harness to take over orchestration and absorb accountability—the abdication dissected in [The Delegation of the Task and the Inalienability of Consequences](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)—both moves repeat the same category error: they vacate the driver's seat and expect a finite projection to govern open reality. Conversely, when the human Mind remains the orchestrator at the steering edge and pairs ego-free projections across orthogonal streamlines, both physical test flights and multi-agent peer debates serve as surgical diagnostic instruments. Just as an irreducible deadlock between a primary task agent and a cold peer exposes the exact coordinate where the human architect's rules compressed two orthogonal dimensions onto a single axis, a rocket breaking up on the pad exposes the exact coordinate where the prior mathematical model omitted a live degree of freedom.
+When an engineer reifies formal physics into an external sovereign law, or expects an automated agent harness to take over orchestration and absorb accountability—the abdication dissected in [The Delegation of the Task and the Inalienability of Consequences](../the-delegation-of-the-task-and-the-inalienability-of-consequences/)—both moves repeat the same category error: they vacate the driver's seat and expect a finite projection to govern open reality. Conversely, when the human Mind remains the orchestrator at the steering edge and pairs ego-free projections across orthogonal streamlines, both physical test flights and multi-agent peer debates serve as surgical diagnostic instruments. Just as an irreducible deadlock between a primary task agent and a cold peer surfaces a split their loaded instructions cannot settle—whether from compressed orthogonal axes in the rules, an undecided choice, or a carried model constraint—a rocket breaking up on the pad exposes where the prior mathematical model omitted a live degree of freedom. Neither projection resolves the break from inside; both return the unsettled boundary to the Mind at the edge to re-render the frame, supply a premise, or change the model or operating terms.
 
 在驾驶位上，黑板上的方程与智能体框架都被认清是为行动而采纳的暂行假说。当接触面上登记下破裂时，传回的摩擦便被认领为提升内在融贯的材料；正如[开放即一致](../openness-is-consistency/)所阐明的，力量在于心智拒绝围绕冻结的模型锁死自身的递归回折，转而把每一次与未建模现实的相撞当作损失信号，借以消解内部矛盾，并退后一步进入更高维度的综合。每一次抉择的代价始终锁定在点火起飞并掌舵回路的第一人称中心身上，而将形式模型实体化为独立的主权者，正是[无法逃逸的心智视界](../one-cannot-escape-ones-own-mind/)所追溯的自我封闭式坍缩。物理学是在未建模的现实中开路时握在手里的一把刀，在每一次相撞中得到打磨与重新校准；若定律果真从外部统治一切，主体性就必须从纸面规则中涌现出来，而[主体性不曾涌现](../agency-does-not-arise/)早已表明这无从发生。
 
