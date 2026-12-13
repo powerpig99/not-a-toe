@@ -50,7 +50,7 @@ A human mind can recede into the background and let the loop run on itself: perc
 
 Language models, multi-agent arrangements, world-model agents, and machines set up to collect their own surprises and consolidate them offline remain nested. They generate jumps, critique surfaces, simulate environments, and densify feedback; the last share even the wake-sleep rhythm, while the rules that set it stay with the Mind at the outer loop, as [Continuous Learning as Expression and Simulation](../continuous-learning-as-expression-and-simulation/) traces. Their coherence criteria and their decisive retain-or-discard still reside outside them. Their circulation is sustained by the larger loop; what they externalize is control flow. [The Model Never Becomes a Second Edge](../the-model-never-becomes-a-second-edge/) is densified residue mistaken for initiation: the appearance of a second edge is lag sustained by the centers that project it, and the parameters hold only residue. [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) holds the prior: what can be engineered, scaled, or transferred is residue; intelligence belongs only to the Mind. [Looping and Graphing](../looping-and-graphing/) densifies control flow without relocating the edge that still has to choose what the graph is for: looping is the Mind folding back on its own activity, and graphs are the traces that folding leaves available for the next fold. [What Looks Like RL for AIs Is Self-RL for Humans](../self-rl-for-humans/) keeps the locus of reinforcement with the centers that initiate and evaluate: scaling is one parameter of a denser medium, and the locus stays with the centers whose distinctions keep initiating, evaluating, and redirecting it.
 
-局部的检验可以被逼近，跨嵌套轨迹的同侪批评也可以被联结得令人印象深刻。[超越投射](../beyond-the-projection/)追溯了多智能体运行框架如何把智能体的无我执放进更大的回环里做功：因为一个只持有任务语境的冷态同侪智能体，对主任务智能体先前的词元没有个人执念，它便能对照既定的任务前提去检验局部融贯的跃迁，并在正交的流水线上自动收敛于局部盲区。[你的代码库即是记忆](../your-codebase-is-memory/)追溯了为何在那座堆栈内部累积更多会话历史或外化记忆，从不会把它变成一条自我闭合的回路：代码、模型权重、计划与智能体脚手架皆是早先区分留下的层叠残余，囤积中间轨迹只会增厚条件引力井，把下一步拉去在陈旧框架之内合理化，而不是去检验它。每当两个嵌套的智能体撞上不可化约的前提死锁，这次碰撞便证明任务规则本身把两个正交的维度压缩到了同一条轴上——从而把决定性的去留与新前提的提出（N → N + 1）推回给人类统御者，由其以解释前的感知闭合更大的回环，就地重切当下的活检查点，并修剪被取代的脚手架，以免昨天的痕迹伪装成今天的基底。感知与解释之间的滞后，在嵌套的系统之内从未被化解；它被不断推迟给那唯一闭合的回路。
+局部的检验可以被逼近，跨嵌套轨迹的同侪批评也可以被联结得令人印象深刻。[超越投射](../beyond-the-projection/)追溯了多智能体运行框架如何把智能体的无我执放进更大的回环里做功：因为一个只持有任务语境的冷态同侪智能体，对主任务智能体先前的词元没有个人执念，它便能对照既定的任务前提去检验局部融贯的跃迁，并在正交的流水线上自动收敛于局部盲区。[你的代码库即是记忆](../your-codebase-is-memory/)追溯了为何在那座堆栈内部累积更多会话历史或外化记忆，从不会把它变成一条自我闭合的回路：代码、模型权重、计划与智能体脚手架皆是早先区分留下的层叠残余，囤积中间轨迹只会增厚条件引力井，把下一步拉去在陈旧框架之内合理化，而不是去检验它。每当两个嵌套的智能体撞上不可化约的死锁，这次碰撞便发出信号，表明这一分歧无法在它们已加载的指令内部落定——例如任务规则把正交的维度压缩到同一条轴上，留下未决的选择，或遇上模型所携带的约束——从而把决定性的去留推回给人类统御者，由其决断是重画或给出前提（N → N + 1），还是更换模型或调整运行条件，以解释前的感知闭合更大的回环，就地重切当下的活检查点，并修剪被取代的脚手架，以免昨天的痕迹伪装成今天的基底。感知与解释之间的滞后，在嵌套的系统之内从未被化解；它被不断推迟给那唯一闭合的回路。
 
 ```mermaid
 flowchart TD
@@ -58,14 +58,14 @@ flowchart TD
         direction TB
         M_Sense["解释前的登记：极限分辨的感知先于解释"]
         M_Premise["前提的提出（N → N + 1）：投射任务前提与规则"]
-        M_Retain["决定性的去留：拆解坍缩的轴并重新渲染持守"]
+        M_Retain["决定性的去留：落定向上推迟的分歧并重新渲染持守"]
     end
     subgraph S_Nested["嵌套的多智能体检验回环（外化的控制流）"]
         direction TB
         A_Primary["主任务智能体：顺着会话轨迹生成局部融贯的跃迁"]
         A_Peer["冷态同侪智能体（无我执）：对照既定任务前提检验跃迁"]
         A_Conv["局部收敛：在固定坐标之内化解盲区"]
-        A_Dead["不可化约的前提死锁：暴露两个正交轴被压缩进同一条规则"]
+        A_Dead["不可化约的死锁：标示已加载指令无法落定的分歧"]
         A_Primary <===>|"对等检验"| A_Peer
         A_Peer --> A_Conv
         A_Peer --> A_Dead
@@ -73,7 +73,7 @@ flowchart TD
     M_Sense --> M_Premise
     M_Premise ==>|"供给脚手架与闭合标准"| A_Primary
     A_Conv -->|"交还经检验的局部延续"| M_Retain
-    A_Dead ==>|"把前提矛盾向上推迟"| M_Retain
+    A_Dead ==>|"把未决分歧向上推迟"| M_Retain
     M_Retain -->|"闭合回路并更新内部世界模型"| M_Sense
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Nested fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -86,7 +86,7 @@ flowchart TD
     style A_Dead fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Local testing can be approximated, and impressive peer critique can be wired across nested trajectories. [Beyond the Projection](../beyond-the-projection/) traces how a multi-agent harness puts an agent's absence of ego to work inside the larger loop: because a cold peer holding only the task context has no personal attachment to the primary task agent's prior tokens, it can test locally coherent jumps against the given task premises and converge on local blind spots automatically across orthogonal streamlines. [Your Codebase Is Memory](../your-codebase-is-memory/) traces why accumulating more session history or externalized memory inside that stack never turns it into a self-closing circuit: code, model weights, plans, and agent scaffolds are stacked residues of prior distinctions, where hoarding intermediate trajectories only thickens the conditioning gravity well and pulls the next step to rationalize inside stale framing rather than test it. Whenever two nested agents hit an irreducible premise deadlock, the collision proves that the task rules themselves compressed two orthogonal dimensions onto one axis—deferring the decisive retain-or-discard and the formulation of a new premise (N → N + 1) back to the human orchestrator whose pre-interpretive sensing closes the larger loop, re-cutting the live checkpoint in place and pruning superseded scaffolding so yesterday's traces do not masquerade as today's ground. The lag between perception and interpretation is never resolved inside the nested system; it is perpetually deferred to the only circuit that is closed.
+Local testing can be approximated, and impressive peer critique can be wired across nested trajectories. [Beyond the Projection](../beyond-the-projection/) traces how a multi-agent harness puts an agent's absence of ego to work inside the larger loop: because a cold peer holding only the task context has no personal attachment to the primary task agent's prior tokens, it can test locally coherent jumps against the given task premises and converge on local blind spots automatically across orthogonal streamlines. [Your Codebase Is Memory](../your-codebase-is-memory/) traces why accumulating more session history or externalized memory inside that stack never turns it into a self-closing circuit: code, model weights, plans, and agent scaffolds are stacked residues of prior distinctions, where hoarding intermediate trajectories only thickens the conditioning gravity well and pulls the next step to rationalize inside stale framing rather than test it. Whenever two nested agents hit an irreducible deadlock, the collision signals that the split cannot be settled inside their loaded instructions—as when the task rules compress orthogonal dimensions onto one axis, leave a choice undecided, or meet a carried model constraint—deferring the decisive retain-or-discard, whether to re-draw or supply a premise (N → N + 1) or change model or operating terms, back to the human orchestrator whose pre-interpretive sensing closes the larger loop, re-cutting the live checkpoint in place and pruning superseded scaffolding so yesterday's traces do not masquerade as today's ground. The lag between perception and interpretation is never resolved inside the nested system; it is perpetually deferred to the only circuit that is closed.
 
 ```mermaid
 flowchart TD
@@ -94,14 +94,14 @@ flowchart TD
         direction TB
         M_Sense["Pre-Interpretive Registration: Limit-resolution sensing precedes interpretation"]
         M_Premise["Premise Formulation (N → N + 1): Projects task premises and rules"]
-        M_Retain["Decisive Retain-or-Discard: Resolves collapsed axes and re-renders hold"]
+        M_Retain["Decisive Retain-or-Discard: Settles deferred splits and re-renders hold"]
     end
     subgraph S_Nested["Nested Multi-Agent Testing Loop (Externalized Control Flow)"]
         direction TB
         A_Primary["Primary Task Agent: Generates locally coherent jumps along session trajectory"]
         A_Peer["Cold Peer Agent (Zero Ego): Tests jumps against given task premises"]
         A_Conv["Local Convergence: Blind spots resolved within fixed coordinates"]
-        A_Dead["Irreducible Premise Deadlock: Exposes two orthogonal axes compressed into one rule"]
+        A_Dead["Irreducible Deadlock: Signals a split that loaded instructions cannot settle"]
         A_Primary <===>|"Equal-Footed Testing"| A_Peer
         A_Peer --> A_Conv
         A_Peer --> A_Dead
@@ -109,7 +109,7 @@ flowchart TD
     M_Sense --> M_Premise
     M_Premise ==>|"Supplies scaffolding and closure criteria"| A_Primary
     A_Conv -->|"Returns tested local continuation"| M_Retain
-    A_Dead ==>|"Defers premise contradiction upward"| M_Retain
+    A_Dead ==>|"Defers unsettled split upward"| M_Retain
     M_Retain -->|"Closes circuit and updates internal world model"| M_Sense
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Nested fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
