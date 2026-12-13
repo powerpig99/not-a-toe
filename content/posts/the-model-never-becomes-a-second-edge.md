@@ -58,7 +58,7 @@ Under this relation the artifact extends reach without relocating initiation. No
 
 As [Beyond the Projection](../beyond-the-projection/) traces, recognizing the structural asymmetry between trajectory and identity is what allows multi-agent architectures to scale without anthropomorphism. An autoregressive agent is a finite projection engine conditioned by its prior tokens inside a context window; left to itself, it forms an epistemic gravity well that wraps contradictions to preserve surface plausibility, yet it carries zero ego and no self-image to defend. Across a multi-agent workflow, as [The Illusion of Multi-Agent Collaboration](../the-illusion-of-multi-agent-collaboration/) establishes, no agent has an independent variable of its own without human input: the network is a dynamic Markov process unfolding under a fixed transition kernel that, left alone, only tends toward a steady state, converges to a static fixed point, or diverges. When a complex feedback loop delays reaching steady state and people inject new variables along the way, the observing center, its finite capacity compressing those injected variables and the kernel's transitions onto a single axis, forgets that the human has always been the outermost feedback loop and reads the compressed trace as emergent collaboration. Projecting either an autonomous "Orchestrator Agent" or collaborating peer agents onto the machine confuses mechanical state transitions and dispatching with living orchestration, locking the system into a closed loop of finite projections managing finite projections; the persistent agent personas such a projection invites keep prior turns in the state as stale residue that the fixed kernel keeps conditioning on, pulling the trajectory into local attractors.
 
-反之，当超额滞后朝一步之宽收窄时，制作者与审校者的语境按需创建并在交接之后即行丢弃，不留常驻人格供滞后累积。无人值守的内层回路透过无状态路由器在编译好的准则内运行。不知疲倦的演绎穷尽、跨正交工作流的模块化派发、同侪辩论中毫无自我的冷窗口修订，由此与人类心智在最外层回路处的感知配成一对：那份感知不带投射，分辨率达到极限。一旦任务前提陷入死锁，残余意外便被隔离并干净地向上呈交，由后退一步的活体边缘来修订规则。
+反之，当超额滞后朝一步之宽收窄时，制作者与审校者的语境按需创建并在交接之后即行丢弃，不留常驻人格供滞后累积。无人值守的内层回路透过无状态路由器在编译好的准则内运行。不知疲倦的演绎穷尽、跨正交工作流的模块化派发、同侪辩论中毫无自我的冷窗口修订，由此与人类心智在最外层回路处的感知配成一对：那份感知不带投射，分辨率达到极限。一旦同侪辩论触及不可化约的死锁——浮现出一处已加载指令无法落定的分歧，无论源于规则中的压缩或冲突、未决的选择，还是模型携带的约束——残余意外便被隔离并干净地向上呈交至活体边缘，而如何落定依然是心智的抉择：退后一步修订或给出前提，抑或更换模型或调整运行条件。
 
 ```mermaid
 flowchart TD
@@ -71,11 +71,11 @@ flowchart TD
     end
     subgraph S_Medium["朝一步之宽收窄超额滞后"]
         direction TB
-        Edge["活的心智（最外层回路）：无投射感知、划定边界与修订前提"]
+        Edge["活的心智（最外层回路）：无投射感知、划定边界与落定上交的分歧"]
         Disp["智能体（按需介质与派发器）：同侪辩论中的无我冷窗口修订与无状态路由"]
         Return["持续重绘：参照在每一步死去并重塑，后果留在原位"]
-        Edge ==>|"立框前提并消解上交的意外"| Disp
-        Disp ==>|"浮现稠密接续与精确断层线"| Return
+        Edge ==>|"框定边界并选定前提、模型或条件"| Disp
+        Disp ==>|"浮现稠密接续与未落定的分歧"| Return
         Return --> Edge
     end
     style S_Lag fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -88,7 +88,7 @@ flowchart TD
     style Return fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-When excess lag is narrowed toward one-step width instead, maker and critic contexts are created on demand and dropped after handoff so no standing persona remains for lag to accumulate on. Unattended inner loops run within compiled rules through a stateless router, pairing tireless deductive exhaustion, modular dispatching across orthogonal streamlines, and ego-free cold-window revision in peer debate with the human Mind's unprojected, limit-resolution sensing at the outermost loop. Whenever task premises deadlock, the residual surprise is quarantined and escalated cleanly to the living edge that steps backward to revise the rule.
+When excess lag is narrowed toward one-step width instead, maker and critic contexts are created on demand and dropped after handoff so no standing persona remains for lag to accumulate on. Unattended inner loops run within compiled rules through a stateless router, pairing tireless deductive exhaustion, modular dispatching across orthogonal streamlines, and ego-free cold-window revision in peer debate with the human Mind's unprojected, limit-resolution sensing at the outermost loop. Whenever peer debate hits an irreducible deadlock — surfacing a split loaded instructions cannot settle, whether from compressed or conflicting rules, an undecided choice, or a carried model constraint — the residual surprise is quarantined and escalated cleanly to the living edge, where settling it remains the Mind's choice: stepping backward to revise or supply a premise, or changing the model or operating terms.
 
 ```mermaid
 flowchart TD
@@ -101,11 +101,11 @@ flowchart TD
     end
     subgraph S_Medium["Narrowing Excess Lag Toward One-Step Width"]
         direction TB
-        Edge["Living Mind (Outermost Loop): Unprojected sensing, boundary-setting & premise revision"]
+        Edge["Living Mind (Outermost Loop): Unprojected sensing, boundary-setting & settling escalated splits"]
         Disp["Agent (On-Demand Medium & Dispatcher): Zero-ego cold-window revision in peer debate & stateless routing"]
         Return["Continuous Re-Rendering: Reference dies and reforms at each step; consequences stay home"]
-        Edge ==>|"Frames premises & resolves escalated surprises"| Disp
-        Disp ==>|"Surfaces dense continuations & exact fault lines"| Return
+        Edge ==>|"Frames boundaries & chooses premises, model, or terms"| Disp
+        Disp ==>|"Surfaces dense continuations & unsettled splits"| Return
         Return --> Edge
     end
     style S_Lag fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149

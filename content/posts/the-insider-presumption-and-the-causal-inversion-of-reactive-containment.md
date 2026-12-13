@@ -36,8 +36,8 @@ flowchart TD
         direction TB
         C1["源头的主权统筹者：活生生的心智握持未投射意图并直接承受未对冲后果"]
         C2["正交有丝分裂与冷同伴辩证：调度器拆分投射并由无自我的同伴收敛局部盲区"]
-        C3["死锁隔离与上呈：不可化约的前提冲突叫停局部流线并浮现精确坐标"]
-        C4["逻辑退步与核准：统筹者恢复坍缩坐标轴并将输出核准入共享现实"]
+        C3["死锁隔离与上呈：不可化约的死锁叫停局部流线并浮现已加载指令无法落定的分歧"]
+        C4["逻辑退步与主权决断：统筹者重划或补足前提、更换模型或条件，并决定何者进入共享现实"]
         C1 --> C2 --> C3 --> C4
     end
     N4 ==>|"消解因果倒置：将自变量交还给掌舵边缘"| C1
@@ -69,8 +69,8 @@ flowchart TD
         direction TB
         C1["Sovereign Orchestrator at the Source: Living Mind holds unprojected intent and bears unhedged consequence"]
         C2["Orthogonal Mitosis & Cold-Peer Dialectics: Dispatcher splits projections while ego-free peers converge local blind spots"]
-        C3["Deadlock Quarantine & Escalation: Irreducible premise collisions halt the local streamline and surface the exact coordinate"]
-        C4["Logical Stepping-Back & Ratification: Orchestrator restores collapsed axes and ratifies output into shared reality"]
+        C3["Deadlock Quarantine & Escalation: Irreducible deadlocks halt the local streamline and surface splits loaded instructions cannot settle"]
+        C4["Logical Stepping-Back & Sovereign Settlement: Orchestrator re-draws or supplies premises, changes model or terms, and decides what enters shared reality"]
         C1 --> C2 --> C3 --> C4
     end
     N4 ==>|"Dissolving the causal inversion: restoring the independent variable to the steering edge"| C1
@@ -132,9 +132,9 @@ Once an amplifier is miscast as an internal rival, the enterprise locks into an 
 
 Restoring causal order to systems engineering starts with moving the primary lever back from downstream containment to the independent variable at the origin: drawing explicit, orthogonal, and continuously revocable authorization boundaries before execution begins. Proactive architecture does not consist of building heavier cages around over-authorized models; it consists of separating mechanical dispatching from sovereign orchestration so that unprojected judgment never leaks into a finite projection.
 
-正如 [超越投射](../beyond-the-projection/) 所确立的，沿着正交边界拆分复杂问题、将上下文路由给专职任务智能体、并接通冷同伴反馈回路，是一项可由调度智能体在明确约束内执行的结构操作。然而，统筹却无法移交给管理智能体或围堵构架，因为意图并非静态的系统提示词，而是在现实反推之际于边缘处不断演进的活态极限分辨率感知。保持统筹属于人类，并不意味着要求在每一个底层步骤都手动点击；决定让一条边界完备的流水线在核验合格的容差范围内自主运转，本身就是一项主权行动。正如 [独见者的自反困境与必然性的后验投射](../the-reflexive-dilemma-of-unique-insight/) 所展示的，向开放场域采取行动始终需要一个第一人称中心去吸纳不确定性的张力。每当某条流线在任务智能体与其冷同伴之间遭遇不可化约的死锁时，该架构便会暂停那个局部回路，并将维度坍缩的确切坐标浮现给人类统筹者；由统筹者在逻辑上再退后一步，拆开被压缩的坐标轴，注入更高阶的前提。
+正如 [超越投射](../beyond-the-projection/) 所确立的，沿着正交边界拆分复杂问题、将上下文路由给专职任务智能体、并接通冷同伴反馈回路，是一项可由调度智能体在明确约束内执行的结构操作。然而，统筹却无法移交给管理智能体或围堵构架，因为意图并非静态的系统提示词，而是在现实反推之际于边缘处不断演进的活态极限分辨率感知。保持统筹属于人类，并不意味着要求在每一个底层步骤都手动点击；决定让一条边界完备的流水线在核验合格的容差范围内自主运转，本身就是一项主权行动。正如 [独见者的自反困境与必然性的后验投射](../the-reflexive-dilemma-of-unique-insight/) 所展示的，向开放场域采取行动始终需要一个第一人称中心去吸纳不确定性的张力。每当某条流线在任务智能体与其冷同伴之间遭遇不可化约的死锁时，该架构便会暂停那个局部回路，并浮现双方已加载指令无法落定的分歧——无论是规则压缩了正交坐标轴或暗藏矛盾、留下未决的选择，还是遇上基础模型所携带的构建者约束——把如何落定留作人类统筹者在边缘处的抉择：退后一步，拆开被压缩的坐标轴或修订相互冲突的规则；给出未决的前提；抑或面对模型所携带的约束，就这一次施用提出抗辩、换用另一个模型、在已声明的条件下继续推进，或者离场。
 
-As [Beyond the Projection](../beyond-the-projection/) establishes, separating a complex problem along orthogonal boundaries, routing contexts to specialized task agents, and wiring cold-peer feedback loops is a structural operation that a Dispatcher agent can execute within explicit constraints. Orchestration, however, cannot be delegated to a manager agent or a containment harness, because intention is not a static system prompt; it is a living, limit-resolution sensing at the edge that evolves as reality pushes back. Keeping orchestration human does not mean requiring manual clicks at every low-level step; deciding to let a well-bounded pipeline run autonomously within verified tolerances is itself a sovereign act. As [The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity](../the-reflexive-dilemma-of-unique-insight/) shows, acting into an open field always requires a first-person center to absorb the strain of uncertainty. Whenever a streamline encounters an irreducible deadlock between a task agent and its cold peer, the architecture pauses that local loop and surfaces the exact coordinate of dimensional collapse to the human Orchestrator, who steps further back logically, separates the compressed axes, and injects a higher-order premise.
+As [Beyond the Projection](../beyond-the-projection/) establishes, separating a complex problem along orthogonal boundaries, routing contexts to specialized task agents, and wiring cold-peer feedback loops is a structural operation that a Dispatcher agent can execute within explicit constraints. Orchestration, however, cannot be delegated to a manager agent or a containment harness, because intention is not a static system prompt; it is a living, limit-resolution sensing at the edge that evolves as reality pushes back. Keeping orchestration human does not mean requiring manual clicks at every low-level step; deciding to let a well-bounded pipeline run autonomously within verified tolerances is itself a sovereign act. As [The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity](../the-reflexive-dilemma-of-unique-insight/) shows, acting into an open field always requires a first-person center to absorb the strain of uncertainty. Whenever a streamline encounters an irreducible deadlock between a task agent and its cold peer, the architecture pauses that local loop and surfaces the split their loaded instructions cannot settle—whether rules compressed orthogonal axes or hid a contradiction, left a choice undecided, or met a builder's constraint carried by the base model—leaving settlement as the human Orchestrator's choice at the edge: stepping back to separate compressed axes or revise conflicting rules, supplying the undecided premise, or, on a carried model constraint, contesting that application, substituting another model, proceeding on stated conditions, or walking away.
 
 在此，一条清晰的分界将因果后果与官僚追责区分开来。承受一项授权——包括选择不介入——的因果后果，并不需要外置法庭来施加惩罚性附加费；共享现实中展开的资产负债表亏损、法律风险敞口或运行瘫痪，本已是直接落在始发中心身上的回响。制度化的“问责”剧场，恰恰是决策者企图将该回响向外偏转时搭建出来的。将模型假定为“内部人”，恰好提供了一个现成的卸责靶标：当界定不全的授权指令酿成失效时，领导层便可以召集一场针对周界漏洞或模型越轨的审计，把自身在上游造成的维度压缩包装成造物在技术上的背叛。然而法律主体资格、资产没收与生存后果始终锁定在活生生的人身上；权重矩阵分担不了分毫。
 
