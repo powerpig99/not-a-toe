@@ -36,9 +36,9 @@ Looping is the Mind folding back upon its own activity. Distinctions, consequenc
 
 At each center, this is recursive self-reinforcement: distinguish, act, register return, strengthen or revise, and distinguish again. Interpretation in hindsight is not a late commentary layered onto a finished process. It is further looping—the edge re-entering what observation already holds one step behind, and altering the conditions for what can occur next. Every fold re-enters what has already occurred. Continuity through discrete acts is this re-entry, not a series of disconnected events glued together from outside.
 
-回环是回环的一部分。没有任何身处永久外部的外层回环在监督内层回环。嵌套与并行的折叠跨越众多中心仍是同一个活动。看似包含着子回环的回环，实则是心智将自身先前的折叠持握为下一次区分的素材。当这种回环外化为多智能体执行时，[超越投射](../beyond-the-projection/)追溯了它为何奏效：它尊重受轨迹绑定的智能体与受身份绑定的人类中心之间的结构性非对称。主任务智能体与无会话历史的全新冷启动对等体在平权地位上辩论，冷启动对等体暴露出制作者沿轨迹推进时掠过的局部盲区，制作者无需防卫任何自我形象，直接修改磁盘上的制品，供对等体在全新语境中核验。任何无法在该框架内部消解的前提死锁，则向上呈交回人类编排者，唯有其未投射的感知能后退一步，综合出更高阶的前提。
+回环是回环的一部分。没有任何身处永久外部的外层回环在监督内层回环。嵌套与并行的折叠跨越众多中心仍是同一个活动。看似包含着子回环的回环，实则是心智将自身先前的折叠持握为下一次区分的素材。当这种回环外化为多智能体执行时，[超越投射](../beyond-the-projection/)追溯了它为何奏效：它尊重受轨迹绑定的智能体与受身份绑定的人类中心之间的结构性非对称。主任务智能体与无会话历史的全新冷启动对等体在平权地位上辩论，冷启动对等体暴露出制作者沿轨迹推进时掠过的局部盲区，制作者无需防卫任何自我形象，直接修改磁盘上的制品，供对等体在全新语境中核验。任何无法在该框架内部落定的不可化约死锁——无论是给定规则压缩了正交轴线、留下未决的选择，还是遇上模型所携带的约束——都会向上呈交回人类编排者，唯有其未投射的感知能后退一步，重切或给出前提，或者更换模型或调整运行条件。
 
-The loop is part of the loop. There is no outer loop that supervises inner ones from a permanent exterior. Nested and parallel folds remain one activity across many centers. What looks like a loop containing loops is the Mind holding its own prior folds as material for the next distinction. When this looping is externalized into multi-agent execution, [Beyond the Projection](../beyond-the-projection/) traces why it works by respecting the structural asymmetry between trajectory-bound agents and the identity-bound human center: a primary task agent and a fresh cold peer without session history debate on equal footing, the cold peer exposing local blind spots the maker's trajectory carried past and the maker, with no self-image to defend, revising the artifact on disk for the peer to verify in a fresh context, while any premise deadlock that cannot be resolved inside that frame escalates back to the human orchestrator whose unprojected sensing alone can step backward and synthesize a higher-order premise.
+The loop is part of the loop. There is no outer loop that supervises inner ones from a permanent exterior. Nested and parallel folds remain one activity across many centers. What looks like a loop containing loops is the Mind holding its own prior folds as material for the next distinction. When this looping is externalized into multi-agent execution, [Beyond the Projection](../beyond-the-projection/) traces why it works by respecting the structural asymmetry between trajectory-bound agents and the identity-bound human center: a primary task agent and a fresh cold peer without session history debate on equal footing, the cold peer exposing local blind spots the maker's trajectory carried past and the maker, with no self-image to defend, revising the artifact on disk for the peer to verify in a fresh context, while any irreducible deadlock that cannot be settled inside that frame—whether the given rules compress orthogonal axes, leave a choice undecided, or meet a carried model constraint—escalates back to the human orchestrator, whose unprojected sensing alone can step backward to re-cut or supply a premise, or change the model or operating terms.
 
 这一向上呈交并不会重新设立某个外层监督者。如[多智能体协作的幻象](../the-illusion-of-multi-agent-collaboration/)所示，那张图里没有任何智能体拥有属于自身的独立变量：冷启动对等体之所以能暴露出制作者遗漏之处，是因为同一套编译好的规则运行在未携带制作者累积轮次的状态之上，而非因为有第二个中心进入了辩论；若无人输入、任其自行运行，整个网络便会在固定的转移核下展开，趋向稳态、静止不动点或发散。人是最外层的反馈回环，但不是作为某个永久的外部席位，而是作为新变量由此进入、未决意外由此返回的移动边缘，这正是本节所追溯的同一重折叠。因此，内层回环按需创建，并在每次核验无误的交接之后即行丢弃，不让任何人格的既有轮次留存下来、增厚为取代这一折叠的局部吸引子。
 
@@ -67,14 +67,14 @@ flowchart TD
     subgraph S_Orch["未投射的活体边缘（编排与先在）"]
         direction TB
         Prior["自我区分的活动：无因、不息的第一人称心智"]
-        Sense["极限分辨率感知：后退一步以消解前提死锁"]
+        Sense["极限分辨率感知：后退一步以落定向上推迟的分歧"]
         Prior --> Sense
     end
     subgraph S_Loop["作为递归折叠的回环（对等辩论执行）"]
         direction TB
         Mitosis["调度器有丝分裂：将过载投射拆分为正交脉络"]
         Debate["平权对等体回环：任务智能体与冷启动对等体暴露盲区"]
-        Deadlock["隔离死锁：给定规则中的隐蔽矛盾被隔离并向上呈交"]
+        Deadlock["隔离死锁：已加载指令无法落定的分歧被隔离并向上呈交"]
         Mitosis --> Debate
         Debate --> Deadlock
     end
@@ -85,7 +85,7 @@ flowchart TD
         Snapshot --> Sleep
     end
     Sense ==>|"投射任务前提与规则"| Mitosis
-    Deadlock -.->|"呈交前提冲突"| Sense
+    Deadlock -.->|"呈交未决分歧"| Sense
     Debate ==>|"铭写收敛痕迹"| Snapshot
     Sleep ==>|"供给重溯后的结构"| Prior
     style S_Orch fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -107,14 +107,14 @@ flowchart TD
     subgraph S_Orch["The Unprojected Living Edge (Orchestration & Prior)"]
         direction TB
         Prior["Self-Distinguishing Activity: Uncaused, unceasing first-person Mind"]
-        Sense["Limit-Resolution Sensing: Steps back to resolve premise deadlocks"]
+        Sense["Limit-Resolution Sensing: Steps back to settle deferred splits"]
         Prior --> Sense
     end
     subgraph S_Loop["Looping as the Recursive Fold (Peer-Debated Execution)"]
         direction TB
         Mitosis["Dispatcher Mitosis: Splits overloaded projections into orthogonal streamlines"]
         Debate["Equal-Footed Peer Loop: Task Agent + fresh cold peer expose blind spots"]
-        Deadlock["Quarantined Deadlock: Hidden contradiction in the given rules isolated & escalated"]
+        Deadlock["Quarantined Deadlock: Split that loaded instructions cannot settle, isolated & escalated"]
         Mitosis --> Debate
         Debate --> Deadlock
     end
@@ -125,7 +125,7 @@ flowchart TD
         Snapshot --> Sleep
     end
     Sense ==>|"Projects task premise & rules"| Mitosis
-    Deadlock -.->|"Escalates premise collision"| Sense
+    Deadlock -.->|"Escalates unsettled split"| Sense
     Debate ==>|"Inscribes converged trace"| Snapshot
     Sleep ==>|"Supplies re-traced structure"| Prior
     style S_Orch fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950

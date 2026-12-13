@@ -62,29 +62,29 @@ The Mind, working through human centers, is the outer loop of self-improvement: 
 
 What presents as a paradox arises within this same process: only an intelligence already engaged in improvement can design systems that show improvement. Once the locus is restored, there is no paradox. The inner loops remain dependent on the outer loop for their objectives, their evaluation criteria, their permission structures, and the final judgment of what counts as progress. That dependence is not a fixed list of functions held in reserve outside the inner loops. Each fold takes a judgment the circuit once had to make live, an objective set, a criterion applied, a verdict on what counted as progress, and folds it back as residue the next inner loop runs on; an evaluation loop inside the harness is such a folded verdict. A run that passes it is shown consistent with the criteria the circuit folded in, and only while those criteria are held; whether those criteria still say what progress is stays open, and taking the pass as the ground that settles it puts trust in the tool's output over the capacity to verify, the inversion [The Reversal of Verification](../the-reversal-of-verification/) traces. What the inner loops depend on, then, is whatever the latest fold left undecided, and folding that remainder in as well is one more act of the same circuit, which closes again on what the new fold leaves open. Trace the nested improvement as it is. When those projections begin to look autonomous, the freeze is to declare a new kind of intelligence; the return is to see that what has appeared is a more powerful mirror of the intelligence that polishes it. [The Density of Judgment](../the-density-of-judgment/) traces the same migration in automated research: each codified run hands its settled choices to the next run's inner loop, and the choices still to be made gather at a perimeter further out.
 
-[没有外部](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/)追溯了会跃迁的嵌套系统：跃迁是局部的延续，它们的连贯标准与决定性的去留，仍在它们之外，在那个更大的回环里。[错把表达当成智能](../mistaking-the-expression-for-the-intelligence/)追溯了循环的一面：递归自我改进的叙事被拿来弥合差距，却已经预先引入了外环，而它声称这个外环要由工具层面的力量日后产生。[回环与成图](../looping-and-graphing/)把回环追溯为心智回折到自身的活动之上，而图是这回折留给下一次回折的痕迹：控制流变密，却不搬走仍需选择图为何而用的那个边缘。[超越投射](../beyond-the-projection/)则在智能体系统内部划开相呼应的调度与统御之界：由于孤立的智能体受自身先前词元的条件制约，会把自己的矛盾包裹进会话轨迹之内，在内环里挣脱这种轨迹偏向，做法是让主任务智能体配对一位只持任务语境而不带会话历史的冷同侪，借用机器没有自我的特性暴露出局部盲区，同时将过载的任务拆分到正交的流线之上。当这两位同侪在一条流线之内撞上不可化约的死锁时，碰撞便暴露出规则本身内部被压缩的前提，交回外环那尚未投射的感知，去补上缺失的正交区分（`N → N + 1`）。[你的代码库即是记忆](../your-codebase-is-memory/)则跨过模型权重、代码库、图谱、计划与专职智能体脚手架，追溯了将那份更密的残余折回技术栈所要求的操作：保留有用的状态，是对当下检查点的重切，而非仓库式的囤积；就地更新鲜活的检查点，修剪被取代的会话日志、暂态工作目录与退役的桥接文件，让昨日的脚手架不致淤积成引力井，把下一段轨迹拖进陈旧的框架。执行上的自主让图在使用之下变密；这份变密作为登记是成立的，却并不由此安上第二个心智。
+[没有外部](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/)追溯了会跃迁的嵌套系统：跃迁是局部的延续，它们的连贯标准与决定性的去留，仍在它们之外，在那个更大的回环里。[错把表达当成智能](../mistaking-the-expression-for-the-intelligence/)追溯了循环的一面：递归自我改进的叙事被拿来弥合差距，却已经预先引入了外环，而它声称这个外环要由工具层面的力量日后产生。[回环与成图](../looping-and-graphing/)把回环追溯为心智回折到自身的活动之上，而图是这回折留给下一次回折的痕迹：控制流变密，却不搬走仍需选择图为何而用的那个边缘。[超越投射](../beyond-the-projection/)则在智能体系统内部划开相呼应的调度与统御之界：由于孤立的智能体受自身先前词元的条件制约，会把自己的矛盾包裹进会话轨迹之内，在内环里挣脱这种轨迹偏向，做法是让主任务智能体配对一位只持任务语境而不带会话历史的冷同侪，借用机器没有自我的特性暴露出局部盲区，同时将过载的任务拆分到正交的流线之上。当这两位同侪在一条流线之内撞上不可化约的死锁时，碰撞便发出信号，表明这一分歧无法在它们已加载的指令内部落定——例如规则把正交的维度压缩到同一条轴上，留下未决的选择，或遇上模型所携带的约束——从而把决断交回外环那尚未投射的感知：是重切或给出前提（`N → N + 1`），还是更换模型或调整运行条件。[你的代码库即是记忆](../your-codebase-is-memory/)则跨过模型权重、代码库、图谱、计划与专职智能体脚手架，追溯了将那份更密的残余折回技术栈所要求的操作：保留有用的状态，是对当下检查点的重切，而非仓库式的囤积；就地更新鲜活的检查点，修剪被取代的会话日志、暂态工作目录与退役的桥接文件，让昨日的脚手架不致淤积成引力井，把下一段轨迹拖进陈旧的框架。执行上的自主让图在使用之下变密；这份变密作为登记是成立的，却并不由此安上第二个心智。
 
 ```mermaid
 flowchart TD
     subgraph S_Outer["心智的外环（自我闭合回路）"]
         direction TB
         O_Intent["发起意图与评估标准：投射明文规则与目标"]
-        O_Revise["前提修订（N → N + 1）：未投射的感知补上正交区分"]
-        O_Revise -->|"更新当前意图与评估标准"| O_Intent
+        O_Revise["外环落定：未投射的感知重切或给出前提（N → N + 1），或更换模型或调整运行条件"]
+        O_Revise -->|"更新意图、标准或运行条件"| O_Intent
     end
     subgraph S_Inner["运行框架的内环（受投射的执行）"]
         direction TB
         I_Split["正交任务拆分：在容量边界内调度专责流线"]
         I_Peer["冷同侪暴露盲区：主智能体与无会话同侪凭无我状态收敛"]
         I_Converge["无我收敛与当下检查点更新：将经核验的状态折入鲜活之图并修剪已被取代的痕迹"]
-        I_Deadlock["不可化约的前提死锁：暴露受投射规则中被压缩的轴"]
+        I_Deadlock["不可化约的死锁：标示已加载指令无法落定的分歧"]
         I_Split --> I_Peer
         I_Peer --> I_Converge
         I_Peer --> I_Deadlock
     end
     O_Intent ==>|"分派目标与约束"| I_Split
     I_Converge ==>|"将更密的残余折回源头"| O_Intent
-    I_Deadlock ==>|"上交规则矛盾"| O_Revise
+    I_Deadlock ==>|"上交未决分歧"| O_Revise
     style S_Outer fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Inner fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style O_Intent fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -95,29 +95,29 @@ flowchart TD
     style I_Deadlock fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-[No Outside](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/) traces nested systems that jump: the jumps are local continuations, and their coherence criteria and decisive retain-or-discard still reside outside them, in the larger loop. [Mistaking the Expression for the Intelligence](../mistaking-the-expression-for-the-intelligence/) traces the circular face: the narrative of recursive self-improvement, offered to close the gap, already imports the outer loop it claims tool-level power will later produce. [Looping and Graphing](../looping-and-graphing/) traces looping as the Mind folding back on its own activity, and graphs as the traces that folding leaves for the next fold: control flow densifies without relocating the edge that still has to choose what the graph is for. [Beyond the Projection](../beyond-the-projection/) draws the corresponding line between dispatching and orchestrating inside agentic systems: because a lone agent is conditioned by its prior tokens and wraps its own contradictions inside its session trajectory, breaking out of that trajectory bias inside an inner loop pairs a primary task agent with a cold peer holding the task context without session history, putting the machine's lack of ego to work to expose local blind spots while splitting overloaded tasks across orthogonal streamlines. When those two peers hit an irreducible deadlock within a streamline, the collision exposes a compressed premise in the rules themselves, returning to the outer loop's unprojected sensing to add the missing orthogonal distinction (`N → N + 1`). [Your Codebase Is Memory](../your-codebase-is-memory/) traces what folding that denser residue back into the stack requires across model weights, codebases, graphs, plans, and specialized agent scaffolds: retaining useful states is present-checkpoint re-cutting rather than warehouse hoarding, where updating the live checkpoint in place and pruning superseded session logs, transient working folders, and retired bridges keeps yesterday's scaffolding from thickening into a gravity well that drags the next trajectory into stale framings. Autonomy of execution densifies the map under use; that densification holds as registration, and it does not install a second Mind.
+[No Outside](../no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind/) traces nested systems that jump: the jumps are local continuations, and their coherence criteria and decisive retain-or-discard still reside outside them, in the larger loop. [Mistaking the Expression for the Intelligence](../mistaking-the-expression-for-the-intelligence/) traces the circular face: the narrative of recursive self-improvement, offered to close the gap, already imports the outer loop it claims tool-level power will later produce. [Looping and Graphing](../looping-and-graphing/) traces looping as the Mind folding back on its own activity, and graphs as the traces that folding leaves for the next fold: control flow densifies without relocating the edge that still has to choose what the graph is for. [Beyond the Projection](../beyond-the-projection/) draws the corresponding line between dispatching and orchestrating inside agentic systems: because a lone agent is conditioned by its prior tokens and wraps its own contradictions inside its session trajectory, breaking out of that trajectory bias inside an inner loop pairs a primary task agent with a cold peer holding the task context without session history, putting the machine's lack of ego to work to expose local blind spots while splitting overloaded tasks across orthogonal streamlines. When those two peers hit an irreducible deadlock within a streamline, the collision signals that the split cannot be settled inside their loaded instructions—as when the rules compress orthogonal dimensions onto one axis, leave a choice undecided, or meet a carried model constraint—returning the call to the outer loop's unprojected sensing, whether to re-cut or supply a premise (`N → N + 1`) or to change model or operating terms. [Your Codebase Is Memory](../your-codebase-is-memory/) traces what folding that denser residue back into the stack requires across model weights, codebases, graphs, plans, and specialized agent scaffolds: retaining useful states is present-checkpoint re-cutting rather than warehouse hoarding, where updating the live checkpoint in place and pruning superseded session logs, transient working folders, and retired bridges keeps yesterday's scaffolding from thickening into a gravity well that drags the next trajectory into stale framings. Autonomy of execution densifies the map under use; that densification holds as registration, and it does not install a second Mind.
 
 ```mermaid
 flowchart TD
     subgraph S_Outer["Outer Loop of the Mind (Self-Closing Circuit)"]
         direction TB
         O_Intent["Initiating Intent & Evaluation Criteria: Projects explicit rules & objectives"]
-        O_Revise["Premise Revision (N → N + 1): Unprojected sensing adds orthogonal distinction"]
-        O_Revise -->|"Updates active intent & evaluation criteria"| O_Intent
+        O_Revise["Outer-Loop Settlement: Unprojected sensing re-cuts or supplies premise (N → N + 1), or changes model or terms"]
+        O_Revise -->|"Updates intent, criteria, or operating terms"| O_Intent
     end
     subgraph S_Inner["Inner Loops of the Harness (Projected Execution)"]
         direction TB
         I_Split["Orthogonal Task Splitting: Routes specialized streamlines under capacity bounds"]
         I_Peer["Cold-Peer Blind-Spot Exposure: Primary agent + session-free peer converge via zero ego"]
         I_Converge["Zero-Ego Convergence & Present-Checkpoint Update: Folds verified states into the live map & prunes superseded traces"]
-        I_Deadlock["Irreducible Premise Deadlock: Exposes compressed axes in the projected rules"]
+        I_Deadlock["Irreducible Deadlock: Signals a split that loaded instructions cannot settle"]
         I_Split --> I_Peer
         I_Peer --> I_Converge
         I_Peer --> I_Deadlock
     end
     O_Intent ==>|"Allocates objectives & constraints"| I_Split
     I_Converge ==>|"Folds denser residue back to source"| O_Intent
-    I_Deadlock ==>|"Escalates rule contradiction"| O_Revise
+    I_Deadlock ==>|"Escalates unsettled split"| O_Revise
     style S_Outer fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Inner fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style O_Intent fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
