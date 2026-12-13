@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-13T20:53:37.931Z",
+    "generated_at": "2026-12-13T21:12:46.343Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -518,7 +518,7 @@
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
       "content/book/economics.md": "f376429a3809",
-      "content/book/index-of-premises.md": "dfd4324c5265",
+      "content/book/index-of-premises.md": "53e520c075f4",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -541,7 +541,7 @@
       "isolated": 0,
       "posts_with_outbound": 507,
       "book_pages": 16,
-      "book_edges": 1993,
+      "book_edges": 2009,
       "posts_reached_by_book": 507
     }
   },
@@ -111917,7 +111917,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "dfd4324c5265",
+        "hash": "53e520c075f4",
         "out_degree": 507
       },
       {
@@ -114039,6 +114039,12 @@
         "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "rel": "collects",
         "label": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-flight-analogy-leaves-the-mind-untouched",
+        "rel": "collects",
+        "label": "飞行的类比碰不到心智 / The Flight Analogy Leaves the Mind Untouched"
       },
       {
         "from": "book:index-of-premises",
@@ -116742,6 +116748,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-mind-as-vector-and-coordinate-system",
+        "rel": "collects",
+        "label": "向量、坐标系与自指心智 / The Mind as Vector and Coordinate System"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "gao-wei-xin-xi-de-li-san-zhe-she",
         "rel": "collects",
         "label": "高维信息的离散折射与认知分层 / The Discrete Refraction of High-Dimensional Information"
@@ -116907,6 +116919,12 @@
         "to": "the-extendable-horizon",
         "rel": "collects",
         "label": "可延展的地平线 / The Extendable Horizon"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-arithmetic-of-the-register",
+        "rel": "collects",
+        "label": "寄存器的算术 / The Arithmetic of the Register"
       },
       {
         "from": "book:index-of-premises",
@@ -117654,6 +117672,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+        "rel": "collects",
+        "label": "凡可言说皆不可言说之产物 / All That Can Be Spoken Is the Product of the Unspeakable"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future",
         "rel": "collects",
         "label": "一个可能的全自动交通未来的非定论预测 / Non-Definitive Forecast of a Possible Fully Autonomous Transportation Future"
@@ -117663,6 +117687,12 @@
         "to": "mistaking-the-expression-for-the-intelligence",
         "rel": "collects",
         "label": "错把表达当成智能 / Mistaking the Expression for the Intelligence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "what-always-listens-cannot-originate",
+        "rel": "collects",
+        "label": "总在倾听者无法发起 / What Always Listens Cannot Originate"
       },
       {
         "from": "book:index-of-premises",
@@ -117819,6 +117849,12 @@
         "to": "information-asymmetry-destroyed-before-locking",
         "rel": "collects",
         "label": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "beyond-the-hundred-trillion-horizon",
+        "rel": "collects",
+        "label": "百万亿地平线之外 / Beyond the Hundred-Trillion Horizon"
       },
       {
         "from": "book:index-of-premises",
@@ -118041,6 +118077,12 @@
         "to": "the-binary-of-egg-and-wall",
         "rel": "collects",
         "label": "鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "evil-as-the-minds-own-creation",
+        "rel": "collects",
+        "label": "恶是心智自己的造物 / Evil as the Mind's Own Creation"
       },
       {
         "from": "book:index-of-premises",
@@ -118521,6 +118563,12 @@
         "to": "what-information-is",
         "rel": "collects",
         "label": "信息是什么 / What Information Is"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+        "rel": "collects",
+        "label": "凡可言说皆不可言说之产物 / All That Can Be Spoken Is the Product of the Unspeakable"
       },
       {
         "from": "book:index-of-premises",
@@ -119238,6 +119286,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-walking-tangent-and-the-stumbling-sphere",
+        "rel": "collects",
+        "label": "切平面的行者与完美球面的踩空者 / The Walking Tangent and the Stumbling Sphere"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-homework-exam-inversion-registers-substitution",
         "rel": "collects",
         "label": "作业与考试的倒置折射出替代效应 / The Homework–Exam Inversion Registers Substitution"
@@ -119436,6 +119490,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "overfitting-as-the-follower-mode",
+        "rel": "collects",
+        "label": "过拟合作为追随者模式 / Overfitting as the Follower Mode"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the_moving_ground",
         "rel": "collects",
         "label": "移动的基底与智能体委派的渐近线 / The Moving Ground"
@@ -119523,6 +119583,12 @@
         "to": "the-causal-overstep-of-observation-and-the-first-person-surplus",
         "rel": "collects",
         "label": "观察的因果僭越与第一人称的收益差 / The Causal Overstep of Observation and the First-Person Surplus"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+        "rel": "collects",
+        "label": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
       },
       {
         "from": "book:index-of-premises",
@@ -120336,6 +120402,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-blind-spot-of-the-frame",
+        "rel": "collects",
+        "label": "框架的盲区 / The Blind Spot of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-closed-loop-of-representation",
         "rel": "collects",
         "label": "表征的闭环 / The Closed Loop of Representation"
@@ -120531,6 +120603,18 @@
         "to": "the-suspension-of-curiosity-toward-those-closest",
         "rel": "collects",
         "label": "对最亲近者好奇的中断 / The Suspension of Curiosity Toward Those Closest"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "evil-as-the-minds-own-creation",
+        "rel": "collects",
+        "label": "恶是心智自己的造物 / Evil as the Mind's Own Creation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "writing-without-the-image",
+        "rel": "collects",
+        "label": "无形象的写作 / Writing Without the Image"
       },
       {
         "from": "book:index-of-premises",
@@ -121467,6 +121551,18 @@
         "to": "the-strongest-belief-of-the-mind",
         "rel": "collects",
         "label": "心智最坚固的信念 / The Strongest Belief of the Mind"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-scaffolding-that-keeps-growing",
+        "rel": "collects",
+        "label": "持续生长的脚手架 / The Scaffolding That Keeps Growing"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "writing-without-the-image",
+        "rel": "collects",
+        "label": "无形象的写作 / Writing Without the Image"
       },
       {
         "from": "book:index-of-premises",
