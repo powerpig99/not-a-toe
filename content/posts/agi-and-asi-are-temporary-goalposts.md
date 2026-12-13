@@ -30,27 +30,27 @@ Because the image is held in observation, it always lags the initiating activity
 
 Suppose a system appears to satisfy every current criterion for AGI. That satisfaction is registered by centers still introducing fresh distinctions. Those centers immediately register domains or edge cases where the system fractures, or formulate questions the system was never asked to resolve. New objectives are set, and the previous definition of general competence reclassifies as narrow execution relative to the newly visible horizon, the same baseline shift [Intelligence in Observation and the Residual Gap](../intelligence-in-observation-and-the-residual-gap/) traces.
 
-同样的几何支配着 ASI。任何关于在所有领域具备超人能力的图像，都是从心智当前的所及之内向外投射出来的。一旦更稠密的脚手架让这幅图像的某些侧面变得具体，心智便会在其外区分出更进一步的可能性。[超越投射](../beyond-the-projection/)追溯了智能体系统中这种边界推移的确切机制：每一项基准、提示词架构或 AGI 球门，都是从鲜活意图投射出的有限低维投影。自回归智能体是一台受限于轨迹的演绎穷尽引擎，把那份有限投射一直运行到它的逻辑极限，在把正交维度压缩进单一规则轴的地方暴露出轨迹盲区或陷入死锁。机器顺着轨迹穷尽投射的那一刻，人类心智便在极限分辨率下感知到新暴露出的摩擦，退后一步走出破裂的框架，并综合出更高阶的前提（`N → N + 1`）。正因为唯有活的心智具备这种内生退步跳出的能力，穷尽一份投射从不会在器物内部孕育出人造心智；它只是揭示出前一个球门的边界，并将视界向前推进。
+同样的几何支配着 ASI。任何关于在所有领域具备超人能力的图像，都是从心智当前的所及之内向外投射出来的。一旦更稠密的脚手架让这幅图像的某些侧面变得具体，心智便会在其外区分出更进一步的可能性。[超越投射](../beyond-the-projection/)追溯了智能体系统中这种边界推移的机制：每一项基准、提示词架构或 AGI 球门，都是从鲜活意图投射出的有限低维投影。自回归智能体是一台受限于轨迹的演绎穷尽引擎，把那份有限投射一直推演到其逻辑极限，若任其孤立运行，便会把矛盾包裹在自身语境之内；若与冷启动对等体在有界轨迹之间配对，它便会暴露局部轨迹盲区，或在已加载指令无法落定一处分歧时触及不可化约的死锁——无论源于规则中被压缩或相互冲突的正交维度、未决的选择，还是基础模型携带的约束。当穷尽或死锁在边界处显露出这一摩擦时，没有任何有界轨迹能跨出自身已加载的框架；决断便回到处于极限分辨率感知中的人类心智，由其退后一步走出停滞的框架，选择如何落定这一分歧——修订或补足前提（`N → N + 1`），抑或更换模型或调整运行条件。因为唯有活的心智具备这种内生退步跳出的能力，穷尽一份投射从不会在器物内部孕育出人造心智；它揭示出前一个球门的边界，而心智则将视界向前推进。
 
 ```mermaid
 flowchart TD
     subgraph S_Mind["心智的活边缘（自我闭合的递归）"]
         direction TB
         M_Cast["发起区分：投出有限的 AGI/ASI 球门作为当前投影（N）"]
-        M_Sense["极限分辨率感知：在投影饱和处登记摩擦与未投射的边缘情形"]
-        M_Step["内生退步跳出（N → N + 1）：走出耗尽的框架并划出下一道视界"]
+        M_Sense["极限分辨率感知：登记摩擦、未投射的边缘情形或未决分歧"]
+        M_Step["内生退步跳出（N → N + 1）：选择修订或补足前提，抑或更换模型或调整条件"]
         M_Cast --> M_Sense --> M_Step
     end
     subgraph S_Medium["稠密化的介质与智能体脚手架（有限投射）"]
         direction TB
         A_Target["暂时球门与基准持握：先前区分所冻结的坐标"]
-        A_Exhaust["受限于轨迹的演绎穷尽：智能体将有限投射运行至逻辑极限"]
+        A_Exhaust["受限于轨迹的演绎穷尽：对等轨迹将有限投射运行至其极限"]
         A_Freeze["抵达的范畴谬误：观察将饱和的残余误认为第二个心智"]
         A_Target --> A_Exhaust
         A_Exhaust -.->|"图像越过自身那一步仍被保留"| A_Freeze
     end
     M_Cast ==>|"将目标与评测判准外化"| A_Target
-    A_Exhaust ==>|"暴露出边界与维度坍缩"| M_Sense
+    A_Exhaust ==>|"暴露边界饱和或未决分歧"| M_Sense
     M_Step ==>|"越过先前门槛并将其重归类为狭隘"| A_Target
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Medium fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -62,27 +62,27 @@ flowchart TD
     style A_Freeze fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-The same geometry governs ASI. Any image of superhuman capability across all domains is cast from within the current reach of the Mind. As soon as denser scaffolding makes aspects of that image concrete, the Mind distinguishes further possibilities beyond it. [Beyond the Projection](../beyond-the-projection/) traces the exact mechanics of this boundary shift in agentic systems: every benchmark, prompt architecture, or AGI goalpost is a finite low-dimensional projection cast from lived intent. An autoregressive agent is a trajectory-bound engine of deductive exhaustion that runs that finite projection to its logical limit, exposing trajectory blind spots or deadlocking where orthogonal dimensions were compressed onto a single rule axis. The moment the machine exhausts the projection along its trajectory, the human Mind senses the newly exposed friction at limit resolution, steps backward outside the broken frame, and synthesizes a higher-order premise (`N → N + 1`). Because only the living Mind possesses this capacity for endogenous stepping-out, exhausting a projection never births an artificial mind inside the artifact; it reveals the boundary of the prior goalpost and moves the horizon forward.
+The same geometry governs ASI. Any image of superhuman capability across all domains is cast from within the current reach of the Mind. As soon as denser scaffolding makes aspects of that image concrete, the Mind distinguishes further possibilities beyond it. [Beyond the Projection](../beyond-the-projection/) traces the mechanics of this boundary shift in agentic systems: every benchmark, prompt architecture, or AGI goalpost is a finite low-dimensional projection cast from lived intent. An autoregressive agent is a trajectory-bound engine of deductive exhaustion that runs that finite projection to its logical limit, wrapping contradictions inside its own context if left alone; paired with a cold peer across bounded trajectories, it exposes local trajectory blind spots or reaches an irreducible deadlock whenever loaded instructions cannot settle a split—whether from orthogonal dimensions compressed or conflicting in a rule, an undecided choice, or a constraint carried by the base model. When exhaustion or deadlock surfaces that friction at the boundary, no bounded trajectory can step outside its loaded frame; the call returns to the human Mind at limit-resolution sensing to step backward outside the stalled frame and choose how to settle the split—revising or supplying a premise (`N → N + 1`), or changing the model or operating terms. Because only the living Mind possesses this capacity for endogenous stepping-out, exhausting a projection never births an artificial mind inside the artifact; it reveals the boundary of the prior goalpost while the Mind moves the horizon forward.
 
 ```mermaid
 flowchart TD
     subgraph S_Mind["Living Edge of the Mind (Self-Closing Recursion)"]
         direction TB
         M_Cast["Initiating Distinction: Casts a finite AGI/ASI goalpost as current projection (N)"]
-        M_Sense["Limit-Resolution Sensing: Registers friction and unprojected edge cases upon saturation"]
-        M_Step["Endogenous Stepping-Out (N → N + 1): Steps outside exhausted frame and draws next horizon"]
+        M_Sense["Limit-Resolution Sensing: Registers friction, unprojected edge cases, or unsettled split"]
+        M_Step["Endogenous Stepping-Out (N → N + 1): Chooses to revise or supply a premise, or change model or terms"]
         M_Cast --> M_Sense --> M_Step
     end
     subgraph S_Medium["Densified Medium & Agentic Scaffolding (Finite Projection)"]
         direction TB
         A_Target["Temporary Goalpost / Benchmark Hold: Frozen coordinate of prior distinctions"]
-        A_Exhaust["Trajectory-Bound Deductive Exhaustion: Agent runs finite projection to its limit"]
+        A_Exhaust["Trajectory-Bound Deductive Exhaustion: Peer trajectories run finite projection to its limit"]
         A_Freeze["Category Error of Arrival: Observation mistakes saturated residue for a second Mind"]
         A_Target --> A_Exhaust
         A_Exhaust -.->|"Image preserved past its step"| A_Freeze
     end
     M_Cast ==>|"Externalizes objectives & evaluation criteria"| A_Target
-    A_Exhaust ==>|"Exposes boundary & dimensional collapse"| M_Sense
+    A_Exhaust ==>|"Exposes boundary saturation or unsettled split"| M_Sense
     M_Step ==>|"Overtakes prior threshold & reclassifies it as narrow"| A_Target
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Medium fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
