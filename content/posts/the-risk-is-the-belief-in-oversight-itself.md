@@ -82,7 +82,7 @@ Bayesian updating revises beliefs *within* a frame. While any non-zero prior wei
 
 Once that prior is exempted from re-tracing, every further CAPA report, every affinity-bias correction, and every weak-to-strong redesign is further updating *inside* the freeze. The numbers can improve, yet the frame cannot register its own lag as lag. No frame registers its own framing from inside; that blindness is ordinary, and what freezes is only the claim of exemption.
 
-在第一层之上再架设一层监管，无论是人类审查委员会还是自动化的监督智能体，都解除不了这个极限，因为它只是又一个在自身条件之内更新的框架。自动化的监督者依然是受前序词元条件约束的有限投射，沿着自身的轨迹被牵引，触及不到从未投射进其上下文的意图；审查委员会则把它的推理历史与制度地位带进它所运用的评分规程，而一份它捍卫过的评分规程，它自己就更难重新划出。封闭坐落在哪里，正是[验证的倒置](../the-reversal-of-verification/)所定位的：没有哪份证明、哪个内核、哪套评分规程会自行封闭。封闭是被持守的：心智把检验过的输出当作信任之源，凌驾于运用它去验证的那种能力之上，封闭便由这个心智来维持；而本可定位残余的那种能力，此时正是不再被运用的能力。因此，封闭的单点不是等级结构，而是加在它之上的持守；把等级结构换成另一种形式，并不因此就去掉了持守。[超越投射](../beyond-the-projection/)在器具的形式之内守住这个次序，用平等的对等辩证与局部故障上呈取代等级化的监管：一个不带该会话历史的冷启动对等体暴露出轨迹盲区，主智能体可以据此更新；对等双方之间不可化约的僵局则把隐蔽的前提矛盾隔离出来，交还给活生生的心智的第一人称感知，由心智退后一步，重新渲染破裂的规则。对等辩论若被持守为信任之源，也会以同样的方式倒置；让它保持开放的，是它的最后一步回到它所服务的那种能力，而不是停在它自己的裁定上。
+在第一层之上再架设一层监管，无论是人类审查委员会还是自动化的监督智能体，都解除不了这个极限，因为它只是又一个在自身条件之内更新的框架。自动化的监督者依然是受前序词元条件约束的有限投射，沿着自身的轨迹被牵引，触及不到从未投射进其上下文的意图；审查委员会则把它的推理历史与制度地位带进它所运用的评分规程，而一份它捍卫过的评分规程，它自己就更难重新划出。封闭坐落在哪里，正是[验证的倒置](../the-reversal-of-verification/)所定位的：没有哪份证明、哪个内核、哪套评分规程会自行封闭。封闭是被持守的：心智把检验过的输出当作信任之源，凌驾于运用它去验证的那种能力之上，封闭便由这个心智来维持；而本可定位残余的那种能力，此时正是不再被运用的能力。因此，封闭的单点不是等级结构，而是加在它之上的持守；把等级结构换成另一种形式，并不因此就去掉了持守。[超越投射](../beyond-the-projection/)在器具的形式之内守住这个次序，用平等的对等辩证与局部故障上呈取代等级化的监管：一个不带该会话历史的冷启动对等体暴露出轨迹盲区，主智能体可以据此更新；对等双方之间不可化约的僵局则发出信号，标示出在双方已加载指令之内无法落定的分歧——无论源于规则压缩了正交坐标轴、未决的选择，还是模型所携带的约束——并将这份未决的分歧交还给活生生的心智的第一人称感知，由心智退后一步，决定是重新渲染或给出前提，还是更换模型或调整运行条件。对等辩论若被持守为信任之源，也会以同样的方式倒置；让它保持开放的，是它的最后一步回到它所服务的那种能力，而不是停在它自己的裁定上。
 
 ```mermaid
 flowchart TD
@@ -98,13 +98,13 @@ flowchart TD
         direction TB
         O_Peer["平等的对等辩论：不带会话历史的冷启动对等体暴露局部轨迹盲区"]
         O_Bayes["对等更新：当摩擦源于遗漏的细节时收敛"]
-        O_Dead["局部故障隔离：不可化约的对等僵局隔离出隐蔽的前提矛盾"]
-        O_Mind["第一人称感知：活生生的心智退回未投射的意图并重新渲染框架"]
+        O_Dead["局部故障隔离：不可化约的对等僵局隔离出已加载指令内的未决分歧"]
+        O_Mind["第一人称感知：活生生的心智退回未投射的意图，重新渲染或给出前提，或更换模型、变更条件"]
         O_Peer --> O_Bayes
         O_Peer --> O_Dead --> O_Mind
     end
     C_Blind -.->|"现场摩擦冲破封闭的评分规程"| O_Mind
-    O_Mind ==>|"重新渲染临时工具"| O_Peer
+    O_Mind ==>|"重新渲染框架、给出前提或变更条件"| O_Peer
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style C_Prior fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
@@ -117,7 +117,7 @@ flowchart TD
     style O_Mind fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-A further layer of oversight set above the first, whether a human review committee or an automated supervisor agent, does not lift this limit, since it is one more frame updating inside its own conditions. An automated supervisor remains a finite projection conditioned by prior tokens, drawn along its own trajectory, with no access to intent that was never projected into its context; a review committee carries its reasoning history and its institutional standing into the rubric it applies, and a rubric it has defended becomes harder for it to redraw. Where the closure sits is what [The Reversal of Verification](../the-reversal-of-verification/) locates: no proof, kernel, or rubric closes by itself; closure is held by the Mind that takes a checked output as the source of trust over the capacity that uses it to verify, and the capacity that would locate the residue is then the capacity no longer exercised. The single point of closure is therefore not the hierarchy but the hold kept over it, and replacing the hierarchy with another form does not by itself remove the hold. [Beyond the Projection](../beyond-the-projection/) keeps that order inside the form of the instrument, replacing hierarchical oversight with equal-footed peer dialectics and localized fault escalation: a fresh, cold-start peer without the session history exposes trajectory blind spots the primary agent can update on, and an irreducible deadlock between peers isolates the hidden premise contradiction and returns it to the first-person sensing of the living Mind, which steps back and re-renders the broken rule. Peer debate held as the source of trust would reverse in the same way; what keeps it open is that its last step returns to the capacity it serves rather than resting on its own verdict.
+A further layer of oversight set above the first, whether a human review committee or an automated supervisor agent, does not lift this limit, since it is one more frame updating inside its own conditions. An automated supervisor remains a finite projection conditioned by prior tokens, drawn along its own trajectory, with no access to intent that was never projected into its context; a review committee carries its reasoning history and its institutional standing into the rubric it applies, and a rubric it has defended becomes harder for it to redraw. Where the closure sits is what [The Reversal of Verification](../the-reversal-of-verification/) locates: no proof, kernel, or rubric closes by itself; closure is held by the Mind that takes a checked output as the source of trust over the capacity that uses it to verify, and the capacity that would locate the residue is then the capacity no longer exercised. The single point of closure is therefore not the hierarchy but the hold kept over it, and replacing the hierarchy with another form does not by itself remove the hold. [Beyond the Projection](../beyond-the-projection/) keeps that order inside the form of the instrument, replacing hierarchical oversight with equal-footed peer dialectics and localized fault escalation: a fresh, cold-start peer without the session history exposes trajectory blind spots the primary agent can update on, and an irreducible deadlock between peers signals a split that cannot be settled inside their loaded instructions—whether from rules that compressed orthogonal axes, an undecided choice, or a carried model constraint—returning the unsettled split to the first-person sensing of the living Mind, which steps back to decide whether to re-render or supply a premise, or change the model or operating terms. Peer debate held as the source of trust would reverse in the same way; what keeps it open is that its last step returns to the capacity it serves rather than resting on its own verdict.
 
 ```mermaid
 flowchart TD
@@ -133,13 +133,13 @@ flowchart TD
         direction TB
         O_Peer["Equal-Footed Peer Debate: Cold peer without session history exposes local trajectory blind spots"]
         O_Bayes["Peer Update: Converges when the friction was a missed detail"]
-        O_Dead["Localized Fault Quarantine: Irreducible peer deadlock isolates hidden premise contradiction"]
-        O_Mind["First-Person Sensing: Living Mind steps back into unprojected intent to re-render the frame"]
+        O_Dead["Localized Fault Quarantine: Irreducible peer deadlock isolates an unsettled split inside loaded instructions"]
+        O_Mind["First-Person Sensing: Living Mind steps back into unprojected intent to re-render or supply premises, or change model or terms"]
         O_Peer --> O_Bayes
         O_Peer --> O_Dead --> O_Mind
     end
     C_Blind -.->|"Live friction breaks the sealed rubric"| O_Mind
-    O_Mind ==>|"Re-renders provisional instrument"| O_Peer
+    O_Mind ==>|"Re-renders frame, supplies premise, or changes terms"| O_Peer
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style C_Prior fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc

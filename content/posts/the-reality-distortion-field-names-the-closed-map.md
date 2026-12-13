@@ -44,7 +44,7 @@ A current map of constraints, held under load, passes for the territory of the p
 
 [Openness Is Consistency](../openness-is-consistency/) names the demand that produces the surface contradiction. Force a finite map to ground what only continues, and contradiction multiplies: the flight that could not happen, the product category that could not exist, the booster recovery that could not pay off. The contradiction is not in the outcomes; it is in the demand that the present map seal the field. Keeping the map open does not evade physical friction; it keeps the reference re-rendering as an instrument while irreversible interventions pay the energy cost of testing what holds at contact. Consensus forecasts are provisional residue available for re-tracing, whereas treating them as sealed territory is lag. [The Scaffolding We Forget](../the-scaffolding-we-forget/) is the dual face of that cut: one-step drop-out makes a map usable, while preservation past the step freezes it into lag. [Your Codebase Is Memory](../your-codebase-is-memory/) traces the same hardening across code and artificial memory: when an unpruned codebase or agent history hoards obsolete prior weights, superseded checkpoints, and dead branches instead of re-cutting the present surface, the accumulated residue thickens into a closed map against which a living present rewrite, or any step outside its stale framing, registers as a distortion.
 
-[超越投射](../beyond-the-projection/)追溯了一些器具，它们帮助封闭地图打开，而不触发那套滋生扭曲神话的身份防卫。每一条显式的规则、日程表或可行性模型，都是由活生生的多维意图投下的一道有限低维投射。如果停留在单一的自我强化回路内部，智能体或机构就会在表面合理性之下，把自身的轨迹盲区与维度坍缩一路带往前方。当架构在正交流线上将主任务轨迹与一个不携带会话历史的对等冷审校者配对时，审校者便会暴露出局部盲区，供制作者在不牵动地位依附的情况下修订，而不可化约的死锁则会隔离出先前规则将独立坐标轴压缩为一体的那个坐标。架构本身并不会打开地图；被读作终审的对等裁定，只是又一个封闭的参照。身处统筹边缘的人类心智不把意外碰撞合理化为外部反常或扭曲力场，而是认领返回的摩擦，在逻辑上进一步后退以拆开坍缩的坐标轴，并综合出更高阶的前提。
+[超越投射](../beyond-the-projection/)追溯了一些器具，它们显露封闭地图的限度，而不为那套滋生扭曲神话的身份防卫树立外部对手。每一条显式的规则、日程表或可行性模型，都是由活生生的多维意图投下的一道有限低维投射。如果停留在单一的自我强化回路内部，智能体或机构就会在表面合理性之下，把自身的轨迹盲区与维度坍缩一路带往前方。当架构在正交流线上将主任务轨迹与一个不携带会话历史的对等冷审校者配对时，审校者便会暴露出局部盲区，供制作者在不牵动地位依附的情况下修订，而不可化约的死锁则会隔离出一处它们已加载指令无法落定的分歧——无论是因为先前规则压缩了独立坐标轴或暗藏矛盾、留下未决的选择，还是遇上模型所携带的约束。架构本身并不会打开地图；被读作终审的对等裁定，只是又一个封闭的参照。身处统筹边缘的人类心智不把意外碰撞合理化为外部反常或扭曲力场，而是认领返回的摩擦，退后一步拆开坍缩的坐标轴、给出未决的前提，抑或在执行遇上模型所携带的约束时，对其应用提出抗辩、换用另一个模型或调整运行条件，既无需构建者改变，也无需工作区屈从。
 
 ```mermaid
 flowchart TD
@@ -55,11 +55,11 @@ flowchart TD
         C_Myth["外化的扭曲神话：未入图的结果被合理化为“现实扭曲力场”"]
         C_Fuse --> C_Defend --> C_Myth
     end
-    subgraph S_Dialectics["对等辩证与前提跃升（超越投射）"]
+    subgraph S_Dialectics["对等辩证与向边缘呈报（超越投射）"]
         direction TB
         D_Peer["平等的对等辩论：不带会话历史的冷启动对等体暴露局部轨迹盲区"]
-        D_Deadlock["隔离前提死锁：先前规则中隐含的闭合假设作为精确信号被隔离"]
-        D_StepBack["逻辑后退一步：心智拆解坍缩的坐标轴并综合出更高阶前提"]
+        D_Deadlock["隔离不可化约死锁：已加载指令内部无法落定的分歧作为信号被隔离"]
+        D_StepBack["在边缘退后一步：心智修订或给出前提，抑或更换模型、调整条件"]
         D_Peer --> D_Deadlock --> D_StepBack
     end
     subgraph S_Open["先行者的开放重投射（在活的边缘处掌舵）"]
@@ -70,7 +70,7 @@ flowchart TD
         O_Split --> O_Test --> O_Update
     end
     O_Update -.->|"对照冻结的持守对间隙宽度计分"| C_Defend
-    D_StepBack ==>|"将提炼出的开放前提注入行动"| O_Split
+    D_StepBack ==>|"将更新后的前提或条件送回行动"| O_Split
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Dialectics fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -85,7 +85,7 @@ flowchart TD
     style O_Update fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-[Beyond the Projection](../beyond-the-projection/) traces instruments that help a closed map open without triggering the identity-bound defensiveness that breeds distortion myths. Every explicit rule, schedule, or feasibility model is a finite low-dimensional projection cast from living multi-dimensional intention. Left inside a single self-reinforcing loop, an agent or an institution carries its own trajectory blind spots and dimensional collapses forward under surface plausibility. When an architecture pairs a primary task trajectory with a cold peer critic that carries no session history, across orthogonal streamlines, the critic surfaces local blind spots for the maker to revise without status attachment, while irreducible deadlocks isolate the coordinate where a prior rule compressed independent axes into one. The architecture does not open the map by itself; a peer verdict read as final is one more closed reference. Instead of rationalizing an unexpected collision as an external anomaly or a distortion field, the human Mind at the orchestrating edge claims the returning friction, steps further back logically to separate the collapsed axes, and synthesizes a higher-order premise.
+[Beyond the Projection](../beyond-the-projection/) traces instruments that surface a closed map's limits without setting up an outside rival for the identity-bound defensiveness that breeds distortion myths. Every explicit rule, schedule, or feasibility model is a finite low-dimensional projection cast from living multi-dimensional intention. Left inside a single self-reinforcing loop, an agent or an institution carries its own trajectory blind spots and dimensional collapses forward under surface plausibility. When an architecture pairs a primary task trajectory with a cold peer critic that carries no session history, across orthogonal streamlines, the critic surfaces local blind spots for the maker to revise without status attachment, while an irreducible deadlock isolates a split that their loaded instructions cannot settle—whether because a prior rule compressed independent axes or hid a contradiction, left a choice undecided, or met a carried model constraint. The architecture does not open the map by itself; a peer verdict read as final is one more closed reference. Instead of rationalizing an unexpected collision as an external anomaly or a distortion field, the human Mind at the orchestrating edge claims the returning friction and steps back to separate collapsed axes, supply an undecided premise, or—when execution meets a carried model constraint—contest the application, substitute another model, or adjust operating terms without needing the builder to change or the workspace to yield.
 
 ```mermaid
 flowchart TD
@@ -96,11 +96,11 @@ flowchart TD
         C_Myth["Externalized Distortion Myth: Unmapped outcome rationalized as a 'Reality Distortion Field'"]
         C_Fuse --> C_Defend --> C_Myth
     end
-    subgraph S_Dialectics["Equal-Footed Dialectics & Premise Escalation (Beyond the Projection)"]
+    subgraph S_Dialectics["Equal-Footed Dialectics & Edge Escalation (Beyond the Projection)"]
         direction TB
         D_Peer["Equal-Footed Peer Debate: Cold peer without session history exposes local trajectory blind spots"]
-        D_Deadlock["Isolated Premise Deadlock: Hidden closure in prior rules quarantined as surgical signal"]
-        D_StepBack["Stepping Back Logically: Mind dissolves collapsed axes and synthesizes higher-order premise"]
+        D_Deadlock["Isolated Irreducible Deadlock: Split unsettled inside loaded instructions quarantined as signal"]
+        D_StepBack["Stepping Back at the Edge: Mind revises or supplies premises, or changes model or terms"]
         D_Peer --> D_Deadlock --> D_StepBack
     end
     subgraph S_Open["Pioneer's Open Re-Projection (Steering at the Living Edge)"]
@@ -111,7 +111,7 @@ flowchart TD
         O_Split --> O_Test --> O_Update
     end
     O_Update -.->|"Scores gap width against frozen hold"| C_Defend
-    D_StepBack ==>|"Injects refined open premise into action"| O_Split
+    D_StepBack ==>|"Returns updated premises or terms to action"| O_Split
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Dialectics fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950

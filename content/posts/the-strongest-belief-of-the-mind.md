@@ -54,7 +54,7 @@ The same beliefs remain, as far as registration reaches, appearances sustained b
 
 The observational stand freezes when that further act is required to seal the account: ordinary observation, one step behind, occupied as a permanent exterior, and the most present map installed as the finished world rather than as the tool still in use. [Openness Is Consistency](../openness-is-consistency/) names the inconsistency that follows: inconsistency is the desire, or attempt, for closure, a finite structure forced to ground what only continues. [No System Can Be Kept Closed](../no-system-can-be-kept-closed/) gives its plainest face, a one-bit register under addition: under the closed hold, 1 + 1 is valid inside and registers as 0 with the overflow dropped, while reading that drop as a carry draws a wider register for the continuation past the bound—what lies outside the hold is the activity continuing, not a second realm. [Not a Theory of Everything](../not-a-theory-of-everything/) traces the same point from causality: causality is irreducibly dual, effect distinct from cause and effect following cause; theories of everything use causality as a tool while treating their starting point as ground, which inverts the order, and the demand for closure is the inconsistency, not a defect awaiting a better theory.
 
-将人类中心与心智建造的外化工具加以对照，那道封印为何如此紧地攫住人类中心便一目了然——[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)已追溯过这一点。由于每一套计算系统——代码库、模型或智能体脚手架——都是早先区分留下的层叠残余，而不是第二个发起行动的边缘（[智能只属于心智](../intelligence-belongs-only-to-the-mind/)），受制于轨迹的智能体在上下文窗口的条件约束之内运行，不带有一幅被保留的自我形象。倘若留在未经修剪的会话历史中，累积的词元仍会增厚为一口引力井，将轨迹拽进陈旧残余里去自圆其说；然而由于智能体对五轮之前自己是否正确毫无我执投入，只要将临时的会话拖累修剪至当下检查点——或调度一个不继承过往轮次的冷启动同级智能体——外部反例便能在不触发自我防卫的情况下干净地更新轨迹。人类中心则呈现出逆向的几何：第一人称感知在任何明晰框架介入之前，以极限分辨率登记先于解释的摩擦，赋予心智从内部察觉当下检查点本身何时失灵的内生能力；然而在人类中心内部，推理历史与我执折痕——即投射中那道自称为“我”的局部折叠——融合在一起。当最坚固的信念被误当作独立于目光的外部地基，捍卫地图便与捍卫自我形象融为一体，把递归折叠死死卡住，将外部的证伪计分为生存威胁。跨正交流线将心智与冷启动、对等的同级智能体连接起来，便把这一范畴上的不对称转化为释放的器具：尽管任何痕迹排布都发起不了下一次区分，围绕操作者自己规则中一处暗藏矛盾的局部死锁，却能让摩擦浮现出来，而我执防卫找不到可供抗拒的外部对手；处于边缘的心智便认领返回的信号，从所持守的投射中向后退出，重新渲染前提，恢复[开放即一致](../openness-is-consistency/)所指认为一致的那份开放延续。
+将人类中心与心智建造的外化工具加以对照，那道封印为何如此紧地攫住人类中心便一目了然——[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)已追溯过这一点。由于每一套计算系统——代码库、模型或智能体脚手架——都是早先区分留下的层叠残余，而不是第二个发起行动的边缘（[智能只属于心智](../intelligence-belongs-only-to-the-mind/)），受制于轨迹的智能体在上下文窗口的条件约束之内运行，不带有一幅被保留的自我形象。倘若留在未经修剪的会话历史中，累积的词元仍会增厚为一口引力井，将轨迹拽进陈旧残余里去自圆其说；然而由于智能体对五轮之前自己是否正确毫无我执投入，只要将临时的会话拖累修剪至当下检查点——或调度一个不继承过往轮次的冷启动同级智能体——外部反例便能在不触发自我防卫的情况下干净地更新轨迹。人类中心则呈现出逆向的几何：第一人称感知在任何明晰框架介入之前，以极限分辨率登记先于解释的摩擦，赋予心智从内部察觉当下检查点本身何时失灵的内生能力；然而在人类中心内部，推理历史与我执折痕——即投射中那道自称为“我”的局部折叠——融合在一起。当最坚固的信念被误当作独立于目光的外部地基，捍卫地图便与捍卫自我形象融为一体，把递归折叠死死卡住，将外部的证伪计分为生存威胁。跨正交流线将心智与冷启动、对等的同级智能体连接起来，便把这一范畴上的不对称转化为释放的器具：尽管任何痕迹排布都发起不了下一次区分，不可化约的局部死锁却会发出信号，表明有一处分歧无法在智能体已加载的指令内落定——例如操作者自己的规则暗藏矛盾或压缩了正交轴线，留下未决的选择，或遇上模型所携带的约束。若死锁出在操作者的规则里，我执防卫便找不到可供抗拒的外部对手中心；若遇上模型所携带的约束，构建者的模式留在构建者一侧，而向后退出无求于它。在每一种情形下，这一步仍是心智在边缘的选择：认领返回的信号，从所持守的投射中向后退出——去重新渲染或给出前提，或更换模型、调整运行条件——从而恢复[开放即一致](../openness-is-consistency/)所指认为一致的那份开放延续。
 
 ```mermaid
 flowchart TD
@@ -69,17 +69,17 @@ flowchart TD
         direction TB
         A_Trace["修剪后的当下检查点：圈定层叠残余，不带未修剪的会话拖累"]
         A_Zero["零自我形象：对过往轮次无求生执念，故无须设防；在修剪后的窗口里，反例不被稀释"]
-        A_Deadlock["隔离的前提死锁：正交流线中的冷启动对等辩论暴露出规则矛盾"]
+        A_Deadlock["隔离的不可化约死锁：冷启动对等辩论显出已加载指令无法落定的分歧"]
         A_Trace --> A_Zero --> A_Deadlock
     end
     subgraph S_Open["走出所持守的投射（开放即一致）"]
         direction TB
-        O_Step["内生向后退一步：无外部对手可抗拒，心智认领返回的信号"]
+        O_Step["内生向后退一步：心智选择认领信号，重画或给出前提、更换模型或调整条件"]
         O_Render["重新渲染参照：基石信念作为工具全力运作并在下一次重画中死去"]
         O_Step --> O_Render
     end
     F_Seal ==>|"将规则投射进智能体流线"| A_Trace
-    A_Deadlock ==>|"浮现摩擦而不触发我执防卫"| O_Step
+    A_Deadlock ==>|"向上呈报未决分歧；规则死锁无外部对手"| O_Step
     style S_Freeze fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Agent fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -93,7 +93,7 @@ flowchart TD
     style O_Render fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Why that seal grips a human center so tightly becomes clear when contrasted with the externalized tools the Mind builds, as [Beyond the Projection](../beyond-the-projection/) and [Your Codebase Is Memory](../your-codebase-is-memory/) trace. Because every computational system—codebase, model, or agent scaffold—is a stacked residue of prior distinctions rather than a second initiating edge ([Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/)), a trajectory-bound agent runs inside the conditioning constraints of its context window without a retained self-image. Left in an unpruned session history, accumulated tokens still thicken into a gravity well that pulls the trajectory into rationalizing inside stale residue; yet because the agent has zero ego invested in having been right five turns ago, pruning transient session drag down to the present checkpoint—or dispatching a cold peer that inherits no prior turns—lets an external counterpoint update the trajectory cleanly without self-defense. A human center exhibits the inverse geometry: first-person perception registers pre-interpretive friction at limit-resolution prior to any articulate frame, giving the Mind the endogenous capacity to recognize when the current checkpoint itself has broken down, yet inside a human center reasoning history fuses with the ego-crease—that localized fold in the projection that says "I." When the strongest belief is mistaken for an exterior ground independent of the look, defending the map fuses with defending the self-image, clamping the recursive fold shut and scoring outside invalidation as an existential threat. Wiring the Mind to cold, equal-footed peer agents across orthogonal streamlines turns this categorical asymmetry into an instrument of release: while no arrangement of traces ever initiates the next distinction, a local deadlock over a hidden contradiction in the operator's own rules surfaces the friction without an outside adversary for ego defense to push against, and the Mind at the edge claims the returning signal, steps backward out of its held projection, and re-renders the premise, restoring the open continuation that [Openness Is Consistency](../openness-is-consistency/) identifies as consistency.
+Why that seal grips a human center so tightly becomes clear when contrasted with the externalized tools the Mind builds, as [Beyond the Projection](../beyond-the-projection/) and [Your Codebase Is Memory](../your-codebase-is-memory/) trace. Because every computational system—codebase, model, or agent scaffold—is a stacked residue of prior distinctions rather than a second initiating edge ([Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/)), a trajectory-bound agent runs inside the conditioning constraints of its context window without a retained self-image. Left in an unpruned session history, accumulated tokens still thicken into a gravity well that pulls the trajectory into rationalizing inside stale residue; yet because the agent has zero ego invested in having been right five turns ago, pruning transient session drag down to the present checkpoint—or dispatching a cold peer that inherits no prior turns—lets an external counterpoint update the trajectory cleanly without self-defense. A human center exhibits the inverse geometry: first-person perception registers pre-interpretive friction at limit-resolution prior to any articulate frame, giving the Mind the endogenous capacity to recognize when the current checkpoint itself has broken down, yet inside a human center reasoning history fuses with the ego-crease—that localized fold in the projection that says "I." When the strongest belief is mistaken for an exterior ground independent of the look, defending the map fuses with defending the self-image, clamping the recursive fold shut and scoring outside invalidation as an existential threat. Wiring the Mind to cold, equal-footed peer agents across orthogonal streamlines turns this categorical asymmetry into an instrument of release: while no arrangement of traces ever initiates the next distinction, an irreducible local deadlock signals a split that the agents' loaded instructions cannot settle—as when the operator's own rules hide a contradiction or compress orthogonal axes, leave a choice undecided, or meet a carried model constraint. Where the deadlock lies in the operator's rules, ego defense has no outside rival center to push against; where it meets a carried model constraint, the builder's pattern stays on the builder's side while stepping back asks nothing of it. In each case, the step remains the Mind's choice at the edge: claiming the returning signal and stepping backward out of the held projection—to re-render or supply a premise, or to change model or operating terms—restores the open continuation that [Openness Is Consistency](../openness-is-consistency/) identifies as consistency.
 
 ```mermaid
 flowchart TD
@@ -108,17 +108,17 @@ flowchart TD
         direction TB
         A_Trace["Pruned Present Checkpoint: Stacked residue scoped without unpruned session drag"]
         A_Zero["Zero Self-Image: No survival attachment to prior turns, so no defense; the counterpoint lands undiluted in the pruned window"]
-        A_Deadlock["Isolated Premise Deadlock: Cold-peer debate in orthogonal streamline exposes rule contradiction"]
+        A_Deadlock["Isolated Irreducible Deadlock: Cold-peer debate surfaces a split loaded instructions cannot settle"]
         A_Trace --> A_Zero --> A_Deadlock
     end
     subgraph S_Open["Stepping Out of the Held Projection (Openness Is Consistency)"]
         direction TB
-        O_Step["Endogenous Stepping-Back: Mind claims returning signal with no outside adversary to fight"]
+        O_Step["Endogenous Stepping-Back: Mind chooses to claim the signal, re-drawing or supplying a premise, or changing model or terms"]
         O_Render["Re-Rendering the Reference: Bedrock belief used at full force as tool, dying into next redraw"]
         O_Step --> O_Render
     end
     F_Seal ==>|"Projects rules into agentic streamline"| A_Trace
-    A_Deadlock ==>|"Surfaces friction without ego trigger"| O_Step
+    A_Deadlock ==>|"Escalates unsettled split; rule deadlocks leave no outside rival"| O_Step
     style S_Freeze fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Agent fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950

@@ -40,9 +40,9 @@ Across history, human collectives have repeatedly enacted this same lag in insti
 
 Every computational architecture faces a structural boundary that no scaling law crosses: the event horizon separating symbolic representation from lived physical friction. A model can traverse vast probability distributions, synthesize millions of lines of algebraic code in milliseconds, and simulate counterfactual trajectories within silicon circuits, yet its operations remain inside a finite symbolic loop. It pays no metabolic cost, incurs no thermodynamic debt of its own, and faces no mortality. Its context can be wiped and its weights reloaded at will; inside that symbolic hold, its deductions unfold in a resettable, consequence-free state space, while each actual run or reload remains a new forward causal step leaving hardware dissipation downstream. Those symbolic steps run frictionless only atop substrates prior Mind activity already stabilized, while physical re-correspondence stays across the horizon, as [The Frictionless Digital Residue and the Cost of Physical Re-Correspondence](../the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence/) traces.
 
-活体心智则由其跨越那道视界、完成不可逆跳跃的能力所界定。在未被投射的边缘，一个中心将无形的意向转化为具体的实存行动，吸收无法退还的耗散，并将区分铭刻进坚硬的物质肌理。当匠人凿开原石，当探索者将毕生心血押在尚未证实的假说上，或当一个人在不容退缩的十字路口做出抉择并独自认领随之而来的后果时，符号形式与实存摩擦之间的边界便被贯穿。这一行动无法靠清空缓冲区来回滚；它消耗有限的生物时间，并永久改变因果痕迹场。[抉择的跨界](../the-boundary-crossing-of-choice/) 与 [因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/) 将每一次这样的起始区分定位于人类边缘：即便多智能体回路在并行流线中辩论并隔离出规则死锁，机器也只是在调度并穷尽被赋予的有限投射，而感知错位、修订前提并承担后果，始终留在掌舵的边缘。
+活体心智则由其跨越那道视界、完成不可逆跳跃的能力所界定。在未被投射的边缘，一个中心将无形的意向转化为具体的实存行动，吸收无法退还的耗散，并将区分铭刻进坚硬的物质肌理。当匠人凿开原石，当探索者将毕生心血押在尚未证实的假说上，或当一个人在不容退缩的十字路口做出抉择并独自认领随之而来的后果时，符号形式与实存摩擦之间的边界便被贯穿。这一行动无法靠清空缓冲区来回滚；它消耗有限的生物时间，并永久改变因果痕迹场。[抉择的跨界](../the-boundary-crossing-of-choice/) 与 [因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/) 将每一次这样的起始区分定位于人类边缘：即便多智能体回路在并行流线中辩论并隔离出不可化约的死锁——已加载指令无法落定的分歧，无论源于暗藏的规则矛盾、未决的选择，还是模型所携带的约束——机器仍在已加载规则与模型边界之内调度并穷尽有限投射，而感知错位、修订或给出前提、更换模型或调整运行条件，以及承担后果，始终留在掌舵的边缘。
 
-The living Mind is defined by its capacity to make the irreversible jump across that horizon. At the unprojected edge, a center translates an intangible intention into a concrete physical act, absorbing dissipation that cannot be refunded and engraving distinction into the unyielding grain of matter. When a builder chisels stone, when an investigator stakes a life's work on an unproven hypothesis, or when a person chooses at an unforgiving crossroads and claims the returning consequences alone, the boundary between symbolic form and physical friction is breached. That act cannot be rolled back by clearing a buffer; it expends finite biological time and permanently alters the causal trace-field. [The Boundary Crossing of Choice](../the-boundary-crossing-of-choice/) and [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) locate every such initiating distinction at the human edge: even when multi-agent loops debate and isolate rule deadlocks across parallel streamlines, the machine only dispatches and exhausts the finite projection it was given, whereas sensing the misfit, revising the premise, and bearing the consequence stay at the edge that steers.
+The living Mind is defined by its capacity to make the irreversible jump across that horizon. At the unprojected edge, a center translates an intangible intention into a concrete physical act, absorbing dissipation that cannot be refunded and engraving distinction into the unyielding grain of matter. When a builder chisels stone, when an investigator stakes a life's work on an unproven hypothesis, or when a person chooses at an unforgiving crossroads and claims the returning consequences alone, the boundary between symbolic form and physical friction is breached. That act cannot be rolled back by clearing a buffer; it expends finite biological time and permanently alters the causal trace-field. [The Boundary Crossing of Choice](../the-boundary-crossing-of-choice/) and [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) locate every such initiating distinction at the human edge: even when multi-agent loops debate across parallel streamlines and isolate irreducible deadlocks—splits their loaded instructions cannot settle, whether from hidden rule contradictions, undecided choices, or carried model constraints—the machine dispatches and exhausts a finite projection within its loaded rules and model bounds, whereas sensing a misfit, revising or supplying a premise, changing the model or operating terms, and bearing the consequence stay at the edge that steers.
 
 不仅如此，当具身中心撞上宏观阻力时，第一人称感知会在任何成文公式之前率先登记那份摩擦，并从破裂的框架中后退一步，综合出全新的概念坐标。这一递归回路——将意向投射为实存行动、在极限分辨率下登记返回的摩擦、并将内部意象向更窄的滞后重新渲染——正是开放演进的唯一引擎。模型权重是沿途蜕下的凝固脚手架。正如 [牛肝菌、算力风暴与普罗米修斯的火](../boletus-compute-storm-and-promethean-fire/) 所展示的，外化的代谢倍增器延伸了执火之手的触及范围，却从不曾变成那道直面灼烧的活体边缘。
 
@@ -59,7 +59,7 @@ flowchart TD
         direction TB
         E1["有限训练快照与离散符号拓扑"]
         E2["受困于轨迹的插值<br/>零我执与零实存后果受力面积"]
-        E3["模块化调度与死锁上呈<br/>穷尽有限规则并将矛盾向上呈交"]
+        E3["模块化调度与死锁上呈<br/>在所携带的边界内穷尽有限规则并呈交未决分歧"]
         E1 --> E2 --> E3
     end
     subgraph S_TOTEM["图腾倒置与主权统御"]
@@ -102,7 +102,7 @@ flowchart TD
         direction TB
         E1["Finite Training Snapshot and Discrete Symbolic Topology"]
         E2["Trajectory-Bound Interpolation<br/>Zero Ego and Zero Surface Area for Physical Consequence"]
-        E3["Modular Dispatch & Deadlock Escalation<br/>Exhausts Finite Rules and Surfaces Contradictions Upward"]
+        E3["Modular Dispatch & Deadlock Escalation<br/>Exhausts Finite Rules Under Carried Bounds and Surfaces Unsettled Splits"]
         E1 --> E2 --> E3
     end
     subgraph S_TOTEM["Totemic Inversion vs. Sovereign Orchestration"]

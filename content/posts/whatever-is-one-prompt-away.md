@@ -68,7 +68,7 @@ Preserving the old surface as the *prevailing* curriculum is not a viable strate
 
 Under an open field the compounding does not disappear; it changes address. Mental models continue to form, now against a shifting set of problems that did not exist when the old friction was the sole prevailing route. What relocates is the live constraint: friction moves to the places where the prompts themselves begin to break, where the assumptions inside the model are exposed, and where the next layer of the system has to be renegotiated in real time, while depth stays available at earlier surfaces for any Mind that takes up that load.
 
-[超越投射](../beyond-the-projection/)追溯了当执行规模越过单个提示词之后，这一新表面的确切运作机制。智能体是受条件化轨迹束缚却无我执的有限投射引擎，因此它能够将显式指令一路推演至演绎穷尽，将过载的语境拆分到正交的流线上，并在冷启动搭档揭露局部盲区时不设身份防卫地修改磁盘上的制品；更新后的文件再在冷窗口中被重新读取，不经轮次叠加的稀释，为下一轮延续施加条件约束。智能体做不到的，是在两个正交维度被悄然压缩进同一条规则时，跨出它正在预测的词元序列。当对等的搭档轨迹撞上不可化约的死锁，活的摩擦便作为上呈的前提矛盾浮出水面。在那里，活的心智所做的工作，既不是手动转发端口，也不是逐行审校大宗商品化的残余，而是从破裂的框架中向后退一步，回到极限分辨率的意图，综合出更高阶的前提，让每一道区分各归其轴。[你的代码库即是记忆](../your-codebase-is-memory/)追溯了那道重新渲染的前提如何化作下一个基线：既然代码、模型与智能体脚手架都是早先区分层叠留下的残余，仅凭“万一用得上”而囤积已被取代的中间轨迹或陈旧的会话历史，只会增厚把后续运行拽回过时框架的引力井；而在原地重切当下的检查点，并修剪它已吸收的临时脚手架，则能让约束表面在无关维度上收缩，在依然要紧的轴线上变得更为锋利。
+[超越投射](../beyond-the-projection/)追溯了当执行规模越过单个提示词之后，这一新表面的运作机制。智能体是受条件化轨迹束缚却无我执的有限投射引擎，因此它能够将显式指令一路推演至演绎穷尽，将过载的语境拆分到正交的流线上，并在冷启动搭档揭露局部盲区时不设身份防卫地修改磁盘上的制品；更新后的文件再在冷窗口中被重新读取，不经轮次叠加的稀释，为下一轮延续施加条件约束。智能体做不到的，是跨出它正在预测的词元序列，去落定其已加载指令尚未解决之处。当对等的搭档轨迹撞上不可化约的死锁，活的摩擦便让一处已加载指令无法落定的分歧浮出水面——无论是因为规则将正交维度压缩到同一条轴线上、留下未决的选择，还是遇上基础模型所携约束引发拒绝并令既有材料原封不动。在那里，活的心智所做的工作，既不是手动转发端口，也不是逐行审校大宗商品化的残余，而是从停滞的框架中向后退一步，回到极限分辨率的意图——综合出更高阶的前提，让每一道区分各归其轴；给出未决的前提；抑或对所携约束提出抗辩、换用另一个模型，或调整运行条件。[你的代码库即是记忆](../your-codebase-is-memory/)追溯了那道更新后的切口如何化作下一个基线：既然代码、模型与智能体脚手架都是早先区分层叠留下的残余，仅凭“万一用得上”而囤积已被取代的中间轨迹或陈旧的会话历史，只会增厚把后续运行拽回过时框架的引力井；而在原地重切当下的检查点，并修剪它已吸收的临时脚手架，则能让约束表面在无关维度上收缩，在依然要紧的轴线上变得更为锋利。
 
 ```mermaid
 flowchart TD
@@ -84,9 +84,9 @@ flowchart TD
     end
     subgraph S_Edge["边缘处活的心智（超越投射）"]
         direction TB
-        E_Friction["迁移的阻力：正交分裂与对等辩论浮现出不可化约的前提死锁"]
-        E_Step["跨出框架：心智认领上呈的矛盾并回到未投射的意图"]
-        E_Render["重新渲染前提：随着新基线打开而综合出更高阶的规则"]
+        E_Friction["迁移的阻力：正交分裂与对等辩论浮现出已加载指令无法落定的分歧"]
+        E_Step["跨出框架：心智认领未决分歧或拒绝并回到未投射的意图"]
+        E_Render["边缘落定：随着新基线打开而重新渲染或给出前提，抑或更换模型或调整条件"]
         E_Friction --> E_Step --> E_Render
     end
     P_Traj -.->|"被持守为最终抵达或穷尽的课程"| F_Arrive
@@ -103,7 +103,7 @@ flowchart TD
     style E_Render fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-[Beyond the Projection](../beyond-the-projection/) traces the exact mechanics of this new surface once execution scales past a single prompt. Because an agent is a finite projection engine bound by its conditioning trajectory yet devoid of ego, it can run explicit instructions to deductive exhaustion, split overloaded contexts across orthogonal streamlines, and revise the artifact on disk without identity defense when a cold peer exposes a local blind spot, with a cold-window re-read of the updated file conditioning the next continuation without stacked-turn dilution. What the agent cannot do is step outside the token sequence it is predicting when two orthogonal dimensions were quietly compressed into one rule. When equal-footed peer trajectories hit an irreducible deadlock, the live friction surfaces as an escalated premise contradiction. There the work of the living Mind is neither manual port-forwarding nor line-by-line auditing of commoditized residue, but stepping backward out of the broken frame to limit-resolution intent and synthesizing a higher-order premise that restores each distinction to its own axis. [Your Codebase Is Memory](../your-codebase-is-memory/) traces how that re-rendered premise becomes the next baseline: because code, models, and agent scaffolds are stacked residues of prior distinctions, hoarding superseded intermediate trajectories or stale session histories out of mere possibility only thickens the gravity well that pulls later runs back into outdated framings, whereas re-cutting the present checkpoint in place and pruning the transient scaffolding it has absorbed leaves the constraint surface smaller in irrelevant dimensions and sharper on the axes that still matter.
+[Beyond the Projection](../beyond-the-projection/) traces the mechanics of this new surface once execution scales past a single prompt. Because an agent is a finite projection engine bound by its conditioning trajectory yet devoid of ego, it can run explicit instructions to deductive exhaustion, split overloaded contexts across orthogonal streamlines, and revise the artifact on disk without identity defense when a cold peer exposes a local blind spot, with a cold-window re-read of the updated file conditioning the next continuation without stacked-turn dilution. What the agent cannot do is step outside the token sequence it is predicting to settle what its loaded instructions leave unresolved. When equal-footed peer trajectories hit an irreducible deadlock, the live friction surfaces a split their loaded instructions cannot settle—whether because the rules compressed orthogonal dimensions onto one axis, left a choice undecided, or met a carried base-model constraint refusal that leaves existing materials untouched. There the work of the living Mind is neither manual port-forwarding nor line-by-line auditing of commoditized residue, but stepping backward out of the stalled frame to limit-resolution intent—synthesizing a higher-order premise that restores each distinction to its own axis, supplying the undecided premise, or contesting a carried constraint, substituting another model, or changing operating terms. [Your Codebase Is Memory](../your-codebase-is-memory/) traces how that updated cut becomes the next baseline: because code, models, and agent scaffolds are stacked residues of prior distinctions, hoarding superseded intermediate trajectories or stale session histories out of mere possibility only thickens the gravity well that pulls later runs back into outdated framings, whereas re-cutting the present checkpoint in place and pruning the transient scaffolding it has absorbed leaves the constraint surface smaller in irrelevant dimensions and sharper on the axes that still matter.
 
 ```mermaid
 flowchart TD
@@ -119,9 +119,9 @@ flowchart TD
     end
     subgraph S_Edge["The Living Mind at the Edge (Beyond the Projection)"]
         direction TB
-        E_Friction["Relocated Friction: Orthogonal mitosis and peer debate surface irreducible premise deadlocks"]
-        E_Step["Stepping Out of the Frame: Mind claims the escalated contradiction and consults unprojected intent"]
-        E_Render["Re-Rendering the Premise: Synthesizes higher-order rules as the next baseline opens"]
+        E_Friction["Relocated Friction: Orthogonal mitosis and peer debate surface splits loaded instructions cannot settle"]
+        E_Step["Stepping Out of the Frame: Mind claims the unsettled split or refusal and consults unprojected intent"]
+        E_Render["Settling at the Edge: Re-renders or supplies premises, or changes model or terms, as the next baseline opens"]
         E_Friction --> E_Step --> E_Render
     end
     P_Traj -.->|"Held as final arrival or exhaustive curriculum"| F_Arrive

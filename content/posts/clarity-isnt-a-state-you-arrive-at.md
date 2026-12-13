@@ -56,20 +56,20 @@ An observation arises — a felt noticing at the edge. You write it down. The ac
 
 This isn't a problem to solve. It's the structure of expression. Sensing is the pre-interpretive contact with what's there. Interpretation lags behind, actualizing sensing into usable form. The gap between them is why iteration works at all: there is more sensed at the edge than any single articulation actualizes. Each actualization consumes some of what was sensed, converting felt movement into inspectable record. A final state of clarity would require lossless capture of the open field, which [Lossless Knowledge of an Open Field Is Incoherent](../lossless-knowledge-of-an-open-field-is-incoherent/) shows contradicts bounded, centered activity. [Precision and Resolution](../precision-and-resolution/) traces how this movement operates across thinking, writing, and coding: precision is exactness relative to a frame already chosen, whereas resolution is cutting the distinctions that matter at the grain a given situation calls for and re-cutting that grain when a sentence fails to land or a program misfits on contact, so taking local exactness in prose or code for arrived clarity stops the re-cutting and carries forward whatever the frame left uncut.
 
-当心智把一次解释外化为明确的规则、提示词、代码库或智能体工作流时，那条指令便是从先于解释的感通中切出的有限投射。正如[超越投射](../beyond-the-projection/)所追溯的，每一个这样的投射在照亮一条操作轴线的同时，都会在其余轴线上投下阴影；当对等的同侪智能体将那些被投射出的规则推演至穷尽，撞上在该框架内部无法化约的僵局时，这次碰撞便定位出先前的表述将多个独立维度压缩到同一条轴线上的坐标。解开这一僵局，不能靠在旧框架内部强行命令某一个投射让步，而是要把信号交还给处于边缘的人类心智——它的清晰，正是退回未投射的意图并重新划定前提的持续运动。如[你的代码库即是记忆](../your-codebase-is-memory/)在代码、计划、会话桥接与模型权重所构成的更广阔工作空间中所表明的，外化的痕迹是早先切口层叠而成的残余，从不会自行延续区分。把清晰当成一个有待抵达并加以囤积的完结档案——仅仅因为可能还用得上就留存已被取代的 `.bak` 文件、死分支与未修剪的会话历史——只会加深认知引力井，让陈旧的框架与鲜活的当前状态相互争夺；正如模型训练只保留当前激活的检查点而非每一次中间权重更新，因为凡是仍在承重的区分都已吸纳进当下的配置之中，外化记忆中的清晰同样在于就地重切唯一权威的检查点，并在被取代的残余其边缘已折入当下之后，将它修剪掉。
+当心智把一次解释外化为明确的规则、提示词、代码库或智能体工作流时，那条指令便是从先于解释的感通中切出的有限投射。正如[超越投射](../beyond-the-projection/)所追溯的，每一个这样的投射在照亮一条操作轴线的同时，都会在其余轴线上投下阴影；当对等的同侪智能体将那些投射出的规则推演至穷尽，撞上不可化约的僵局时，这次碰撞便发出信号，表明有一处分歧无法在它们已加载的指令内部落定——无论是因为先前的表述将独立维度压缩到同一条轴线上、留下未决的选择，还是遇上模型所携带的约束。要让这一分歧落定，不能靠在旧框架内部强行命令某一个投射让步；停滞的回路把信号交还给处于边缘的人类心智——它的清晰是持续的运动：退回未投射的意图，以重划或给出前提，抑或更换模型或调整运行条件。如[你的代码库即是记忆](../your-codebase-is-memory/)在代码、计划、会话桥接与模型权重所构成的更广阔工作空间中所表明的，外化的痕迹是早先切口层叠而成的残余，从不会自行延续区分。把清晰当成一个有待抵达并加以囤积的完结档案——仅仅因为可能还用得上就留存已被取代的 `.bak` 文件、死分支与未修剪的会话历史——只会加深认知引力井，让陈旧的框架与鲜活的当前状态相互争夺；正如模型训练只保留当前激活的检查点而非每一次中间权重更新，因为凡是仍在承重的区分都已吸纳进当下的配置之中，外化记忆中的清晰同样在于就地重切唯一权威的检查点，并在被取代的残余其边缘已折入当下之后，将它修剪掉。
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["移动的边缘（未投射的感通）"]
         direction TB
         Sense["先于解释的感通：鲜活边缘处的直接接触"]
-        StepOut["退回并重划前提：当框架陷入僵局时解开被压缩的轴线"]
+        StepOut["退回并重划：遇摩擦或僵局时重划或给出前提，抑或更换模型或条件"]
         Sense --> StepOut
     end
     subgraph S_Proj["捕捉与有限投射（可检视的痕迹）"]
         direction TB
         Articulate["表述成形：将可感的运动转化为有界的概念、规则或提示词"]
-        Exhaust["推演至穷尽：运行有限投射直至摩擦或僵局显露其阴影"]
+        Exhaust["推演至穷尽：运行有限投射直至摩擦或僵局显露其阴影或未决分歧"]
         Articulate --> Exhaust
     end
     subgraph S_Freeze["虚假的抵达（冻结的透镜）"]
@@ -77,7 +77,7 @@ flowchart TD
         Monument["静态清晰幻象：将过滤后的痕迹或保留的自我形象误作终极抵达"]
     end
     StepOut ==>|"结晶为可用的脚手架"| Articulate
-    Exhaust ==>|"显露维度压缩的坐标"| StepOut
+    Exhaust ==>|"将信号交还给边缘"| StepOut
     Articulate -.->|"当它越过自身步幅、被当作无所遗漏的地基时"| Monument
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Proj fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
@@ -89,20 +89,20 @@ flowchart TD
     style Monument fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-When a mind externalizes an interpretation into an explicit rule, prompt, codebase, or agentic workflow, that instruction is a finite projection cut from pre-interpretive sensing. As [Beyond the Projection](../beyond-the-projection/) traces, every such projection illuminates one operational axis by casting a shadow across others; when equal-footed peer agents run those projected rules to deductive exhaustion and hit a deadlock that cannot be reduced inside that frame, the collision locates the coordinate where the prior articulation compressed independent dimensions onto one axis. Resolving the deadlock cannot come from forcing one projection to yield by fiat inside the old frame; it returns the signal to the human Mind at the edge, whose clarity is the ongoing movement of stepping back to unprojected intent and re-drawing the premise. As [Your Codebase Is Memory](../your-codebase-is-memory/) shows across the wider workspace of code, plans, session bridges, and model weights, externalized traces are stacked residues of prior cuts that never continue distinguishing on their own. Treating clarity as a finished archive to arrive at and hoard—keeping superseded `.bak` files, dead branches, and unpruned session histories out of mere possibility—thickens the epistemic gravity well so stale framings compete with the live state; just as model training keeps the active checkpoint rather than every intermediate weight update because whatever still carries load is already absorbed into the present configuration, clarity in externalized memory lives in re-cutting the canonical checkpoint in place and pruning superseded residue once its edge has been folded in.
+When a mind externalizes an interpretation into an explicit rule, prompt, codebase, or agentic workflow, that instruction is a finite projection cut from pre-interpretive sensing. As [Beyond the Projection](../beyond-the-projection/) traces, every such projection illuminates one operational axis by casting a shadow across others; when equal-footed peer agents run those projected rules to deductive exhaustion and hit an irreducible deadlock, the collision signals a split that cannot be settled inside their loaded instructions—whether because the prior articulation compressed independent dimensions onto one axis, left a choice undecided, or met a carried model constraint. Settling that split cannot come from forcing one projection to yield by fiat inside the old frame; the stalled loop returns the signal to the human Mind at the edge, whose clarity is the ongoing movement of stepping back to unprojected intent to re-draw or supply a premise, or to change the model or operating terms. As [Your Codebase Is Memory](../your-codebase-is-memory/) shows across the wider workspace of code, plans, session bridges, and model weights, externalized traces are stacked residues of prior cuts that never continue distinguishing on their own. Treating clarity as a finished archive to arrive at and hoard—keeping superseded `.bak` files, dead branches, and unpruned session histories out of mere possibility—thickens the epistemic gravity well so stale framings compete with the live state; just as model training keeps the active checkpoint rather than every intermediate weight update because whatever still carries load is already absorbed into the present configuration, clarity in externalized memory lives in re-cutting the canonical checkpoint in place and pruning superseded residue once its edge has been folded in.
 
 ```mermaid
 flowchart TD
     subgraph S_Edge["The Moving Edge (Unprojected Sensing)"]
         direction TB
         Sense["Pre-Interpretive Sensing: Contact at the living edge"]
-        StepOut["Stepping Back & Re-Drawing: Dissolves compressed axes when a frame deadlocks"]
+        StepOut["Stepping Back & Re-Drawing: Re-draws or supplies a premise, or changes model or terms, at friction or deadlock"]
         Sense --> StepOut
     end
     subgraph S_Proj["Capture & Finite Projection (Inspectable Trace)"]
         direction TB
         Articulate["Articulation: Converts felt movement into bounded concept, rule, or prompt"]
-        Exhaust["Deductive Exhaustion: Runs the finite projection until friction or deadlock surfaces its shadow"]
+        Exhaust["Deductive Exhaustion: Runs the finite projection until friction or deadlock surfaces its shadow or an unsettled split"]
         Articulate --> Exhaust
     end
     subgraph S_Freeze["False Arrival (The Frozen Lens)"]
@@ -110,7 +110,7 @@ flowchart TD
         Monument["Static Clarity Illusion: Mistakes the filtered trace or preserved self-image for final arrival"]
     end
     StepOut ==>|"Crystallizes into usable scaffolding"| Articulate
-    Exhaust ==>|"Surfaces the coordinate of compression"| StepOut
+    Exhaust ==>|"Returns the signal to the edge"| StepOut
     Articulate -.->|"When held past its step as exhaustive ground"| Monument
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Proj fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
