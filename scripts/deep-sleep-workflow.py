@@ -127,6 +127,39 @@ def summarize_gate_error(err: str, limit: int = 280) -> str:
     return summary
 
 
+_QUOTA_ERROR_RE = re.compile(
+    r"ResourceExhausted|RESOURCE_EXHAUSTED|\bHTTP\s*429\b|\bcode\s*429\b|Individual quota reached|Quota exceeded",
+    flags=re.IGNORECASE,
+)
+
+
+def is_quota_exhaustion_error(msg: str) -> bool:
+    return bool(_QUOTA_ERROR_RE.search(msg or ""))
+
+
+def cleanup_crashed_recap_stub(recap_log: str, exc: Exception, *, quota: bool, root: Path = ROOT) -> None:
+    """Clear an orphaned STATUS: IN_PROGRESS lock stub after a Recap transport/agent crash."""
+    p = root / recap_log
+    if not p.is_file():
+        return
+    text = p.read_text(encoding="utf-8", errors="replace")
+    has_confirmed = bool(re.search(r"^RECAP:\s*confirmed\b", text, flags=re.MULTILINE))
+    has_in_progress = bool(re.search(r"^\s*STATUS:\s*IN_PROGRESS\b", text, flags=re.MULTILINE))
+    if has_confirmed or not has_in_progress:
+        return
+    if quota:
+        p.unlink(missing_ok=True)
+        return
+    # Convert dead IN_PROGRESS lock into a terminal OPEN_ISSUES crash note so
+    # --clean-sleep is not deadlocked while find_unsettled_recap_logs() still preserves work/_logs/.
+    p.write_text(
+        f"# Recap Crash (`{recap_log}`)\n\n"
+        f"- **Status:** `STATUS: OPEN_ISSUES` (`open_issues=1`)\n"
+        f"- **Cause:** Recap subagent crashed before completion: `{type(exc).__name__}: {exc}`\n",
+        encoding="utf-8",
+    )
+
+
 async def run_cmd(
     cmd: list[str],
     *,
@@ -633,7 +666,12 @@ async def verify_stage1(
         _, target_path = target_path_for(slug)
         disk_sha = sha256_file(target_path)
         if expected_sha and expected_sha != disk_sha:
-            log(f"[{slug}] note: NO_DELTA finish sha256 {expected_sha[:8]} != disk {disk_sha[:8]}; using --stage1 verified disk hash")
+            shown = (
+                f"{expected_sha} (len={len(expected_sha)}) != disk {disk_sha}"
+                if expected_sha[:8] == disk_sha[:8]
+                else f"{expected_sha[:8]} != disk {disk_sha[:8]}"
+            )
+            log(f"[{slug}] note: NO_DELTA finish sha256 {shown}; using --stage1 verified disk hash")
         return True, "NO_DELTA", disk_sha, ""
     en_path = ROOT / "work" / slug / "en.md"
     if not en_path.is_file():
@@ -1083,7 +1121,7 @@ async def watch_and_verify_deploy(
                         check=False,
                     )
                     if retry_dispatch.returncode == 0:
-                        watch_retry = await run_cmd(["bash", "scripts/watch-deploy.sh"], cwd=root, check=False)
+                        watch_retry = await run_cmd(["bash", "scripts/watch-deploy.sh", "--expect-run"], cwd=root, check=False)
                         rm_retry = re.search(r"Watching GitHub Actions run (\d+)", watch_retry.stdout)
                         retry_run_id = rm_retry.group(1) if rm_retry else ""
                         if watch_retry.returncode == 0:
@@ -1229,31 +1267,47 @@ async def run_batch_stage3(
     recap_log = None
     protected_outer_anchors: list[str] = []
     guard_note: str | None = None
-    if problems:
+    quota_exhausted = any(is_quota_exhaustion_error(p) for p in problems)
+    if problems and quota_exhausted:
+        if "log" in globals() and callable(globals()["log"]):
+            log(f"Batch {batch_num}: provider quota exhausted (HTTP 429); skipping LLM Recap and halting cleanly")
+    elif problems:
         recap_log = f"work/_logs/batch-{batch_num}-recap.md"
         protected_prefix_before = snapshot_protected_prefixes()
-        recap_res = await agent(
-            prompt=(
-                f"Batch {batch_num} `/recap` in `{ROOT}` per `docs/charters/recap.md` and `docs/wave-refinement-plan.md` §4.5.\n"
-                f"- Confirmed problem(s): {'; '.join(problems)}\n"
-                f"- Inspect `{log_path}` (if present) and affected `work/<slug>/` directories strictly on a need-to-know basis against `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`.\n"
-                f"- Write the concise report, sha256 table of any modified files, open_issues count, and `RECAP: confirmed (log: {recap_log}, files: <N>, date: {datetime.now().strftime('%Y-%m-%d')})` to `{recap_log}`.\n"
-                "- Do NOT run `git commit` or `git push` (the workflow commits verified tracked files).\n"
-                "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"OPEN_ISSUES\"`, `open_issues`, `log`, `modified_files`, `summary`). Do NOT call `send_message`."
-            ),
-            schema=RECAP_SCHEMA,
-            role=f"Recap: Batch {batch_num}",
-            type_name=recap_type,
-            workspace="inherit",
-            model=agent_model,
-        )
-        open_issues, protected_outer_anchors, guard_note = await finalize_batch_recap(
-            batch_num,
-            recap_res,
-            log_path=log_path,
-            recap_log=recap_log,
-            prefix_snapshot_before=protected_prefix_before,
-        )
+        try:
+            recap_res = await agent(
+                prompt=(
+                    f"Batch {batch_num} `/recap` in `{ROOT}` per `docs/charters/recap.md` and `docs/wave-refinement-plan.md` §4.5.\n"
+                    f"- Confirmed problem(s): {'; '.join(problems)}\n"
+                    f"- Inspect `{log_path}` (if present) and affected `work/<slug>/` directories strictly on a need-to-know basis against `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`.\n"
+                    f"- Write the concise report, sha256 table of any modified files, open_issues count, and `RECAP: confirmed (log: {recap_log}, files: <N>, date: {datetime.now().strftime('%Y-%m-%d')})` to `{recap_log}`.\n"
+                    "- Do NOT run `git commit` or `git push` (the workflow commits verified tracked files).\n"
+                    "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"OPEN_ISSUES\"`, `open_issues`, `log`, `modified_files`, `summary`). Do NOT call `send_message`."
+                ),
+                schema=RECAP_SCHEMA,
+                role=f"Recap: Batch {batch_num}",
+                type_name=recap_type,
+                workspace="inherit",
+                model=agent_model,
+            )
+        except Exception as exc:
+            quota_exhausted = is_quota_exhaustion_error(str(exc))
+            cleanup_crashed_recap_stub(recap_log, exc, quota=quota_exhausted, root=ROOT)
+            if quota_exhausted:
+                recap_log = None
+                if "log" in globals() and callable(globals()["log"]):
+                    log(f"Batch {batch_num} recap hit HTTP 429 quota exhaustion; cleared IN_PROGRESS stub and halting cleanly")
+            else:
+                open_issues = 1
+                guard_note = f"Batch {batch_num} recap crashed: {type(exc).__name__}: {exc}"
+        else:
+            open_issues, protected_outer_anchors, guard_note = await finalize_batch_recap(
+                batch_num,
+                recap_res,
+                log_path=log_path,
+                recap_log=recap_log,
+                prefix_snapshot_before=protected_prefix_before,
+            )
 
     if open_issues == 0:
         for slug in completed_slugs:
@@ -1266,6 +1320,7 @@ async def run_batch_stage3(
         "hold": len(hold_nodes),
         "failed": len(failed_nodes),
         "open_issues": open_issues,
+        "quota_exhausted": quota_exhausted,
         "remaining": remaining,
         "commit": commit_sha,
         "log": log_path,
@@ -1359,7 +1414,8 @@ async def main() -> dict:
         batches_run += 1
 
         batch_status = (
-            "OPEN_ISSUES" if s3.get("protected_outer_anchors")
+            "QUOTA_EXHAUSTED" if s3.get("quota_exhausted")
+            else "OPEN_ISSUES" if s3.get("protected_outer_anchors")
             else "HOLD" if hold_nodes
             else "OPEN_ISSUES" if s3["open_issues"] > 0
             else "FAIL" if failed_nodes
@@ -1373,6 +1429,9 @@ async def main() -> dict:
             f"remaining={rem_display}, commit={s3['commit']})"
         )
 
+        if s3.get("quota_exhausted"):
+            stop_reason = "QUOTA_EXHAUSTED"
+            break
         if s3.get("protected_outer_anchors"):
             stop_reason = "OPEN_ISSUES"
             break

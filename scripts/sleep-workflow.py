@@ -179,6 +179,37 @@ def summarize_gate_error(err: str, limit: int = 280) -> str:
     return summary
 
 
+_QUOTA_ERROR_RE = re.compile(
+    r"ResourceExhausted|RESOURCE_EXHAUSTED|\bHTTP\s*429\b|\bcode\s*429\b|Individual quota reached|Quota exceeded",
+    flags=re.IGNORECASE,
+)
+
+
+def is_quota_exhaustion_error(msg: str) -> bool:
+    return bool(_QUOTA_ERROR_RE.search(msg or ""))
+
+
+def cleanup_crashed_recap_stub(recap_log: str, exc: Exception, *, quota: bool, root: Path = ROOT) -> None:
+    """Clear an orphaned STATUS: IN_PROGRESS lock stub after a Recap transport/agent crash."""
+    p = root / recap_log
+    if not p.is_file():
+        return
+    text = p.read_text(encoding="utf-8", errors="replace")
+    has_confirmed = bool(re.search(r"^RECAP:\s*confirmed\b", text, flags=re.MULTILINE))
+    has_in_progress = bool(re.search(r"^\s*STATUS:\s*IN_PROGRESS\b", text, flags=re.MULTILINE))
+    if has_confirmed or not has_in_progress:
+        return
+    if quota:
+        p.unlink(missing_ok=True)
+        return
+    p.write_text(
+        f"# Recap Crash (`{recap_log}`)\n\n"
+        f"- **Status:** `STATUS: OPEN_ISSUES` (`open_issues=1`)\n"
+        f"- **Cause:** Recap subagent crashed before completion: `{type(exc).__name__}: {exc}`\n",
+        encoding="utf-8",
+    )
+
+
 async def run_cmd(
     cmd: list[str],
     *,
@@ -1490,7 +1521,7 @@ async def watch_and_verify_deploy(
                         check=False,
                     )
                     if retry_dispatch.returncode == 0:
-                        watch_retry = await run_cmd(["bash", "scripts/watch-deploy.sh"], cwd=root, check=False)
+                        watch_retry = await run_cmd(["bash", "scripts/watch-deploy.sh", "--expect-run"], cwd=root, check=False)
                         rm_retry = re.search(r"Watching GitHub Actions run (\d+)", watch_retry.stdout)
                         retry_run_id = rm_retry.group(1) if rm_retry else ""
                         if watch_retry.returncode == 0:
@@ -1861,25 +1892,39 @@ async def run_conditional_sleep_recap(
     *,
     recap_type: str,
     agent_model: str,
-) -> tuple[int, list[str], str, str | None]:
+) -> tuple[int, list[str], str | None, str | None, bool]:
+    if any(is_quota_exhaustion_error(p) for p in problems):
+        if "log" in globals() and callable(globals()["log"]):
+            log(f"/sleep ({primary_origin}): provider quota exhausted (HTTP 429); skipping LLM Recap and halting cleanly")
+        return 0, [], None, None, True
     recap_log = f"work/_logs/sleep-{primary_origin}-recap.md"
     protected_prefix_before = snapshot_protected_prefixes(root=ROOT)
     today = datetime.now().strftime("%Y-%m-%d")
-    recap_res = await agent(
-        prompt=(
-            f"Conditional `/sleep` `/recap` for `{primary_origin}` in `{ROOT}` per `docs/charters/recap.md` and `docs/wave-refinement-plan.md` §4.5.\n"
-            f"- Confirmed problem(s): {'; '.join(problems)}\n"
-            f"- Inspect affected `work/<slug>/` workspaces and `work/wave.md` strictly on a need-to-know basis against `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`.\n"
-            f"- Write the concise report, sha256 table of any modified files, open_issues count, and `RECAP: confirmed (log: {recap_log}, files: <N>, date: {today})` to `{recap_log}`.\n"
-            "- Do NOT run `git commit`, `git push`, or delete `work/` directories (the workflow commits verified tracked files).\n"
-            "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"OPEN_ISSUES\"`, `open_issues`, `log`, `modified_files`, `summary`). Do NOT call `send_message`."
-        ),
-        schema=RECAP_SCHEMA,
-        role=f"Recap (/sleep): {primary_origin}",
-        type_name=recap_type,
-        workspace="inherit",
-        model=agent_model,
-    )
+    try:
+        recap_res = await agent(
+            prompt=(
+                f"Conditional `/sleep` `/recap` for `{primary_origin}` in `{ROOT}` per `docs/charters/recap.md` and `docs/wave-refinement-plan.md` §4.5.\n"
+                f"- Confirmed problem(s): {'; '.join(problems)}\n"
+                f"- Inspect affected `work/<slug>/` workspaces and `work/wave.md` strictly on a need-to-know basis against `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`.\n"
+                f"- Write the concise report, sha256 table of any modified files, open_issues count, and `RECAP: confirmed (log: {recap_log}, files: <N>, date: {today})` to `{recap_log}`.\n"
+                "- Do NOT run `git commit`, `git push`, or delete `work/` directories (the workflow commits verified tracked files).\n"
+                "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"OPEN_ISSUES\"`, `open_issues`, `log`, `modified_files`, `summary`). Do NOT call `send_message`."
+            ),
+            schema=RECAP_SCHEMA,
+            role=f"Recap (/sleep): {primary_origin}",
+            type_name=recap_type,
+            workspace="inherit",
+            model=agent_model,
+        )
+    except Exception as exc:
+        quota_hit = is_quota_exhaustion_error(str(exc))
+        cleanup_crashed_recap_stub(recap_log, exc, quota=quota_hit, root=ROOT)
+        if quota_hit:
+            if "log" in globals() and callable(globals()["log"]):
+                log(f"/sleep recap ({primary_origin}) hit HTTP 429 quota exhaustion; cleared IN_PROGRESS stub and halting cleanly")
+            return 0, [], None, None, True
+        return 1, [], recap_log, f"/sleep recap crashed: {type(exc).__name__}: {exc}", False
+
     open_issues = int(recap_res["open_issues"])
     reported_files = recap_res.get("modified_files")
     protected_hits = await detect_protected_outer_anchor_changes(
@@ -1901,7 +1946,7 @@ async def run_conditional_sleep_recap(
                 f"- **Status:** `STATUS: OPEN_ISSUES` (`open_issues={open_issues}`)\n"
                 f"- **Protected Path(s):** {', '.join(f'`{p}`' for p in protected_hits)}\n"
             )
-        return open_issues, protected_hits, recap_log, guard_note
+        return open_issues, protected_hits, recap_log, guard_note, False
 
     dirty_files, skipped_files = await filter_dirty_repo_commit_paths(reported_files, root=ROOT)
     if skipped_files and "log" in globals() and callable(globals()["log"]):
@@ -1910,7 +1955,7 @@ async def run_conditional_sleep_recap(
         await run_cmd(["git", "add", "--", *dirty_files], cwd=ROOT, check=True)
         await run_cmd(["git", "commit", "-m", f"Recap (/sleep {primary_origin}): apply verified charter/spec fix"], cwd=ROOT, check=True)
         await run_cmd(["git", "push", "origin", "main"], cwd=ROOT, check=True)
-    return open_issues, [], recap_log, None
+    return open_issues, [], recap_log, None, False
 
 
 async def execute_layer_ripple(
@@ -2593,8 +2638,9 @@ async def main() -> dict:
     recap_log: str | None = None
     protected_outer_anchors: list[str] = []
     guard_note: str | None = None
+    quota_exhausted = False
     if problems:
-        open_issues, protected_outer_anchors, recap_log, guard_note = await run_conditional_sleep_recap(
+        open_issues, protected_outer_anchors, recap_log, guard_note, quota_exhausted = await run_conditional_sleep_recap(
             primary_origin,
             problems,
             recap_type=recap_type,
@@ -2602,7 +2648,8 @@ async def main() -> dict:
         )
 
     stop_reason = (
-        "OPEN_ISSUES" if (protected_outer_anchors or open_issues > 0)
+        "QUOTA_EXHAUSTED" if quota_exhausted
+        else "OPEN_ISSUES" if (protected_outer_anchors or open_issues > 0)
         else halt_reason if halt_reason is not None
         else "DONE"
     )

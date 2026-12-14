@@ -33,14 +33,59 @@ require_uint WATCH_DEPLOY_POLL_SECS "$POLL_INTERVAL" 1
 require_uint WATCH_DEPLOY_QUEUE_TIMEOUT_SECS "$QUEUE_TIMEOUT_SECS" 0
 require_uint WATCH_DEPLOY_TIMEOUT_SECS "$MAX_WAIT_SECS" 0
 
-TARGET_REF="${1:-HEAD}"
+TARGET_REF="HEAD"
+EXPECT_RUN=0
+case "${WATCH_DEPLOY_EXPECT_RUN:-0}" in
+  1|true|TRUE|yes|YES) EXPECT_RUN=1 ;;
+  0|false|FALSE|no|NO|"") EXPECT_RUN=0 ;;
+  *)
+    echo "Error: WATCH_DEPLOY_EXPECT_RUN must be 0/1/true/false (got '${WATCH_DEPLOY_EXPECT_RUN}')." >&2
+    exit 1
+    ;;
+esac
+
+POSITIONAL_SET=0
+while (( $# > 0 )); do
+  case "$1" in
+    --expect-run)
+      EXPECT_RUN=1
+      shift
+      ;;
+    --)
+      shift
+      if (( $# > 1 )) || (( $# == 1 && POSITIONAL_SET == 1 )); then
+        echo "Usage: watch-deploy.sh [--expect-run] [commit-ref]" >&2
+        exit 2
+      fi
+      if (( $# == 1 )); then
+        TARGET_REF="$1"
+        POSITIONAL_SET=1
+      fi
+      break
+      ;;
+    -*)
+      echo "Error: Unknown option '$1'. Usage: watch-deploy.sh [--expect-run] [commit-ref]" >&2
+      exit 2
+      ;;
+    *)
+      if (( POSITIONAL_SET == 1 )); then
+        echo "Usage: watch-deploy.sh [--expect-run] [commit-ref]" >&2
+        exit 2
+      fi
+      TARGET_REF="$1"
+      POSITIONAL_SET=1
+      shift
+      ;;
+  esac
+done
+
 if ! COMMIT="$(git rev-parse --verify --end-of-options "${TARGET_REF}^{commit}" 2>/dev/null)"; then
   echo "Error: Unable to resolve commit '$TARGET_REF'." >&2
   exit 1
 fi
 SITE_PATHS_RE='^(content/|data/|assets/|build\.mjs$|style\.css$|package.*\.json$|\.github/workflows/deploy\.yml$)'
 
-if ! git diff-tree --no-commit-id --name-only -r "$COMMIT" | grep -qE "$SITE_PATHS_RE"; then
+if (( EXPECT_RUN == 0 )) && ! git diff-tree --no-commit-id --name-only -r "$COMMIT" | grep -qE "$SITE_PATHS_RE"; then
   EXISTING_RUN="$(gh run list --commit "$COMMIT" --limit 1 --json databaseId --jq '.[0].databaseId // empty' </dev/null || true)"
   if [[ -z "$EXISTING_RUN" ]]; then
     echo "No site-input changes in commit $COMMIT; GitHub Pages deploy not required (skipped)."
