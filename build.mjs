@@ -1110,6 +1110,7 @@ function readBook(posts) {
       title,
       ...splitBilingual(title),
       subtitle,
+      bodyMarkdown,
       html: markdownToHtml(rebaseBookMarkdown(bodyMarkdown), { bilingual: true }),
       slugs,
       outputPath: `book/${slug}/`,
@@ -2136,7 +2137,154 @@ function buildPresentations(posts, book = null) {
     }
   }
 
-  // Ensure pinned manifesto leads Method while preserving top synaptic hubs everywhere
+  // Helper: split part preface markdown into pure ZH and EN plain paragraphs
+  const splitPrefaceParas = (md = '') => {
+    const blocks = String(md)
+      .split(/\n\s*\n+/)
+      .map((b) => stripMdLinks(b.replace(/\s+/g, ' ').trim()))
+      .filter(Boolean);
+    const zh = [];
+    const en = [];
+    for (const b of blocks) {
+      if (languageOf(b) === 'zh') zh.push(b);
+      else en.push(b);
+    }
+    return { zh, en: en.length ? en : zh };
+  };
+
+  const hasVideo = (slug) => Boolean(YOUTUBE[slug]?.en?.id || YOUTUBE[slug]?.zh?.id);
+  const hasAudio = (slug) => Boolean(SPOTIFY[slug]?.en?.id || SPOTIFY[slug]?.zh?.id);
+
+  // Studio multimodal counts
+  let videoPosts = 0;
+  let videoClips = 0;
+  for (const [slug, v] of Object.entries(YOUTUBE)) {
+    if (!partIdxBySlug.has(slug)) continue;
+    const c = (v?.en?.id ? 1 : 0) + (v?.zh?.id ? 1 : 0);
+    if (c > 0) { videoPosts += 1; videoClips += c; }
+  }
+  let podcastPosts = 0;
+  let podcastEpisodes = 0;
+  for (const [slug, v] of Object.entries(SPOTIFY)) {
+    if (!partIdxBySlug.has(slug)) continue;
+    const c = (v?.en?.id ? 1 : 0) + (v?.zh?.id ? 1 : 0);
+    if (c > 0) { podcastPosts += 1; podcastEpisodes += c; }
+  }
+
+  // Chronological monthly growth timeline by Part
+  const monthBuckets = new Map();
+  let latestDate = '';
+  for (const post of posts) {
+    const pIdx = partIdxBySlug.get(post.slug);
+    if (pIdx === undefined) continue;
+    const iso = String(post.dateIso || '');
+    if (iso > latestDate) latestDate = iso;
+    const ym = /^\d{4}-\d{2}/.test(iso) ? iso.slice(0, 7) : '2026-02';
+    if (!monthBuckets.has(ym)) {
+      monthBuckets.set(ym, { ym, total: 0, byPart: Array(partCount).fill(0) });
+    }
+    const mb = monthBuckets.get(ym);
+    mb.total += 1;
+    mb.byPart[pIdx] += 1;
+  }
+  const timeline = [...monthBuckets.values()].sort((a, b) => a.ym.localeCompare(b.ym));
+
+  // Top 12 cognitive hubs across the entire Living Book
+  const topHubs = posts
+    .filter((p) => partIdxBySlug.has(p.slug))
+    .map((p) => {
+      const pt = splitBilingual(p.title);
+      return {
+        slug: p.slug,
+        titleZh: pt.zh || p.title,
+        titleEn: pt.en || p.title,
+        partIdx: partIdxBySlug.get(p.slug),
+        inDegree: inDegree.get(p.slug) ?? 0,
+        url: `../${p.outputPath}`,
+        hasVideo: hasVideo(p.slug),
+        hasAudio: hasAudio(p.slug),
+      };
+    })
+    .sort((a, b) => b.inDegree - a.inDegree)
+    .slice(0, 12);
+
+  // Index of Premises live statistics, label buckets, full searchable archive, and per-part premise map
+  const labelMap = new Map();
+  const sectionsData = book
+    ? book.premiseIndex.sections.map((s) => ({
+        id: s.id,
+        zh: s.zh,
+        en: s.en || s.zh,
+        count: s.entries.length,
+      }))
+    : [];
+
+  const rawAllPremises = [];
+  if (book) {
+    book.premiseIndex.sections.forEach((s, secIdx) => {
+      for (const e of s.entries) {
+        const rawLabel = e.label || '哲学 / Philosophical';
+        if (!labelMap.has(rawLabel)) {
+          const split = splitBilingual(rawLabel);
+          labelMap.set(rawLabel, { key: rawLabel, zh: split.zh, en: split.en || split.zh, count: 0, entries: [] });
+        }
+        const bucket = labelMap.get(rawLabel);
+        bucket.count += 1;
+        const zhPara = e.paras.find((p) => languageOf(p) === 'zh') || e.paras[0] || '';
+        const enPara = e.paras.find((p) => languageOf(p) === 'en') || e.paras[1] || zhPara;
+        const rec = {
+          ...e,
+          secIdx,
+          sectionZh: s.zh,
+          sectionEn: s.en || s.zh,
+          labelKey: rawLabel,
+          zhClean: stripMdLinks(zhPara),
+          enClean: stripMdLinks(enPara),
+        };
+        bucket.entries.push(rec);
+        rawAllPremises.push(rec);
+      }
+    });
+  }
+
+  const sortedLabels = [...labelMap.values()].sort((a, b) => b.count - a.count);
+  const labelIdxByKey = new Map(sortedLabels.map((b, i) => [b.key, i]));
+
+  const labelsData = sortedLabels.map((bucket) => ({
+    key: bucket.key,
+    zh: bucket.zh,
+    en: bucket.en,
+    count: bucket.count,
+    samples: [...bucket.entries]
+      .sort((a, b) => b.links.length - a.links.length)
+      .slice(0, 4)
+      .map((e) => ({
+        titleZh: e.zh,
+        titleEn: e.en || e.zh,
+        sectionZh: e.sectionZh,
+        sectionEn: e.sectionEn,
+        zh: e.zhClean,
+        en: e.enClean,
+        linksCount: e.links.length,
+        url: `../${book.premiseIndex.outputPath}#${e.id}`,
+      })),
+  }));
+
+  // Compact all-615 searchable premise archive: [id, titleZh, titleEn, secIdx, labelIdx, zh, en, linksCount]
+  const allEntries = [...rawAllPremises]
+    .sort((a, b) => b.links.length - a.links.length || (a.en || a.zh).localeCompare(b.en || b.zh))
+    .map((e) => [
+      e.id,
+      e.zh,
+      e.en || e.zh,
+      e.secIdx,
+      labelIdxByKey.get(e.labelKey) ?? 0,
+      e.zhClean,
+      e.enClean,
+      e.links.length,
+    ]);
+
+  // Ensure pinned manifesto leads Method while preserving top synaptic hubs + newest frontier cuts everywhere
   const PINNED_PART_LEADS = {
     method: ['manifesto-of-not-a-theory-of-everything', 'openness-is-consistency', 'the-scaffolding-we-forget'],
   };
@@ -2146,28 +2294,95 @@ function buildPresentations(posts, book = null) {
         const titles = splitBilingual(part.title);
         const subs = splitBilingual(part.subtitle || '');
         const lbl = partLabel(part);
+        const prefaceParas = splitPrefaceParas(part.bodyMarkdown);
+        const partSlugSet = new Set(part.slugs);
         const partInLinks = part.slugs.reduce((sum, s) => sum + (inDegree.get(s) ?? 0), 0);
 
         const rankedSlugs = [...part.slugs].sort((a, b) => (inDegree.get(b) ?? 0) - (inDegree.get(a) ?? 0));
-        const leadSeeds = (PINNED_PART_LEADS[part.slug] ?? []).filter((s) => part.slugs.includes(s));
-        const orderedSlugs = [...new Set([...leadSeeds, ...rankedSlugs])];
+        const leadSeeds = (PINNED_PART_LEADS[part.slug] ?? []).filter((s) => partSlugSet.has(s));
+        const orderedHubSlugs = [...new Set([...leadSeeds, ...rankedSlugs])];
 
-        const featured = [];
-        for (const s of orderedSlugs) {
+        const makePlate = (s, role) => {
           const p = book.postsBySlug.get(s);
-          if (!p || !p.cover) continue;
+          if (!p || !p.cover) return null;
           const pt = splitBilingual(p.title);
-          if (!pt.zh || !pt.en) continue;
-          featured.push({
+          if (!pt.zh || !pt.en) return null;
+          return {
             slug: p.slug,
             titleZh: pt.zh,
             titleEn: pt.en,
             coverUrl: p.cover.url,
             inDegree: inDegree.get(p.slug) ?? 0,
             url: `../${p.outputPath}`,
-          });
+            role,
+            hasVideo: hasVideo(p.slug),
+            hasAudio: hasAudio(p.slug),
+          };
+        };
+
+        const featured = [];
+        const picked = new Set();
+        for (const s of orderedHubSlugs) {
+          const plate = makePlate(s, 'hub');
+          if (!plate) continue;
+          featured.push(plate);
+          picked.add(s);
           if (featured.length >= 3) break;
         }
+        // Append up to 2 newest frontier essays (in chronological end order) with covers
+        for (let i = part.slugs.length - 1; i >= 0 && featured.length < 5; i--) {
+          const s = part.slugs[i];
+          if (picked.has(s)) continue;
+          const plate = makePlate(s, 'frontier');
+          if (!plate) continue;
+          featured.push(plate);
+          picked.add(s);
+        }
+
+        // Top 6 Index of Premises entries substantively traced in this Part
+        const keyPremises = rawAllPremises
+          .map((e) => {
+            let overlap = 0;
+            for (const slug of e.links) {
+              if (partSlugSet.has(slug)) overlap += 1;
+            }
+            return { e, overlap };
+          })
+          .filter((x) => x.overlap > 0)
+          .sort((a, b) => b.overlap - a.overlap || b.e.links.length - a.e.links.length)
+          .slice(0, 6)
+          .map(({ e, overlap }) => ({
+            titleZh: e.zh,
+            titleEn: e.en || e.zh,
+            labelKey: e.labelKey,
+            countInPart: overlap,
+            totalLinks: e.links.length,
+            url: `../${book.premiseIndex.outputPath}#${e.id}`,
+          }));
+
+        // Top 3 strongest cross-part synaptic bridges
+        const bridges = [];
+        for (let j = 0; j < partCount; j++) {
+          if (j === idx) continue;
+          const w = partMatrix[idx]?.[j] || 0;
+          if (w > 0) bridges.push({ idx: j, slug: book.parts[j].slug, weight: w });
+        }
+        bridges.sort((a, b) => b.weight - a.weight);
+
+        // Compact chronological essay roster for the on-demand Part Deep-Dive Drawer
+        let partVideos = 0;
+        let partPodcasts = 0;
+        const essays = part.slugs.map((s) => {
+          const p = book.postsBySlug.get(s);
+          const pt = splitBilingual(p?.title || s);
+          const hv = hasVideo(s);
+          const ha = hasAudio(s);
+          if (hv) partVideos += 1;
+          if (ha) partPodcasts += 1;
+          const mediaBits = (hv ? 1 : 0) | (ha ? 2 : 0);
+          const ym = /^\d{4}-\d{2}/.test(String(p?.dateIso || '')) ? String(p.dateIso).slice(0, 7) : '';
+          return [s, pt.zh || p?.title || s, pt.en || p?.title || s, inDegree.get(s) ?? 0, mediaBits, ym];
+        });
 
         return {
           slug: part.slug,
@@ -2179,65 +2394,20 @@ function buildPresentations(posts, book = null) {
           titleEn: titles.en || titles.zh,
           subZh: subs.zh,
           subEn: subs.en || subs.zh,
+          prefaceZh: prefaceParas.zh,
+          prefaceEn: prefaceParas.en,
           count: part.slugs.length,
           inLinks: partInLinks,
+          videoCount: partVideos,
+          podcastCount: partPodcasts,
           url: `../${part.outputPath}`,
           featured,
+          keyPremises,
+          bridges: bridges.slice(0, 3),
+          essays,
         };
       })
     : [];
-
-  // Index of Premises live statistics and top entries per label
-  const labelMap = new Map();
-  const sectionsData = book
-    ? book.premiseIndex.sections.map((s) => ({
-        id: s.id,
-        zh: s.zh,
-        en: s.en || s.zh,
-        count: s.entries.length,
-      }))
-    : [];
-
-  if (book) {
-    for (const s of book.premiseIndex.sections) {
-      for (const e of s.entries) {
-        const rawLabel = e.label || '哲学 / Philosophical';
-        if (!labelMap.has(rawLabel)) {
-          const split = splitBilingual(rawLabel);
-          labelMap.set(rawLabel, { key: rawLabel, zh: split.zh, en: split.en || split.zh, count: 0, entries: [] });
-        }
-        const bucket = labelMap.get(rawLabel);
-        bucket.count += 1;
-        bucket.entries.push({ ...e, sectionZh: s.zh, sectionEn: s.en || s.zh });
-      }
-    }
-  }
-
-  const labelsData = [...labelMap.values()]
-    .sort((a, b) => b.count - a.count)
-    .map((bucket) => ({
-      key: bucket.key,
-      zh: bucket.zh,
-      en: bucket.en,
-      count: bucket.count,
-      samples: [...bucket.entries]
-        .sort((a, b) => b.links.length - a.links.length)
-        .slice(0, 4)
-        .map((e) => {
-          const zhPara = e.paras.find((p) => languageOf(p) === 'zh') || e.paras[0] || '';
-          const enPara = e.paras.find((p) => languageOf(p) === 'en') || e.paras[1] || zhPara;
-          return {
-            titleZh: e.zh,
-            titleEn: e.en || e.zh,
-            sectionZh: e.sectionZh,
-            sectionEn: e.sectionEn,
-            zh: stripMdLinks(zhPara),
-            en: stripMdLinks(enPara),
-            linksCount: e.links.length,
-            url: `../${book.premiseIndex.outputPath}#${e.id}`,
-          };
-        }),
-    }));
 
   // Load pre-generated bilingual guide narration audio manifest (same-origin hashed URLs + exact durations)
   const guideAudioDir = path.join(scriptDir, 'assets', 'audio', 'guide');
@@ -2265,13 +2435,22 @@ function buildPresentations(posts, book = null) {
     partCount,
     premiseCount: entryCount,
     linkCount: totalLinks,
+    videoPosts,
+    videoClips,
+    podcastPosts,
+    podcastEpisodes,
+    latestDate: latestDate.slice(0, 10),
     heroCoverUrl: heroPost?.cover?.url ?? SITE.socialImage,
     parts: partsData,
     partMatrix,
+    topHubs,
+    timeline,
     audio: audioTracks,
     indexStats: {
+      baseUrl: book ? `../${book.premiseIndex.outputPath}` : '../book/index-of-premises/',
       sections: sectionsData,
       labels: labelsData,
+      allEntries,
     },
   };
   const safeBookJson = JSON.stringify(bookData).replaceAll('</', '<\\/');

@@ -50,6 +50,34 @@
         "text_sha256": "0e7c1e13c4ef4dc7"
       }
     },
+    "image-lag": {
+      "en": {
+        "file": "en/image-lag.mp3",
+        "duration": 42.55,
+        "bytes": 255980,
+        "text_sha256": "7b051595d28d1197"
+      },
+      "zh": {
+        "file": "zh/image-lag.mp3",
+        "duration": 42.26,
+        "bytes": 254108,
+        "text_sha256": "f11fc367b251fa33"
+      }
+    },
+    "dimensions": {
+      "en": {
+        "file": "en/dimensions.mp3",
+        "duration": 35.49,
+        "bytes": 213500,
+        "text_sha256": "e9e3f97d1311383d"
+      },
+      "zh": {
+        "file": "zh/dimensions.mp3",
+        "duration": 27.0,
+        "bytes": 162668,
+        "text_sha256": "65306b0ef86e36cb"
+      }
+    },
     "orthogonal": {
       "en": {
         "file": "en/orthogonal.mp3",
@@ -109,15 +137,15 @@
     "part-physics": {
       "en": {
         "file": "en/part-physics.mp3",
-        "duration": 24.36,
-        "bytes": 146828,
-        "text_sha256": "f19d95a0440ee72d"
+        "duration": 27.71,
+        "bytes": 166844,
+        "text_sha256": "682eab68609d2b97"
       },
       "zh": {
         "file": "zh/part-physics.mp3",
-        "duration": 24.96,
-        "bytes": 150428,
-        "text_sha256": "34a912000bfb305e"
+        "duration": 26.08,
+        "bytes": 157052,
+        "text_sha256": "649774ad592cbc9c"
       }
     },
     "part-mathematics": {

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate bilingual (EN / ZH) studio narration MP3 tracks for the 21-slide
+Generate bilingual (EN / ZH) studio narration MP3 tracks for the 23-slide
 Living Book interactive guide (/guide/) using local Kokoro ONNX (EN) and
 local VoxCPM2 + mlx_whisper backcheck (ZH) + ffmpeg mastering.
 
@@ -105,6 +105,30 @@ SCRIPTS = [
         "将因果剥离第一人称，便催生抽干观察者的发条宇宙；将第一人称剥离因果，觉知便脱离现实摩擦，滑入唯我论与空想。",
     ),
     (
+        "image-lag",
+        "A Mind measures its own heading against a retained self-image, lagging one step behind the living edge. "
+        "That one-step gap is the steering signal. "
+        "Excess image lag begins when a stale self-image is defended and exempted from re-rendering: "
+        "consequences land in the live field yet register against the frozen frame, arriving as alien external fate. "
+        "Meanwhile, finite capacity means overload folds independent axes onto one line, so critique of a model registers as personal attack. "
+        "On paper, one plus one equals two is costless; in living causality, every plus-one crosses irreversible friction.",
+        "心智借由滞后一步的自我形象，度量前行的方向；这一步之差，是清晰的导航信号。"
+        "超额的形象滞后，始于把旧形象冻结起来，免于重绘：自身行动的后果落在活态现场，却撞上陈旧参照，便显现为陌生的外在命运。"
+        "同时，中心的边界有限；一旦过载，两条原本独立的坐标轴，就会折叠成一线，对模型的质疑，便被读作对自我价值的攻击。"
+        "纸面上的一加一等于二，成本为零；而在活态因果里，每一次加一，都穿越不可逆的摩擦。",
+    ),
+    (
+        "dimensions",
+        "First-person lived presence in the present slice is an open, ultra-high-dimensional field of potential infinity — finite at any discrete instant, yet never sealed. "
+        "The Mind can conceive four or more dimensions because awareness already operates beyond low-dimensional maps. "
+        "Three-dimensional space and spatialized time are cognitive down-projections constructed to navigate friction. "
+        "Mistaking those internal simulations for a sealed block universe standing above the observer is dimensional inversion.",
+        "第一人称在当下的活态现场，是一片敞开的超高维信息基底，属于潜无限：任意瞬间可见的自由度都有限，却随递归区分永不封口。"
+        "心智之所以能构想四维与高维空间，因为感知本身维度更高。"
+        "三维空间与空间化的时间轴，都是心智为穿越摩擦生成的低维导航投影。"
+        "把这套内部模拟，倒置为凌驾观察者之上的封闭块状宇宙，便陷入了维度倒置。",
+    ),
+    (
         "orthogonal",
         "Not a Theory of Everything is not an Anti-Theory of Everything. "
         "An anti-stance stays trapped on the same one-dimensional axis, parasitic on what it opposes. "
@@ -146,10 +170,10 @@ SCRIPTS = [
     (
         "part-physics",
         "Part Two turns to the myth that physics is the law. "
-        "Physics excels at recording macroscopic invariances reproducible across observers under controlled measurement. "
+        "Physics excels at charting macroscopic patterns stabilized across recurring friction and reinforced through returning public traces, indispensable in engineering and controlled experiments. "
         "Its incompleteness begins when that measurement record is inverted into a prior cosmic legislator — mistaking a cut from past contact for a closed script governing reality yet to unfold.",
         "第二部，切入物理即定律的迷思。"
-        "物理学精密记录了，不同观察者在受控条件下，稳定复现的宏观不变性，在工程建造与实验推演中无可替代。"
+        "物理学精密记录了，在反复摩擦中稳定下来，并由回返的公共痕迹强化的宏观模式，在工程建造与受控实验中，无可替代。"
         "它的不完备，始于将测量记录，倒置为先于观察者的宇宙立法者；把过往接触的切面，当成支配未发生现实的封闭剧本。",
     ),
     (
@@ -564,7 +588,7 @@ def main() -> None:
     parser.add_argument("--sync", action="store_true", help="Regenerate only slides whose script text_sha256 changed or whose MP3 is missing")
     parser.add_argument("--check-sync", action="store_true", help="Read-only check: report slides whose script differs from manifest.json (exit 1 if stale)")
     parser.add_argument("--stamp-manifest", action="store_true", help="Stamp current script text_sha256 onto existing manifest.json without regenerating MP3s")
-    parser.add_argument("--slides", default="", help="Comma-separated slide IDs to target (default: all 21 slides)")
+    parser.add_argument("--slides", default="", help="Comma-separated slide IDs to target (default: all slides)")
     parser.add_argument("--lang", choices=["en", "zh", "all"], default="all", help="Which language(s) to regenerate")
     parser.add_argument("--en-voice", default=VOICES["en"], help="Kokoro voice for English (default: bm_george)")
     parser.add_argument("--en-speed", type=float, default=KOKORO_SPEED, help="Kokoro speech speed for English")
