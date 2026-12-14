@@ -2653,6 +2653,20 @@
     const BOOK_DATA = __BOOK_DATA_JSON__;
 
     const PARTS_BY_SLUG = new Map((BOOK_DATA.parts || []).map((p) => [p.slug, p]));
+    const PART_COUNT = BOOK_DATA.partCount || (BOOK_DATA.parts ? BOOK_DATA.parts.length : 14);
+    const BOOK_SURFACES = PART_COUNT + 2; // parts + preface + index-of-premises
+    const EN_NUM_WORDS = [
+      '', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten',
+      'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty',
+    ];
+    function partWordEn(n) { return EN_NUM_WORDS[n] || String(n); }
+    function partWordZh(n) {
+      const d = '零一二三四五六七八九';
+      if (n <= 10) return n === 10 ? '十' : (d[n] || String(n));
+      if (n < 20) return '十' + d[n - 10];
+      if (n < 100) return d[Math.floor(n / 10)] + '十' + (n % 10 ? d[n % 10] : '');
+      return String(n);
+    }
 
     /* =========================================================================
        BILINGUAL UI STRINGS (Strict EN / 中文 separation, zero banned words)
@@ -2669,7 +2683,7 @@
         autoOn: 'Playing',
         overviewTitle: (n) => `Not a ToE — ${n}-Slide Panorama`,
         act1: 'ACT I · THE GROUND & MECHANICS',
-        act2: 'ACT II · THE FOURTEEN PARTS',
+        act2: `ACT II · THE ${partWordEn(PART_COUNT).toUpperCase()} PARTS`,
         act3: 'ACT III · ARCHIVE & ENTRY',
         usefulWithin: 'Useful Within',
         boundaryBegins: 'Boundary Begins',
@@ -2682,7 +2696,7 @@
         linksUnit: 'incoming links',
         playTour: '▶ Play Narrated Tour',
         beginTour: 'Step Manually →',
-        jumpParts: 'All 14 Parts',
+        jumpParts: `All ${PART_COUNT} Parts`,
         enterBook: 'Enter Living Book',
         replay: '↺ Replay from Slide 1',
         openOverview: (n) => `⊞ Open ${n}-Slide Index`,
@@ -2712,7 +2726,7 @@
         latticeTabGrowth: 'Growth Timeline',
         latticeTabResnet: 'Dynamic ResNet Loop',
         latticeHint: 'Hover a part to inspect bridges · Click to fire L1→L2 sleep ripple',
-        latticeGrowthHint: 'Hover any month to inspect cumulative growth across all 14 parts',
+        latticeGrowthHint: `Hover any month to inspect cumulative growth across all ${PART_COUNT} parts`,
         latticeResnetHint: 'Live yₗ₊₁ = yₗ + F(yₗ, θₗ) loop · Click any stage to pulse residual update',
         orthoDrag: 'Drag canvas or slider across -90° (Anti-ToE) ↔ 0° (Orthogonal ⊥) ↔ +90° (ToE)',
         orthoPresetAnti: '-90° Anti-ToE',
@@ -2747,7 +2761,7 @@
         autoOn: '播放中',
         overviewTitle: (n) => `非万物之理 · ${n} 页全景目录`,
         act1: '第一幕 · 起点与机制',
-        act2: '第二幕 · 十四卷全景',
+        act2: `第二幕 · ${partWordZh(PART_COUNT)}卷全景`,
         act3: '第三幕 · 索引与进入',
         usefulWithin: '适用之内',
         boundaryBegins: '边界始于',
@@ -2760,7 +2774,7 @@
         linksUnit: '条入链',
         playTour: '▶ 播放语音导览',
         beginTour: '手动翻页 →',
-        jumpParts: '十四卷全景',
+        jumpParts: `${partWordZh(PART_COUNT)}卷全景`,
         enterBook: '进入活书首页',
         replay: '↺ 从第一页重播',
         openOverview: (n) => `⊞ 打开 ${n} 页全景目录`,
@@ -2790,7 +2804,7 @@
         latticeTabGrowth: '生长时间轴',
         latticeTabResnet: '动态残差回路',
         latticeHint: '悬停检视真实连线 · 点击任一卷发射多层睡眠整合波',
-        latticeGrowthHint: '悬停任一月份，查看全书十四卷累积生长轨迹',
+        latticeGrowthHint: `悬停任一月份，查看全书${partWordZh(PART_COUNT)}卷累积生长轨迹`,
         latticeResnetHint: '实时 yₗ₊₁ = yₗ + F(yₗ, θₗ) 回路 · 点击任一节点发射更新脉冲',
         orthoDrag: '拖动坐标图或滑杆，覆盖全区间：-90°（反万物之理）↔ 0°（正交 ⊥）↔ +90°（万物之理）',
         orthoPresetAnti: '-90° 反万物之理',
@@ -4034,7 +4048,7 @@
                 <div class="way-card">
                   <div>
                     <span class="way-num">${L === 'zh' ? '路径 01 · 按部阅读' : 'WAY 01 · BY PART'}</span>
-                    <h2 class="way-title">${L === 'zh' ? '十四卷目录' : 'The Fourteen Parts'}</h2>
+                    <h2 class="way-title">${L === 'zh' ? `${partWordZh(PART_COUNT)}卷目录` : `The ${partWordEn(PART_COUNT)} Parts`}</h2>
                     <p class="way-desc">${L === 'zh'
                       ? '从目录进入某一种被普遍奉为真理的信念，随笔依写作顺序排列，每一卷都保留着溯源展开的先后。'
                       : 'Enter any commonly held belief from the contents; essays stay in the order written so each part preserves how the tracing unfolded.'}</p>
@@ -5727,8 +5741,8 @@
         ctx.font = `600 ${(10 * s).toFixed(1)}px ui-monospace, monospace`;
         ctx.textAlign = 'left';
         ctx.fillText(L === 'zh'
-          ? `累积随笔曲线（共 ${fmtNum(BOOK_DATA.postCount)} 篇 · 十四卷按月堆叠）`
-          : `CUMULATIVE GROWTH (${fmtNum(BOOK_DATA.postCount)} ESSAYS · 14 PARTS STACKED BY MONTH)`, padL, padT - 14 * s);
+          ? `累积随笔曲线（共 ${fmtNum(BOOK_DATA.postCount)} 篇 · ${partWordZh(PART_COUNT)}卷按月堆叠）`
+          : `CUMULATIVE GROWTH (${fmtNum(BOOK_DATA.postCount)} ESSAYS · ${PART_COUNT} PARTS STACKED BY MONTH)`, padL, padT - 14 * s);
         c._monthCols = cols;
         c._nodes = [];
         return;
@@ -5742,7 +5756,7 @@
           { ang: -Math.PI * 0.5, accent: '#34b87c', en: 'LIVING MIND', zh: '活态心智（前沿）', subEn: 'First-Person Edge', subZh: '第一人称涉险' },
           { ang: -Math.PI * 0.1, accent: '#4f9cf0', en: '/wake · CUT', zh: '/wake · 清醒切分', subEn: 'New Essay N', subZh: '生成新随笔 N' },
           { ang: Math.PI * 0.3, accent: '#d4a853', en: '/sleep · L1→L2', zh: '/sleep · 涟漪整合', subEn: 'Propagate DELTA', subZh: '沿突触回传重绘' },
-          { ang: Math.PI * 0.7, accent: '#a480f2', en: '/deep-sleep', zh: '/deep-sleep · 全局整合', subEn: 'All 508 + 16 Book', subZh: '全书与前提索引对齐' },
+          { ang: Math.PI * 0.7, accent: '#a480f2', en: '/deep-sleep', zh: '/deep-sleep · 全局整合', subEn: `All ${fmtNum(BOOK_DATA.postCount)} + ${BOOK_SURFACES} Book`, subZh: '全书与前提索引对齐' },
           { ang: Math.PI * 1.1, accent: '#e05a5a', en: '/recap · RENEW', zh: '/recap · 边界进化', subEn: 'Refine θₗ Horizon', subZh: '扩展操作视界 θₗ' },
         ];
         const pts = stages.map((st) => ({
@@ -7341,8 +7355,8 @@
                 if (mh >= 0 && c._monthCols?.[mh]) {
                   const m = c._monthCols[mh].m;
                   cap.textContent = L === 'zh'
-                    ? `${m.ym}：新增 ${m.total} 篇 · 累积 ${m.cum} 篇（跨十四卷）`
-                    : `${m.ym}: +${m.total} essays · ${m.cum} cumulative across 14 parts`;
+                    ? `${m.ym}：新增 ${m.total} 篇 · 累积 ${m.cum} 篇（跨${partWordZh(PART_COUNT)}卷）`
+                    : `${m.ym}: +${m.total} essays · ${m.cum} cumulative across ${PART_COUNT} parts`;
                 } else {
                   cap.textContent = u.latticeGrowthHint;
                 }
