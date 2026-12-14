@@ -118,9 +118,9 @@ Tesla's data, for all its limitations, represents something the institutional fr
 
 ## 四、 机制揭示了什么 / 4. What the Mechanism Reveals
 
-常规叙事将机构定位为挡在危险技术与脆弱公众之间的保护屏障。但在这一叙事之下运转的结构却截然不同：机构的存在价值仰赖于持续的风险管理，个体的委托削薄了直接的风险评估能力，而由此产生的延误，恰恰拉长了双方原本试图避免的伤害。
+常规叙事将机构定位为挡在危险技术与脆弱公众之间的保护屏障。但在这一叙事之下运转的结构却截然不同：机构的存在价值仰赖于持续的风险管理，个体的委托削薄了直接的风险评估能力，而由此产生的延误，恰恰拉长了双方原本试图避免的伤害。将这一机构视作上游保护屏障，倒置了[个体选择作为 AI 风险的终极独立变量](../individual-choice-as-the-ultimate-independent-variable-of-ai-risk/)所追溯的因果次序——监管安排仍是分散个体选择的下游症状。
 
-The conventional framing positions institutions as the safeguard between dangerous technology and a vulnerable public. The structure operating beneath that framing is different: the institution's relevance depends on ongoing risk management, the individual's delegation thins direct risk-assessment capacity, and the resulting delay prolongs the very harm both parties sought to avoid.
+The conventional framing positions institutions as the safeguard between dangerous technology and a vulnerable public. The structure operating beneath that framing is different: the institution's relevance depends on ongoing risk management, the individual's delegation thins direct risk-assessment capacity, and the resulting delay prolongs the very harm both parties sought to avoid. Treating that institution as an upstream safeguard inverts the causal order traced in [Individual Choice as the Ultimate Independent Variable of AI Risk](../individual-choice-as-the-ultimate-independent-variable-of-ai-risk/), where regulatory arrangements remain downstream symptoms of distributed individual choices.
 
 这并非针对监管本身的反对意见，而是一项结构性观察：把风险委托给集中的问责结构，会使决策与归咎集中起来，同时让伤害依然分散，致使原本可由分散采纳不断缩减的隐患在自我维系的延误中持续存在。在分散模式下——数百万个体自行选择接触一套持续改进的系统——隐患会随着每多开一英里所带来的系统精进而不断缩减。而在集中模式下——制度关卡以规避可归咎的新型故障为优化目标——关卡没有任何问责压力去缩减无从归咎的基线伤害，因为现状的代价从未计入它的账本。[限制是选择性的税](../restriction-is-a-selective-tax/)从执行一侧追溯了同一结构：为关卡配备人员并维持其运转，会把容量耗费在复制延误上，而前沿依然按照那些不受该关卡约束的法域与驾驶者的步伐向前推进。禁令同样是委托出去的风险；[起作用的是信念](../what-works-is-the-belief/)表明，它只是在那些把关卡当作地基的人当中稳固了信念，而并未封住整个场域。
 

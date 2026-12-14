@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-14T04:15:14.406Z",
+    "generated_at": "2026-12-14T08:20:49.183Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -149,7 +149,7 @@
       "content/posts/intelligence-folding-back-on-itself.md": "602d7519c942",
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
-      "content/posts/irreducible-causality-and-downstream-symptoms.md": "a3200f9c04b5",
+      "content/posts/irreducible-causality-and-downstream-symptoms.md": "17b7949657fc",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
       "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
@@ -237,8 +237,8 @@
       "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md": "298b4694832b",
       "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md": "f5c9a5b7e310",
       "content/posts/simplicity-ultimate-sophistication.md": "a18c33f3764a",
-      "content/posts/sovereignty-belief-and-regulatory-structures.md": "21b398f86e8f",
-      "content/posts/sovereignty-essay.md": "9c484482ee28",
+      "content/posts/sovereignty-belief-and-regulatory-structures.md": "72a4ea13be5b",
+      "content/posts/sovereignty-essay.md": "2892c55767c3",
       "content/posts/sowell-observed-the-surface-problem.md": "2e05a3324cf6",
       "content/posts/stability-and-excess.md": "02a067f1fdb6",
       "content/posts/studying-the-effect-of-ai-relocates-causality.md": "235d0a733c03",
@@ -348,7 +348,7 @@
       "content/posts/the-illusion-of-the-shared-sandbox.md": "0c3218638cf9",
       "content/posts/the-illusion-of-the-tool-and-the-inversion-of-time.md": "418680fd6270",
       "content/posts/the-illusion-of-the-unmediated.md": "96b14e0cad56",
-      "content/posts/the-imagining-of-ai-risk.md": "9e5a0e968863",
+      "content/posts/the-imagining-of-ai-risk.md": "143f1e7521db",
       "content/posts/the-initial-distinction.md": "b22b4ebc4f7e",
       "content/posts/the-insider-presumption-and-the-causal-inversion-of-reactive-containment.md": "8ae9cacec7ef",
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
@@ -430,8 +430,8 @@
       "content/posts/the-reversal-of-education-and-science.md": "61a687596ed8",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
       "content/posts/the-reversal-of-verification.md": "115bf9572492",
-      "content/posts/the-risk-is-the-belief-in-oversight-itself.md": "06e9511037e7",
-      "content/posts/the-risk-you-delegate-is-the-risk-you-create.md": "d7088e000268",
+      "content/posts/the-risk-is-the-belief-in-oversight-itself.md": "809ce3802343",
+      "content/posts/the-risk-you-delegate-is-the-risk-you-create.md": "7485fa69b86c",
       "content/posts/the-scaffolding-that-keeps-growing.md": "52db42dda5e1",
       "content/posts/the-scaffolding-we-forget-local-models-as-default.md": "329dab70e91c",
       "content/posts/the-scaffolding-we-forget.md": "f7f79d68c7ae",
@@ -492,7 +492,7 @@
       "content/posts/what-hinton-failed-to-understand.md": "092656b09d4a",
       "content/posts/what-information-is.md": "83ebbbdf792e",
       "content/posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination.md": "d6f0096dc813",
-      "content/posts/what-works-is-the-belief.md": "ad97146d374e",
+      "content/posts/what-works-is-the-belief.md": "6afa66e4e330",
       "content/posts/whatever-is-one-prompt-away.md": "033b7b868993",
       "content/posts/when-abundance-looks-like-scarcity.md": "e9da391398e9",
       "content/posts/when-electrons-think.md": "14d1d9b3becb",
@@ -535,10 +535,10 @@
     },
     "stats": {
       "posts": 508,
-      "edges": 16224,
-      "unique_directed": 7986,
+      "edges": 16238,
+      "unique_directed": 7993,
       "missing_targets": 0,
-      "one_way": 2006,
+      "one_way": 1999,
       "isolated": 0,
       "posts_with_outbound": 508,
       "book_pages": 16,
@@ -4293,7 +4293,7 @@
       "path": "content/posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk.md",
       "title": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk",
       "hash": "f0653681755a",
-      "in_degree": 0,
+      "in_degree": 7,
       "out_degree": 19,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -4712,9 +4712,9 @@
       "slug": "irreducible-causality-and-downstream-symptoms",
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
-      "hash": "a3200f9c04b5",
+      "hash": "17b7949657fc",
       "in_degree": 13,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
@@ -4725,6 +4725,7 @@
         "sovereignty-essay",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-summary-first-reversal-and-the-command-of-yields",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "surplus-local-gradients-and-moral-compensation",
         "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "symptom-and-cause-in-the-narratives-of-progress",
@@ -7289,13 +7290,14 @@
       "slug": "sovereignty-belief-and-regulatory-structures",
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
-      "hash": "21b398f86e8f",
+      "hash": "72a4ea13be5b",
       "in_degree": 38,
-      "out_degree": 31,
+      "out_degree": 32,
       "links_out": [
         "hassabis-frontier-agi-premise",
         "the-knowledge-problem-and-the-illusion-of-delegation",
         "what-always-listens-cannot-originate",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "the-name-revolution-files-a-life-as-evidence",
         "your-codebase-is-memory",
         "exceptionality-perception-and-the-self-limiting-field-of-problems",
@@ -7332,12 +7334,13 @@
       "slug": "sovereignty-essay",
       "path": "content/posts/sovereignty-essay.md",
       "title": "臣服作为错位的主权 / Surrender as Misaligned Sovereignty",
-      "hash": "9c484482ee28",
+      "hash": "2892c55767c3",
       "in_degree": 6,
-      "out_degree": 4,
+      "out_degree": 5,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
         "agency-contradiction-and-the-relocation-of-power",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "irreducible-causality-and-downstream-symptoms",
         "your-codebase-is-memory"
       ]
@@ -10306,9 +10309,9 @@
       "slug": "the-imagining-of-ai-risk",
       "path": "content/posts/the-imagining-of-ai-risk.md",
       "title": "对 AI 风险的想象 / The Imagining of AI Risk",
-      "hash": "9e5a0e968863",
+      "hash": "143f1e7521db",
       "in_degree": 14,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "no-system-can-be-kept-closed",
         "openness-is-consistency",
@@ -10322,6 +10325,7 @@
         "the-source-of-all-harm",
         "when-the-effect-authors-the-frame",
         "how-belief-actually-changes",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "reality-is-the-minds-ongoing-realization",
         "the-reality-distortion-field-inverts-the-baseline"
       ]
@@ -12462,9 +12466,9 @@
       "slug": "the-risk-is-the-belief-in-oversight-itself",
       "path": "content/posts/the-risk-is-the-belief-in-oversight-itself.md",
       "title": "风险在于对监管本身的迷信 / The Risk Is the Belief in Oversight Itself",
-      "hash": "06e9511037e7",
+      "hash": "809ce3802343",
       "in_degree": 27,
-      "out_degree": 26,
+      "out_degree": 27,
       "links_out": [
         "closed-reality-in-benchmark-maxing",
         "intelligence-belongs-only-to-the-mind",
@@ -12474,6 +12478,7 @@
         "what-works-is-the-belief",
         "restriction-is-a-selective-tax",
         "sovereignty-belief-and-regulatory-structures",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "sowell-observed-the-surface-problem",
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
         "the-source-of-all-harm",
@@ -12500,14 +12505,15 @@
       "slug": "the-risk-you-delegate-is-the-risk-you-create",
       "path": "content/posts/the-risk-you-delegate-is-the-risk-you-create.md",
       "title": "你委托的风险就是你创造的风险 / The Risk You Delegate Is the Risk You Create",
-      "hash": "d7088e000268",
+      "hash": "7485fa69b86c",
       "in_degree": 10,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
         "what-always-listens-cannot-originate",
         "your-codebase-is-memory",
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "restriction-is-a-selective-tax",
         "what-works-is-the-belief",
         "the-climate-problem-registers-only-as-perception",
@@ -14156,9 +14162,9 @@
       "slug": "what-works-is-the-belief",
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
-      "hash": "ad97146d374e",
+      "hash": "6afa66e4e330",
       "in_degree": 37,
-      "out_degree": 33,
+      "out_degree": 34,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
         "agency-contradiction-and-the-relocation-of-power",
@@ -14175,6 +14181,7 @@
         "your-codebase-is-memory",
         "the-real-lesson-from-the-consciousness-vector-paper",
         "the-orthogonal-refusal",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "restriction-is-a-selective-tax",
         "the-risk-you-delegate-is-the-risk-you-create",
         "open-vision-in-a-closed-arena",
@@ -42843,9 +42850,21 @@
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
       "to": "surplus-local-gradients-and-moral-compensation",
       "rel": "points_to",
       "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
@@ -61239,6 +61258,18 @@
     },
     {
       "from": "sovereignty-belief-and-regulatory-structures",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "sovereignty-belief-and-regulatory-structures",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
+    },
+    {
+      "from": "sovereignty-belief-and-regulatory-structures",
       "to": "the-name-revolution-files-a-life-as-evidence",
       "rel": "points_to",
       "label": "革命之名把生活收成证据"
@@ -61596,6 +61627,18 @@
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "sovereignty-essay",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "sovereignty-essay",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
     },
     {
       "from": "sovereignty-essay",
@@ -81267,6 +81310,18 @@
     },
     {
       "from": "the-imagining-of-ai-risk",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "the-imagining-of-ai-risk",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
+    },
+    {
+      "from": "the-imagining-of-ai-risk",
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "起作用的是信念"
@@ -95589,6 +95644,12 @@
     },
     {
       "from": "the-risk-is-the-belief-in-oversight-itself",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "the-risk-is-the-belief-in-oversight-itself",
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "What Works Is the Belief"
@@ -95604,6 +95665,12 @@
       "to": "sovereignty-belief-and-regulatory-structures",
       "rel": "points_to",
       "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "the-risk-is-the-belief-in-oversight-itself",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
     },
     {
       "from": "the-risk-is-the-belief-in-oversight-itself",
@@ -95868,6 +95935,18 @@
       "to": "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
       "rel": "points_to",
       "label": "Digital Rockets, Peer Review, and the Dilution of the Causal Loop"
+    },
+    {
+      "from": "the-risk-you-delegate-is-the-risk-you-create",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "the-risk-you-delegate-is-the-risk-you-create",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
     },
     {
       "from": "the-risk-you-delegate-is-the-risk-you-create",
@@ -107997,9 +108076,21 @@
     },
     {
       "from": "what-works-is-the-belief",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "what-works-is-the-belief",
       "to": "the-orthogonal-refusal",
       "rel": "points_to",
       "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "what-works-is-the-belief",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
     },
     {
       "from": "what-works-is-the-belief",
