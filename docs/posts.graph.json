@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-13T21:12:46.343Z",
+    "generated_at": "2026-12-14T04:15:14.406Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -139,6 +139,7 @@
       "content/posts/humans-tokens-and-the-scope-of-valuation.md": "e39cb92ef63a",
       "content/posts/immortality-final.md": "2bbeb6b8ed55",
       "content/posts/incompleteness-exhibited-twice.md": "645a4635b750",
+      "content/posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk.md": "f0653681755a",
       "content/posts/individual-choices-as-the-only-causal-levers.md": "263dcf3436a4",
       "content/posts/infinity-within-the-seat.md": "571f3ec11e38",
       "content/posts/information-asymmetry-destroyed-before-locking.md": "1f5ed98aad2e",
@@ -518,7 +519,7 @@
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
       "content/book/economics.md": "f376429a3809",
-      "content/book/index-of-premises.md": "53e520c075f4",
+      "content/book/index-of-premises.md": "aeb1ccf5e89a",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -528,21 +529,21 @@
       "content/book/morality.md": "6649328334d6",
       "content/book/physics.md": "9a7464e7e99b",
       "content/book/preface.md": "09791dd76ace",
-      "content/book/state-and-collective.md": "65eb8cdf1283",
+      "content/book/state-and-collective.md": "0fb8c711b339",
       "content/book/success-and-the-self.md": "0eac71cda038",
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 507,
-      "edges": 16186,
-      "unique_directed": 7967,
+      "posts": 508,
+      "edges": 16224,
+      "unique_directed": 7986,
       "missing_targets": 0,
-      "one_way": 1987,
+      "one_way": 2006,
       "isolated": 0,
-      "posts_with_outbound": 507,
+      "posts_with_outbound": 508,
       "book_pages": 16,
-      "book_edges": 2009,
-      "posts_reached_by_book": 507
+      "book_edges": 2015,
+      "posts_reached_by_book": 508
     }
   },
   "hubs_in": [
@@ -556,7 +557,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 129
+      "in_degree": 130
     },
     {
       "slug": "openness-is-consistency",
@@ -913,7 +914,7 @@
       "path": "content/posts/accelerating-replacement-and-image-lag.md",
       "title": "加速替换与形象滞后 / Accelerating Replacement and Image Lag",
       "hash": "f0d453305ff4",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 22,
       "links_out": [
         "the-scaffolding-that-keeps-growing",
@@ -1072,7 +1073,7 @@
       "path": "content/posts/agency-contradiction-and-the-relocation-of-power.md",
       "title": "能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power",
       "hash": "eaadfa355d33",
-      "in_degree": 31,
+      "in_degree": 32,
       "out_degree": 24,
       "links_out": [
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
@@ -2731,7 +2732,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "253aa70127c7",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 13,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -3583,7 +3584,7 @@
       "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
       "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
       "hash": "e4f2fe7d45f3",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 13,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -4286,13 +4287,44 @@
       ]
     },
     {
+      "id": "post:individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "kind": "post",
+      "slug": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "path": "content/posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk.md",
+      "title": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk",
+      "hash": "f0653681755a",
+      "in_degree": 0,
+      "out_degree": 19,
+      "links_out": [
+        "individual-choices-as-the-only-causal-levers",
+        "irreducible-causality-and-downstream-symptoms",
+        "the-imagining-of-ai-risk",
+        "observation-lag-and-the-inversion-of-optionality",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "sovereignty-belief-and-regulatory-structures",
+        "the-power-law-of-surrendered-agency",
+        "what-works-is-the-belief",
+        "restriction-is-a-selective-tax",
+        "accelerating-replacement-and-image-lag",
+        "the-utility-men-of-progress",
+        "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+        "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "agency-contradiction-and-the-relocation-of-power",
+        "sovereignty-essay",
+        "the-orthogonal-refusal",
+        "the-mirror-handshake-of-power",
+        "the-risk-is-the-belief-in-oversight-itself",
+        "the-risk-you-delegate-is-the-risk-you-create"
+      ]
+    },
+    {
       "id": "post:individual-choices-as-the-only-causal-levers",
       "kind": "post",
       "slug": "individual-choices-as-the-only-causal-levers",
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 129,
+      "in_degree": 130,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -4681,7 +4713,7 @@
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
       "hash": "a3200f9c04b5",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 16,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -5623,7 +5655,7 @@
       "path": "content/posts/observation-lag-and-the-inversion-of-optionality.md",
       "title": "观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality",
       "hash": "260873cc62a0",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 16,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -6890,7 +6922,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "3ab5c1e56d12",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 24,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -7258,7 +7290,7 @@
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
       "hash": "21b398f86e8f",
-      "in_degree": 37,
+      "in_degree": 38,
       "out_degree": 31,
       "links_out": [
         "hassabis-frontier-agi-premise",
@@ -7301,7 +7333,7 @@
       "path": "content/posts/sovereignty-essay.md",
       "title": "臣服作为错位的主权 / Surrender as Misaligned Sovereignty",
       "hash": "9c484482ee28",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 4,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -10275,7 +10307,7 @@
       "path": "content/posts/the-imagining-of-ai-risk.md",
       "title": "对 AI 风险的想象 / The Imagining of AI Risk",
       "hash": "9e5a0e968863",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 14,
       "links_out": [
         "no-system-can-be-kept-closed",
@@ -11128,7 +11160,7 @@
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
       "hash": "d0134987c1b7",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -11570,7 +11602,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 37,
+      "in_degree": 38,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -11771,7 +11803,7 @@
       "path": "content/posts/the-power-law-of-surrendered-agency.md",
       "title": "让渡主权的幂律法则 / The Power-Law of Surrendered Agency",
       "hash": "37145c969fe5",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 7,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -12248,7 +12280,7 @@
       "path": "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md",
       "title": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations",
       "hash": "e685ac64478b",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 16,
       "links_out": [
         "apparent-regulation-and-the-primacy-of-choice",
@@ -12431,7 +12463,7 @@
       "path": "content/posts/the-risk-is-the-belief-in-oversight-itself.md",
       "title": "风险在于对监管本身的迷信 / The Risk Is the Belief in Oversight Itself",
       "hash": "06e9511037e7",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 26,
       "links_out": [
         "closed-reality-in-benchmark-maxing",
@@ -12469,7 +12501,7 @@
       "path": "content/posts/the-risk-you-delegate-is-the-risk-you-create.md",
       "title": "你委托的风险就是你创造的风险 / The Risk You Delegate Is the Risk You Create",
       "hash": "d7088e000268",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 8,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -13447,7 +13479,7 @@
       "path": "content/posts/the-utility-men-of-progress.md",
       "title": "进步的多面手 / The Utility Men of Progress",
       "hash": "c135a27c2749",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 20,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -14125,7 +14157,7 @@
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
       "hash": "ad97146d374e",
-      "in_degree": 36,
+      "in_degree": 37,
       "out_degree": 33,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
@@ -39076,6 +39108,234 @@
       "to": "on-closed-systems-open-minds-and-the-limits-of-proof",
       "rel": "points_to",
       "label": "On Closed Systems, Open Minds, and the Limits of Proof"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "irreducible-causality-and-downstream-symptoms",
+      "rel": "points_to",
+      "label": "不可约因果与下游症状"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "irreducible-causality-and-downstream-symptoms",
+      "rel": "points_to",
+      "label": "Irreducible Causality and Downstream Symptoms"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-imagining-of-ai-risk",
+      "rel": "points_to",
+      "label": "对 AI 风险的想象"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "观察滞后与选择权的倒置"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-imagining-of-ai-risk",
+      "rel": "points_to",
+      "label": "The Imagining of AI Risk"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "observation-lag-and-the-inversion-of-optionality",
+      "rel": "points_to",
+      "label": "Observation Lag and the Inversion of Optionality"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "主权、信念与规制结构的生成"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "让渡主权的幂律法则"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "sovereignty-belief-and-regulatory-structures",
+      "rel": "points_to",
+      "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "The Power-Law of Surrendered Agency"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "起作用的是信念"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "what-works-is-the-belief",
+      "rel": "points_to",
+      "label": "What Works Is the Belief"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "加速替换与形象滞后"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-utility-men-of-progress",
+      "rel": "points_to",
+      "label": "进步的多面手"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "Accelerating Replacement and Image Lag"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-utility-men-of-progress",
+      "rel": "points_to",
+      "label": "The Utility Men of Progress"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "rel": "points_to",
+      "label": "排序的残余与解释的非等效"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "形式不可闭合与残余的强制复利累积"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "rel": "points_to",
+      "label": "The Residue of Sorting and the Non-Equivalence of Interpretations"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "Formal Unclosability and the Forced Compounding of Residuals"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "agency-contradiction-and-the-relocation-of-power",
+      "rel": "points_to",
+      "label": "能动性、矛盾与权力的移置"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "sovereignty-essay",
+      "rel": "points_to",
+      "label": "臣服作为错位的主权"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "agency-contradiction-and-the-relocation-of-power",
+      "rel": "points_to",
+      "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "sovereignty-essay",
+      "rel": "points_to",
+      "label": "Surrender as Misaligned Sovereignty"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "权力的镜像握手"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "The Mirror Handshake of Power"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-risk-is-the-belief-in-oversight-itself",
+      "rel": "points_to",
+      "label": "风险在于对监管本身的迷信"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-risk-you-delegate-is-the-risk-you-create",
+      "rel": "points_to",
+      "label": "你委托的风险就是你创造的风险"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-risk-is-the-belief-in-oversight-itself",
+      "rel": "points_to",
+      "label": "The Risk Is the Belief in Oversight Itself"
+    },
+    {
+      "from": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "to": "the-risk-you-delegate-is-the-risk-you-create",
+      "rel": "points_to",
+      "label": "The Risk You Delegate Is the Risk You Create"
     },
     {
       "from": "individual-choices-as-the-only-causal-levers",
@@ -111917,8 +112177,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "53e520c075f4",
-        "out_degree": 507
+        "hash": "aeb1ccf5e89a",
+        "out_degree": 508
       },
       {
         "id": "book:intelligence",
@@ -112007,8 +112267,8 @@
         "slug": "state-and-collective",
         "path": "content/book/state-and-collective.md",
         "title": "国家集体与权力的镜像 / The State, Collectives, and the Mirror of Power",
-        "hash": "65eb8cdf1283",
-        "out_degree": 38
+        "hash": "0fb8c711b339",
+        "out_degree": 39
       },
       {
         "id": "book:success-and-the-self",
@@ -117174,6 +117434,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+        "rel": "collects",
+        "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "zuo-jian-bu-shi-zi-fu",
         "rel": "collects",
         "label": "作茧不是自缚 / Spinning a Cocoon Is Not Binding Oneself"
@@ -118038,6 +118304,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+        "rel": "collects",
+        "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-generative-mechanics-of-value-money-and-wealth",
         "rel": "collects",
         "label": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth"
@@ -118746,6 +119018,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+        "rel": "collects",
+        "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "residual-individualism",
         "rel": "collects",
         "label": "剩余个人主义 / Residual Individualism"
@@ -119061,6 +119339,12 @@
         "to": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
         "rel": "collects",
         "label": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+        "rel": "collects",
+        "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
       },
       {
         "from": "book:index-of-premises",
@@ -120129,6 +120413,12 @@
         "to": "the-power-law-of-surrendered-agency",
         "rel": "collects",
         "label": "让渡主权的幂律法则 / The Power-Law of Surrendered Agency"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+        "rel": "collects",
+        "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
       },
       {
         "from": "book:index-of-premises",
@@ -123543,6 +123833,12 @@
         "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
         "rel": "collects",
         "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:state-and-collective",
+        "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+        "rel": "collects",
+        "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
       },
       {
         "from": "book:success-and-the-self",
