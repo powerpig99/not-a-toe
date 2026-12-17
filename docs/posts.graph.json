@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-14T08:20:49.183Z",
+    "generated_at": "2026-12-17T19:13:00.561Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -77,6 +77,7 @@
       "content/posts/data-is-local-intelligence-is-allocated.md": "347ca91eec9e",
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "b673286d2f39",
+      "content/posts/destruction-of-empties-and-the-premium-for-indistinguishability.md": "194aa4f424e1",
       "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "253aa70127c7",
       "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "ce74f2cea229",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "dfabd39c82e1",
@@ -518,8 +519,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
-      "content/book/economics.md": "f376429a3809",
-      "content/book/index-of-premises.md": "aeb1ccf5e89a",
+      "content/book/economics.md": "e5fe3740e424",
+      "content/book/index-of-premises.md": "8f0ef438da55",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -534,16 +535,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 508,
-      "edges": 16238,
-      "unique_directed": 7993,
+      "posts": 509,
+      "edges": 16258,
+      "unique_directed": 8003,
       "missing_targets": 0,
-      "one_way": 1999,
+      "one_way": 2009,
       "isolated": 0,
-      "posts_with_outbound": 508,
+      "posts_with_outbound": 509,
       "book_pages": 16,
-      "book_edges": 2015,
-      "posts_reached_by_book": 508
+      "book_edges": 2018,
+      "posts_reached_by_book": 509
     }
   },
   "hubs_in": [
@@ -585,7 +586,7 @@
     },
     {
       "slug": "the-reversal-of-verification",
-      "in_degree": 48
+      "in_degree": 49
     },
     {
       "slug": "causality-stays-at-the-edge-that-steers",
@@ -1427,7 +1428,7 @@
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
       "hash": "4a61445707d9",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 13,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -1452,7 +1453,7 @@
       "path": "content/posts/better-than-free-after-the-checklist-closes.md",
       "title": "清单合上之后，胜过免费 / Better Than Free After the Checklist Closes",
       "hash": "fdfd12037b5b",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 12,
       "links_out": [
         "when-abundance-looks-like-scarcity",
@@ -2723,6 +2724,28 @@
         "the-illusion-of-the-shared-sandbox",
         "your-codebase-is-memory",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality"
+      ]
+    },
+    {
+      "id": "post:destruction-of-empties-and-the-premium-for-indistinguishability",
+      "kind": "post",
+      "slug": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "path": "content/posts/destruction-of-empties-and-the-premium-for-indistinguishability.md",
+      "title": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability",
+      "hash": "194aa4f424e1",
+      "in_degree": 0,
+      "out_degree": 10,
+      "links_out": [
+        "restriction-is-a-selective-tax",
+        "transaction-media-and-language-as-boundaries",
+        "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
+        "the-reversal-of-verification",
+        "price-as-utterance-understanding-as-trade",
+        "moral-language-dilutes-the-feedback-that-scales-freedom",
+        "better-than-free-after-the-checklist-closes",
+        "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+        "asymmetry-opens-and-symmetry-never-arrives",
+        "information-asymmetry-destroyed-before-locking"
       ]
     },
     {
@@ -4476,7 +4499,7 @@
       "path": "content/posts/information-asymmetry-destroyed-before-locking.md",
       "title": "信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking",
       "hash": "1f5ed98aad2e",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 8,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -5231,7 +5254,7 @@
       "path": "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md",
       "title": "道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom",
       "hash": "641da734cd65",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 18,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -6502,7 +6525,7 @@
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
       "hash": "ff89d2510b64",
-      "in_degree": 33,
+      "in_degree": 34,
       "out_degree": 24,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -6923,7 +6946,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "3ab5c1e56d12",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 24,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -8078,7 +8101,7 @@
       "path": "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md",
       "title": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale",
       "hash": "6f488f2beeec",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 14,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -9134,7 +9157,7 @@
       "path": "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md",
       "title": "对“AI 糟粕”的反感是反复出现的模式 / The Distaste for “AI Slop” Is a Recurring Pattern",
       "hash": "2638b18f03e0",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 16,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -12442,7 +12465,7 @@
       "path": "content/posts/the-reversal-of-verification.md",
       "title": "验证的倒置 / The Reversal of Verification",
       "hash": "115bf9572492",
-      "in_degree": 48,
+      "in_degree": 49,
       "out_degree": 13,
       "links_out": [
         "openness-is-consistency",
@@ -13814,7 +13837,7 @@
       "path": "content/posts/transaction-media-and-language-as-boundaries.md",
       "title": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries",
       "hash": "eba52fe28347",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 16,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -29215,6 +29238,126 @@
       "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
       "rel": "points_to",
       "label": "The Sleight of Hand in \"Physics Is the Law\""
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "transaction-media-and-language-as-boundaries",
+      "rel": "points_to",
+      "label": "交易介质与语言皆为边界"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "transaction-media-and-language-as-boundaries",
+      "rel": "points_to",
+      "label": "Transaction Media and Language as Boundaries"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
+      "rel": "points_to",
+      "label": "对“AI 糟粕”的反感是反复出现的模式"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "the-reversal-of-verification",
+      "rel": "points_to",
+      "label": "验证的倒置"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
+      "rel": "points_to",
+      "label": "The Distaste for “AI Slop” Is a Recurring Pattern"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "the-reversal-of-verification",
+      "rel": "points_to",
+      "label": "The Reversal of Verification"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "价格是言说，理解是交易"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "rel": "points_to",
+      "label": "道德语言稀释自由复利的反馈"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "rel": "points_to",
+      "label": "Moral Language Dilutes the Feedback That Scales Freedom"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "better-than-free-after-the-checklist-closes",
+      "rel": "points_to",
+      "label": "清单合上之后，胜过免费"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "rel": "points_to",
+      "label": "比特币作为价值储存童话的边界"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "better-than-free-after-the-checklist-closes",
+      "rel": "points_to",
+      "label": "Better Than Free After the Checklist Closes"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "rel": "points_to",
+      "label": "The Boundary of Bitcoin as a Value-Storage Fairytale"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "information-asymmetry-destroyed-before-locking",
+      "rel": "points_to",
+      "label": "信息不对称在锁定前被移除即毁其价值"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
+      "from": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "to": "information-asymmetry-destroyed-before-locking",
+      "rel": "points_to",
+      "label": "The Value of Information Asymmetry Is Destroyed When Removed Before Locking"
     },
     {
       "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
@@ -112259,8 +112402,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "f376429a3809",
-        "out_degree": 46
+        "hash": "e5fe3740e424",
+        "out_degree": 47
       },
       {
         "id": "book:index-of-premises",
@@ -112268,8 +112411,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "aeb1ccf5e89a",
-        "out_degree": 508
+        "hash": "8f0ef438da55",
+        "out_degree": 509
       },
       {
         "id": "book:intelligence",
@@ -113184,6 +113327,12 @@
         "to": "irreducible-causality-and-downstream-symptoms",
         "rel": "collects",
         "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
+      },
+      {
+        "from": "book:economics",
+        "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
+        "rel": "collects",
+        "label": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability"
       },
       {
         "from": "book:index-of-premises",
@@ -122067,6 +122216,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
+        "rel": "collects",
+        "label": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-frame-that-conceals-improvement",
         "rel": "collects",
         "label": "遮蔽进步的框架 / The Frame That Conceals Improvement"
@@ -122202,6 +122357,12 @@
         "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "rel": "collects",
         "label": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
+        "rel": "collects",
+        "label": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability"
       },
       {
         "from": "book:intelligence",

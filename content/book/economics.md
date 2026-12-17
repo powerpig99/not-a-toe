@@ -58,3 +58,4 @@ The essays in this part examine the closed premises of the rational choice postu
 - [信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking](../../posts/information-asymmetry-destroyed-before-locking/)
 - [因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal](../../posts/causality-goes-one-way-and-closure-initiates-the-reversal/)
 - [不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms](../../posts/irreducible-causality-and-downstream-symptoms/)
+- [空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability](../../posts/destruction-of-empties-and-the-premium-for-indistinguishability/)
