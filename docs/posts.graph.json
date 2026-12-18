@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-18T09:34:30.198Z",
+    "generated_at": "2026-12-18T14:06:11.529Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -454,7 +454,7 @@
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "c81ac7d559d6",
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
       "content/posts/the-surface-that-registers.md": "7aa0aebe50d0",
-      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "13a8e51983f0",
+      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "dc075e2bce31",
       "content/posts/the-suspension-of-curiosity-toward-those-closest.md": "4b8de3fa6fab",
       "content/posts/the-three-shadows-of-the-cut.md": "ba0d6dfd3531",
       "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "557595ec8218",
@@ -521,7 +521,7 @@
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
       "content/book/economics.md": "8240f4b96b53",
-      "content/book/index-of-premises.md": "276d19031618",
+      "content/book/index-of-premises.md": "6f904c022e0a",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -537,14 +537,14 @@
     },
     "stats": {
       "posts": 510,
-      "edges": 16286,
-      "unique_directed": 8017,
+      "edges": 16292,
+      "unique_directed": 8020,
       "missing_targets": 0,
-      "one_way": 2021,
+      "one_way": 2024,
       "isolated": 0,
       "posts_with_outbound": 510,
       "book_pages": 16,
-      "book_edges": 2024,
+      "book_edges": 2025,
       "posts_reached_by_book": 510
     }
   },
@@ -8267,7 +8267,7 @@
       "path": "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md",
       "title": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation",
       "hash": "c4c599ec4d02",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 20,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -8467,7 +8467,7 @@
       "path": "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md",
       "title": "私人残差与社会剩余的因果次序 / The Causal Order of Private Residuals and Social Surplus",
       "hash": "525796c39651",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 14,
       "links_out": [
         "having-more-is-never-the-cause",
@@ -11537,7 +11537,7 @@
       "path": "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md",
       "title": "生产的不透明与消费的权重 / The Opacity of Production and the Weight of Consumption",
       "hash": "80b70769ffe5",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 14,
       "links_out": [
         "the-frontier-lifts-the-floor",
@@ -13162,23 +13162,26 @@
       "slug": "the-surplus-is-the-residual-of-cultivation",
       "path": "content/posts/the-surplus-is-the-residual-of-cultivation.md",
       "title": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It",
-      "hash": "13a8e51983f0",
+      "hash": "dc075e2bce31",
       "in_degree": 0,
-      "out_degree": 13,
+      "out_degree": 16,
       "links_out": [
         "irreducible-causality-and-downstream-symptoms",
         "causality-goes-one-way-and-closure-initiates-the-reversal",
         "public-spending-does-not-create-capital",
+        "order-surplus-and-the-moral-intercept",
+        "the-causal-order-of-private-residuals-and-social-surplus",
         "the-frontier-lifts-the-floor",
         "surplus-local-gradients-and-moral-compensation",
+        "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+        "the-opacity-of-production-and-the-weight-of-consumption",
         "the-ultimate-constraint-of-the-net-producer",
         "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
-        "order-surplus-and-the-moral-intercept",
-        "the-myth-of-population-collapse-explained",
+        "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-generative-mechanics-of-value-money-and-wealth",
         "your-codebase-is-memory",
-        "politicians-appear-as-visible-symptoms-of-responsibility-diffusion"
+        "the-myth-of-population-collapse-explained"
       ]
     },
     {
@@ -100644,6 +100647,18 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "order-surplus-and-the-moral-intercept",
+      "rel": "points_to",
+      "label": "秩序、剩余与道德拦截"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-causal-order-of-private-residuals-and-social-surplus",
+      "rel": "points_to",
+      "label": "私人残差与社会剩余的因果次序"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
       "to": "the-frontier-lifts-the-floor",
       "rel": "points_to",
       "label": "前沿抬升底线"
@@ -100653,6 +100668,18 @@
       "to": "surplus-local-gradients-and-moral-compensation",
       "rel": "points_to",
       "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "order-surplus-and-the-moral-intercept",
+      "rel": "points_to",
+      "label": "Order, Surplus, and the Moral Intercept"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-causal-order-of-private-residuals-and-social-surplus",
+      "rel": "points_to",
+      "label": "The Causal Order of Private Residuals and Social Surplus"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
@@ -100668,15 +100695,33 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "rel": "points_to",
+      "label": "建造者的缺席与解释的自洽循环"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "rel": "points_to",
+      "label": "The Builder's Absence and the Self-Consistent Cycle of Explanation"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-opacity-of-production-and-the-weight-of-consumption",
+      "rel": "points_to",
+      "label": "生产的不透明与消费的权重"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
       "to": "the-ultimate-constraint-of-the-net-producer",
       "rel": "points_to",
       "label": "净生产者的最终约束"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "to": "the-opacity-of-production-and-the-weight-of-consumption",
       "rel": "points_to",
-      "label": "财富转移政策与价格下限中的原因错置"
+      "label": "The Opacity of Production and the Weight of Consumption"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
@@ -100688,7 +100733,7 @@
       "from": "the-surplus-is-the-residual-of-cultivation",
       "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "rel": "points_to",
-      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
+      "label": "财富转移政策与价格下限中的原因错置"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
@@ -100698,9 +100743,9 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "order-surplus-and-the-moral-intercept",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "rel": "points_to",
-      "label": "秩序、剩余与道德拦截"
+      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
@@ -100710,21 +100755,15 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "order-surplus-and-the-moral-intercept",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "rel": "points_to",
-      "label": "Order, Surplus, and the Moral Intercept"
+      "label": "政客是责任扩散的显性症状"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "the-myth-of-population-collapse-explained",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "rel": "points_to",
-      "label": "人口崩溃神话的拆解"
-    },
-    {
-      "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "the-myth-of-population-collapse-explained",
-      "rel": "points_to",
-      "label": "The Myth of Population Collapse Explained"
+      "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
@@ -100740,6 +100779,12 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "人口崩溃神话的拆解"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
       "to": "the-generative-mechanics-of-value-money-and-wealth",
       "rel": "points_to",
       "label": "The Generative Mechanics of Value, Money, and Wealth"
@@ -100752,15 +100797,9 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "to": "the-myth-of-population-collapse-explained",
       "rel": "points_to",
-      "label": "政客是责任扩散的显性症状"
-    },
-    {
-      "from": "the-surplus-is-the-residual-of-cultivation",
-      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
-      "rel": "points_to",
-      "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
+      "label": "The Myth of Population Collapse Explained"
     },
     {
       "from": "the-suspension-of-curiosity-toward-those-closest",
@@ -112606,7 +112645,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "276d19031618",
+        "hash": "6f904c022e0a",
         "out_degree": 510
       },
       {
@@ -121532,6 +121571,12 @@
         "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
         "rel": "collects",
         "label": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
       },
       {
         "from": "book:index-of-premises",
