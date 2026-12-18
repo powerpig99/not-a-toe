@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-18T08:26:39.748Z",
+    "generated_at": "2026-12-18T09:34:30.198Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -454,6 +454,7 @@
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "c81ac7d559d6",
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
       "content/posts/the-surface-that-registers.md": "7aa0aebe50d0",
+      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "13a8e51983f0",
       "content/posts/the-suspension-of-curiosity-toward-those-closest.md": "4b8de3fa6fab",
       "content/posts/the-three-shadows-of-the-cut.md": "ba0d6dfd3531",
       "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "557595ec8218",
@@ -519,8 +520,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
-      "content/book/economics.md": "e5fe3740e424",
-      "content/book/index-of-premises.md": "8f0ef438da55",
+      "content/book/economics.md": "8240f4b96b53",
+      "content/book/index-of-premises.md": "276d19031618",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -535,22 +536,22 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 509,
-      "edges": 16260,
-      "unique_directed": 8004,
+      "posts": 510,
+      "edges": 16286,
+      "unique_directed": 8017,
       "missing_targets": 0,
-      "one_way": 2008,
+      "one_way": 2021,
       "isolated": 0,
-      "posts_with_outbound": 509,
+      "posts_with_outbound": 510,
       "book_pages": 16,
-      "book_edges": 2018,
-      "posts_reached_by_book": 509
+      "book_edges": 2024,
+      "posts_reached_by_book": 510
     }
   },
   "hubs_in": [
     {
       "slug": "your-codebase-is-memory",
-      "in_degree": 417
+      "in_degree": 418
     },
     {
       "slug": "beyond-the-projection",
@@ -1722,7 +1723,7 @@
       "path": "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md",
       "title": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal",
       "hash": "d72ae748ec38",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 11,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -4736,7 +4737,7 @@
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
       "hash": "17b7949657fc",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 17,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -6031,7 +6032,7 @@
       "path": "content/posts/order-surplus-and-the-moral-intercept.md",
       "title": "秩序、剩余与道德拦截 / Order, Surplus, and the Moral Intercept",
       "hash": "b67ca60194b8",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 17,
       "links_out": [
         "symptom-and-cause-in-the-narratives-of-progress",
@@ -6345,7 +6346,7 @@
       "path": "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md",
       "title": "政客是责任扩散的显性症状 / Politicians Are Visible Symptoms of Responsibility Diffusion",
       "hash": "4fb45f766fbf",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 20,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -6614,7 +6615,7 @@
       "path": "content/posts/public-spending-does-not-create-capital.md",
       "title": "公共支出不创造资本 / Public Spending Does Not Create Capital",
       "hash": "6d85f20bfa83",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 20,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -7495,7 +7496,7 @@
       "path": "content/posts/surplus-local-gradients-and-moral-compensation.md",
       "title": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation",
       "hash": "5557f9331e50",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 18,
       "links_out": [
         "order-surplus-and-the-moral-intercept",
@@ -9691,7 +9692,7 @@
       "path": "content/posts/the-frontier-lifts-the-floor.md",
       "title": "前沿抬升底线 / The Frontier Lifts the Floor",
       "hash": "8523db4e9fa6",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 16,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -9820,7 +9821,7 @@
       "path": "content/posts/the-generative-mechanics-of-value-money-and-wealth.md",
       "title": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth",
       "hash": "6b2acd578ca4",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 25,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -11354,7 +11355,7 @@
       "path": "content/posts/the-myth-of-population-collapse-explained.md",
       "title": "人口崩溃神话的拆解 / The Myth of Population Collapse Explained",
       "hash": "137c8f88cf1d",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 18,
       "links_out": [
         "public-spending-does-not-create-capital",
@@ -12395,7 +12396,7 @@
       "path": "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md",
       "title": "财富转移政策与价格下限中的原因错置 / The Misallocation of Cause in Wealth-Transfer Policies and Price Floors",
       "hash": "d27ec35663a7",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 20,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -13156,6 +13157,31 @@
       ]
     },
     {
+      "id": "post:the-surplus-is-the-residual-of-cultivation",
+      "kind": "post",
+      "slug": "the-surplus-is-the-residual-of-cultivation",
+      "path": "content/posts/the-surplus-is-the-residual-of-cultivation.md",
+      "title": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It",
+      "hash": "13a8e51983f0",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "irreducible-causality-and-downstream-symptoms",
+        "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "public-spending-does-not-create-capital",
+        "the-frontier-lifts-the-floor",
+        "surplus-local-gradients-and-moral-compensation",
+        "the-ultimate-constraint-of-the-net-producer",
+        "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+        "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "order-surplus-and-the-moral-intercept",
+        "the-myth-of-population-collapse-explained",
+        "the-generative-mechanics-of-value-money-and-wealth",
+        "your-codebase-is-memory",
+        "politicians-appear-as-visible-symptoms-of-responsibility-diffusion"
+      ]
+    },
+    {
       "id": "post:the-suspension-of-curiosity-toward-those-closest",
       "kind": "post",
       "slug": "the-suspension-of-curiosity-toward-those-closest",
@@ -13342,7 +13368,7 @@
       "path": "content/posts/the-ultimate-constraint-of-the-net-producer.md",
       "title": "净生产者的最终约束 / The Ultimate Constraint of the Net Producer",
       "hash": "fc3f863356c2",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 18,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -13620,7 +13646,7 @@
       "path": "content/posts/the-welfare-state-illusion-cost-diffusion-and-agency-atrophy.md",
       "title": "福利国家的幻象 / The Welfare State Illusion",
       "hash": "55fcc991149f",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 12,
       "links_out": [
         "residual-individualism",
@@ -14641,7 +14667,7 @@
       "path": "content/posts/your-codebase-is-memory.md",
       "title": "你的代码库即是记忆 / Your Codebase Is Memory",
       "hash": "89d64a78d4b7",
-      "in_degree": 417,
+      "in_degree": 418,
       "out_degree": 16,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -100581,6 +100607,162 @@
       "label": "Shared Boundaries, Not Shared Context"
     },
     {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "irreducible-causality-and-downstream-symptoms",
+      "rel": "points_to",
+      "label": "不可约因果与下游症状"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "irreducible-causality-and-downstream-symptoms",
+      "rel": "points_to",
+      "label": "Irreducible Causality and Downstream Symptoms"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "因果单向且保持开放，闭合即启动倒置"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "public-spending-does-not-create-capital",
+      "rel": "points_to",
+      "label": "公共支出不创造资本"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "public-spending-does-not-create-capital",
+      "rel": "points_to",
+      "label": "Public Spending Does Not Create Capital"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "前沿抬升底线"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "The Frontier Lifts the Floor"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "Surplus, Local Gradients, and Moral Compensation"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "净生产者的最终约束"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "财富转移政策与价格下限中的原因错置"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "The Ultimate Constraint of the Net Producer"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "福利国家的幻象"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "order-surplus-and-the-moral-intercept",
+      "rel": "points_to",
+      "label": "秩序、剩余与道德拦截"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "The Welfare State Illusion"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "order-surplus-and-the-moral-intercept",
+      "rel": "points_to",
+      "label": "Order, Surplus, and the Moral Intercept"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "人口崩溃神话的拆解"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-myth-of-population-collapse-explained",
+      "rel": "points_to",
+      "label": "The Myth of Population Collapse Explained"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "rel": "points_to",
+      "label": "政客是责任扩散的显性症状"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "rel": "points_to",
+      "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
+    },
+    {
       "from": "the-suspension-of-curiosity-toward-those-closest",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
@@ -112415,8 +112597,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "e5fe3740e424",
-        "out_degree": 47
+        "hash": "8240f4b96b53",
+        "out_degree": 48
       },
       {
         "id": "book:index-of-premises",
@@ -112424,8 +112606,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "8f0ef438da55",
-        "out_degree": 509
+        "hash": "276d19031618",
+        "out_degree": 510
       },
       {
         "id": "book:intelligence",
@@ -113346,6 +113528,12 @@
         "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
         "rel": "collects",
         "label": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability"
+      },
+      {
+        "from": "book:economics",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
       },
       {
         "from": "book:index-of-premises",
@@ -115875,6 +116063,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-twin-paradox-and-the-hidden-observer",
         "rel": "collects",
         "label": "双生子佯谬与隐秘观察者 / The Twin Paradox and the Hidden Observer"
@@ -116130,6 +116324,12 @@
         "to": "generation-beyond-the-boundary-and-internal-rearrangement",
         "rel": "collects",
         "label": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
       },
       {
         "from": "book:index-of-premises",
@@ -119541,6 +119741,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-arithmetic-of-the-register",
         "rel": "collects",
         "label": "寄存器的算术 / The Arithmetic of the Register"
@@ -121377,6 +121583,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "no-genius-can-solve-the-knowledge-problem",
         "rel": "collects",
         "label": "没有天才能够解决知识问题 / No Genius Can Solve the Knowledge Problem"
@@ -122376,6 +122588,12 @@
         "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
         "rel": "collects",
         "label": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-surplus-is-the-residual-of-cultivation",
+        "rel": "collects",
+        "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
       },
       {
         "from": "book:intelligence",
