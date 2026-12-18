@@ -37,7 +37,7 @@ const PRESENTATION_ROUTES = [
 // The films of a post: data/youtube.json is the uploader's ledger, { videos: { <slug>: { en: { id }, zh: { id } } } }.
 const youtubeFile = path.join(scriptDir, 'data', 'youtube.json');
 const YOUTUBE = fs.existsSync(youtubeFile) ? (JSON.parse(fs.readFileSync(youtubeFile, 'utf8')).videos ?? {}) : {};
-// The deep dives of a post: data/spotify.json, { episodes: { <slug>: { en: { id }, zh: { id } } } }, Spotify episode ids.
+// The audio episodes of a post: data/spotify.json, { episodes: { <slug>: { en: { id }, zh: { id }, immersive?: { en: { id }, zh: { id } } } } }, Spotify episode ids.
 const spotifyFile = path.join(scriptDir, 'data', 'spotify.json');
 const SPOTIFY = fs.existsSync(spotifyFile) ? (JSON.parse(fs.readFileSync(spotifyFile, 'utf8')).episodes ?? {}) : {};
 const MEDIA_LANGS = [['zh', '中文'], ['en', 'English']];
@@ -1787,15 +1787,16 @@ ${renderAbout(posts.length)}`;
   });
 }
 
-// The film and the deep dive of a post, where it has them. The film is YouTube's player under the
-// title and the deep dive Spotify's compact player under it, both shown as the page loads.
-// One language switch sets both, follows the reader's browser language at first and remembers the reader's choice.
+// The film, deep dive, and optional immersive audio of a post, where it has them. The film is YouTube's
+// player under the title and Spotify's compact player(s) sit under it, all shown as the page loads.
+// One language switch sets all, follows the reader's browser language at first and remembers the reader's choice.
 function renderPostMedia(post) {
   const videos = MEDIA_LANGS.filter(([lang]) => YOUTUBE[post.slug]?.[lang]?.id).map(([lang, name]) => ({ lang, name, id: YOUTUBE[post.slug][lang].id }));
   const episodes = MEDIA_LANGS.filter(([lang]) => SPOTIFY[post.slug]?.[lang]?.id).map(([lang, name]) => ({ lang, name, id: SPOTIFY[post.slug][lang].id }));
-  if (!videos.length && !episodes.length) return { videoHtml: '', body: post.htmlBody, script: '' };
+  const immersive = MEDIA_LANGS.filter(([lang]) => SPOTIFY[post.slug]?.immersive?.[lang]?.id).map(([lang, name]) => ({ lang, name, id: SPOTIFY[post.slug].immersive[lang].id }));
+  if (!videos.length && !episodes.length && !immersive.length) return { videoHtml: '', body: post.htmlBody, script: '' };
 
-  const langs = MEDIA_LANGS.filter(([lang]) => [videos, episodes].some((items) => items.some((x) => x.lang === lang)));
+  const langs = MEDIA_LANGS.filter(([lang]) => [videos, episodes, immersive].some((items) => items.some((x) => x.lang === lang)));
   const switchHtml = langs.length > 1 && !post.bilingual
     ? `<div class="media-lang" role="group" aria-label="Language">${langs.map(([lang, name]) => `<button type="button" data-media-lang="${lang}" aria-pressed="false">${name}</button>`).join('')}</div>`
     : '';
@@ -1806,23 +1807,28 @@ function renderPostMedia(post) {
     ? `<div class="audio-frame" data-audio ${data(episodes, 'id')}></div>
         <p class="meta media-links">Spotify: ${episodes.map((e) => `<a href="https://open.spotify.com/episode/${escapeHtml(e.id)}" rel="noopener noreferrer">${e.name}</a>`).join(' · ')}</p>`
     : '';
+  const immersiveHtml = immersive.length
+    ? `<div class="audio-frame" data-immersive ${data(immersive, 'id')}></div>
+        <p class="meta media-links">Immersive: ${immersive.map((e) => `<a href="https://open.spotify.com/episode/${escapeHtml(e.id)}" rel="noopener noreferrer">${e.name}</a>`).join(' · ')}</p>`
+    : '';
   const videoHtml = `<section class="post-media">
         ${switchHtml}
         ${film ? `${frameHtml}
         <p class="meta media-links">YouTube: ${videos.map((v) => `<a href="https://youtu.be/${escapeHtml(v.id)}" rel="noopener noreferrer">${v.name}</a>`).join(' · ')}</p>` : ''}
         ${audioHtml}
+        ${immersiveHtml}
       </section>`;
   const body = post.htmlBody;
   const script = `
       <script>
         (function () {
-          var KEY = 'nat-media-lang', video = document.querySelector('[data-video]'), audio = document.querySelector('[data-audio]');
+          var KEY = 'nat-media-lang', video = document.querySelector('[data-video]'), audio = document.querySelector('[data-audio]'), immersive = document.querySelector('[data-immersive]');
           var buttons = document.querySelectorAll('[data-media-lang]'), lang = null;
           try { lang = localStorage.getItem(KEY); } catch (e) {}
           if (lang !== 'en' && lang !== 'zh') lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
           var has = function (el, l) { return el && el.getAttribute('data-' + l); };
-          if (!has(video, lang) && !has(audio, lang)) lang = lang === 'zh' ? 'en' : 'zh';
-          // The film and the deep dive show their players as the page loads, in the chosen language.
+          if (!has(video, lang) && !has(audio, lang) && !has(immersive, lang)) lang = lang === 'zh' ? 'en' : 'zh';
+          // The film, deep dive, and immersive audio show their players as the page loads, in the chosen language.
           function load(el, src) {
             var id = has(el, lang) || has(el, lang === 'zh' ? 'en' : 'zh');
             if (el.getAttribute('data-id') === id) return;
@@ -1830,16 +1836,17 @@ function renderPostMedia(post) {
             el.innerHTML = src(id);
           }
           function play() { load(video, function (id) { return '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?rel=0" title="Film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>'; }); }
-          function listen() { load(audio, function (id) { return '<iframe src="https://open.spotify.com/embed/episode/' + id + '" title="Deep dive" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>'; }); }
+          function listen(el, title) { load(el, function (id) { return '<iframe src="https://open.spotify.com/embed/episode/' + id + '" title="' + title + '" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>'; }); }
           function set(l, keep) {
             lang = l;
             for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-media-lang') === l ? 'true' : 'false');
             if (video) play();
-            if (audio) listen();
+            if (audio) listen(audio, 'Deep dive');
+            if (immersive) listen(immersive, 'Immersive');
             if (keep) { try { localStorage.setItem(KEY, l); } catch (e) {} }
           }
           for (var i = 0; i < buttons.length; i++) buttons[i].addEventListener('click', function () { set(this.getAttribute('data-media-lang'), true); });
-          // On a bilingual post the page's own language control sets the film and the deep dive too.
+          // On a bilingual post the page's own language control sets the film, deep dive, and immersive audio too.
           document.addEventListener('nat-lang', function (e) { if ((e.detail === 'zh' || e.detail === 'en') && e.detail !== lang) set(e.detail, true); });
           set(lang, false);
         })();
