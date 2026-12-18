@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-17T19:13:00.561Z",
+    "generated_at": "2026-12-18T08:26:39.748Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -304,7 +304,7 @@
       "content/posts/the-discrete-fold.md": "5928db9811b8",
       "content/posts/the-dissolution-of-the-great-reversal.md": "832e3c3b5160",
       "content/posts/the-distant-silhouette-and-the-inventory-from-nowhere.md": "3ddd9dc69b58",
-      "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "2638b18f03e0",
+      "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "ec55a21f96b0",
       "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "da416483ad27",
       "content/posts/the-dual-cut.md": "406622cef4e2",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
@@ -536,10 +536,10 @@
     },
     "stats": {
       "posts": 509,
-      "edges": 16258,
-      "unique_directed": 8003,
+      "edges": 16260,
+      "unique_directed": 8004,
       "missing_targets": 0,
-      "one_way": 2009,
+      "one_way": 2008,
       "isolated": 0,
       "posts_with_outbound": 509,
       "book_pages": 16,
@@ -2733,7 +2733,7 @@
       "path": "content/posts/destruction-of-empties-and-the-premium-for-indistinguishability.md",
       "title": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability",
       "hash": "194aa4f424e1",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 10,
       "links_out": [
         "restriction-is-a-selective-tax",
@@ -9156,9 +9156,9 @@
       "slug": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
       "path": "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md",
       "title": "对“AI 糟粕”的反感是反复出现的模式 / The Distaste for “AI Slop” Is a Recurring Pattern",
-      "hash": "2638b18f03e0",
+      "hash": "ec55a21f96b0",
       "in_degree": 15,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
         "causality-stays-at-the-edge-that-steers",
@@ -9173,6 +9173,7 @@
         "precision-and-resolution",
         "climbing-does-not-leave-the-ground",
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
+        "destruction-of-empties-and-the-premium-for-indistinguishability",
         "technology-is-residual-of-human-compounding",
         "the-generative-contradiction",
         "preference-clusters-and-the-language-of-judgment"
@@ -73593,6 +73594,12 @@
     },
     {
       "from": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
+      "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "rel": "points_to",
+      "label": "空瓶的毁损与不可分辨的溢价"
+    },
+    {
+      "from": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
       "to": "technology-is-residual-of-human-compounding",
       "rel": "points_to",
       "label": "技术是人类复利的残差"
@@ -73608,6 +73615,12 @@
       "to": "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
       "rel": "points_to",
       "label": "The Aesthetic Escalator and the Melancholy of the Balcony"
+    },
+    {
+      "from": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
+      "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
+      "rel": "points_to",
+      "label": "Destruction of Empties and the Premium for Indistinguishability"
     },
     {
       "from": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
