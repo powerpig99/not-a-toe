@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-18T20:20:07.250Z",
+    "generated_at": "2026-12-18T20:56:50.549Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -484,6 +484,7 @@
       "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "e8ce48b91713",
       "content/posts/tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui.md": "20eedfe0c94b",
       "content/posts/transaction-media-and-language-as-boundaries.md": "eba52fe28347",
+      "content/posts/treating-present-finiteness-as-closure-while-treating-resources-as-infinite.md": "d98bb4dd7a8b",
       "content/posts/trusting-the-reader-is-the-last-overstep.md": "2d19c48777e5",
       "content/posts/two-failures-of-trace.md": "832afa028033",
       "content/posts/two-phase-sleep-and-deep-sleep-continual-learning.md": "6ce604fb8a71",
@@ -520,8 +521,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
-      "content/book/economics.md": "8240f4b96b53",
-      "content/book/index-of-premises.md": "6f904c022e0a",
+      "content/book/economics.md": "a2907435b2e9",
+      "content/book/index-of-premises.md": "ed0f78f5e7b0",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -536,16 +537,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 510,
-      "edges": 16316,
-      "unique_directed": 8032,
+      "posts": 511,
+      "edges": 16338,
+      "unique_directed": 8043,
       "missing_targets": 0,
-      "one_way": 2012,
+      "one_way": 2023,
       "isolated": 0,
-      "posts_with_outbound": 510,
+      "posts_with_outbound": 511,
       "book_pages": 16,
-      "book_edges": 2025,
-      "posts_reached_by_book": 510
+      "book_edges": 2029,
+      "posts_reached_by_book": 511
     }
   },
   "hubs_in": [
@@ -559,11 +560,11 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 130
+      "in_degree": 131
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 111
+      "in_degree": 112
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -575,7 +576,7 @@
     },
     {
       "slug": "no-system-can-be-kept-closed",
-      "in_degree": 82
+      "in_degree": 83
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
@@ -590,11 +591,11 @@
       "in_degree": 49
     },
     {
-      "slug": "causality-stays-at-the-edge-that-steers",
-      "in_degree": 47
+      "slug": "production-consumption-and-the-minds-distinction",
+      "in_degree": 48
     },
     {
-      "slug": "production-consumption-and-the-minds-distinction",
+      "slug": "causality-stays-at-the-edge-that-steers",
       "in_degree": 47
     },
     {
@@ -1723,7 +1724,7 @@
       "path": "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md",
       "title": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal",
       "hash": "d72ae748ec38",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 11,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -3777,7 +3778,7 @@
       "path": "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md",
       "title": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement",
       "hash": "28ad932596bf",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 14,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -4348,7 +4349,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 130,
+      "in_degree": 131,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -5422,7 +5423,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "531cdff11937",
-      "in_degree": 82,
+      "in_degree": 83,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -5931,7 +5932,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "ef8cf9004ad6",
-      "in_degree": 111,
+      "in_degree": 112,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -6564,7 +6565,7 @@
       "path": "content/posts/production-consumption-and-the-minds-distinction.md",
       "title": "生产、消费与心智的区分 / Production, Consumption, and the Mind's Distinction",
       "hash": "d0c4ec0dd926",
-      "in_degree": 47,
+      "in_degree": 48,
       "out_degree": 41,
       "links_out": [
         "openness-is-consistency",
@@ -8270,7 +8271,7 @@
       "path": "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md",
       "title": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation",
       "hash": "0f06ec0e7b51",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 21,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -9697,7 +9698,7 @@
       "path": "content/posts/the-frontier-lifts-the-floor.md",
       "title": "前沿抬升底线 / The Frontier Lifts the Floor",
       "hash": "0d4b5dea431b",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 17,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -9827,7 +9828,7 @@
       "path": "content/posts/the-generative-mechanics-of-value-money-and-wealth.md",
       "title": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth",
       "hash": "5fae19592342",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 26,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -12803,7 +12804,7 @@
       "path": "content/posts/the-shadow-and-the-infinite.md",
       "title": "阴影与无限 / The Shadow and the Infinite",
       "hash": "a49abb28ca0a",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 9,
       "links_out": [
         "your-codebase-is-memory",
@@ -13901,6 +13902,29 @@
       ]
     },
     {
+      "id": "post:treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "kind": "post",
+      "slug": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "path": "content/posts/treating-present-finiteness-as-closure-while-treating-resources-as-infinite.md",
+      "title": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite",
+      "hash": "d98bb4dd7a8b",
+      "in_degree": 0,
+      "out_degree": 11,
+      "links_out": [
+        "the-shadow-and-the-infinite",
+        "no-system-can-be-kept-closed",
+        "when-abundance-looks-like-scarcity",
+        "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+        "production-consumption-and-the-minds-distinction",
+        "the-generative-mechanics-of-value-money-and-wealth",
+        "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "generation-beyond-the-boundary-and-internal-rearrangement",
+        "the-frontier-lifts-the-floor",
+        "individual-choices-as-the-only-causal-levers",
+        "openness-is-consistency"
+      ]
+    },
+    {
       "id": "post:trusting-the-reader-is-the-last-overstep",
       "kind": "post",
       "slug": "trusting-the-reader-is-the-last-overstep",
@@ -14310,7 +14334,7 @@
       "path": "content/posts/when-abundance-looks-like-scarcity.md",
       "title": "当丰裕看起来像稀缺 / When Abundance Looks Like Scarcity",
       "hash": "e9da391398e9",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 7,
       "links_out": [
         "residual-individualism",
@@ -105986,6 +106010,138 @@
       "label": "Trusting the Reader Is the Last Overstep"
     },
     {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-shadow-and-the-infinite",
+      "rel": "points_to",
+      "label": "阴影与无限"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-shadow-and-the-infinite",
+      "rel": "points_to",
+      "label": "The Shadow and the Infinite"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "when-abundance-looks-like-scarcity",
+      "rel": "points_to",
+      "label": "当丰裕看起来像稀缺"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "when-abundance-looks-like-scarcity",
+      "rel": "points_to",
+      "label": "When Abundance Looks Like Scarcity"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "rel": "points_to",
+      "label": "建造者的缺席与解释的自洽循环"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "rel": "points_to",
+      "label": "The Builder's Absence and the Self-Consistent Cycle of Explanation"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "production-consumption-and-the-minds-distinction",
+      "rel": "points_to",
+      "label": "生产、消费与心智的区分"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "因果单向且保持开放，闭合即启动倒置"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "production-consumption-and-the-minds-distinction",
+      "rel": "points_to",
+      "label": "Production, Consumption, and the Mind's Distinction"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "rel": "points_to",
+      "label": "边界之外的生成与内部重排"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "前沿抬升底线"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "rel": "points_to",
+      "label": "Generation Beyond the Boundary and Internal Rearrangement"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "The Frontier Lifts the Floor"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
+    },
+    {
       "from": "trusting-the-reader-is-the-last-overstep",
       "to": "rationality-never-travels-across-the-mind",
       "rel": "points_to",
@@ -112792,8 +112948,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "8240f4b96b53",
-        "out_degree": 48
+        "hash": "a2907435b2e9",
+        "out_degree": 49
       },
       {
         "id": "book:index-of-premises",
@@ -112801,8 +112957,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "6f904c022e0a",
-        "out_degree": 510
+        "hash": "ed0f78f5e7b0",
+        "out_degree": 511
       },
       {
         "id": "book:intelligence",
@@ -113729,6 +113885,12 @@
         "to": "the-surplus-is-the-residual-of-cultivation",
         "rel": "collects",
         "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+      },
+      {
+        "from": "book:economics",
+        "to": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+        "rel": "collects",
+        "label": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite"
       },
       {
         "from": "book:index-of-premises",
@@ -117968,6 +118130,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+        "rel": "collects",
+        "label": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "rel": "collects",
         "label": "“物理学才是定律”的障眼法 / The Sleight of Hand in \"Physics Is the Law\""
@@ -119297,6 +119465,12 @@
         "to": "felt-resistance-and-the-speed-differential",
         "rel": "collects",
         "label": "阻力体感与速率差 / Felt Resistance and the Speed Differential"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+        "rel": "collects",
+        "label": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite"
       },
       {
         "from": "book:index-of-premises",
@@ -121853,6 +122027,12 @@
         "to": "the-question-that-installs-the-war",
         "rel": "collects",
         "label": "安装战争的那个问题 / The Question That Installs the War"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
+        "rel": "collects",
+        "label": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite"
       },
       {
         "from": "book:index-of-premises",
