@@ -1,4 +1,4 @@
-# Claude Code Implementation Plan for Event-Driven On-Demand Bot Dispatching (`/wake`, `/sleep`, `/deep-sleep`, `/scout`, and `/media`)
+# Claude Code Implementation Plan for Event-Driven On-Demand Bot Dispatching (`/wake`, `/sleep`, `/deep-sleep`, `/scout`, `/media`, and `/publish`)
 
 > **Canonical Generic Specification:** [`docs/wave-refinement-plan.md`](../wave-refinement-plan.md)  
 > **Companion Essays:** [`On-Demand Contexts Keep Coherence at One Step`](../../content/posts/on-demand-contexts-keep-coherence-at-one-step.md), [`Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems`](../../content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md) & [`Modular Feedback Loops and Dynamic Residual Networks`](../../content/posts/dynamic-resnet-of-skill-loops.md)  

@@ -21,4 +21,4 @@ Cold critic roles (`critic`, `stylist`, `evaluator`, and `recap-critic`) were re
 
 ## Media (plan §8)
 
-No media charters: since 2026-10-30 media are made and published on Grok Bot, whose bots carry their own charters there, and the Mac-side embed step (`/media <slug>`, the `media` skill) is Tier 1 in the main session. The retired local media charters (`script-*`, `audio-*`, `infographic-*`, `film-*`, `publish*`) remain in git history.
+No media charters: since 2026-11-10 the Mac media workflow runs directly via the decoupled `/media` (production and local staging) and `/publish` (multi-platform publishing and site embedding) skills (`~/.grok/skills/{media,publish}/SKILL.md`), backed by deterministic scripts in `studio/kits/shared/` (`docs/wave-refinement-plan.md` §8). The retired local media charters (`script-*`, `audio-*`, `infographic-*`, `film-*`, `publish*`) remain in git history.
