@@ -1904,6 +1904,22 @@
      "id": "5TCyTh5hbcfvMqmTCjmW4d"
     }
    }
+  },
+  "treating-present-finiteness-as-closure-while-treating-resources-as-infinite": {
+   "en": {
+    "id": "0dwsypLEKTLWW5kkCmogiF"
+   },
+   "zh": {
+    "id": "0T9uZq6QYaWvDH7k5mvqJW"
+   },
+   "immersive": {
+    "en": {
+     "id": "290r1ecUKI23inNaNQkvzI"
+    },
+    "zh": {
+     "id": "5inEhMe9gLvaITHCAKnibs"
+    }
+   }
   }
  }
 }
