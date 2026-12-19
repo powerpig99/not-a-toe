@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-19T15:10:22.098Z",
+    "generated_at": "2026-12-19T20:40:31.718Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -145,13 +145,13 @@
       "content/posts/individual-choices-as-the-only-causal-levers.md": "263dcf3436a4",
       "content/posts/infinity-within-the-seat.md": "571f3ec11e38",
       "content/posts/information-asymmetry-destroyed-before-locking.md": "1f5ed98aad2e",
-      "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "ca539677b288",
+      "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "f73b94cf5173",
       "content/posts/intelligence-belongs-only-to-the-mind.md": "bfd73b9fcf30",
       "content/posts/intelligence-crisis-response.md": "ae3e106cc101",
       "content/posts/intelligence-folding-back-on-itself.md": "602d7519c942",
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
-      "content/posts/irreducible-causality-and-downstream-symptoms.md": "1eefa8714baa",
+      "content/posts/irreducible-causality-and-downstream-symptoms.md": "2c1eaa9c22be",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
       "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
@@ -372,7 +372,7 @@
       "content/posts/the-living-context.md": "0ca8411e4f09",
       "content/posts/the-local-shield-and-the-residual-lag.md": "b33c687e8d6e",
       "content/posts/the-local-trap-of-technological-change.md": "05cdabe9b869",
-      "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "6ff28be127c3",
+      "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "d480438a426e",
       "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "a4b2df46f59c",
       "content/posts/the-loop-accelerates.md": "e148a32baf20",
       "content/posts/the-loop-that-cant-see-itself.md": "b3830610bccd",
@@ -428,7 +428,7 @@
       "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "e685ac64478b",
       "content/posts/the-returning-signal-and-its-claim.md": "2a42ca8186ad",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "9ff2be4e3095",
-      "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "9f49c9f25371",
+      "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "aab2a48ba6b6",
       "content/posts/the-reversal-of-education-and-science.md": "61a687596ed8",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
       "content/posts/the-reversal-of-verification.md": "115bf9572492",
@@ -455,7 +455,7 @@
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "c81ac7d559d6",
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
       "content/posts/the-surface-that-registers.md": "7aa0aebe50d0",
-      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "dc075e2bce31",
+      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "19d7c6f415f7",
       "content/posts/the-suspension-of-curiosity-toward-those-closest.md": "4b8de3fa6fab",
       "content/posts/the-three-shadows-of-the-cut.md": "ba0d6dfd3531",
       "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "557595ec8218",
@@ -463,7 +463,7 @@
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "d69a7d35300c",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
       "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "db0655f63047",
-      "content/posts/the-ultimate-constraint-of-the-net-producer.md": "7a85fe9af06f",
+      "content/posts/the-ultimate-constraint-of-the-net-producer.md": "3d62ae70264c",
       "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "065ad3b3f1d6",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
       "content/posts/the-unexamined-critic.md": "4e20b246ac27",
@@ -539,10 +539,10 @@
     },
     "stats": {
       "posts": 512,
-      "edges": 16368,
-      "unique_directed": 8058,
+      "edges": 16380,
+      "unique_directed": 8064,
       "missing_targets": 0,
-      "one_way": 2038,
+      "one_way": 2032,
       "isolated": 0,
       "posts_with_outbound": 512,
       "book_pages": 16,
@@ -3465,7 +3465,7 @@
       "path": "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md",
       "title": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence",
       "hash": "b93f2ee05f1f",
-      "in_degree": 0,
+      "in_degree": 6,
       "out_degree": 15,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -4548,9 +4548,9 @@
       "slug": "inheritance-as-residue-and-the-need-for-extraction",
       "path": "content/posts/inheritance-as-residue-and-the-need-for-extraction.md",
       "title": "继承的残余与索取的必要 / Inheritance as Residue and the Need for Extraction",
-      "hash": "ca539677b288",
+      "hash": "f73b94cf5173",
       "in_degree": 9,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "your-codebase-is-memory",
         "having-more-is-never-the-cause",
@@ -4565,6 +4565,7 @@
         "the-ultimate-constraint-of-the-net-producer",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-opacity-of-production-and-the-weight-of-consumption",
+        "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "agency-compounding-and-the-argument-over-ai-feudalism",
         "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
         "the-frontier-lifts-the-floor",
@@ -4765,9 +4766,9 @@
       "slug": "irreducible-causality-and-downstream-symptoms",
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
-      "hash": "1eefa8714baa",
+      "hash": "2c1eaa9c22be",
       "in_degree": 15,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
@@ -4785,6 +4786,7 @@
         "what-works-is-the-belief",
         "the-surplus-is-the-residual-of-cultivation",
         "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+        "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "how-belief-actually-changes",
         "apparent-regulation-and-the-primacy-of-choice"
       ]
@@ -10901,9 +10903,9 @@
       "slug": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
-      "hash": "6ff28be127c3",
+      "hash": "d480438a426e",
       "in_degree": 8,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
         "the-local-shield-and-the-residual-lag",
@@ -10915,6 +10917,7 @@
         "the-average-is-residue-not-the-engine",
         "sovereignty-belief-and-regulatory-structures",
         "symptom-and-cause-in-the-narratives-of-progress",
+        "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "individual-choices-as-the-only-causal-levers",
         "how-belief-actually-changes",
         "residual-individualism",
@@ -12433,9 +12436,9 @@
       "slug": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "path": "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md",
       "title": "财富转移政策与价格下限中的原因错置 / The Misallocation of Cause in Wealth-Transfer Policies and Price Floors",
-      "hash": "9f49c9f25371",
+      "hash": "aab2a48ba6b6",
       "in_degree": 23,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "when-the-effect-authors-the-frame",
         "the-hours-ranking-freezes-adequacy-as-one-scoreboard",
@@ -12456,6 +12459,7 @@
         "the-causal-order-of-private-residuals-and-social-surplus",
         "causality-goes-one-way-and-closure-initiates-the-reversal",
         "the-surplus-is-the-residual-of-cultivation",
+        "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "residual-individualism",
         "irreducible-causality-and-downstream-symptoms"
       ]
@@ -13201,9 +13205,9 @@
       "slug": "the-surplus-is-the-residual-of-cultivation",
       "path": "content/posts/the-surplus-is-the-residual-of-cultivation.md",
       "title": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It",
-      "hash": "dc075e2bce31",
+      "hash": "19d7c6f415f7",
       "in_degree": 13,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "irreducible-causality-and-downstream-symptoms",
         "causality-goes-one-way-and-closure-initiates-the-reversal",
@@ -13217,6 +13221,7 @@
         "the-ultimate-constraint-of-the-net-producer",
         "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-generative-mechanics-of-value-money-and-wealth",
         "your-codebase-is-memory",
@@ -13409,9 +13414,9 @@
       "slug": "the-ultimate-constraint-of-the-net-producer",
       "path": "content/posts/the-ultimate-constraint-of-the-net-producer.md",
       "title": "净生产者的最终约束 / The Ultimate Constraint of the Net Producer",
-      "hash": "7a85fe9af06f",
+      "hash": "3d62ae70264c",
       "in_degree": 13,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
         "the-causal-order-of-private-residuals-and-social-surplus",
@@ -13424,6 +13429,7 @@
         "the-residue-of-exercise-and-the-stabilization-of-politics",
         "the-mirror-handshake-of-power",
         "irreducible-causality-and-downstream-symptoms",
+        "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "agency-contradiction-and-the-relocation-of-power",
         "observation-lag-and-the-inversion-of-optionality",
         "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
@@ -41539,6 +41545,12 @@
     },
     {
       "from": "inheritance-as-residue-and-the-need-for-extraction",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "提取循环、残余激励与依赖的自我强化"
+    },
+    {
+      "from": "inheritance-as-residue-and-the-need-for-extraction",
       "to": "public-spending-does-not-create-capital",
       "rel": "points_to",
       "label": "Public Spending Does Not Create Capital"
@@ -41560,6 +41572,12 @@
       "to": "the-opacity-of-production-and-the-weight-of-consumption",
       "rel": "points_to",
       "label": "The Opacity of Production and the Weight of Consumption"
+    },
+    {
+      "from": "inheritance-as-residue-and-the-need-for-extraction",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
     },
     {
       "from": "inheritance-as-residue-and-the-need-for-extraction",
@@ -43351,9 +43369,21 @@
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "提取循环、残余激励与依赖的自我强化"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
       "to": "how-belief-actually-changes",
       "rel": "points_to",
       "label": "信念如何真正改变"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
@@ -85123,6 +85153,12 @@
     },
     {
       "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "提取循环、残余激励与依赖的自我强化"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
       "to": "sovereignty-belief-and-regulatory-structures",
       "rel": "points_to",
       "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
@@ -85132,6 +85168,12 @@
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "Symptom and Cause in the Narratives of Progress"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
     },
     {
       "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
@@ -95713,6 +95755,12 @@
     },
     {
       "from": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "提取循环、残余激励与依赖的自我强化"
+    },
+    {
+      "from": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "Symptom and Cause in the Narratives of Progress"
@@ -95752,6 +95800,12 @@
       "to": "the-surplus-is-the-residual-of-cultivation",
       "rel": "points_to",
       "label": "The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+    },
+    {
+      "from": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
     },
     {
       "from": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
@@ -101107,6 +101161,12 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "提取循环、残余激励与依赖的自我强化"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
       "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
       "rel": "points_to",
       "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
@@ -101116,6 +101176,12 @@
       "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
       "rel": "points_to",
       "label": "The Welfare State Illusion"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
@@ -102463,6 +102529,12 @@
     },
     {
       "from": "the-ultimate-constraint-of-the-net-producer",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "提取循环、残余激励与依赖的自我强化"
+    },
+    {
+      "from": "the-ultimate-constraint-of-the-net-producer",
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "能动性、矛盾与权力的移置"
@@ -102472,6 +102544,12 @@
       "to": "observation-lag-and-the-inversion-of-optionality",
       "rel": "points_to",
       "label": "观察滞后与选择权的倒置"
+    },
+    {
+      "from": "the-ultimate-constraint-of-the-net-producer",
+      "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "rel": "points_to",
+      "label": "Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
     },
     {
       "from": "the-ultimate-constraint-of-the-net-producer",
