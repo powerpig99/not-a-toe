@@ -6,9 +6,9 @@
 
 Production and consumption stand in a quantitative relation rooted in discrete acts (`+1`) at concrete choosing centers, never in autonomous aggregate pools. Any sequence of choices whose output exceeds its own consumption leaves a surplus that either reinvests into further productive capacity or clears across downstream exchange and consumption. When claims on that surplus track the productivity generating it, local shortfalls register as unbuffered gradients raising the return to building capability; once claims route instead by extracting from higher-productivity centers to compensate lower-productivity centers, returns reorder on both margins. Productive centers keep expanding output so long as post-extraction residual returns motivate further effort and investment, while receiving centers earn a higher return from preserving or enlarging transfers than from closing the productivity gap.
 
-各中心之间的异质性在长时段内维系着这条循环：生产区块在仍为正的净激励下继续扩张，依托转移的区块则在无附带条件的回报下延续，令测量的生产率差异与所需转移规模同步扩大，直至净回报或总剩余成为限制。同一重耦合，说明了高国内税负与监管负担何以同针对已具规模外部平台的跨管辖区提取并存，说明了供给限制如何同时抬高对未受限特征的相对欲望与新进入者的资本门槛，也说明了用于购买外部产出的非生产性转移如何加深依赖。回到第一人称边缘，便恢复了无需平台级强制重新设计即刻可用的个体控制——时间限制、通知开关、退出、替代——同时照出集体层面将国内约束的后果归咎于外部行动者，是同一外化模式在政策尺度上的放大。
+各中心之间的异质性在长时段内维系着这条循环：生产区块在仍为正的净激励下继续扩张，依托转移的区块则在无附带条件的回报下延续，令测量的生产率差异与所需转移规模同步扩大，直至净回报或总剩余成为限制。同一重耦合，说明了高国内税负与监管负担何以同针对已具规模外部平台的跨管辖区提取并存，说明了供给限制如何同时抬高对未受限特征的相对欲望与新进入者的资本门槛，也说明了用于购买外部产出的非生产性转移如何加深依赖。无论采取何种形式，集体政策都不是与个体选择并列的替代解决方案，而是个体选择集体表达之后延迟且被强化的症状——是个体在自身边际上的不作为、以及将因果权能错置到自身之外的产物，却在公共叙事中被普遍框定为解药。出路从来不是由某个个人或少数选定者为集体设计的方案，而是向任何个体敞开的认知转向：看清始终是自己的每一次选择，引向了个体选择的集体表达。
 
-Heterogeneity across centers sustains this loop across prolonged stretches: productive pockets keep expanding under still-positive net incentives alongside transfer-funded pockets continuing under unconditioned reward, widening both measured productivity differentials and required transfer volumes until net return or total surplus becomes limiting. The same coupling accounts for the coexistence of high domestic tax and regulatory burdens with cross-jurisdictional extraction from already-scaled external platforms, for how supply restrictions raise both relative desire for unrestricted features and entrant capital thresholds, and for how non-productive transfers spent on external output deepen dependence. Returning to the first-person edge restores individual controls—time limits, notification switches, exit, substitution—that remain immediately available without mandated platform redesign, exposing collective attribution of domestic-constraint outcomes to external actors as the same externalization scaled into policy.
+Heterogeneity across centers sustains this loop across prolonged stretches: productive pockets keep expanding under still-positive net incentives alongside transfer-funded pockets continuing under unconditioned reward, widening both measured productivity differentials and required transfer volumes until net return or total surplus becomes limiting. The same coupling accounts for the coexistence of high domestic tax and regulatory burdens with cross-jurisdictional extraction from already-scaled external platforms, for how supply restrictions raise both relative desire for unrestricted features and entrant capital thresholds, and for how non-productive transfers spent on external output deepen dependence. Collective policies, in whatever form, are not an alternative solution standing beside individual choice; they are the delayed and reinforced symptom of individual choices collectively expressed—a symptom of individuals' inaction and misallocation of causal power out of themselves, yet commonly framed as a solution. The only way out—never a solution for the collective engineered by any individual or selected group, but a way out for any individual—is recognizing that it is always the individual's own choice leading to the collective expression of individual choices.
 
 ## 一、 剩余、主张与回报结构的转向 / 1. Surplus, Claims, and the Shift in Return Structure
 
@@ -132,9 +132,9 @@ flowchart TD
 
 This coupling operates across any jurisdiction and statutory idiom, explaining how high domestic tax and regulatory burdens coexist with extraction aimed at already-scaled external platforms. High domestic tax wedges, compliance gates, and administrative overhead compress the expected net return to building scale internally—each enacted schedule enters the field as a priced constraint shaping production, location, and reporting choices rather than mechanically raising receipts, as [Irreducible Causality and Downstream Symptoms](../irreducible-causality-and-downstream-symptoms/) traces. When internal margins sit close to diminishing returns, extracting revenue from external high-turnover platforms that achieved scale in lower-friction jurisdictions supplies spendable inflows while leaving compressed domestic return structures untouched.
 
-法律框架、风险披露义务与用户保护标准在各自的有界范围内具有清晰的操作效用：明晰规则界定契约预期、设立年龄与安全阈值，并要求对系统行为作出可观察的报告。当程序形式被误认作财政与产业流动的因果驱动力时，它们的边界便随之到达。法律认定与用户保护表述提供提取赖以执行的程序通道；耦合的回报结构本身，说明了流动的方向、高营业额外部目标的反复入选、国内成本壁垒的持续，以及对外部产出的持续依赖。
+法律框架、风险披露义务与用户保护标准在各自的有界范围内具有清晰的操作效用：明晰规则界定契约预期、设立年龄与安全阈值，并要求对系统行为作出可观察的报告。当程序形式被误认作财政与产业流动的因果驱动力，或被当作足以替代个体行动的集体解药时，它们的边界便随之到达。法律认定与用户保护表述提供提取赖以执行的程序通道，其本身同高国内成本壁垒一样，是无数过往选择的延迟沉淀；耦合的回报结构则说明了流动的方向、高营业额外部目标的反复入选、国内成本壁垒的持续，以及对外部产出的持续依赖。
 
-Legal frameworks, risk-disclosure duties, and user-protection standards carry clear operational utility inside their bounded scope: explicit rules define contractual expectations, establish age and safety thresholds, and require observable reporting of system behavior. Their boundary arrives when procedural form is mistaken for the causal driver of fiscal and industrial flows. Legal findings and user-protection statements supply the procedural channel through which extraction executes; the coupled return structure itself accounts for the direction of flows, the recurring selection of high-turnover external targets, the persistence of domestic cost barriers, and continued reliance on external output.
+Legal frameworks, risk-disclosure duties, and user-protection standards carry clear operational utility inside their bounded scope: explicit rules define contractual expectations, establish age and safety thresholds, and require observable reporting of system behavior. Their boundary arrives when procedural form is mistaken for the causal driver of fiscal and industrial flows or treated as a collective remedy substituting for individual action. Legal findings and user-protection statements supply the procedural channel through which extraction executes, resting—no less than high domestic cost barriers—as delayed sediment of countless prior choices, while the coupled return structure accounts for the direction of flows, the recurring selection of high-turnover external targets, the persistence of domestic cost barriers, and continued reliance on external output.
 
 一个代表性实例足以让比例具体可感，而不将机制局限于此。2025 年，欧盟 27 国国内税收与净社会保障缴款占 GDP 的 40.7%（7.686 万亿欧元），其中法国达 46.0%、比利时 44.7%、德国 41.4%。在这一国内财政天花板之下，2026 年 12 月 17 日，欧盟委员会依据《数字服务法》（其法定上限可达全球年营业额的 6%）第 34 条与第 35 条，以无限滚动、默认自动播放与推荐机制设计为由对 TikTok 处以 19.1 亿欧元罚款，责令于 2027 年 5 月前完成结构性合规整改，该裁决目前面临上诉。依据欧盟财政规则，处于上诉期的罚款以现金或金融担保形式暂存；一旦成为终局裁决，便作为不指定用途的一般收入计入总预算，机械冲抵各成员国用于平衡预算的国民总收入（GNI）缴款——正如 2026 年第 3 号修正预算草案所示，2026 年 60.65 亿欧元的终局罚款促成了成员国 GNI 缴款净减 17.03 亿欧元；同期在 2026 年 11 月，亦有一项针对全球营业额超 7.5 亿欧元企业征收 3% 数字服务税的方案，预计每年带来 50 亿至 60 亿欧元收入。相较于 7.686 万亿欧元的年度国内税入，19.1 亿欧元罚款约占 0.025%（即便 60.65 亿欧元的年度终局罚款也约占 0.08%），跨境罚款从不替代国内税基；然而在超国家预算的边际上，数十亿欧元的外部流入无需把本已高企的国内税率再往上推，便能提供财政缓解。
 
@@ -158,7 +158,7 @@ flowchart TD
         direction TB
         X1["程序形式：法律认定、风险义务与用户保护强制要求"]
         X2["外部高营业额平台：按营业额计罚与设计限制"]
-        X3["预算边际流入：无需恢复国内回报即可支出的缓解"]
+        X3["预算边际流入：在不触动国内成本壁垒下提供可支出缓解"]
         X1 -->|"提供正式通道"| X2
         X2 --> X3
     end
@@ -202,7 +202,7 @@ flowchart TD
         direction TB
         X1["Procedural Form: Legal Findings, Risk Duties & User-Protection Mandates"]
         X2["External High-Turnover Platforms: Turnover-Scaled Penalties & Design Restrictions"]
-        X3["Budget-Margin Inflows: Spendable Relief Without Restoring Domestic Returns"]
+        X3["Budget-Margin Inflows: Spendable Relief Leaving Domestic Cost Barriers Intact"]
         X1 -->|"Supplies formal channel"| X2
         X2 --> X3
     end
@@ -232,16 +232,76 @@ flowchart TD
     style F3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-## 四、 个体控制、政策尺度外化与回到因果原点 / 4. Individual Controls, Policy-Scale Externalization, and Return to the Causal Origin
+## 四、 集体政策作为延迟强化的症状与个体的出路 / 4. Collective Policy as Delayed Symptom and the Individual Way Out
 
-回到具体的第一人称边缘，平台级强制的表面必要性便随之剥落。个体层面的控制——设定时间限制、关闭通知、施加家庭或家长边界、卸载应用、更换工具或直接离开——在每个选择中心处始终立即可用，无需平台级的强制重新设计。行使这些控制即恢复各中心之间的界分，无需要求另一方重写其界面或约束，从而在行动中落实[正交的拒绝](../the-orthogonal-refusal/)所追溯的退出几何。把一项界面设计视作不可抗拒的外力，是将眼下可得的选择外化给远方的提供方。
+回到具体的第一人称边缘，平台级强制的表面必要性便随之剥落。个体层面的控制——设定时间限制、关闭通知、施加家庭或家长边界、卸载应用、更换工具或直接离开——在每个选择中心处始终立即可用，无需平台级的强制重新设计。行使这些控制即恢复各中心之间的界分，无需要求另一方重写其界面或约束，从而在行动中落实[正交的拒绝](../the-orthogonal-refusal/)所追溯的退出几何。把一项界面设计视作不可抗拒的外力，是将眼下可得的选择外化给远方的提供方；而要求集体强制介入的声浪，从个体边际上的这份不作为下游涌出。
 
-Returning to the concrete first-person edge strips away the apparent necessity of platform-level compulsion. Individual-level controls—setting time limits, disabling notifications, applying household or parental bounds, deleting an application, switching tools, or walking away—remain directly available at each choosing center without platform-wide mandated redesign. Exercising those controls restores separation between centers without requiring another party to rewrite its interface or constraints, enacting the exit geometry traced in [The Orthogonal Refusal](../the-orthogonal-refusal/). Treating an interface feature as an irresistible force externalizes an immediately available choice onto a distant provider.
+Returning to the concrete first-person edge strips away the apparent necessity of platform-level compulsion. Individual-level controls—setting time limits, disabling notifications, applying household or parental bounds, deleting an application, switching tools, or walking away—remain directly available at each choosing center without platform-wide mandated redesign. Exercising those controls restores separation between centers without requiring another party to rewrite its interface or constraints, enacting the exit geometry traced in [The Orthogonal Refusal](../the-orthogonal-refusal/). Treating an interface feature as an irresistible force externalizes an immediately available choice onto a distant provider; the call for collective compulsion arises downstream of that very inaction at the individual margin.
 
-在集体尺度上，将自身国内约束的后果归咎于外部行动者并持续提取，以政策形态重复着同一外化模式。面对停滞的国内能力或对使用习惯的不满，选民、官员与政治联盟指向外部已具规模的平台，把合规强制与罚款包装为因果解药，却把国内成本楔子与个人配置选择留在视野之外。然而，法定政令、预算与平台始终是过往行动稳定下来的残余，而非第二个发起引擎；每一次因果转向依然经由相继的离散选择发生，正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)所确立。
+集体政策无论采取何种形式——跨境罚款、财富转移、平台合规强制，乃至寄望于降低国内税负与壁垒的“更优改革方案”——都从不是与个体行动并列的替代解决方案。它们全部是个体选择集体表达之后延迟且被强化的症状，却在公共讨论中被普遍框定为解决方案。当众多选择中心在自身边际上停滞不前，既不行使手边的控制、也不在无缓冲的摩擦中锻造能力，反而把因果权能从自身错置出去——归咎于远方的平台，或指望某项政令、预算与税制来代劳——这些分散的退让与外化便不断累积，经由滞后的制度管道硬化并放大为集体政策。选民、官员与政治联盟指向已具规模的外部平台，或争辩哪套集体方案更能扭转停滞，把症状本身摆上了解药的席位；正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)、[剩余个人主义](../residual-individualism/)与[政客是责任扩散的显性症状](../politicians-appear-as-visible-symptoms-of-responsibility-diffusion/)所确立，法定政令、预算与政策框架始终是先前选择的滞后残余，而非第二个发起引擎。把一项集体政策当作另一项集体政策的替代解药来评判，只会把症状继续留在解决方案的位置上，让个体因果权能的向外错置原封不动。
 
-At the collective scale, attributing the consequences of one's own domestic constraints to external actors and sustaining extraction repeats that same externalization pattern in policy form. Voters, officials, and coalitions confronting stagnant domestic capacity or dissatisfaction with usage patterns point outward to scaled external platforms, framing compliance mandates and penalties as causal remedies while leaving domestic cost wedges and personal allocation choices unexamined. Yet statutory decrees, budgets, and platforms remain stabilized residues of prior acts rather than second engines of initiation; every causal pivot still occurs through discrete successive choices, as [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes.
+```mermaid
+flowchart TD
+    subgraph S_Sym["集体政策（延迟且被强化的症状，常被框定为方案）"]
+        direction TB
+        C1["个体边际上的不作为与因果权能向外错置"]
+        C2["个体选择的集体表达经滞后管道累积并放大"]
+        C3["任何形式的集体政策：提取、转移、强制或改革方案"]
+        C4["被框定为替代解药：令因果外置原封不动"]
+        C1 --> C2 --> C3 --> C4
+    end
+    subgraph S_Out["向任何个体敞开的出路（非面向集体的解决方案）"]
+        direction TB
+        I1["认清始终是自身选择引向个体选择的集体表达"]
+        I2["在自身边际即刻行动：控制、建设、替换、迁移或退出（+1）"]
+        I3["集体表达随个体选择修正而在下游改变"]
+        I1 --> I2 --> I3
+    end
+    C4 -.->|"以另一项集体政策取代前一项，循环照旧"| C1
+    C4 ==>|"收回因果权能，不再把症状当作解药"| I1
+    style S_Sym fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
+    style S_Out fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style C1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
+    style C2 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style C3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style C4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style I1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style I2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style I3 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+```
 
-一旦残余正激励与转移主张之间的相互作用及其所生成的反馈清晰呈现，结果的方向便直接显现，无需援引法律或道德框架充当独立原因。在用户自身边际，设定时长界限、静音信息流、替换服务或直接退出，当下便改写体验流（`+1`）。在生产者边际，将残余净回报与合规拖累、罚款敞口及替代管辖区加以对照，决定了下一单位努力是在本地复利、放缓，还是迁移。在财政或制度边际，若把外部提取与转移流入当作恢复国内回报的替代品，分化便持续演进；若把不断拉宽的落差与持久的提取压力读作内部回报受压的信号，视线便折返至左右能力形成的国内壁垒。法律学说与道德词汇浮于这一机制的表面；在其之下运转的，是生产边际残余正激励持续存在时的提取自我强化，直至净回报或剩余本身设下限制。
+Collective policies—in whatever form, whether cross-border penalties, wealth transfers, platform compliance mandates, or proposals for "better" domestic tax and regulatory reform—are never an alternative solution standing beside individual action. Every one of them is the delayed and reinforced symptom of individual choices collectively expressed, yet is commonly framed as a solution. When numerous choosing centers remain inactive at their own margin—declining available personal controls, deferring capability building under unbuffered friction, and misallocating causal power out of themselves onto distant platforms, statutory decrees, or promised fiscal arrangements—those dispersed deferrals and externalizations accumulate, harden, and return amplified through lagged institutional channels as collective policy. Voters, officials, and coalitions pointing outward at scaled external platforms—or debating which collective policy package could reverse stagnation—install the symptom itself in the seat of the remedy; as [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/), [Residual Individualism](../residual-individualism/), and [Politicians Are Visible Symptoms of Responsibility Diffusion](../politicians-appear-as-visible-symptoms-of-responsibility-diffusion/) establish, statutory decrees, budgets, and policy frameworks remain lagged residue of prior choices rather than a second engine of initiation. Treating one collective policy as a rival solution to another keeps the symptom framed as remedy and leaves the outward misallocation of individual causal power intact.
 
-Once the interaction between residual positive incentives and transfer claims, together with the feedbacks it generates, stands in plain view, the direction of outcomes follows directly without invoking legal or moral frameworks as independent causes. At a user's own margin, setting time bounds, muting feeds, substituting services, or exiting changes the experienced stream at once (`+1`). At a producer's margin, comparing residual net returns against compliance drag, penalty exposure, and alternative jurisdictions determines whether the next unit of effort compounds locally, slows, or migrates. At a fiscal or institutional margin, treating external extraction and transfer inflows as substitutes for restoring domestic returns sustains the divergence, whereas reading widening differentials and persistent extraction pressure as signals of compressed internal returns points back to the domestic barriers governing capacity. Legal doctrines and moral vocabularies sit on the surface of this mechanism; underneath them runs the self-reinforcement of extraction for as long as residual positive incentives persist on the productive margin, until net return or surplus itself sets the limit.
+```mermaid
+flowchart TD
+    subgraph S_Sym["Collective Policy (Delayed, Reinforced Symptom Framed as Solution)"]
+        direction TB
+        C1["Individual Inaction & Outward Misallocation of Causal Power"]
+        C2["Collective Expression of Individual Choices Accumulates & Amplifies"]
+        C3["Collective Policies in Any Form: Extraction, Transfers, Mandates, or Reforms"]
+        C4["Framed as Alternative Solution: Leaves Outward Misallocation Intact"]
+        C1 --> C2 --> C3 --> C4
+    end
+    subgraph S_Out["The Way Out for Any Individual (Not a Solution for the Collective)"]
+        direction TB
+        I1["Recognize Own Choices Continually Lead to Collective Expression"]
+        I2["Act Immediately at Own Margin: Controls, Building, Substitution, Migration, or Exit (+1)"]
+        I3["Collective Expression Shifts Downstream of Revised Individual Choices"]
+        I1 --> I2 --> I3
+    end
+    C4 -.->|"Swapping one collective policy for another repeats the loop"| C1
+    C4 ==>|"Reclaiming causal authorship ends framing the symptom as remedy"| I1
+    style S_Sym fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
+    style S_Out fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style C1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
+    style C2 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
+    style C3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style C4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
+    style I1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style I2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style I3 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+```
+
+由此浮现的唯一出路，并非由任何单个个人或少数选定者为集体设计的解决方案——正如[没有普渡，只有自渡的无限可能](../mei-you-pu-du-zhi-you-zi-du/)所确立，没有哪颗心智能够替另一颗心智完成选择，也不存在凌驾于个体离散行动之上的集体解法。这是一条向任何个体敞开的出路：看清始终是个体自己的每一次选择，持续汇入并引向个体选择的集体表达。一旦这份因果归属回到自身，一切表面上的政策僵局与道德叙事便失去独立的作者身份，直接落回当下可行的个体边际。在消费与界面边际，设定时长界限、静音信息流、替换服务或直接退出，当下便改写体验流（`+1`），同步撤回那份在下游被包装成平台强制需求的个体不作为。在生产与配置边际，对照残余净回报、合规拖累、罚款敞口与替代管辖区，决定下一单位努力与资本在本地复利、放缓还是迁移（`+1`），把国内成本壁垒与跨境提取读作过往集体表达的局部症状，而非守候集体政策来拯救回报。在任何尺度上，集体表达都只在足够多个体各自修正自身选择之后才随之改变；在个体把因果权能收归自身之前，生产边际的残余正激励持续喂养着提取与依赖的自我强化，直至净回报或总剩余本身设下上限。
+
+The only way out that follows is not a solution for the collective devised by any individual or any selected group of individuals—as [No Universal Salvation, Only Boundless Possibilities of Self-Salvation](../mei-you-pu-du-zhi-you-zi-du/) establishes, no Mind can complete choosing on another's behalf, and no collective fix exists above discrete individual acts. It is a way out open to any individual: realizing that it is always the individual's own choice leading to the collective expression of individual choices. Once causal authorship returns home, surface policy deadlocks and moral vocabularies lose independent agency and collapse back to live individual margins. At the consumption and interface margin, setting time bounds, muting feeds, substituting services, or exiting changes the experienced stream at once (`+1`), withdrawing the inaction that reappears downstream as demand for platform compulsion. At the production and allocation margin, weighing residual net returns against compliance drag, penalty exposure, and alternative jurisdictions decides whether the next unit of effort and capital compounds locally, slows, or migrates (`+1`), reading domestic barriers and cross-border extraction as localized symptoms of prior collective expression rather than waiting on collective policy to rescue returns. At every scale, the collective expression shifts downstream of individuals revising their own choices; until individuals stop misallocating causal power outward, residual positive incentives on the productive margin keep feeding the self-reinforcement of extraction and dependence until net return or total surplus itself sets the limit.
