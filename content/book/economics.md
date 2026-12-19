@@ -61,3 +61,4 @@ The essays in this part examine the closed premises of the rational choice postu
 - [空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability](../../posts/destruction-of-empties-and-the-premium-for-indistinguishability/)
 - [剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It](../../posts/the-surplus-is-the-residual-of-cultivation/)
 - [将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite](../../posts/treating-present-finiteness-as-closure-while-treating-resources-as-infinite/)
+- [提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence](../../posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence/)

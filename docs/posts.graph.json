@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-18T20:56:50.549Z",
+    "generated_at": "2026-12-19T12:10:02.140Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -105,6 +105,7 @@
       "content/posts/extension-and-shift.md": "7e04bad69879",
       "content/posts/externalized-virtue-becomes-its-opposite.md": "e929c5c85ffa",
       "content/posts/externalizing-unmet-drive-as-the-pathology-of-growth.md": "60c91ae6ef88",
+      "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md": "8c3bfca6249e",
       "content/posts/failure-as-information.md": "57a1683209b5",
       "content/posts/fate-loves-irony-refined.md": "89d7164de05e",
       "content/posts/felt-resistance-and-the-speed-differential.md": "c96f0dd24d21",
@@ -521,8 +522,8 @@
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
-      "content/book/economics.md": "a2907435b2e9",
-      "content/book/index-of-premises.md": "ed0f78f5e7b0",
+      "content/book/economics.md": "5a2d7190a0cd",
+      "content/book/index-of-premises.md": "a687aa50632d",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "9966abd24386",
@@ -537,16 +538,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 511,
-      "edges": 16338,
-      "unique_directed": 8043,
+      "posts": 512,
+      "edges": 16362,
+      "unique_directed": 8055,
       "missing_targets": 0,
-      "one_way": 2023,
+      "one_way": 2035,
       "isolated": 0,
-      "posts_with_outbound": 511,
+      "posts_with_outbound": 512,
       "book_pages": 16,
-      "book_edges": 2029,
-      "posts_reached_by_book": 511
+      "book_edges": 2035,
+      "posts_reached_by_book": 512
     }
   },
   "hubs_in": [
@@ -560,7 +561,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 131
+      "in_degree": 132
     },
     {
       "slug": "openness-is-consistency",
@@ -587,12 +588,12 @@
       "in_degree": 64
     },
     {
-      "slug": "the-reversal-of-verification",
+      "slug": "production-consumption-and-the-minds-distinction",
       "in_degree": 49
     },
     {
-      "slug": "production-consumption-and-the-minds-distinction",
-      "in_degree": 48
+      "slug": "the-reversal-of-verification",
+      "in_degree": 49
     },
     {
       "slug": "causality-stays-at-the-edge-that-steers",
@@ -3458,6 +3459,30 @@
       ]
     },
     {
+      "id": "post:extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "kind": "post",
+      "slug": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "path": "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md",
+      "title": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence",
+      "hash": "8c3bfca6249e",
+      "in_degree": 0,
+      "out_degree": 12,
+      "links_out": [
+        "production-consumption-and-the-minds-distinction",
+        "the-surplus-is-the-residual-of-cultivation",
+        "order-surplus-and-the-moral-intercept",
+        "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+        "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+        "the-ultimate-constraint-of-the-net-producer",
+        "inheritance-as-residue-and-the-need-for-extraction",
+        "irreducible-causality-and-downstream-symptoms",
+        "restriction-is-a-selective-tax",
+        "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "the-orthogonal-refusal",
+        "individual-choices-as-the-only-causal-levers"
+      ]
+    },
+    {
       "id": "post:failure-as-information",
       "kind": "post",
       "slug": "failure-as-information",
@@ -4349,7 +4374,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 131,
+      "in_degree": 132,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -4521,7 +4546,7 @@
       "path": "content/posts/inheritance-as-residue-and-the-need-for-extraction.md",
       "title": "继承的残余与索取的必要 / Inheritance as Residue and the Need for Extraction",
       "hash": "ca539677b288",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 17,
       "links_out": [
         "your-codebase-is-memory",
@@ -4738,7 +4763,7 @@
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
       "hash": "1eefa8714baa",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 18,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -6034,7 +6059,7 @@
       "path": "content/posts/order-surplus-and-the-moral-intercept.md",
       "title": "秩序、剩余与道德拦截 / Order, Surplus, and the Moral Intercept",
       "hash": "4e3710a5249b",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 18,
       "links_out": [
         "symptom-and-cause-in-the-narratives-of-progress",
@@ -6565,7 +6590,7 @@
       "path": "content/posts/production-consumption-and-the-minds-distinction.md",
       "title": "生产、消费与心智的区分 / Production, Consumption, and the Mind's Distinction",
       "hash": "d0c4ec0dd926",
-      "in_degree": 48,
+      "in_degree": 49,
       "out_degree": 41,
       "links_out": [
         "openness-is-consistency",
@@ -6950,7 +6975,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "3ab5c1e56d12",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 24,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -10874,7 +10899,7 @@
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
       "hash": "6ff28be127c3",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 15,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
@@ -11641,7 +11666,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 38,
+      "in_degree": 39,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -12406,7 +12431,7 @@
       "path": "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md",
       "title": "财富转移政策与价格下限中的原因错置 / The Misallocation of Cause in Wealth-Transfer Policies and Price Floors",
       "hash": "9f49c9f25371",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 21,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -13174,7 +13199,7 @@
       "path": "content/posts/the-surplus-is-the-residual-of-cultivation.md",
       "title": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It",
       "hash": "dc075e2bce31",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 16,
       "links_out": [
         "irreducible-causality-and-downstream-symptoms",
@@ -13382,7 +13407,7 @@
       "path": "content/posts/the-ultimate-constraint-of-the-net-producer.md",
       "title": "净生产者的最终约束 / The Ultimate Constraint of the Net Producer",
       "hash": "7a85fe9af06f",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 19,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -13661,7 +13686,7 @@
       "path": "content/posts/the-welfare-state-illusion-cost-diffusion-and-agency-atrophy.md",
       "title": "福利国家的幻象 / The Welfare State Illusion",
       "hash": "9ce9d2da13f1",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 13,
       "links_out": [
         "residual-individualism",
@@ -34044,6 +34069,150 @@
       "to": "the-question-that-installs-the-war",
       "rel": "points_to",
       "label": "The Question That Installs the War"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "production-consumption-and-the-minds-distinction",
+      "rel": "points_to",
+      "label": "生产、消费与心智的区分"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-surplus-is-the-residual-of-cultivation",
+      "rel": "points_to",
+      "label": "剩余是栽培的残余；转移是对它的索取"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "order-surplus-and-the-moral-intercept",
+      "rel": "points_to",
+      "label": "秩序、剩余与道德拦截"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "production-consumption-and-the-minds-distinction",
+      "rel": "points_to",
+      "label": "Production, Consumption, and the Mind's Distinction"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-surplus-is-the-residual-of-cultivation",
+      "rel": "points_to",
+      "label": "The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "order-surplus-and-the-moral-intercept",
+      "rel": "points_to",
+      "label": "Order, Surplus, and the Moral Intercept"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "财富转移政策与价格下限中的原因错置"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
+      "rel": "points_to",
+      "label": "The Misallocation of Cause in Wealth-Transfer Policies and Price Floors"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "福利国家的幻象"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
+      "rel": "points_to",
+      "label": "The Welfare State Illusion"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "净生产者的最终约束"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "inheritance-as-residue-and-the-need-for-extraction",
+      "rel": "points_to",
+      "label": "继承的残余与索取的必要"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-ultimate-constraint-of-the-net-producer",
+      "rel": "points_to",
+      "label": "The Ultimate Constraint of the Net Producer"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "inheritance-as-residue-and-the-need-for-extraction",
+      "rel": "points_to",
+      "label": "Inheritance as Residue and the Need for Extraction"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "irreducible-causality-and-downstream-symptoms",
+      "rel": "points_to",
+      "label": "不可约因果与下游症状"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "irreducible-causality-and-downstream-symptoms",
+      "rel": "points_to",
+      "label": "Irreducible Causality and Downstream Symptoms"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "保护表象与竞争力的逻辑不相容"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "rel": "points_to",
+      "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
     },
     {
       "from": "failure-as-information",
@@ -112948,8 +113117,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "经济秩序与微观选择 / Economic Order and Microscopic Choices",
-        "hash": "a2907435b2e9",
-        "out_degree": 49
+        "hash": "5a2d7190a0cd",
+        "out_degree": 50
       },
       {
         "id": "book:index-of-premises",
@@ -112957,8 +113126,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "ed0f78f5e7b0",
-        "out_degree": 511
+        "hash": "a687aa50632d",
+        "out_degree": 512
       },
       {
         "id": "book:intelligence",
@@ -113891,6 +114060,12 @@
         "to": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
         "rel": "collects",
         "label": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite"
+      },
+      {
+        "from": "book:economics",
+        "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "rel": "collects",
+        "label": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
       },
       {
         "from": "book:index-of-premises",
@@ -119552,6 +119727,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "rel": "collects",
+        "label": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "performative-hindsight-that-pretends-to-be-foresight",
         "rel": "collects",
         "label": "伪装成远见的表演性后见 / Performative Hindsight That Pretends to Be Foresight"
@@ -120176,6 +120357,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "rel": "collects",
+        "label": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "restriction-is-a-selective-tax",
         "rel": "collects",
         "label": "限制是选择性的税 / Restriction Is a Selective Tax"
@@ -120203,6 +120390,12 @@
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
         "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "rel": "collects",
+        "label": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
       },
       {
         "from": "book:index-of-premises",
@@ -121964,6 +122157,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "rel": "collects",
+        "label": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "no-genius-can-solve-the-knowledge-problem",
         "rel": "collects",
         "label": "没有天才能够解决知识问题 / No Genius Can Solve the Knowledge Problem"
@@ -122951,6 +123150,12 @@
         "to": "irreducible-causality-and-downstream-symptoms",
         "rel": "collects",
         "label": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "rel": "collects",
+        "label": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence"
       },
       {
         "from": "book:index-of-premises",
