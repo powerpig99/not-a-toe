@@ -50,3 +50,4 @@ The essays in this part explore illegible long-term compounding, how a closed ma
 - [展示的独处是已确保连接后的残余 / Displayed Solitude Is Residual After Secured Connection](../../posts/displayed-solitude-is-residual-after-secured-connection/)
 - [让解决者生长，而非解决孩子 / Growing the Solver, Not Solving the Child](../../posts/growing-the-solver-not-solving-the-child/)
 - [动态发现的损失函数与残余误差的转化 / The Dynamically Discovered Loss Function and the Conversion of Residual Error](../../posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error/)
+- [关系非共同结构，乃各自感知与形象滞后 / Relation Is No Shared Structure, Only Each Perception and the Lag of Image](../../posts/relation-is-no-shared-structure-and-the-lag-of-image/)
