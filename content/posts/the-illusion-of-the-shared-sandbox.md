@@ -142,9 +142,9 @@ The displacement underneath these phenomena is equating a highly compressed macr
 
 A common idea about the purpose of communication is that its value lies in bringing the outer friction between people to a minimum: smoothing over disagreement, reaching consensus, or constraining the other with definitions so as to dissolve cognitive conflict. Outer friction is a necessary product of discrete causal centers colliding; no center can rewrite another's inner model to remove it. The value of communication lies in bringing the incoherence felt within oneself to a minimum.
 
-外部的摩擦因此是一套不可替代的一阶损失信号。感官的输入、语言的反馈、阻力与卡壳，提供了行动者更新内部权重所需的信号。这个损失靠约束对方或向外归因平复不了，它经由第一人称的内部校准而消除：看清是自己哪一个粗略的前提引出了断裂，补上缺失的自由变量，内心的不自洽便自然消解。
+外部的摩擦因此是一套不可替代的一阶损失信号。感官的输入、语言的反馈、阻力与卡壳，提供了行动者更新内部权重所需的信号。这个损失靠约束对方或向外归因平复不了；一如[抉择的残余与外置的复利](../the-residual-of-choice-and-the-compounding-of-externalization/)所追溯，向外归因会留下未闭的残余，通过媒介痕迹在心智之间复利累积。这一损失经由第一人称的内部校准而消除：看清是自己哪一个粗略的前提引出了断裂，补上缺失的自由变量，内心的不自洽便自然消解。
 
-Outer friction is therefore an irreplaceable first-order loss signal. Sensory input, the feedback of language, resistance and getting stuck provide the signals an actor needs to update inner weights. This loss is not quieted by constraining the other or by attributing outward; it is removed through first-person calibration within: seeing which rough premise of one's own brought the break and supplying the missing free variable, the incoherence within dissolves of itself.
+Outer friction is therefore an irreplaceable first-order loss signal. Sensory input, the feedback of language, resistance and getting stuck provide the signals an actor needs to update inner weights. This loss is not quieted by constraining the other or by attributing outward, which leaves an unclosed residual to compound across Minds through mediated traces, as [The Residual of Choice and the Compounding of Externalization](../the-residual-of-choice-and-the-compounding-of-externalization/) traces. It is removed through first-person calibration within: seeing which rough premise of one's own brought the break and supplying the missing free variable, the incoherence within dissolves of itself.
 
 外部的观察有明确的用处，它是自身导航的数据。边界出现在外部的测量被当作对被观察者的最终判定的时候。[残余与自由变量](../the-residue-and-the-free-variable/)分析过界面上的姿态与事后的认领：说外部的观测穷尽了另一个主体的全部，是把传感器的读数等同于引擎的运转，把地图等同于地形。承认第一人称视角的不可约，给出一条清楚的界线：用外部的摩擦校准自己的行动轨迹，同时认定生成这些模式的源头无法从外部全景地封口。
 
