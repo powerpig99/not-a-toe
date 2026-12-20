@@ -8,7 +8,7 @@ Fixating attention on desired feelings located in a distant past or a projected 
 
 ## 一、 情感门槛的设立与讽刺性疏离 / 1. The Gatekeeping of Affect and Ironic Distance
 
-在亲密纽带与日常生活的紧要关头，一种隐蔽的认知僵局屡见不鲜：当事人痛苦地察觉到自己无法找回最初的温情与心动，进而判定当下的投入已经破裂。这种痛苦在通俗叙事中常被刻画为无解的心碎，其机制却源于对情感因果次序的误读。心智在此安置了一个未经审视的前提：必须先在内心召唤出某种特定的理想感受，随后的沟通、在场与承诺才能推进。通过抱持一段过往温情的存留痕迹或一幅免于重新渲染的理想化投射，这一索求将感受当成了可按指令调取的静态库存，指望具身系统在缺乏情境滋养的前提下凭空造出结果。由于注意力容量有限，将焦点钉死在追索过往感官与稽查当前匮乏上，便从正在展开的当下现场中撤回了感知注册。
+在亲密纽带与日常生活的紧要关头，一种隐蔽的认知僵局屡见不鲜：当事人痛苦地察觉到自己无法找回最初的温情与心动，进而判定当下的投入已经破裂。这种痛苦在通俗叙事中常被刻画为无解的心碎，其机制却源于对情感因果次序的误读。心智在此安置了一个未经审视的前提：必须先在内心召唤出某种特定的理想感受，随后的沟通、在场与承诺才能推进。通过抱持一段过往温情的存留痕迹或一幅免于重新渲染的理想化投射——即[关系非共同结构，乃各自感知与形象滞后](../relation-is-no-shared-structure-and-the-lag-of-image/)所追溯的同一种过剩形象滞后，不断对照留存肖像来丈量关系中的接触——这一索求将感受当成了可按指令调取的静态库存，指望具身系统在缺乏情境滋养的前提下凭空造出结果。由于注意力容量有限，将焦点钉死在追索过往感官与稽查当前匮乏上，便从正在展开的当下现场中撤回了感知注册。
 
 ```mermaid
 graph TD
@@ -35,7 +35,7 @@ graph TD
     style N_Freeze fill:#0d1117,stroke:#f85149,stroke-width:1.5px,color:#f85149
 ```
 
-During critical junctures in intimate bonds and everyday life, an insidious cognitive impasse frequently appears: an individual realizes with distress that they cannot recover their initial warmth and affection, concluding that present engagement is broken. This distress is portrayed in popular drama as an insoluble heartbreak, yet its mechanism stems from misreading the causal order of affect. The Mind installs an unexamined premise: a specific ideal feeling must first be summoned within before subsequent communication, presence, and commitment can proceed. By holding a retained trace of past warmth or an idealized projection exempt from re-rendering, this demand treats feeling as a static inventory item to be retrieved on command, expecting the embodied system to fabricate an outcome without contextual nourishment. Because attentional capacity is finite, fixing focus on pursuing past sensations and policing present absence withdraws perceptual registration from the unfolding room.
+During critical junctures in intimate bonds and everyday life, an insidious cognitive impasse frequently appears: an individual realizes with distress that they cannot recover their initial warmth and affection, concluding that present engagement is broken. This distress is portrayed in popular drama as an insoluble heartbreak, yet its mechanism stems from misreading the causal order of affect. The Mind installs an unexamined premise: a specific ideal feeling must first be summoned within before subsequent communication, presence, and commitment can proceed. By holding a retained trace of past warmth or an idealized projection exempt from re-rendering—the same excess Image lag that keeps measuring relational contact against a preserved portrait in [Relation Is No Shared Structure, Only Each Perception and the Lag of Image](../relation-is-no-shared-structure-and-the-lag-of-image/)—this demand treats feeling as a static inventory item to be retrieved on command, expecting the embodied system to fabricate an outcome without contextual nourishment. Because attentional capacity is finite, fixing focus on pursuing past sensations and policing present absence withdraws perceptual registration from the unfolding room.
 
 ```mermaid
 graph TD
