@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-20T15:03:26.612Z",
+    "generated_at": "2026-12-20T15:44:07.487Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -423,6 +423,7 @@
       "content/posts/the-reality-distortion-field-names-the-closed-map.md": "e2ed1fe09791",
       "content/posts/the-receptionist-parable-and-the-causal-inversion-of-absence.md": "80b7b4526be9",
       "content/posts/the-reflexive-dilemma-of-unique-insight.md": "a0e8fca17554",
+      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "dc44fe1c0b2b",
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "c3805ca4de1c",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "932e4725e971",
@@ -524,10 +525,10 @@
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
       "content/book/economics.md": "5a2d7190a0cd",
-      "content/book/index-of-premises.md": "266076e18397",
+      "content/book/index-of-premises.md": "d5c43cd02ea8",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
-      "content/book/life-and-statistics.md": "9966abd24386",
+      "content/book/life-and-statistics.md": "555fcaeced70",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "fac18ff44aa3",
@@ -539,16 +540,16 @@
       "content/book/tools-and-progress.md": "81ac1ec150c7"
     },
     "stats": {
-      "posts": 513,
-      "edges": 16418,
-      "unique_directed": 8083,
+      "posts": 514,
+      "edges": 16450,
+      "unique_directed": 8099,
       "missing_targets": 0,
-      "one_way": 2039,
+      "one_way": 2055,
       "isolated": 0,
-      "posts_with_outbound": 513,
+      "posts_with_outbound": 514,
       "book_pages": 16,
-      "book_edges": 2041,
-      "posts_reached_by_book": 513
+      "book_edges": 2047,
+      "posts_reached_by_book": 514
     }
   },
   "hubs_in": [
@@ -562,11 +563,11 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 132
+      "in_degree": 133
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 112
+      "in_degree": 113
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -586,7 +587,7 @@
     },
     {
       "slug": "ownership-and-self-worthiness",
-      "in_degree": 65
+      "in_degree": 66
     },
     {
       "slug": "production-consumption-and-the-minds-distinction",
@@ -2055,7 +2056,7 @@
       "path": "content/posts/closed-assumptions-squeeze-compounding-into-s-curves.md",
       "title": "封闭的假设把复利挤成 S 曲线 / Closed Assumptions Squeeze Compounding into S-Curves",
       "hash": "fdde15a67629",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 28,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -2759,7 +2760,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "253aa70127c7",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 13,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -2919,7 +2920,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "bda67207980d",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 14,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3437,7 +3438,7 @@
       "path": "content/posts/externalizing-unmet-drive-as-the-pathology-of-growth.md",
       "title": "外部化未竟驱力为增长的病理 / Externalizing Unmet Drive as the Pathology of Growth",
       "hash": "60c91ae6ef88",
-      "in_degree": 0,
+      "in_degree": 1,
       "out_degree": 17,
       "links_out": [
         "having-more-is-never-the-cause",
@@ -3638,7 +3639,7 @@
       "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
       "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
       "hash": "e4f2fe7d45f3",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 13,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -4378,7 +4379,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 132,
+      "in_degree": 133,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -5239,7 +5240,7 @@
       "path": "content/posts/mistaking-the-symptom-of-stability-for-its-source.md",
       "title": "把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source",
       "hash": "939da9977393",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 13,
       "links_out": [
         "when-the-effect-authors-the-frame",
@@ -5963,7 +5964,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "ef8cf9004ad6",
-      "in_degree": 112,
+      "in_degree": 113,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -6117,7 +6118,7 @@
       "path": "content/posts/ownership-and-self-worthiness.md",
       "title": "自我价值感与所有权 / Ownership and Self-Worthiness",
       "hash": "124ce8173b3b",
-      "in_degree": 65,
+      "in_degree": 66,
       "out_degree": 58,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
@@ -6446,7 +6447,7 @@
       "path": "content/posts/power-law-is-the-long-term-consequence-of-normal-distribution.md",
       "title": "幂律是正态分布的长期后果 / Power Law Is the Long-Term Consequence of Normal Distribution",
       "hash": "1cf801f571a8",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 12,
       "links_out": [
         "zi-you-de-ce-bu-zhun",
@@ -6837,7 +6838,7 @@
       "path": "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md",
       "title": "关系非共同结构，乃各自感知与形象滞后 / Relation Is No Shared Structure, Only Each Perception and the Lag of Image",
       "hash": "5f76449ab958",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 13,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -9926,7 +9927,7 @@
       "path": "content/posts/the-generative-topology-of-free-variables.md",
       "title": "自由变量的生成拓扑 / The Generative Topology of Free Variables",
       "hash": "98ad0f23cfd8",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 17,
       "links_out": [
         "the-generative-atlas-of-macroscopic-phenomena",
@@ -10328,7 +10329,7 @@
       "path": "content/posts/the-illusion-of-the-shared-sandbox.md",
       "title": "共享沙盒的幻象 / The Illusion of the Shared Sandbox",
       "hash": "5685f6fea8fd",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 13,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -10669,7 +10670,7 @@
       "path": "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md",
       "title": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables",
       "hash": "4847478ffd06",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 13,
       "links_out": [
         "the-source-of-shared-change",
@@ -11904,7 +11905,7 @@
       "path": "content/posts/the-power-law-of-surrendered-agency.md",
       "title": "让渡主权的幂律法则 / The Power-Law of Surrendered Agency",
       "hash": "37145c969fe5",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 7,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -12303,6 +12304,34 @@
         "the-knowledge-problem-and-the-illusion-of-delegation",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "your-codebase-is-memory"
+      ]
+    },
+    {
+      "id": "post:the-residual-of-choice-and-the-compounding-of-externalization",
+      "kind": "post",
+      "slug": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "path": "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md",
+      "title": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization",
+      "hash": "dc44fe1c0b2b",
+      "in_degree": 0,
+      "out_degree": 16,
+      "links_out": [
+        "mistaking-the-symptom-of-stability-for-its-source",
+        "externalizing-unmet-drive-as-the-pathology-of-growth",
+        "closed-assumptions-squeeze-compounding-into-s-curves",
+        "individual-choices-as-the-only-causal-levers",
+        "the-generative-topology-of-free-variables",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "relation-is-no-shared-structure-and-the-lag-of-image",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+        "the-illusion-of-the-shared-sandbox",
+        "openness-is-consistency",
+        "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "the-power-law-of-surrendered-agency",
+        "ownership-and-self-worthiness",
+        "the-source-of-shared-change",
+        "power-law-is-the-long-term-consequence-of-normal-distribution",
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables"
       ]
     },
     {
@@ -13035,7 +13064,7 @@
       "path": "content/posts/the-source-of-shared-change.md",
       "title": "共同改变的本源 / The Source of Shared Change",
       "hash": "9c7d837a77b7",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 29,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
@@ -94796,6 +94825,198 @@
       "label": "Your Codebase Is Memory"
     },
     {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "把稳定的症状当作稳定的来源"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "mistaking-the-symptom-of-stability-for-its-source",
+      "rel": "points_to",
+      "label": "Mistaking the Symptom of Stability for Its Source"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "externalizing-unmet-drive-as-the-pathology-of-growth",
+      "rel": "points_to",
+      "label": "外部化未竟驱力为增长的病理"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "rel": "points_to",
+      "label": "封闭的假设把复利挤成 S 曲线"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "externalizing-unmet-drive-as-the-pathology-of-growth",
+      "rel": "points_to",
+      "label": "Externalizing Unmet Drive as the Pathology of Growth"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "rel": "points_to",
+      "label": "Closed Assumptions Squeeze Compounding into S-Curves"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-generative-topology-of-free-variables",
+      "rel": "points_to",
+      "label": "自由变量的生成拓扑"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-generative-topology-of-free-variables",
+      "rel": "points_to",
+      "label": "The Generative Topology of Free Variables"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "rel": "points_to",
+      "label": "关系非共同结构，乃各自感知与形象滞后"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-illusion-of-the-shared-sandbox",
+      "rel": "points_to",
+      "label": "共享沙盒的幻象"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "rel": "points_to",
+      "label": "Relation Is No Shared Structure, Only Each Perception and the Lag of Image"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-illusion-of-the-shared-sandbox",
+      "rel": "points_to",
+      "label": "The Illusion of the Shared Sandbox"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "形式不可闭合与残余的强制复利累积"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "让渡主权的幂律法则"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "Formal Unclosability and the Forced Compounding of Residuals"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "The Power-Law of Surrendered Agency"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "自我价值感与所有权"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-source-of-shared-change",
+      "rel": "points_to",
+      "label": "共同改变的本源"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "Ownership and Self-Worthiness"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-source-of-shared-change",
+      "rel": "points_to",
+      "label": "The Source of Shared Change"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "power-law-is-the-long-term-consequence-of-normal-distribution",
+      "rel": "points_to",
+      "label": "幂律是正态分布的长期后果"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "自我变化的不可还原与自由变量的统计表象"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "power-law-is-the-long-term-consequence-of-normal-distribution",
+      "rel": "points_to",
+      "label": "Power Law Is the Long-Term Consequence of Normal Distribution"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "rel": "points_to",
+      "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
+    },
+    {
       "from": "the-residue-and-the-free-variable",
       "to": "the-model-never-becomes-a-second-edge",
       "rel": "points_to",
@@ -113503,8 +113724,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "266076e18397",
-        "out_degree": 513
+        "hash": "d5c43cd02ea8",
+        "out_degree": 514
       },
       {
         "id": "book:intelligence",
@@ -113530,8 +113751,8 @@
         "slug": "life-and-statistics",
         "path": "content/book/life-and-statistics.md",
         "title": "生命演化与统计表象 / Living Evolution and Statistical Shadows",
-        "hash": "9966abd24386",
-        "out_degree": 12
+        "hash": "555fcaeced70",
+        "out_degree": 13
       },
       {
         "id": "book:mathematics",
@@ -118466,6 +118687,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+        "rel": "collects",
+        "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "everything-is-changing-as-always",
         "rel": "collects",
         "label": "万物一如既往地流变 / Everything Is Changing, as Always"
@@ -118811,6 +119038,12 @@
         "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "rel": "collects",
         "label": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+        "rel": "collects",
+        "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
       },
       {
         "from": "book:index-of-premises",
@@ -121286,6 +121519,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+        "rel": "collects",
+        "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-average-is-residue-not-the-engine",
         "rel": "collects",
         "label": "平均值是残余，不是引擎 / The Average Is Residue, Not the Engine"
@@ -121919,6 +122158,12 @@
         "to": "relation-is-no-shared-structure-and-the-lag-of-image",
         "rel": "collects",
         "label": "关系非共同结构，乃各自感知与形象滞后 / Relation Is No Shared Structure, Only Each Perception and the Lag of Image"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+        "rel": "collects",
+        "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
       },
       {
         "from": "book:index-of-premises",
@@ -123589,6 +123834,12 @@
         "label": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
       },
       {
+        "from": "book:index-of-premises",
+        "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+        "rel": "collects",
+        "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
+      },
+      {
         "from": "book:intelligence",
         "to": "agents_leia_ontological_clarity",
         "rel": "collects",
@@ -124307,6 +124558,12 @@
         "to": "the-holding-of-judgment-and-the-relative-continuance-of-lineages",
         "rel": "collects",
         "label": "判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages"
+      },
+      {
+        "from": "book:life-and-statistics",
+        "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+        "rel": "collects",
+        "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
       },
       {
         "from": "book:mathematics",

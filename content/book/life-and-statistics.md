@@ -24,3 +24,4 @@ The essays in this part examine the generative link between Gaussian and power-l
 - [观察的因果僭越与第一人称的收益差 / The Causal Overstep of Observation and the First-Person Surplus](../../posts/the-causal-overstep-of-observation-and-the-first-person-surplus/)
 - [能动性与模式 / Agency and the Pattern](../../posts/agency-and-the-pattern/)
 - [判断的持握与谱系的相对延续 / The Holding of Judgment and the Relative Continuance of Lineages](../../posts/the-holding-of-judgment-and-the-relative-continuance-of-lineages/)
+- [抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization](../../posts/the-residual-of-choice-and-the-compounding-of-externalization/)
