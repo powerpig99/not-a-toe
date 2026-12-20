@@ -6,9 +6,9 @@
 
 Everyday advice summarizes unhappiness in relationships as caring too much about things outside the relationship—what a partner should or should not do—and too little about what can be done within it. That framing corrects outward grievance up to a point, yet it keeps an upstream premise intact: it still assumes the relationship itself is a shared container holding two people inside one mutual structure.
 
-追溯至离散的心智，两人之间并不存在这样一个共享容器。每一次相遇，都在每个人对自身的关系之内展开；表面上的兼容，反映的是既有错位已跨入局地觉察，抑或仍停留在未登记的状态。接受自身，使他人的误读失去定义自我的资格，将失真留归发出者，同时让回返的摩擦保持敞开，供向内精炼之用。然而，逻辑上的明晰不会当场重置先前的条件积淀：旧的自我形象仍作为感受参照继续运行，使他人的误见带着无可否认的体验力度抵达，而反复看见滞后本身，则不断收窄那幅受护卫形象所剩的主张。
+追溯至离散的心智，“两人之间不存在共享容器”这一否定，意在拆解独立于主观感知的客体预设，其本身同样无法脱离主观感知而被确立或捍卫。每一次相遇，都在每个人对自身的关系之内展开；表面上的兼容，反映的是既有错位已跨入局地觉察，抑或仍停留在未登记的状态。接受自身，使他人的误读失去定义自我的资格，将失真留归发出者，同时让回返的摩擦保持敞开，供向内精炼之用。然而，逻辑上的明晰不会当场重置先前的条件积淀：旧的自我形象仍作为感受参照继续运行，使他人的误见带着无可否认的体验力度抵达，而反复看见滞后本身，则不断收窄那幅受护卫形象所剩的主张。
 
-Traced to discrete Minds, no shared container stands between two people. Every encounter unfolds inside each individual's relation to themselves, where apparent compatibility reflects whether standing mismatches have crossed into local awareness or remained unregistered. Accepting oneself strips another person's misreading of standing to define the self, leaving the distortion with its issuer while keeping returning friction available for inward refinement. Yet logical clarity does not reset prior conditioning on the spot: an older self-image continues operating as the felt reference point, giving another's misperception undeniable experiential force while repeated noticing of the lag itself narrows the defended image's claim.
+Traced to discrete Minds, denying a shared container between two people dissolves the claim of a relation standing independent of subjective perception, yet that same negation cannot itself be established or defended outside subjective perception. Every encounter unfolds inside each individual's relation to themselves, where apparent compatibility reflects whether standing mismatches have crossed into local awareness or remained unregistered. Accepting oneself strips another person's misreading of standing to define the self, leaving the distortion with its issuer while keeping returning friction available for inward refinement. Yet logical clarity does not reset prior conditioning on the spot: an older self-image continues operating as the felt reference point, giving another's misperception undeniable experiential force while repeated noticing of the lag itself narrows the defended image's claim.
 
 ## 一、 与人关联时运行的是对自身的关系 / 1. Relating to Another Runs on the Relation to Oneself
 
@@ -38,11 +38,15 @@ In everyday coordination, speaking of a "mutual relationship," "alignment," or "
 
 That shorthand reaches its boundary the moment it is mistaken for an objective mutual structure. Experience registers through each individual's own recursion, and no third exterior vantage exists from which two interiors could be inspected together and certified as matching. As [The Illusion of the Shared Sandbox](../the-illusion-of-the-shared-sandbox/) traces, public words, agreements, and recurring routines function as low-dimensional clearing signals across distinct first-person worlds rather than a common interior scene. Because each Mind carries an irreplicable sequence of prior distinctions, capacity limits, and retained references, no relation is an objectively mutual structure. What is called the relation is the distinct subjective perception each individual forms out of their own relation to themselves while meeting another person's traces. Two people inside the same marriage, friendship, or venture never occupy one shared architecture; each inhabits their own perceptual rendering of the contact.
 
+这里用否定拆解“独立于主观感知的共享关系”，同一条界限也随即折回否定本身：这一否定同样无法脱离主观感知而被确立或捍卫。正如[座位之内的无限进程](../infinity-within-the-seat/)所追溯的，既然任何心智都无法离开自身的有限视界从外部审视两处内在，站在感知之外宣称“那里确实不存在任何共享结构”，所借用的与正面宣称“那里立着一座客观共享结构”是同一个无法占据的无处席位。正面立论把体验之外的假想客体当作事实；若把否定固化为脱离主观感知的反面定论，便是在推倒一座封闭纪念碑的原地另立一座反面纪念碑。这里的否定并不就感知之外的领域作出裁决；它的作用止于撤除超出主观感知所能核验的封闭预设，使目光落回此刻实际运行之处——每颗心智在自身视界之内与中介痕迹相遇时的感知。
+
+Using negation here to deny a shared relation standing independent of subjective perception folds the same boundary back onto the negation itself: that same denial cannot be established or defended outside subjective perception either. As [Infinity Within the Seat](../infinity-within-the-seat/) traces, since no Mind leaves its finite horizon to survey two interiors from above, pronouncing from outside perception that no shared structure exists borrows the same unoccupiable view from nowhere as claiming that an objective mutual structure stands there. The positive claim reifies an imagined object outside experience; hardening its negation into a counter-verdict defended outside subjective perception erects an inverted monument on the ground it just cleared. The negation issues no ruling on a realm beyond perception; its work stops at removing a closure assumption that outruns what subjective perception can verify, returning attention to what actually operates—each Mind's perception inside its own horizon meeting mediated traces.
+
 由此便切出对“对齐”与“兼容”更为锐利的界定。这两个词都不汇报来自无处的中立量度，它们指认的是每个个体对错位或不兼容的觉察或无知。正如[共享意识是个体性的交集](../shared-consciousness-is-intersecting-individualities/)在理解的情形中所追溯的，被活出来的共享生发于一片部分交叠的区域，其间余下的差异从觉察中退开得足够久，让联系得以登记。落到人际尺度上，感到彼此对齐，意味着在某一颗心智当下的分辨率与注意力之内，两条不同轨迹之间既有的错位尚未登记，或是暂且被搁置在一段可运作的共振带之内。
 
 From this follows a sharper cut on what "alignment" and "compatibility" name. Neither word reports a neutral measurement issued from nowhere. Each names an individual's awareness or ignorance of misalignment or incompatibility. As [Shared Consciousness Is Intersecting Individualities](../shared-consciousness-is-intersecting-individualities/) traces in the case of understanding, lived sharedness arises inside a region of partial overlap where residual differences recede from awareness long enough for connection to register. At the interpersonal scale, feeling aligned means that within one Mind's present resolution and attention, standing mismatches between two distinct trajectories have not registered—or remain set aside inside a band of workable resonance.
 
-这一机制解释了何以一段联结能多年显得毫不费力，随后却在没有任何外部第三客体发生变动的情况下一夜瓦解。只要步速、优先级或未言明假设上的正交差异留在登记之外，两个人便能顺畅协作。一旦新的负载、更尖锐的摩擦或拓宽的视界，将一处此前未曾留意的错位带入其中一颗心智的觉察，感知到的兼容便当场改观。悬在两人之间的东西并没有断裂，因为那里从未立着什么互惠结构。发生改变的是局地登记：对错位的无知，让位给了对错位的觉察。与此同时，直到同一刻，另一方仍可能把这段联结体验为融洽如常，因为对方自己的场域尚未登记到这道缝隙。把其中一边的读数当作客观现实、把另一边视作错误，是借用了虚构的裁判席位；两边各自的读数，呈现的都是交叠与分歧在各自有界场域里的登记方式。
+这一机制解释了何以一段联结能多年显得毫不费力，随后却在没有任何外部第三客体发生变动的情况下一夜瓦解。只要步速、优先级或未言明假设上的正交差异留在登记之外，两个人便能顺畅协作。一旦新的负载、更尖锐的摩擦或拓宽的视界，将一处此前未曾留意的错位带入其中一颗心智的觉察，感知到的兼容便当场改观。发生改观的并非某个脱离感知、悬在两人之间的客体突然断裂——是否立着那样一座独立结构本就无法在主观感知之外被证实或证伪——变化发生在局地登记：对错位的无知，让位给了对错位的觉察。与此同时，直到同一刻，另一方仍可能把这段联结体验为融洽如常，因为对方自己的场域尚未登记到这道缝隙。把其中一边的读数当作客观现实、把另一边视作错误，是借用了虚构的裁判席位；两边各自的读数，呈现的都是交叠与分歧在各自有界场域里的登记方式。
 
 ```mermaid
 flowchart TD
@@ -58,7 +62,7 @@ flowchart TD
         E_Self["每个个体对自身的关系<br/>各自不同的痕迹历史、坐标框架与保留的自我形象"]
         E_Trace["跨越边界的中介痕迹<br/>从另一颗心智传来的稀疏言语、举止与时机"]
         E_Reg["对齐的局地读数<br/>每颗心智对错位的觉察或无知"]
-        E_Shift["单侧边缘的偏移<br/>新登记的错位改写兼容感，并无第三客体变动"]
+        E_Shift["单侧边缘的偏移<br/>新登记的错位改写兼容感，无需假定第三客体变动"]
         E_Self --> E_Trace --> E_Reg --> E_Shift
     end
     R_Shock ==>|"消解假想容器"| E_Self
@@ -73,7 +77,7 @@ flowchart TD
     style E_Shift fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-That mechanism accounts for why a bond can appear effortless for years and then dissolve overnight without any external third object altering. Two people coordinate smoothly while orthogonal differences in pace, priorities, or unspoken assumptions remain outside registration. The moment fresh load, sharper friction, or an expanded horizon brings a previously unnoticed mismatch into awareness at one Mind, perceived compatibility shifts on the spot. Nothing hovering between them snapped, because no mutual structure ever stood there. What changed is local registration: ignorance of misalignment gave way to awareness of misalignment. Meanwhile, the other person may still experience the bond as harmonious right up to that same moment, because their own field has not registered the gap. Treating one reading as objective reality and the other as error borrows an imaginary referee's seat; each reading is how overlap and divergence register inside its own bounded field.
+That mechanism accounts for why a bond can appear effortless for years and then dissolve overnight without any external third object altering. Two people coordinate smoothly while orthogonal differences in pace, priorities, or unspoken assumptions remain outside registration. The moment fresh load, sharper friction, or an expanded horizon brings a previously unnoticed mismatch into awareness at one Mind, perceived compatibility shifts on the spot. What shifted was not an observer-free object snapping in midair between them—whether any such independent structure stands outside perception cannot be certified either way—what changed is local registration: ignorance of misalignment gave way to awareness of misalignment. Meanwhile, the other person may still experience the bond as harmonious right up to that same moment, because their own field has not registered the gap. Treating one reading as objective reality and the other as error borrows an imaginary referee's seat; each reading is how overlap and divergence register inside its own bounded field.
 
 ```mermaid
 flowchart TD
@@ -89,7 +93,7 @@ flowchart TD
         E_Self["Each Individual's Relation to Oneself<br/>Distinct trace history, coordinate frame & retained self-image"]
         E_Trace["Mediated Traces Across Boundaries<br/>Sparse words, conduct & timing arriving from another Mind"]
         E_Reg["Local Reading of Alignment<br/>Each Mind's awareness or ignorance of misalignment"]
-        E_Shift["Shift at One Edge<br/>Newly registered mismatch alters compatibility with no third object changing"]
+        E_Shift["Shift at One Edge<br/>Newly registered mismatch alters compatibility without positing a third object changing"]
         E_Self --> E_Trace --> E_Reg --> E_Shift
     end
     R_Shock ==>|"Dissolve the imagined container"| E_Self
