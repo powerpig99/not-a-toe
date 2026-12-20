@@ -75,7 +75,7 @@ flowchart TD
     subgraph S_Inner["运行框架的内环（受投射的执行）"]
         direction TB
         I_Split["正交任务拆分：在容量边界内调度专责流线"]
-        I_Peer["冷同侪暴露盲区：主智能体与无会话同侪凭无我状态收敛"]
+        I_Peer["冷同侪暴露盲区：主智能体与无会话同侪以无我状态对照已加载指令展开检验"]
         I_Converge["无我收敛与当下检查点更新：将经核验的状态折入鲜活之图并修剪已被取代的痕迹"]
         I_Deadlock["不可化约的死锁：标示已加载指令无法落定的分歧"]
         I_Split --> I_Peer
@@ -108,7 +108,7 @@ flowchart TD
     subgraph S_Inner["Inner Loops of the Harness (Projected Execution)"]
         direction TB
         I_Split["Orthogonal Task Splitting: Routes specialized streamlines under capacity bounds"]
-        I_Peer["Cold-Peer Blind-Spot Exposure: Primary agent + session-free peer converge via zero ego"]
+        I_Peer["Cold-Peer Blind-Spot Exposure: Primary agent + session-free peer test against loaded instructions with zero ego"]
         I_Converge["Zero-Ego Convergence & Present-Checkpoint Update: Folds verified states into the live map & prunes superseded traces"]
         I_Deadlock["Irreducible Deadlock: Signals a split that loaded instructions cannot settle"]
         I_Split --> I_Peer
