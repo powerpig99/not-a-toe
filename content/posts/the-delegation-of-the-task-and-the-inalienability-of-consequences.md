@@ -204,9 +204,9 @@ flowchart TD
     style I5 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-当下游指标取代创新的痕迹而成为首要目标时，因果架构便在每一个界面上发生断裂。如果平台把自身呈现为一把高精度的算盘，或一套供人定向的参考系，它的效用清晰明了，用户自愿交换的经济盈余也会锚定在器具的定价上。一旦指标本身成为靶心，管理层便推进叙事的过度延伸，不再推介算力杠杆，转而承诺代理裁决。这套推介迎合了客户卸除决策摩擦的需求，将营运资金优化或业务重组等主权抉择重新包装成开箱即用的自动化功能。正如[“非中介化”的幻象](../the-illusion-of-the-unmediated/)所揭示的，投射出消除决策张力的无中介自主幻象，会将企业引入结构性依赖与外包问责之中。
+当下游指标成为首要目标，而非继续作为创新的痕迹时，因果架构便在每一个界面上发生断裂。如果平台把自身呈现为一把高精度的算盘，或一套供人定向的参考系，它的效用清晰明了，用户自愿交换的经济盈余也会锚定在器具的定价上。一旦指标本身成为靶心，管理层便推进叙事的过度延伸，不再推介算力杠杆，转而承诺代理裁决。这套推介迎合了客户卸除决策摩擦的需求，将营运资金优化或业务重组等主权抉择重新包装成开箱即用的自动化功能。正如[“非中介化”的幻象](../the-illusion-of-the-unmediated/)所揭示的，投射出消除决策张力的无中介自主幻象，会将企业引入结构性依赖与外包问责之中。
 
-When a downstream metric becomes the primary objective rather than the trace of innovation, the causal architecture fractures across every interface. If a platform presents itself as an ultra-precise abacus or an orienting reference frame, its utility is clear, and the economic surplus users willingly exchange remains anchored to the pricing of an instrument. Once the metric itself serves as the target, leadership drives narrative overextension, ceasing to market computational leverage and instead promising surrogate judgment. This pitch meets the client's demand to unload decision friction, repackaging sovereign choices—such as working capital optimization or operational restructuring—into turn-key automated features. As demonstrated in [The Illusion of the Unmediated](../the-illusion-of-the-unmediated/), projecting an illusion of unmediated autonomy that relieves decision tension draws the enterprise into structural dependency and outsourced accountability.
+When a downstream metric becomes the primary objective rather than remaining the trace of innovation, the causal architecture fractures across every interface. If a platform presents itself as an ultra-precise abacus or an orienting reference frame, its utility is clear, and the economic surplus users willingly exchange remains anchored to the pricing of an instrument. Once the metric itself serves as the target, leadership drives narrative overextension, ceasing to market computational leverage and instead promising surrogate judgment. This pitch meets the client's demand to unload decision friction, repackaging sovereign choices—such as working capital optimization or operational restructuring—into turn-key automated features. As demonstrated in [The Illusion of the Unmediated](../the-illusion-of-the-unmediated/), projecting an illusion of unmediated autonomy that relieves decision tension draws the enterprise into structural dependency and outsourced accountability.
 
 当下游结果被倒置为首要目标时，一条适得其反的因果反馈回路便随之启动：平台通过承诺自主裁决，为客户主动选择自客体化提供了叙事托词，切断与现实的实时校准；而当这一断开的回路引发运营崩盘——诸如做假账或资不抵债——时，它便摧毁了平台赖以立足的信任基础与使用价值。为了追逐指标而采取的倒置手段，侵蚀了价值创造的根基。被交付任务的模型没有承接后果的受力面，[硅基神谕与后果的非对称性](../silicon-oracles-and-the-asymmetry-of-consequence/)指明了这一点。
 
@@ -375,7 +375,7 @@ flowchart TD
         H ===>|"认领无缓冲的切身回响"| R["切身代价与公共痕迹回返的宏观后果"]
     end
     style S_Hierarchy fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
-    style H fill:#0d1117,stroke:#3fb950,stroke-width:1.5px,color:#f0f6fc
+    style H fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style T fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R fill:#0d1117,stroke:#f85149,stroke-width:1.5px,color:#f0f6fc
 ```
@@ -393,7 +393,7 @@ flowchart TD
         H ===>|"Claims unbuffered lived return"| R["Lived Costs & Public-Trace Macro Consequences"]
     end
     style S_Hierarchy fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
-    style H fill:#0d1117,stroke:#3fb950,stroke-width:1.5px,color:#f0f6fc
+    style H fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style T fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style R fill:#0d1117,stroke:#f85149,stroke-width:1.5px,color:#f0f6fc
 ```
