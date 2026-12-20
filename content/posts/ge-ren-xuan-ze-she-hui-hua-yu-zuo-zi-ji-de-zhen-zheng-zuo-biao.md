@@ -20,9 +20,9 @@ Traced from where the chooser stands, socialization and being oneself have never
 
 Every social phenomenon, traced back far enough, begins in concrete individual choices.
 
-一个常见的理解是：社会化是“足够多的个体在漫长时间中做出了相似的选择”。从选择的一侧看去，情形正相反：**社会的表象结构能够稳定维持，不是因为个体趋同，而是因为大量个体以互补的方式形成了自我强化的反馈循环。**
+一个常见的理解把社会化归结为“足够多的个体在漫长时间中做出了相似的选择”。趋同的选择确实会经由共振固化为共同的习俗与规范，但单靠趋同解释不了社会形态何以在尖锐分歧与公开对抗中仍能保持稳定：**社会的表象结构能够稳定维持，并非单靠趋同，还因为大量个体以互补的方式形成了自我强化的反馈循环。**
 
-A common reading is that socialization is "enough individuals making similar choices over a long time". Seen from the side of the choosing, it runs the other way: **the apparent structure of society holds steady not because individuals converge, but because great numbers of individuals form a self-reinforcing feedback loop in complementary ways.**
+A common reading reduces socialization to "enough individuals making similar choices over a long time". Convergent choices do harden into shared customs and norms through resonance, yet convergence alone misses why a social form holds steady across sharp divergence and open defiance: **the apparent structure of society holds steady not by convergence alone, but also because great numbers of individuals form self-reinforcing feedback loops in complementary ways.**
 
 这种互补的反馈以两种形式运行。第一种是补偿式互补，利己的选择与利他的选择相互补偿，激进的探索与保守的守序相互分工；一种选择模式留下的外部性或亏欠，被另一种互补的选择吸收、兜底，在统计层面呈现为代谢的稳态。第二种是对抗式互补，刚性的制度与反抗它的社会行动之间相互拉锯；反抗本身也是既有系统反馈控制的一部分，双方在对抗中相互依存，共同维系了这一社会形态的表面框架。[革命之名把生活收成证据](../the-name-revolution-files-a-life-as-evidence/)揭示了这种互补如何被书名预先植入：一旦一个人的下一步被命名为“私人革命”，既有秩序便已成了句子的主语，随后的推介不过是把这个主语归档为旧印象的新证据。
 
@@ -36,8 +36,9 @@ flowchart TD
         direction TB
         C1["个人的离散选择"]
     end
-    subgraph S_Loop["互补的反馈回路"]
+    subgraph S_Loop["稳定化的反馈回路"]
         direction TB
+        L0["趋同共振"]
         L1["补偿式互补"]
         L2["对抗式互补"]
     end
@@ -49,8 +50,10 @@ flowchart TD
         direction TB
         M1["社会被当成先于个人的外部客体"]
     end
+    C1 ==> L0
     C1 ==> L1
     C1 ==> L2
+    L0 ==> F1
     L1 ==> F1
     L2 ==> F1
     F1 -->|"成为下一次选择的地形"| C1
@@ -60,6 +63,7 @@ flowchart TD
     style S_Form fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Mis fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style C1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style L0 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style L1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style L2 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style F1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -74,8 +78,9 @@ flowchart TD
         direction TB
         C1["Individual discrete choices"]
     end
-    subgraph S_Loop["Complementary feedback loops"]
+    subgraph S_Loop["Stabilizing feedback loops"]
         direction TB
+        L0["Convergent resonance"]
         L1["Compensating complementarity"]
         L2["Adversarial complementarity"]
     end
@@ -87,8 +92,10 @@ flowchart TD
         direction TB
         M1["Society taken as an outside object prior to individuals"]
     end
+    C1 ==> L0
     C1 ==> L1
     C1 ==> L2
+    L0 ==> F1
     L1 ==> F1
     L2 ==> F1
     F1 -->|"Becomes the terrain of the next choice"| C1
@@ -98,23 +105,24 @@ flowchart TD
     style S_Form fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Mis fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style C1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style L0 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style L1 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style L2 fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style F1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style M1 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-看不清这种互补回路的因果，两极的应对都会陷入被动。在孤立对抗的一极（“我只管做自己，不管社会怎样”），人把反抗当作做自己，没有注意到激烈的对抗恰好补上了系统预留的对抗角色，仍旧被锁在旧回路的重力场里，把摩擦读成社会对自由的扼杀；而从选择者的位置看，摩擦只是当前的选择与既有痕迹场之间的失配，因果的源头与调整的杠杆一直在自己这一边。在全盘迎合的一极（“融入规则，借规则为自己谋利”），人主动钻进既有回路充当螺丝钉，把适应规则变成在存量利益里的相互争夺，把他人当成可以消耗的资源，压缩了他人的边界，也把自己的生命力锁在零和博弈的窄道里。
+看不清这种互补回路的因果，两极的应对都会陷入被动。在孤立对抗的一极（“我只管做自己，不管社会怎样”），人把反抗当作做自己，没有注意到激烈的对抗为对抗回路提供了对立一极，仍旧被锁在旧回路的重力场里，把摩擦读成社会对自由的扼杀；而从选择者的位置看，摩擦只是当前的选择与既有痕迹场之间的失配，因果的源头与调整的杠杆一直在自己这一边。在全盘迎合的一极（“融入规则，借规则为自己谋利”），人主动钻进既有回路充当螺丝钉，把适应规则变成在存量利益里的相互争夺，把他人当成可以消耗的资源，压缩了他人的边界，也把自己的生命力锁在零和博弈的窄道里。
 
-Without seeing the causation of these complementary loops, the responses at both poles fall into passivity. At the pole of isolated defiance ("I just do me, whatever society does"), one takes resistance for being oneself without noticing that fierce opposition fills the exact adversarial role the system has kept open, staying locked in the gravity field of the old loop and reading friction as society strangling freedom; yet from where the chooser stands, the friction is only a mismatch between the present choice and the existing field of traces, and the source of causation and the lever of adjustment have been on one's own side all along. At the pole of wholesale accommodation ("blend into the rules and use them for one's own gain"), one actively bores into the existing loop to serve as one of its screws, turning adaptation to the rules into a contest over a fixed stock of interests that treats others as resources to be used up, narrows their boundaries, and locks one's own vitality into the narrow lane of the zero-sum game.
+Without seeing the causation of these complementary loops, the responses at both poles fall into passivity. At the pole of isolated defiance ("I just do me, whatever society does"), one takes resistance for being oneself without noticing that fierce opposition supplies the opposing pole of the adversarial loop, staying locked in the gravity field of the old loop and reading friction as society strangling freedom; yet from where the chooser stands, the friction is only a mismatch between the present choice and the existing field of traces, and the source of causation and the lever of adjustment have been on one's own side all along. At the pole of wholesale accommodation ("blend into the rules and use them for one's own gain"), one actively bores into the existing loop to serve as one of its screws, turning adaptation to the rules into a contest over a fixed stock of interests that treats others as resources to be used up, narrows their boundaries, and locks one's own vitality into the narrow lane of the zero-sum game.
 
 这两极不是两类人，而是同一个心智在不同的处境下都可能经过的位置；两者都把因果的源头放在自己之外，一个向外对抗，一个向外依附。
 
 These two poles are not two kinds of people but positions one and the same Mind may pass through in different circumstances; both place the source of causation outside oneself, one by opposing it, the other by clinging to it.
 
-看清个人选择是驱动之源，因果链条便回到原位：个人选择是因，被互补反馈稳定下来的社会现象是果。在短期尺度上，互补回路表现为相对坚固的秩序；把时间拉长，文化习俗、组织形态乃至制度变迁，都源自个体离散选择在代际之间的演化。
+看清个人选择是驱动之源，因果链条便回到原位：个人选择是因，被趋同与互补反馈稳定下来的社会现象是果。在短期尺度上，这些反馈回路表现为相对坚固的秩序；把时间拉长，文化习俗、组织形态乃至制度变迁，都源自个体离散选择在代际之间的演化。
 
-Once individual choice is seen as the source of the drive, the causal chain returns to its place: individual choice is the cause, and the social phenomena held steady by complementary feedback are the effect. On a short scale, complementary loops show up as a relatively solid order; stretch out the time, and cultural customs, organizational forms and even institutional change all come from the evolution of individuals' discrete choices across generations.
+Once individual choice is seen as the source of the drive, the causal chain returns to its place: individual choice is the cause, and the social phenomena held steady by convergent and complementary feedback are the effect. On a short scale, these feedback loops show up as a relatively solid order; stretch out the time, and cultural customs, organizational forms and even institutional change all come from the evolution of individuals' discrete choices across generations.
 
 ## 二、 理解所处的环境，从零和争夺到正和生成 / 2. Understanding the Environment, from Zero-Sum Contest to Positive-Sum Generation
 
@@ -136,9 +144,9 @@ Action under an open premise creates positive-sum value that did not exist befor
 
 Along the dimension of time, every mainstream social phenomenon the eye can observe is a lagging phenomenon of history.
 
-总有人先在别人尚未察觉的边缘方向上做出离散的选择与探索；这些新的痕迹逐渐扩散、共振，直到大多数人终于适应并形成共识，才固化为大众眼中理所当然的“社会规范”。
+总有人先在别人尚未察觉的边缘方向上做出离散的选择与探索；这些新的痕迹逐渐扩散、共振，随着足够多的人适应并在共识或互补模式中稳定下来，便固化为大众眼中理所当然的“社会规范”。
 
-Someone always first makes discrete choices and explorations in an edge direction others have not yet noticed; these new traces spread and resonate by degrees, and only when most people have at last adapted and formed a consensus do they harden into the "social norm" the public takes for granted.
+Someone always first makes discrete choices and explorations in an edge direction others have not yet noticed; these new traces spread and resonate by degrees, and as enough people adapt and settle into consensus or complementary patterns, they harden into the "social norm" the public takes for granted.
 
 把“适应既有的社会规范”当成人生的最终目标，等于把自己锚定在历史进程滞后的尾端，跟在已经沉淀的痕迹之后，而不是在规范尚未成形之处发起行动。反过来，尽可能向前看，望向尚未被充分格式化的前沿方向，在那里所做的一切首先拓宽了自己的理解与行动边界，同时也在场中留下新的痕迹，他人日后可能拿去作为落脚的支点。[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[你的代码库即是记忆](../your-codebase-is-memory/)追溯的正是活的切分与其外化残留之间的这一不对称：正如代码库或脚手架是在清醒的边缘做出区分之后才被铭刻与整合的记忆，社会规范也是落后于生成它们的当下抉择的稳定痕迹，因此日后重塑共享晶格的任何变化，都始于个体刷新自己的行动边缘。社会规律只是个体选择在时间中的沉淀，[自由的测不准](../zi-you-de-ce-bu-zhun/)从统计的一侧讲清了这一点。
 
