@@ -6,7 +6,7 @@
 
 States, institutions, regulatory bodies, and legal codes serve as coordinating conventions across individuals, reducing transaction friction, stabilizing expectations, and marking public contractual boundaries. Their incompleteness begins when these coordinating conventions are reified into leviathans endowed with independent will and sentience—no institution thinks or feels pain on its own; its operation is the stabilized trace of individuals acting in the present, and the authority it appears to hold rests on a mirror handshake of handing over judgment, claiming command, and sustaining the belief that sovereignty can transfer.
 
-本部随笔考察了强制力的向量叠加、对监管与禁令的迷信、责任扩散下的政客表象、有限系统终极化后的效用反转，以及帝国衰落与人工智能治理背后的个体选择锚点。看清政治与规制结构的衍生性质，心智便能识别代价与标价，在具体边界内守住自己的判断与担当。
+本部随笔考察了强制力的向量叠加、对监管与禁令的迷信、责任扩散下的政客表象、有限系统终极化后的效用反转，以及帝国衰落与人工智能治理背后的个体选择锚点。看清政治与规制结构的衍生性质，心智便能把代价读作标价，在具体边界内守住自己的判断与担当。
 
 The essays in this part examine the vector sum of coercion, the belief in oversight and bans, politicians as visible symptoms of responsibility diffusion, the utility inversion when bounded systems are treated as ultimate authorities, and individual choice as the anchor beneath empires and AI governance. Seeing the derived nature of political and regulatory structures lets a mind read costs as prices and hold its own judgment and accountability within concrete boundaries.
 

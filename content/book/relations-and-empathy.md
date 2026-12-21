@@ -1,12 +1,12 @@
 # 关系、亲密与共情陷阱 / Relations, Kinship, and the Empathy Trap
 
-*没有跨心智的共享结构，爱与陪伴在清晰边界与留有离场选项处保持鲜活 / No shared structure exists across minds; love and companionship stay alive where boundaries stay clear and exit remains open*
+*关系在各自心智的感知内登记，爱与陪伴在清晰边界与留有离场选项处保持鲜活 / Relations register inside each mind's own perception; love and companionship stay alive where boundaries stay clear and exit remains open*
 
-亲密关系、育儿陪伴、伙伴契约、心理支持与共情交流构成了人类生命中最贴近的相遇场域，在彼此提供边界、示范与参照时带来深厚的滋养。它们的不完备始于“共享内部”的幻象——没有哪个中心能直接步入另一个心智的内部；当共情推断被抬高到第一人称自卫之上、当情感支持在接收者倚靠它时转为因果干扰、当父母试图“解决孩子”而非让解决者生长，或把本靠自主维系的婚姻固化为封死出口的义务时，关怀便会窒息双方各自的因果回路。
+亲密关系、育儿陪伴、伙伴契约、心理支持与共情交流构成了人类生命中最贴近的相遇场域，在彼此提供边界、示范与参照时带来深厚的滋养。它们的不完备始于“共享内部”的幻象——没有哪个中心能直接步入另一个心智的内部；当共情推断被抬高到第一人称自卫之上、当情感支持在接收者倚靠它时转为因果干扰、当父母试图“解决孩子”而非让解决者生长，或当本靠选择维系的婚姻固化为被视作封死出口的义务时，关怀便会在这一倒置立足之处窒息因果反馈。
 
-Intimate partnerships, parenting, mentorship, therapeutic support, and empathic exchange form the closest arenas of human encounter, nourishing each participant when they offer clear boundaries, living models, and honest reference. Their incompleteness begins with the illusion of a "shared interior"—no center can step directly inside another mind; when empathic inference is elevated above first-person self-defense, when emotional support turns into causal interference as a recipient leans on it, when parents try to "solve the child" instead of growing the solver, or when marriage seals an open bond into an inescapable obligation, care chokes the causal loops on both sides.
+Intimate bonds, parenting, partnerships, therapeutic support, and empathic exchange form the closest arenas of human encounter, nourishing each participant when they offer clear boundaries, living models, and reference. Their incompleteness begins with the illusion of a "shared interior"—no center can step directly inside another mind; when empathic inference is elevated above first-person self-defense, when emotional support turns into causal interference as a recipient leans on it, when parents try to "solve the child" instead of growing the solver, or when a marriage sustained by choice is hardened into an obligation treated as closing exit, care chokes causal feedback wherever that inversion takes hold.
 
-本部随笔汇集了关于他心视角重构、NPC 印象的结构成因、共享沙盒幻象、同情与帮助的边界、育儿折现、对最亲近者好奇的中断，以及关系作为各自感知与形象滞后的剖析。守住各自不可让渡的边界，让离场与独立始终敞开，亲近才不致退化为控制与共依附。
+本部随笔汇集了关于他心视角重构、NPC 印象的结构成因、共享沙盒幻象、同情与帮助的边界、对孩子主体性的折现、对最亲近者好奇的中断，以及关系作为各自感知与形象滞后的剖析。守住各自不可让渡的边界，让离场与独立始终敞开，亲近才不致退化为控制与共依附。
 
 The essays in this part bring together cuts on perspective reconstruction, the structural origin of the NPC impression, the shared-sandbox illusion, the boundaries of sympathy and help, discounting a child's agency, the suspension of curiosity toward those closest, and relation as each center's perception and Image lag. Holding inalienable boundaries and keeping exit and independence open prevents closeness from collapsing into control and codependence.
 

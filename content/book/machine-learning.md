@@ -2,13 +2,13 @@
 
 *词元、梯度与损失函数运作于表层残余，抽象与重对应始终在心智处落定 / Tokens, gradients, and loss functions operate on surface residue; abstraction and re-correspondence settle with the Mind*
 
-现代机器学习依靠分词、权重矩阵、梯度下降、注意力路由、蒸馏与强化学习，在规模化符号语料上压缩出高密度的统计表征，在翻译、检索、代码生成与模式补全中展现出极强的工程效能。它的不完备坐落在切分被预先冻结之处：主流架构在序列展开前就把连续区分切成固定词元、以掩码割裂整体表达、在表层影子上计算损失，并把人类心智的自我强化回路记作模型自主学得的能力。
+现代机器学习依靠分词、权重矩阵、梯度下降、注意力路由、蒸馏与强化学习，在规模化符号语料上压缩出高密度的统计表征，在翻译、检索、代码生成与模式补全中展现出极强的工程效能。它的不完备坐落在切分被预先冻结之处：主流架构在序列展开前就把输入流切成固定词元、以因果掩码割裂整体表达、在表层影子上计算损失，而常见论述将人类的自我强化回路记作模型的自主学习。
 
-Modern machine learning relies on tokenization, weight matrices, gradient descent, attention routing, distillation, and reinforcement learning to compress high-density statistical representations over large symbolic corpora, delivering major engineering utility across translation, retrieval, code generation, and pattern completion. Its incompleteness sits where the cut is frozen in advance: prevailing architectures slice expression into static tokens before a sequence unfolds, split holistic structure with causal masks, score loss on surface shadows, and credit human self-reinforcement loops to autonomous model learning.
+Modern machine learning relies on tokenization, weight matrices, gradient descent, attention routing, distillation, and reinforcement learning to compress high-density statistical representations over large symbolic corpora, delivering major engineering utility across translation, retrieval, code generation, and pattern completion. Its incompleteness sits where the cut is frozen in advance: prevailing architectures slice the input stream into static tokens before a sequence unfolds, split whole expressions with causal masks, and score loss on surface shadows, while common accounts credit human self-reinforcement loops to autonomous model learning.
 
-本部文章深入剖析了上下文级联、过拟合作为追随模式、双阶段醒睡持续学习、动态切分与指令载荷的双重分离、离散折叠的几何结构，以及数字残余重新对应物理摩擦的代价与护城河边界。看清模型运作于表层痕迹而非意义基底，才能在保留算法威力的同时，定位架构演进与现实校验的真实瓶颈。
+本部文章深入剖析了上下文级联、过拟合作为追随者模式、睡眠与深度睡眠的双阶段持续学习、动态切分与指令载荷的双重分离、离散折叠的几何结构、物理摩擦下重新对应数字残余的代价，以及相对护城河的边界。看清模型运作于表层痕迹而非意义基底，才能在保留算法威力的同时，定位架构演进与现实校验的真实瓶颈。
 
-The essays in this part dissect context cascades, overfitting as follower mode, two-phase wake-sleep continual learning, dynamic chunking and the dual cut of command and payload, the geometry of discrete folds, and the cost and relative-moat boundary of re-corresponding digital residue to physical friction. Seeing that models operate on surface traces rather than semantic ground lets practitioners keep algorithmic power while locating the real bottlenecks of architecture and reality testing.
+The essays in this part dissect context cascades, overfitting as follower mode, two-phase sleep-and-deep-sleep continual learning, dynamic chunking and the dual cut of command and payload, the geometry of discrete folds, the cost of re-corresponding digital residue under physical friction, and the boundary of relative moats. Seeing that models operate on surface traces rather than semantic ground lets practitioners keep algorithmic power while locating the real bottlenecks of architecture and reality testing.
 
 ## 篇目 / Essays
 

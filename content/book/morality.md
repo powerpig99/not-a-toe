@@ -2,13 +2,13 @@
 
 *善越过步点冻结，便将地狱投射为自身的镜像；抽象账本无法替代具身现场的担当 / Good frozen past its step casts hell as its mirror; no abstract ledger can substitute for embodied accountability*
 
-道德规范作为共同体互动的简写约定，有助于识别偏好聚类、缓冲冲突并维系基本的互信。它们的边界坐落在最初那一道没有外部背书的切分之上：善与恶并非独立存在于宇宙中的两种实体，而是一个心智划定道德轴线时同时生成的两面。当某种局部的“善”被豁免于重新追溯，封闭为强加于他人的普遍律令，或者当评判者站在不承受后果的阳台高地上替他人编写剧本时，道德语言便从协调简写滑向因果遮蔽。
+道德规范作为共同体互动的简写约定，有助于识别偏好聚类、缓冲冲突并维系基本的互信。它们的边界坐落在最初那一道没有外部背书的切分之上：善与恶并非独立存在于宇宙中的两种实体，而是一个心智划定道德轴线时同时生成的两面。当某种局部的“善”被豁免于重新追溯，封闭为强加于他人的普遍律令，或者当评判者站在与执行代价隔绝的阳台高地上替他人编写剧本时，道德语言便从协调简写滑向因果遮蔽。
 
-Moral norms act as shorthand conventions in community interaction, helping recognize preference clusters, buffer conflict, and sustain baseline trust. Their boundary sits at the initial ungrounded cut: good and evil are not two independent substances in the universe, but the two faces generated simultaneously when a mind draws a moral axis. When a local "good" is exempted from re-tracing and sealed into a universal command imposed on others, or when a judge scripts others from a consequence-free balcony, moral language shifts from coordinating shorthand into causal obscuration.
+Moral norms act as shorthand conventions in community interaction, helping recognize preference clusters, buffer conflict, and sustain baseline trust. Their boundary sits at the initial ungrounded cut: good and evil are not two independent substances in the universe, but the two faces generated simultaneously when a mind draws a moral axis. When a local "good" is exempted from re-tracing and sealed into a universal command imposed on others, or when a judge scripts others from a balcony insulated from the cost of execution, moral language shifts from coordinating shorthand into causal obscuration.
 
 这里的篇目追溯了托付道德的自指悖论、外化善意如何走向反面、道德语言如何稀释自由复利的反馈、抽象苦难与真实饥饿的界限，以及为何宇宙中并无外部记账员。撤回悬浮在空中的评判与道德高地，心智便回到具身接触点，直接认领自身世界模型的复利或坍塌。
 
-The essays here trace the recursive contradiction of entrusted morality, how externalized virtue turns into its opposite, how moral language dilutes the feedback that scales freedom, the boundary between abstract pain and living hunger, and why no outside scorekeeper exists. Withdrawing suspended judgment and moral high ground returns the mind to embodied contact, claiming the compounding or collapse of its own world model directly.
+The essays here trace the recursive contradiction of entrusted morality, how externalized virtue turns into its opposite, how moral language dilutes the feedback that scales freedom, the boundary between abstract pain and living hunger, and why no outside scorekeeper exists. Withdrawing detached judgment and moral high ground returns the mind to embodied contact, where it claims the compounding or collapse of its own world model directly.
 
 ## 篇目 / Essays
 

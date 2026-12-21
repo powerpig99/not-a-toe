@@ -6,9 +6,9 @@
 
 Shared identities, social norms, historical narratives, and collective visions offer coarse-grained shorthand for pointing to recurring behavior clusters and aligned expectations. Their incompleteness begins when statistical sediment or slogans are reified into agents prior to individuals—when "shared humanity," utopian blueprints, liberation rhetoric, revolutionary labels, or a civilizational "Great Filter" are installed as one measure every mind must accept, difference gets encoded as enmity or defect and living lives get filed as ideological evidence.
 
-本部随笔追溯了身份对立如何预先安装战争、乌托邦信念为何通往反乌托邦、名称背反倾向与宏观涌现的伪因果、社会化痕迹场中“做自己”的真实坐标，以及作为正交离场的拒绝。共同改变从不始于集体口号，而始于个体私下重做既定之物，并允许他者同样保留修正、异议或离开的自由。
+本部随笔追溯了身份对立如何预先安装战争、乌托邦信念为何通往反乌托邦、名称背反倾向与宏观涌现的伪因果、社会化痕迹场中“做自己”的真实坐标，以及作为正交离场的拒绝。共同改变从不始于集体口号，而始于个体私下重做既定之物；由此留下的残余不要求任何人采纳，其他每个心智各自保有修正、异议或离开的能力。
 
-The essays in this part trace how identity binaries pre-install war, why belief in utopia leads to dystopia, name-negation tendencies and the pseudo-causality of emergence, the coordinates of being oneself inside the trace field of socialization, and refusal as an orthogonal exit. Shared change starts not with collective slogans, but with private reworking of the given while leaving every other mind free to revise, dissent, or walk away.
+The essays in this part trace how identity binaries pre-install war, why belief in utopia leads to dystopia, name-negation tendencies and the pseudo-causality of emergence, the coordinates of being oneself inside the trace field of socialization, and refusal as an orthogonal exit. Shared change starts not with collective slogans, but with private reworking of the given; its residue requires uptake from no one, and every other mind retains its own capacity to revise, dissent, or walk away.
 
 ## 篇目 / Essays
 

@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-21T21:42:31.868Z",
+    "generated_at": "2026-12-21T23:32:42.202Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -526,7 +526,7 @@
       "content/book/agency-and-freedom.md": "70cb7130944b",
       "content/book/agentic-systems.md": "e567dec42598",
       "content/book/causality.md": "b74fd408c826",
-      "content/book/collective-and-ideology.md": "af14dff6a3ba",
+      "content/book/collective-and-ideology.md": "3ee762caa303",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "ee876dbdac5e",
       "content/book/index-of-premises.md": "8f3c1678e9d1",
@@ -534,16 +534,16 @@
       "content/book/knowledge-and-learning.md": "e165f55ba4ad",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
       "content/book/life-and-statistics.md": "4e589eadc3ac",
-      "content/book/machine-learning.md": "ee982d89ff48",
+      "content/book/machine-learning.md": "6b8fd498a67c",
       "content/book/mathematics.md": "faec42554829",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "dfd1b1426dfa",
-      "content/book/morality.md": "a0cbea998818",
+      "content/book/morality.md": "72ffa9e5d20e",
       "content/book/physics.md": "70f47940bae5",
       "content/book/preface.md": "09791dd76ace",
-      "content/book/relations-and-empathy.md": "cc7e27d54c28",
+      "content/book/relations-and-empathy.md": "18a81c926a96",
       "content/book/self-image-and-projection.md": "9bf6870d51fe",
-      "content/book/state-and-collective.md": "3dc8ed9a704c",
+      "content/book/state-and-collective.md": "87e0be1e1efe",
       "content/book/success-and-the-self.md": "e860c470707b",
       "content/book/surplus-and-redistribution.md": "69ee05034184",
       "content/book/tools-and-progress.md": "1400042cbe2a"
@@ -114161,7 +114161,7 @@
         "slug": "collective-and-ideology",
         "path": "content/book/collective-and-ideology.md",
         "title": "集体身份、乌托邦与社会化 / Collective Identity, Utopia, and Socialization",
-        "hash": "af14dff6a3ba",
+        "hash": "3ee762caa303",
         "out_degree": 18
       },
       {
@@ -114233,7 +114233,7 @@
         "slug": "machine-learning",
         "path": "content/book/machine-learning.md",
         "title": "机器学习与冻结的切口 / Machine Learning and the Frozen Cut",
-        "hash": "ee982d89ff48",
+        "hash": "6b8fd498a67c",
         "out_degree": 27
       },
       {
@@ -114269,7 +114269,7 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与道德账本 / Moral Boundaries and the Ledger of Good and Evil",
-        "hash": "a0cbea998818",
+        "hash": "72ffa9e5d20e",
         "out_degree": 24
       },
       {
@@ -114296,7 +114296,7 @@
         "slug": "relations-and-empathy",
         "path": "content/book/relations-and-empathy.md",
         "title": "关系、亲密与共情陷阱 / Relations, Kinship, and the Empathy Trap",
-        "hash": "cc7e27d54c28",
+        "hash": "18a81c926a96",
         "out_degree": 27
       },
       {
@@ -114314,7 +114314,7 @@
         "slug": "state-and-collective",
         "path": "content/book/state-and-collective.md",
         "title": "国家、权威与权力的镜像 / The State, Authority, and the Mirror of Power",
-        "hash": "3dc8ed9a704c",
+        "hash": "87e0be1e1efe",
         "out_degree": 22
       },
       {
