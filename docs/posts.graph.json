@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-21T23:32:42.202Z",
+    "generated_at": "2026-12-21T23:49:28.452Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -529,9 +529,9 @@
       "content/book/collective-and-ideology.md": "3ee762caa303",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "ee876dbdac5e",
-      "content/book/index-of-premises.md": "8f3c1678e9d1",
+      "content/book/index-of-premises.md": "f1f644b3eeac",
       "content/book/intelligence.md": "fca3208569b2",
-      "content/book/knowledge-and-learning.md": "e165f55ba4ad",
+      "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
       "content/book/life-and-statistics.md": "4e589eadc3ac",
       "content/book/machine-learning.md": "6b8fd498a67c",
@@ -557,7 +557,7 @@
       "isolated": 0,
       "posts_with_outbound": 515,
       "book_pages": 24,
-      "book_edges": 2067,
+      "book_edges": 2075,
       "posts_reached_by_book": 515
     }
   },
@@ -114188,7 +114188,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "8f3c1678e9d1",
+        "hash": "f1f644b3eeac",
         "out_degree": 515
       },
       {
@@ -114206,7 +114206,7 @@
         "slug": "knowledge-and-learning",
         "path": "content/book/knowledge-and-learning.md",
         "title": "教育建制与活态求知 / Education, Expertise, and Live Inquiry",
-        "hash": "e165f55ba4ad",
+        "hash": "c5227116e05c",
         "out_degree": 20
       },
       {
@@ -118572,6 +118572,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "self-image-speaks-as-if-from-nowhere",
+        "rel": "collects",
+        "label": "自我形象仿佛从无处发声 / Self-Image Speaks as if from Nowhere"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
         "rel": "collects",
         "label": "黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe"
@@ -119142,6 +119148,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "self-rl-for-humans",
+        "rel": "collects",
+        "label": "看似AI的强化学习，实为人类的自我强化学习 / What Looks Like RL for AIs Is Self-RL for Humans"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui",
         "rel": "collects",
         "label": "投资决策的因果闭环 / The Causal Loop of Investment Decisions"
@@ -119295,6 +119307,12 @@
         "to": "the-residual-of-choice-and-the-compounding-of-externalization",
         "rel": "collects",
         "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "guan-yu-gui-yin",
+        "rel": "collects",
+        "label": "关于归因 / On Attribution"
       },
       {
         "from": "book:index-of-premises",
@@ -119727,6 +119745,48 @@
         "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "rel": "collects",
         "label": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "openness-is-consistency",
+        "rel": "collects",
+        "label": "开放即一致 / Openness Is Consistency"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-reversal-of-verification",
+        "rel": "collects",
+        "label": "验证的倒置 / The Reversal of Verification"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
+        "rel": "collects",
+        "label": "自尊的刚性外壳与隐性外部归因 / The Rigid Shell of Self-Esteem and Hidden External Attribution"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+        "rel": "collects",
+        "label": "隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "growing-the-solver-not-solving-the-child",
+        "rel": "collects",
+        "label": "让解决者生长，而非解决孩子 / Growing the Solver, Not Solving the Child"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+        "rel": "collects",
+        "label": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
+        "rel": "collects",
+        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
       },
       {
         "from": "book:index-of-premises",
@@ -120702,6 +120762,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "order-surplus-and-the-moral-intercept",
+        "rel": "collects",
+        "label": "秩序、剩余与道德拦截 / Order, Surplus, and the Moral Intercept"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "moral-language-as-projection",
         "rel": "collects",
         "label": "道德语言作为投影 / Moral Language as Projection"
@@ -120837,48 +120903,6 @@
         "to": "the-projection-of-ranking-and-the-recession-of-self-awareness",
         "rel": "collects",
         "label": "排序的投影与自我意识的退隐 / The Projection of Ranking and the Recession of Self-Awareness"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
-        "rel": "collects",
-        "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "openness-is-consistency",
-        "rel": "collects",
-        "label": "开放即一致 / Openness Is Consistency"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "the-reversal-of-verification",
-        "rel": "collects",
-        "label": "验证的倒置 / The Reversal of Verification"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
-        "rel": "collects",
-        "label": "自尊的刚性外壳与隐性外部归因 / The Rigid Shell of Self-Esteem and Hidden External Attribution"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
-        "rel": "collects",
-        "label": "隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "growing-the-solver-not-solving-the-child",
-        "rel": "collects",
-        "label": "让解决者生长，而非解决孩子 / Growing the Solver, Not Solving the Child"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
-        "rel": "collects",
-        "label": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality"
       },
       {
         "from": "book:index-of-premises",
@@ -122070,6 +122094,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+        "rel": "collects",
+        "label": "任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "clarity-isnt-a-state-you-arrive-at",
         "rel": "collects",
         "label": "清晰不是抵达的终点，而是运动本身 / Clarity Isn't a State You Arrive At. It's the Movement Itself."
@@ -122091,6 +122121,12 @@
         "to": "precision-and-resolution",
         "rel": "collects",
         "label": "精度与分辨率 / Precision and Resolution"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-reversal-of-verification",
+        "rel": "collects",
+        "label": "验证的倒置 / The Reversal of Verification"
       },
       {
         "from": "book:index-of-premises",
@@ -123384,6 +123420,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi",
+        "rel": "collects",
+        "label": "错置的因果与心智编译器 / Misplaced Causality and the Mind's Compiler"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "rel": "collects",
         "label": "政客是责任扩散的显性症状 / Politicians Are Visible Symptoms of Responsibility Diffusion"
@@ -123729,6 +123771,12 @@
         "to": "continuous-learning-as-expression-and-simulation",
         "rel": "collects",
         "label": "持续学习作为表达与模拟 / Continuous Learning as Expression and Simulation"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-mark-and-the-act",
+        "rel": "collects",
+        "label": "印迹与行动 / The Mark and the Act"
       },
       {
         "from": "book:index-of-premises",

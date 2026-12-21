@@ -2,9 +2,9 @@
 
 *知识无法脱离心智现场而被动传递；将制度记分卡视作目的，探索便缩窄为排位 / Knowledge cannot be handed over passively apart from the Mind's living scene; treating institutional scorecards as the end reduces inquiry to rank*
 
-学校课程、学科分类、学术考核与专家建议将前人在特定历史约束下探索出的结论整理成册，作为快速检索与入门的索引极为有用。它们的不完备始于把这套现成的结论清单误认作理解本身——制度评估与经典作为参照进入场域，塑形代价与回报，而非施加强制；学习者凡是把通过标准化考核、套用旧基本面或依赖工具代劳当成终点，便用既有痕迹的存量替代了在未知处境中重新追溯的活态能力。
+学校课程、学科分类、学术考核与专家建议将前人在特定历史约束下探索出的结论整理成册，作为快速检索与入门的索引极为有用。它们的不完备始于把这套现成的结论清单误认作理解本身——制度评估与经典作为参照进入场域，塑形代价与回报，而非施加强制；学习者凡是把考试分数、背诵的经典或工具的现成产出当成终点，便用既有痕迹的存量替代了在未知处境中重新追溯的活态能力。
 
-School curricula, academic disciplines, standardized assessments, and expert advice catalog conclusions forged under past constraints, serving as a valuable index for rapid orientation and retrieval. Their incompleteness begins when this inventory of settled conclusions is mistaken for understanding itself—institutional assessments and canons enter as references patterning costs and rewards rather than compulsion; wherever learners treat passing exams, clinging to stale fundamentals, or outsourcing work to tools as the destination, they substitute stored past traces for the live capacity to re-trace in unfamiliar terrain.
+School curricula, academic disciplines, standardized assessments, and expert advice catalog conclusions forged under past constraints, serving as a valuable index for rapid orientation and retrieval. Their incompleteness begins when this inventory of settled conclusions is mistaken for understanding itself—institutional assessments and canons enter as references patterning costs and rewards rather than compulsion; wherever learners treat exam scores, recited canons, or finished tool outputs as the destination, they substitute a stock of prior traces for the live capacity to re-trace in unfamiliar terrain.
 
 这里的随笔考察了现代学校将教学与文凭捆绑的症结、敞开的好奇回路、因果权能安放作为学习中不可观测的驱动力、专家经验作为参考而非替代的边界，以及格物致知与切平面行者在摩擦中实时校准坐标的方法。学习并非把答案搬进仓库，而是认领每一个回返的信号，在行动与现实阻力的来回碰撞中更新自己的推断回路。
 
