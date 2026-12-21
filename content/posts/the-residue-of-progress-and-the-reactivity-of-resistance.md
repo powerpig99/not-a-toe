@@ -37,7 +37,7 @@ flowchart TD
     subgraph S_Sym["对称双力框架（冻结的前提）"]
         direction TB
         S1["对等双力：将变化与反对设定为彼此独立的对抗双方"]
-        S2["虚假对称：对称双力均衡、加速对减速，或封闭辩证法"]
+        S2["虚假对称：对称双力均衡，或加速对减速"]
         S1 --> S2
     end
     subgraph S_Asym["非对称生成（唯一前提：不息的区分）"]
@@ -78,7 +78,7 @@ flowchart TD
     subgraph S_Sym["Symmetric Dual-Force Framing (Frozen Premise)"]
         direction TB
         S1["Co-Equal Forces: Change and opposition posited as independent opponents"]
-        S2["False Symmetries: Symmetric dual-force balance, acceleration vs. deceleration, or closed dialectic"]
+        S2["False Symmetries: Symmetric dual-force balance or acceleration vs. deceleration"]
         S1 --> S2
     end
     subgraph S_Asym["Asymmetric Generation (Single Premise: Unceasing Distinguishing)"]
@@ -206,6 +206,6 @@ flowchart TD
     style F3 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
-回到划出下一步的具体第一人称边缘，这一秩序重新锚定了保留基线的持守方式。中心不再把承袭的框架当作已完工的建筑加以捍卫，也不再把周遭摩擦当作自主对手与之交锋，而是将先前的技能、模型与制度习惯持作临时脚手架——正如[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[遗忘的脚手架](../the-scaffolding-we-forget/)所追溯的活态生长那样。保持稳固，待当下切分落地，便随边缘移动而重新渲染；保留基线借此收窄过剩图像滞后，从受防卫的纪念碑转化为可用的内部支撑。区分继续推进，反应性登记随速率差起伏，而每一个已实现的当下，都会重新成为供下一次区分迈步的可得材料。
+回到划出下一步的具体第一人称边缘，这一秩序重新锚定了保留基线的持守方式。中心不再把承袭的框架当作已完工的建筑加以捍卫，也不再把周遭摩擦当作自主对手与之交锋，而是将先前的技能、模型与制度习惯持作临时脚手架——正如[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[遗忘的脚手架](../the-scaffolding-we-forget/)所追溯的活态生长那样。保持稳固，待当下切分落地，便随边缘移动而重新渲染；保留基线借此收窄过剩形象滞后，从受防卫的纪念碑转化为可用的内部支撑。区分继续推进，反应性登记随速率差起伏，而每一个已实现的当下，都会重新成为供下一次区分迈步的可得材料。
 
 At the concrete first-person edge drawing the next step, this order re-anchors how retained baselines are held. Instead of defending an inherited frame as finished architecture or fighting ambient friction as an autonomous rival, a center keeps its prior skills, models, and institutional habits as provisional scaffolding—the living growth traced in [The Scaffolding That Keeps Growing](../the-scaffolding-that-keeps-growing/) and [The Scaffolding We Forget](../the-scaffolding-we-forget/). Held steady long enough for the present cut to land, then re-rendered as the edge moves, the retained baseline narrows excess Image lag and shifts from defended monument into usable interior support. Distinguishing continues, reactive registration rises and falls with the pace differential, and every realized present becomes available again as material from which the next distinction steps off.
