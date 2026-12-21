@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-21T01:48:10.418Z",
+    "generated_at": "2026-12-21T02:08:23.766Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -525,14 +525,14 @@
       "content/book/causality.md": "69ab0910af59",
       "content/book/consciousness.md": "a40e0ea56057",
       "content/book/economics.md": "5a2d7190a0cd",
-      "content/book/index-of-premises.md": "d5c43cd02ea8",
+      "content/book/index-of-premises.md": "a4e0b35e0c47",
       "content/book/intelligence.md": "1f2661b5c238",
       "content/book/knowledge-and-learning.md": "8b7cdd7e3aac",
       "content/book/life-and-statistics.md": "555fcaeced70",
       "content/book/mathematics.md": "15cf0e9db0a5",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "fac18ff44aa3",
-      "content/book/morality.md": "6649328334d6",
+      "content/book/morality.md": "a49dd04832f6",
       "content/book/physics.md": "9a7464e7e99b",
       "content/book/preface.md": "09791dd76ace",
       "content/book/state-and-collective.md": "0fb8c711b339",
@@ -548,7 +548,7 @@
       "isolated": 0,
       "posts_with_outbound": 514,
       "book_pages": 16,
-      "book_edges": 2047,
+      "book_edges": 2057,
       "posts_reached_by_book": 514
     }
   },
@@ -113828,7 +113828,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "d5c43cd02ea8",
+        "hash": "a4e0b35e0c47",
         "out_degree": 514
       },
       {
@@ -113891,7 +113891,7 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与共情陷阱 / Moral Boundaries and the Empathy Trap",
-        "hash": "6649328334d6",
+        "hash": "a49dd04832f6",
         "out_degree": 35
       },
       {
@@ -115713,6 +115713,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-orthogonal-refusal",
+        "rel": "collects",
+        "label": "正交的拒绝 / The Orthogonal Refusal"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-reality-distortion-field-names-the-closed-map",
         "rel": "collects",
         "label": "现实扭曲力场指认的是封闭的地图 / The Reality Distortion Field Names the Closed Map"
@@ -116748,6 +116754,12 @@
         "to": "when-abundance-looks-like-scarcity",
         "rel": "collects",
         "label": "当丰裕看起来像稀缺 / When Abundance Looks Like Scarcity"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "ai-wont-kill-software-engineering",
+        "rel": "collects",
+        "label": "AI 不会终结软件工程，而是将其扩展 / AI Won't Kill Software Engineering, It Will Expand It"
       },
       {
         "from": "book:index-of-premises",
@@ -117909,6 +117921,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "ai-wont-kill-software-engineering",
+        "rel": "collects",
+        "label": "AI 不会终结软件工程，而是将其扩展 / AI Won't Kill Software Engineering, It Will Expand It"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-observational-cut-in-ai-debates",
         "rel": "collects",
         "label": "AI 争论中的观察划界 / The Observational Cut in AI Debates"
@@ -118455,6 +118473,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-illusion-of-distance-and-the-dual-ruler",
+        "rel": "collects",
+        "label": "距离的幻觉与尺度的双向投影 / The Illusion of Distance and the Dual Projections of the Ruler"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "rel": "collects",
         "label": "涌现的伪因果 / The Pseudo-Causality of Emergence"
@@ -118698,6 +118722,12 @@
         "to": "the-mind-as-vector-and-coordinate-system",
         "rel": "collects",
         "label": "向量、坐标系与自指心智 / The Mind as Vector and Coordinate System"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "coordinate-systems-mind-and-degrees-of-freedom",
+        "rel": "collects",
+        "label": "坐标系、心智与自由度 / Coordinate Systems, the Mind, and Degrees of Freedom"
       },
       {
         "from": "book:index-of-premises",
@@ -119277,6 +119307,18 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-reversal-of-education-and-science",
+        "rel": "collects",
+        "label": "教育与科学的倒置 / The Inversion of Education and Science"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "coordinate-systems-mind-and-degrees-of-freedom",
+        "rel": "collects",
+        "label": "坐标系、心智与自由度 / Coordinate Systems, the Mind, and Degrees of Freedom"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "externalized-virtue-becomes-its-opposite",
         "rel": "collects",
         "label": "外化善意走向其反面 / Externalized Virtue Becomes Its Opposite"
@@ -119652,6 +119694,12 @@
         "to": "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
         "rel": "collects",
         "label": "凡可言说皆不可言说之产物 / All That Can Be Spoken Is the Product of the Unspeakable"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "du-zhongwen-zhexue-jianshi-you-gan",
+        "rel": "collects",
+        "label": "读《中文哲学简史》有感 / Reflections on A Short History of Philosophy in Chinese"
       },
       {
         "from": "book:index-of-premises",
@@ -121629,6 +121677,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+        "rel": "collects",
+        "label": "主权抉择的双面性与观察的客体化 / The Two-Sided Nature of Sovereign Choice and the Objectification of Observation"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-average-is-residue-not-the-engine",
         "rel": "collects",
         "label": "平均值是残余，不是引擎 / The Average Is Residue, Not the Engine"
@@ -121668,12 +121722,6 @@
         "to": "the-loop-that-cant-see-itself",
         "rel": "collects",
         "label": "看不见自身的回路 / The Loop That Can't See Itself"
-      },
-      {
-        "from": "book:index-of-premises",
-        "to": "the-orthogonal-refusal",
-        "rel": "collects",
-        "label": "正交的拒绝 / The Orthogonal Refusal"
       },
       {
         "from": "book:index-of-premises",
@@ -122460,6 +122508,12 @@
         "to": "the-blind-spot-of-the-frame",
         "rel": "collects",
         "label": "框架的盲区 / The Blind Spot of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-illusion-of-distance-and-the-dual-ruler",
+        "rel": "collects",
+        "label": "距离的幻觉与尺度的双向投影 / The Illusion of Distance and the Dual Projections of the Ruler"
       },
       {
         "from": "book:index-of-premises",
@@ -123450,6 +123504,12 @@
         "to": "the-proportional-recession-of-intervention-and-the-immovable-causal-anchor",
         "rel": "collects",
         "label": "干预的比例退隐与因果锚点的不移 / The Proportional Recession of Intervention and the Immovable Causal Anchor"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "beyond-the-projection",
+        "rel": "collects",
+        "label": "超越投射 / Beyond the Projection"
       },
       {
         "from": "book:index-of-premises",

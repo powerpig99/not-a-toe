@@ -6,9 +6,9 @@
 
 Moral norms and empathy act as shorthand conventions in human interaction, helping familiar communities recognize preference clusters, buffer conflict, and sustain mutual trust. Their boundary sits at the initial cut and at the discreteness of centers: good and evil are not two independent substances in the universe, but the two faces generated simultaneously when a mind draws a moral boundary, while no center can step into another's interior directly. When a local "good" is exempted from re-tracing and sealed into a non-negotiable universal command over other minds—or when empathic inference is treated as a standing capability and elevated above self-defense—it obscures unbuffered causal feedback.
 
-这里的篇目追溯了外化善意如何走向其反面、情感支持与同情如何干扰当事人的因果回路，以及阳台视角上的道德评判如何替代了具身行动。撤回悬浮在空中的评判语言，心智便回到接触点，在此守住清晰的第一人称自卫边界，认领自身抉择的原始后果，并践行在具体相遇中生成、而非由抽象账本强加的责任。
+这里的篇目追溯了外化善意如何走向其反面、情感支持如何在接收者倚靠它时转化为因果干扰、同情如何在区分他人痕迹停住之处顶替上来，以及阳台视角上的道德评判如何替代了具身行动。撤回悬浮在空中的评判语言，心智便回到接触点，在此守住清晰的第一人称自卫边界，认领自身抉择的原始后果，并践行在具体相遇中生成、而非由抽象账本强加的责任。
 
-The essays here trace how externalized virtue turns into its opposite, how emotional support and sympathy interfere with another person's causal loop, and how moralizing from the balcony substitutes for embodied action. Withdrawing suspended judgmental language returns the mind to the point of contact, where it holds clear boundaries of first-person self-defense, claims the raw consequences of its own choices, and enacts obligations generated in concrete encounter rather than imposed by an abstract ledger.
+The essays here trace how externalized virtue turns into its opposite, how emotional support turns into causal interference when a recipient leans on it, how sympathy stands in where distinguishing another's traces stalls, and how moralizing from the balcony substitutes for embodied action. Withdrawing suspended judgmental language returns the mind to the point of contact, where it holds clear boundaries of first-person self-defense, claims the raw consequences of its own choices, and enacts obligations generated in concrete encounter rather than imposed by an abstract ledger.
 
 ## 篇目 / Essays
 
