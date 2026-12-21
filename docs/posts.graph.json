@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-21T10:38:26.562Z",
+    "generated_at": "2026-12-21T14:00:01.442Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -101,7 +101,7 @@
       "content/posts/evil-as-the-minds-own-creation.md": "5bf25c7e99da",
       "content/posts/exceptionality-perception-and-the-self-limiting-field-of-problems.md": "886ec4eb1c87",
       "content/posts/expertise-as-reference-not-replacement.md": "40f30f22dc08",
-      "content/posts/exponentials-at-relative-speeds.md": "69805814202e",
+      "content/posts/exponentials-at-relative-speeds.md": "7e95f7a25c6f",
       "content/posts/extended-cognition-refined.md": "e1010048c0ce",
       "content/posts/extension-and-shift.md": "7e04bad69879",
       "content/posts/externalized-virtue-becomes-its-opposite.md": "e929c5c85ffa",
@@ -529,7 +529,7 @@
       "content/book/collective-and-ideology.md": "af14dff6a3ba",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "ee876dbdac5e",
-      "content/book/index-of-premises.md": "7c2a463316c3",
+      "content/book/index-of-premises.md": "8f3c1678e9d1",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "e165f55ba4ad",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -550,14 +550,14 @@
     },
     "stats": {
       "posts": 515,
-      "edges": 16490,
-      "unique_directed": 8119,
+      "edges": 16502,
+      "unique_directed": 8125,
       "missing_targets": 0,
-      "one_way": 2059,
+      "one_way": 2065,
       "isolated": 0,
       "posts_with_outbound": 515,
       "book_pages": 24,
-      "book_edges": 2064,
+      "book_edges": 2067,
       "posts_reached_by_book": 515
     }
   },
@@ -1057,7 +1057,7 @@
       "path": "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md",
       "title": "能动性、复利与 AI 封建之争 / Agency, Compounding, and the Argument Over AI Feudalism",
       "hash": "1692da82b803",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 19,
       "links_out": [
         "beyond-the-projection",
@@ -1442,7 +1442,7 @@
       "path": "content/posts/asymmetry-opens-and-symmetry-never-arrives.md",
       "title": "不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives",
       "hash": "4a61445707d9",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 13,
       "links_out": [
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -3365,22 +3365,28 @@
       "slug": "exponentials-at-relative-speeds",
       "path": "content/posts/exponentials-at-relative-speeds.md",
       "title": "相对速度的指数 / Exponentials at Relative Speeds",
-      "hash": "69805814202e",
+      "hash": "7e95f7a25c6f",
       "in_degree": 0,
-      "out_degree": 12,
+      "out_degree": 18,
       "links_out": [
-        "Analysis_Adolescence_of_Technology",
+        "the-closed-loop-of-representation",
+        "the-illusion-of-the-shared-sandbox",
+        "shared-consciousness-is-intersecting-individualities",
+        "the-surface-that-registers",
+        "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+        "the-reflexive-dilemma-of-unique-insight",
+        "the-frontier-lifts-the-floor",
         "the-local-trap-of-technological-change",
-        "closed-assumptions-squeeze-compounding-into-s-curves",
-        "accelerating-replacement-and-image-lag",
+        "Analysis_Adolescence_of_Technology",
         "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
-        "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "the-generative-mechanics-of-value-money-and-wealth",
         "the-surplus-is-the-residual-of-cultivation",
+        "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "humans-tokens-and-the-scope-of-valuation",
-        "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
-        "the-surface-that-registers",
-        "the-reflexive-dilemma-of-unique-insight"
+        "accelerating-replacement-and-image-lag",
+        "closed-assumptions-squeeze-compounding-into-s-curves",
+        "asymmetry-opens-and-symmetry-never-arrives",
+        "agency-compounding-and-the-argument-over-ai-feudalism"
       ]
     },
     {
@@ -7293,7 +7299,7 @@
       "path": "content/posts/shared-consciousness-is-intersecting-individualities.md",
       "title": "共享意识是个体性的交集 / Shared Consciousness Is Intersecting Individualities",
       "hash": "3715ba330898",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 16,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -8645,7 +8651,7 @@
       "path": "content/posts/the-closed-loop-of-representation.md",
       "title": "表征的闭环 / The Closed Loop of Representation",
       "hash": "0c2140437190",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 18,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
@@ -9795,7 +9801,7 @@
       "path": "content/posts/the-frontier-lifts-the-floor.md",
       "title": "前沿抬升底线 / The Frontier Lifts the Floor",
       "hash": "0d4b5dea431b",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 17,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
@@ -10366,7 +10372,7 @@
       "path": "content/posts/the-illusion-of-the-shared-sandbox.md",
       "title": "共享沙盒的幻象 / The Illusion of the Shared Sandbox",
       "hash": "523f90b20038",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 14,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -33439,111 +33445,51 @@
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "Analysis_Adolescence_of_Technology",
+      "to": "the-closed-loop-of-representation",
       "rel": "points_to",
-      "label": "指数级进程与线性之眼"
+      "label": "表征的闭环"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "the-local-trap-of-technological-change",
+      "to": "the-illusion-of-the-shared-sandbox",
       "rel": "points_to",
-      "label": "技术变革的局部陷阱"
+      "label": "共享沙盒的幻象"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "Analysis_Adolescence_of_Technology",
+      "to": "the-closed-loop-of-representation",
       "rel": "points_to",
-      "label": "The Exponential and the Linear Eye"
+      "label": "The Closed Loop of Representation"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "the-local-trap-of-technological-change",
+      "to": "the-illusion-of-the-shared-sandbox",
       "rel": "points_to",
-      "label": "The Local Trap of Technological Change"
+      "label": "The Illusion of the Shared Sandbox"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "to": "shared-consciousness-is-intersecting-individualities",
       "rel": "points_to",
-      "label": "封闭的假设把复利挤成 S 曲线"
+      "label": "共享意识是个体性的交集"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "accelerating-replacement-and-image-lag",
+      "to": "the-surface-that-registers",
       "rel": "points_to",
-      "label": "加速替换与形象滞后"
+      "label": "登记共鸣的表面"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "to": "shared-consciousness-is-intersecting-individualities",
       "rel": "points_to",
-      "label": "Closed Assumptions Squeeze Compounding into S-Curves"
+      "label": "Shared Consciousness Is Intersecting Individualities"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "accelerating-replacement-and-image-lag",
+      "to": "the-surface-that-registers",
       "rel": "points_to",
-      "label": "Accelerating Replacement and Image Lag"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
-      "rel": "points_to",
-      "label": "数字残余的无摩擦与物理重新对应的代价"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
-      "rel": "points_to",
-      "label": "The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
-      "rel": "points_to",
-      "label": "因果的自反性与物理的无源假定"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
-      "rel": "points_to",
-      "label": "Causality is Irreducible; The Physical is a View from Nowhere"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "the-generative-mechanics-of-value-money-and-wealth",
-      "rel": "points_to",
-      "label": "价值、货币与财富的生成机制"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "the-surplus-is-the-residual-of-cultivation",
-      "rel": "points_to",
-      "label": "剩余是栽培的残余；转移是对它的索取"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "the-generative-mechanics-of-value-money-and-wealth",
-      "rel": "points_to",
-      "label": "The Generative Mechanics of Value, Money, and Wealth"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "the-surplus-is-the-residual-of-cultivation",
-      "rel": "points_to",
-      "label": "The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "humans-tokens-and-the-scope-of-valuation",
-      "rel": "points_to",
-      "label": "人、Token 与估值的范围"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
-      "to": "humans-tokens-and-the-scope-of-valuation",
-      "rel": "points_to",
-      "label": "Humans, Tokens, and the Scope of Valuation"
+      "label": "The Surface That Registers"
     },
     {
       "from": "exponentials-at-relative-speeds",
@@ -33559,27 +33505,159 @@
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "the-surface-that-registers",
-      "rel": "points_to",
-      "label": "登记共鸣的表面"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
       "to": "the-reflexive-dilemma-of-unique-insight",
       "rel": "points_to",
       "label": "独见者的自反困境与必然性的后验投射"
     },
     {
       "from": "exponentials-at-relative-speeds",
-      "to": "the-surface-that-registers",
-      "rel": "points_to",
-      "label": "The Surface That Registers"
-    },
-    {
-      "from": "exponentials-at-relative-speeds",
       "to": "the-reflexive-dilemma-of-unique-insight",
       "rel": "points_to",
       "label": "The Reflexive Dilemma of Unique Insight and the Retrospective Projection of Necessity"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "前沿抬升底线"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-local-trap-of-technological-change",
+      "rel": "points_to",
+      "label": "技术变革的局部陷阱"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-frontier-lifts-the-floor",
+      "rel": "points_to",
+      "label": "The Frontier Lifts the Floor"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-local-trap-of-technological-change",
+      "rel": "points_to",
+      "label": "The Local Trap of Technological Change"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "Analysis_Adolescence_of_Technology",
+      "rel": "points_to",
+      "label": "指数级进程与线性之眼"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "数字残余的无摩擦与物理重新对应的代价"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "Analysis_Adolescence_of_Technology",
+      "rel": "points_to",
+      "label": "The Exponential and the Linear Eye"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
+      "rel": "points_to",
+      "label": "The Frictionless Digital Residue and the Cost of Physical Re-Correspondence"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-surplus-is-the-residual-of-cultivation",
+      "rel": "points_to",
+      "label": "剩余是栽培的残余；转移是对它的索取"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "因果的自反性与物理的无源假定"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "the-surplus-is-the-residual-of-cultivation",
+      "rel": "points_to",
+      "label": "The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "Causality is Irreducible; The Physical is a View from Nowhere"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "humans-tokens-and-the-scope-of-valuation",
+      "rel": "points_to",
+      "label": "人、Token 与估值的范围"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "humans-tokens-and-the-scope-of-valuation",
+      "rel": "points_to",
+      "label": "Humans, Tokens, and the Scope of Valuation"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "加速替换与形象滞后"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "rel": "points_to",
+      "label": "封闭的假设把复利挤成 S 曲线"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "accelerating-replacement-and-image-lag",
+      "rel": "points_to",
+      "label": "Accelerating Replacement and Image Lag"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "closed-assumptions-squeeze-compounding-into-s-curves",
+      "rel": "points_to",
+      "label": "Closed Assumptions Squeeze Compounding into S-Curves"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "不对称的开启与对称的永不抵达"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "asymmetry-opens-and-symmetry-never-arrives",
+      "rel": "points_to",
+      "label": "Asymmetry Opens and Symmetry Never Arrives"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "agency-compounding-and-the-argument-over-ai-feudalism",
+      "rel": "points_to",
+      "label": "能动性、复利与 AI 封建之争"
+    },
+    {
+      "from": "exponentials-at-relative-speeds",
+      "to": "agency-compounding-and-the-argument-over-ai-feudalism",
+      "rel": "points_to",
+      "label": "Agency, Compounding, and the Argument Over AI Feudalism"
     },
     {
       "from": "extended-cognition-refined",
@@ -114032,7 +114110,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "7c2a463316c3",
+        "hash": "8f3c1678e9d1",
         "out_degree": 515
       },
       {
@@ -118788,6 +118866,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "exponentials-at-relative-speeds",
+        "rel": "collects",
+        "label": "相对速度的指数 / Exponentials at Relative Speeds"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "rel": "collects",
         "label": "涌现的伪因果 / The Pseudo-Causality of Emergence"
@@ -122646,6 +122730,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "exponentials-at-relative-speeds",
+        "rel": "collects",
+        "label": "相对速度的指数 / Exponentials at Relative Speeds"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-sovereign-blinding",
         "rel": "collects",
         "label": "自愿的致盲 / The Sovereign Blinding"
@@ -124173,6 +124263,12 @@
         "to": "destruction-of-empties-and-the-premium-for-indistinguishability",
         "rel": "collects",
         "label": "空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "exponentials-at-relative-speeds",
+        "rel": "collects",
+        "label": "相对速度的指数 / Exponentials at Relative Speeds"
       },
       {
         "from": "book:index-of-premises",
