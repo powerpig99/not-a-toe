@@ -118,7 +118,7 @@ Even when determining that one reconstruction "coheres better" than another, tha
 
 Stripping away computational romance leaves an austere foundation: an irreducible present field of appearance, projections synthesized within it, and invariances observed across those projections. As argued in [The Scaffolding We Forget](../the-scaffolding-we-forget/), formal scientific models are functional scaffolding, not ontological foundations.
 
-那段广为流传的四维长鹿可视化，恰恰就是这样一种当下合成物。不同个体之所以能对其含义达成共识——共同将其视为动物运动的客观轨迹——源于连续画帧与视觉处理系统之间维持的高度不变性。算法迭代之间的平滑过渡与解剖学上的一致性，让独立的观察者得以登记到彼此强化、察觉不到分歧的投影。这种共振产生了极具说服力的感知稳定性——这与[对象是被稳定化的关系](../objects-are-stabilized-relationships/)中跨观察者的不变关系模式被登记为坚固实体的机制如出一辙——但它并未证明有一头石化的四维巨兽潜伏在超空间里。它是一个由高度不变性搭起结构的形式投影，在切近的当下于诸心智之间产生共鸣。
+那段广为流传的四维长鹿可视化是这样一种当下合成物。不同观者之所以将其视为动物运动的客观轨迹，源于连续画帧与视觉处理系统之间维持的高度不变性。由于算法迭代之间过渡平滑、解剖结构一致，回返的外化痕迹——渲染出的画帧与其他观者的评论——在每位观察者自身的视界内强化其投影，其间没有可察觉的分歧。这种局部登记的共振产生了极具说服力的感知稳定性——正如[对象是被稳定化的关系](../objects-are-stabilized-relationships/)所追溯的，坚实对象是在第一人称边缘经由因果摩擦稳定下来的关系模式，而共享客观性是回返的外化痕迹在每个心智内部对这些模式的强化——但它并未证明有一头石化的四维巨兽潜伏在超空间里。它是一个由高度不变性搭起结构的形式投影，在切近的当下借由回返的公共痕迹得到强化。
 
 ```mermaid
 flowchart TD
@@ -150,7 +150,7 @@ flowchart TD
     style G1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The viral visualization of the four-dimensional deer is precisely such a present synthesis. That disparate individuals concur on its meaning—treating it as an objective trajectory of animal locomotion—stems from the high invariance maintained across successive frames and visual processing systems. Smooth transitions between algorithmic iterations and anatomical consistency allow independent observers to register mutually reinforcing projections without detectable discrepancy. This resonance yields convincing perceptual stability—the same mechanism by which [Objects Are Stabilized Relationships](../objects-are-stabilized-relationships/) registers invariant relational patterns across observers as solid entities—yet it provides no demonstration that a petrified four-dimensional beast lurks in hyperspace. It stands as a formal projection structured by high invariance, resonating across minds in the immediate present.
+The viral visualization of the four-dimensional deer is such a present synthesis. That disparate viewers treat it as an objective trajectory of animal locomotion stems from the high invariance maintained across successive frames and visual processing systems. With smooth transitions between algorithmic iterations and anatomical consistency, returning externalized traces—the rendered frames and other viewers' commentaries—reinforce each observer's projection inside that observer's own horizon without detectable discrepancy. That locally registered resonance yields convincing perceptual stability—just as [Objects Are Stabilized Relationships](../objects-are-stabilized-relationships/) traces solid objects as relational patterns stabilized through causal friction at the first-person edge and shared objectivity as returning externalized traces reinforcing those patterns inside each mind—yet it provides no demonstration that a petrified four-dimensional beast lurks in hyperspace. It stands as a formal projection structured by high invariance, reinforced through returning public traces in the immediate present.
 
 ```mermaid
 flowchart TD
