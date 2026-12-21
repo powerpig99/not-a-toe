@@ -41,3 +41,4 @@ The essays in this part trace the amplification paradox, frontier compounding ve
 - [旁观评论者的倒置 / The Reversal of the Bystander Commentators](../../posts/the-reversal-of-the-bystander-commentators/)
 - [进步的残余与抵抗的反应性 / The Residue of Progress and the Reactivity of Resistance](../../posts/the-residue-of-progress-and-the-reactivity-of-resistance/)
 - [加速替换与形象滞后 / Accelerating Replacement and Image Lag](../../posts/accelerating-replacement-and-image-lag/)
+- [相对速度的指数 / Exponentials at Relative Speeds](../../posts/exponentials-at-relative-speeds/)
