@@ -31,8 +31,8 @@
       },
       "zh": {
         "file": "zh/prior.mp3",
-        "duration": 22.15,
-        "bytes": 133436,
+        "duration": 28.16,
+        "bytes": 169580,
         "text_sha256": "aa9def6ad4a5de88"
       }
     },
@@ -45,8 +45,8 @@
       },
       "zh": {
         "file": "zh/coin.mp3",
-        "duration": 26.88,
-        "bytes": 161948,
+        "duration": 28.0,
+        "bytes": 168572,
         "text_sha256": "0e7c1e13c4ef4dc7"
       }
     },
@@ -59,8 +59,8 @@
       },
       "zh": {
         "file": "zh/image-lag.mp3",
-        "duration": 42.26,
-        "bytes": 254108,
+        "duration": 44.21,
+        "bytes": 265916,
         "text_sha256": "f11fc367b251fa33"
       }
     },
@@ -73,9 +73,9 @@
       },
       "zh": {
         "file": "zh/dimensions.mp3",
-        "duration": 27.0,
-        "bytes": 162668,
-        "text_sha256": "65306b0ef86e36cb"
+        "duration": 35.62,
+        "bytes": 214364,
+        "text_sha256": "c2e272de851072c1"
       }
     },
     "orthogonal": {
@@ -87,8 +87,8 @@
       },
       "zh": {
         "file": "zh/orthogonal.mp3",
-        "duration": 24.46,
-        "bytes": 147404,
+        "duration": 29.98,
+        "bytes": 180524,
         "text_sha256": "1c76595965108462"
       }
     },
@@ -101,8 +101,8 @@
       },
       "zh": {
         "file": "zh/lattice.mp3",
-        "duration": 27.52,
-        "bytes": 165692,
+        "duration": 28.16,
+        "bytes": 169580,
         "text_sha256": "ebce5fe871fe6d8f"
       }
     },
@@ -129,8 +129,8 @@
       },
       "zh": {
         "file": "zh/part-causality.mp3",
-        "duration": 20.16,
-        "bytes": 121628,
+        "duration": 23.2,
+        "bytes": 139772,
         "text_sha256": "7143daf70b6f87e4"
       }
     },
@@ -143,8 +143,8 @@
       },
       "zh": {
         "file": "zh/part-agency-and-freedom.mp3",
-        "duration": 22.81,
-        "bytes": 137468,
+        "duration": 24.64,
+        "bytes": 148412,
         "text_sha256": "16eb49588683ac38"
       }
     },
@@ -157,8 +157,8 @@
       },
       "zh": {
         "file": "zh/part-physics.mp3",
-        "duration": 28.48,
-        "bytes": 171452,
+        "duration": 33.87,
+        "bytes": 203852,
         "text_sha256": "0cc3e801c43db2ef"
       }
     },
@@ -171,8 +171,8 @@
       },
       "zh": {
         "file": "zh/part-mathematics.mp3",
-        "duration": 28.78,
-        "bytes": 173324,
+        "duration": 28.86,
+        "bytes": 173756,
         "text_sha256": "9311306ee9a55d6f"
       }
     },
@@ -185,8 +185,8 @@
       },
       "zh": {
         "file": "zh/part-life-and-statistics.mp3",
-        "duration": 22.91,
-        "bytes": 138044,
+        "duration": 25.62,
+        "bytes": 154316,
         "text_sha256": "b56ee258781778c0"
       }
     },
@@ -199,8 +199,8 @@
       },
       "zh": {
         "file": "zh/part-consciousness.mp3",
-        "duration": 24.48,
-        "bytes": 147548,
+        "duration": 29.11,
+        "bytes": 175196,
         "text_sha256": "d0cc93f1a57387ee"
       }
     },
@@ -213,8 +213,8 @@
       },
       "zh": {
         "file": "zh/part-self-image-and-projection.mp3",
-        "duration": 23.52,
-        "bytes": 141788,
+        "duration": 22.93,
+        "bytes": 138188,
         "text_sha256": "77c2d7587b040362"
       }
     },
@@ -269,9 +269,9 @@
       },
       "zh": {
         "file": "zh/part-economics.mp3",
-        "duration": 24.67,
-        "bytes": 148556,
-        "text_sha256": "e5e6a029f9628d69"
+        "duration": 31.79,
+        "bytes": 191324,
+        "text_sha256": "98f03e9a18aebb6e"
       }
     },
     "part-surplus-and-redistribution": {
@@ -283,9 +283,9 @@
       },
       "zh": {
         "file": "zh/part-surplus-and-redistribution.mp3",
-        "duration": 23.52,
-        "bytes": 141788,
-        "text_sha256": "9e7b453108af1537"
+        "duration": 32.46,
+        "bytes": 195356,
+        "text_sha256": "3c336400a4da2676"
       }
     },
     "part-state-and-collective": {
@@ -297,8 +297,8 @@
       },
       "zh": {
         "file": "zh/part-state-and-collective.mp3",
-        "duration": 26.24,
-        "bytes": 158060,
+        "duration": 33.21,
+        "bytes": 199820,
         "text_sha256": "6520ae2ed631aa9f"
       }
     },
@@ -311,8 +311,8 @@
       },
       "zh": {
         "file": "zh/part-collective-and-ideology.mp3",
-        "duration": 25.44,
-        "bytes": 153308,
+        "duration": 29.12,
+        "bytes": 175340,
         "text_sha256": "852b8aea369b3225"
       }
     },
@@ -325,9 +325,9 @@
       },
       "zh": {
         "file": "zh/part-morality.mp3",
-        "duration": 26.38,
-        "bytes": 158924,
-        "text_sha256": "e934a551047facff"
+        "duration": 27.98,
+        "bytes": 168428,
+        "text_sha256": "8687e06d68302f1a"
       }
     },
     "part-relations-and-empathy": {
@@ -367,9 +367,9 @@
       },
       "zh": {
         "file": "zh/part-knowledge-and-learning.mp3",
-        "duration": 27.27,
-        "bytes": 164252,
-        "text_sha256": "300ed37738296dd6"
+        "duration": 28.62,
+        "bytes": 172316,
+        "text_sha256": "64997318a8323366"
       }
     },
     "part-language-and-expression": {
@@ -381,8 +381,8 @@
       },
       "zh": {
         "file": "zh/part-language-and-expression.mp3",
-        "duration": 26.72,
-        "bytes": 160940,
+        "duration": 28.16,
+        "bytes": 169580,
         "text_sha256": "3780b1550db3f058"
       }
     },
@@ -395,8 +395,8 @@
       },
       "zh": {
         "file": "zh/part-success-and-the-self.mp3",
-        "duration": 23.52,
-        "bytes": 141788,
+        "duration": 25.95,
+        "bytes": 156332,
         "text_sha256": "13d362d74810c50b"
       }
     },

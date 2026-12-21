@@ -14,6 +14,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -40,14 +41,16 @@ ENGINES = {
 }
 
 KOKORO_SPEED = 0.96
-VOXCPM_SEEDS = [7, 11, 13, 17, 23, 29]
+VOXCPM_SEEDS = [7, 11, 13, 17, 23, 29, 31, 37, 41, 43]
 VOXCPM_CFG = 1.75
 VOXCPM_STEPS = 16
-VOXCPM_DEFAULT_STYLE = "(沉静温和的男性旁白，语速偏慢从容，气息柔和自然，像深夜静谧书房中娓娓道来的散文朗读者)"
+VOXCPM_DEFAULT_STYLE = "(低沉温和的男性旁白，语速缓慢从容，吐字舒缓清晰，句间留白停顿，像深夜静谧书房中不紧不慢娓娓道来的散文朗读者)"
 VOXCPM_SLIDE_STYLES = {
     "enter": "(低沉温柔的男性朗诵者，语速缓慢悠长，带着诗意与停顿留白，气息松弛柔和，像在静谧夜色中轻声吟诵散文诗)",
 }
-VOXCPM_F0_RANGE = (80.0, 145.0)
+VOXCPM_F0_RANGE = (80.0, 128.0)
+VOXCPM_CPS_RANGE = (3.00, 3.95)
+VOXCPM_ACT_CPS_RANGE = (4.10, 5.40)
 VOXCPM_LATENIGHT_URL = "https://openbmb.github.io/voxcpm2-demopage/audio/voice_design/vd_scene_latenight.wav"
 VOXCPM_LATENIGHT_SHA256 = "34269f4a7075a87fc5b4c9af6a90f389b95136eaae966a38f3006a0ed5dc5a19"
 
@@ -123,9 +126,9 @@ SCRIPTS = [
         "The Mind can conceive four or more dimensions because awareness already operates beyond low-dimensional maps. "
         "Three-dimensional space and spatialized time are cognitive down-projections constructed to navigate friction. "
         "Mistaking those internal simulations for a sealed block universe standing above the observer is dimensional inversion.",
-        "第一人称在当下的活态现场，是一片敞开的超高维信息基底，属于潜无限：任意瞬间可见的自由度都有限，却随递归区分永不封口。"
-        "心智之所以能构想四维与高维空间，因为感知本身维度更高。"
-        "三维空间与空间化的时间轴，都是心智为穿越摩擦生成的低维导航投影。"
+        "第一人称在当下的活态现场，是一片敞开的超高维信息基底，属于潜无限：任意瞬间可见的自由度都有限，却随递归区分，永不封口。"
+        "心智之所以能构想四维与高维空间，因为感知本身，维度更高。"
+        "三维空间与空间化的时间轴，都是心智为穿越摩擦，生成的低维导航投影。"
         "把这套内部模拟，倒置为凌驾观察者之上的封闭块状宇宙，便陷入了维度倒置。",
     ),
     (
@@ -255,7 +258,7 @@ SCRIPTS = [
         "Their boundary begins when a settled invoice is inverted into a top-down engine, or when uniform rational-choice axioms obscure asymmetric microscopic discovery.",
         "第十一部，追溯价值、市场与经济秩序。"
         "宏观指标与成交价格，汇总已完成的交易，在事后记账、历史对比与局部评估中，都有清晰参考价值。"
-        "它们的不完备，始于把事后账单，倒置为事前总开关，或以统一的理性公设，遮蔽微观心智在信息不对称中的价值生成。",
+        "它们的不完备，始于把事后账单，倒置为事前总开关，或以统一的理性公设，遮蔽微观心智，在信息不对称中的价值生成。",
     ),
     (
         "part-surplus-and-redistribution",
@@ -264,7 +267,7 @@ SCRIPTS = [
         "Their incompleteness sits in a causal reversal: mistaking claims on prior surplus for creation flattens corrective signals, reinforces dependence, and eats tomorrow's seed.",
         "第十二部，剖析剩余、转移与再分配迷思。"
         "财政预算、转移支付与临时缓冲，能在短期内平滑局部冲击，回应可见落差。"
-        "它们的不完备，坐落在因果方向的倒置之上：把对既有剩余的索取权当作创造引擎，会压制纠偏信号、强化依赖循环，最终吃掉明天的种子。",
+        "它们的不完备，坐落在因果方向的倒置之上：把对既有剩余的索取权，当作创造引擎，会压制纠偏信号，强化依赖循环，最终吃掉明天的种子。",
     ),
     (
         "part-state-and-collective",
@@ -291,7 +294,7 @@ SCRIPTS = [
         "Their boundary appears when a local good freezes past its step into a universal command casting hell as its mirror, or when a judge scripts others from a consequence-free balcony.",
         "第十五部，追溯善恶界限与道德账本。"
         "道德规范在熟悉的共同体中作为简写约定，有助于识别偏好聚类、缓冲冲突并维系互信。"
-        "当局部之善越过步点，冻结成强加于人的普遍律令，便将地狱投射为自身的镜像；站在无须担责的阳台高地上替人编写剧本，亦是如此。",
+        "当局部之善越过步点，冻结成强加于人的普遍律令，便将地狱投射为自身的镜像；站在无须担责的阳台高地上，替人编写剧本，亦是如此。",
     ),
     (
         "part-relations-and-empathy",
@@ -318,7 +321,7 @@ SCRIPTS = [
         "Their boundary arrives when warehousing settled answers and standardized rankings replaces live curiosity — the active capacity to re-trace and calibrate inside unfamiliar friction.",
         "第十八部，考察教育建制与活态求知。"
         "学校课程、学科分类与专家建议，整理了前人在特定约束下探得的结论，作为快速定位与检索的索引极为有用。"
-        "但当教育把囤积现成答案、通过标准化排位当成终点，便用对既有痕迹的记忆，替代了在未知摩擦中亲自追溯的活态能力。",
+        "但当教育把囤积现成答案、通过标准化排位当成终点，便用对既有痕迹的记忆，替代了在未知摩擦中，亲自追溯的活态能力。",
     ),
     (
         "part-language-and-expression",
@@ -384,6 +387,64 @@ def probe_duration(path: Path) -> float:
         text=True,
     ).strip()
     return round(float(out), 2)
+
+
+def spoken_char_count(text: str) -> int:
+    return len(re.findall(r"[\u4e00-\u9fffA-Za-z0-9]", text))
+
+
+def measure_audio_tempo(audio_path: Path, text: str, already_mastered: bool = False) -> dict[str, float]:
+    """Measure post-mastering overall CPS and active-speech CPS via ffmpeg silencedetect."""
+    chars = spoken_char_count(text)
+    if already_mastered:
+        dur = probe_duration(audio_path)
+        af = "silencedetect=n=-35dB:d=0.15"
+    else:
+        dur = 0.0
+        af = (
+            "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,"
+            "areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.22,areverse,"
+            "loudnorm=I=-16:TP=-1.5:LRA=11,"
+            "silencedetect=n=-35dB:d=0.15"
+        )
+    proc = subprocess.run(
+        ["ffmpeg", "-i", str(audio_path), "-af", af, "-f", "null", "-"],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+    stderr = proc.stderr
+    if not already_mastered:
+        times = re.findall(r"time=(\d+):(\d+):(\d+\.\d+)", stderr)
+        if times:
+            h, m, s = map(float, times[-1])
+            dur = h * 3600.0 + m * 60.0 + s
+        else:
+            dur = probe_duration(audio_path)
+    sils = [float(x) for x in re.findall(r"silence_duration: ([0-9.]+)", stderr)]
+    sil = sum(sils)
+    act = max(0.1, dur - sil)
+    all_cps = chars / max(0.1, dur)
+    act_cps = chars / act
+    return {
+        "chars": chars,
+        "duration": round(dur, 2),
+        "silence": round(sil, 2),
+        "active": round(act, 2),
+        "all_cps": round(all_cps, 2),
+        "act_cps": round(act_cps, 2),
+    }
+
+
+def tempo_distance(all_cps: float, act_cps: float) -> float:
+    """Zero when inside both target CPS bands; positive penalty otherwise."""
+    def band_dist(val: float, lo: float, hi: float) -> float:
+        if val < lo:
+            return lo - val
+        if val > hi:
+            return val - hi
+        return 0.0
+    return band_dist(all_cps, *VOXCPM_CPS_RANGE) + 0.8 * band_dist(act_cps, *VOXCPM_ACT_CPS_RANGE)
 
 
 def master_to_mp3(dest: Path, wav_path: Path) -> tuple[float, int]:
@@ -497,7 +558,7 @@ def synth_voxcpm_batch(
     style_override: str | None = None,
     scratch_dir: Path | None = None,
 ) -> list[tuple[str, str, float, int, bool]]:
-    """Synthesize Chinese tracks with local VoxCPM2 ref-only cloning + mlx_whisper backcheck + F0 speaker gate."""
+    """Synthesize Chinese tracks with local VoxCPM2 ref-only cloning + mlx_whisper backcheck + F0 & tempo gates."""
     dest_dir = OUT_DIR / "zh"
     dest_dir.mkdir(parents=True, exist_ok=True)
 
@@ -511,7 +572,17 @@ def synth_voxcpm_batch(
         else:
             # Replace Chinese em-dashes with commas for clean VoxCPM2 cadence
             clean_text = text.replace("——", "，")
-            todo.append({"sid": sid, "text": clean_text, "seeds": [VOXCPM_SEEDS[0]], "reports": [], "wavs": [], "f0s": []})
+            todo.append(
+                {
+                    "sid": sid,
+                    "text": clean_text,
+                    "seeds": [VOXCPM_SEEDS[0]],
+                    "reports": [],
+                    "wavs": [],
+                    "f0s": [],
+                    "tempos": [],
+                }
+            )
 
     if not todo:
         return [out_results[sid] for sid, _, _ in jobs if sid in out_results]
@@ -575,13 +646,31 @@ def synth_voxcpm_batch(
                         reply = json.loads(reply_line)
                         if not reply.get("ok"):
                             raise RuntimeError(f"voxcpm worker failed on {item['sid']}: {reply}")
+                        tempo = measure_audio_tempo(wav_path, item["text"], already_mastered=False)
+                        reply["tempo"] = tempo
                         meta_path.write_text(json.dumps(reply), encoding="utf-8")
                         f0 = float(reply.get("f0", 0.0))
-                        print(f"  · took {item['sid']} (seed {seed}, {reply['seconds']:.1f}s, f0={f0:.1f}Hz)", flush=True)
+                        print(
+                            f"  · took {item['sid']} (seed {seed}, {tempo['duration']:.1f}s, "
+                            f"f0={f0:.1f}Hz, cps={tempo['all_cps']:.2f}/{tempo['act_cps']:.2f})",
+                            flush=True,
+                        )
                     else:
-                        f0 = float(json.loads(meta_path.read_text(encoding="utf-8")).get("f0", 130.0)) if meta_path.exists() else 130.0
+                        meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+                        f0 = float(meta.get("f0", 130.0))
+                        tempo = meta.get("tempo")
+                        if not tempo:
+                            tempo = measure_audio_tempo(wav_path, item["text"], already_mastered=False)
+                            meta["tempo"] = tempo
+                            meta_path.write_text(json.dumps(meta), encoding="utf-8")
+                        print(
+                            f"  · cached {item['sid']} (seed {seed}, {tempo['duration']:.1f}s, "
+                            f"f0={f0:.1f}Hz, cps={tempo['all_cps']:.2f}/{tempo['act_cps']:.2f})",
+                            flush=True,
+                        )
                     item["wavs"].append(wav_path)
                     item["f0s"].append(f0)
+                    item["tempos"].append(tempo)
                     check_asks.append({"name": item["sid"], "out": str(wav_path), "text": item["text"]})
 
                 # Run mlx_whisper backcheck if available
@@ -600,11 +689,24 @@ def synth_voxcpm_batch(
 
                 for item, rep in zip(pending, reports):
                     f0 = item["f0s"][-1]
+                    tempo = item["tempos"][-1]
+                    whisper_ok = bool(rep.get("ok", False))
                     f0_ok = VOXCPM_F0_RANGE[0] <= f0 <= VOXCPM_F0_RANGE[1]
+                    all_ok = VOXCPM_CPS_RANGE[0] <= tempo["all_cps"] <= VOXCPM_CPS_RANGE[1]
+                    act_ok = VOXCPM_ACT_CPS_RANGE[0] <= tempo["act_cps"] <= VOXCPM_ACT_CPS_RANGE[1]
+                    rep = dict(rep)
+                    rep["whisper_ok"] = whisper_ok
+                    rep["f0_ok"] = f0_ok
+                    rep["tempo_ok"] = all_ok and act_ok
+                    hard = list(rep.get("hard", []))
                     if not f0_ok:
-                        rep = dict(rep)
-                        rep["ok"] = False
-                        rep["hard"] = list(rep.get("hard", [])) + [f"f0_out_of_range({f0:.1f}Hz)"]
+                        hard.append(f"f0_out_of_range({f0:.1f}Hz)")
+                    if not all_ok:
+                        hard.append(f"all_cps_out_of_range({tempo['all_cps']:.2f})")
+                    if not act_ok:
+                        hard.append(f"act_cps_out_of_range({tempo['act_cps']:.2f})")
+                    rep["hard"] = hard
+                    rep["ok"] = whisper_ok and f0_ok and all_ok and act_ok
                     item["reports"].append(rep)
                     if not rep["ok"] and len(item["seeds"]) < len(VOXCPM_SEEDS):
                         item["seeds"].append(VOXCPM_SEEDS[len(item["seeds"])])
@@ -619,20 +721,33 @@ def synth_voxcpm_batch(
         for item in todo:
             best_idx = next((i for i, r in enumerate(item["reports"]) if r["ok"]), None)
             if best_idx is None:
-                best_idx = max(range(len(item["reports"])), key=lambda i: item["reports"][i].get("sim", 0.0))
+                best_idx = max(
+                    range(len(item["reports"])),
+                    key=lambda i: (
+                        1 if item["reports"][i].get("whisper_ok") else 0,
+                        1 if item["reports"][i].get("f0_ok") else 0,
+                        -tempo_distance(item["tempos"][i]["all_cps"], item["tempos"][i]["act_cps"]),
+                        item["reports"][i].get("sim", 0.0),
+                    ),
+                )
             else:
                 passed += 1
             best_wav = item["wavs"][best_idx]
             best_rep = item["reports"][best_idx]
             best_seed = item["seeds"][best_idx]
             best_f0 = item["f0s"][best_idx]
+            best_t = item["tempos"][best_idx]
             dest = dest_dir / f"{item['sid']}.mp3"
             dur, size = master_to_mp3(dest, best_wav)
             tag = "OK" if best_rep["ok"] else f"BEST(sim={best_rep.get('sim', 0):.2f}: {'; '.join(best_rep.get('hard', []))})"
-            print(f"  ✓ zh/{item['sid']}.mp3 [voxcpm2/{voice_label} s{best_seed} f0={best_f0:.0f}Hz {tag}] ({dur:.2f}s, {size/1024:.0f} KB)", flush=True)
+            print(
+                f"  ✓ zh/{item['sid']}.mp3 [voxcpm2/{voice_label} s{best_seed} f0={best_f0:.0f}Hz "
+                f"cps={best_t['all_cps']:.2f}/{best_t['act_cps']:.2f} {tag}] ({dur:.2f}s, {size/1024:.0f} KB)",
+                flush=True,
+            )
             out_results[item["sid"]] = ("zh", item["sid"], dur, size, True)
 
-        print(f"[voxcpm2/ref] Backcheck + F0 summary: {passed}/{len(todo)} slides passed cleanly.", flush=True)
+        print(f"[voxcpm2/ref] Backcheck + F0 + Tempo summary: {passed}/{len(todo)} slides passed cleanly.", flush=True)
     finally:
         if tmp_ctx is not None:
             tmp_ctx.cleanup()
@@ -659,6 +774,7 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="Regenerate targeted MP3s even if already present and hash-matched")
     parser.add_argument("--sync", action="store_true", help="Regenerate only slides whose script text_sha256 changed or whose MP3 is missing")
     parser.add_argument("--check-sync", action="store_true", help="Read-only check: report slides whose script differs from manifest.json (exit 1 if stale)")
+    parser.add_argument("--check-tempo", action="store_true", help="Read-only check: measure speaking rate (ALL_CPS / ACT_CPS) across targeted ZH MP3s")
     parser.add_argument("--stamp-manifest", action="store_true", help="Stamp current script text_sha256 onto existing manifest.json without regenerating MP3s")
     parser.add_argument("--slides", default="", help="Comma-separated slide IDs to target (default: all slides)")
     parser.add_argument("--lang", choices=["en", "zh", "all"], default="all", help="Which language(s) to regenerate")
@@ -718,6 +834,45 @@ def main() -> None:
             print(f"STALE ({len(stale)}): " + ", ".join(stale), flush=True)
             sys.exit(1)
         print("IN_SYNC: all targeted guide audio tracks match scripts and manifest.", flush=True)
+        return
+
+    if args.check_tempo:
+        print(f"{'SLIDE':<33} {'CH':>3} {'DUR':>6} {'SIL':>5} {'ACT':>5} {'ALL':>5} {'ACT_C':>5}  STATUS", flush=True)
+        print("-" * 78, flush=True)
+        all_vals, act_vals, bad = [], [], []
+        for sid, _en_text, zh_text in SCRIPTS:
+            if sid not in target_ids:
+                continue
+            dest = OUT_DIR / "zh" / f"{sid}.mp3"
+            if not dest.exists():
+                print(f"{sid:<33} MISSING", flush=True)
+                bad.append(sid)
+                continue
+            t = measure_audio_tempo(dest, zh_text, already_mastered=True)
+            all_vals.append(t["all_cps"])
+            act_vals.append(t["act_cps"])
+            all_ok = VOXCPM_CPS_RANGE[0] <= t["all_cps"] <= VOXCPM_CPS_RANGE[1]
+            act_ok = VOXCPM_ACT_CPS_RANGE[0] <= t["act_cps"] <= VOXCPM_ACT_CPS_RANGE[1]
+            status = "OK" if (all_ok and act_ok) else "OUT_OF_BAND"
+            if status != "OK":
+                bad.append(sid)
+            print(
+                f"{sid:<33} {t['chars']:>3} {t['duration']:>6.2f} {t['silence']:>5.2f} "
+                f"{t['active']:>5.2f} {t['all_cps']:>5.2f} {t['act_cps']:>5.2f}  {status}",
+                flush=True,
+            )
+        print("-" * 78, flush=True)
+        if all_vals:
+            print(
+                f"ALL_CPS: {min(all_vals):.2f}..{max(all_vals):.2f} ({max(all_vals)/min(all_vals):.2f}x) | "
+                f"ACT_CPS: {min(act_vals):.2f}..{max(act_vals):.2f} ({max(act_vals)/min(act_vals):.2f}x) | "
+                f"target: ALL {VOXCPM_CPS_RANGE}, ACT {VOXCPM_ACT_CPS_RANGE}",
+                flush=True,
+            )
+        if bad:
+            print(f"OUT_OF_BAND ({len(bad)}): " + ", ".join(bad), flush=True)
+            sys.exit(1)
+        print("TEMPO_OK: all targeted ZH tracks fall inside target speaking-rate bands.", flush=True)
         return
 
     results: list[tuple[str, str, float, int, bool]] = []
