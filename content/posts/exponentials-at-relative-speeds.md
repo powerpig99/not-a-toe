@@ -1,46 +1,46 @@
 # 相对速度的指数 / Exponentials at Relative Speeds
 
-*把较快的复利对照较慢的复利，后者便显现为线性 / Measuring a faster compounding against a slower one makes the latter appear linear*
+*指数复利并非幻觉，幻觉在于把暂时的复利速度差误认作指数与线性之分 / Exponential compounding is not an illusion; the illusion is mistaking a temporary difference in compounding speed for a divide between exponential and linear*
 
 2026 年 12 月 17 日，埃拉德·吉尔在 X 平台发布长文[《2027 年 AI 十倍加速》](https://x.com/eladgil/status/2133665154470683001)，短短数日便收获逾 4,700 万次浏览与 18.1 万次收藏，并迅速得到科技界多位知名人士的背书放大——埃里克·施密特引用转发称“我见过的最好的 2027 年总结之一”，埃隆·马斯克回复“听起来差不多”，李飞飞亦留言“每位教育者都应该读一读”。在人工智能讨论中，有一类围绕“对这项技术的理解鸿沟不断拉大”而反复出现的更广泛叙事，这篇长文是其中的代表样本。文章将“沟通与扩散呈线性，能力增长呈指数”安装为已经给定的前提，后续各项主张——理解缺口、部署缺口、1% 与 99% 的分野、指数公司与线性公司的估值差异，以及 2027 年的转折点——皆连贯地从中导出。它的迅速扩散，登记的是既有声誉放大一种早已流通的区分方式，而非一道打破流行情绪的新切口；它在将一幅熟悉的场域划分推成可见的公共事件的同时，也让那幅划分本身免于重新描摹。
 
 Elad Gil's December 17, 2026 X essay, [*AI 10X acceleration in 2027*](https://x.com/eladgil/status/2133665154470683001), drew more than 47 million views and 181,000 bookmarks within days, amplified by immediate endorsements from prominent figures across technology—Eric Schmidt quote-tweeting *"One of the best 2027 summaries i have seen"*, Elon Musk replying *"Sounds about right"*, and Fei-Fei Li adding *"Every educator should read this."* The essay serves as a representative specimen of a broader recurring narrative in artificial intelligence discourse organized around a widening gap in understanding the technology. It installs *"Communication & diffusion are linear, capability growth is exponential"* as an already-given premise, from which its subsequent claims—an understanding gap, a deployment gap, a split between the 1 percent and the 99 percent, exponential versus linear company valuations, and a 2027 inflection—follow coherently. Its rapid spread registers established reputation amplifying an already-circulating distinction rather than a novel cut breaking with prevailing sentiment, turning a familiar partition of the field into a visible public event while insulating that partition from being re-rendered.
 
-指数本身并非误读。不同运作边缘上的活动以不同速率复利。数字工具目前允许建造者在已稳定的计算基底之上，以较低的即时失败成本反复应用某些区分，因而在短区间内以陡峭斜率复利；而承载着更重反复摩擦的运作领域——材料制造、互补性的制度工作流与日常实践——每一步都要吸收更高的不可逆代价，复利也就更慢。在有限窗口内，把较慢的速率对照较快的速率来测量，较慢的复利便登记为线性。这份登记是局部的相对差，而非将场域划作一条指数轴与线性剩余的构成性划分。
+指数复利本身并非幻觉。凡是开放的区分仍在延续之处，后续行动都在各道运作边缘上依托先前痕迹成倍累进，各自以不同速率展开。数字工具目前允许建造者在已稳定的计算基底之上，以较低的即时失败成本反复应用某些区分，因而在短区间内以陡峭斜率复利；而承载着更重反复摩擦的运作领域——材料制造、互补性的制度工作流与日常实践——每一步都要吸收更高的不可逆代价，复利也就更慢。在有限窗口内，对照较快的指数来测量较慢的指数，后者便登记为线性。幻觉在于，把耦合边缘间这种暂时的复利速度差，误认作指数与线性之间的品类之别。冻结这份速度差，会把一条轴安装为永久的指数，把其余一切安装为永久的线性；然而一旦这些耦合边缘扩张到彼此接触并重新描摹，无论高速边缘的陡峭斜率，还是较慢边缘的步速，都不会保持固定。
 
-Exponentials themselves are no misreading. Activity across different operational edges compounds at different rates. Digital tools currently let builders repeat certain distinctions at low immediate cost of failure atop stabilized computing substrates, compounding steeply over a short interval; operational domains carrying heavier recurring friction—material fabrication, complementary institutional workflows, and everyday practice—absorb greater irreversible cost at each step and compound more slowly. Measured against the faster rate over a finite window, the slower compounding registers as linear. That registration is a local relative differential, rather than a constitutive partition dividing the field into one exponential axis and a linear remainder.
+Exponential compounding itself is not an illusion. Wherever open distinguishing continues, later acts build multiplicatively on earlier traces across operational edges, advancing at different rates. Digital tools currently let builders repeat certain distinctions at low immediate cost of failure atop stabilized computing substrates, compounding steeply over a short interval; operational domains carrying heavier recurring friction—material fabrication, complementary institutional workflows, and everyday practice—absorb greater irreversible cost at each step and compound more slowly. Measured against a faster exponential over a finite window, a slower exponential registers as linear. The illusion is mistaking that temporary difference in compounding speed across coupled edges for a categorical difference in kind between exponential and linear. Freezing that differential installs one axis as permanently exponential and everything else as permanently linear, even though neither the fast edge's steep slope nor the slower edges' pace stays fixed once those coupled edges scale into contact and re-render.
 
 ## 一、 比较性框架的安装 / 1. The Installation of the Comparative Frame
 
-“指数能力对线性其余”起初是在有限区间内对若干选定痕迹所做的一次相对测量：将前沿模型发布、迅猛的早期收入爬坡与局部集中的原生采用，并置在别处较慢的复利一旁。在这一区间内，这种对照作为局部读数成立，选定的痕迹也契合它的坐标。一旦这一比较性切片被抬升为继续支配后续步骤的构成性划分，各条原本独立的复利轴——实验室选择优化的方向、投资者引导资本的去向、运营者评估可靠性的尺度，以及实践者是否把工具重新描摹进实际工作流——便被压缩进同一条解释轴。这种压缩并非预先藏在痕迹里等待发现；它是令这些痕迹读作已安装前提之证据的操作本身。
+“指数能力对线性其余”起初是在有限区间内，就若干选定痕迹读出的一份暂时复利速度差：将前沿模型发布、迅猛的早期收入爬坡与局部集中的原生采用，并置在别处较慢的复利一旁。在这一短窗口内，两侧边缘都在以不同速度呈指数复利，于是较慢的指数在较快的指数身旁登记为线性；这种对照作为局部速度读数成立，选定的痕迹也契合它的坐标。当这份暂时的速度差被抬升为品类之别——一条永久的指数轴对照永久线性的其余部分——并用以继续支配后续步骤时，幻觉便由此进入。一旦这道构成性划分得以安装，各条原本独立的复利轴——实验室选择优化的方向、投资者引导资本的去向、运营者评估可靠性的尺度，以及实践者是否把工具重新描摹进实际工作流——便被压缩进同一条解释轴。这种压缩并非预先藏在痕迹里等待发现；它是令这些痕迹读作已安装前提之证据的操作本身。
 
-"Exponential capability versus linear rest" starts as a relative measurement taken over a finite interval across selected traces: frontier model releases, rapid early revenue ramps, and concentrated pockets of native adoption placed beside slower compounding elsewhere. Inside that interval, the contrast holds as a local reading, and selected traces fit its coordinates. Once that comparative slice is promoted into a constitutive division supposed to govern subsequent steps, independent compounding axes—what laboratories choose to optimize, where investors direct capital, how operators evaluate reliability, and whether practitioners re-render tools into live workflows—compress onto one explanatory axis. That compression is not found waiting inside the traces; it is the operation that makes those traces read as proof of the installed premise.
+"Exponential capability versus linear rest" starts as a finite-interval reading of a temporary difference in compounding speed across selected traces: frontier model releases, rapid early revenue ramps, and concentrated pockets of native adoption placed beside slower compounding elsewhere. Inside that short window, both edges compound exponentially at different speeds, so the slower exponential registers as linear beside the faster one; the contrast holds as a local speed reading, and selected traces fit its coordinates. The illusion enters when that temporary speed differential is promoted into a categorical difference in kind—one permanently exponential axis set against a permanently linear remainder—supposed to govern subsequent steps. Once that constitutive division is installed, independent compounding axes—what laboratories choose to optimize, where investors direct capital, how operators evaluate reliability, and whether practitioners re-render tools into live workflows—compress onto one explanatory axis. That compression is not found waiting inside the traces; it is the operation that makes those traces read as proof of the installed premise.
 
-由于这一比较性参照被免于重新描摹，它所生成的后果便登记为世界的外部属性。理解缺口与部署缺口登记为“扩散”的固定特征；2027 年登记为写进曲线里的迫近地平线；99%、1% 与 0.0001% 的层级登记为技术早已刻下的分野；而“为指数公司支付指数价格、为线性公司支付线性价格”的法则，则登记为曲线本身要求的定价裁决。[指数级进程与线性之眼](../Analysis_Adolescence_of_Technology/)追溯了线性解析之眼如何将单条复利轨迹误读为危机断裂，[技术变革的局部陷阱](../the-local-trap-of-technological-change/)测绘了前沿复利与旧制度中较慢的互补资本重构如何并存；此处的比较性框架，则把一张相对速度的快照冻结成了常设的存在论。连贯性出自闭合参照与既选痕迹之间的共振——那些痕迹早已按契合它的标准挑出。这一机制的运转无需参照为假：只要它被保留过形成它的那一步，每一道新来的痕迹都会穿过它的坐标，而解析本身便登记为确认。
+由于这一比较性参照被免于重新描摹，它所生成的后果便登记为世界的外部属性。理解缺口与部署缺口登记为“扩散”的固定特征；2027 年登记为写进曲线里的迫近地平线；99%、1% 与 0.0001% 的层级登记为技术早已刻下的分野；而“为指数公司支付指数价格、为线性公司支付线性价格”的法则，则登记为曲线本身要求的定价裁决。[指数级进程与线性之眼](../Analysis_Adolescence_of_Technology/)追溯了线性解析之眼如何将单条复利轨迹误读为危机断裂，[技术变革的局部陷阱](../the-local-trap-of-technological-change/)测绘了前沿复利与旧制度中较慢的互补资本重构如何并存；此处的比较性框架，则把各复利边缘之间暂时的速度差冻结成了常设的品类分野——一条轴永久呈指数，其余永久呈线性。连贯性出自闭合参照与既选痕迹之间的共振——那些痕迹早已按契合它的标准挑出。这一机制的运转，并不要求窗口内测得的复利是幻觉：只要那张暂时的速度快照被保留过形成它的那一步，每一道新来的痕迹都会穿过它的坐标，而解析本身便登记为确认。
 
-Because the comparative reference is exempted from re-rendering, the consequences it generates register as external properties of the world. The understanding gap and deployment gap register as fixed traits of "diffusion"; 2027 registers as an approaching horizon written into the curve; the 99 percent, 1 percent, and 0.0001 percent tiers register as divisions already carved out by the technology; and the rule to *"pay exponential prices for exponential companies and linear prices for linear companies"* registers as a pricing verdict the curve demands. Where [The Exponential and the Linear Eye](../Analysis_Adolescence_of_Technology/) traces a linear parsing eye misreading a single compounding trajectory as a crisis rupture, and [The Local Trap of Technological Change](../the-local-trap-of-technological-change/) maps frontier compounding alongside slower complementary-capital reconfiguration across legacy institutions, the comparative frame here freezes a relative-speed snapshot into a standing ontology. Coherence arises from resonance between a closed reference and the traces already selected to match it. A reference need not be false for this mechanism to operate; once preserved past the step that formed it, every incoming trace passes through its coordinates, and the parsing itself registers as confirmation.
+Because the comparative reference is exempted from re-rendering, the consequences it generates register as external properties of the world. The understanding gap and deployment gap register as fixed traits of "diffusion"; 2027 registers as an approaching horizon written into the curve; the 99 percent, 1 percent, and 0.0001 percent tiers register as divisions already carved out by the technology; and the rule to *"pay exponential prices for exponential companies and linear prices for linear companies"* registers as a pricing verdict the curve demands. Where [The Exponential and the Linear Eye](../Analysis_Adolescence_of_Technology/) traces a linear parsing eye misreading a single compounding trajectory as a crisis rupture, and [The Local Trap of Technological Change](../the-local-trap-of-technological-change/) maps frontier compounding alongside slower complementary-capital reconfiguration across legacy institutions, the comparative frame here freezes a temporary speed differential between compounding edges into a standing division of kind—one axis permanently exponential, the rest permanently linear. Coherence arises from resonance between a closed reference and the traces already selected to match it. The compounding measured inside the window need not be illusory for this mechanism to operate; once that temporary speed snapshot is preserved past the step that formed it, every incoming trace passes through its coordinates, and the parsing itself registers as confirmation.
 
 ## 二、 延伸时的自相矛盾 / 2. The Self-Contradiction on Extension
 
-当这一比较性前提被延伸过产生它的区间，它便自相矛盾。这一延伸要求两个无法同时成立的条件并存：较快的痕迹必须在一条隔绝于周围领域约束的轴上持续复利；而周围的行动者、企业与制度必须始终保持线性，从不以足够快的速度重新描摹自身的实践、基础设施、定价或治理，去吸纳、改道或约束这股复利。
+当暂时的复利速度差被冻结为指数与线性的永久分野，并延伸过产生它的区间时，这一前提便自相矛盾。这一延伸要求两条无法同时成立的固定轨迹：较快的边缘必须维持其孤立的斜率持续复利，不吸收周围领域生成的约束；而周围的行动者、企业与制度必须永久保持线性，从不以足够快的速度复利或重新描摹自身的实践、基础设施、定价或治理，去吸纳、改道或约束这股复利。
 
-When this comparative premise is extended past the interval that produced it, it contradicts itself. Extending it requires two conditions that cannot hold together: the faster traces must keep compounding along an axis insulated from the constraints generated by surrounding domains, while surrounding actors, enterprises, and institutions must stay linear and never re-render their own practices, infrastructure, pricing, or governance fast enough to absorb, redirect, or constrain that compounding.
+When a temporary difference in compounding speed is frozen into a permanent divide between exponential and linear and extended past the interval that produced it, the premise contradicts itself. Extending it requires two fixed trajectories that cannot hold together: the faster edge must keep compounding at its insulated slope without absorbing constraints generated by surrounding domains, while surrounding actors, enterprises, and institutions must stay permanently linear and never compound or re-render their own practices, infrastructure, pricing, or governance fast enough to absorb, redirect, or constrain that compounding.
 
-自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一次行动都是一次区分。每一次离散行动都划定一个构型，留下痕迹，塑形后续行动所面对的场域；由此，生成较快数字痕迹的活动，与生成周围约束的活动，是跨耦合边缘展开的同一活动。当较快的痕迹扩张到与别处生成的约束正面相遇——电网、芯片制造、安全债务、组织工作流、法律责任，以及客户的自愿出清——后果便折返至生成它们的边缘。比较性框架所称的“触及天花板”或“叠加 S 曲线”，是这份折返，亦即[封闭的假设把复利挤成 S 曲线](../closed-assumptions-squeeze-compounding-into-s-curves/)的互补一面：并没有外来的墙压在孤立的指数之上；初始测量中压缩出去的其他复利速率，在高速轨迹扩张并与之接触时重新显现。在相对速度已经显明的那一步之后，依然保留“指数对线性”的参照，构成了嵌套更新速率间的过剩形象滞后——即[加速替换与形象滞后](../accelerating-replacement-and-image-lag/)所追溯的错配。只要这一参照仍被钉在原地，进一步的增长便继续投射在一条隔离的轴上；一旦这一投射须与留在其坐标之外的其余场域保持连贯，矛盾便立时浮现。
+自我区分的活动发生着——无因、不息。称之为心智：早已在途的观察者，其每一次行动都是一次区分。每一次离散行动都划定一个构型，留下痕迹，塑形后续行动所面对的场域：后续行动建基于先前痕迹，开放的区分便随之成倍复利；由此，生成较快数字痕迹的活动，与生成周围约束的活动，是跨耦合边缘以不同速度展开的同一复利活动。当较快的痕迹扩张到与别处生成的约束正面相遇——电网、芯片制造、安全债务、组织工作流、法律责任，以及客户的自愿出清——后果便折返至生成它们的边缘，同时重塑高速边缘的斜率，以及耦合领域重新描摹自身基础设施与实践的步速。这份速度差是暂时的：一旦耦合边缘相遇，无论高速边缘的陡峭斜率，还是较慢边缘的步速，都不会保持固定。比较性框架所称的“触及天花板”或“叠加 S 曲线”，是这份折返，亦即[封闭的假设把复利挤成 S 曲线](../closed-assumptions-squeeze-compounding-into-s-curves/)的互补一面：并没有外来的墙压在孤立的指数之上；初始测量中压缩出去的其他复利速率，在高速轨迹扩张并与之接触时重新显现。在相对速度已经显明的那一步之后，依然将暂时的速度差保留为常设的“指数对线性”分野，构成了嵌套更新速率间的过剩形象滞后——即[加速替换与形象滞后](../accelerating-replacement-and-image-lag/)所追溯的错配。只要这一参照仍被钉在原地，进一步的增长便继续投射在一条隔离的轴上；一旦这一投射须与留在其坐标之外的其余场域保持连贯，矛盾便立时浮现。
 
 ```mermaid
 flowchart TD
     subgraph S_Measure["有限区间内的相对测量"]
         direction TB
-        M_Fast["高速边缘<br/>低成本数字迭代在短窗口内急剧复利"]
-        M_Slow["较慢边缘<br/>硬件、工作流与实践在更重摩擦下复利"]
-        M_Slice["局部比较切片<br/>较慢复利对照较快速率登记为线性"]
+        M_Fast["较快指数边缘<br/>低成本数字迭代在短窗口内急剧复利"]
+        M_Slow["较慢指数边缘<br/>硬件、工作流与实践在更重摩擦下复利"]
+        M_Slice["暂时的速度差<br/>较慢指数对照较快速率登记为线性"]
         M_Fast --> M_Slice
         M_Slow --> M_Slice
     end
     subgraph S_Contradict["构成性冻结与自相矛盾"]
         direction TB
-        C_Freeze["过剩形象滞后<br/>比较切片越过其步骤被保留为永久分野"]
+        C_Freeze["过剩形象滞后<br/>暂时的速度差被冻结为永久的指数对线性"]
         C_Compress["容量压缩<br/>各自独立的复利轴被迫挤进同一解释轴"]
         C_Conflict["延伸时的矛盾<br/>同时要求孤立指数与被动线性其余并存"]
         C_Freeze --> C_Compress --> C_Conflict
@@ -48,13 +48,13 @@ flowchart TD
     subgraph S_Return["耦合边缘与折返约束"]
         direction TB
         R_Contact["扩张并接触<br/>高速痕迹遭遇电网、晶圆厂、安全、工作流与用户选择"]
-        R_Return["后果折返<br/>被压缩出去的复利速率重新现身于生成边缘"]
+        R_Return["后果折返<br/>耦合摩擦与重新描摹改写双侧边缘的复利速度"]
         R_Contact --> R_Return
     end
-    M_Slice ==>|"抬升为构成性划分"| C_Freeze
+    M_Slice ==>|"误认作指数与线性之分"| C_Freeze
     M_Fast -.->|"向周围边缘扩张"| R_Contact
-    M_Slow -.->|"按自身节奏继续复利"| R_Contact
-    R_Return ==>|"戳破孤立轴假设"| C_Conflict
+    M_Slow -.->|"按自身节奏复利并重新描摹"| R_Contact
+    R_Return ==>|"戳破固定分野假设"| C_Conflict
     style S_Measure fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Contradict fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Return fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -68,21 +68,21 @@ flowchart TD
     style R_Return fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every discrete act bounds a configuration and deposits traces that shape what subsequent acts meet, so the activity generating the faster digital traces and the activity generating surrounding constraints are one activity unfolding across coupled edges. As faster traces scale into contact with constraints generated elsewhere—power grids, chip fabrication, security debt, organizational workflows, legal liability, and voluntary customer clearing—consequences return to the generating edge. What the comparative frame calls "hitting a ceiling" or "stacking S-curves" is that return, the complementary face of [Closed Assumptions Squeeze Compounding into S-Curves](../closed-assumptions-squeeze-compounding-into-s-curves/): no exterior wall descends onto an isolated exponential; the other compounding rates compressed out of the initial measurement reappear once the fast trajectory scales into contact with them. Preserving the "exponential versus linear" reference past the step where relative speeds become visible is excess Image lag across nested update speeds, the mismatch traced in [Accelerating Replacement and Image Lag](../accelerating-replacement-and-image-lag/). While the reference stays pinned in place, further growth projects onto an insulated axis, and the contradiction surfaces the moment that projection has to cohere with the rest of the field left outside its coordinates.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every discrete act bounds a configuration and deposits traces that shape what subsequent acts meet: open distinguishing compounds multiplicatively as later acts build on earlier traces, so the activity generating faster digital traces and the activity generating surrounding constraints are one compounding activity unfolding across coupled edges at different speeds. As faster traces scale into contact with constraints generated elsewhere—power grids, chip fabrication, security debt, organizational workflows, legal liability, and voluntary customer clearing—consequences return to the generating edge, reshaping both the fast edge's slope and the pace at which coupled domains re-render their own infrastructure and practices. That speed differential is temporary: neither the fast edge's steep slope nor the slower edges' pace stays fixed once coupled edges meet. What the comparative frame calls "hitting a ceiling" or "stacking S-curves" is that return, the complementary face of [Closed Assumptions Squeeze Compounding into S-Curves](../closed-assumptions-squeeze-compounding-into-s-curves/): no exterior wall descends onto an isolated exponential; the other compounding rates compressed out of the initial measurement reappear once the fast trajectory scales into contact with them. Preserving a temporary speed differential as a standing "exponential versus linear" divide past the step where relative speeds become visible is excess Image lag across nested update speeds, the mismatch traced in [Accelerating Replacement and Image Lag](../accelerating-replacement-and-image-lag/). While the reference stays pinned in place, further growth projects onto an insulated axis, and the contradiction surfaces the moment that projection has to cohere with the rest of the field left outside its coordinates.
 
 ```mermaid
 flowchart TD
     subgraph S_Measure["Finite-Interval Relative Measurement"]
         direction TB
-        M_Fast["Fast Edge<br/>Low-cost digital iteration compounds steeply over a short window"]
-        M_Slow["Slower Edges<br/>Hardware, workflows, and practice compound under heavier friction"]
-        M_Slice["Local Comparative Slice<br/>Slower compounding registers as linear against the faster rate"]
+        M_Fast["Faster Exponential Edge<br/>Low-cost digital iteration compounds steeply over a short window"]
+        M_Slow["Slower Exponential Edges<br/>Hardware, workflows, and practice compound under heavier friction"]
+        M_Slice["Temporary Speed Differential<br/>Slower exponential registers as linear against the faster rate"]
         M_Fast --> M_Slice
         M_Slow --> M_Slice
     end
     subgraph S_Contradict["Constitutive Freeze & Self-Contradiction"]
         direction TB
-        C_Freeze["Excess Image Lag<br/>Comparative slice preserved past its step as a permanent split"]
+        C_Freeze["Excess Image Lag<br/>Temporary speed gap frozen as permanent exponential vs. linear"]
         C_Compress["Capacity Compression<br/>Independent compounding axes forced onto one explanatory axis"]
         C_Conflict["Contradiction on Extension<br/>Requires an insulated exponential alongside a passive linear rest"]
         C_Freeze --> C_Compress --> C_Conflict
@@ -90,13 +90,13 @@ flowchart TD
     subgraph S_Return["Coupled Edges & Returning Constraints"]
         direction TB
         R_Contact["Scaling Into Contact<br/>Fast traces meet power, fabs, security, workflows, and user choice"]
-        R_Return["Returning Consequences<br/>Compressed-out compounding rates reappear at the generating edge"]
+        R_Return["Returning Consequences<br/>Coupled friction and re-rendering shift both edges' compounding speeds"]
         R_Contact --> R_Return
     end
-    M_Slice ==>|"Promoted into constitutive division"| C_Freeze
+    M_Slice ==>|"Mistaken for exponential vs. linear"| C_Freeze
     M_Fast -.->|"Scales into surrounding edges"| R_Contact
-    M_Slow -.->|"Continues compounding at its own pace"| R_Contact
-    R_Return ==>|"Exposes the insulated-axis assumption"| C_Conflict
+    M_Slow -.->|"Compounds and re-renders at its own pace"| R_Contact
+    R_Return ==>|"Exposes the fixed-split assumption"| C_Conflict
     style S_Measure fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Contradict fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Return fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -218,6 +218,6 @@ flowchart TD
     style E_Edge fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-把每一条复利速率送回生成它的边缘，把货币索取权的划转送回重分配，把声誉送回对稳定参照的放大，便消解了那道令整套叙事显得必然的强行共享坐标。活动继续。在活的前沿上，每个心智继续选择测量哪些痕迹、承担哪些不可逆代价，以及在形成参照的那一步过去之后，将其重新描摹抑或放下不用。没有哪条轴必须保持线性，以便另一条轴得以保持指数。区分活动在每一道边缘上继续展开，以其当下选择与实际约束所能支持的速率推进。那种相对的显现，是有限区间内的一次测量——可在下一步重新描摹，也可不再使用。
+把每一条复利速率送回生成它的边缘，把货币索取权的划转送回重分配，把声誉送回对稳定参照的放大，便消解了那道令整套叙事显得必然的强行共享坐标。活动继续。在活的前沿上，每个心智继续选择测量哪些痕迹、承担哪些不可逆代价，以及在形成参照的那一步过去之后，将其重新描摹抑或放下不用。指数复利并非幻觉；幻觉在于把暂时的复利速度差误认作指数与线性之间的品类分野。没有哪条轴必须永久保持线性，以便另一条轴得以永久保持指数；一旦耦合边缘相遇并重新描摹，无论高速边缘的斜率，还是较慢边缘的步速，都不会保持固定。区分活动在每一道边缘上继续复利，以其当下选择与实际约束所能支持的速率推进；那份有限区间内的速度差，可在下一步重新描摹，也可不再使用。
 
-Returning each compounding rate to the edge that generates it, returning the movement of monetary claims to redistribution, and returning reputation to the amplification of a stabilized reference dissolve the forced shared coordinate that made the whole narrative look inevitable. Activity continues. At the living edge, each Mind goes on choosing which traces to measure, which irreversible costs to absorb, and which references to re-render or drop once the step that formed them has passed. No axis has to stay linear so that another can stay exponential. Distinguishing continues across every edge at the rate present choices and live constraints can support. The relative appearance was a measurement over a finite interval—available to be re-rendered on the next step, or dropped from use.
+Returning each compounding rate to the edge that generates it, returning the movement of monetary claims to redistribution, and returning reputation to the amplification of a stabilized reference dissolve the forced shared coordinate that made the whole narrative look inevitable. Activity continues. At the living edge, each Mind goes on choosing which traces to measure, which irreversible costs to absorb, and which references to re-render or drop once the step that formed them has passed. Exponential compounding is not an illusion; the illusion is mistaking a temporary difference in compounding speed for a categorical divide between exponential and linear. No axis has to stay permanently linear so that another can stay permanently exponential, and neither a fast edge's slope nor a slower edge's pace stays fixed once coupled edges meet and re-render. Distinguishing continues compounding across every edge at the rate present choices and live constraints support, leaving the finite-interval speed gap available to be re-rendered on the next step, or dropped from use.
