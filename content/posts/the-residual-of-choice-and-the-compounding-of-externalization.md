@@ -46,7 +46,7 @@ Irreducibility and closure name two different operations on this residual. Calli
 
 When a Mind assigns causality to a collective, an environment, a rulebook, or another center, the residual remains unclosed inside the one place where the prior version can be re-rendered. The Mind registers the mismatch yet classifies it as originating elsewhere, so the decision that follows organizes around accommodating the residual—hedging, complying, petitioning, or adding workarounds—rather than revising the premise that collided with altered conditions. The unreduced mismatch stays live in the field and carries forward. Because many Minds execute this outward allocation at once, their unclosed residuals do not stay private. Since Minds meet across horizons through mediated traces, each accommodating decision emits public traces—compliance signals, defensive rules, hedging prices, and appeals to authority—that enter other Minds' horizons as further data, which those Minds in turn classify as external causes demanding further accommodation. Residuals compound across interacting models, turning accumulated refusals to close differences at their origin into successive layers of apparent external necessity.
 
-集体悖论直接从这种复利累积中浮现。宣称的意图、共同的运动与协同的政策，系统性地生出与参与者口头所愿背道而驰的结果，原因在于口头意图瞄准的是外部中心——经济体、机构、舆论气候或敌对派系——而实际起生成作用的那一步，即每个心智内部携带的未闭残余，原封不动地继续运转。每当试图在不认领内部错配的情况下去驾驭外部中心，便把又一条顺应痕迹导回环路，使参与者意欲医治的模式愈发厚重。在制度尺度上，[形式不可闭合与残余的强制复利累积](../formal-unclosability-and-the-forced-compounding-of-residuals/)追溯了把未决个案导回被视作闭合权威的形式之中，如何叠出日益稠密的程序杠杆；[让渡主权的幂律法则](../the-power-law-of-surrendered-agency/)则追溯了大面积外包不确定性如何聚集成引力枢纽。在制度场域与双边场域之下，运行着一套更简朴的跨心智机制：未闭的残余不会因向外分配而消失，而是作为媒介痕迹重新进入其他视界，复利累积为自我强化的必然性。
+集体悖论直接从这种复利累积中浮现。宣称的意图、共同的运动与协同的政策，系统性地生出与参与者口头所愿背道而驰的结果，原因在于口头意图瞄准的是被视作因果中心的外部目标——经济体、机构、舆论气候或敌对派系——而实际起生成作用的那一步，即每个心智内部携带的未闭残余，原封不动地继续运转。每当试图在不认领内部错配的情况下去驾驭那个外部目标，便把又一条顺应痕迹导回环路，使参与者意欲医治的模式愈发厚重。在制度尺度上，[形式不可闭合与残余的强制复利累积](../formal-unclosability-and-the-forced-compounding-of-residuals/)追溯了把未决个案导回被视作闭合权威的形式之中，如何叠出日益稠密的程序杠杆；[让渡主权的幂律法则](../the-power-law-of-surrendered-agency/)则追溯了大面积外包不确定性如何聚集成引力枢纽。在制度场域与双边场域之下，运行着一套更简朴的跨心智机制：未闭的残余不会因向外分配而消失，而是作为媒介痕迹重新进入其他视界，复利累积为自我强化的表面必然性。
 
 ```mermaid
 flowchart TD
@@ -60,10 +60,10 @@ flowchart TD
         direction TB
         E1["向外分配：将错配指派给集体、环境或其他中心"]
         E2["顺应性决定：残余悬而未闭，下一步围绕其顺应调整"]
-        E3["公开媒介痕迹：顺应之举作为外部原因进入其他心智"]
-        E4["集体悖论：累积的拒绝硬化为违背口头意图的必然性"]
+        E3["公开媒介痕迹：顺应之举作为数据进入其他心智，被归类为外部原因"]
+        E4["集体悖论：累积的拒绝登记为违背口头意图的表面必然性"]
         E1 --> E2 --> E3 --> E4
-        E4 -.->|"跨心智喂入新的外部原因"| E1
+        E4 -.->|"喂入被归类为外部原因的痕迹"| E1
     end
     subgraph S_Rec["分支二：认领因果中心（扩展）"]
         direction TB
@@ -89,7 +89,7 @@ flowchart TD
     style R3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Collective paradoxes emerge directly from this compounding. Declared intentions, shared campaigns, and coordinated policies systematically yield outcomes diverging from what participants state they want, because the stated intentions aim at external centers—an economy, an institution, a climate of opinion, a rival faction—while the generative step, the unclosed residual carried inside each Mind, continues operating untouched. Every attempt to steer the external center without reclaiming the internal mismatch routes one more accommodating trace back into the loop, thickening the pattern the participant intends to cure. At the institutional scale, [Formal Unclosability and the Forced Compounding of Residuals](../formal-unclosability-and-the-forced-compounding-of-residuals/) traces how routing undecided cases back into a form held as closed authority builds ever denser procedural leverage, and [The Power-Law of Surrendered Agency](../the-power-law-of-surrendered-agency/) traces how widespread outsourcing of uncertainty aggregates into gravitational hubs. Underneath both institutional and dyadic arenas runs this simpler cross-Mind mechanism: unclosed residuals do not disappear when allocated outward; they re-enter other horizons as mediated traces and compound into self-reinforcing necessity.
+Collective paradoxes emerge directly from this compounding. Declared intentions, shared campaigns, and coordinated policies systematically yield outcomes diverging from what participants state they want, because the stated intentions aim at external targets treated as causal centers—an economy, an institution, a climate of opinion, a rival faction—while the generative step, the unclosed residual carried inside each Mind, continues operating untouched. Every attempt to steer that external target without reclaiming the internal mismatch routes one more accommodating trace back into the loop, thickening the pattern the participant intends to cure. At the institutional scale, [Formal Unclosability and the Forced Compounding of Residuals](../formal-unclosability-and-the-forced-compounding-of-residuals/) traces how routing undecided cases back into a form held as closed authority builds ever denser procedural leverage, and [The Power-Law of Surrendered Agency](../the-power-law-of-surrendered-agency/) traces how widespread outsourcing of uncertainty aggregates into gravitational hubs. Underneath both institutional and dyadic arenas runs this simpler cross-Mind mechanism: unclosed residuals do not disappear when allocated outward; they re-enter other horizons as mediated traces and compound into self-reinforcing apparent necessity.
 
 ```mermaid
 flowchart TD
@@ -103,10 +103,10 @@ flowchart TD
         direction TB
         E1["Outward Allocation: Mismatch assigned to collective, environment, or other center"]
         E2["Accommodating Decision: Residual stays unclosed; next move adapts around it"]
-        E3["Mediated Public Traces: Accommodating acts enter other Minds as external causes"]
-        E4["Collective Paradox: Compounded refusals harden into necessity opposing stated intent"]
+        E3["Mediated Public Traces: Accommodating acts enter other Minds as data classified as external causes"]
+        E4["Collective Paradox: Compounded refusals register as apparent necessity opposing stated intent"]
         E1 --> E2 --> E3 --> E4
-        E4 -.->|"Feeds fresh external causes across Minds"| E1
+        E4 -.->|"Feeds traces classified as external causes"| E1
     end
     subgraph S_Rec["Branch B: Reclaiming the Causal Center (Expansion)"]
         direction TB
@@ -134,9 +134,9 @@ flowchart TD
 
 ## 五、 认领因果中心开启扩展，稀少是统计结果 / 5. Reclaiming the Causal Center Enables Expansion; Rarity Is Statistical
 
-心智辨明残余只能由自身决定来闭合的那一刻，便重新认领了独立变量。在这一转向中，通行的模式——无论是维持均衡、集体叙事，还是层层累积的表面必然性——不再充当要求顺应的外部原因，而成为模型内部的寻常内容，可供抉择与之分歧。把回返的错配认领为自身材料，构成[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的更新回路：陈旧的版本重新渲染，清理旧债的同时发起分歧性的 `+1` 切分，与昨日的安排相撞，生出朝向扩展而非继续顺应的新鲜残余。反复回到这一认领的个体，会在相继回合中不断引入此类分歧。他们的行动沉淀下公开痕迹，使其他心智能够将其登记为新颖之物——新技术、新栖息地、新组织形态或新探究线路——而非既有场域的又一次确认。由于这些痕迹不会立即硬化为外部必然性，它们保持为敞开的材料，一如[共同改变的本源](../the-source-of-shared-change/)所追溯的，供其他心智拾起、改写或略过。创新者、探索者与扩展者并非另一类心智；他们是更一贯地拒绝将残余向外指派，并借由非顺从的抉择将其闭合、从而让延展保持运动的心智。
+心智辨明残余只能由自身决定来闭合的那一刻，便重新认领了独立变量。在这一转向中，通行的模式——无论是维持均衡、集体叙事，还是层层累积的表面必然性——不再充当要求顺应的外部原因，而成为模型内部的寻常内容，可供抉择与之分歧。把回返的错配认领为自身材料，构成[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的更新回路：陈旧的版本重新渲染，清理旧债的同时发起分歧性的 `+1` 切分，与昨日的安排相撞，生出朝向扩展而非继续顺应的新鲜残余。反复回到这一认领的个体，会在相继回合中不断引入此类分歧。他们的行动沉淀下公开痕迹，使其他心智能够将其登记为新颖之物——新技术、新栖息地、新组织形态或新探究线路——而非既有场域的又一次确认。这些痕迹作为媒介残余而非外部必然性进入其他视界，保持为敞开的材料，一如[共同改变的本源](../the-source-of-shared-change/)所追溯的，供其他心智拾起、改写或略过。创新者、探索者与扩展者并非另一类心智；他们是更一贯地拒绝将残余向外指派，并借由非顺从的抉择将其闭合、从而让延展保持运动的心智。
 
-The moment a Mind recognizes that a residual can be closed only by its own decision, it reclaims the independent variable. In that shift, the prevailing pattern—whether a sustaining equilibrium, a collective narrative, or an accumulated stack of apparent necessities—stops functioning as an exterior cause demanding accommodation and becomes ordinary content inside the model, available for a choice that diverges from it. Claiming the returning mismatch as one's own material is the updating circuit traced in [Ownership and Self-Worthiness](../ownership-and-self-worthiness/): the stale version re-renders, clearing the old debt while launching a divergent `+1` cut that clashes with yesterday's arrangement and generates a fresh residual oriented toward expansion rather than further accommodation. Individuals who return to this reclamation repeatedly introduce such divergences across successive rounds. Their acts deposit public traces that other Minds can register as novelty—new techniques, habitats, organizational forms, or lines of inquiry—rather than confirmations of the standing field. Because those traces do not immediately harden into external necessities, they remain open material that other Minds may pick up, adapt, or pass over, as [The Source of Shared Change](../the-source-of-shared-change/) traces. Innovators, explorers, and extenders are not a separate category of Mind; they are the Minds that more consistently refuse to assign the residual outward and, by closing it through non-conforming choices, keep extension in motion.
+The moment a Mind recognizes that a residual can be closed only by its own decision, it reclaims the independent variable. In that shift, the prevailing pattern—whether a sustaining equilibrium, a collective narrative, or an accumulated stack of apparent necessities—stops functioning as an exterior cause demanding accommodation and becomes ordinary content inside the model, available for a choice that diverges from it. Claiming the returning mismatch as one's own material is the updating circuit traced in [Ownership and Self-Worthiness](../ownership-and-self-worthiness/): the stale version re-renders, clearing the old debt while launching a divergent `+1` cut that clashes with yesterday's arrangement and generates a fresh residual oriented toward expansion rather than further accommodation. Individuals who return to this reclamation repeatedly introduce such divergences across successive rounds. Their acts deposit public traces that other Minds can register as novelty—new techniques, habitats, organizational forms, or lines of inquiry—rather than confirmations of the standing field. Entering other horizons as mediated residue rather than external necessity, those traces remain open material that other Minds may pick up, adapt, or pass over, as [The Source of Shared Change](../the-source-of-shared-change/) traces. Innovators, explorers, and extenders are not a separate category of Mind; they are the Minds that more consistently refuse to assign the residual outward and, by closing it through non-conforming choices, keep extension in motion.
 
 此处两条轴线彼此分明。在任一时间切片上，各心智累积的领域技艺与信号提取分辨率分布不均——一如[幂律是正态分布的长期后果](../power-law-is-the-long-term-consequence-of-normal-distribution/)所追溯的，这种不均在长期尺度上相乘复利，便生成厚尾的结果曲线。相比之下，在抉择节点上认领因果中心的结构能力是均匀的：心智结构中没有任何东西阻拦它将眼前的残余视作自身待闭合之物，而非外部给定。稀少的是跨越相继残余的反复返回。由于沿袭熟悉的沟槽即时耗力甚微——即[自我变化的不可还原与自由变量的统计表象](../the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/)所追溯的惯性——大多数抉择序列向外分配因果的频次足够高，使维持性的顺应成为主导状态。从集体层面看，分布立时随之而来：当心智间歇地行使认领，在漫长序列中高度一贯地回归的那一部分，便聚成纤薄的统计尾部，犹如一长串公平硬币投掷中难得出现的单面连串。单面的极端连串不需要另一枚硬币；它是同一组投掷的低概率延续。这一类比有其分明的边界：不同于受固定概率支配的无记忆抛硬币，每一次决定仍是非受迫的第一人称切分，先前痕迹塑形局部的耗力，却不强制下一步。创新者与扩展者所呈现的薄尾，因此是跨越相继残余持续回归的事后统计印记，从不是阻挡任何心智在下一步认领因果中心的事前配额。
 
