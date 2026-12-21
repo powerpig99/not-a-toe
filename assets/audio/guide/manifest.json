@@ -319,15 +319,15 @@
     "part-morality": {
       "en": {
         "file": "en/part-morality.mp3",
-        "duration": 23.72,
-        "bytes": 142940,
-        "text_sha256": "d5da1882ecf47392"
+        "duration": 24.85,
+        "bytes": 149708,
+        "text_sha256": "f14d8df94aac1202"
       },
       "zh": {
         "file": "zh/part-morality.mp3",
-        "duration": 27.98,
-        "bytes": 168428,
-        "text_sha256": "8687e06d68302f1a"
+        "duration": 28.61,
+        "bytes": 172316,
+        "text_sha256": "4a5dd06f8ce8d162"
       }
     },
     "part-relations-and-empathy": {

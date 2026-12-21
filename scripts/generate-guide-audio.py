@@ -291,10 +291,10 @@ SCRIPTS = [
         "part-morality",
         "Part Fifteen traces moral boundaries and the ledger of good and evil. "
         "Moral norms help familiar communities recognize preference clusters, buffer conflict, and sustain baseline trust. "
-        "Their boundary appears when a local good freezes past its step into a universal command casting hell as its mirror, or when a judge scripts others from a consequence-free balcony.",
+        "Their boundary appears when a local good freezes past its step into a universal command casting hell as its mirror, or when a judge scripts others from a balcony insulated from the cost of execution.",
         "第十五部，追溯善恶界限与道德账本。"
         "道德规范在熟悉的共同体中作为简写约定，有助于识别偏好聚类、缓冲冲突并维系互信。"
-        "当局部之善越过步点，冻结成强加于人的普遍律令，便将地狱投射为自身的镜像；站在无须担责的阳台高地上，替人编写剧本，亦是如此。",
+        "当局部之善越过步点，冻结成强加于人的普遍律令，便将地狱投射为自身的镜像；站在与执行代价隔绝的阳台高地上，替人编写剧本，亦是如此。",
     ),
     (
         "part-relations-and-empathy",
