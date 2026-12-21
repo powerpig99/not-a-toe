@@ -96,7 +96,7 @@ flowchart TD
         direction TB
         P1["模型的先前训练筛选其输出承载哪一种建构"]
         P2["读者在自身先在取向之内将某一种建构领会为意义"]
-        P3["沉淀的重叠稳定了共享结构；非同一的先验重新协商每一次领会"]
+        P3["沉淀的重叠稳定了语言边界；非同一的先验重新协商每一次领会"]
         P1 --> P3
         P2 --> P3
     end
@@ -125,7 +125,7 @@ flowchart TD
         direction TB
         P1["Model Prior Training Selects Which Construction Its Output Carries"]
         P2["Reader Takes Up a Construction as Sense from Within Prior Orientation"]
-        P3["Sedimented Overlap Stabilizes Shared Structure; Non-Identical Priors Renegotiate Uptake"]
+        P3["Sedimented Overlap Stabilizes the Boundary; Non-Identical Priors Renegotiate Uptake"]
         P1 --> P3
         P2 --> P3
     end
