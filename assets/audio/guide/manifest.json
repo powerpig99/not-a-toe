@@ -11,15 +11,15 @@
     "cover": {
       "en": {
         "file": "en/cover.mp3",
-        "duration": 21.99,
-        "bytes": 132572,
-        "text_sha256": "beac4be686528c52"
+        "duration": 22.04,
+        "bytes": 132860,
+        "text_sha256": "6b22e5c01988b70d"
       },
       "zh": {
         "file": "zh/cover.mp3",
-        "duration": 26.88,
-        "bytes": 161948,
-        "text_sha256": "c86bcab7a96c0a74"
+        "duration": 27.03,
+        "bytes": 162812,
+        "text_sha256": "4fbe4ad549efbb6d"
       }
     },
     "prior": {
@@ -95,15 +95,15 @@
     "lattice": {
       "en": {
         "file": "en/lattice.mp3",
-        "duration": 24.81,
-        "bytes": 149420,
-        "text_sha256": "de8e1c8a218e24d9"
+        "duration": 25.0,
+        "bytes": 150572,
+        "text_sha256": "296fd950410a8293"
       },
       "zh": {
         "file": "zh/lattice.mp3",
         "duration": 27.52,
         "bytes": 165692,
-        "text_sha256": "59b4f3d3cada81d0"
+        "text_sha256": "ebce5fe871fe6d8f"
       }
     },
     "part-method": {
@@ -123,183 +123,295 @@
     "part-causality": {
       "en": {
         "file": "en/part-causality.mp3",
-        "duration": 23.96,
-        "bytes": 144380,
-        "text_sha256": "5a78775eaf2ac8b7"
+        "duration": 23.81,
+        "bytes": 143516,
+        "text_sha256": "91e87bc64b9b68fe"
       },
       "zh": {
         "file": "zh/part-causality.mp3",
-        "duration": 23.04,
-        "bytes": 138908,
-        "text_sha256": "aad81b7c2efafa71"
+        "duration": 20.16,
+        "bytes": 121628,
+        "text_sha256": "7143daf70b6f87e4"
+      }
+    },
+    "part-agency-and-freedom": {
+      "en": {
+        "file": "en/part-agency-and-freedom.mp3",
+        "duration": 25.96,
+        "bytes": 156332,
+        "text_sha256": "21df6bcc7127bdbb"
+      },
+      "zh": {
+        "file": "zh/part-agency-and-freedom.mp3",
+        "duration": 22.81,
+        "bytes": 137468,
+        "text_sha256": "16eb49588683ac38"
       }
     },
     "part-physics": {
       "en": {
         "file": "en/part-physics.mp3",
-        "duration": 27.71,
-        "bytes": 166844,
-        "text_sha256": "682eab68609d2b97"
+        "duration": 27.63,
+        "bytes": 166412,
+        "text_sha256": "eac5c26247b161f9"
       },
       "zh": {
         "file": "zh/part-physics.mp3",
-        "duration": 26.08,
-        "bytes": 157052,
-        "text_sha256": "649774ad592cbc9c"
+        "duration": 28.48,
+        "bytes": 171452,
+        "text_sha256": "0cc3e801c43db2ef"
       }
     },
     "part-mathematics": {
       "en": {
         "file": "en/part-mathematics.mp3",
-        "duration": 25.45,
-        "bytes": 153308,
-        "text_sha256": "9940408d7c6b5e17"
+        "duration": 25.28,
+        "bytes": 152300,
+        "text_sha256": "d756d145e6fce7ff"
       },
       "zh": {
         "file": "zh/part-mathematics.mp3",
-        "duration": 25.04,
-        "bytes": 150860,
-        "text_sha256": "57ea392f15f27ebe"
+        "duration": 28.78,
+        "bytes": 173324,
+        "text_sha256": "9311306ee9a55d6f"
       }
     },
     "part-life-and-statistics": {
       "en": {
         "file": "en/part-life-and-statistics.mp3",
-        "duration": 25.24,
-        "bytes": 152012,
-        "text_sha256": "dce88a2f968df790"
+        "duration": 25.39,
+        "bytes": 152876,
+        "text_sha256": "1daeba86091af16b"
       },
       "zh": {
         "file": "zh/part-life-and-statistics.mp3",
-        "duration": 26.4,
-        "bytes": 159068,
-        "text_sha256": "86ce0b95dfb3e2f2"
+        "duration": 22.91,
+        "bytes": 138044,
+        "text_sha256": "b56ee258781778c0"
       }
     },
     "part-consciousness": {
       "en": {
         "file": "en/part-consciousness.mp3",
-        "duration": 23.55,
-        "bytes": 141932,
-        "text_sha256": "6594e0fd8355ec80"
+        "duration": 23.43,
+        "bytes": 141212,
+        "text_sha256": "84ec79c15e9343dc"
       },
       "zh": {
         "file": "zh/part-consciousness.mp3",
         "duration": 24.48,
         "bytes": 147548,
-        "text_sha256": "eba90e210aedef4f"
+        "text_sha256": "d0cc93f1a57387ee"
+      }
+    },
+    "part-self-image-and-projection": {
+      "en": {
+        "file": "en/part-self-image-and-projection.mp3",
+        "duration": 22.74,
+        "bytes": 137036,
+        "text_sha256": "7ce7cfdf039a7f9d"
+      },
+      "zh": {
+        "file": "zh/part-self-image-and-projection.mp3",
+        "duration": 23.52,
+        "bytes": 141788,
+        "text_sha256": "77c2d7587b040362"
       }
     },
     "part-intelligence": {
       "en": {
         "file": "en/part-intelligence.mp3",
-        "duration": 26.18,
-        "bytes": 157628,
-        "text_sha256": "6b66ada8cd8df5c2"
+        "duration": 25.92,
+        "bytes": 156188,
+        "text_sha256": "c84f4ff3634856f9"
       },
       "zh": {
         "file": "zh/part-intelligence.mp3",
-        "duration": 26.24,
-        "bytes": 158060,
-        "text_sha256": "eaafbdfa997c8cdd"
+        "duration": 26.46,
+        "bytes": 159356,
+        "text_sha256": "d6c30414a02cd108"
+      }
+    },
+    "part-machine-learning": {
+      "en": {
+        "file": "en/part-machine-learning.mp3",
+        "duration": 26.01,
+        "bytes": 156620,
+        "text_sha256": "ec8ed1b47b7cafa8"
+      },
+      "zh": {
+        "file": "zh/part-machine-learning.mp3",
+        "duration": 30.24,
+        "bytes": 182108,
+        "text_sha256": "158c08aa6771ee62"
+      }
+    },
+    "part-agentic-systems": {
+      "en": {
+        "file": "en/part-agentic-systems.mp3",
+        "duration": 25.81,
+        "bytes": 155468,
+        "text_sha256": "0bcf9363f7067486"
+      },
+      "zh": {
+        "file": "zh/part-agentic-systems.mp3",
+        "duration": 29.12,
+        "bytes": 175340,
+        "text_sha256": "9ac2f2e64d75d9f4"
       }
     },
     "part-economics": {
       "en": {
         "file": "en/part-economics.mp3",
-        "duration": 25.96,
-        "bytes": 156332,
-        "text_sha256": "ad378a29c7437dc7"
+        "duration": 25.15,
+        "bytes": 151580,
+        "text_sha256": "8d2899b80f9b932f"
       },
       "zh": {
         "file": "zh/part-economics.mp3",
+        "duration": 24.67,
+        "bytes": 148556,
+        "text_sha256": "e5e6a029f9628d69"
+      }
+    },
+    "part-surplus-and-redistribution": {
+      "en": {
+        "file": "en/part-surplus-and-redistribution.mp3",
+        "duration": 24.02,
+        "bytes": 144668,
+        "text_sha256": "e6bd9089a93e1d33"
+      },
+      "zh": {
+        "file": "zh/part-surplus-and-redistribution.mp3",
         "duration": 23.52,
         "bytes": 141788,
-        "text_sha256": "2aa1fd9f5f9ab3a8"
+        "text_sha256": "9e7b453108af1537"
       }
     },
     "part-state-and-collective": {
       "en": {
         "file": "en/part-state-and-collective.mp3",
-        "duration": 25.49,
-        "bytes": 153596,
-        "text_sha256": "2da0c590bcd12ed2"
+        "duration": 25.75,
+        "bytes": 155036,
+        "text_sha256": "a8442807988b9f44"
       },
       "zh": {
         "file": "zh/part-state-and-collective.mp3",
-        "duration": 28.7,
-        "bytes": 172748,
-        "text_sha256": "7e195bb06da7aa90"
+        "duration": 26.24,
+        "bytes": 158060,
+        "text_sha256": "6520ae2ed631aa9f"
+      }
+    },
+    "part-collective-and-ideology": {
+      "en": {
+        "file": "en/part-collective-and-ideology.mp3",
+        "duration": 25.64,
+        "bytes": 154460,
+        "text_sha256": "0bc7e524165f173a"
+      },
+      "zh": {
+        "file": "zh/part-collective-and-ideology.mp3",
+        "duration": 25.44,
+        "bytes": 153308,
+        "text_sha256": "852b8aea369b3225"
       }
     },
     "part-morality": {
       "en": {
         "file": "en/part-morality.mp3",
-        "duration": 23.91,
-        "bytes": 144092,
-        "text_sha256": "997a060bcd0b63d4"
+        "duration": 23.72,
+        "bytes": 142940,
+        "text_sha256": "d5da1882ecf47392"
       },
       "zh": {
         "file": "zh/part-morality.mp3",
-        "duration": 30.24,
-        "bytes": 182108,
-        "text_sha256": "d82961578d370f23"
+        "duration": 26.38,
+        "bytes": 158924,
+        "text_sha256": "e934a551047facff"
+      }
+    },
+    "part-relations-and-empathy": {
+      "en": {
+        "file": "en/part-relations-and-empathy.mp3",
+        "duration": 25.02,
+        "bytes": 150716,
+        "text_sha256": "b342a0739390076e"
+      },
+      "zh": {
+        "file": "zh/part-relations-and-empathy.mp3",
+        "duration": 27.52,
+        "bytes": 165692,
+        "text_sha256": "a1bbd11051ccc6ac"
       }
     },
     "part-meaning-and-transcendence": {
       "en": {
         "file": "en/part-meaning-and-transcendence.mp3",
-        "duration": 24.17,
-        "bytes": 145676,
-        "text_sha256": "ff21c74e3928a945"
+        "duration": 24.51,
+        "bytes": 147692,
+        "text_sha256": "022a34fb3e3e83ff"
       },
       "zh": {
         "file": "zh/part-meaning-and-transcendence.mp3",
-        "duration": 25.76,
-        "bytes": 155180,
-        "text_sha256": "e4cc2529b2bb8284"
+        "duration": 27.2,
+        "bytes": 163820,
+        "text_sha256": "cbc361e7876d2c6b"
       }
     },
     "part-knowledge-and-learning": {
       "en": {
         "file": "en/part-knowledge-and-learning.mp3",
-        "duration": 24.51,
-        "bytes": 147692,
-        "text_sha256": "76bdcb9ad1ebdc1b"
+        "duration": 24.64,
+        "bytes": 148412,
+        "text_sha256": "2aa285199b724dc6"
       },
       "zh": {
         "file": "zh/part-knowledge-and-learning.mp3",
-        "duration": 25.1,
-        "bytes": 151148,
-        "text_sha256": "5f6c0224d0c369f6"
+        "duration": 27.27,
+        "bytes": 164252,
+        "text_sha256": "300ed37738296dd6"
+      }
+    },
+    "part-language-and-expression": {
+      "en": {
+        "file": "en/part-language-and-expression.mp3",
+        "duration": 24.06,
+        "bytes": 144956,
+        "text_sha256": "25d4fbc4b5adac78"
+      },
+      "zh": {
+        "file": "zh/part-language-and-expression.mp3",
+        "duration": 26.72,
+        "bytes": 160940,
+        "text_sha256": "3780b1550db3f058"
       }
     },
     "part-success-and-the-self": {
       "en": {
         "file": "en/part-success-and-the-self.mp3",
-        "duration": 24.62,
-        "bytes": 148268,
-        "text_sha256": "55bb5dd391e731c7"
+        "duration": 24.26,
+        "bytes": 146108,
+        "text_sha256": "23680a63cf433f05"
       },
       "zh": {
         "file": "zh/part-success-and-the-self.mp3",
-        "duration": 22.93,
-        "bytes": 138188,
-        "text_sha256": "ef251ec94c8eff3f"
+        "duration": 23.52,
+        "bytes": 141788,
+        "text_sha256": "13d362d74810c50b"
       }
     },
     "part-tools-and-progress": {
       "en": {
         "file": "en/part-tools-and-progress.mp3",
-        "duration": 25.07,
-        "bytes": 151004,
-        "text_sha256": "d95792151b1fc5fc"
+        "duration": 26.15,
+        "bytes": 157484,
+        "text_sha256": "ae6d45c58cff9aa2"
       },
       "zh": {
         "file": "zh/part-tools-and-progress.mp3",
-        "duration": 26.51,
-        "bytes": 159644,
-        "text_sha256": "bf400da27a97fd2f"
+        "duration": 25.87,
+        "bytes": 155900,
+        "text_sha256": "9205b768792b9806"
       }
     },
     "index": {
@@ -319,15 +431,15 @@
     "enter": {
       "en": {
         "file": "en/enter.mp3",
-        "duration": 22.76,
-        "bytes": 137180,
-        "text_sha256": "3dab38e7fdccc012"
+        "duration": 22.85,
+        "bytes": 137756,
+        "text_sha256": "0a564e74e4e43a3c"
       },
       "zh": {
         "file": "zh/enter.mp3",
-        "duration": 33.92,
-        "bytes": 204140,
-        "text_sha256": "d80accf0af719d93"
+        "duration": 33.6,
+        "bytes": 202268,
+        "text_sha256": "6037681139d45400"
       }
     }
   }

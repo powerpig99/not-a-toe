@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Not a ToE — Interactive Guide to the Living Book / 非万物之理 · 活书导览</title>
-  <meta name="description" content="A 23-slide bilingual dynamic introduction to Not a ToE: A Non-Definitive Guide for the Mind. Explore the single prior, image lag, dimensional projections, the orthogonal cut, the live synaptic lattice, all 14 parts, and the searchable Index of Premises.">
+  <meta name="description" content="__GUIDE_OG_DESCRIPTION__">
   <link rel="canonical" href="__CANONICAL_URL__">
   <meta property="og:site_name" content="Not a ToE">
   <meta property="og:title" content="Not a ToE — Interactive Guide to the Living Book / 非万物之理 · 活书导览">
@@ -14,7 +14,7 @@
   <meta property="og:image" content="__SOCIAL_IMAGE_URL__">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Not a ToE — Interactive Guide to the Living Book">
-  <meta name="twitter:description" content="A 23-slide bilingual dynamic tour through the entire Not a ToE Living Book.">
+  <meta name="twitter:description" content="__GUIDE_OG_DESCRIPTION__">
   <meta name="twitter:image" content="__SOCIAL_IMAGE_URL__">
   <link rel="icon" href="__FAVICON_DATA_URI__" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -2296,7 +2296,7 @@
     .pip-rail {
       display: flex;
       align-items: center;
-      gap: 0.28rem;
+      gap: 0.2rem;
       flex-shrink: 0;
     }
 
@@ -2608,7 +2608,7 @@
     <footer class="bottombar">
       <div id="autoplay-bar"></div>
       <div class="slide-meta">
-        <span class="slide-num" id="slide-num">01 / 23</span>
+        <span class="slide-num" id="slide-num">01 / 31</span>
         <span class="slide-label" id="slide-label"></span>
         <span class="narration-time" id="narration-time" aria-live="off"></span>
       </div>
@@ -2653,11 +2653,12 @@
     const BOOK_DATA = __BOOK_DATA_JSON__;
 
     const PARTS_BY_SLUG = new Map((BOOK_DATA.parts || []).map((p) => [p.slug, p]));
-    const PART_COUNT = BOOK_DATA.partCount || (BOOK_DATA.parts ? BOOK_DATA.parts.length : 14);
+    const PART_COUNT = BOOK_DATA.partCount || (BOOK_DATA.parts ? BOOK_DATA.parts.length : 22);
     const BOOK_SURFACES = PART_COUNT + 2; // parts + preface + index-of-premises
     const EN_NUM_WORDS = [
       '', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten',
       'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen', 'Twenty',
+      'Twenty-One', 'Twenty-Two', 'Twenty-Three', 'Twenty-Four', 'Twenty-Five', 'Twenty-Six', 'Twenty-Seven', 'Twenty-Eight', 'Twenty-Nine', 'Thirty',
     ];
     function partWordEn(n) { return EN_NUM_WORDS[n] || String(n); }
     function partWordZh(n) {
@@ -2831,7 +2832,7 @@
     };
 
     /* =========================================================================
-       CURATED PART EXHIBITION SPECS (All 14 Parts in Canonical PART_ORDER)
+       CURATED PART EXHIBITION SPECS (All 22 Parts in Canonical PART_ORDER)
        ========================================================================= */
     const PART_SPECS = {
       method: {
@@ -2852,12 +2853,23 @@
           zh: '在可控的局部系统内，将前因后果整理为清晰的外在传递链条以服务预测与工程。',
         },
         boundary: {
-          en: 'Treating all change as the passive unrolling of prior states, erasing the acting center that initiates cuts and bears consequences.',
-          zh: '将一切变化归结为先存状态的被动推演，抹去划定边界、发起区分并承担后果的行动中心。',
+          en: 'Treating all change as the passive unrolling of prior states, hiding openness inside initial conditions determinism cannot generate.',
+          zh: '将一切变化归结为先存状态的被动推演，把开放性藏进决定论自身无法生成的初始条件。',
+        },
+      },
+      'agency-and-freedom': {
+        surface: 'dark', layout: 'plate-left', accent: '#e08b36', emblem: 'lever',
+        useful: {
+          en: 'Delegation, division of labor, and verification workflows compress complexity and widen execution radius across coordination boundaries.',
+          zh: '委派、分工与验证流程在日常协作中压缩复杂度、划定接口并放大执行半径。',
+        },
+        boundary: {
+          en: 'Mistaking task handoff for transferring causal sovereignty — consequences never leave the center that bears them; the feedback loop only thins.',
+          zh: '把任务移交误作因果主权的转移——后果从未离开承受它的中心，改变的只是反馈回路被拉长与稀释。',
         },
       },
       physics: {
-        surface: 'dark', layout: 'plate-left', accent: '#4f9cf0', emblem: 'hypercube',
+        surface: 'light', layout: 'plate-right', accent: '#2563eb', emblem: 'hypercube',
         useful: {
           en: 'Charting reliable patterns stabilized inside recurring friction and reinforced through returning public traces — indispensable for engineering, orbits, and controlled inquiry.',
           zh: '记录经反复摩擦而稳定、并由回返的公共痕迹强化的宏观模式，在工程建造、轨道计算与受控实验中无可替代。',
@@ -2868,7 +2880,7 @@
         },
       },
       mathematics: {
-        surface: 'light', layout: 'plate-right', accent: '#a86c1c', emblem: 'godel',
+        surface: 'dark', layout: 'panorama-top', accent: '#d6a449', emblem: 'godel',
         useful: {
           en: 'Unambiguous deduction, proof, and computation once axioms and inference rules are provisionally fixed.',
           zh: '在公理与推理规则暂时固定之后，提供无歧义的符号推演、证明与计算骨架。',
@@ -2879,7 +2891,7 @@
         },
       },
       'life-and-statistics': {
-        surface: 'dark', layout: 'panorama-top', accent: '#48b885', emblem: 'gaussian',
+        surface: 'light', layout: 'plate-left', accent: '#2a8f63', emblem: 'gaussian',
         useful: {
           en: 'Extracting macro regularities across large populations for public health, actuarial risk, and trend monitoring.',
           zh: '借由抽样与分布提取大样本共性，在公共卫生、风险精算与群体趋势监测中极为有效。',
@@ -2890,7 +2902,7 @@
         },
       },
       consciousness: {
-        surface: 'dark', layout: 'plate-left', accent: '#a480f2', emblem: 'iris',
+        surface: 'dark', layout: 'plate-right', accent: '#a480f2', emblem: 'iris',
         useful: {
           en: 'Mapping neural correlates, clinical diagnostics, and third-person behavioral patterns across brain-body interfaces.',
           zh: '通过第三人称可观测信号与神经相关物，绘制临床诊断与行为建模的局部图谱。',
@@ -2900,8 +2912,19 @@
           zh: '试图用无主体的第三人称数据拼凑体验——忽略了一切“客观记录”都已在第一人称觉知中登记。',
         },
       },
+      'self-image-and-projection': {
+        surface: 'light', layout: 'panorama-top', accent: '#c05621', emblem: 'prism',
+        useful: {
+          en: 'Retaining a provisional self-image as a reference point to gauge heading, detect drift, and calibrate action across change.',
+          zh: '保留临时的自我形象作为参照，在持续变化中辨识方向、衡量偏移并校准行动。',
+        },
+        boundary: {
+          en: 'Exempting a defended portrait from re-rendering — thickening Image lag until one’s own choices arrive back as alien external fate.',
+          zh: '把护卫中的肖像豁免于重绘，使形象滞后不断增厚，直至自身选择投影成迎面压来的命运。',
+        },
+      },
       intelligence: {
-        surface: 'light', layout: 'plate-right', accent: '#2563eb', emblem: 'mirror',
+        surface: 'dark', layout: 'plate-left', accent: '#4f9cf0', emblem: 'mirror',
         useful: {
           en: 'Compressing human symbolic traces into immense levers for retrieval, synthesis, transformation, and execution.',
           zh: '对人类留下的符号痕迹进行压缩与条件采样，成为强大的模式检索、变换与执行杠杆。',
@@ -2911,19 +2934,52 @@
           zh: '把流畅的条件采样误认作第二重发起主体，将智能的表达倒置为能自行生发意图并承受后果的源头。',
         },
       },
-      economics: {
-        surface: 'dark', layout: 'panorama-top', accent: '#d48c46', emblem: 'wave',
+      'machine-learning': {
+        surface: 'light', layout: 'plate-right', accent: '#0d7a8a', emblem: 'gridcut',
         useful: {
-          en: 'Tallying completed transactions, historical accounting, and bounded policy comparison via aggregate metrics.',
-          zh: '借由宏观指标汇总已完成交易，在事后记账、历史对比与局部评估中具有清晰参考价值。',
+          en: 'Tokenization, weight matrices, attention routing, and gradient descent compress rich statistical representations across symbolic corpora.',
+          zh: '分词、权重矩阵、注意力路由与梯度下降在规模化语料上压缩出高密度表征，带来极强的工程效能。',
         },
         boundary: {
-          en: 'Inverting a settled invoice into a top-down engine — treating lagged summaries as levers that override microscopic choices at the edge.',
-          zh: '把事后结算的账单倒置为事前驱动经济的总开关，无视价值扎根于微观心智在未知边缘的自负盈亏。',
+          en: 'Freezing the cut into static tokens before expression unfolds, scoring loss on surface shadows, and crediting human loops to model weights.',
+          zh: '在表达展开前固化词元、在表层影子上计分损失，并把人类自我强化回路记作模型自主学得的能力。',
+        },
+      },
+      'agentic-systems': {
+        surface: 'dark', layout: 'panorama-top', accent: '#2ec4b6', emblem: 'cortex',
+        useful: {
+          en: 'Codebases, CLI stacks, harnesses, and modular skill loops externalize prior distinctions into durable, executable memory.',
+          zh: '代码库、命令行、脚手架与模块化技能回路将既有区分外化为可执行、可复用的持久记忆。',
+        },
+        boundary: {
+          en: 'Treating standing context pools or multi-agent pipelines as autonomous peers that can self-verify without a human outer loop.',
+          zh: '把常驻共享语境池或多智能体流转误作能自行验证的自主同侪，忘却人类外环才是因果锚点。',
+        },
+      },
+      economics: {
+        surface: 'light', layout: 'plate-left', accent: '#b87228', emblem: 'wave',
+        useful: {
+          en: 'Tallying completed transactions, historical accounting, and bounded valuation via macro indices and price records.',
+          zh: '借由宏观指标与成交记录汇总已完成交易，在事后记账、历史对比与局部评估中具有清晰参考价值。',
+        },
+        boundary: {
+          en: 'Inverting a settled invoice into a top-down engine or forcing uniform rational-choice axioms over asymmetric microscopic discovery.',
+          zh: '把事后账单倒置为事前总开关，或以齐一理性公设遮蔽微观心智在信息不对称中的价值生成。',
+        },
+      },
+      'surplus-and-redistribution': {
+        surface: 'dark', layout: 'plate-right', accent: '#d98a36', emblem: 'seed',
+        useful: {
+          en: 'Budgets, transfers, and temporary cushions can smooth short-term shocks and answer visible local shortfalls.',
+          zh: '财政预算、转移支付与临时缓冲可在短期内平滑局部冲击并回应可见落差。',
+        },
+        boundary: {
+          en: 'Mistaking claims on prior surplus for creation itself — flattening corrective signals, reinforcing dependence, and eating tomorrow’s seed.',
+          zh: '把对既有剩余的索取权当作创造引擎，压制纠偏信号、强化依赖循环，最终吃掉明天的种子。',
         },
       },
       'state-and-collective': {
-        surface: 'light', layout: 'plate-left', accent: '#c0392b', emblem: 'handshake',
+        surface: 'light', layout: 'panorama-top', accent: '#c0392b', emblem: 'handshake',
         useful: {
           en: 'Coordinating expectations, lowering transaction friction, and marking shared contractual boundaries across individuals.',
           zh: '作为跨个体的协调约定，降低交易摩擦、稳定预期并划定公共契约边界。',
@@ -2933,19 +2989,41 @@
           zh: '把协调约定实体化为自有意志的巨灵——忘却权威依托于交出判断与认领号令权的镜像握手。',
         },
       },
+      'collective-and-ideology': {
+        surface: 'dark', layout: 'plate-left', accent: '#e06449', emblem: 'stamp',
+        useful: {
+          en: 'Collective labels and historical narratives offer coarse shorthand for recognizing recurring behavior clusters and shared expectations.',
+          zh: '集体标签与历史叙事在粗粒度沟通中充当快捷简写，便于指认反复出现的行为聚类。',
+        },
+        boundary: {
+          en: 'Reifying slogans, utopias, or shared-humanity formulas into agents prior to individuals — filing living lives as ideological evidence.',
+          zh: '将口号、乌托邦或共同人性实体化为先于个体的主体，把鲜活的个体归档为意识形态证据。',
+        },
+      },
       morality: {
-        surface: 'dark', layout: 'plate-right', accent: '#e05a5a', emblem: 'horizon',
+        surface: 'light', layout: 'plate-right', accent: '#b83b3b', emblem: 'horizon',
         useful: {
           en: 'Acting as shorthand conventions in familiar communities to recognize preference clusters, buffer conflict, and sustain trust.',
           zh: '在熟悉的共同体中作为简写约定，识别偏好聚类、缓冲冲突并维系互信。',
         },
         boundary: {
-          en: 'Freezing a local good into a universal command that casts hell as its mirror, or elevating empathic projection above first-person self-defense.',
-          zh: '将局部之“善”越过步点冻结成不容商议的普遍律令，或将共情推断抬高到第一人称自卫之上。',
+          en: 'Freezing a local good into a universal command casting hell as its mirror, or scripting others from a consequence-free balcony.',
+          zh: '将局部之“善”越过步点冻结成强加于人的普遍律令，或站在不承受后果的阳台高地上替他人编写剧本。',
+        },
+      },
+      'relations-and-empathy': {
+        surface: 'dark', layout: 'panorama-top', accent: '#e27d60', emblem: 'twofold',
+        useful: {
+          en: 'Intimate bonds, parenting, mentorship, and honest support nourish discrete minds through clear boundaries and living example.',
+          zh: '亲密关系、育儿陪伴与真诚支持以清晰边界与活生生的示范滋养彼此。',
+        },
+        boundary: {
+          en: 'Presuming a shared interior — elevating empathy above self-defense, solving the child instead of growing the solver, or sealing exit into obligation.',
+          zh: '预设跨心智的共享内部——将共情置于自卫之上、替代孩子解题，或把自主联结封死为义务囚笼。',
         },
       },
       'meaning-and-transcendence': {
-        surface: 'dark', layout: 'panorama-top', accent: '#d6ae5c', emblem: 'gate',
+        surface: 'dark', layout: 'plate-left', accent: '#d6ae5c', emblem: 'gate',
         useful: {
           en: 'Offering symbolic language that helps human minds face finitude, solitude, and the unknown while loosening everyday fixations.',
           zh: '以象征语言记录心智直面有限性、孤独与未知的历程，在日常执念处提供松动与慰藉。',
@@ -2956,7 +3034,7 @@
         },
       },
       'knowledge-and-learning': {
-        surface: 'light', layout: 'plate-left', accent: '#3b5bdb', emblem: 'spiral',
+        surface: 'light', layout: 'plate-right', accent: '#3b5bdb', emblem: 'spiral',
         useful: {
           en: 'Indexing conclusions forged under earlier constraints so newcomers can orient themselves and retrieve prior traces rapidly.',
           zh: '将前人在特定历史约束下探得的结论整理成册，作为快速定位与检索既有痕迹的索引。',
@@ -2966,8 +3044,19 @@
           zh: '将制度记分卡与现成结论的仓库视作理解本身，用对既有痕迹的记忆替代在未知摩擦中亲自重溯的活态能力。',
         },
       },
+      'language-and-expression': {
+        surface: 'dark', layout: 'panorama-top', accent: '#689bf2', emblem: 'lens',
+        useful: {
+          en: 'Words, analogies, texts, and critique leave circulating public traces that let discrete minds intersect across space and time.',
+          zh: '语词、类比、写作与批评留下可流通的公开痕迹，让离散心智得以跨时空相交。',
+        },
+        boundary: {
+          en: 'The delusion of lossless transmission — presuming airtight prose can carry meaning across minds without each reader re-tracing it anew.',
+          zh: '无损传递的妄念——以为严密文本能跨过心智边界直接装入对方理解，而无须读者各自重新追溯。',
+        },
+      },
       'success-and-the-self': {
-        surface: 'dark', layout: 'plate-right', accent: '#d97757', emblem: 'orbit',
+        surface: 'light', layout: 'plate-left', accent: '#c95c38', emblem: 'orbit',
         useful: {
           en: 'Distilling biographical retrospectives and case histories into local heuristics when surveying how past paths unfolded.',
           zh: '梳理历史案例与传记复盘，为审视过往路径提供局部启发与经验参考。',
@@ -2980,12 +3069,12 @@
       'tools-and-progress': {
         surface: 'dark', layout: 'panorama-top', accent: '#3cb982', emblem: 'helm',
         useful: {
-          en: 'Compressing the cost of retrieval, computation, and execution from stone tools to agent harnesses, widening the radius of action.',
-          zh: '从石器到算力与智能体框架，不断压缩检索与执行成本，拓展心智的行动半径。',
+          en: 'Compressing the cost of retrieval, computation, and execution from stone tools to compute storms, widening the radius of action.',
+          zh: '从石器、印刷术到算力风暴，不断压缩检索与执行成本，拓展心智的行动半径。',
         },
         boundary: {
-          en: 'Assuming cheaper execution or larger externalized memory stores can proxy first-person judgment — mistaking stored traces for the living mind.',
-          zh: '以为更廉价的执行或更庞大的外部记忆能代理第一人称裁决，错把存储痕迹当成正在探路的活态心智。',
+          en: 'Reading technological change as an autonomous outside force — forgetting that technology is the residual of human self-modification.',
+          zh: '把技术变革读作凌驾于人之上的独立外力，忘却技术只是人类自我修改与复利的残差。',
         },
       },
     };
@@ -2993,33 +3082,49 @@
     const PART_SHORT = {
       method: { en: 'Method', zh: '序·方法' },
       causality: { en: 'Causality', zh: '一·因果' },
-      physics: { en: 'Physics', zh: '二·物理' },
-      mathematics: { en: 'Math & Logic', zh: '三·数学' },
-      'life-and-statistics': { en: 'Life & Stats', zh: '四·生命统计' },
-      consciousness: { en: 'Consciousness', zh: '五·意识' },
-      intelligence: { en: 'Intelligence', zh: '六·智能' },
-      economics: { en: 'Economics', zh: '七·经济' },
-      'state-and-collective': { en: 'State & Power', zh: '八·国家集体' },
-      morality: { en: 'Morality', zh: '九·善恶共情' },
-      'meaning-and-transcendence': { en: 'Meaning', zh: '十·意义超越' },
-      'knowledge-and-learning': { en: 'Learning', zh: '十一·知识探索' },
-      'success-and-the-self': { en: 'Success & Self', zh: '十二·成功重塑' },
-      'tools-and-progress': { en: 'Tools & Craft', zh: '十三·工具演进' },
+      'agency-and-freedom': { en: 'Agency', zh: '二·自由能动' },
+      physics: { en: 'Physics', zh: '三·物理' },
+      mathematics: { en: 'Math & Logic', zh: '四·数学' },
+      'life-and-statistics': { en: 'Life & Stats', zh: '五·生命统计' },
+      consciousness: { en: 'Consciousness', zh: '六·意识' },
+      'self-image-and-projection': { en: 'Self-Image', zh: '七·自我形象' },
+      intelligence: { en: 'Intelligence', zh: '八·智能神话' },
+      'machine-learning': { en: 'ML & Cuts', zh: '九·机器学习' },
+      'agentic-systems': { en: 'Agents', zh: '十·智能体' },
+      economics: { en: 'Markets', zh: '十一·经济' },
+      'surplus-and-redistribution': { en: 'Surplus', zh: '十二·剩余转移' },
+      'state-and-collective': { en: 'State & Power', zh: '十三·国家权力' },
+      'collective-and-ideology': { en: 'Collective', zh: '十四·集体意识' },
+      morality: { en: 'Morality', zh: '十五·善恶账本' },
+      'relations-and-empathy': { en: 'Relations', zh: '十六·关系共情' },
+      'meaning-and-transcendence': { en: 'Meaning', zh: '十七·意义超越' },
+      'knowledge-and-learning': { en: 'Learning', zh: '十八·教育求知' },
+      'language-and-expression': { en: 'Language', zh: '十九·语言传递' },
+      'success-and-the-self': { en: 'Success', zh: '二十·成功复利' },
+      'tools-and-progress': { en: 'Tools', zh: '二十一·工具' },
     };
 
     const PART_LAB_TITLES = {
       method: { en: 'Scaffold vs. Closed Dome', zh: '脚手架与封闭穹顶' },
       causality: { en: 'External Chain vs. Initiating Center', zh: '外在链条与行动中心' },
+      'agency-and-freedom': { en: 'Delegated Gate vs. Sovereign Origin', zh: '委托关卡与原点掌舵' },
       physics: { en: 'Measurement Slit vs. Unfolding Wave', zh: '测量记录与未发生现实' },
       mathematics: { en: 'Formal Frame & Self-Reference', zh: '形式框架与自指越界' },
       'life-and-statistics': { en: 'Population Mean vs. Living Turn', zh: '群体均值与活态个体' },
       consciousness: { en: 'Inside the First-Person Aperture', zh: '第一人称视界之内' },
+      'self-image-and-projection': { en: 'Live Reference vs. Defended Shell', zh: '动态参照与刚性肖像' },
       intelligence: { en: 'Living Source vs. Conditional Mirror', zh: '活态源头与条件镜像' },
+      'machine-learning': { en: 'Static Token Grid vs. Live Fold', zh: '冻结词元与动态折叠' },
+      'agentic-systems': { en: 'Externalized Memory & Human Outer Loop', zh: '外化记忆与人类外环' },
       economics: { en: 'Live Edge Trades vs. Lagged Invoice', zh: '微观交易与滞后账单' },
+      'surplus-and-redistribution': { en: 'Cultivation Surplus vs. Extraction Loop', zh: '栽培剩余与提取循环' },
       'state-and-collective': { en: 'Mirror Handshake & Phantom Crown', zh: '镜像握手与巨灵幻影' },
+      'collective-and-ideology': { en: 'Living Field vs. Utopia Stamp', zh: '个体痕迹场与乌托邦印章' },
       morality: { en: 'Local Trust vs. Universal Shadow', zh: '局部互信与镜像地狱' },
+      'relations-and-empathy': { en: 'Discrete Centers vs. Sealed Cage', zh: '清晰边界与共依附囚笼' },
       'meaning-and-transcendence': { en: 'Open Threshold vs. Distant Projection', zh: '敞开门槛与向外投射' },
       'knowledge-and-learning': { en: 'Settled Shelf vs. Live Spiral', zh: '既有索引与活态螺旋' },
+      'language-and-expression': { en: 'Thin Surface vs. Lossless Pipe', zh: '共鸣薄面与无损管道' },
       'success-and-the-self': { en: 'Trial-and-Error vs. Linear Formula', zh: '试错路径与事后直线' },
       'tools-and-progress': { en: 'Leverage Radius & Sovereign Helm', zh: '杠杆半径与主权掌舵' },
     };
@@ -3055,6 +3160,14 @@
         spiral: `<path d="M24 24 m0 -2 a2 2 0 1 1 -2 2 a5 5 0 1 1 5 5 a9 9 0 1 1 -9 -9 a14 14 0 1 1 14 14" ${s}/><circle cx="38" cy="30" r="2.2" fill="currentColor" class="svg-pulse"/>`,
         orbit: `<ellipse cx="24" cy="25" rx="15" ry="7" ${s} opacity="0.45"/><path d="M14 27 Q24 22 39 9" ${s}/><circle cx="39" cy="9" r="2.4" fill="currentColor" class="svg-pulse"/>`,
         helm: `<g class="svg-spin"><circle cx="24" cy="24" r="11" ${s}/><line x1="24" y1="6" x2="24" y2="42" ${s} opacity="0.6"/><line x1="6" y1="24" x2="42" y2="24" ${s} opacity="0.6"/></g><circle cx="24" cy="24" r="3" fill="currentColor"/>`,
+        lever: `<line x1="8" y1="32" x2="40" y2="16" ${s}/><polygon points="24,24 19,37 29,37" ${s} opacity="0.6"/><circle cx="11" cy="30.5" r="2.4" fill="currentColor" class="svg-pulse"/>`,
+        prism: `<polygon points="24,7 41,37 7,37" ${s} opacity="0.65"/><polygon points="24,15 34,33 14,33" ${s}/><circle cx="24" cy="26" r="2.2" fill="currentColor" class="svg-pulse"/>`,
+        gridcut: `<rect x="8" y="10" width="32" height="28" ${s} opacity="0.45"/><line x1="18.6" y1="10" x2="18.6" y2="38" ${s} opacity="0.45"/><line x1="29.3" y1="10" x2="29.3" y2="38" ${s} opacity="0.45"/><path d="M6 34 Q24 14 42 12" ${s}/><circle cx="40" cy="12.5" r="2.3" fill="currentColor" class="svg-pulse"/>`,
+        cortex: `<circle cx="24" cy="24" r="15" ${s} stroke-dasharray="3 3" opacity="0.55"/><rect x="16" y="16" width="16" height="16" ${s}/><circle cx="24" cy="9" r="2.3" fill="currentColor" class="svg-pulse"/>`,
+        seed: `<path d="M24 39 L24 17" ${s}/><path d="M24 27 Q14 23 13 13 Q23 15 24 25" ${s}/><path d="M24 24 Q34 20 35 10 Q25 12 24 22" ${s} opacity="0.65"/><circle cx="24" cy="39" r="2.4" fill="currentColor" class="svg-pulse"/>`,
+        stamp: `<rect x="10" y="10" width="28" height="28" ${s} stroke-dasharray="3 3" opacity="0.5"/><line x1="15" y1="24" x2="33" y2="24" ${s} opacity="0.5"/><path d="M24 38 L24 6 M19 11 L24 6 L29 11" ${s}/><circle cx="24" cy="24" r="2.2" fill="currentColor" class="svg-pulse"/>`,
+        twofold: `<circle cx="15" cy="24" r="9.5" ${s}/><circle cx="33" cy="24" r="9.5" ${s}/><line x1="24" y1="9" x2="24" y2="39" ${s} stroke-dasharray="2 3" opacity="0.6"/><circle cx="15" cy="24" r="2" fill="currentColor" class="svg-pulse"/><circle cx="33" cy="24" r="2" fill="currentColor" class="svg-pulse"/>`,
+        lens: `<line x1="24" y1="7" x2="24" y2="41" ${s}/><path d="M8 14 Q17 24 24 24 Q17 24 8 34" ${s} opacity="0.65"/><path d="M40 14 Q31 24 24 24 Q31 24 40 34" ${s} opacity="0.65"/><circle cx="24" cy="24" r="2.4" fill="currentColor" class="svg-pulse"/>`,
       };
       return `<svg viewBox="0 0 48 48" aria-hidden="true">${shapes[kind] || shapes.orthogonal}</svg>`;
     }
@@ -4620,7 +4733,7 @@
           ambCtx.stroke();
         });
         const parts = BOOK_DATA.parts || [];
-        const count = parts.length || 14;
+        const count = parts.length || 22;
         const ptr = state.enterPointer;
         const orbPts = [];
         for (let i = 0; i < count; i++) {
@@ -5855,8 +5968,8 @@
       }
 
       const cx = w * 0.5;
-      const cy = h * 0.48;
-      const R = Math.min(w * 0.34, h * 0.36);
+      const cy = h * 0.49;
+      const R = Math.min(w * 0.29, h * 0.35);
 
       // Subtle outer orbital hairlines
       ctx.strokeStyle = 'rgba(244, 240, 232, 0.08)';
@@ -5965,27 +6078,27 @@
         ctx.globalAlpha = 1;
       }
 
-      // Draw 14 Part nodes + crisp radial domain labels
+      // Draw Part nodes + crisp radial domain labels
       nodes.forEach((n) => {
         const isHov = hov === n.i;
-        const r = (4.2 + Math.sqrt(n.p.count) * 0.85) * s;
+        const r = (3.4 + Math.sqrt(n.p.count) * 0.7) * s;
         ctx.fillStyle = isHov ? n.accent : '#09090b';
         ctx.strokeStyle = n.accent;
-        ctx.lineWidth = (isHov ? 2.4 : 1.5) * s;
+        ctx.lineWidth = (isHov ? 2.2 : 1.4) * s;
         ctx.beginPath();
         ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
         ctx.fill();
         ctx.stroke();
 
-        const lx = cx + Math.cos(n.ang) * (R + r + 15 * s);
-        const ly = cy + Math.sin(n.ang) * (R + r + 15 * s);
+        const lx = cx + Math.cos(n.ang) * (R + r + 10 * s);
+        const ly = cy + Math.sin(n.ang) * (R + r + 10 * s);
         ctx.fillStyle = isHov ? '#f4f0e8' : 'rgba(244, 240, 232, 0.78)';
         ctx.font = isHov
-          ? `600 ${(11.5 * s).toFixed(1)}px -apple-system, sans-serif`
-          : `500 ${(10.5 * s).toFixed(1)}px -apple-system, sans-serif`;
+          ? `600 ${(10.2 * s).toFixed(1)}px -apple-system, sans-serif`
+          : `500 ${(9.0 * s).toFixed(1)}px -apple-system, sans-serif`;
         ctx.textBaseline = 'middle';
         const cosA = Math.cos(n.ang);
-        ctx.textAlign = Math.abs(cosA) < 0.18 ? 'center' : (cosA > 0 ? 'left' : 'right');
+        ctx.textAlign = Math.abs(cosA) < 0.16 ? 'center' : (cosA > 0 ? 'left' : 'right');
         const sh = PART_SHORT[n.p.slug] || { en: n.p.labelEn, zh: n.p.labelZh };
         const tag = `${sh[state.lang]} · ${n.p.count}`;
         ctx.fillText(tag, lx, ly);
@@ -7091,6 +7204,408 @@
           ? (L === 'zh' ? '工具压缩成本 · 拓展行动半径' : 'TOOLS WIDEN ACTION RADIUS')
           : (L === 'zh' ? '杠杆再大 · 主权裁决仍在中心原点' : 'LEVERAGE SCALES · SOVEREIGN HELM STAYS HOME'),
           cx, h * 0.13, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 2: Delegated Gate vs. Sovereign Origin Bearing Consequences
+      'agency-and-freedom'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const ox = w * 0.2, cy = h * 0.56;
+        const gx = w * (0.48 + p * 0.26);
+        const rx = w * 0.84;
+
+        // Direct tight feedback loop when p is low; stretched diluted loop via gate when p rises
+        ctx.strokeStyle = p > 0.5 ? warn : accent;
+        ctx.lineWidth = (1.8 - p * 0.6) * s;
+        ctx.beginPath();
+        ctx.moveTo(ox, cy - 8 * s);
+        ctx.quadraticCurveTo(gx, cy - (26 + p * 44) * s, rx, cy);
+        ctx.quadraticCurveTo(gx, cy + (26 + p * 44) * s, ox, cy + 8 * s);
+        ctx.stroke();
+
+        // Central delegated gate rising in the middle
+        ctx.strokeStyle = p > 0.45 ? warn : inkSoft;
+        ctx.lineWidth = (1.2 + p * 1.4) * s;
+        ctx.strokeRect(gx - 12 * s, cy - 28 * s, 24 * s, 56 * s);
+
+        // Consequence pulse ALWAYS returns to origin ox regardless of gate!
+        const f = (t * (0.45 - p * 0.22)) % 1;
+        const px = rx - f * (rx - ox);
+        const py = cy + Math.sin(f * Math.PI) * (24 + p * 40) * s;
+        ctx.fillStyle = warn;
+        ctx.beginPath();
+        ctx.arc(px, py, 3.8 * s, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Living origin node
+        ctx.fillStyle = accent;
+        ctx.beginPath();
+        ctx.arc(ox, cy, 5.4 * s, 0, Math.PI * 2);
+        ctx.fill();
+
+        labLabel(ctx, L === 'zh' ? '原点承担后果' : 'ORIGIN BEARS OUTCOME', ox, h * 0.86, accent, s, 'left');
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '接口分工 · 回路紧耦合' : 'BOUNDED HANDOFF · TIGHT LOOP')
+          : (L === 'zh' ? '关卡拉长延迟 · 后果从未移走' : 'DELEGATION DILUTES LOOP · OUTCOME STAYS'),
+          w * 0.54, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 7: Re-Rendering Reference vs. Frozen Defended Self-Image Shell
+      'self-image-and-projection'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const cx = w * 0.44, cy = h * 0.56;
+        const liveR = Math.min(w, h) * 0.16;
+
+        // Live moving mind center oscillating gently
+        const lx = cx + Math.cos(t * 1.4) * (10 + p * 16) * s;
+        const ly = cy + Math.sin(t * 1.1) * (8 + p * 10) * s;
+
+        // Retained self-image hexagon: tracks live mind at p=0; freezes rigid as p -> 1
+        const sx = cx + Math.cos(t * 1.4) * (10 * (1 - p)) * s;
+        const sy = cy + Math.sin(t * 1.1) * (8 * (1 - p)) * s;
+        const sr = liveR * (1.18 + p * 0.36);
+
+        ctx.save();
+        ctx.strokeStyle = p > 0.5 ? warn : accent;
+        ctx.lineWidth = (1.2 + p * 1.6) * s;
+        if (p < 0.5) ctx.setLineDash([4 * s, 3 * s]);
+        ctx.beginPath();
+        for (let i = 0; i < 6; i++) {
+          const a = (i / 6) * Math.PI * 2 + (1 - p) * t * 0.35;
+          const vx = sx + Math.cos(a) * sr;
+          const vy = sy + Math.sin(a) * sr;
+          if (i === 0) ctx.moveTo(vx, vy); else ctx.lineTo(vx, vy);
+        }
+        ctx.closePath();
+        ctx.stroke();
+        ctx.restore();
+
+        // Incoming reality feedback rays: absorbed cleanly at p=0, bounce off rigid shell at p=1
+        for (let k = -1; k <= 1; k++) {
+          const ry = cy + k * 24 * s;
+          const xStart = w * 0.88;
+          const hitX = sx + sr + 4 * s;
+          ctx.strokeStyle = p > 0.5 ? warn : inkSoft;
+          ctx.lineWidth = 1.3 * s;
+          ctx.beginPath();
+          ctx.moveTo(xStart, ry);
+          ctx.lineTo(p > 0.5 ? hitX : lx + 8 * s, ry);
+          if (p > 0.5) {
+            ctx.lineTo(hitX + 22 * s * p, ry + k * 20 * s * p);
+          }
+          ctx.stroke();
+        }
+
+        // Live center dot
+        ctx.fillStyle = accent;
+        ctx.beginPath();
+        ctx.arc(lx, ly, 4.8 * s, 0, Math.PI * 2);
+        ctx.fill();
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '轻盈参照 · 随信号重绘' : 'PROVISIONAL IMAGE · RE-RENDERS')
+          : (L === 'zh' ? '冻结肖像反弹误差 · 滞后成命运' : 'RIGID SHELL DEFLECTS SIGNAL · LAG AS FATE'),
+          w * 0.5, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 9: Frozen Static Token Grid vs. Dynamic Cut & Discrete Fold
+      'machine-learning'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const left = w * 0.1, right = w * 0.9, cy = h * 0.58;
+
+        // Continuous high-dimensional underlying wave
+        ctx.strokeStyle = accent;
+        ctx.lineWidth = 1.8 * s;
+        ctx.beginPath();
+        for (let i = 0; i <= 72; i++) {
+          const f = i / 72;
+          const x = left + f * (right - left);
+          const y = cy + Math.sin(f * 10 - t * 2.0) * h * 0.21 + Math.cos(f * 21 + t * 1.1) * h * 0.08;
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+
+        // Static uniform token cells slicing across the wave (hardens red as p -> 1)
+        const cells = 8;
+        const cw = (right - left) / cells;
+        for (let i = 0; i < cells; i++) {
+          const x = left + i * cw;
+          ctx.strokeStyle = p > 0.5 ? warn : inkFaint;
+          ctx.globalAlpha = 0.28 + p * 0.55;
+          ctx.lineWidth = (0.9 + p * 0.6) * s;
+          ctx.strokeRect(x + 2 * s, cy - h * 0.26, cw - 4 * s, h * 0.52);
+
+          // Quantized flat surface shadow bar inside each cell
+          const midF = (i + 0.5) / cells;
+          const sy = cy + Math.sin(midF * 10 - t * 2.0) * h * 0.21;
+          ctx.fillStyle = p > 0.5 ? warn : accent;
+          ctx.globalAlpha = 0.18 + p * 0.45;
+          ctx.fillRect(x + 5 * s, sy - 3 * s, cw - 10 * s, 6 * s);
+        }
+        ctx.globalAlpha = 1;
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '高密统计表征 · 离散折叠' : 'DENSE REPRESENTATION · DISCRETE FOLD')
+          : (L === 'zh' ? '预先冻结词元 · 在表层影子计分' : 'PRE-FROZEN TOKENS · LOSS ON SHADOWS'),
+          w * 0.5, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 10: Externalized Memory Core & Ephemeral Contexts Under Human Outer Loop
+      'agentic-systems'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const cx = w * 0.5, cy = h * 0.58;
+        const outerR = Math.min(w * 0.26, h * 0.34);
+
+        // Human Outer Loop ring
+        ctx.strokeStyle = p > 0.55 ? warn : accent;
+        ctx.lineWidth = 1.6 * s;
+        ctx.beginPath();
+        ctx.arc(cx, cy, outerR, 0, Math.PI * 2);
+        ctx.stroke();
+
+        // Central Codebase-as-Memory square
+        const box = 26 * s;
+        ctx.strokeStyle = inkSoft;
+        ctx.lineWidth = 1.2 * s;
+        ctx.strokeRect(cx - box * 0.5, cy - box * 0.5, box, box);
+
+        // Ephemeral agent nodes spinning around memory core (cleanly isolated at p=0; tangled standing pool at p=1)
+        const n = 5;
+        const pts = [];
+        for (let i = 0; i < n; i++) {
+          const a = -Math.PI / 2 + (i / n) * Math.PI * 2 + t * 0.35;
+          const rr = outerR * (0.68 - p * 0.18);
+          pts.push([cx + Math.cos(a) * rr, cy + Math.sin(a) * rr]);
+        }
+        if (p > 0.35) {
+          ctx.strokeStyle = warn;
+          ctx.globalAlpha = (p - 0.35) * 0.9;
+          ctx.lineWidth = 1 * s;
+          for (let i = 0; i < n; i++) {
+            for (let j = i + 1; j < n; j++) {
+              ctx.beginPath();
+              ctx.moveTo(pts[i][0], pts[i][1]);
+              ctx.lineTo(pts[j][0], pts[j][1]);
+              ctx.stroke();
+            }
+          }
+          ctx.globalAlpha = 1;
+        }
+        pts.forEach(([x, y]) => {
+          ctx.strokeStyle = accent;
+          ctx.globalAlpha = 0.45;
+          ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(x, y); ctx.stroke();
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = p > 0.55 ? warn : accent;
+          ctx.beginPath(); ctx.arc(x, y, 3.6 * s, 0, Math.PI * 2); ctx.fill();
+        });
+
+        // Human anchor at top of outer loop
+        ctx.fillStyle = '#34b87c';
+        ctx.beginPath(); ctx.arc(cx, cy - outerR, 5 * s, 0, Math.PI * 2); ctx.fill();
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '按需语境 · 人类外环锚定' : 'ON-DEMAND CONTEXTS · HUMAN OUTER LOOP')
+          : (L === 'zh' ? '常驻语境缠结 · 撤离验证锚点' : 'STANDING POOL TANGLES · LOST ANCHOR'),
+          cx, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 12: Frontier Cultivation Lifting Floor vs. Extraction Eating Seed
+      'surplus-and-redistribution'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const baseY = h * 0.80;
+        const left = w * 0.12, right = w * 0.88;
+
+        // Frontier growth curve (rises cleanly at p=0; droops when extracted at p=1)
+        const lift = (1 - p * 0.65);
+        ctx.strokeStyle = accent;
+        ctx.lineWidth = 2 * s;
+        ctx.beginPath();
+        for (let i = 0; i <= 50; i++) {
+          const f = i / 50;
+          const x = left + f * (right - left);
+          const y = baseY - (0.14 + f * f * 0.58 * lift) * h;
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+
+        // Trailing floor following the frontier
+        ctx.strokeStyle = '#34b87c';
+        ctx.setLineDash([4 * s, 3 * s]);
+        ctx.lineWidth = 1.4 * s;
+        ctx.beginPath();
+        for (let i = 0; i <= 50; i++) {
+          const f = i / 50;
+          const x = left + f * (right - left);
+          const y = baseY - (0.06 + f * f * 0.34 * lift) * h;
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Extraction siphon arrows pulling backward when p > 0.2
+        if (p > 0.2) {
+          ctx.strokeStyle = warn;
+          ctx.globalAlpha = (p - 0.2) * 1.1;
+          ctx.lineWidth = 1.5 * s;
+          for (let k = 0; k < 3; k++) {
+            const sx = w * (0.46 + k * 0.15);
+            const ph = (t * 0.9 + k * 0.3) % 1;
+            const sy = h * 0.35 + ph * h * 0.38;
+            ctx.beginPath(); ctx.moveTo(sx, sy - 8 * s); ctx.lineTo(sx, sy + 8 * s); ctx.stroke();
+          }
+          ctx.globalAlpha = 1;
+        }
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '前沿栽培扩张 · 抬升后随底线' : 'FRONTIER CULTIVATION · LIFTS FLOOR')
+          : (L === 'zh' ? '索取吃掉种子 · 依赖自我强化' : 'EXTRACTION EATS SEED · DEPENDENCE LOOPS'),
+          w * 0.5, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 14: Individual Trace Field vs. Frozen Utopia Stamp & Orthogonal Exit
+      'collective-and-ideology'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const cx = w * 0.5, cy = h * 0.56;
+
+        // Distinct individual vectors across open field
+        for (let i = 0; i < 12; i++) {
+          const ang = (i / 12) * Math.PI * 2 + 0.2;
+          const r0 = 20 * s;
+          const r1 = (46 + (i % 3) * 14) * s;
+          const x = cx + Math.cos(ang) * r0;
+          const y = cy + Math.sin(ang) * r0 * 0.72;
+          // At p=1, stamp tries to compress every vector horizontally onto one axis
+          const tx = p > 0.5 ? cx + (i % 2 === 0 ? 1 : -1) * 56 * s : cx + Math.cos(ang + Math.sin(t + i) * 0.15) * r1;
+          const ty = p > 0.5 ? cy : cy + Math.sin(ang + Math.sin(t + i) * 0.15) * r1 * 0.72;
+          ctx.strokeStyle = p > 0.5 ? warn : inkSoft;
+          ctx.globalAlpha = 0.65;
+          ctx.lineWidth = 1.2 * s;
+          ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(tx, ty); ctx.stroke();
+          ctx.fillStyle = p > 0.5 ? warn : accent;
+          ctx.beginPath(); ctx.arc(tx, ty, 2.8 * s, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+
+        // Frozen Utopia Stamp box + one orthogonal exit ray stepping cleanly out!
+        if (p > 0.25) {
+          ctx.strokeStyle = warn;
+          ctx.setLineDash([4 * s, 3 * s]);
+          ctx.globalAlpha = (p - 0.25) * 1.1;
+          ctx.lineWidth = 1.5 * s;
+          ctx.strokeRect(cx - 72 * s, cy - 22 * s, 144 * s, 44 * s);
+          ctx.setLineDash([]);
+          ctx.globalAlpha = 1;
+
+          // Orthogonal refusal vector stepping upward out of the arena
+          ctx.strokeStyle = '#34b87c';
+          ctx.lineWidth = 2.1 * s;
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.lineTo(cx, cy - (26 + p * 44) * s);
+          ctx.stroke();
+          ctx.fillStyle = '#34b87c';
+          ctx.beginPath();
+          ctx.arc(cx, cy - (26 + p * 44) * s, 4 * s, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '个体选择沉淀 · 多向共存' : 'PRIVATE CHOICES · DIVERSE HORIZONS')
+          : (L === 'zh' ? '单一乌托邦标尺 · 正交离场敞开' : 'SINGLE UTOPIA MEASURE · ORTHOGONAL EXIT'),
+          cx, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 16: Two Discrete Centers with Open Exit vs. Collapsed Shared-Interior Cage
+      'relations-and-empathy'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const cx = w * 0.5, cy = h * 0.56;
+        const r = Math.min(w * 0.14, h * 0.26);
+        const sep = r * (1.42 - p * 0.82);
+
+        // Two discrete centers
+        ctx.strokeStyle = '#34b87c';
+        ctx.lineWidth = 1.6 * s;
+        ctx.beginPath(); ctx.arc(cx - sep, cy, r, 0, Math.PI * 2); ctx.stroke();
+
+        ctx.strokeStyle = accent;
+        ctx.lineWidth = 1.6 * s;
+        ctx.beginPath(); ctx.arc(cx + sep, cy, r, 0, Math.PI * 2); ctx.stroke();
+
+        // Open exit arcs on outer flanks at p < 0.5; sealed obligation cage around both at p > 0.5
+        if (p < 0.55) {
+          ctx.strokeStyle = '#34b87c';
+          ctx.globalAlpha = (1 - p) * 0.85;
+          ctx.lineWidth = 1.4 * s;
+          ctx.beginPath(); ctx.moveTo(cx - sep - r - 6 * s, cy); ctx.lineTo(cx - sep - r - 26 * s, cy); ctx.stroke();
+          ctx.strokeStyle = accent;
+          ctx.beginPath(); ctx.moveTo(cx + sep + r + 6 * s, cy); ctx.lineTo(cx + sep + r + 26 * s, cy); ctx.stroke();
+          ctx.globalAlpha = 1;
+        } else {
+          ctx.strokeStyle = warn;
+          ctx.globalAlpha = (p - 0.55) * 2.1;
+          ctx.lineWidth = 1.8 * s;
+          ctx.strokeRect(cx - sep - r - 8 * s, cy - r - 8 * s, (sep + r + 8 * s) * 2, (r + 8 * s) * 2);
+          ctx.globalAlpha = 1;
+        }
+
+        // Resonance trace wave between the two centers
+        const pf = (t * 0.65) % 1;
+        ctx.fillStyle = accent;
+        ctx.beginPath();
+        ctx.arc((cx - sep) + pf * (sep * 2), cy + Math.sin(pf * Math.PI * 2) * 8 * s, 3 * s, 0, Math.PI * 2);
+        ctx.fill();
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '各自边界清晰 · 离场始终敞开' : 'CLEAR BOUNDARIES · EXIT STAYS OPEN')
+          : (L === 'zh' ? '共享内部幻象 · 封死成义务囚笼' : 'SHARED-INTERIOR ILLUSION · SEALED CAGE'),
+          cx, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 19: Thin Circulating Sentence Surface Intersected by Distinct Models vs. Lossless Pipe
+      'language-and-expression'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const cx = w * 0.5, cy = h * 0.56;
+
+        // Thin vertical circulating sentence surface at center
+        ctx.strokeStyle = accent;
+        ctx.lineWidth = 2.2 * s;
+        ctx.beginPath();
+        ctx.moveTo(cx, h * 0.24);
+        ctx.lineTo(cx, h * 0.86);
+        ctx.stroke();
+
+        // Left: Speaker high-dimensional fan; Right: Reader high-dimensional re-tracing fan
+        const rays = [-0.75, -0.35, 0.1, 0.5, 0.82];
+        rays.forEach((k, idx) => {
+          const wy = cy + k * h * 0.28 + Math.sin(t * 1.8 + idx) * 4 * s;
+          ctx.strokeStyle = '#34b87c';
+          ctx.globalAlpha = 0.65;
+          ctx.lineWidth = 1.2 * s;
+          ctx.beginPath(); ctx.moveTo(w * 0.14, wy); ctx.lineTo(cx, cy + k * 8 * s); ctx.stroke();
+
+          // On reader side, independent model re-traces along its own angles (not copied pipe!)
+          const ry = p > 0.5 ? wy : cy - k * h * 0.26 + Math.cos(t * 1.5 + idx) * 6 * s;
+          ctx.strokeStyle = p > 0.5 ? warn : accent;
+          ctx.globalAlpha = 0.7;
+          ctx.beginPath(); ctx.moveTo(cx, cy + k * 8 * s); ctx.lineTo(w * 0.86, ry); ctx.stroke();
+        });
+        ctx.globalAlpha = 1;
+
+        // Lossless pipe illusion box when p -> 1
+        if (p > 0.2) {
+          ctx.save();
+          ctx.strokeStyle = warn;
+          ctx.setLineDash([4 * s, 3 * s]);
+          ctx.globalAlpha = (p - 0.2) * 1.05;
+          ctx.lineWidth = 1.5 * s;
+          ctx.strokeRect(w * 0.18, cy - 16 * s, w * 0.64, 32 * s);
+          ctx.restore();
+        }
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '薄表面相交 · 各自重溯意义' : 'THIN SURFACE · EACH READER RE-TRACES')
+          : (L === 'zh' ? '无损管道妄念 · 替读者完成推理' : 'LOSSLESS PIPE DELUSION · COMPELLED UPTAKE'),
+          cx, h * 0.14, p < 0.5 ? accent : warn, s);
       },
     };
 

@@ -59,21 +59,37 @@ const BOOK_ESSAYS_HEADING_RE = /^##\s+篇目\s*\/\s*Essays\s*$/;
 const PART_ORDER = [
   'method',
   'causality',
+  'agency-and-freedom',
   'physics',
   'mathematics',
   'life-and-statistics',
   'consciousness',
+  'self-image-and-projection',
   'intelligence',
+  'machine-learning',
+  'agentic-systems',
   'economics',
+  'surplus-and-redistribution',
   'state-and-collective',
+  'collective-and-ideology',
   'morality',
+  'relations-and-empathy',
   'meaning-and-transcendence',
   'knowledge-and-learning',
+  'language-and-expression',
   'success-and-the-self',
   'tools-and-progress',
 ];
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI'];
-const ZH_NUM = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二', '十三', '十四', '十五', '十六'];
+const ROMAN = [
+  '', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X',
+  'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX',
+  'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX',
+];
+const ZH_NUM = [
+  '', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十',
+  '十一', '十二', '十三', '十四', '十五', '十六', '十七', '十八', '十九', '二十',
+  '二十一', '二十二', '二十三', '二十四', '二十五', '二十六', '二十七', '二十八', '二十九', '三十',
+];
 const JOURNAL_LATEST_COUNT = 8;
 
 const REDIRECTS = [
