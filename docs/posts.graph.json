@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-21T21:09:37.562Z",
+    "generated_at": "2026-12-21T21:42:31.868Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -285,7 +285,7 @@
       "content/posts/the-climate-problem-registers-only-as-perception.md": "c138f1002466",
       "content/posts/the-closed-loop-of-representation.md": "0c2140437190",
       "content/posts/the-closed-n-and-the-open-reality.md": "93e6b5688da5",
-      "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "6eac7078315d",
+      "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "91f98b3513be",
       "content/posts/the-collapsed-debate.md": "9621562f14eb",
       "content/posts/the-comment-is-not-the-code.md": "2328fa9f9f97",
       "content/posts/the-comparison-that-relocates-the-cause.md": "b2671ed32f8b",
@@ -550,10 +550,10 @@
     },
     "stats": {
       "posts": 515,
-      "edges": 16512,
-      "unique_directed": 8130,
+      "edges": 16514,
+      "unique_directed": 8131,
       "missing_targets": 0,
-      "one_way": 2060,
+      "one_way": 2061,
       "isolated": 0,
       "posts_with_outbound": 515,
       "book_pages": 24,
@@ -4194,7 +4194,7 @@
       "path": "content/posts/help-is-half-the-problem.md",
       "title": "帮助是问题的一半 / Help Is Half the Problem",
       "hash": "f5e19ffbc7d2",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 11,
       "links_out": [
         "the-myth-of-population-collapse-explained",
@@ -8705,9 +8705,9 @@
       "slug": "the-coin-of-good-and-evil-and-the-road-to-hell",
       "path": "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md",
       "title": "善恶硬币与通往地狱的善意之路 / The Coin of Good and Evil and the Road to Hell",
-      "hash": "6eac7078315d",
+      "hash": "91f98b3513be",
       "in_degree": 8,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
         "the-source-of-all-harm",
@@ -8719,7 +8719,8 @@
         "externalized-virtue-becomes-its-opposite",
         "no-outside-scorekeeper",
         "your-codebase-is-memory",
-        "moral-language-dilutes-the-feedback-that-scales-freedom"
+        "moral-language-dilutes-the-feedback-that-scales-freedom",
+        "help-is-half-the-problem"
       ]
     },
     {
@@ -70875,6 +70876,18 @@
       "to": "moral-language-dilutes-the-feedback-that-scales-freedom",
       "rel": "points_to",
       "label": "Moral Language Dilutes the Feedback That Scales Freedom"
+    },
+    {
+      "from": "the-coin-of-good-and-evil-and-the-road-to-hell",
+      "to": "help-is-half-the-problem",
+      "rel": "points_to",
+      "label": "帮助是问题的一半"
+    },
+    {
+      "from": "the-coin-of-good-and-evil-and-the-road-to-hell",
+      "to": "help-is-half-the-problem",
+      "rel": "points_to",
+      "label": "Help Is Half the Problem"
     },
     {
       "from": "the-collapsed-debate",
