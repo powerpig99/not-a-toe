@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-22T07:33:01.424Z",
+    "generated_at": "2026-12-22T15:04:27.017Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -58,7 +58,7 @@
       "content/posts/closed-framing-and-the-reduction-of-optionality.md": "548969583c12",
       "content/posts/closed-reality-in-benchmark-maxing.md": "d48f8bf1d450",
       "content/posts/closed-reality-in-the-pursuit-of-serendipity.md": "a43e0d4723f9",
-      "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md": "3959e5afeca7",
+      "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md": "0f8a12de3a8c",
       "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "ab4a112b99c8",
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "24464f0faac4",
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "ed1e5c5a410a",
@@ -530,7 +530,7 @@
       "content/book/collective-and-ideology.md": "3ee762caa303",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "27461d15a1b6",
-      "content/book/index-of-premises.md": "a47873e052b2",
+      "content/book/index-of-premises.md": "4b3c63f13065",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -551,10 +551,10 @@
     },
     "stats": {
       "posts": 516,
-      "edges": 16546,
-      "unique_directed": 8147,
+      "edges": 16552,
+      "unique_directed": 8150,
       "missing_targets": 0,
-      "one_way": 2077,
+      "one_way": 2080,
       "isolated": 0,
       "posts_with_outbound": 516,
       "book_pages": 24,
@@ -2212,9 +2212,9 @@
       "slug": "closing-the-field-and-the-causal-reversal-of-value-generation",
       "path": "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md",
       "title": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation",
-      "hash": "3959e5afeca7",
+      "hash": "0f8a12de3a8c",
       "in_degree": 0,
-      "out_degree": 16,
+      "out_degree": 19,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
         "the-market-repricing-of-productive-base",
@@ -2224,12 +2224,15 @@
         "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-price-of-closing-optionality",
+        "the-folded-self-image-and-the-bound-of-simulation",
         "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "every-limitation-is-self-limitation",
         "restriction-is-a-selective-tax",
         "no-system-can-be-kept-closed",
         "causality-goes-one-way-and-closure-initiates-the-reversal",
         "payoff-as-precondition-and-the-reversal-of-causal-direction",
+        "exponentials-at-relative-speeds",
+        "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
         "open-vision-in-a-closed-arena",
         "openness-is-consistency"
       ]
@@ -3397,7 +3400,7 @@
       "path": "content/posts/exponentials-at-relative-speeds.md",
       "title": "相对速度的指数 / Exponentials at Relative Speeds",
       "hash": "7e95f7a25c6f",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 18,
       "links_out": [
         "the-closed-loop-of-representation",
@@ -4420,7 +4423,7 @@
       "path": "content/posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk.md",
       "title": "个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk",
       "hash": "f0653681755a",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 19,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -9662,7 +9665,7 @@
       "path": "content/posts/the-folded-self-image-and-the-bound-of-simulation.md",
       "title": "折返的自我形象与模拟的上界 / The Folded Self-Image and the Bound of Simulation",
       "hash": "9f3bcd4b3012",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 15,
       "links_out": [
         "stability-and-excess",
@@ -25800,6 +25803,12 @@
     },
     {
       "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-folded-self-image-and-the-bound-of-simulation",
+      "rel": "points_to",
+      "label": "折返的自我形象与模拟的上界"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
       "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "rel": "points_to",
       "label": "数字智能的可蒸馏边界与相对护城河"
@@ -25809,6 +25818,12 @@
       "to": "every-limitation-is-self-limitation",
       "rel": "points_to",
       "label": "限制即自我限制"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-folded-self-image-and-the-bound-of-simulation",
+      "rel": "points_to",
+      "label": "The Folded Self-Image and the Bound of Simulation"
     },
     {
       "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
@@ -25869,6 +25884,30 @@
       "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
       "rel": "points_to",
       "label": "Payoff as Precondition and the Reversal of Causal Direction"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "exponentials-at-relative-speeds",
+      "rel": "points_to",
+      "label": "相对速度的指数"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "个体选择作为 AI 风险的终极独立变量"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "exponentials-at-relative-speeds",
+      "rel": "points_to",
+      "label": "Exponentials at Relative Speeds"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
+      "rel": "points_to",
+      "label": "Individual Choice as the Ultimate Independent Variable of AI Risk"
     },
     {
       "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
@@ -114409,7 +114448,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "a47873e052b2",
+        "hash": "4b3c63f13065",
         "out_degree": 516
       },
       {
