@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-22T15:04:27.017Z",
+    "generated_at": "2026-12-22T21:10:55.544Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -195,7 +195,7 @@
       "content/posts/ones-potential-as-threat-or-inspiration.md": "9c5c682f7464",
       "content/posts/only-if-it-is-not-kept-empty.md": "ecb18fb3682c",
       "content/posts/ontos-is-a-method-agent.md": "4224657b580a",
-      "content/posts/open-vision-in-a-closed-arena.md": "f0c761f6a372",
+      "content/posts/open-vision-in-a-closed-arena.md": "df87bc74cd5d",
       "content/posts/openness-is-consistency.md": "ef8cf9004ad6",
       "content/posts/order-surplus-and-the-moral-intercept.md": "4e3710a5249b",
       "content/posts/overfitting-as-the-follower-mode.md": "775fad0ee9d3",
@@ -234,7 +234,7 @@
       "content/posts/selection-contradiction-and-open-reality.md": "77d7e2d1b501",
       "content/posts/self-image-speaks-as-if-from-nowhere.md": "e1d3910f12c2",
       "content/posts/self-rl-for-humans.md": "219a4d1e6699",
-      "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md": "b6d85fc4ddca",
+      "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md": "c1c18d726886",
       "content/posts/sensing-before-interpretation.md": "5d3d5257f316",
       "content/posts/shared-boundaries-not-shared-context.md": "2f6c6d06b4b2",
       "content/posts/shared-consciousness-is-intersecting-individualities.md": "3715ba330898",
@@ -267,7 +267,7 @@
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
       "content/posts/the-boundary-crossing-of-choice.md": "b8cb4b6b18a2",
-      "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "4b79a995f2df",
+      "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "085e3163a98b",
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "a97ac815893a",
@@ -309,7 +309,7 @@
       "content/posts/the-dissolution-of-the-great-reversal.md": "832e3c3b5160",
       "content/posts/the-distant-silhouette-and-the-inventory-from-nowhere.md": "3ddd9dc69b58",
       "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "ec55a21f96b0",
-      "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "da416483ad27",
+      "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "e466a8952768",
       "content/posts/the-dual-cut.md": "406622cef4e2",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
       "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "c4b98bf88fd8",
@@ -413,7 +413,7 @@
       "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "160aa47e40ba",
       "content/posts/the-power-law-of-surrendered-agency.md": "6c07d455645b",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "195c3006e484",
-      "content/posts/the-price-of-closing-optionality.md": "a1baac73e8a9",
+      "content/posts/the-price-of-closing-optionality.md": "c6027c3a1cb2",
       "content/posts/the-projection-of-ranking-and-the-recession-of-self-awareness.md": "26ee186a22cb",
       "content/posts/the-proportional-recession-of-intervention-and-the-immovable-causal-anchor.md": "9b09582b9566",
       "content/posts/the-question-that-installs-the-war.md": "abbfac881964",
@@ -551,10 +551,10 @@
     },
     "stats": {
       "posts": 516,
-      "edges": 16552,
-      "unique_directed": 8150,
+      "edges": 16562,
+      "unique_directed": 8155,
       "missing_targets": 0,
-      "one_way": 2080,
+      "one_way": 2077,
       "isolated": 0,
       "posts_with_outbound": 516,
       "book_pages": 24,
@@ -2213,7 +2213,7 @@
       "path": "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md",
       "title": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation",
       "hash": "0f8a12de3a8c",
-      "in_degree": 0,
+      "in_degree": 5,
       "out_degree": 19,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -6012,12 +6012,13 @@
       "slug": "open-vision-in-a-closed-arena",
       "path": "content/posts/open-vision-in-a-closed-arena.md",
       "title": "封闭竞技场中的开放视野 / Open Vision in a Closed Arena",
-      "hash": "f0c761f6a372",
+      "hash": "df87bc74cd5d",
       "in_degree": 13,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "no-system-can-be-kept-closed",
         "openness-is-consistency",
+        "closing-the-field-and-the-causal-reversal-of-value-generation",
         "agi-and-asi-are-temporary-goalposts",
         "closed-reality-in-benchmark-maxing",
         "beyond-the-projection",
@@ -7270,13 +7271,14 @@
       "slug": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
       "path": "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md",
       "title": "自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success",
-      "hash": "b6d85fc4ddca",
+      "hash": "c1c18d726886",
       "in_degree": 7,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
         "ownership-and-self-worthiness",
         "judgment-is-not-a-stock",
+        "closing-the-field-and-the-causal-reversal-of-value-generation",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
         "empowerment-establishes-the-centralization-of-power",
         "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
@@ -8241,9 +8243,9 @@
       "slug": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
       "path": "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md",
       "title": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale",
-      "hash": "4b79a995f2df",
+      "hash": "085e3163a98b",
       "in_degree": 9,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
         "price-as-utterance-understanding-as-trade",
@@ -8252,6 +8254,7 @@
         "transaction-media-and-language-as-boundaries",
         "agency-relocated-into-the-formal-model",
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
+        "closing-the-field-and-the-causal-reversal-of-value-generation",
         "the-mirror-handshake-of-power",
         "empowerment-establishes-the-centralization-of-power",
         "the-illusion-of-the-unmediated",
@@ -9330,9 +9333,9 @@
       "slug": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "path": "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md",
       "title": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats",
-      "hash": "da416483ad27",
+      "hash": "e466a8952768",
       "in_degree": 3,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
@@ -9346,6 +9349,7 @@
         "restriction-is-a-selective-tax",
         "sovereignty-belief-and-regulatory-structures",
         "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+        "closing-the-field-and-the-causal-reversal-of-value-generation",
         "beyond-the-hundred-trillion-horizon",
         "hardware-locality-is-not-the-information-boundary",
         "platform-decision-capture",
@@ -12046,9 +12050,9 @@
       "slug": "the-price-of-closing-optionality",
       "path": "content/posts/the-price-of-closing-optionality.md",
       "title": "关闭选择权的代价 / The Price of Closing Optionality",
-      "hash": "a1baac73e8a9",
+      "hash": "c6027c3a1cb2",
       "in_degree": 20,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "the-risk-is-the-belief-in-oversight-itself",
         "openness-is-consistency",
@@ -12065,6 +12069,7 @@
         "no-system-can-be-kept-closed",
         "failure-as-information",
         "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
+        "closing-the-field-and-the-causal-reversal-of-value-generation",
         "closed-reality-in-benchmark-maxing",
         "agi-and-asi-are-temporary-goalposts",
         "the-imagining-of-ai-risk"
@@ -51915,6 +51920,12 @@
     },
     {
       "from": "open-vision-in-a-closed-arena",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "关闭场域与价值生成的因果倒置"
+    },
+    {
+      "from": "open-vision-in-a-closed-arena",
       "to": "no-system-can-be-kept-closed",
       "rel": "points_to",
       "label": "No System Can Be Kept Closed"
@@ -51924,6 +51935,12 @@
       "to": "openness-is-consistency",
       "rel": "points_to",
       "label": "Openness Is Consistency"
+    },
+    {
+      "from": "open-vision-in-a-closed-arena",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "Closing the Field and the Causal Reversal of Value Generation"
     },
     {
       "from": "open-vision-in-a-closed-arena",
@@ -61497,9 +61514,21 @@
     },
     {
       "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "关闭场域与价值生成的因果倒置"
+    },
+    {
+      "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
       "to": "judgment-is-not-a-stock",
       "rel": "points_to",
       "label": "Judgment Is Not a Stock"
+    },
+    {
+      "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "Closing the Field and the Causal Reversal of Value Generation"
     },
     {
       "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
@@ -67833,9 +67862,21 @@
     },
     {
       "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "关闭场域与价值生成的因果倒置"
+    },
+    {
+      "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
       "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
       "rel": "points_to",
       "label": "The Ultimateization of Systems and the Inversion of Utility"
+    },
+    {
+      "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "Closing the Field and the Causal Reversal of Value Generation"
     },
     {
       "from": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
@@ -75009,6 +75050,12 @@
     },
     {
       "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "关闭场域与价值生成的因果倒置"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
       "to": "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
       "rel": "points_to",
       "label": "The Fallacy of Pacing and the Felt Friction of Ground Truth"
@@ -75036,6 +75083,12 @@
       "to": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
       "rel": "points_to",
       "label": "The Logical Incompatibility of the Appearance of Protection and Competitiveness"
+    },
+    {
+      "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "Closing the Field and the Causal Reversal of Value Generation"
     },
     {
       "from": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
@@ -93144,6 +93197,18 @@
       "to": "the-reality-distortion-field-names-the-closed-map",
       "rel": "points_to",
       "label": "The Reality Distortion Field Names the Closed Map"
+    },
+    {
+      "from": "the-price-of-closing-optionality",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "关闭场域与价值生成的因果倒置"
+    },
+    {
+      "from": "the-price-of-closing-optionality",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "Closing the Field and the Causal Reversal of Value Generation"
     },
     {
       "from": "the-price-of-closing-optionality",
