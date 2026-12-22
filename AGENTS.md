@@ -73,7 +73,7 @@ For every new or revised essay, the complete deliverable set consists of:
 ### 2. Cover Art (`assets/covers/<slug>.jpg`)
 - **Primary Generator**: **Nano Banana 2.1** (Google DeepMind multimodal image generation, route per runtime adapter in `docs/adapters/`, ultra-wide 21:9 landscape).
 - **Backup Generator**: Local **Qwen-Image-2.1** pipeline executed via `python3 scripts/generate-cover.py <slug> --prompt "..."` (7B DiT + Qwen3-VL 8B, bfloat16 on Apple Silicon MPS).
-- **Default Aspect & Resolution**: Ultra-wide **21:9** landscape (`1344×576`, exact 21:9 integer multiple of 32, ~0.77 MP; or 20:9 `1280×576`).
+- **Default Aspect, Resolution & Size**: Ultra-wide **21:9** landscape (`1344×576`, exact 21:9 integer multiple of 32, ~0.77 MP; or 20:9 `1280×576`, `width <= 1344`), saved as optimized progressive JPEG `<= 350 KB` (target `<= 300 KB`, `quality <= 85`, matching `scripts/audit-post.py` and `scripts/generate-cover.py` to prevent GitHub Pages `syncing_files` timeouts).
 - **Styles Are NEVER Fixed (Content-Driven & Novelty-Seeking)**: The aspect ratio is standard, but the **visual style and artistic medium are strictly never fixed**. For every new essay, invent a fresh artistic medium, print tradition, material texture, and palette derived directly from the specific epistemological cut of that post. Never converge into a single "house style" (strictly zero repetitive cliches, zero readable text, zero logos, zero tabletop stills).
 - Registered in `assets/covers/STYLES.md` under both `Style families (used)` and the `Inventory` table as a living record of corpus diversity.
 

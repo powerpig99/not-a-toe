@@ -1,6 +1,6 @@
 # Cover styles
 
-Living inventory for essay covers in this folder. Filename = essay slug (`content/posts/<slug>.md` → `assets/covers/<slug>.jpg`). Default generator is local **Qwen-Image-2.1** (`python3 scripts/generate-cover.py <slug> --prompt "..."`). Install as landscape ultra-wide **21:9** JPEG at **1344×576** (or 20:9 at **1280×576**).
+Living inventory for essay covers in this folder. Filename = essay slug (`content/posts/<slug>.md` → `assets/covers/<slug>.jpg`). Default generator is local **Qwen-Image-2.1** (`python3 scripts/generate-cover.py <slug> --prompt "..."`). Install as optimized progressive landscape ultra-wide **21:9** JPEG at **1344×576** (or 20:9 at **1280×576**, `width <= 1344`, `<= 350 KB` limit, target `<= 300 KB`, `quality <= 85`).
 
 | Related | Path |
 |---------|------|
@@ -47,7 +47,7 @@ Cream-linen / museum craft-table documentary stills (brass prop + paper + cool s
 |---|---|
 | Default Generator | Local **Qwen-Image-2.1** pipeline (`python3 scripts/generate-cover.py <slug> --prompt "..."`) in `bfloat16` via Apple Silicon MPS. Auto-routes through project virtual environment. |
 | Aspect | Default: ultra-wide **21:9** landscape (`1344×576`, exact 21:9 integer multiple of 32). Compatible with **20:9** (`1280×576`). |
-| Size | Default **1344×576** (21:9) or **1280×576** (20:9). |
+| Size | Default **1344×576** (21:9) or **1280×576** (20:9), `width <= 1344`; optimized progressive JPEG **`<= 350 KB`** hard limit (target `<= 300 KB`, `quality <= 85`, preventing GitHub Pages `syncing_files` timeouts). |
 | Text | Strictly none (no title, no logo, no legible captions/labels). |
 | Fit | Concept reads the essay’s cut; style is independent of other covers. |
 | Not | Square, portrait, 3:1 profile-banner, or tabletop craft stills as automatic default. |
