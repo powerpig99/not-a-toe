@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-21T23:49:28.452Z",
+    "generated_at": "2026-12-22T07:33:01.424Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -58,6 +58,7 @@
       "content/posts/closed-framing-and-the-reduction-of-optionality.md": "548969583c12",
       "content/posts/closed-reality-in-benchmark-maxing.md": "d48f8bf1d450",
       "content/posts/closed-reality-in-the-pursuit-of-serendipity.md": "a43e0d4723f9",
+      "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md": "3959e5afeca7",
       "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "ab4a112b99c8",
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "24464f0faac4",
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "ed1e5c5a410a",
@@ -528,8 +529,8 @@
       "content/book/causality.md": "b74fd408c826",
       "content/book/collective-and-ideology.md": "3ee762caa303",
       "content/book/consciousness.md": "bd04029dab72",
-      "content/book/economics.md": "ee876dbdac5e",
-      "content/book/index-of-premises.md": "f1f644b3eeac",
+      "content/book/economics.md": "27461d15a1b6",
+      "content/book/index-of-premises.md": "a47873e052b2",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -549,16 +550,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 515,
-      "edges": 16514,
-      "unique_directed": 8131,
+      "posts": 516,
+      "edges": 16546,
+      "unique_directed": 8147,
       "missing_targets": 0,
-      "one_way": 2061,
+      "one_way": 2077,
       "isolated": 0,
-      "posts_with_outbound": 515,
+      "posts_with_outbound": 516,
       "book_pages": 24,
-      "book_edges": 2075,
-      "posts_reached_by_book": 515
+      "book_edges": 2080,
+      "posts_reached_by_book": 516
     }
   },
   "hubs_in": [
@@ -576,7 +577,7 @@
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 113
+      "in_degree": 114
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -588,7 +589,7 @@
     },
     {
       "slug": "no-system-can-be-kept-closed",
-      "in_degree": 83
+      "in_degree": 84
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
@@ -600,7 +601,7 @@
     },
     {
       "slug": "production-consumption-and-the-minds-distinction",
-      "in_degree": 49
+      "in_degree": 50
     },
     {
       "slug": "the-reversal-of-verification",
@@ -1738,7 +1739,7 @@
       "path": "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md",
       "title": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal",
       "hash": "d72ae748ec38",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 11,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -2203,6 +2204,34 @@
         "the-reality-distortion-field-names-the-closed-map",
         "clarity-isnt-a-state-you-arrive-at",
         "open-vision-in-a-closed-arena"
+      ]
+    },
+    {
+      "id": "post:closing-the-field-and-the-causal-reversal-of-value-generation",
+      "kind": "post",
+      "slug": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "path": "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md",
+      "title": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation",
+      "hash": "3959e5afeca7",
+      "in_degree": 0,
+      "out_degree": 16,
+      "links_out": [
+        "price-as-utterance-understanding-as-trade",
+        "the-market-repricing-of-productive-base",
+        "the-generative-mechanics-of-value-money-and-wealth",
+        "production-consumption-and-the-minds-distinction",
+        "the-tide-of-residual-error-and-the-competitive-correction",
+        "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+        "the-ultimateization-of-systems-and-the-inversion-of-utility",
+        "the-price-of-closing-optionality",
+        "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+        "every-limitation-is-self-limitation",
+        "restriction-is-a-selective-tax",
+        "no-system-can-be-kept-closed",
+        "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "payoff-as-precondition-and-the-reversal-of-causal-direction",
+        "open-vision-in-a-closed-arena",
+        "openness-is-consistency"
       ]
     },
     {
@@ -3192,7 +3221,7 @@
       "path": "content/posts/every-limitation-is-self-limitation.md",
       "title": "限制即自我限制 / Every Limitation Is Self-Limitation",
       "hash": "09a490648edc",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 13,
       "links_out": [
         "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
@@ -5498,7 +5527,7 @@
       "path": "content/posts/no-system-can-be-kept-closed.md",
       "title": "没有系统能被保持封闭 / No System Can Be Kept Closed",
       "hash": "531cdff11937",
-      "in_degree": 83,
+      "in_degree": 84,
       "out_degree": 68,
       "links_out": [
         "openness-is-consistency",
@@ -5981,7 +6010,7 @@
       "path": "content/posts/open-vision-in-a-closed-arena.md",
       "title": "封闭竞技场中的开放视野 / Open Vision in a Closed Arena",
       "hash": "f0c761f6a372",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 14,
       "links_out": [
         "no-system-can-be-kept-closed",
@@ -6007,7 +6036,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "ef8cf9004ad6",
-      "in_degree": 113,
+      "in_degree": 114,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -6253,7 +6282,7 @@
       "path": "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md",
       "title": "回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction",
       "hash": "1792d7ce223f",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 13,
       "links_out": [
         "qian-yin-hou-guo",
@@ -6606,7 +6635,7 @@
       "path": "content/posts/price-as-utterance-understanding-as-trade.md",
       "title": "价格是言说，理解是交易 / Price as Utterance, Understanding as Trade",
       "hash": "ff89d2510b64",
-      "in_degree": 34,
+      "in_degree": 35,
       "out_degree": 24,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -6642,7 +6671,7 @@
       "path": "content/posts/production-consumption-and-the-minds-distinction.md",
       "title": "生产、消费与心智的区分 / Production, Consumption, and the Mind's Distinction",
       "hash": "be3be48b2420",
-      "in_degree": 49,
+      "in_degree": 50,
       "out_degree": 41,
       "links_out": [
         "openness-is-consistency",
@@ -7052,7 +7081,7 @@
       "path": "content/posts/restriction-is-a-selective-tax.md",
       "title": "限制是选择性的税 / Restriction Is a Selective Tax",
       "hash": "0178eb6ebe50",
-      "in_degree": 31,
+      "in_degree": 32,
       "out_degree": 24,
       "links_out": [
         "the-allocation-of-causal-power-in-validation",
@@ -8210,7 +8239,7 @@
       "path": "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md",
       "title": "比特币作为价值储存童话的边界 / The Boundary of Bitcoin as a Value-Storage Fairytale",
       "hash": "4b79a995f2df",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 14,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -9299,7 +9328,7 @@
       "path": "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md",
       "title": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats",
       "hash": "da416483ad27",
-      "in_degree": 2,
+      "in_degree": 3,
       "out_degree": 19,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -9935,7 +9964,7 @@
       "path": "content/posts/the-generative-mechanics-of-value-money-and-wealth.md",
       "title": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth",
       "hash": "5428ddd808aa",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 27,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -11146,7 +11175,7 @@
       "path": "content/posts/the-market-repricing-of-productive-base.md",
       "title": "生产性基础的市场重定价 / The Market Repricing of Productive Base",
       "hash": "c2663c772f62",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 12,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -12015,7 +12044,7 @@
       "path": "content/posts/the-price-of-closing-optionality.md",
       "title": "关闭选择权的代价 / The Price of Closing Optionality",
       "hash": "a1baac73e8a9",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 18,
       "links_out": [
         "the-risk-is-the-belief-in-oversight-itself",
@@ -13393,7 +13422,7 @@
       "path": "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md",
       "title": "残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction",
       "hash": "557595ec8218",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 15,
       "links_out": [
         "when-malfunction-is-scored-as-intelligence",
@@ -13561,7 +13590,7 @@
       "path": "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md",
       "title": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility",
       "hash": "065ad3b3f1d6",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 21,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -25672,6 +25701,198 @@
       "to": "open-vision-in-a-closed-arena",
       "rel": "points_to",
       "label": "Open Vision in a Closed Arena"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "价格是言说，理解是交易"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-market-repricing-of-productive-base",
+      "rel": "points_to",
+      "label": "生产性基础的市场重定价"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "价值、货币与财富的生成机制"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "price-as-utterance-understanding-as-trade",
+      "rel": "points_to",
+      "label": "Price as Utterance, Understanding as Trade"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-market-repricing-of-productive-base",
+      "rel": "points_to",
+      "label": "The Market Repricing of Productive Base"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-generative-mechanics-of-value-money-and-wealth",
+      "rel": "points_to",
+      "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "production-consumption-and-the-minds-distinction",
+      "rel": "points_to",
+      "label": "生产、消费与心智的区分"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "production-consumption-and-the-minds-distinction",
+      "rel": "points_to",
+      "label": "Production, Consumption, and the Mind's Distinction"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-tide-of-residual-error-and-the-competitive-correction",
+      "rel": "points_to",
+      "label": "残余误差的潮汐与竞争性校正"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "rel": "points_to",
+      "label": "比特币作为价值储存童话的边界"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-tide-of-residual-error-and-the-competitive-correction",
+      "rel": "points_to",
+      "label": "The Tide of Residual Error and the Competitive Correction"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
+      "rel": "points_to",
+      "label": "The Boundary of Bitcoin as a Value-Storage Fairytale"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "系统的终极化与效用的反转"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-price-of-closing-optionality",
+      "rel": "points_to",
+      "label": "关闭选择权的代价"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "rel": "points_to",
+      "label": "The Ultimateization of Systems and the Inversion of Utility"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-price-of-closing-optionality",
+      "rel": "points_to",
+      "label": "The Price of Closing Optionality"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "rel": "points_to",
+      "label": "数字智能的可蒸馏边界与相对护城河"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "限制即自我限制"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
+      "rel": "points_to",
+      "label": "The Distillable Boundary of Digital Intelligence and Relative Moats"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "every-limitation-is-self-limitation",
+      "rel": "points_to",
+      "label": "Every Limitation Is Self-Limitation"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "限制是选择性的税"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "没有系统能被保持封闭"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "restriction-is-a-selective-tax",
+      "rel": "points_to",
+      "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "no-system-can-be-kept-closed",
+      "rel": "points_to",
+      "label": "No System Can Be Kept Closed"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "因果单向且保持开放，闭合即启动倒置"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
+      "rel": "points_to",
+      "label": "回报作为前提与因果方向的逆转"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
+      "rel": "points_to",
+      "label": "Payoff as Precondition and the Reversal of Causal Direction"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "open-vision-in-a-closed-arena",
+      "rel": "points_to",
+      "label": "封闭竞技场中的开放视野"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "open-vision-in-a-closed-arena",
+      "rel": "points_to",
+      "label": "Open Vision in a Closed Arena"
+    },
+    {
+      "from": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
     },
     {
       "from": "complexity-obscures-emergence-as-the-act-of-mind",
@@ -114179,8 +114400,8 @@
         "slug": "economics",
         "path": "content/book/economics.md",
         "title": "价值、市场与经济秩序 / Value, Markets, and Economic Order",
-        "hash": "ee876dbdac5e",
-        "out_degree": 26
+        "hash": "27461d15a1b6",
+        "out_degree": 27
       },
       {
         "id": "book:index-of-premises",
@@ -114188,8 +114409,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "f1f644b3eeac",
-        "out_degree": 515
+        "hash": "a47873e052b2",
+        "out_degree": 516
       },
       {
         "id": "book:intelligence",
@@ -115233,6 +115454,12 @@
         "to": "treating-present-finiteness-as-closure-while-treating-resources-as-infinite",
         "rel": "collects",
         "label": "将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite"
+      },
+      {
+        "from": "book:economics",
+        "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+        "rel": "collects",
+        "label": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation"
       },
       {
         "from": "book:index-of-premises",
@@ -116469,6 +116696,12 @@
         "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "rel": "collects",
         "label": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+        "rel": "collects",
+        "label": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation"
       },
       {
         "from": "book:index-of-premises",
@@ -118860,6 +119093,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+        "rel": "collects",
+        "label": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-homework-exam-inversion-registers-substitution",
         "rel": "collects",
         "label": "作业与考试的倒置折射出替代效应 / The Homework–Exam Inversion Registers Substitution"
@@ -120423,6 +120662,12 @@
         "to": "exponentials-at-relative-speeds",
         "rel": "collects",
         "label": "相对速度的指数 / Exponentials at Relative Speeds"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+        "rel": "collects",
+        "label": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation"
       },
       {
         "from": "book:index-of-premises",
@@ -124353,6 +124598,12 @@
         "to": "the-distillable-boundary-of-digital-intelligence-and-physical-correspondence",
         "rel": "collects",
         "label": "数字智能的可蒸馏边界与相对护城河 / The Distillable Boundary of Digital Intelligence and Relative Moats"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+        "rel": "collects",
+        "label": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation"
       },
       {
         "from": "book:index-of-premises",

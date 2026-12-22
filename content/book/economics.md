@@ -38,3 +38,4 @@ The essays in this part examine the closed premises of the rational choice postu
 - [信息不对称在锁定前被移除即毁其价值 / The Value of Information Asymmetry Is Destroyed When Removed Before Locking](../../posts/information-asymmetry-destroyed-before-locking/)
 - [空瓶的毁损与不可分辨的溢价 / Destruction of Empties and the Premium for Indistinguishability](../../posts/destruction-of-empties-and-the-premium-for-indistinguishability/)
 - [将当下有限性误作封闭，同时将资源视为无限 / Treating Present Finiteness as Closure While Treating Resources as Infinite](../../posts/treating-present-finiteness-as-closure-while-treating-resources-as-infinite/)
+- [关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation](../../posts/closing-the-field-and-the-causal-reversal-of-value-generation/)
