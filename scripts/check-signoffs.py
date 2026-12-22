@@ -36,9 +36,13 @@ Checks for each `work/<slug>/` node:
      as well as settled prior-wave orphan `work/<slug>/` directories satisfying all four
      strict guards (published post exists, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD`
      in `work/wave.md`, and complete Stage 1/2 sign-off with clean post git status whose
-     explicit `Prior:` origin differs from active `- N:` and active wave `DELTA` commits),
-     explicitly preserving `work/_wake/`, `work/plan/`, and any concurrent `/first-draft` or
-     `/scout` handoff directory.
+     explicit `Prior:` origin differs from active `- N:` and active wave `DELTA` commits)
+     and settled deferred `/wake` workspaces satisfying all five strict guards (Stage 3
+     post-publish `work/<slug>/_wake/` marker directory exists, published post exists with
+     clean git status, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD` in `work/wave.md`,
+     and complete matching Stage 1/2 sign-offs in `notes.md`), explicitly preserving
+     `work/_wake/`, `work/plan/`, and any concurrent `/first-draft` or `/scout` handoff
+     directory.
 
 Usage:
   python3 scripts/check-signoffs.py [--commit <sha>] <slug> [<slug2> ...]
@@ -1701,6 +1705,64 @@ def _is_settled_prior_wave_orphan(
     return not s2_errs
 
 
+def _is_settled_waking_workspace(
+    slug: str,
+    work_dir: pathlib.Path,
+    *,
+    active_or_hold_slugs: set[str],
+    dirty_posts: set[str],
+) -> bool:
+    # Guard 1: explicit post-publish Stage 3 tuck marker `work/<slug>/_wake/`
+    tucked_wake = work_dir / "_wake"
+    if not tucked_wake.is_dir() or tucked_wake.is_symlink():
+        return False
+    # Guard 2: published post exists and is clean in git
+    post_path = ROOT / "content" / "posts" / f"{slug}.md"
+    if not post_path.is_file() or f"content/posts/{slug}.md" in dirty_posts:
+        return False
+    # Guard 3: no pending /first-draft handoff for the same slug
+    if (ROOT / "work" / "_wake" / slug / "handoff.md").exists():
+        return False
+    # Guard 4: not unchecked [ ] or [HOLD in work/wave.md
+    if slug in active_or_hold_slugs:
+        return False
+    # Guard 5: complete matching Stage 1 & Stage 2 sign-offs in notes.md
+    notes_path = work_dir / "notes.md"
+    en_path = work_dir / "en.md"
+    zh_path = work_dir / "zh.md"
+    if (
+        not notes_path.is_file()
+        or notes_path.is_symlink()
+        or not en_path.is_file()
+        or en_path.is_symlink()
+        or not zh_path.is_file()
+        or zh_path.is_symlink()
+    ):
+        return False
+    try:
+        notes_text = notes_path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    m_drafter = last_match(r"^(?:DRAFTER|CRITIC):\s*confirmed\b([^\n]*)$", notes_text)
+    if not m_drafter:
+        return False
+    d_sha, d_err = parse_digest_token(m_drafter.group(1), "sha256")
+    if d_err or not d_sha or d_sha == "0" * 64:
+        return False
+    if sha256_file(en_path) != d_sha:
+        return False
+    _, s2_errs = verify_stage2_signoffs(
+        slug,
+        en_path,
+        d_sha,
+        zh_path,
+        notes_text,
+        notes_text,
+        require_signoffs=True,
+    )
+    return not s2_errs
+
+
 def clean_sleep(dry_run: bool = False) -> int:
     work_root = ROOT / "work"
     active_recaps = find_active_recap_logs(work_root / "_logs")
@@ -1713,11 +1775,7 @@ def clean_sleep(dry_run: bool = False) -> int:
         return 0
 
     wave_path = work_root / "wave.md"
-    if not wave_path.is_file():
-        print("ERROR: work/wave.md not found", file=sys.stderr)
-        return 1
-
-    wave_text = wave_path.read_text(encoding="utf-8")
+    wave_text = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
     active_origins, active_wave_shas = _extract_active_wave_origins(wave_text)
     active_or_hold_slugs = _extract_unchecked_or_hold_slugs(wave_text)
     special_sweeps = ("_plan-consolidation", "_reverse-link-sweep", "_post-wave-sweep")
@@ -1751,6 +1809,7 @@ def clean_sleep(dry_run: bool = False) -> int:
     eligible_names: list[str] = []
     skipped_wave_slugs: list[str] = []
     orphan_slugs: list[str] = []
+    waking_slugs: list[str] = []
 
     for sp in checked_specials:
         if sp not in eligible_names:
@@ -1775,7 +1834,7 @@ def clean_sleep(dry_run: bool = False) -> int:
         else:
             skipped_wave_slugs.append(slug)
 
-    # Detect settled prior-wave orphan work/<slug>/ directories under strict 4-part guards
+    # Detect settled prior-wave orphans (4-part guard) and deferred /wake workspaces (5-part guard)
     dirty_posts = _git_dirty_post_paths()
     if work_root.is_dir():
         for entry in sorted(work_root.iterdir()):
@@ -1798,9 +1857,17 @@ def clean_sleep(dry_run: bool = False) -> int:
                     for layer_dir in sorted(work_root.glob(pattern)):
                         if layer_dir.is_dir() and not layer_dir.is_symlink() and layer_dir.name not in eligible_names:
                             eligible_names.append(layer_dir.name)
+            elif _is_settled_waking_workspace(
+                name,
+                entry,
+                active_or_hold_slugs=active_or_hold_slugs,
+                dirty_posts=dirty_posts,
+            ):
+                waking_slugs.append(name)
+                eligible_names.append(name)
 
     unsettled_recaps = find_unsettled_recap_logs(work_root / "_logs")
-    if (checked_slugs or checked_specials or orphan_slugs) and not unsettled_recaps:
+    if (checked_slugs or checked_specials or orphan_slugs or waking_slugs) and not unsettled_recaps:
         if "_logs" not in eligible_names:
             eligible_names.append("_logs")
 
@@ -1820,6 +1887,7 @@ def clean_sleep(dry_run: bool = False) -> int:
 
     delete_set = {d.resolve() for d in dirs_to_delete}
     orphan_rel = [str((work_root / s).relative_to(ROOT)) for s in orphan_slugs if (work_root / s).resolve() in delete_set]
+    waking_rel = [str((work_root / s).relative_to(ROOT)) for s in waking_slugs if (work_root / s).resolve() in delete_set]
     preserved_dirs: list[pathlib.Path] = []
     if work_root.is_dir():
         for entry in sorted(work_root.iterdir()):
@@ -1840,7 +1908,7 @@ def clean_sleep(dry_run: bool = False) -> int:
         raw_clean_items.extend(extract_todo_blocks(d.name))
     new_todo_lines = filter_and_dedup_todo_items(
         raw_clean_items,
-        resolved_slugs=(set(checked_slugs) - active_or_hold_slugs) | checked_book_surfaces | set(orphan_slugs),
+        resolved_slugs=(set(checked_slugs) - active_or_hold_slugs) | checked_book_surfaces | set(orphan_slugs) | set(waking_slugs),
         existing_todo_lines=kept_todo_lines,
         valid_posts=valid_posts,
         valid_books=valid_books,
@@ -1852,6 +1920,7 @@ def clean_sleep(dry_run: bool = False) -> int:
             f"CLEAN_SLEEP_DRY_RUN: wave_checked_nodes={len(checked_slugs)} "
             f"wave_checked_sweeps={len(checked_specials)} "
             f"orphaned_prior_wave={len(orphan_rel)} "
+            f"settled_waking={len(waking_rel)} "
             f"existing_to_delete={len(dirs_to_delete)} "
             f"preserved={len(preserved_dirs)} "
             f"todo_to_harvest={len(new_todo_lines)}"
@@ -1859,6 +1928,8 @@ def clean_sleep(dry_run: bool = False) -> int:
         print(f"WOULD_DELETE: {', '.join(del_rel) if del_rel else 'none'}")
         if orphan_rel:
             print(f"ORPHANED_PRIOR_WAVE: {', '.join(orphan_rel)}")
+        if waking_rel:
+            print(f"SETTLED_WAKING: {', '.join(waking_rel)}")
         print(f"PRESERVED: {', '.join(pres_rel) if pres_rel else 'none'}")
         if new_todo_lines:
             print("WOULD_HARVEST_TODO:")
@@ -1885,6 +1956,7 @@ def clean_sleep(dry_run: bool = False) -> int:
     print(
         f"CLEAN_SLEEP_DONE: deleted={len(dirs_to_delete)} "
         f"orphaned_prior_wave={len(orphan_rel)} "
+        f"settled_waking={len(waking_rel)} "
         f"preserved={len(preserved_dirs)} "
         f"todo_harvested={len(new_todo_lines)} "
         f"deleted_dirs=[{', '.join(del_rel)}] "

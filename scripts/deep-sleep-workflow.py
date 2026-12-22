@@ -1348,7 +1348,7 @@ async def main() -> dict:
 
     clean_sleep_deferred = False
     clean_sleep_summary: str | None = None
-    if (ROOT / "work" / "wave.md").is_file():
+    if (ROOT / "work" / "wave.md").is_file() or any((ROOT / "work").glob("*/_wake")):
         clean_proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
         clean_lines = clean_proc.stdout.strip().splitlines()
         clean_sleep_summary = (

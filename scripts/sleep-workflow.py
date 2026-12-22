@@ -2128,11 +2128,12 @@ async def main() -> dict:
     wave_path = ROOT / "work" / "wave.md"
     clean_sleep_deferred = False
     clean_sleep_summary: str | None = None
-    if wave_path.is_file():
-        wave_text_pre = wave_path.read_text(encoding="utf-8")
-        existing_origins = parse_origins_from_wave(wave_text_pre)
-        is_fresh_wave = existing_origins != origins
-        if is_fresh_wave or not has_checked_sleep_items(wave_text_pre):
+    has_deferred_waking = any((ROOT / "work").glob("*/_wake"))
+    if wave_path.is_file() or has_deferred_waking:
+        wave_text_pre = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
+        existing_origins = parse_origins_from_wave(wave_text_pre) if wave_text_pre else []
+        is_fresh_wave = (not wave_path.is_file()) or (existing_origins != origins)
+        if is_fresh_wave or not has_checked_sleep_items(wave_text_pre) or has_deferred_waking:
             clean_proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
             clean_lines = clean_proc.stdout.strip().splitlines()
             clean_sleep_summary = (
