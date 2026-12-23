@@ -37,10 +37,12 @@ Checks for each `work/<slug>/` node:
      strict guards (published post exists, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD`
      in `work/wave.md`, and complete Stage 1/2 sign-off with clean post git status whose
      explicit `Prior:` origin differs from active `- N:` and active wave `DELTA` commits)
-     and settled deferred `/wake` workspaces satisfying all five strict guards (Stage 3
-     post-publish `work/<slug>/_wake/` marker directory exists, published post exists with
-     clean git status, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD` in `work/wave.md`,
-     and complete matching Stage 1/2 sign-offs in `notes.md`), explicitly preserving
+     and settled deferred `/wake` or direct-refinement workspaces satisfying all five
+     strict guards (Stage 3 post-publish `work/<slug>/_wake/` marker directory exists
+     OR—with no `.h1-sync.json` and no active-wave `Prior:`—locked `work/<slug>/{en,zh}.md`
+     interleave byte-identically to git-clean `content/posts/<slug>.md`, published post
+     exists with clean git status, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD`
+     in `work/wave.md`, and complete matching Stage 1/2 sign-offs in `notes.md`), explicitly preserving
      `work/_wake/`, `work/plan/`, and any concurrent `/first-draft` or `/scout` handoff
      directory.
 
@@ -55,6 +57,7 @@ Usage:
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import pathlib
 import re
 import shutil
@@ -1705,16 +1708,39 @@ def _is_settled_prior_wave_orphan(
     return not s2_errs
 
 
+_INTERLEAVE_POST_MOD = None
+
+
+def _load_interleave_post_module():
+    global _INTERLEAVE_POST_MOD
+    if _INTERLEAVE_POST_MOD is None:
+        spec = importlib.util.spec_from_file_location(
+            "_interleave_post",
+            ROOT / "scripts" / "interleave-post.py",
+        )
+        if spec is None or spec.loader is None:
+            raise RuntimeError("Cannot load scripts/interleave-post.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        _INTERLEAVE_POST_MOD = mod
+    return _INTERLEAVE_POST_MOD
+
+
 def _is_settled_waking_workspace(
     slug: str,
     work_dir: pathlib.Path,
     *,
     active_or_hold_slugs: set[str],
     dirty_posts: set[str],
+    active_origins: list[tuple[str, str]] | tuple[tuple[str, str], ...] = (),
+    active_wave_shas: set[str] | frozenset[str] = frozenset(),
 ) -> bool:
-    # Guard 1: explicit post-publish Stage 3 tuck marker `work/<slug>/_wake/`
+    # Guard 1: either explicit post-publish Stage 3 tuck marker `work/<slug>/_wake/`
+    # OR (for direct Stage 1–3 refinements without Stage 0 `_wake/` seed files)
+    # byte-exact interleave parity against git-clean `content/posts/<slug>.md` (verified after Guard 5)
     tucked_wake = work_dir / "_wake"
-    if not tucked_wake.is_dir() or tucked_wake.is_symlink():
+    has_tucked_wake = tucked_wake.is_dir() and not tucked_wake.is_symlink()
+    if not has_tucked_wake and (work_dir / ".h1-sync.json").exists():
         return False
     # Guard 2: published post exists and is clean in git
     post_path = ROOT / "content" / "posts" / f"{slug}.md"
@@ -1743,6 +1769,14 @@ def _is_settled_waking_workspace(
         notes_text = notes_path.read_text(encoding="utf-8", errors="replace")
     except OSError:
         return False
+    if not has_tucked_wake:
+        for p_slug, p_sha in _extract_notes_prior_tokens(notes_text):
+            for a_slug, a_sha in active_origins:
+                if p_slug == a_slug and _sha_prefixes_match(p_sha, a_sha):
+                    return False
+            for w_sha in active_wave_shas:
+                if _sha_prefixes_match(p_sha, w_sha):
+                    return False
     m_drafter = last_match(r"^(?:DRAFTER|CRITIC):\s*confirmed\b([^\n]*)$", notes_text)
     if not m_drafter:
         return False
@@ -1760,7 +1794,19 @@ def _is_settled_waking_workspace(
         notes_text,
         require_signoffs=True,
     )
-    return not s2_errs
+    if s2_errs:
+        return False
+    if has_tucked_wake:
+        return True
+    # Direct-refinement publication proof: locked zh.md + en.md interleave byte-identically to git-clean post
+    try:
+        mod = _load_interleave_post_module()
+        zh_blocks = mod.split_blocks(zh_path.read_text(encoding="utf-8"))
+        en_blocks = mod.split_blocks(en_path.read_text(encoding="utf-8"))
+        rendered = "\n\n".join(mod.interleave_blocks(slug, zh_blocks, en_blocks)) + "\n"
+        return rendered == post_path.read_text(encoding="utf-8")
+    except Exception:
+        return False
 
 
 def clean_sleep(dry_run: bool = False) -> int:
@@ -1834,7 +1880,7 @@ def clean_sleep(dry_run: bool = False) -> int:
         else:
             skipped_wave_slugs.append(slug)
 
-    # Detect settled prior-wave orphans (4-part guard) and deferred /wake workspaces (5-part guard)
+    # Detect settled prior-wave orphans (4-part guard) and deferred /wake or direct-refinement workspaces (5-part guard)
     dirty_posts = _git_dirty_post_paths()
     if work_root.is_dir():
         for entry in sorted(work_root.iterdir()):
@@ -1862,6 +1908,8 @@ def clean_sleep(dry_run: bool = False) -> int:
                 entry,
                 active_or_hold_slugs=active_or_hold_slugs,
                 dirty_posts=dirty_posts,
+                active_origins=active_origins,
+                active_wave_shas=active_wave_shas,
             ):
                 waking_slugs.append(name)
                 eligible_names.append(name)
