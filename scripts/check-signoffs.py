@@ -39,10 +39,11 @@ Checks for each `work/<slug>/` node:
      explicit `Prior:` origin differs from active `- N:` and active wave `DELTA` commits)
      and settled deferred `/wake` or direct-refinement workspaces satisfying all five
      strict guards (Stage 3 post-publish `work/<slug>/_wake/` marker directory exists
-     OR—with no `.h1-sync.json` and no active-wave `Prior:`—locked `work/<slug>/{en,zh}.md`
-     interleave byte-identically to git-clean `content/posts/<slug>.md`, published post
-     exists with clean git status, no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD`
-     in `work/wave.md`, and complete matching Stage 1/2 sign-offs in `notes.md`), explicitly preserving
+     OR—with no `.h1-sync.json`, no active-wave `Prior:`, and no untucked flat
+     `work/_wake/` seed files—locked `work/<slug>/{en,zh}.md` interleave byte-identically
+     to git-clean `content/posts/<slug>.md`, published post exists with clean git status,
+     no `work/_wake/<slug>/handoff.md`, not `[ ]`/`[HOLD` in `work/wave.md`, and complete
+     matching Stage 1/2 sign-offs in `notes.md`), explicitly preserving
      `work/_wake/`, `work/plan/`, and any concurrent `/first-draft` or `/scout` handoff
      directory.
 
@@ -1726,6 +1727,32 @@ def _load_interleave_post_module():
     return _INTERLEAVE_POST_MOD
 
 
+_OPERATOR_DROP_RE = re.compile(r"^OPERATOR:\s*DROP\b", flags=re.MULTILINE)
+
+
+def _has_untucked_flat_wake_seeds(work_root: pathlib.Path) -> bool:
+    wake_dir = work_root / "_wake"
+    if not wake_dir.is_dir() or wake_dir.is_symlink():
+        return False
+    eval_path = wake_dir / "eval.md"
+    if eval_path.is_file() and not eval_path.is_symlink():
+        try:
+            if _OPERATOR_DROP_RE.search(eval_path.read_text(encoding="utf-8", errors="replace")):
+                return False
+        except OSError:
+            return True
+    try:
+        entries = list(wake_dir.iterdir())
+    except OSError:
+        return True
+    for entry in entries:
+        if entry.name.startswith(".") or entry.name == "interrupt":
+            continue
+        if entry.is_file() or entry.is_symlink():
+            return True
+    return False
+
+
 def _is_settled_waking_workspace(
     slug: str,
     work_dir: pathlib.Path,
@@ -1734,6 +1761,7 @@ def _is_settled_waking_workspace(
     dirty_posts: set[str],
     active_origins: list[tuple[str, str]] | tuple[tuple[str, str], ...] = (),
     active_wave_shas: set[str] | frozenset[str] = frozenset(),
+    has_flat_wake_seeds: bool | None = None,
 ) -> bool:
     # Guard 1: either explicit post-publish Stage 3 tuck marker `work/<slug>/_wake/`
     # OR (for direct Stage 1–3 refinements without Stage 0 `_wake/` seed files)
@@ -1746,9 +1774,18 @@ def _is_settled_waking_workspace(
     post_path = ROOT / "content" / "posts" / f"{slug}.md"
     if not post_path.is_file() or f"content/posts/{slug}.md" in dirty_posts:
         return False
-    # Guard 3: no pending /first-draft handoff for the same slug
+    # Guard 3: no pending /first-draft handoff for the same slug, and (for the untucked
+    # byte-exact interleave branch) no untucked flat interactive /wake seed files in work/_wake/
     if (ROOT / "work" / "_wake" / slug / "handoff.md").exists():
         return False
+    if not has_tucked_wake:
+        flat_seeds = (
+            _has_untucked_flat_wake_seeds(work_dir.parent)
+            if has_flat_wake_seeds is None
+            else has_flat_wake_seeds
+        )
+        if flat_seeds:
+            return False
     # Guard 4: not unchecked [ ] or [HOLD in work/wave.md
     if slug in active_or_hold_slugs:
         return False
@@ -1882,6 +1919,7 @@ def clean_sleep(dry_run: bool = False) -> int:
 
     # Detect settled prior-wave orphans (4-part guard) and deferred /wake or direct-refinement workspaces (5-part guard)
     dirty_posts = _git_dirty_post_paths()
+    has_flat_wake_seeds = _has_untucked_flat_wake_seeds(work_root)
     if work_root.is_dir():
         for entry in sorted(work_root.iterdir()):
             if not entry.is_dir() or entry.is_symlink():
@@ -1910,6 +1948,7 @@ def clean_sleep(dry_run: bool = False) -> int:
                 dirty_posts=dirty_posts,
                 active_origins=active_origins,
                 active_wave_shas=active_wave_shas,
+                has_flat_wake_seeds=has_flat_wake_seeds,
             ):
                 waking_slugs.append(name)
                 eligible_names.append(name)
