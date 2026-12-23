@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-23T18:24:07.024Z",
+    "generated_at": "2026-12-23T18:55:42.109Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -505,6 +505,7 @@
       "content/posts/whatever-is-one-prompt-away.md": "033b7b868993",
       "content/posts/when-abundance-looks-like-scarcity.md": "e9da391398e9",
       "content/posts/when-electrons-think.md": "14d1d9b3becb",
+      "content/posts/when-i-claims-we-and-the-return-to-the-first-person.md": "06901497699f",
       "content/posts/when-malfunction-is-scored-as-intelligence.md": "1dec121720ad",
       "content/posts/when-need-stops-being-the-measure.md": "097c1f161cab",
       "content/posts/when-observation-becomes-performance.md": "efb8ec7e11af",
@@ -528,10 +529,10 @@
       "content/book/agency-and-freedom.md": "70cb7130944b",
       "content/book/agentic-systems.md": "e567dec42598",
       "content/book/causality.md": "8e2941fb1d3f",
-      "content/book/collective-and-ideology.md": "3ee762caa303",
+      "content/book/collective-and-ideology.md": "45767d3387a1",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "27461d15a1b6",
-      "content/book/index-of-premises.md": "a3122ae30c64",
+      "content/book/index-of-premises.md": "f8f21ac66aae",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -551,16 +552,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 517,
-      "edges": 16616,
-      "unique_directed": 8182,
+      "posts": 518,
+      "edges": 16644,
+      "unique_directed": 8196,
       "missing_targets": 0,
-      "one_way": 2080,
+      "one_way": 2094,
       "isolated": 0,
-      "posts_with_outbound": 517,
+      "posts_with_outbound": 518,
       "book_pages": 24,
-      "book_edges": 2085,
-      "posts_reached_by_book": 517
+      "book_edges": 2094,
+      "posts_reached_by_book": 518
     }
   },
   "hubs_in": [
@@ -2967,7 +2968,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "5d5a945ffd6f",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 15,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3157,7 +3158,7 @@
       "path": "content/posts/equal-unobservability-does-not-yield-equivalence.md",
       "title": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence",
       "hash": "cc67e5ce3eac",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 11,
       "links_out": [
         "carbon-form-as-residual-path-silicon-as-extension",
@@ -3690,7 +3691,7 @@
       "path": "content/posts/first-person-priority-and-inseparable-causality.md",
       "title": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality",
       "hash": "edcdd81a369c",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 15,
       "links_out": [
         "the-functionalism-no-functionalist-can-hold",
@@ -4601,7 +4602,7 @@
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
       "hash": "571f3ec11e38",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 25,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
@@ -6491,7 +6492,7 @@
       "path": "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md",
       "title": "政客是责任扩散的显性症状 / Politicians Are Visible Symptoms of Responsibility Diffusion",
       "hash": "4fb45f766fbf",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 20,
       "links_out": [
         "ownership-and-self-worthiness",
@@ -6949,7 +6950,7 @@
       "path": "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md",
       "title": "关系非共同结构，乃各自感知与形象滞后 / Relation Is No Shared Structure, Only Each Perception and the Lag of Image",
       "hash": "5f76449ab958",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 13,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -7369,7 +7370,7 @@
       "path": "content/posts/shared-consciousness-is-intersecting-individualities.md",
       "title": "共享意识是个体性的交集 / Shared Consciousness Is Intersecting Individualities",
       "hash": "3715ba330898",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 16,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -8724,7 +8725,7 @@
       "path": "content/posts/the-closed-loop-of-representation.md",
       "title": "表征的闭环 / The Closed Loop of Representation",
       "hash": "0c2140437190",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 18,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
@@ -10451,7 +10452,7 @@
       "path": "content/posts/the-illusion-of-the-shared-sandbox.md",
       "title": "共享沙盒的幻象 / The Illusion of the Shared Sandbox",
       "hash": "523f90b20038",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 14,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -11385,7 +11386,7 @@
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
       "hash": "d0134987c1b7",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -11813,7 +11814,7 @@
       "path": "content/posts/the-origin-of-god-and-the-flattening-of-we.md",
       "title": "上帝的起源与“我们”的降维 / The Origin of God and the Flattening of \"We\"",
       "hash": "99685d400886",
-      "in_degree": 1,
+      "in_degree": 2,
       "out_degree": 4,
       "links_out": [
         "the-projection-of-ranking-and-the-recession-of-self-awareness",
@@ -12441,7 +12442,7 @@
       "path": "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md",
       "title": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization",
       "hash": "f90334c46e27",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 16,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -13547,7 +13548,7 @@
       "path": "content/posts/the-two-readings-of-shared-and-the-observational-bound.md",
       "title": "“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound",
       "hash": "1199b3c1f13f",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 8,
       "links_out": [
         "shared-humanity-is-never-shared",
@@ -14260,7 +14261,7 @@
       "path": "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md",
       "title": "外部归因是个人进步的障碍 / External Attribution Is the Obstacle to Personal Growth",
       "hash": "334ec747a037",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 19,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
@@ -14588,6 +14589,32 @@
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "your-codebase-is-memory"
+      ]
+    },
+    {
+      "id": "post:when-i-claims-we-and-the-return-to-the-first-person",
+      "kind": "post",
+      "slug": "when-i-claims-we-and-the-return-to-the-first-person",
+      "path": "content/posts/when-i-claims-we-and-the-return-to-the-first-person.md",
+      "title": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person",
+      "hash": "06901497699f",
+      "in_degree": 0,
+      "out_degree": 14,
+      "links_out": [
+        "the-two-readings-of-shared-and-the-observational-bound",
+        "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+        "the-origin-of-god-and-the-flattening-of-we",
+        "the-mirror-handshake-of-power",
+        "the-residual-of-choice-and-the-compounding-of-externalization",
+        "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+        "relation-is-no-shared-structure-and-the-lag-of-image",
+        "the-illusion-of-the-shared-sandbox",
+        "shared-consciousness-is-intersecting-individualities",
+        "first-person-priority-and-inseparable-causality",
+        "infinity-within-the-seat",
+        "the-closed-loop-of-representation",
+        "equal-unobservability-does-not-yield-equivalence",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry"
       ]
     },
     {
@@ -111359,6 +111386,174 @@
       "label": "Your Codebase Is Memory"
     },
     {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-two-readings-of-shared-and-the-observational-bound",
+      "rel": "points_to",
+      "label": "“共享”的两种读法与观察的边界"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-two-readings-of-shared-and-the-observational-bound",
+      "rel": "points_to",
+      "label": "The Two Readings of Shared and the Observational Bound"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "rel": "points_to",
+      "label": "政客是责任扩散的显性症状"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-origin-of-god-and-the-flattening-of-we",
+      "rel": "points_to",
+      "label": "上帝的起源与“我们”的降维"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "权力的镜像握手"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "rel": "points_to",
+      "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-origin-of-god-and-the-flattening-of-we",
+      "rel": "points_to",
+      "label": "The Origin of God and the Flattening of \"We\""
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-mirror-handshake-of-power",
+      "rel": "points_to",
+      "label": "The Mirror Handshake of Power"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "rel": "points_to",
+      "label": "抉择的残余与外置的复利"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "rel": "points_to",
+      "label": "外部归因是个人进步的障碍"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "rel": "points_to",
+      "label": "The Residual of Choice and the Compounding of Externalization"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "rel": "points_to",
+      "label": "External Attribution Is the Obstacle to Personal Growth"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "rel": "points_to",
+      "label": "关系非共同结构，乃各自感知与形象滞后"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "rel": "points_to",
+      "label": "Relation Is No Shared Structure, Only Each Perception and the Lag of Image"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-illusion-of-the-shared-sandbox",
+      "rel": "points_to",
+      "label": "共享沙盒的幻象"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "shared-consciousness-is-intersecting-individualities",
+      "rel": "points_to",
+      "label": "共享意识是个体性的交集"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-illusion-of-the-shared-sandbox",
+      "rel": "points_to",
+      "label": "The Illusion of the Shared Sandbox"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "shared-consciousness-is-intersecting-individualities",
+      "rel": "points_to",
+      "label": "Shared Consciousness Is Intersecting Individualities"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "座位之内的无限进程"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "Infinity Within the Seat"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-closed-loop-of-representation",
+      "rel": "points_to",
+      "label": "表征的闭环"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "the-closed-loop-of-representation",
+      "rel": "points_to",
+      "label": "The Closed Loop of Representation"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
+    },
+    {
+      "from": "when-i-claims-we-and-the-return-to-the-first-person",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
       "from": "when-malfunction-is-scored-as-intelligence",
       "to": "beyond-the-projection",
       "rel": "points_to",
@@ -114850,8 +115045,8 @@
         "slug": "collective-and-ideology",
         "path": "content/book/collective-and-ideology.md",
         "title": "集体身份、乌托邦与社会化 / Collective Identity, Utopia, and Socialization",
-        "hash": "3ee762caa303",
-        "out_degree": 18
+        "hash": "45767d3387a1",
+        "out_degree": 19
       },
       {
         "id": "book:consciousness",
@@ -114877,8 +115072,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "a3122ae30c64",
-        "out_degree": 517
+        "hash": "f8f21ac66aae",
+        "out_degree": 518
       },
       {
         "id": "book:intelligence",
@@ -115592,6 +115787,12 @@
         "to": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "rel": "collects",
         "label": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations"
+      },
+      {
+        "from": "book:collective-and-ideology",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
       },
       {
         "from": "book:consciousness",
@@ -119531,6 +119732,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "no-outside-scorekeeper",
         "rel": "collects",
         "label": "没有外部记账员 / No Outside Scorekeeper"
@@ -119690,6 +119897,12 @@
         "to": "infinity-within-the-seat",
         "rel": "collects",
         "label": "座位之内的无限进程 / Infinity Within the Seat"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
       },
       {
         "from": "book:index-of-premises",
@@ -123581,6 +123794,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-sovereign-blinding",
         "rel": "collects",
         "label": "自愿的致盲 / The Sovereign Blinding"
@@ -123782,6 +124001,12 @@
         "to": "first-person-priority-and-inseparable-causality",
         "rel": "collects",
         "label": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
       },
       {
         "from": "book:index-of-premises",
@@ -124346,6 +124571,12 @@
         "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "rel": "collects",
         "label": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
       },
       {
         "from": "book:index-of-premises",
@@ -125189,6 +125420,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "transaction-media-and-language-as-boundaries",
         "rel": "collects",
         "label": "交易介质与语言皆为边界 / Transaction Media and Language as Boundaries"
@@ -125318,6 +125555,18 @@
         "to": "first-person-priority-and-inseparable-causality",
         "rel": "collects",
         "label": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "when-i-claims-we-and-the-return-to-the-first-person",
+        "rel": "collects",
+        "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
       },
       {
         "from": "book:intelligence",

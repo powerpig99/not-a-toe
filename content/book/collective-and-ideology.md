@@ -30,3 +30,4 @@ The essays in this part trace how identity binaries pre-install war, why belief 
 - [正交的拒绝 / The Orthogonal Refusal](../../posts/the-orthogonal-refusal/)
 - [“共享”的两种读法与观察的边界 / The Two Readings of Shared and the Observational Bound](../../posts/the-two-readings-of-shared-and-the-observational-bound/)
 - [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/)
+- [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/)
