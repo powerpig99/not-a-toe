@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-23T07:31:03.087Z",
+    "generated_at": "2026-12-23T18:24:07.024Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -21,7 +21,7 @@
       "content/posts/agency-and-the-pattern.md": "aef4b85afb54",
       "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "cc683221eca4",
       "content/posts/agency-contradiction-and-the-relocation-of-power.md": "eaadfa355d33",
-      "content/posts/agency-does-not-arise.md": "8982eb1a399f",
+      "content/posts/agency-does-not-arise.md": "0f348827844d",
       "content/posts/agency-relocated-into-the-formal-model.md": "e5319a6c374c",
       "content/posts/agents_leia_ontological_clarity.md": "46817b178fff",
       "content/posts/agi-and-asi-are-temporary-goalposts.md": "c817e0f62c89",
@@ -42,9 +42,9 @@
       "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "b6ee1bb00568",
       "content/posts/carbon-form-as-residual-path-silicon-as-extension.md": "e7de4f7531e7",
       "content/posts/causality-all-the-way.md": "8f2304448ac8",
-      "content/posts/causality-and-the-irreducible-prior.md": "8ef492b53b9a",
+      "content/posts/causality-and-the-irreducible-prior.md": "97de10be8287",
       "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md": "d72ae748ec38",
-      "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "ce162311c7cf",
+      "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "7808383577a9",
       "content/posts/causality-stays-at-the-edge-that-steers.md": "40dba57c9224",
       "content/posts/cheng-gong-xue.md": "fe265e6d153f",
       "content/posts/choice-itself-has-no-inherent-weight.md": "4ec095f6770d",
@@ -85,7 +85,7 @@
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
       "content/posts/displayed-solitude-is-residual-after-secured-connection.md": "084dfa083081",
       "content/posts/distillation-compression-agency.md": "77d1de4313df",
-      "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md": "bda67207980d",
+      "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md": "5d5a945ffd6f",
       "content/posts/du-zhongwen-zhexue-jianshi-you-gan.md": "b64fa4420bd4",
       "content/posts/dynamic-resnet-of-skill-loops.md": "57cca0493ef9",
       "content/posts/e-shi-feng-bi-de-shan.md": "53ebdd84cb01",
@@ -162,7 +162,7 @@
       "content/posts/lossless-knowledge-of-an-open-field-is-incoherent.md": "db382aa20e1c",
       "content/posts/lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun.md": "ed1fd75c624a",
       "content/posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence.md": "9eeba4ce94c6",
-      "content/posts/manifesto-of-not-a-theory-of-everything.md": "af1f313cf381",
+      "content/posts/manifesto-of-not-a-theory-of-everything.md": "a460fb03f8a6",
       "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "1a80b026467d",
       "content/posts/meaning-of-life-refined.md": "4d7d52d18cca",
       "content/posts/mei-you-pu-du-zhi-you-zi-du.md": "14a10a89861a",
@@ -192,7 +192,7 @@
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "2169a4c521b1",
       "content/posts/on-the-boundaries-of-what-can-be-said-about-p-and-np.md": "fe85d2ba43a4",
-      "content/posts/one-cannot-escape-ones-own-mind.md": "2f3d3aebaada",
+      "content/posts/one-cannot-escape-ones-own-mind.md": "14393a7755c4",
       "content/posts/ones-potential-as-threat-or-inspiration.md": "9c5c682f7464",
       "content/posts/only-if-it-is-not-kept-empty.md": "ecb18fb3682c",
       "content/posts/ontos-is-a-method-agent.md": "4224657b580a",
@@ -272,13 +272,13 @@
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "a97ac815893a",
-      "content/posts/the-boundary-of-the-frame.md": "4961d7b8da4c",
+      "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
       "content/posts/the-brain-does-not-backprop.md": "e1886dd17252",
       "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "0f06ec0e7b51",
       "content/posts/the-built-in-infinity-of-integers-and-the-backgrounded-choice.md": "c10ac0917b37",
       "content/posts/the-capability-reversal-of-empathy-and-the-contest-of-boundaries.md": "e02a94af9e7e",
       "content/posts/the-carry-that-cannot-be-named-inside-the-register.md": "22b15b1ea9bf",
-      "content/posts/the-cartesian-overstep-and-the-frenzy-of-creation.md": "e9361287ba08",
+      "content/posts/the-cartesian-overstep-and-the-frenzy-of-creation.md": "f67e2f482dd7",
       "content/posts/the-category-error-of-better.md": "210708ccfb46",
       "content/posts/the-causal-inversion-of-partnership.md": "cb75b4eb009e",
       "content/posts/the-causal-inversion-of-philosophical-agency.md": "d9297e97d7d6",
@@ -327,11 +327,11 @@
       "content/posts/the-frame-that-conceals-improvement.md": "9601726f2969",
       "content/posts/the-free-mind-is-displaced-by-what-claims-to-protect-it.md": "3de5c6b1311f",
       "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md": "bf8da2e6415d",
-      "content/posts/the-freedom-of-will-to-deny-itself.md": "b60f37ce6650",
+      "content/posts/the-freedom-of-will-to-deny-itself.md": "4af7cb2bea97",
       "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "4b3bad1d2784",
       "content/posts/the-frontier-lifts-the-floor.md": "95803e670df6",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
-      "content/posts/the-functionalism-no-functionalist-can-hold.md": "ce9d221bd597",
+      "content/posts/the-functionalism-no-functionalist-can-hold.md": "b36732479907",
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
       "content/posts/the-generative-contradiction.md": "e53ea7486fbb",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "5428ddd808aa",
@@ -366,7 +366,7 @@
       "content/posts/the-invisible-gods-eye.md": "37b204698027",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "b87af4026bf1",
       "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "be1c9720831a",
-      "content/posts/the-irreducible-observer.md": "815e07c27069",
+      "content/posts/the-irreducible-observer.md": "2c177ebbb7a0",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "ae009ca8d8ab",
       "content/posts/the-judgment-that-classifies-the-complaint.md": "1488e9dfcced",
       "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "bf9ec893acfd",
@@ -409,7 +409,7 @@
       "content/posts/the-other-coherence.md": "8dac9149aa79",
       "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "1d3ca1ea61d8",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "6767dfb2314d",
-      "content/posts/the-path-drawn-one-step-at-a-time.md": "d1225d8c19d6",
+      "content/posts/the-path-drawn-one-step-at-a-time.md": "ce160b066750",
       "content/posts/the-perceiver-and-the-trace.md": "519d034d5194",
       "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "160aa47e40ba",
       "content/posts/the-power-law-of-surrendered-agency.md": "6c07d455645b",
@@ -552,10 +552,10 @@
     },
     "stats": {
       "posts": 517,
-      "edges": 16592,
-      "unique_directed": 8170,
+      "edges": 16616,
+      "unique_directed": 8182,
       "missing_targets": 0,
-      "one_way": 2092,
+      "one_way": 2080,
       "isolated": 0,
       "posts_with_outbound": 517,
       "book_pages": 24,
@@ -1127,9 +1127,9 @@
       "slug": "agency-does-not-arise",
       "path": "content/posts/agency-does-not-arise.md",
       "title": "主体性不曾涌现 / Agency Does Not Arise",
-      "hash": "8982eb1a399f",
+      "hash": "0f348827844d",
       "in_degree": 22,
-      "out_degree": 20,
+      "out_degree": 21,
       "links_out": [
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "complexity-obscures-emergence-as-the-act-of-mind",
@@ -1139,6 +1139,7 @@
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "causality-and-the-irreducible-prior",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+        "first-person-priority-and-inseparable-causality",
         "the-cartesian-overstep-and-the-frenzy-of-creation",
         "one-cannot-escape-ones-own-mind",
         "consciousness-never-appears-as-data-among-data",
@@ -1712,9 +1713,9 @@
       "slug": "causality-and-the-irreducible-prior",
       "path": "content/posts/causality-and-the-irreducible-prior.md",
       "title": "因果与不可化约的先在 / Causality and the Irreducible Prior",
-      "hash": "8ef492b53b9a",
+      "hash": "97de10be8287",
       "in_degree": 13,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "causality-all-the-way",
         "consciousness-never-appears-as-data-among-data",
@@ -1730,7 +1731,8 @@
         "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "reality-is-the-minds-ongoing-realization",
         "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
-        "agency-does-not-arise"
+        "agency-does-not-arise",
+        "first-person-priority-and-inseparable-causality"
       ]
     },
     {
@@ -1762,9 +1764,9 @@
       "slug": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
       "path": "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md",
       "title": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere",
-      "hash": "ce162311c7cf",
+      "hash": "7808383577a9",
       "in_degree": 25,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
         "dimensions-are-projections",
@@ -1785,6 +1787,7 @@
         "the-twin-paradox-and-the-hidden-observer",
         "beyond-the-projection",
         "your-codebase-is-memory",
+        "first-person-priority-and-inseparable-causality",
         "individual-choices-as-the-only-causal-levers",
         "subtracting-consciousness-at-the-source",
         "agency-does-not-arise",
@@ -2963,12 +2966,13 @@
       "slug": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
-      "hash": "bda67207980d",
+      "hash": "5d5a945ffd6f",
       "in_degree": 11,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
         "the-closed-loop-of-representation",
+        "first-person-priority-and-inseparable-causality",
         "causality-and-the-irreducible-prior",
         "eternally-wrong-questions-that-haunt-practice",
         "objects-are-stabilized-relationships",
@@ -3686,7 +3690,7 @@
       "path": "content/posts/first-person-priority-and-inseparable-causality.md",
       "title": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality",
       "hash": "edcdd81a369c",
-      "in_degree": 0,
+      "in_degree": 12,
       "out_degree": 15,
       "links_out": [
         "the-functionalism-no-functionalist-can-hold",
@@ -5110,14 +5114,15 @@
       "slug": "manifesto-of-not-a-theory-of-everything",
       "path": "content/posts/manifesto-of-not-a-theory-of-everything.md",
       "title": "非万物之理 / Not a Theory of Everything",
-      "hash": "af1f313cf381",
+      "hash": "a460fb03f8a6",
       "in_degree": 11,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-arithmetic-of-the-register",
         "the-geometry-of-mind",
         "xian-shi-de-bian-jie",
         "individual-choices-as-the-only-causal-levers",
+        "first-person-priority-and-inseparable-causality",
         "the-generative-atlas-of-macroscopic-phenomena",
         "po-chu-gai-nian-de-jian-yue",
         "what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination",
@@ -5939,9 +5944,9 @@
       "slug": "one-cannot-escape-ones-own-mind",
       "path": "content/posts/one-cannot-escape-ones-own-mind.md",
       "title": "无法逃逸的心智视界 / One Cannot Escape One's Own Mind",
-      "hash": "2f3d3aebaada",
+      "hash": "14393a7755c4",
       "in_degree": 17,
-      "out_degree": 20,
+      "out_degree": 21,
       "links_out": [
         "subtracting-consciousness-at-the-source",
         "the-continuum-of-the-fold",
@@ -5952,6 +5957,7 @@
         "the-explanatory-trap-of-the-ordinary-perspective",
         "your-codebase-is-memory",
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
+        "first-person-priority-and-inseparable-causality",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "beyond-the-projection",
         "choice-itself-has-no-inherent-weight",
@@ -8377,9 +8383,9 @@
       "slug": "the-boundary-of-the-frame",
       "path": "content/posts/the-boundary-of-the-frame.md",
       "title": "框架的边界 / The Boundary of the Frame",
-      "hash": "4961d7b8da4c",
+      "hash": "60e0633745c9",
       "in_degree": 28,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "what-information-is",
         "time-is-causality-not-a-dimension",
@@ -8398,6 +8404,7 @@
         "the-closed-n-and-the-open-reality",
         "the-question-that-installs-the-war",
         "the-only-coherent-uncaused-effect",
+        "first-person-priority-and-inseparable-causality",
         "causality-all-the-way",
         "intelligence-belongs-only-to-the-mind",
         "dimensions-are-projections",
@@ -8537,11 +8544,12 @@
       "slug": "the-cartesian-overstep-and-the-frenzy-of-creation",
       "path": "content/posts/the-cartesian-overstep-and-the-frenzy-of-creation.md",
       "title": "笛卡尔的认识论跃迁与造神狂热 / The Cartesian Epistemic Leap and the Frenzy of Creation",
-      "hash": "e9361287ba08",
+      "hash": "f67e2f482dd7",
       "in_degree": 13,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "openness-is-consistency",
+        "first-person-priority-and-inseparable-causality",
         "the-explanatory-trap-of-the-ordinary-perspective",
         "individual-choices-as-the-only-causal-levers",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
@@ -9816,11 +9824,12 @@
       "slug": "the-freedom-of-will-to-deny-itself",
       "path": "content/posts/the-freedom-of-will-to-deny-itself.md",
       "title": "自由意志的自否自由 / The Freedom of Will to Deny Itself",
-      "hash": "b60f37ce6650",
+      "hash": "4af7cb2bea97",
       "in_degree": 18,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-closed-loop-of-representation",
+        "first-person-priority-and-inseparable-causality",
         "the-blind-spot-of-the-frame",
         "the-functionalism-no-functionalist-can-hold",
         "the-moral-reversal-and-the-scripted-subject",
@@ -9919,10 +9928,11 @@
       "slug": "the-functionalism-no-functionalist-can-hold",
       "path": "content/posts/the-functionalism-no-functionalist-can-hold.md",
       "title": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold",
-      "hash": "ce9d221bd597",
+      "hash": "b36732479907",
       "in_degree": 17,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
+        "first-person-priority-and-inseparable-causality",
         "the-freedom-of-will-to-deny-itself",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
         "equal-unobservability-does-not-yield-equivalence",
@@ -10808,10 +10818,11 @@
       "slug": "the-irreducible-observer",
       "path": "content/posts/the-irreducible-observer.md",
       "title": "不可还原的观察者 / The Irreducible Observer",
-      "hash": "815e07c27069",
+      "hash": "2c177ebbb7a0",
       "in_degree": 24,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
+        "first-person-priority-and-inseparable-causality",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
         "the-twin-paradox-and-the-hidden-observer",
         "subtracting-consciousness-at-the-source",
@@ -11931,9 +11942,9 @@
       "slug": "the-path-drawn-one-step-at-a-time",
       "path": "content/posts/the-path-drawn-one-step-at-a-time.md",
       "title": "一步一步绘制出的路径 / The Path Drawn One Step at a Time",
-      "hash": "d1225d8c19d6",
+      "hash": "ce160b066750",
       "in_degree": 28,
-      "out_degree": 27,
+      "out_degree": 28,
       "links_out": [
         "closed-reality-in-the-pursuit-of-serendipity",
         "production-consumption-and-the-minds-distinction",
@@ -11954,6 +11965,7 @@
         "whatever-is-one-prompt-away",
         "pessimism-is-the-shadow-of-optimism",
         "qian-yin-hou-guo",
+        "first-person-priority-and-inseparable-causality",
         "the-strongest-belief-of-the-mind",
         "the-climate-problem-registers-only-as-perception",
         "the-scaffolding-that-keeps-growing",
@@ -18240,6 +18252,18 @@
     },
     {
       "from": "agency-does-not-arise",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "agency-does-not-arise",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
+    },
+    {
+      "from": "agency-does-not-arise",
       "to": "the-cartesian-overstep-and-the-frenzy-of-creation",
       "rel": "points_to",
       "label": "笛卡尔的认识论跃迁与造神狂热"
@@ -22146,6 +22170,12 @@
     },
     {
       "from": "causality-and-the-irreducible-prior",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "causality-and-the-irreducible-prior",
       "to": "reality-is-the-minds-ongoing-realization",
       "rel": "points_to",
       "label": "Reality Is the Mind's Ongoing Realization"
@@ -22161,6 +22191,12 @@
       "to": "agency-does-not-arise",
       "rel": "points_to",
       "label": "Agency Does Not Arise"
+    },
+    {
+      "from": "causality-and-the-irreducible-prior",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "causality-goes-one-way-and-closure-initiates-the-reversal",
@@ -22545,6 +22581,18 @@
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -30981,6 +31029,18 @@
       "to": "the-closed-loop-of-representation",
       "rel": "points_to",
       "label": "The Closed Loop of Representation"
+    },
+    {
+      "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
@@ -45792,9 +45852,21 @@
     },
     {
       "from": "manifesto-of-not-a-theory-of-everything",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "manifesto-of-not-a-theory-of-everything",
       "to": "the-generative-atlas-of-macroscopic-phenomena",
       "rel": "points_to",
       "label": "宏观现象的生成图谱"
+    },
+    {
+      "from": "manifesto-of-not-a-theory-of-everything",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "manifesto-of-not-a-theory-of-everything",
@@ -51588,6 +51660,12 @@
     },
     {
       "from": "one-cannot-escape-ones-own-mind",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "one-cannot-escape-ones-own-mind",
       "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "rel": "points_to",
       "label": "任务的移交与后果的不可让渡"
@@ -51609,6 +51687,12 @@
       "to": "what-hinton-failed-to-understand",
       "rel": "points_to",
       "label": "辛顿未曾理解的心智"
+    },
+    {
+      "from": "one-cannot-escape-ones-own-mind",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "one-cannot-escape-ones-own-mind",
@@ -68892,6 +68976,18 @@
     },
     {
       "from": "the-boundary-of-the-frame",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-boundary-of-the-frame",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
+    },
+    {
+      "from": "the-boundary-of-the-frame",
       "to": "causality-all-the-way",
       "rel": "points_to",
       "label": "因果贯穿始终"
@@ -69765,6 +69861,18 @@
       "to": "openness-is-consistency",
       "rel": "points_to",
       "label": "Openness Is Consistency"
+    },
+    {
+      "from": "the-cartesian-overstep-and-the-frenzy-of-creation",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-cartesian-overstep-and-the-frenzy-of-creation",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "the-cartesian-overstep-and-the-frenzy-of-creation",
@@ -78258,6 +78366,12 @@
     },
     {
       "from": "the-freedom-of-will-to-deny-itself",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-freedom-of-will-to-deny-itself",
       "to": "the-blind-spot-of-the-frame",
       "rel": "points_to",
       "label": "框架的盲区"
@@ -78285,6 +78399,12 @@
       "to": "the-closed-loop-of-representation",
       "rel": "points_to",
       "label": "The Closed Loop of Representation"
+    },
+    {
+      "from": "the-freedom-of-will-to-deny-itself",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "the-freedom-of-will-to-deny-itself",
@@ -78921,6 +79041,18 @@
       "to": "mistaking-the-expression-for-the-intelligence",
       "rel": "points_to",
       "label": "Mistaking the Expression for the Intelligence"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
@@ -84765,6 +84897,18 @@
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "the-irreducible-observer",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-irreducible-observer",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "the-irreducible-observer",
@@ -92364,6 +92508,12 @@
     },
     {
       "from": "the-path-drawn-one-step-at-a-time",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-path-drawn-one-step-at-a-time",
       "to": "the-strongest-belief-of-the-mind",
       "rel": "points_to",
       "label": "心智最坚固的信念"
@@ -92379,6 +92529,12 @@
       "to": "the-scaffolding-that-keeps-growing",
       "rel": "points_to",
       "label": "持续生长的脚手架"
+    },
+    {
+      "from": "the-path-drawn-one-step-at-a-time",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
     },
     {
       "from": "the-path-drawn-one-step-at-a-time",
