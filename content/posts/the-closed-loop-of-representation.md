@@ -36,9 +36,9 @@ Once "the other's mind" is recognized as one's own inner construction, an extern
 
 ## 三、 认知上的克制，既不教条实在，也不落入幻觉陷阱 / 3. Epistemic Restraint, Neither Dogmatic Realism Nor the Illusion Trap
 
-认出表征以闭环方式运作，与唯我的虚无主义或宣称“外部世界是幻觉”的天真论调毫无共同之处。宣称现实是幻觉，需要与教条实在论如出一辙的认知越界：预设一个位于感知之外的想象立足点，以便从那里审计世界并宣判其为假。没有哪个观察者能占据这样的位置，因为每一次审计本身都只是心智持续递归之中的又一次离散行动。
+认出表征以闭环方式运作，与唯我的虚无主义或宣称“外部世界是幻觉”的天真论调毫无共同之处。宣称现实是幻觉，需要与教条实在论同样的认知越界：预设一个位于感知之外的想象立足点，以便从那里审计世界并宣判其为假——唯我论将直接访问的边界当作对视野之外之物的否定时，借用的也是这处外部高台，正如[以我为众与第一人称的还原](../when-i-claims-we-and-the-return-to-the-first-person/)所追溯的。没有哪个观察者能占据这样的位置，因为每一次审计本身都只是心智持续递归之中的又一次离散行动。
 
-Recognizing that representation operates as a closed loop has nothing in common with solipsistic nihilism or the naive declaration that the outside world is an illusion. To declare reality illusory requires the exact same epistemic overreach as dogmatic realism: an imaginary standpoint outside perception from which the world could be audited and declared false. No observer can occupy such a stand, because every audit is itself a further discrete act within the Mind's ongoing recursion.
+Recognizing that representation operates as a closed loop has nothing in common with solipsistic nihilism or the naive declaration that the outside world is an illusion. To declare reality illusory requires the same epistemic overreach as dogmatic realism: an imaginary standpoint outside perception from which the world could be audited and declared false—the exterior perch solipsism also borrows when it treats the boundary of direct access as a denial of what lies beyond view, as [When "I" Claims "We" and the Return to the First Person](../when-i-claims-we-and-the-return-to-the-first-person/) traces. No observer can occupy such a stand, because every audit is itself a further discrete act within the Mind's ongoing recursion.
 
 剩下的一致立场，是有纪律的认知克制。把外部现实假定为工作脚手架是合理的，因为这一假定能在物质摩擦中稳住并组织经验，尽管独立于心智的外部地基永远既无法证明，也无法证伪。放下那条独立于心智的基线，同时将这份工作速记留作临时之用，便清除了被制造出来的桥接问题，让实践探究保持开放，正如[独立世界预设的放下与开放实践探究](../dropping-the-independent-world-presumption-and-open-practical-inquiry/)所追溯的。声称能直接通达独立于心智之对象的教条实在论者，与把现实打发为虚构的天真观念论者，犯下的是同一个范畴错误：两者都宣称拥有越出经验边界的无处之见。他人的心智从外部读来之所以显得随机，也出于同样的结构原因——他们的内部模型与私有前提始终留在各自的位点之内，正如[自由的测不准](../zi-you-de-ce-bu-zhun/)从统计一侧所确立的那样。
 

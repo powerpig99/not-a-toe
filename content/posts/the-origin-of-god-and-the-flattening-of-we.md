@@ -184,9 +184,9 @@ flowchart TD
 
 ## 四、 “我们”这个代词 / 4. The Pronoun "We"
 
-俯瞰视角的这种安放不只在宏大的理论里，也在日常语言的细缝里，第一人称的复数代词“我们”是最常见的一处。说出“我们应当如何”或“我们须采取行动”时，说话的位置已悄然移到了那个在他人之上的全局座舱里，成了整个集合的代言者。在这一刻，集合里其他心智的第一人称原点不在话里了，他们成了规划中有待调配与影响的对象。
+俯瞰视角的这种安放不只在宏大的理论里，也在日常语言的细缝里，第一人称的复数代词“我们”是最常见的一处。说出“我们应当如何”或“我们须采取行动”时，说话的位置已悄然移到了那个在他人之上的全局座舱里，成了整个集合的代言者——这同样是对“我们”的声称，[以我为众与第一人称的还原](../when-i-claims-we-and-the-return-to-the-first-person/)追溯了其中相互耦合的责任扩散与外部问题生成。在这一刻，集合里其他心智的第一人称原点不在话里了，他们成了规划中有待调配与影响的对象。
 
-This lodging of the overview is found not only in grand theories but in the fine seams of everyday language, and the first-person plural pronoun "we" is its most common place. In saying "we ought to do such and such" or "we must act," the position of speaking has quietly moved into the global cockpit above others and become the spokesperson of the whole set. At that moment the first-person origins of the other Minds in the set are no longer in the sentence, and they have become objects to be arranged and influenced within a plan.
+This lodging of the overview is found not only in grand theories but in the fine seams of everyday language, and the first-person plural pronoun "we" is its most common place. In saying "we ought to do such and such" or "we must act," the position of speaking has quietly moved into the global cockpit above others and become the spokesperson of the whole set—the same claiming of "we" whose coupled diffusion of responsibility and generation of external problems are traced in [When "I" Claims "We" and the Return to the First Person](../when-i-claims-we-and-the-return-to-the-first-person/). At that moment the first-person origins of the other Minds in the set are no longer in the sentence, and they have become objects to be arranged and influenced within a plan.
 
 这不是善恶层面上的蓄意欺骗，而是同一枚硬币的两面。调用俯瞰的视角是理解自身与协作的必要工具。失了对第一人称原点的锚定，总览便滑向对他人的安排，自以为在为集体谋福祉时，已经把别的心智当成了工具。
 
