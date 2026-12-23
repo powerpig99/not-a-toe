@@ -33,3 +33,4 @@ The essays in this part trace determinism's boundary of self-explanation, the on
 - [微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../../posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)
 - [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
 - [自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../../posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/)
+- [第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality](../../posts/first-person-priority-and-inseparable-causality/)
