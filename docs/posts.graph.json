@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-24T09:05:14.248Z",
+    "generated_at": "2026-12-24T17:22:02.400Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -389,7 +389,7 @@
       "content/posts/the-mind-that-statistics-cannot-reveal.md": "041063b10844",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "70fd709a5b65",
-      "content/posts/the-mirror-handshake-of-power.md": "d0134987c1b7",
+      "content/posts/the-mirror-handshake-of-power.md": "5a10bc7bc7ee",
       "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
       "content/posts/the-model-never-becomes-a-second-edge.md": "d5b133db0ca7",
       "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md": "452fbfb7af70",
@@ -426,7 +426,7 @@
       "content/posts/the-reality-distortion-field-names-the-closed-map.md": "e2ed1fe09791",
       "content/posts/the-receptionist-parable-and-the-causal-inversion-of-absence.md": "80b7b4526be9",
       "content/posts/the-reflexive-dilemma-of-unique-insight.md": "a0e8fca17554",
-      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "f90334c46e27",
+      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "1ed2b789dd8c",
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "c3805ca4de1c",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "63485924190d",
@@ -553,10 +553,10 @@
     },
     "stats": {
       "posts": 518,
-      "edges": 16658,
-      "unique_directed": 8203,
+      "edges": 16662,
+      "unique_directed": 8205,
       "missing_targets": 0,
-      "one_way": 2087,
+      "one_way": 2085,
       "isolated": 0,
       "posts_with_outbound": 518,
       "book_pages": 24,
@@ -11391,15 +11391,16 @@
       "slug": "the-mirror-handshake-of-power",
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
-      "hash": "d0134987c1b7",
+      "hash": "5a10bc7bc7ee",
       "in_degree": 20,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
         "agency-compounding-and-the-argument-over-ai-feudalism",
         "conscience-power-delegation",
         "agency-contradiction-and-the-relocation-of-power",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+        "when-i-claims-we-and-the-return-to-the-first-person",
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-power-law-of-surrendered-agency",
@@ -12448,9 +12449,9 @@
       "slug": "the-residual-of-choice-and-the-compounding-of-externalization",
       "path": "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md",
       "title": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization",
-      "hash": "f90334c46e27",
+      "hash": "1ed2b789dd8c",
       "in_degree": 9,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
         "externalizing-unmet-drive-as-the-pathology-of-growth",
@@ -12464,6 +12465,7 @@
         "openness-is-consistency",
         "formal-unclosability-and-the-forced-compounding-of-residuals",
         "the-power-law-of-surrendered-agency",
+        "when-i-claims-we-and-the-return-to-the-first-person",
         "ownership-and-self-worthiness",
         "the-source-of-shared-change",
         "power-law-is-the-long-term-consequence-of-normal-distribution",
@@ -14605,7 +14607,7 @@
       "path": "content/posts/when-i-claims-we-and-the-return-to-the-first-person.md",
       "title": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person",
       "hash": "2648e1cec29b",
-      "in_degree": 7,
+      "in_degree": 9,
       "out_degree": 14,
       "links_out": [
         "the-two-readings-of-shared-and-the-observational-bound",
@@ -88594,6 +88596,18 @@
     },
     {
       "from": "the-mirror-handshake-of-power",
+      "to": "when-i-claims-we-and-the-return-to-the-first-person",
+      "rel": "points_to",
+      "label": "以我为众与第一人称的还原"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
+      "to": "when-i-claims-we-and-the-return-to-the-first-person",
+      "rel": "points_to",
+      "label": "When \"I\" Claims \"We\" and the Return to the First Person"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
       "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
       "rel": "points_to",
       "label": "系统的终极化与效用的反转"
@@ -96178,6 +96192,12 @@
     },
     {
       "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "when-i-claims-we-and-the-return-to-the-first-person",
+      "rel": "points_to",
+      "label": "以我为众与第一人称的还原"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
       "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
       "rel": "points_to",
       "label": "Formal Unclosability and the Forced Compounding of Residuals"
@@ -96187,6 +96207,12 @@
       "to": "the-power-law-of-surrendered-agency",
       "rel": "points_to",
       "label": "The Power-Law of Surrendered Agency"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "when-i-claims-we-and-the-return-to-the-first-person",
+      "rel": "points_to",
+      "label": "When \"I\" Claims \"We\" and the Return to the First Person"
     },
     {
       "from": "the-residual-of-choice-and-the-compounding-of-externalization",

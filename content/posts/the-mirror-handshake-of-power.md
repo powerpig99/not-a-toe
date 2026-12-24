@@ -168,9 +168,9 @@ flowchart TD
     style Lock fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-两种构型出自同一处：视线没有校准回自身。前者想接管不属于自己的坐标，后者想离开自己所在的坐标，一个伸手去拿，一个伸手去给，握手就此成立。
+两种构型出自同一处：视线没有校准回自身。前者想接管不属于自己的坐标，后者想离开自己所在的坐标，一个伸手去拿，一个伸手去给，握手就此成立。在日常言说中，如[以我为众与第一人称的还原](../when-i-claims-we-and-the-return-to-the-first-person/)所追溯的，每当一个“我”面对未解摩擦占据“我们”，这两半便在同一句话里同时运转——一面稀释自身席位上的责任，一面主张凌驾于其他原点之上的资格。
 
-Both configurations come from one place: the line of sight has not been brought back to oneself. The first tries to take over coordinates that are not one's own, the second tries to leave the coordinates one occupies; one hand reaches to take, the other reaches to give, and the handshake is made.
+Both configurations come from one place: the line of sight has not been brought back to oneself. The first tries to take over coordinates that are not one's own, the second tries to leave the coordinates one occupies; one hand reaches to take, the other reaches to give, and the handshake is made. In everyday speech, both halves run inside a single utterance whenever an "I" occupies "we" over unresolved friction—thinning accountability at its own seat while claiming standing over other origins—as [When "I" Claims "We" and the Return to the First Person](../when-i-claims-we-and-the-return-to-the-first-person/) traces.
 
 ## 四、 看台上的评论 / 4. Commentary From the Stand
 
