@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-24T17:22:02.400Z",
+    "generated_at": "2026-12-24T18:11:33.792Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -188,6 +188,7 @@
       "content/posts/objects-are-stabilized-relationships.md": "94d0e6437a8b",
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
+      "content/posts/observing-is-the-cut.md": "a2475d6429a8",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "2169a4c521b1",
@@ -532,7 +533,7 @@
       "content/book/collective-and-ideology.md": "45767d3387a1",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "27461d15a1b6",
-      "content/book/index-of-premises.md": "f8f21ac66aae",
+      "content/book/index-of-premises.md": "4c7447e3f5c0",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -542,7 +543,7 @@
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "dfd1b1426dfa",
       "content/book/morality.md": "72ffa9e5d20e",
-      "content/book/physics.md": "70f47940bae5",
+      "content/book/physics.md": "9d23f32f27e7",
       "content/book/preface.md": "09791dd76ace",
       "content/book/relations-and-empathy.md": "18a81c926a96",
       "content/book/self-image-and-projection.md": "9bf6870d51fe",
@@ -552,16 +553,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 518,
-      "edges": 16662,
-      "unique_directed": 8205,
+      "posts": 519,
+      "edges": 16696,
+      "unique_directed": 8222,
       "missing_targets": 0,
-      "one_way": 2085,
+      "one_way": 2102,
       "isolated": 0,
-      "posts_with_outbound": 518,
+      "posts_with_outbound": 519,
       "book_pages": 24,
-      "book_edges": 2094,
-      "posts_reached_by_book": 518
+      "book_edges": 2103,
+      "posts_reached_by_book": 519
     }
   },
   "hubs_in": [
@@ -575,7 +576,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 133
+      "in_degree": 134
     },
     {
       "slug": "openness-is-consistency",
@@ -638,11 +639,11 @@
       "in_degree": 42
     },
     {
-      "slug": "closed-reality-in-benchmark-maxing",
-      "in_degree": 39
+      "slug": "the-orthogonal-refusal",
+      "in_degree": 40
     },
     {
-      "slug": "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
+      "slug": "closed-reality-in-benchmark-maxing",
       "in_degree": 39
     }
   ],
@@ -1715,7 +1716,7 @@
       "path": "content/posts/causality-and-the-irreducible-prior.md",
       "title": "因果与不可化约的先在 / Causality and the Irreducible Prior",
       "hash": "97de10be8287",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 16,
       "links_out": [
         "causality-all-the-way",
@@ -2407,7 +2408,7 @@
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
       "hash": "bd6df5b391b1",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 10,
       "links_out": [
         "an-observation-by-its-own-standard",
@@ -2808,7 +2809,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "253aa70127c7",
-      "in_degree": 27,
+      "in_degree": 28,
       "out_degree": 13,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -2833,7 +2834,7 @@
       "path": "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md",
       "title": "确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism",
       "hash": "ce74f2cea229",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 16,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -2968,7 +2969,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "c5cad188762d",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 16,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3748,7 +3749,7 @@
       "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
       "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
       "hash": "479b527f0348",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 14,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -4489,7 +4490,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "263dcf3436a4",
-      "in_degree": 133,
+      "in_degree": 134,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -5848,6 +5849,35 @@
       ]
     },
     {
+      "id": "post:observing-is-the-cut",
+      "kind": "post",
+      "slug": "observing-is-the-cut",
+      "path": "content/posts/observing-is-the-cut.md",
+      "title": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual",
+      "hash": "a2475d6429a8",
+      "in_degree": 0,
+      "out_degree": 17,
+      "links_out": [
+        "the-scaffolding-we-forget-local-models-as-default",
+        "the-power-law-of-surrendered-agency",
+        "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "the-orthogonal-refusal",
+        "determinism-is-the-statistical-signature-of-micro-indeterminism",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "rationality-never-travels-across-the-mind",
+        "the-residual-of-choice-and-the-compounding-of-externalization",
+        "individual-choices-as-the-only-causal-levers",
+        "selection-contradiction-and-open-reality",
+        "the-boundary-crossing-of-choice",
+        "the-cut-moves-but-never-vanishes",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+        "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "consciousness-ascription-and-the-quantum-cut",
+        "causality-and-the-irreducible-prior",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry"
+      ]
+    },
+    {
       "id": "post:on-closed-systems-open-minds-and-the-limits-of-proof",
       "kind": "post",
       "slug": "on-closed-systems-open-minds-and-the-limits-of-proof",
@@ -6832,7 +6862,7 @@
       "path": "content/posts/rationality-never-travels-across-the-mind.md",
       "title": "理性从不跨越心智 / Rationality Never Travels Across the Mind",
       "hash": "3cb2e68dd3f2",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 8,
       "links_out": [
         "the-rational-choice-postulate-is-the-original-sin",
@@ -7203,7 +7233,7 @@
       "path": "content/posts/selection-contradiction-and-open-reality.md",
       "title": "选择、矛盾与开放的现实 / Selection, Contradiction, and Open Reality",
       "hash": "77d7e2d1b501",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 13,
       "links_out": [
         "abstraction-boundaries-and-the-moving-edge-of-reality",
@@ -8260,7 +8290,7 @@
       "path": "content/posts/the-boundary-crossing-of-choice.md",
       "title": "抉择的跨界 / The Boundary Crossing of Choice",
       "hash": "b8cb4b6b18a2",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 12,
       "links_out": [
         "the-freedom-of-will-to-deny-itself",
@@ -8988,7 +9018,7 @@
       "path": "content/posts/the-cut-moves-but-never-vanishes.md",
       "title": "割点可移不可除 / The Cut Moves but Never Vanishes",
       "hash": "e0559da87fb3",
-      "in_degree": 35,
+      "in_degree": 36,
       "out_degree": 11,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -9130,7 +9160,7 @@
       "path": "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md",
       "title": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut",
       "hash": "9da39d949fbe",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 10,
       "links_out": [
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -11769,7 +11799,7 @@
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
       "hash": "3d492dff265b",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 15,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -11838,7 +11868,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 39,
+      "in_degree": 40,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -12040,7 +12070,7 @@
       "path": "content/posts/the-power-law-of-surrendered-agency.md",
       "title": "让渡主权的幂律法则 / The Power-Law of Surrendered Agency",
       "hash": "6c07d455645b",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 8,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -12450,7 +12480,7 @@
       "path": "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md",
       "title": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization",
       "hash": "1ed2b789dd8c",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 17,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
@@ -12922,7 +12952,7 @@
       "path": "content/posts/the-scaffolding-we-forget-local-models-as-default.md",
       "title": "以本地模型为默认是被遗忘的脚手架 / Local Models as Default Is Forgotten Scaffolding",
       "hash": "329dab70e91c",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 6,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -51033,6 +51063,210 @@
       "to": "openness-is-consistency",
       "rel": "points_to",
       "label": "Openness Is Consistency"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-scaffolding-we-forget-local-models-as-default",
+      "rel": "points_to",
+      "label": "以本地模型为默认是被遗忘的脚手架"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-scaffolding-we-forget-local-models-as-default",
+      "rel": "points_to",
+      "label": "Local Models as Default Is Forgotten Scaffolding"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "让渡主权的幂律法则"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "形式不可闭合与残余的强制复利累积"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-power-law-of-surrendered-agency",
+      "rel": "points_to",
+      "label": "The Power-Law of Surrendered Agency"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "Formal Unclosability and the Forced Compounding of Residuals"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "rel": "points_to",
+      "label": "确定性是微观不确定性的统计签名"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "rel": "points_to",
+      "label": "Determinism is the Statistical Signature of Micro-Indeterminism"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "rationality-never-travels-across-the-mind",
+      "rel": "points_to",
+      "label": "理性从不跨越心智"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "rel": "points_to",
+      "label": "抉择的残余与外置的复利"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "rationality-never-travels-across-the-mind",
+      "rel": "points_to",
+      "label": "Rationality Never Travels Across the Mind"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "rel": "points_to",
+      "label": "The Residual of Choice and the Compounding of Externalization"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "selection-contradiction-and-open-reality",
+      "rel": "points_to",
+      "label": "选择、矛盾与开放的现实"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "selection-contradiction-and-open-reality",
+      "rel": "points_to",
+      "label": "Selection, Contradiction, and Open Reality"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-boundary-crossing-of-choice",
+      "rel": "points_to",
+      "label": "抉择的跨界"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-boundary-crossing-of-choice",
+      "rel": "points_to",
+      "label": "The Boundary Crossing of Choice"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-cut-moves-but-never-vanishes",
+      "rel": "points_to",
+      "label": "割点可移不可除"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-cut-moves-but-never-vanishes",
+      "rel": "points_to",
+      "label": "The Cut Moves but Never Vanishes"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "量子计算的闭合欲望与不可移动的切分"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+      "rel": "points_to",
+      "label": "The Desire for Closure in Quantum Computing and the Immovable Cut"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "意识归属与量子割点"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "Consciousness Ascription and the Quantum Cut"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "causality-and-the-irreducible-prior",
+      "rel": "points_to",
+      "label": "因果与不可化约的先在"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "causality-and-the-irreducible-prior",
+      "rel": "points_to",
+      "label": "Causality and the Irreducible Prior"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
     },
     {
       "from": "on-closed-systems-open-minds-and-the-limits-of-proof",
@@ -115189,8 +115423,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "f8f21ac66aae",
-        "out_degree": 518
+        "hash": "4c7447e3f5c0",
+        "out_degree": 519
       },
       {
         "id": "book:intelligence",
@@ -115279,8 +115513,8 @@
         "slug": "physics",
         "path": "content/book/physics.md",
         "title": "物理即定律的迷思 / The Myth of Physics Is the Law",
-        "hash": "70f47940bae5",
-        "out_degree": 23
+        "hash": "9d23f32f27e7",
+        "out_degree": 24
       },
       {
         "id": "book:preface",
@@ -116885,6 +117119,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
         "rel": "collects",
         "label": "审美的自动扶梯与阳台的忧郁 / The Aesthetic Escalator and the Melancholy of the Balcony"
@@ -117290,6 +117530,12 @@
         "to": "the-cut-moves-but-never-vanishes",
         "rel": "collects",
         "label": "割点可移不可除 / The Cut Moves but Never Vanishes"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
       },
       {
         "from": "book:index-of-premises",
@@ -117851,6 +118097,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "apparent-regulation-and-the-primacy-of-choice",
         "rel": "collects",
         "label": "表面调节与选择的优先性 / Apparent Regulation and the Primacy of Choice"
@@ -117902,6 +118154,12 @@
         "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "rel": "collects",
         "label": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
       },
       {
         "from": "book:index-of-premises",
@@ -118676,6 +118934,12 @@
         "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "rel": "collects",
         "label": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
       },
       {
         "from": "book:index-of-premises",
@@ -120722,6 +120986,12 @@
         "to": "the-residual-of-choice-and-the-compounding-of-externalization",
         "rel": "collects",
         "label": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
       },
       {
         "from": "book:index-of-premises",
@@ -124733,6 +125003,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-form-of-enlightenment-and-the-inversion-of-gates",
         "rel": "collects",
         "label": "开悟的相与门槛的倒置 / The Form of Enlightenment and the Inversion of Gates"
@@ -125684,6 +125960,12 @@
         "to": "when-i-claims-we-and-the-return-to-the-first-person",
         "rel": "collects",
         "label": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
       },
       {
         "from": "book:intelligence",
@@ -127016,6 +127298,12 @@
         "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "rel": "collects",
         "label": "量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut"
+      },
+      {
+        "from": "book:physics",
+        "to": "observing-is-the-cut",
+        "rel": "collects",
+        "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
       },
       {
         "from": "book:preface",

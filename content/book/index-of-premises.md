@@ -456,7 +456,7 @@ Locke analyzed the argument from ignorance (argumentum ad ignorantiam)—which o
 
 Von Neumann formulated game-theoretic strategy (including his case for a nuclear first strike) and the movable measurement cut separating unitary wave-function evolution from recorded classical outcomes, which is of use in showing how far formal reasoning can run and preserving predictive invariance wherever an apparatus boundary is drawn; both reach their boundary in that what one mind registers as rational arrives in another already rewritten (decision-makers found his strike case alien and refused it), while the measurement cut can neither be frozen into an objective physical threshold nor erased inside a universal wave function.
 
-→ [理性从不跨越心智 / Rationality Never Travels Across the Mind](../../posts/rationality-never-travels-across-the-mind/) · [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [意识归属与量子割点 / Consciousness Ascription and the Quantum Cut](../../posts/consciousness-ascription-and-the-quantum-cut/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/)
+→ [理性从不跨越心智 / Rationality Never Travels Across the Mind](../../posts/rationality-never-travels-across-the-mind/) · [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [意识归属与量子割点 / Consciousness Ascription and the Quantum Cut](../../posts/consciousness-ascription-and-the-quantum-cut/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 约瑟夫·布罗茨基 / Joseph Brodsky
 `哲学 / Philosophical`
@@ -794,11 +794,11 @@ Wang Yangming investigated the bamboo for seven days, fell ill, and so left Zhu 
 ### 维尔纳·海森堡 / Werner Heisenberg
 `科学 / Scientific`
 
-海森堡确立了共轭量子可观测量之间的不确定性关系，并在量子系统与经典测量仪器之间划下一道可移动的割点，在框定测量分辨极限与计算跃迁几率时有用；当这道割点被当作形式约定或第三人称物理边界，而非观察心智提取有限记录的那道不可消除的接缝时，这一框架便到达了边界。
+海森堡确立了共轭量子可观测量之间的不确定性关系，并在量子系统与经典测量仪器之间划下一道可移动的割点，在框定测量分辨极限与计算跃迁几率时有用；当这道割点被当作形式约定或第三人称物理边界，而非观察心智将因果链的某一段视作已经落定并提取有限记录的那次选择时，这一框架便到达了边界。
 
-Heisenberg formulated the uncertainty relations for conjugate quantum observables and placed a movable cut between the quantum system and the classical measuring apparatus, which is of use in bounding measurement resolution and calculating transition probabilities; this framing reaches its boundary when the cut is treated either as a purely formal convention or as a third-person physical border rather than the irreducible seam where an observing Mind extracts a finite record.
+Heisenberg formulated the uncertainty relations for conjugate quantum observables and placed a movable cut between the quantum system and the classical measuring apparatus, which is of use in bounding measurement resolution and calculating transition probabilities; this framing reaches its boundary when the cut is treated as a formal convention or a third-person physical border rather than the selection by which an observing Mind treats one segment of the causal chain as resolved and extracts a finite record.
 
-→ [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/)
+→ [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 威廉·吉布森 / William Gibson
 `技术 / Technological`
@@ -1174,11 +1174,11 @@ The functionalist reference for AGI presumes that intelligence is the possession
 ### 博弈论 / Game Theory
 `数学 / Mathematical`
 
-均衡分析假定各个主体关于价值与风险的内部地图可以互换，在模型之内推出严密的结论时有用；它在此到了边界：它的建议会遇到按自己的前提重新诠释它的心智。
+均衡分析——包括纳什均衡——假定固定的收益、封闭的策略空间以及各个主体间可互换的价值与风险内部地图，在模型之内推出严密结论并勾勒稳定行为时有用；它在此到达边界：它的建议遭遇按各自前提将其重新诠释、拒绝假定策略集或在策略空间之外造出新招的心智，从而留下不可化约的残余。
 
-Equilibrium analysis assumes agents' internal maps of value and risk are interchangeable, which is of use in drawing rigorous conclusions inside the model; it reaches its boundary in that its prescriptions meet minds that re-render them under their own premises.
+Equilibrium analysis—including Nash equilibrium—assumes fixed payoffs, closed strategy spaces, and interchangeable internal maps of value and risk, which is of use in drawing rigorous conclusions and mapping stable behavior inside the model; it reaches its boundary where its prescriptions meet Minds that re-render them under their own premises, refuse the assumed strategy set, or invent moves outside it, leaving an irreducible residual.
 
-→ [理性从不跨越心智 / Rationality Never Travels Across the Mind](../../posts/rationality-never-travels-across-the-mind/)
+→ [理性从不跨越心智 / Rationality Never Travels Across the Mind](../../posts/rationality-never-travels-across-the-mind/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 一般均衡与福利经济学定理 / General Equilibrium and Welfare Theorems
 `经济 / Economic`
@@ -1192,11 +1192,11 @@ Mathematical equilibrium and welfare-optimality models prove market efficiency i
 ### 广义相对论 / General Relativity
 `科学 / Scientific`
 
-广义相对论将引力建模为与应力-能量相耦合的光滑四维时空流形的局部弯曲，在行星动力学、引力透镜与相对论时钟校准中给出了高精度预测；当光滑流形的外推撞上奇点，或被读作脱离观察者的已完成块状宇宙而非校准于有限观测分辨率的连续框架时，便到达了边界。
+广义相对论将引力建模为与应力-能量相耦合的光滑四维时空流形的局部弯曲，在行星动力学、引力透镜与相对论时钟校准中给出了高精度预测；当光滑流形的外推撞上奇点、被当作脱离观察者的已完成块状宇宙而非相对于量子尺度不确定性的粗粒度宏观近似，或遗忘自身校准于有限观测分辨率时，它便到达了边界。
 
-General relativity models gravitation as the local curvature of a smooth four-dimensional spacetime manifold coupled to stress-energy, which yields high-precision predictions across planetary dynamics, gravitational lensing, and relativistic clocks; it reaches its boundary when smooth manifold extrapolation hits singularities or is read as a completed observer-independent block cosmos rather than a continuous frame calibrated to finite observational resolution.
+General relativity models gravitation as the local curvature of a smooth four-dimensional spacetime manifold coupled to stress-energy, which yields high-precision predictions across planetary dynamics, gravitational lensing, and relativistic clocks; it reaches its boundary when smooth manifold extrapolation hits singularities, is taken for a completed observer-independent block cosmos rather than a coarse-grained macroscopic approximation relative to quantum-scale indeterminacy, or forgets its calibration to finite observational resolution.
 
-→ [框架的边界 / The Boundary of the Frame](../../posts/the-boundary-of-the-frame/) · [全息回声 / The Holographic Echo](../../posts/the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function/) · [黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe](../../posts/the-black-and-white-sample-frame-and-the-extrapolated-universe/) · [双生子佯谬与隐秘观察者 / The Twin Paradox and the Hidden Observer](../../posts/the-twin-paradox-and-the-hidden-observer/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/)
+→ [框架的边界 / The Boundary of the Frame](../../posts/the-boundary-of-the-frame/) · [全息回声 / The Holographic Echo](../../posts/the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function/) · [黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe](../../posts/the-black-and-white-sample-frame-and-the-extrapolated-universe/) · [双生子佯谬与隐秘观察者 / The Twin Paradox and the Hidden Observer](../../posts/the-twin-paradox-and-the-hidden-observer/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 丰裕时代的生成性价值 / Generative Values of Abundance
 `经济 / Economic`
@@ -1606,11 +1606,11 @@ Carl Schmitt posits the friend-enemy distinction as the criterion of the politic
 ### 科学实在论 / Scientific Realism
 `哲学 / Philosophical`
 
-实在论假定独立于心智的实在先于并产生心智；对这一底层的任何描述都已是理解的行动，无奇迹论证所援引的预测成功只在模型之间挑选、不给起点增添效力，因此这条箭头只是一个回路有用的一面。
+实在论假定独立于心智的实在先于并产生心智——这一最强劲的日常推断即便在冯·诺依曼链与维格纳的朋友的标准解读内部也仍被保留，在预测模型借以整理反复回返的痕迹时有用；它在此到达边界：对这一底层的任何描述都已是理解的行动，预测成功只在模型之间筛选而不推导出这一设定，而断言链条在所有心智皆缺席时继续前行，仍是一项在观察内部既无法证实亦无法驳倒的可选外推。
 
-Realism assumes mind-independent reality precedes and produces the mind; every description of that substrate is already an act of understanding, and the predictive success the no-miracles argument appeals to selects among models without adding validity to the starting point, so the arrow is one useful face of a loop.
+Realism assumes mind-independent reality precedes and produces the mind—the strongest ordinary inference retained even inside standard readings of the von Neumann chain and Wigner's friend, useful where predictive models organize recurring traces; it reaches its boundary in that every description of that substrate is already an act of understanding, predictive success selects among models without deriving the posit, and claiming continuation in the absence of every Mind remains an optional extrapolation neither confirmable nor refutable from inside observation.
 
-→ [因果与不可化约的先在 / Causality and the Irreducible Prior](../../posts/causality-and-the-irreducible-prior/) · [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/)
+→ [因果与不可化约的先在 / Causality and the Irreducible Prior](../../posts/causality-and-the-irreducible-prior/) · [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 后发优势 / Second-Mover (Fast Follower) Advantage
 `经济 / Economic`
@@ -2899,7 +2899,7 @@ The quadrant ladder divides awareness into known knowns, known unknowns, and unk
 
 Closed-system models treat computational bits, artifact outputs, and stabilized institutions as self-acting structures or retrospective power laws, which is of use in tracking which instrument configuration yielded a trace, describing stabilized macro-identities, and modeling phase transitions; the premise reaches its boundary in that every bit is a downstream threshold mark, every context-injected variable becomes bound once recorded, and every macro-institution is a stabilized loop of interacting choices whose next underivable cut—uninsurable at onset and formally isomorphic to the quantum observation bound—resides strictly at each living Mind noticing an unwritten premise and bearing collision friction in the first person.
 
-→ [自由变量的同构与先验主权 / The Isomorphism of Free Variables and Prior Sovereignty](../../posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/) · [隐性自由变量与权力的事后幻相 / The Invisible Free Variable and the Retrospective Illusion of Power](../../posts/the-free-variable-and-the-retrospective-illusion-of-power/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [唯一自洽的无因之果 / The Only Coherent Uncaused Effect](../../posts/the-only-coherent-uncaused-effect/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/) · [不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms](../../posts/irreducible-causality-and-downstream-symptoms/) · [自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../../posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/) · [个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk](../../posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk/) · [抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization](../../posts/the-residual-of-choice-and-the-compounding-of-externalization/)
+→ [自由变量的同构与先验主权 / The Isomorphism of Free Variables and Prior Sovereignty](../../posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan/) · [残余与自由变量 / The Residue and the Free Variable](../../posts/the-residue-and-the-free-variable/) · [隐性自由变量与权力的事后幻相 / The Invisible Free Variable and the Retrospective Illusion of Power](../../posts/the-free-variable-and-the-retrospective-illusion-of-power/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [唯一自洽的无因之果 / The Only Coherent Uncaused Effect](../../posts/the-only-coherent-uncaused-effect/) · [不对称的开启与对称的永不抵达 / Asymmetry Opens and Symmetry Never Arrives](../../posts/asymmetry-opens-and-symmetry-never-arrives/) · [不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms](../../posts/irreducible-causality-and-downstream-symptoms/) · [自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../../posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/) · [个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk](../../posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk/) · [抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization](../../posts/the-residual-of-choice-and-the-compounding-of-externalization/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 自由是先于条件的空白 / Freedom as Unconditioned Blank Slate
 `哲学 / Philosophical`
@@ -5082,11 +5082,11 @@ The premise of a static observer-independent reality assumes that a standalone w
 ### 冯·诺依曼割点 / The von Neumann Cut
 `科学 / Scientific`
 
-量子测量形式体系在幺正波函数演化与已记录经典结果之间设下一道可移动的海森堡—冯·诺依曼割点，在无论仪器边界划于何处均保持预测不变性时有用；当理论家试图将割点冻结为客观物理阈值、将其抹除在宇宙波函数内部从而消解观察者的有限记录，或沿着已实现量子计算硬件去对分配割点的行为加以分类、却当场重演同一种分配并将区分活动暴露为不可移动的切分时，它便到达了边界。
+量子测量形式体系在幺正波函数演化与已记录经典结果之间设下一道可移动的海森堡—冯·诺依曼割点，在无论仪器边界划于何处均保持预测不变性时有用；当理论家试图将割点冻结为客观物理阈值或抹除在宇宙波函数内部，当沿着已实现硬件对分配割点的行为加以分类却当场重演同一种分配、将其暴露为不可移动的切分，或当标准链条忽略每颗观察心智各自持有一道局部割点——即观察行动本身，与固定封闭策略空间同构——并仍将独立于心智的世界保留为无法证实的外推时，它便到达了边界。
 
-Quantum measurement formalism places a movable Heisenberg–von Neumann cut between unitary wave-function evolution and recorded classical outcomes, which is of use in preserving predictive invariance wherever the apparatus boundary is drawn; it reaches its boundary when theorists try either to freeze the cut into an objective physical threshold or to erase it inside a universal wave function, dissolving the observer's finite record, or when classifying the cut-allocating act along realized quantum computing hardware reenacts the same allocation and exposes the distinguishing activity as the immovable cut.
+Quantum measurement formalism places a movable Heisenberg–von Neumann cut between unitary wave-function evolution and recorded classical outcomes, which is of use in preserving predictive invariance wherever the apparatus boundary is drawn; it reaches its boundary when theorists try to freeze the cut into an objective physical threshold or erase it inside a universal wave function, when classifying the cut-allocating act along realized hardware reenacts that allocation as the immovable cut, or when standard chains overlook that each observing Mind holds one local cut—the act of observing itself, isomorphic to fixing a closed strategy space—and retain a mind-independent world as an unconfirmable extrapolation.
 
-→ [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [意识归属与量子割点 / Consciousness Ascription and the Quantum Cut](../../posts/consciousness-ascription-and-the-quantum-cut/) · [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/)
+→ [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [意识归属与量子割点 / Consciousness Ascription and the Quantum Cut](../../posts/consciousness-ascription-and-the-quantum-cut/) · [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
 
 ### 开悟门槛论与苦修条件主义 / The Checklist of Enlightenment and Ascetic Gatekeeping
 `宗教 / Religious`
@@ -5609,3 +5609,12 @@ Solipsism presumes that because direct access never leaves one Mind's first-pers
 Fallibilism holds that any finite claim or model can turn out wrong and stays open to revision under friction, which is of use across inquiry for testing working inferences and dissolving dogmatic closure; it reaches its boundary when the absence of conclusive deductive certainty is inverted into conclusive disproof—as in solipsism—mistaking a limit on direct verification for a positive demonstration of non-existence.
 
 → [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/)
+
+### 维格纳的朋友 / Wigner's Friend
+`科学 / Scientific`
+
+维格纳的朋友将冯·诺依曼链延伸至两颗观察心智——朋友在实验室内登记出确定结果，而维格纳则将封闭实验室连同朋友一并视作叠加态——在展示割点对每位观察者局部成立、且不存在独立于观察者的全局终点时有用；当标准表述仍假定两位观察者在采样同一个独立于心智的世界，而未认出切之外的延续本身即是一项可选外推时，便到达了边界。
+
+Wigner's friend extends the von Neumann chain across two observing Minds—a friend registering a definite laboratory outcome and Wigner treating the sealed laboratory, friend included, as superposed—which is of use in demonstrating that cuts hold locally per observer with no global observer-independent terminus; standard formulations reach their boundary where they still assume a single mind-independent world being sampled by both observers rather than recognizing that continuation beyond the cut is itself an optional extrapolation.
+
+→ [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
