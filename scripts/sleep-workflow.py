@@ -630,6 +630,117 @@ def is_wave_item_checked(wave_text: str, item_name: str) -> bool:
     return False
 
 
+def is_sleep_wave_complete(wave_text: str) -> bool:
+    if not (
+        is_wave_item_checked(wave_text, "_plan-consolidation")
+        and is_wave_item_checked(wave_text, "_reverse-link-sweep")
+        and is_wave_item_checked(wave_text, "_post-wave-sweep")
+    ):
+        return False
+    for lyr in parse_sleep_layers_from_wave(wave_text):
+        for it in lyr["items"]:
+            if not it["checked"] or it["hold"]:
+                return False
+    return True
+
+
+def collect_wave_commit_shas(wave_text: str) -> list[str]:
+    shas: list[str] = []
+    seen: set[str] = set()
+    for _, sha in parse_origins_from_wave(wave_text):
+        if sha not in seen:
+            seen.add(sha)
+            shas.append(sha)
+    for lyr in parse_sleep_layers_from_wave(wave_text):
+        for it in lyr["items"]:
+            sha = it.get("delta_sha")
+            if sha and sha not in seen:
+                seen.add(sha)
+                shas.append(sha)
+    return shas
+
+
+async def list_post_commits_after(
+    exclude_shas: list[str],
+    *,
+    limit: int = 5,
+    root: Path = ROOT,
+) -> list[dict]:
+    if not exclude_shas:
+        return []
+    cmd = [
+        "git",
+        "log",
+        f"-n{limit}",
+        "--format=__COMMIT__%h%x09%s",
+        "--name-only",
+        "HEAD",
+        "--not",
+        *exclude_shas,
+        "--",
+        "content/posts/*.md",
+        ":(exclude)content/posts/README.md",
+    ]
+    proc = await run_cmd(cmd, cwd=root, check=False)
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return []
+    commits: list[dict] = []
+    cur: dict | None = None
+    for raw in proc.stdout.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("__COMMIT__"):
+            sha, _, subj = line[len("__COMMIT__") :].partition("\t")
+            cur = {"sha": sha.lower(), "subject": subj, "slugs": []}
+            commits.append(cur)
+        elif cur is not None and line.startswith("content/posts/") and line.endswith(".md"):
+            slug = Path(line).stem
+            if slug not in cur["slugs"]:
+                cur["slugs"].append(slug)
+    return commits
+
+
+async def find_stale_origins(
+    origins: list[tuple[str, str]],
+    *,
+    exclude_shas: list[str] | None = None,
+    root: Path = ROOT,
+) -> list[dict]:
+    stale: list[dict] = []
+    for o_slug, o_sha in origins:
+        not_refs = list(exclude_shas) if exclude_shas is not None else [o_sha]
+        if o_sha not in not_refs:
+            not_refs.append(o_sha)
+        cmd = [
+            "git",
+            "log",
+            "-n1",
+            "--format=%h%x09%s",
+            "HEAD",
+            "--not",
+            *not_refs,
+            "--",
+            f"content/posts/{o_slug}.md",
+        ]
+        proc = await run_cmd(cmd, cwd=root, check=False)
+        if proc.returncode != 0 or not proc.stdout.strip():
+            continue
+        first_line = proc.stdout.strip().splitlines()[0]
+        head_sha, _, subj = first_line.partition("\t")
+        head_sha = head_sha.strip().lower()
+        if head_sha:
+            stale.append(
+                {
+                    "slug": o_slug,
+                    "wave_sha": o_sha,
+                    "head_sha": head_sha,
+                    "subject": subj.strip(),
+                }
+            )
+    return stale
+
+
 def parse_sleep_layers_from_wave(wave_text: str) -> list[dict]:
     """Parse existing sleep layer sections (`## L<k>` and `## S_post...`) from work/wave.md."""
     _, sections = parse_wave_sections(wave_text)
@@ -744,10 +855,11 @@ def ensure_wave_initialized(
         union_visited_in_wave(origin_slugs, root=root)
         return
 
-    # Re-anchor to new origin frontier, preserving Visited union + Deep Sleep Batch tail
+    # Re-anchor to new origin frontier, preserving prior Visited union only when an unfinished /deep-sleep tail exists
+    has_deep_sleep_tail = any(h.startswith("## Deep Sleep Batch") for h, _ in sections)
     preserved_sections: list[tuple[str, list[str]]] = []
     for h, body in sections:
-        if h.startswith("## Visited") or h.startswith("## Deep Sleep Batch"):
+        if h.startswith("## Deep Sleep Batch") or (has_deep_sleep_tail and h.startswith("## Visited")):
             preserved_sections.append((h, body))
     if not any(h.startswith("## Visited") for h, _ in preserved_sections):
         preserved_sections.insert(0, ("## Visited (0)", []))
@@ -2124,8 +2236,38 @@ async def main() -> dict:
     primary_origin = origin_slugs[0]
     wave_base_sha = origins[-1][1]
 
-    # Step 0: Clean prior-wave settled workspaces before starting a fresh wave (never wiping current-wave resume state)
+    # Step 0: Guard already-complete waves, auto-refresh unstarted stale origin SHAs, and clean prior-wave workspaces
     wave_path = ROOT / "work" / "wave.md"
+    wave_text_pre = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
+    existing_origins = parse_origins_from_wave(wave_text_pre) if wave_text_pre else []
+
+    if wave_text_pre and existing_origins == origins and is_sleep_wave_complete(wave_text_pre):
+        wave_shas = collect_wave_commit_shas(wave_text_pre)
+        stale_origins = await find_stale_origins(origins, exclude_shas=wave_shas, root=ROOT)
+        recent_commits = await list_post_commits_after(wave_shas, root=ROOT)
+        return {
+            "stop_reason": "ALREADY_COMPLETE",
+            "origins": origin_tokens,
+            "stale_origins": stale_origins,
+            "recent_post_commits": recent_commits,
+        }
+
+    refreshed_origins: list[dict] = []
+    if not raw_origins and wave_text_pre and existing_origins == origins and not has_checked_sleep_items(wave_text_pre):
+        stale_unstarted = await find_stale_origins(origins, root=ROOT)
+        if stale_unstarted:
+            stale_map = {item["slug"]: item["head_sha"] for item in stale_unstarted}
+            origins = [(o_slug, stale_map.get(o_slug, o_sha)) for o_slug, o_sha in origins]
+            origin_slugs = [slug for slug, _ in origins]
+            origin_tokens = [f"{slug}@{sha}" for slug, sha in origins]
+            wave_base_sha = origins[-1][1]
+            refreshed_origins = stale_unstarted
+            if "log" in globals() and callable(globals()["log"]):
+                desc = ", ".join(
+                    f"{it['slug']}@{it['wave_sha']}->{it['head_sha']}" for it in refreshed_origins
+                )
+                log(f"Auto-refreshed unstarted origin SHA(s): {desc}")
+
     clean_sleep_deferred = False
     clean_sleep_summary: str | None = None
     has_deferred_direct = any(
@@ -2133,8 +2275,6 @@ async def main() -> dict:
         for p in (ROOT / "work").glob("*/notes.md")
     )
     if wave_path.is_file() or has_deferred_direct:
-        wave_text_pre = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
-        existing_origins = parse_origins_from_wave(wave_text_pre) if wave_text_pre else []
         is_fresh_wave = (not wave_path.is_file()) or (existing_origins != origins)
         if is_fresh_wave or not has_checked_sleep_items(wave_text_pre):
             clean_proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
@@ -2667,6 +2807,7 @@ async def main() -> dict:
     return {
         "stop_reason": stop_reason,
         "origins": origin_tokens,
+        "refreshed_origins": refreshed_origins,
         "clean_sleep_deferred": clean_sleep_deferred,
         "clean_sleep": clean_sleep_summary,
         "layers_run": len(layers_summary),
