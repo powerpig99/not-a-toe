@@ -44,9 +44,9 @@ Cognitive framing and the repeated externalization of results are the primary in
 
 ## 五、 制度把已在运作的分裂结晶下来 / 5. Institutions Crystallize the Split Already Operating
 
-由于每一个人始终是唯一的决策者，也是唯一的后果承受者，这些个人层面的扭曲会聚合起来。互动的样式随之形成：剩余索取权变得松散，激励错位，协调恶化。制度性的分离，也就是把决策权有系统地放在离剩余后果有一段距离之处的正式结构，是同一个断裂在集体层面的下游症状。制度并不创造最初的错置，它们把个体心智里已在运作的割裂的诠释结晶下来、加以强化。一旦稳定，它们让知觉上的分裂更容易维持，但它们仍是次一层的。
+由于每一个人始终是唯一的决策者，也是唯一的后果承受者，这些个人层面的扭曲会聚合起来。互动的样式随之形成：剩余索取权变得松散，激励错位，协调恶化。制度性的分离，也就是把决策权有系统地放在离剩余后果有一段距离之处的正式结构，是同一个断裂在集体层面的下游症状。制度并不创造最初的错置，它们把个体心智里已在运作的割裂诠释结晶下来。一旦稳定，这些正式结构便作为场域中观察到的参照重新进入后续选择，缓冲即时信号，制造出摩擦更小的印象，同时未解决的摩擦持续积聚。随着活态心智对照这些参照持续作出选择，向前强化沿单向运行——即[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)所追溯的不可逆推进，既不需要逆向因果箭头，也不需要摩擦更低的路径——因此制度仍是次一层的。
 
-Because every individual remains the only decision-maker and the only bearer of consequences, these individual distortions aggregate. Patterns of interaction form in which residual claimancy loosens, incentives misalign and coordination deteriorates. Institutional separation, formal structures that systematically place decision rights at a distance from residual consequences, is a downstream collective symptom of the same break. Institutions do not create the original misplacement; they crystallize and reinforce the fragmented interpretations already operating within individual Minds. Once stabilized they make the perceptual split easier to maintain, but they remain secondary.
+Because every individual remains the only decision-maker and the only bearer of consequences, these individual distortions aggregate. Patterns of interaction form in which residual claimancy loosens, incentives misalign and coordination deteriorates. Institutional separation, formal structures that systematically place decision rights at a distance from residual consequences, is a downstream collective symptom of the same break. Institutions do not create the original misplacement; they crystallize the fragmented interpretations already operating within individual Minds. Once stabilized, those formal structures re-enter subsequent choices as observed references in the field, buffering immediate signals to produce an impression of less friction while unresolved friction accumulates. Forward reinforcement runs one way as living Minds keep choosing against those references—the irreversible progression traced in [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/), requiring no backward causal arrow and no lower-friction path—so the institutions remain secondary.
 
 [索维尔的表象洞察与根因之偏](../sowell-observed-the-surface-problem/)是同一个先验在激励上的那一面：错位是一种观看方式的症状——相信问题可以跨越心智得到解决，这种观看本身就已经把决策与后果拆到了不同的位置上。[知识问题与委托的幻觉](../the-knowledge-problem-and-the-illusion-of-delegation/)追的是同一种结晶：产权规则被升格为对分散知识的回答。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)追的是聚合本身：样式与条件是离散行动留下的痕迹，从来不是下一次行动的集体作者。[你的代码库即是记忆](../your-codebase-is-memory/)在外化的痕迹与掌舵的前沿之间划出了同一条界线：制度的账本与正式的规则记录着过往决策的记忆，但没有任何被储存的器物会变成一个作出决策或承受后果的心智。
 
@@ -69,7 +69,7 @@ flowchart TD
     S_Split --> W
     W --> I
     W --> T
-    I -.->|"让分裂更易维持"| R
+    I -.->|"下一次选择观察到的参照：摩擦更小的印象，同时未解决的摩擦持续积聚"| R
     style S_Split fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style U fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style A fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -102,7 +102,7 @@ flowchart TD
     S_Split --> W
     W --> I
     W --> T
-    I -.->|"makes the split easier to keep"| R
+    I -.->|"observed reference for next choice: impression of less friction while unresolved friction builds"| R
     style S_Split fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style U fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style A fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -126,9 +126,9 @@ The familiar economic pattern in which resources appear to be spent as "other pe
 
 ## 七、 能动性随同一个分裂变薄 / 7. Agency Thins with the Same Split
 
-同一个根源，也造成能动性、自我价值、亲历的选择自由与对命运的掌控感一同流失。当结果不再被登记为自己决策的透明后果，心智就不再经验到自己是它生命的有效作者。效能感下降，责任更容易被外置，能力与尊严的内在来源得不到清晰的反馈。
+同一个根源，也造成能动性、自我价值、亲历的选择自由与对命运的掌控感一同流失。当结果不再被登记为自己决策的透明后果，心智就不再经验到自己是它生命的有效作者。效能感下降，责任被外置，能力与尊严的内在来源得不到清晰的反馈。
 
-The same root produces the parallel losses of agency, self-worth, experienced freedom of choice and felt control over destiny. When outcomes are no longer registered as the transparent consequences of one's own decisions, the Mind ceases to experience itself as the effective author of its life. Efficacy declines, responsibility is more readily externalized, and the internal sources of competence and dignity are starved of clear feedback.
+The same root produces the parallel losses of agency, self-worth, experienced freedom of choice and felt control over destiny. When outcomes are no longer registered as the transparent consequences of one's own decisions, the Mind ceases to experience itself as the effective author of its life. Efficacy declines, responsibility is externalized, and the internal sources of competence and dignity are starved of clear feedback.
 
 ## 八、 一层关系，每一个层面 / 8. One Relation, Every Layer
 

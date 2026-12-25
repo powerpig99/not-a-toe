@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-25T22:47:39.094Z",
+    "generated_at": "2026-12-25T23:16:28.735Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -20,7 +20,7 @@
       "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md": "9fcbcaa01c67",
       "content/posts/agency-and-the-pattern.md": "aef4b85afb54",
       "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "cc683221eca4",
-      "content/posts/agency-contradiction-and-the-relocation-of-power.md": "eaadfa355d33",
+      "content/posts/agency-contradiction-and-the-relocation-of-power.md": "2e49156ab902",
       "content/posts/agency-does-not-arise.md": "0f348827844d",
       "content/posts/agency-relocated-into-the-formal-model.md": "e5319a6c374c",
       "content/posts/agents_leia_ontological_clarity.md": "46817b178fff",
@@ -70,7 +70,7 @@
       "content/posts/context-engineering-essay.md": "0ae3d3568ecf",
       "content/posts/continuous-learning-as-expression-and-simulation.md": "b44756982153",
       "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "e260e400a3d0",
-      "content/posts/coordinates-in-flux-negation-and-self-anchoring.md": "af01c01562b8",
+      "content/posts/coordinates-in-flux-negation-and-self-anchoring.md": "3982e33b5e12",
       "content/posts/cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi.md": "1da47f25b2c3",
       "content/posts/curiosity-first-the-hidden-engine-of-talent-and-development.md": "91877d117d0b",
       "content/posts/curiosity-has-no-final-form.md": "61090feacd70",
@@ -275,7 +275,7 @@
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "a97ac815893a",
       "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
       "content/posts/the-brain-does-not-backprop.md": "e1886dd17252",
-      "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "0f06ec0e7b51",
+      "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "48467f344583",
       "content/posts/the-built-in-infinity-of-integers-and-the-backgrounded-choice.md": "c10ac0917b37",
       "content/posts/the-capability-reversal-of-empathy-and-the-contest-of-boundaries.md": "e02a94af9e7e",
       "content/posts/the-carry-that-cannot-be-named-inside-the-register.md": "22b15b1ea9bf",
@@ -333,7 +333,7 @@
       "content/posts/the-frontier-lifts-the-floor.md": "95803e670df6",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
       "content/posts/the-functionalism-no-functionalist-can-hold.md": "b36732479907",
-      "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "1d8808809a45",
+      "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "e1a7dc92248e",
       "content/posts/the-generative-contradiction.md": "e53ea7486fbb",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "5428ddd808aa",
       "content/posts/the-generative-topology-of-free-variables.md": "d5456312db59",
@@ -368,7 +368,7 @@
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "b87af4026bf1",
       "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "e8e302e3727b",
       "content/posts/the-irreducible-observer.md": "2c177ebbb7a0",
-      "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "ae009ca8d8ab",
+      "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "56f2887a453d",
       "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "c6f215e89fa8",
       "content/posts/the-judgment-that-classifies-the-complaint.md": "1488e9dfcced",
       "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "bf9ec893acfd",
@@ -498,7 +498,7 @@
       "content/posts/two-phase-sleep-and-deep-sleep-continual-learning.md": "6ce604fb8a71",
       "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md": "0d3273791379",
       "content/posts/war-revolution-and-the-fall-of-empires.md": "303314603114",
-      "content/posts/what-always-listens-cannot-originate.md": "a211da4fb559",
+      "content/posts/what-always-listens-cannot-originate.md": "3843473e9805",
       "content/posts/what-cannot-be-kept.md": "bbc33f68d18d",
       "content/posts/what-hinton-failed-to-understand.md": "092656b09d4a",
       "content/posts/what-information-is.md": "83ebbbdf792e",
@@ -525,7 +525,7 @@
       "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md": "aac811eff28a",
       "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md": "e56ff3b67815",
       "content/posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan.md": "81aebb7d0bf3",
-      "content/posts/zi-you-de-ce-bu-zhun.md": "2e16acab7774",
+      "content/posts/zi-you-de-ce-bu-zhun.md": "003630542a27",
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
       "content/book/agency-and-freedom.md": "70cb7130944b",
@@ -555,10 +555,10 @@
     },
     "stats": {
       "posts": 520,
-      "edges": 16792,
-      "unique_directed": 8270,
+      "edges": 16798,
+      "unique_directed": 8273,
       "missing_targets": 0,
-      "one_way": 2108,
+      "one_way": 2111,
       "isolated": 0,
       "posts_with_outbound": 520,
       "book_pages": 24,
@@ -1094,7 +1094,7 @@
       "slug": "agency-contradiction-and-the-relocation-of-power",
       "path": "content/posts/agency-contradiction-and-the-relocation-of-power.md",
       "title": "能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power",
-      "hash": "eaadfa355d33",
+      "hash": "2e49156ab902",
       "in_degree": 32,
       "out_degree": 24,
       "links_out": [
@@ -2571,7 +2571,7 @@
       "slug": "coordinates-in-flux-negation-and-self-anchoring",
       "path": "content/posts/coordinates-in-flux-negation-and-self-anchoring.md",
       "title": "流动中的坐标 / Coordinates in Flux",
-      "hash": "af01c01562b8",
+      "hash": "3982e33b5e12",
       "in_degree": 10,
       "out_degree": 14,
       "links_out": [
@@ -8499,9 +8499,9 @@
       "slug": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
       "path": "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md",
       "title": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation",
-      "hash": "0f06ec0e7b51",
+      "hash": "48467f344583",
       "in_degree": 11,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
         "having-more-is-never-the-cause",
@@ -8516,6 +8516,7 @@
         "the-rational-choice-postulate-is-the-original-sin",
         "rationality-never-travels-across-the-mind",
         "the-opacity-of-production-and-the-weight-of-consumption",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "symptom-and-cause-in-the-narratives-of-progress",
         "the-causal-order-of-private-residuals-and-social-surplus",
         "mi-lv-shi-jie-guo-de-biao-xiang",
@@ -10013,7 +10014,7 @@
       "slug": "the-generative-atlas-of-macroscopic-phenomena",
       "path": "content/posts/the-generative-atlas-of-macroscopic-phenomena.md",
       "title": "宏观现象的生成图谱 / The Generative Atlas of Macroscopic Phenomena",
-      "hash": "1d8808809a45",
+      "hash": "e1a7dc92248e",
       "in_degree": 18,
       "out_degree": 19,
       "links_out": [
@@ -10909,12 +10910,13 @@
       "slug": "the-irreducible-prior-of-decision-and-consequence",
       "path": "content/posts/the-irreducible-prior-of-decision-and-consequence.md",
       "title": "决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence",
-      "hash": "ae009ca8d8ab",
+      "hash": "56f2887a453d",
       "in_degree": 9,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "ownership-and-self-worthiness",
         "qian-yin-hou-guo",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "sowell-observed-the-surface-problem",
         "the-knowledge-problem-and-the-illusion-of-delegation",
         "individual-choices-as-the-only-causal-levers",
@@ -10930,7 +10932,7 @@
       "path": "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md",
       "title": "因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms",
       "hash": "c6f215e89fa8",
-      "in_degree": 21,
+      "in_degree": 24,
       "out_degree": 17,
       "links_out": [
         "what-works-is-the-belief",
@@ -14417,7 +14419,7 @@
       "slug": "what-always-listens-cannot-originate",
       "path": "content/posts/what-always-listens-cannot-originate.md",
       "title": "总在倾听者无法发起 / What Always Listens Cannot Originate",
-      "hash": "a211da4fb559",
+      "hash": "3843473e9805",
       "in_degree": 32,
       "out_degree": 35,
       "links_out": [
@@ -15165,9 +15167,9 @@
       "slug": "zi-you-de-ce-bu-zhun",
       "path": "content/posts/zi-you-de-ce-bu-zhun.md",
       "title": "自由的测不准 / The Uncertainty of Freedom",
-      "hash": "2e16acab7774",
+      "hash": "003630542a27",
       "in_degree": 22,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "causality-all-the-way",
         "the-closed-loop-of-representation",
@@ -15185,6 +15187,7 @@
         "agency-does-not-arise",
         "the-scaffolding-we-forget",
         "ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "power-law-is-the-long-term-consequence-of-normal-distribution",
         "the-extendable-horizon",
         "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
@@ -69991,6 +69994,18 @@
     },
     {
       "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
+    },
+    {
+      "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "进步叙事中的症候与原因"
@@ -85816,6 +85831,18 @@
       "to": "qian-yin-hou-guo",
       "rel": "points_to",
       "label": "Cause Before, Effect After"
+    },
+    {
+      "from": "the-irreducible-prior-of-decision-and-consequence",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-irreducible-prior-of-decision-and-consequence",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-irreducible-prior-of-decision-and-consequence",
@@ -115615,6 +115642,12 @@
     },
     {
       "from": "zi-you-de-ce-bu-zhun",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "zi-you-de-ce-bu-zhun",
       "to": "power-law-is-the-long-term-consequence-of-normal-distribution",
       "rel": "points_to",
       "label": "幂律是正态分布的长期后果"
@@ -115624,6 +115657,12 @@
       "to": "the-extendable-horizon",
       "rel": "points_to",
       "label": "可延展的地平线"
+    },
+    {
+      "from": "zi-you-de-ce-bu-zhun",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "zi-you-de-ce-bu-zhun",

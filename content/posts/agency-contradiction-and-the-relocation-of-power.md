@@ -1,6 +1,6 @@
 # 能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power
 
-*隐去对低代价路径的持续选择，权力便被移置向外；两面登记为同一活动，代价便由理由变为标价。 / Omitting the ongoing choice of the lower-cost path relocates power outward; registering both sides as one act turns costs from reasons into prices.*
+*隐去回绝局部代价的持续选择，权力便被移置向外；两面登记为同一活动，代价便由理由变为标价。 / Omitting the ongoing choice to decline a local cost relocates power outward; registering both sides as one act turns costs from reasons into prices.*
 
 当一个人回绝了某项局部代价，并遭遇由此带来的限制时，这一约束虽然由选择活动本身生成，却在体验中登记为由外部强加的自由缺失。借助投射来消解这一矛盾，会将该约束以及解除它的权力一并归于外部的某个人、机构或结构，而那个将权力交出的人便转向人群或运动去借取效能感——这一序列从单次交谈一直重复到集体禁忌。从内部将这两个面向登记为同一项持续进行的活动——这一转向恰可称为超越——便放下了对外部解释的索求，使代价从无法另作他选的理由重新变为附着于可见替代选项上的标价。
 
@@ -45,7 +45,7 @@ flowchart TD
     end
     subgraph S_Reloc["投射与权力的移置"]
         direction TB
-        Omit["隐去内在参与：对低代价路径的持续选择被从账面略去"]
+        Omit["隐去内在参与：回绝局部代价的持续选择被从账面略去"]
         Ext["外部归因：外部因素被归予约束的起因与解除权"]
         Crowd["集体替代品：从密集人群中借取效能感"]
         Omit --> Ext --> Crowd
@@ -84,7 +84,7 @@ flowchart TD
     end
     subgraph S_Reloc["Projection and Relocation of Power"]
         direction TB
-        Omit["Internal Contribution Omitted: Ongoing selection of lower-cost path left out of account"]
+        Omit["Internal Contribution Omitted: Ongoing choice to decline a local cost left out of account"]
         Ext["External Attribution: Outside factor credited with origin and removal of constraint"]
         Crowd["Collective Substitute: Borrowing the sensation of efficacy from a dense crowd"]
         Omit --> Ext --> Crowd
@@ -104,11 +104,11 @@ flowchart TD
     style Crowd fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-## 三、 隐去低代价路径与向人群借取效能感 / 3. Omitting the Lower-Cost Path and Borrowing Efficacy from the Crowd
+## 三、 隐去回绝局部代价的选择与向人群借取效能感 / 3. Omitting the Choice to Decline a Local Cost and Borrowing Efficacy from the Crowd
 
-当这一矛盾未被认领为自身之物时，相反的情形便会发生。改变既有安排的权力被当作驻留在别处。外部因素被同时归予约束的起源以及解除约束的排他能力，从而背书了[赋权确立权力的集中](../empowerment-establishes-the-centralization-of-power/)与[权力的镜像握手](../the-mirror-handshake-of-power/)所追溯的层级关系。自身对低代价路径的持续选择被从账面隐去，于是那股仍在不断再生产该约束的能动性，便不再被认出可用于作出不同的选择。这一交出正是无力感的来源，使[自我价值感与所有权](../ownership-and-self-worthiness/)所指明的递归更新得不到给养。实际的注意力与精力转向去影响、控诉或等待那个外部来源。仍处于自身选择之下的那段行为边际，则相应地被忽视，或在体验中显得无关紧要。那份力量并未被摧毁，只是不再作为近端的改变手段来行使。处境继续由当下仍在作出的选择所塑造，而人所感到的那份塑造处境的能力，却已被派给了被投射的客体。
+当这一矛盾未被认领为自身之物时，相反的情形便会发生。改变既有安排的权力被当作驻留在别处。外部因素被同时归予约束的起源以及解除约束的排他能力，从而背书了[赋权确立权力的集中](../empowerment-establishes-the-centralization-of-power/)与[权力的镜像握手](../the-mirror-handshake-of-power/)所追溯的层级关系。自身回绝局部代价的持续选择被从账面隐去，于是那股仍在不断再生产该约束的能动性，便不再被认出可用于作出不同的选择。这一交出正是无力感的来源，使[自我价值感与所有权](../ownership-and-self-worthiness/)所指明的递归更新得不到给养。实际的注意力与精力转向去影响、控诉或等待那个外部来源。仍处于自身选择之下的那段行为边际，则相应地被忽视，或在体验中显得无关紧要。那份力量并未被摧毁，只是不再作为近端的改变手段来行使。处境继续由当下仍在作出的选择所塑造，而人所感到的那份塑造处境的能力，却已被派给了被投射的客体。
 
-When the contradiction is not accepted as one’s own, the opposite occurs. The power to alter the arrangement is treated as residing elsewhere. The external factor is credited with both the origin of the constraint and the exclusive capacity to lift it, ratifying the hierarchy traced in [Empowerment Establishes the Centralization of Power](../empowerment-establishes-the-centralization-of-power/) and [The Mirror Handshake of Power](../the-mirror-handshake-of-power/). One’s ongoing selection of the lower-cost path is omitted from the account, so the agency that continues to reproduce the constraint is no longer recognized as available for a different selection. This handover is the source of the felt powerlessness, starving the recursive update that [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) identifies. Practical attention and effort shift toward influencing, accusing, or waiting upon the external source. The margin of conduct that remains under one’s own selection is correspondingly neglected or experienced as irrelevant. The power is not destroyed, yet it is no longer exercised as the proximate means of change. The circumstances continue to be shaped by the choices still being made, while the felt capacity to shape them has been assigned to the projected object.
+When the contradiction is not accepted as one’s own, the opposite occurs. The power to alter the arrangement is treated as residing elsewhere. The external factor is credited with both the origin of the constraint and the exclusive capacity to lift it, ratifying the hierarchy traced in [Empowerment Establishes the Centralization of Power](../empowerment-establishes-the-centralization-of-power/) and [The Mirror Handshake of Power](../the-mirror-handshake-of-power/). One’s ongoing choice to decline a local cost is omitted from the account, so the agency that continues to reproduce the constraint is no longer recognized as available for a different selection. This handover is the source of the felt powerlessness, starving the recursive update that [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) identifies. Practical attention and effort shift toward influencing, accusing, or waiting upon the external source. The margin of conduct that remains under one’s own selection is correspondingly neglected or experienced as irrelevant. The power is not destroyed, yet it is no longer exercised as the proximate means of change. The circumstances continue to be shaped by the choices still being made, while the felt capacity to shape them has been assigned to the projected object.
 
 由此产生的匮乏随后生成了对外部替代品的索求，这一替代品必须足够庞大，方能恢复缺失的效能感。一场运动或足够密集的人群提供了这一替代品，以[让渡主权的幂律法则](../the-power-law-of-surrendered-agency/)所推导的方式汇聚起让渡出去的向量。通过与抱持同一外部归因的人结盟，人便可以借取在个体层面已被放弃的力量感。集体尺度看似找回了被转移的东西：人数、声势与协同施压顶替了不再作为补救现场来行使的个人选择，供奉起[革命之名把生活收成证据](../the-name-revolution-files-a-life-as-evidence/)与[剩余个人主义](../residual-individualism/)所拆解的对立丰碑。这种借来的感觉作为一种体验是真实的——动能、团结、暂时的筹码——但它依然依赖于持续的外化。人群可以放大投射；它并不会把被隐去的能动性归还给那个将其交出的人。
 
@@ -120,7 +120,7 @@ The resulting lack then generates a demand for an external substitute large enou
 
 The same sequence appears at every scale. In ordinary conversation a person withholds a costly remark, experiences the narrowed exchange as the other party’s fault, and attributes the restriction to the other’s character or power. In a workplace or association, members accept informal norms that limit open disagreement; the resulting atmosphere is then described as imposed by leadership or culture, even while most participants continue to enforce the norms through silence or mild sanction. At the level of larger collectives, boundaries around certain topics or historical judgments are maintained by widespread refusal to bear the local costs of contesting them, operating as the belief-sustained hold traced in [What Works Is the Belief](../what-works-is-the-belief/) and [Restriction Is a Selective Tax](../restriction-is-a-selective-tax/). The intensity of reaction when an outsider treats the boundary as optional is then cited as evidence that the boundary is externally compelled, rather than as evidence of how consistently insiders have chosen not to direct the same intensity at the boundary itself.
 
-在每一种情形下，外部因素都并非虚构。代价、激励与不对称信息确实存在。它们塑造着特定选择的标价。然而，它们并不悬置这样一个事实：边界或约束仍在由生活于其中的人的选择不断再生产出来——即[主权、信念与规制结构的生成](../sovereignty-belief-and-regulatory-structures/)中持存至硬化为程序的信念，以及[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)与[能动性与模式](../agency-and-the-pattern/)所追溯的位点。投射这一步并不要求外部因素不真实；它只要求把内在参与——即对低代价路径的持续选择——从账面隐去。一旦隐去，匮乏感便显得已被解释得严丝合缝，而对进一步投射的索求也随之无休止地敞开。
+在每一种情形下，外部因素都并非虚构。代价、激励与不对称信息确实存在。它们塑造着特定选择的标价。然而，它们并不悬置这样一个事实：边界或约束仍在由生活于其中的人的选择不断再生产出来——即[主权、信念与规制结构的生成](../sovereignty-belief-and-regulatory-structures/)中持存至硬化为程序的信念，以及[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)与[能动性与模式](../agency-and-the-pattern/)所追溯的位点。投射这一步并不要求外部因素不真实；它只要求把内在参与——即回绝局部代价的持续选择——从账面隐去。一旦隐去，匮乏感便显得已被解释得严丝合缝，而对进一步投射的索求也随之无休止地敞开。
 
 ```mermaid
 flowchart TD
@@ -133,7 +133,7 @@ flowchart TD
     subgraph S_Mech["维系回路的隐去"]
         direction TB
         Field["既有场域条件：代价、激励与不对称信息设定标价"]
-        Drop["选择性隐去：对低代价路径的持续选择从账面略去"]
+        Drop["选择性隐去：回绝局部代价的持续选择从账面略去"]
         Seek["向外寻求补救：印证权力交出的外部目标或人群放大"]
         Field -.->|"设定标价，而非决定选择"| Drop
         Drop --> Seek
@@ -158,7 +158,7 @@ flowchart TD
     style Stay fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-In each case the external factor is not fictitious. Costs, incentives, and asymmetric information exist. They shape the price of particular choices. They do not, however, suspend the fact that the boundary or the constraint continues to be reproduced by the choices of those who live inside it—the belief held until it hardens into procedure in [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/), and the locus traced in [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) and [Agency and the Pattern](../agency-and-the-pattern/). The projection step does not require the external factor to be unreal; it only requires that the internal contribution—the ongoing selection of the lower-cost path—be omitted from the account. Once omitted, the feeling of lack becomes intelligible without remainder, and the demand for further projection remains open-ended.
+In each case the external factor is not fictitious. Costs, incentives, and asymmetric information exist. They shape the price of particular choices. They do not, however, suspend the fact that the boundary or the constraint continues to be reproduced by the choices of those who live inside it—the belief held until it hardens into procedure in [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/), and the locus traced in [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) and [Agency and the Pattern](../agency-and-the-pattern/). The projection step does not require the external factor to be unreal; it only requires that the internal contribution—the ongoing choice to decline a local cost—be omitted from the account. Once omitted, the feeling of lack becomes intelligible without remainder, and the demand for further projection remains open-ended.
 
 ```mermaid
 flowchart TD
@@ -171,7 +171,7 @@ flowchart TD
     subgraph S_Mech["The Omission That Sustains the Loop"]
         direction TB
         Field["Existing Field Conditions: Costs, incentives, and asymmetric information set prices"]
-        Drop["Selective Omission: Ongoing selection of the lower-cost path dropped from the account"]
+        Drop["Selective Omission: Ongoing choice to decline a local cost dropped from the account"]
         Seek["Remedy Sought Outside: External targets or crowd amplification that confirm the handover"]
         Field -.->|"Sets prices, not the selection"| Drop
         Drop --> Seek
