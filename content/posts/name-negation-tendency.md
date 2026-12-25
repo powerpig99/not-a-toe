@@ -50,7 +50,7 @@ flowchart TD
         direction TB
         Collision["投资、人才、营收与能力竞速改写优化目标"]
         Actualizers["外部实现者按能力、速度与成本筛选现实"]
-        Opposite["机构滑向其最初抗拒的最小阻力吸引子 X"]
+        Opposite["相继选择落定于被否定的参照极点 X"]
         Collision --> Actualizers ==> Opposite
     end
     style S_Founding fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -79,7 +79,7 @@ flowchart TD
         direction TB
         Collision["Investors, Talent, Revenue & Race Shift Optimization"]
         Actualizers["External Actualizers Select for Capability, Speed & Cost"]
-        Opposite["Organization Settles into Least-Resistance Attractor X"]
+        Opposite["Successive Choices Settle into Negated Reference Pole X"]
         Collision --> Actualizers ==> Opposite
     end
     style S_Founding fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -108,9 +108,9 @@ Contemporary instances illustrate the trajectory across the landscape: **Open**A
 
 Why does an organization drift toward the exact opposite of its name rather than in a random direction? Because the name represents what the founders were *reacting against*—the name is the negation of what they diagnosed as the problem. "Anthropic" is the negation of "disregarding human welfare"; "OpenAI" is the negation of "closed, monopolized AI development."
 
-然而，正如[区分活动与否定的显现](../differentiation-and-the-appearance-of-negation/)所追溯的，把一道切分硬化为常设排斥，便会在自身内部携带着被排斥之物的轮廓，因为在被假定封闭的场域内巡守“非 X”，必须持续重描 X。一家组织借以反向定义自身的现象，恰恰成了它绕之旋转的引力吸引子：把自身定义为“非 X”，就是把 X 确立为自身的参照点。随着时间推移，环境压力将机构推向那个吸引子——它并不会漫无目的地随机漂移，而是滑向当初借以反向定义自身的那个极点，因为那个极点恰恰代表了先行者早已趟出来的最小阻力路径。
+然而，正如[区分活动与否定的显现](../differentiation-and-the-appearance-of-negation/)所追溯的，把一道切分硬化为常设排斥，便会在自身内部携带着被排斥之物的轮廓，因为在被假定封闭的场域内巡守“非 X”，必须持续重描 X。一家组织借以反向定义自身的现象，恰恰成了它绕之旋转的引力吸引子：把自身定义为“非 X”，就是把 X 确立为自身的参照点。随着时间推移，组织内部相继的选择者不会随机漂移：他们权衡场域中业已观察到的参照——既有因“非 X”而留在视野里的极点 X，也有先行者沿 X 稳定下来的惯例——据此作出的选择，汇向创始人借以反向定义自身的那个极点。顺从那套已稳定的模式，制造出即时摩擦更小的印象，同时未解决的摩擦随时间积聚；如[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)所追溯，自由选择在观察到的参照间异步聚合，已经说明了这一汇聚，既不需要“最小阻力路径”，也不需要外在推力。
 
-Yet as [Differentiation and the Appearance of Negation](../differentiation-and-the-appearance-of-negation/) traces, hardening a cut into a standing exclusion carries the contour of the expelled thing inside it, since patrolling "not-X" inside a presumed closed field requires continually re-tracing X. The phenomenon an organization defines itself against becomes the gravitational attractor it orbits: to define oneself as "not-X" is to establish X as one's reference point. Over time, environmental pressures push the institution toward that attractor—it does not drift at random, but slides toward the very pole it defined itself against, because that pole represents the path of least resistance that prior actors had already discovered.
+Yet as [Differentiation and the Appearance of Negation](../differentiation-and-the-appearance-of-negation/) traces, hardening a cut into a standing exclusion carries the contour of the expelled thing inside it, since patrolling "not-X" inside a presumed closed field requires continually re-tracing X. The phenomenon an organization defines itself against becomes the gravitational attractor it orbits: to define oneself as "not-X" is to establish X as one's reference point. Over time, successive choosers inside the organization do not drift at random: weighing the observed references already sitting in the field—both the pole X kept in view by "not-X" and the conventions prior actors stabilized along X—they make choices that converge on the pole the founders defined themselves against. Deferring to that stabilized pattern creates an impression of less immediate friction while unresolved friction accumulates over time; as [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/) traces, free choices aggregating asynchronously across observed references already account for that convergence, requiring neither a "path of least resistance" nor an external push.
 
 **名称不仅无法阻止机构变成自己的反面，名称甚至直接预测了那个反面**——它揭示了这家机构正在对抗哪一个吸引子，从而也就预示了当创立之初的抗阻摩擦消磨殆尽时，哪一个吸引子终将胜出。
 

@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-25T17:57:57.064Z",
+    "generated_at": "2026-12-25T22:34:03.042Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -61,7 +61,7 @@
       "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md": "0f8a12de3a8c",
       "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "ab4a112b99c8",
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "24464f0faac4",
-      "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "ed1e5c5a410a",
+      "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "5fc3e7aef831",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "91f704935023",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
       "content/posts/consciousness-ascription-and-the-quantum-cut.md": "04b996f7478a",
@@ -107,7 +107,7 @@
       "content/posts/extension-and-shift.md": "7e04bad69879",
       "content/posts/externalized-virtue-becomes-its-opposite.md": "e929c5c85ffa",
       "content/posts/externalizing-unmet-drive-as-the-pathology-of-growth.md": "9c5eb511a1ed",
-      "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md": "b93f2ee05f1f",
+      "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md": "103da03079ce",
       "content/posts/failure-as-information.md": "57a1683209b5",
       "content/posts/fate-loves-irony-refined.md": "89d7164de05e",
       "content/posts/felt-resistance-and-the-speed-differential.md": "c96f0dd24d21",
@@ -115,11 +115,11 @@
       "content/posts/filling-in-in-perception-and-the-single-center-that-steps-out.md": "dde905b69ac4",
       "content/posts/first-person-priority-and-inseparable-causality.md": "e515d7eff673",
       "content/posts/fixed-by-nothing.md": "c0fde94fda8a",
-      "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md": "479b527f0348",
+      "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md": "c66c1408f8e7",
       "content/posts/four-night-questions.md": "0dd0e30a4771",
       "content/posts/freedom-as-ground.md": "3a2182915122",
       "content/posts/from-the-misallocated-sentience-of-agi-to-human-realignment.md": "541e1b3609f6",
-      "content/posts/gao-wei-xin-xi-de-li-san-zhe-she.md": "7f6b0b44e28f",
+      "content/posts/gao-wei-xin-xi-de-li-san-zhe-she.md": "fd239fdb58d3",
       "content/posts/ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao.md": "e7a2f4c05df0",
       "content/posts/ge-wu-zhi-zhi-yu-xin-xi-fu-za-du-de-ben-zhi.md": "2183a47f36e8",
       "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "28ad932596bf",
@@ -154,7 +154,7 @@
       "content/posts/intelligence-folding-back-on-itself.md": "4b6f17261646",
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
-      "content/posts/irreducible-causality-and-downstream-symptoms.md": "2c1eaa9c22be",
+      "content/posts/irreducible-causality-and-downstream-symptoms.md": "89fb60db3910",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
       "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
@@ -174,11 +174,11 @@
       "content/posts/moral-language-as-projection.md": "ce16717ab85f",
       "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md": "ad7c13ef8ce1",
       "content/posts/munger-dumb-competition-refined.md": "ea23cb5f1d33",
-      "content/posts/name-negation-tendency.md": "50d1fa7c8afd",
+      "content/posts/name-negation-tendency.md": "82e443eaf1c3",
       "content/posts/naval-separation-analysis.md": "093c5de72c75",
       "content/posts/no-genius-can-solve-the-knowledge-problem.md": "4a0587004f8d",
       "content/posts/no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind.md": "03e114277294",
-      "content/posts/no-outside-scorekeeper.md": "54ba6def70e5",
+      "content/posts/no-outside-scorekeeper.md": "5b5f33da42df",
       "content/posts/no-system-can-be-kept-closed.md": "531cdff11937",
       "content/posts/nobody-has-seen-anything-yet.md": "0592ffe11198",
       "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md": "364e8a906439",
@@ -188,13 +188,13 @@
       "content/posts/objects-are-stabilized-relationships.md": "94d0e6437a8b",
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
-      "content/posts/observing-is-the-cut.md": "486cf0a7e941",
+      "content/posts/observing-is-the-cut.md": "b0aa042aff66",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "2169a4c521b1",
       "content/posts/on-the-boundaries-of-what-can-be-said-about-p-and-np.md": "fe85d2ba43a4",
       "content/posts/one-cannot-escape-ones-own-mind.md": "14393a7755c4",
-      "content/posts/ones-potential-as-threat-or-inspiration.md": "9c5c682f7464",
+      "content/posts/ones-potential-as-threat-or-inspiration.md": "c7d63ca92dc7",
       "content/posts/only-if-it-is-not-kept-empty.md": "ecb18fb3682c",
       "content/posts/ontos-is-a-method-agent.md": "4224657b580a",
       "content/posts/open-vision-in-a-closed-arena.md": "df87bc74cd5d",
@@ -209,7 +209,7 @@
       "content/posts/pessimism-is-the-shadow-of-optimism.md": "3c4676b736d5",
       "content/posts/platform-decision-capture.md": "ce7664f30d1c",
       "content/posts/po-chu-gai-nian-de-jian-yue.md": "8273fbabb8fc",
-      "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md": "2649e6e85b98",
+      "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md": "0a53ff781c96",
       "content/posts/potential-infinity-and-the-temporary-closures-of-mathematical-thought.md": "aac2ba3537c5",
       "content/posts/power-law-is-the-long-term-consequence-of-normal-distribution.md": "10e5610e6469",
       "content/posts/precision-and-resolution.md": "6a62412fc47d",
@@ -229,7 +229,7 @@
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "79763f02ce03",
       "content/posts/residual-control-recedes-to-the-edge.md": "74dff1c481e3",
       "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md": "d22443a742fe",
-      "content/posts/residual-individualism.md": "a26a80516249",
+      "content/posts/residual-individualism.md": "ed7da0879731",
       "content/posts/restriction-is-a-selective-tax.md": "0178eb6ebe50",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
       "content/posts/school_essay_final.md": "5bdfe8795113",
@@ -260,11 +260,11 @@
       "content/posts/the-arithmetic-of-the-register.md": "a9558f19723c",
       "content/posts/the-artifacts-of-self-amplification.md": "a136274067ee",
       "content/posts/the-asymmetry-of-understanding.md": "ba7ab8196d08",
-      "content/posts/the-average-is-residue-not-the-engine.md": "eb20d962e7d1",
+      "content/posts/the-average-is-residue-not-the-engine.md": "e600efc31566",
       "content/posts/the-balcony-disciplinary-overstep-and-the-unproxyable-act.md": "7ff6afd58c2d",
       "content/posts/the-bank-shot-and-the-magic-trick.md": "ab561349c904",
       "content/posts/the-belief-in-utopia-is-the-path-to-dystopia.md": "8144f26d4e34",
-      "content/posts/the-binary-of-egg-and-wall.md": "9eadce78067e",
+      "content/posts/the-binary-of-egg-and-wall.md": "e3a4eb34a09a",
       "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "5cd16c877092",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
@@ -366,7 +366,7 @@
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
       "content/posts/the-invisible-gods-eye.md": "37b204698027",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "b87af4026bf1",
-      "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "be1c9720831a",
+      "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "e8e302e3727b",
       "content/posts/the-irreducible-observer.md": "2c177ebbb7a0",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "ae009ca8d8ab",
       "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "c6f215e89fa8",
@@ -378,7 +378,7 @@
       "content/posts/the-living-context.md": "0ca8411e4f09",
       "content/posts/the-local-shield-and-the-residual-lag.md": "b33c687e8d6e",
       "content/posts/the-local-trap-of-technological-change.md": "05cdabe9b869",
-      "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "d480438a426e",
+      "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "7f5fbe6fa6ec",
       "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "a4b2df46f59c",
       "content/posts/the-loop-accelerates.md": "e148a32baf20",
       "content/posts/the-loop-that-cant-see-itself.md": "b3830610bccd",
@@ -391,8 +391,8 @@
       "content/posts/the-mind-that-statistics-cannot-reveal.md": "041063b10844",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "70fd709a5b65",
-      "content/posts/the-mirror-handshake-of-power.md": "5a10bc7bc7ee",
-      "content/posts/the-misallocation-of-agency.md": "cff23eba5d72",
+      "content/posts/the-mirror-handshake-of-power.md": "3af6784d4e2a",
+      "content/posts/the-misallocation-of-agency.md": "681f65f062c2",
       "content/posts/the-model-never-becomes-a-second-edge.md": "d5b133db0ca7",
       "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md": "452fbfb7af70",
       "content/posts/the-moral-reversal-and-the-scripted-subject.md": "1b86fef66a2e",
@@ -403,7 +403,7 @@
       "content/posts/the-npc-impression-is-structural.md": "a46ff48f5303",
       "content/posts/the-observational-cut-in-ai-debates.md": "a7258e5d6d4f",
       "content/posts/the-only-coherent-uncaused-effect.md": "a90f669764e7",
-      "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "0d6a6607e405",
+      "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "6af02d522f01",
       "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "801dfa9668cb",
       "content/posts/the-open-question-is-determinisms-demand.md": "14645bffb4f6",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "cea62fa0741c",
@@ -428,7 +428,7 @@
       "content/posts/the-reality-distortion-field-names-the-closed-map.md": "e2ed1fe09791",
       "content/posts/the-receptionist-parable-and-the-causal-inversion-of-absence.md": "80b7b4526be9",
       "content/posts/the-reflexive-dilemma-of-unique-insight.md": "a0e8fca17554",
-      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "a9729168ee18",
+      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "8621ab17f9ed",
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "c3805ca4de1c",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "63485924190d",
@@ -471,7 +471,7 @@
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
       "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "db0655f63047",
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "3d62ae70264c",
-      "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "065ad3b3f1d6",
+      "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "b2133d07a262",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
       "content/posts/the-unexamined-critic.md": "4e20b246ac27",
       "content/posts/the-unfrictioned-mind-and-borrowed-omnipotence.md": "5f2a148cee4e",
@@ -503,7 +503,7 @@
       "content/posts/what-hinton-failed-to-understand.md": "092656b09d4a",
       "content/posts/what-information-is.md": "83ebbbdf792e",
       "content/posts/what-is-metaphysics-as-the-cut-that-names-the-seeking-as-destination.md": "d6f0096dc813",
-      "content/posts/what-works-is-the-belief.md": "6afa66e4e330",
+      "content/posts/what-works-is-the-belief.md": "12a3a02202fa",
       "content/posts/whatever-is-one-prompt-away.md": "033b7b868993",
       "content/posts/when-abundance-looks-like-scarcity.md": "e9da391398e9",
       "content/posts/when-electrons-think.md": "14d1d9b3becb",
@@ -555,10 +555,10 @@
     },
     "stats": {
       "posts": 520,
-      "edges": 16750,
-      "unique_directed": 8249,
+      "edges": 16792,
+      "unique_directed": 8270,
       "missing_targets": 0,
-      "one_way": 2109,
+      "one_way": 2108,
       "isolated": 0,
       "posts_with_outbound": 520,
       "book_pages": 24,
@@ -2323,15 +2323,16 @@
       "slug": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
       "path": "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md",
       "title": "目的性的评判与认知的缺省状态 / Judging by Purpose and the Default State of Cognition",
-      "hash": "ed1e5c5a410a",
+      "hash": "5fc3e7aef831",
       "in_degree": 15,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-mind-that-statistics-cannot-reveal",
         "the-average-is-residue-not-the-engine",
         "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "xian-shi-de-bian-jie",
         "freedom-as-ground",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "moral-language-as-projection",
         "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
         "guan-yu-gui-yin",
@@ -3552,9 +3553,9 @@
       "slug": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
       "path": "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md",
       "title": "提取循环、残余激励与依赖的自我强化 / Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence",
-      "hash": "b93f2ee05f1f",
+      "hash": "103da03079ce",
       "in_degree": 7,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
         "the-surplus-is-the-residual-of-cultivation",
@@ -3570,6 +3571,7 @@
         "individual-choices-as-the-only-causal-levers",
         "residual-individualism",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "mei-you-pu-du-zhi-you-zi-du"
       ]
     },
@@ -3752,15 +3754,16 @@
       "slug": "formal-unclosability-and-the-forced-compounding-of-residuals",
       "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
       "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
-      "hash": "479b527f0348",
+      "hash": "c66c1408f8e7",
       "in_degree": 9,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "conscience-power-delegation",
         "the-residue-of-exercise-and-the-stabilization-of-politics",
         "the-mirror-handshake-of-power",
         "individual-choices-as-the-only-causal-levers",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-residual-of-choice-and-the-compounding-of-externalization",
         "observation-lag-and-the-inversion-of-optionality",
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
@@ -3854,13 +3857,14 @@
       "slug": "gao-wei-xin-xi-de-li-san-zhe-she",
       "path": "content/posts/gao-wei-xin-xi-de-li-san-zhe-she.md",
       "title": "高维信息的离散折射与认知分层 / The Discrete Refraction of High-Dimensional Information",
-      "hash": "7f6b0b44e28f",
+      "hash": "fd239fdb58d3",
       "in_degree": 9,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-surface-that-registers",
         "dimensions-are-projections",
         "the-boundary-of-perception-and-the-infinity-of-understanding",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "what-information-is",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
@@ -4884,9 +4888,9 @@
       "slug": "irreducible-causality-and-downstream-symptoms",
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
-      "hash": "2c1eaa9c22be",
+      "hash": "89fb60db3910",
       "in_degree": 16,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
@@ -4895,6 +4899,7 @@
         "causality-goes-one-way-and-closure-initiates-the-reversal",
         "the-power-law-of-surrendered-agency",
         "sovereignty-essay",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-summary-first-reversal-and-the-command-of-yields",
         "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
@@ -5451,11 +5456,12 @@
       "slug": "name-negation-tendency",
       "path": "content/posts/name-negation-tendency.md",
       "title": "名称背反倾向 / The Name-Negation Tendency",
-      "hash": "50d1fa7c8afd",
+      "hash": "82e443eaf1c3",
       "in_degree": 4,
-      "out_degree": 5,
+      "out_degree": 6,
       "links_out": [
         "differentiation-and-the-appearance-of-negation",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "claudes-constitution-analysis",
         "clarity-isnt-a-state-you-arrive-at",
         "what-works-is-the-belief",
@@ -5548,14 +5554,15 @@
       "slug": "no-outside-scorekeeper",
       "path": "content/posts/no-outside-scorekeeper.md",
       "title": "没有外部记账员 / No Outside Scorekeeper",
-      "hash": "54ba6def70e5",
+      "hash": "5b5f33da42df",
       "in_degree": 12,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-ledger-of-the-unencountered",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "individual-choices-as-the-only-causal-levers",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-coin-of-good-and-evil-and-the-road-to-hell",
         "ownership-and-self-worthiness",
         "when-malfunction-is-scored-as-intelligence",
@@ -5858,13 +5865,14 @@
       "slug": "observing-is-the-cut",
       "path": "content/posts/observing-is-the-cut.md",
       "title": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual",
-      "hash": "486cf0a7e941",
+      "hash": "b0aa042aff66",
       "in_degree": 11,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-scaffolding-we-forget-local-models-as-default",
         "the-power-law-of-surrendered-agency",
         "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-orthogonal-refusal",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
@@ -6015,14 +6023,15 @@
       "slug": "ones-potential-as-threat-or-inspiration",
       "path": "content/posts/ones-potential-as-threat-or-inspiration.md",
       "title": "潜能作为威胁或启发 / One’s Potential as Threat or Inspiration",
-      "hash": "9c5c682f7464",
+      "hash": "c7d63ca92dc7",
       "in_degree": 10,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "the-arithmetic-of-the-register",
         "hierarchy-from-individual-difference",
         "the-average-is-residue-not-the-engine",
         "moral-language-as-projection",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "restriction-is-a-selective-tax",
         "your-codebase-is-memory",
         "individual-choices-as-the-only-causal-levers"
@@ -6528,9 +6537,9 @@
       "slug": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "path": "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md",
       "title": "政客是责任扩散的显性症状 / Politicians Are Visible Symptoms of Responsibility Diffusion",
-      "hash": "2649e6e85b98",
+      "hash": "0a53ff781c96",
       "in_degree": 30,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "ownership-and-self-worthiness",
         "the-causal-order-of-private-residuals-and-social-surplus",
@@ -6547,6 +6556,7 @@
         "when-the-effect-authors-the-frame",
         "when-i-claims-we-and-the-return-to-the-first-person",
         "your-codebase-is-memory",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "how-to-fix-your-whole-life-in-one-split-second",
         "residual-individualism",
         "sovereignty-belief-and-regulatory-structures",
@@ -7118,9 +7128,9 @@
       "slug": "residual-individualism",
       "path": "content/posts/residual-individualism.md",
       "title": "剩余个人主义 / Residual Individualism",
-      "hash": "a26a80516249",
+      "hash": "ed7da0879731",
       "in_degree": 34,
-      "out_degree": 29,
+      "out_degree": 30,
       "links_out": [
         "production-consumption-and-the-minds-distinction",
         "when-abundance-looks-like-scarcity",
@@ -7139,6 +7149,7 @@
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "constraints_are_ground",
         "agency-contradiction-and-the-relocation-of-power",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-free-mind-is-displaced-by-what-claims-to-protect-it",
         "liberation-rhetoric-begins-by-defining-captivity",
         "externalized-virtue-becomes-its-opposite",
@@ -8076,9 +8087,9 @@
       "slug": "the-average-is-residue-not-the-engine",
       "path": "content/posts/the-average-is-residue-not-the-engine.md",
       "title": "平均值是残余，不是引擎 / The Average Is Residue, Not the Engine",
-      "hash": "eb20d962e7d1",
+      "hash": "e600efc31566",
       "in_degree": 36,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "the-rational-choice-postulate-is-the-original-sin",
         "the-unobservable-driver-of-learning",
@@ -8094,6 +8105,7 @@
         "the-illusion-of-free-intelligence",
         "exceptionality-perception-and-the-self-limiting-field-of-problems",
         "sovereignty-belief-and-regulatory-structures",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "hierarchy-from-individual-difference",
         "mi-lv-shi-jie-guo-de-biao-xiang",
         "openness-is-consistency",
@@ -8196,9 +8208,9 @@
       "slug": "the-binary-of-egg-and-wall",
       "path": "content/posts/the-binary-of-egg-and-wall.md",
       "title": "鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating",
-      "hash": "9eadce78067e",
+      "hash": "e3a4eb34a09a",
       "in_degree": 7,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-residue-of-exercise-and-the-stabilization-of-politics",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
@@ -8210,6 +8222,7 @@
         "ownership-and-self-worthiness",
         "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu",
         "the-mirror-handshake-of-power",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "ones-potential-as-threat-or-inspiration",
         "openness-is-consistency",
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
@@ -10837,12 +10850,13 @@
       "slug": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "path": "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md",
       "title": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables",
-      "hash": "be1c9720831a",
+      "hash": "e8e302e3727b",
       "in_degree": 12,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-source-of-shared-change",
         "how-belief-actually-changes",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "growing-the-solver-not-solving-the-child",
         "present-contact-and-the-obscuration-of-desired-feeling",
         "irreducible-causality-and-downstream-symptoms",
@@ -10916,7 +10930,7 @@
       "path": "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md",
       "title": "因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms",
       "hash": "c6f215e89fa8",
-      "in_degree": 0,
+      "in_degree": 21,
       "out_degree": 17,
       "links_out": [
         "what-works-is-the-belief",
@@ -11134,9 +11148,9 @@
       "slug": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
       "path": "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md",
       "title": "保护表象与竞争力的逻辑不相容 / The Logical Incompatibility of the Appearance of Protection and Competitiveness",
-      "hash": "d480438a426e",
+      "hash": "7f5fbe6fa6ec",
       "in_degree": 8,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "generation-beyond-the-boundary-and-internal-rearrangement",
         "the-local-shield-and-the-residual-lag",
@@ -11149,6 +11163,7 @@
         "sovereignty-belief-and-regulatory-structures",
         "symptom-and-cause-in-the-narratives-of-progress",
         "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "individual-choices-as-the-only-causal-levers",
         "how-belief-actually-changes",
         "residual-individualism",
@@ -11458,9 +11473,9 @@
       "slug": "the-mirror-handshake-of-power",
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
-      "hash": "5a10bc7bc7ee",
+      "hash": "3af6784d4e2a",
       "in_degree": 21,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
         "agency-compounding-and-the-argument-over-ai-feudalism",
@@ -11471,6 +11486,7 @@
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-power-law-of-surrendered-agency",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-capability-reversal-of-empathy-and-the-contest-of-boundaries",
         "the-orthogonal-refusal",
         "your-codebase-is-memory"
@@ -11482,9 +11498,9 @@
       "slug": "the-misallocation-of-agency",
       "path": "content/posts/the-misallocation-of-agency.md",
       "title": "能动性的错配 / The Misallocation of Agency",
-      "hash": "cff23eba5d72",
+      "hash": "681f65f062c2",
       "in_degree": 16,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "expertise-as-reference-not-replacement",
@@ -11495,6 +11511,7 @@
         "the-mind-that-statistics-cannot-reveal",
         "beyond-the-projection",
         "your-codebase-is-memory",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "empowerment-establishes-the-centralization-of-power",
         "residual-individualism",
         "freedom-as-ground",
@@ -11808,9 +11825,9 @@
       "slug": "the-opacity-of-production-and-the-weight-of-consumption",
       "path": "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md",
       "title": "生产的不透明与消费的权重 / The Opacity of Production and the Weight of Consumption",
-      "hash": "0d6a6607e405",
+      "hash": "6af02d522f01",
       "in_degree": 11,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-frontier-lifts-the-floor",
         "production-consumption-and-the-minds-distinction",
@@ -11823,6 +11840,7 @@
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
         "fate-loves-irony-refined",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "symptom-and-cause-in-the-narratives-of-progress",
         "the-sequence-of-expansion-and-the-boundary-of-local-accounts",
         "inheritance-as-residue-and-the-need-for-extraction",
@@ -12518,9 +12536,9 @@
       "slug": "the-residual-of-choice-and-the-compounding-of-externalization",
       "path": "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md",
       "title": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization",
-      "hash": "a9729168ee18",
+      "hash": "8621ab17f9ed",
       "in_degree": 10,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
         "externalizing-unmet-drive-as-the-pathology-of-growth",
@@ -12539,6 +12557,7 @@
         "ownership-and-self-worthiness",
         "the-source-of-shared-change",
         "power-law-is-the-long-term-consequence-of-normal-distribution",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables"
       ]
     },
@@ -13717,9 +13736,9 @@
       "slug": "the-ultimateization-of-systems-and-the-inversion-of-utility",
       "path": "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md",
       "title": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility",
-      "hash": "065ad3b3f1d6",
+      "hash": "b2133d07a262",
       "in_degree": 13,
-      "out_degree": 21,
+      "out_degree": 22,
       "links_out": [
         "the-scaffolding-we-forget",
         "no-system-can-be-kept-closed",
@@ -13729,6 +13748,7 @@
         "the-reversal-of-verification",
         "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
         "the-illusion-of-the-unmediated",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-reversal-from-defensible-claim-to-dogma",
         "what-works-is-the-belief",
         "sovereignty-belief-and-regulatory-structures",
@@ -14556,9 +14576,9 @@
       "slug": "what-works-is-the-belief",
       "path": "content/posts/what-works-is-the-belief.md",
       "title": "起作用的是信念 / What Works Is the Belief",
-      "hash": "6afa66e4e330",
+      "hash": "12a3a02202fa",
       "in_degree": 38,
-      "out_degree": 34,
+      "out_degree": 35,
       "links_out": [
         "sovereignty-belief-and-regulatory-structures",
         "agency-contradiction-and-the-relocation-of-power",
@@ -14589,6 +14609,7 @@
         "closed-assumptions-squeeze-compounding-into-s-curves",
         "symptom-and-cause-in-the-narratives-of-progress",
         "the-reversal-from-defensible-claim-to-dogma",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "what-cannot-be-kept",
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "irreducible-causality-and-downstream-symptoms",
@@ -26794,6 +26815,18 @@
     },
     {
       "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
+    },
+    {
+      "from": "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
       "to": "moral-language-as-projection",
       "rel": "points_to",
       "label": "道德语言作为投影"
@@ -35104,6 +35137,12 @@
     },
     {
       "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "Individual Choices as the Only Causal Levers"
@@ -35119,6 +35158,12 @@
       "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "rel": "points_to",
       "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
+    },
+    {
+      "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
@@ -36274,6 +36319,18 @@
     },
     {
       "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
+    },
+    {
+      "from": "formal-unclosability-and-the-forced-compounding-of-residuals",
       "to": "the-residual-of-choice-and-the-compounding-of-externalization",
       "rel": "points_to",
       "label": "抉择的残余与外置的复利"
@@ -36895,6 +36952,18 @@
       "to": "the-boundary-of-perception-and-the-infinity-of-understanding",
       "rel": "points_to",
       "label": "The Boundary of Perception and the Infinity of Understanding"
+    },
+    {
+      "from": "gao-wei-xin-xi-de-li-san-zhe-she",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "gao-wei-xin-xi-de-li-san-zhe-she",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "gao-wei-xin-xi-de-li-san-zhe-she",
@@ -44338,6 +44407,12 @@
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
       "to": "the-power-law-of-surrendered-agency",
       "rel": "points_to",
       "label": "The Power-Law of Surrendered Agency"
@@ -44347,6 +44422,12 @@
       "to": "sovereignty-essay",
       "rel": "points_to",
       "label": "Surrender as Misaligned Sovereignty"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
@@ -48220,9 +48301,21 @@
     },
     {
       "from": "name-negation-tendency",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "name-negation-tendency",
       "to": "differentiation-and-the-appearance-of-negation",
       "rel": "points_to",
       "label": "Differentiation and the Appearance of Negation"
+    },
+    {
+      "from": "name-negation-tendency",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "name-negation-tendency",
@@ -48850,9 +48943,21 @@
     },
     {
       "from": "no-outside-scorekeeper",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "no-outside-scorekeeper",
       "to": "the-coin-of-good-and-evil-and-the-road-to-hell",
       "rel": "points_to",
       "label": "善恶硬币与通往地狱的善意之路"
+    },
+    {
+      "from": "no-outside-scorekeeper",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "no-outside-scorekeeper",
@@ -51166,6 +51271,12 @@
     },
     {
       "from": "observing-is-the-cut",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "observing-is-the-cut",
       "to": "the-power-law-of-surrendered-agency",
       "rel": "points_to",
       "label": "The Power-Law of Surrendered Agency"
@@ -51175,6 +51286,12 @@
       "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
       "rel": "points_to",
       "label": "Formal Unclosability and the Forced Compounding of Residuals"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "observing-is-the-cut",
@@ -52234,9 +52351,21 @@
     },
     {
       "from": "ones-potential-as-threat-or-inspiration",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "ones-potential-as-threat-or-inspiration",
       "to": "restriction-is-a-selective-tax",
       "rel": "points_to",
       "label": "限制是选择性的税"
+    },
+    {
+      "from": "ones-potential-as-threat-or-inspiration",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "ones-potential-as-threat-or-inspiration",
@@ -56422,9 +56551,21 @@
     },
     {
       "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "to": "how-to-fix-your-whole-life-in-one-split-second",
       "rel": "points_to",
       "label": "如何在一瞬间修正你的整个人生"
+    },
+    {
+      "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
@@ -60655,6 +60796,18 @@
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "residual-individualism",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "residual-individualism",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "residual-individualism",
@@ -66994,6 +67147,12 @@
     },
     {
       "from": "the-average-is-residue-not-the-engine",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-average-is-residue-not-the-engine",
       "to": "hierarchy-from-individual-difference",
       "rel": "points_to",
       "label": "来自个体差异的层级"
@@ -67009,6 +67168,12 @@
       "to": "sovereignty-belief-and-regulatory-structures",
       "rel": "points_to",
       "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "the-average-is-residue-not-the-engine",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-average-is-residue-not-the-engine",
@@ -67828,9 +67993,21 @@
     },
     {
       "from": "the-binary-of-egg-and-wall",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
       "to": "the-mirror-handshake-of-power",
       "rel": "points_to",
       "label": "The Mirror Handshake of Power"
+    },
+    {
+      "from": "the-binary-of-egg-and-wall",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-binary-of-egg-and-wall",
@@ -85222,6 +85399,18 @@
     },
     {
       "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
+    },
+    {
+      "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "to": "growing-the-solver-not-solving-the-child",
       "rel": "points_to",
       "label": "让解决者生长，而非解决孩子"
@@ -87190,6 +87379,12 @@
     },
     {
       "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -87199,6 +87394,12 @@
       "to": "how-belief-actually-changes",
       "rel": "points_to",
       "label": "信念如何真正改变"
+    },
+    {
+      "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness",
@@ -89206,9 +89407,21 @@
     },
     {
       "from": "the-mirror-handshake-of-power",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
       "to": "the-capability-reversal-of-empathy-and-the-contest-of-boundaries",
       "rel": "points_to",
       "label": "共情的能力倒错与边界的排序之争"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-mirror-handshake-of-power",
@@ -89347,6 +89560,18 @@
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "the-misallocation-of-agency",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-misallocation-of-agency",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-misallocation-of-agency",
@@ -91732,6 +91957,12 @@
     },
     {
       "from": "the-opacity-of-production-and-the-weight-of-consumption",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-opacity-of-production-and-the-weight-of-consumption",
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "进步叙事中的症候与原因"
@@ -91753,6 +91984,12 @@
       "to": "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
       "rel": "points_to",
       "label": "Politicians Are Visible Symptoms of Responsibility Diffusion"
+    },
+    {
+      "from": "the-opacity-of-production-and-the-weight-of-consumption",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-opacity-of-production-and-the-weight-of-consumption",
@@ -96844,6 +97081,12 @@
     },
     {
       "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
       "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "rel": "points_to",
       "label": "自我变化的不可还原与自由变量的统计表象"
@@ -96853,6 +97096,12 @@
       "to": "power-law-is-the-long-term-consequence-of-normal-distribution",
       "rel": "points_to",
       "label": "Power Law Is the Long-Term Consequence of Normal Distribution"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-residual-of-choice-and-the-compounding-of-externalization",
@@ -105082,6 +105331,12 @@
     },
     {
       "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
       "to": "the-reversal-from-defensible-claim-to-dogma",
       "rel": "points_to",
       "label": "从可辩护的主张到教条的反转"
@@ -105091,6 +105346,12 @@
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "起作用的是信念"
+    },
+    {
+      "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
@@ -111574,9 +111835,21 @@
     },
     {
       "from": "what-works-is-the-belief",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "what-works-is-the-belief",
       "to": "what-cannot-be-kept",
       "rel": "points_to",
       "label": "留不住的"
+    },
+    {
+      "from": "what-works-is-the-belief",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "what-works-is-the-belief",

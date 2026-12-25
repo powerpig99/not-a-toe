@@ -150,7 +150,7 @@ The presently visible gaps in private investment, compute share, and cloud marke
 
 Tracing one step further upstream exposes why regulatory thickening persists even while the capability numbers remain public. Regulation is not the originating cause of relative decline; it is the surface symptom of individuals consistently prioritizing distribution over creation. When voters, incumbents, and officials treat creation as an already-settled stock and distribution as the independent variable to be managed, compliance codes, transfer schemes, and sovereignty mandates condense as the stabilized residue of that prioritization—the same sequence [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/) traces where institutions harden from the belief that individual sovereignty can be delegated, and [Symptom and Cause in the Narratives of Progress](../symptom-and-cause-in-the-narratives-of-progress/) identifies where collective commentary registers loud and late downstream of initiating action. Reversing that causal order—treating the surface symptom as the cause—feeds a self-reinforcing cycle. Reading a widening capability gap backward, actors operating from the inverted premise treat the gap as a failure of coordination to be repaired through better rules, larger public transfers, or firmer sovereign funds. Each new intervention expands the regulatory apparatus, and the visible activity of that apparatus is then cited as confirmation of the diagnosis, while discrete acts in the same field that keep creation primary and allocate around the apparatus keep widening the gap being misread—enacting the coupling traced in [Extraction Loops, Residual Incentives, and the Self-Reinforcement of Dependence](../extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence/), where transfer-routed claims and compliance overhead widen dependence while collective policy stays framed as remedy.
 
-这一对立并不是非黑即白的人群划分，也不是两种不可变更的身份阵营。关注分配与关注创造，原本就是每个人身上同时并存的两种倾向：前者着眼于守住既有存量与可控表象，后者着眼于在活态摩擦中生出新的能力与区分。宏观上显出貌似两极的分化，源于侧重一旦形成之后进入的自我加强循环——先前的抉择留下痕迹，塑形下一步的视野、回报与形象滞后，使沿同一侧重继续前行的即时阻力更低，久而久之在群体分布上拉出泾渭分明的两端。在统计表层，大多数轨迹确实呈现出显著的路径依赖；但这份统计惯性依然只是过往抉择的残余，从不构成对任何单个个体行为的必然约束。正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)所确立的，最终驱动个体行动的因果原点只有一个，便是当下不受先前汇总支配的自由选择；而[信念如何真正改变](../how-belief-actually-changes/)也指明，前提的重绘从不需要外部许可。因此，这种倾向在任何时刻都不是封闭定局：无论先前积累了多少路径惯性，任何个人在任意当下都可以重新渲染自身的世界观，放下对分配与表象控制的执守，转向以创造为自变量。
+这一对立并不是非黑即白的人群划分，也不是两种不可变更的身份阵营。关注分配与关注创造，原本就是每个人身上同时并存的两种倾向：前者着眼于守住既有存量与可控表象，后者着眼于在活态摩擦中生出新的能力与区分。宏观上显出貌似两极的分化，随着相对侧重在相继步进（`+1`）间向前自我强化而浮现——即[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)所追溯的单向推进。先前的抉择留下痕迹，重塑下一步面对的视野、回报、形象滞后与观察到的参照；在分配与保护一侧，经缓冲的痕迹制造出摩擦更小的印象，未解决的摩擦却积聚为不断扩大的拖累；在创造一侧，直面活态摩擦则持续减少摩擦，同时在下一步引入新的摩擦。当异步自由选择在这些不断变动的参照间累积——既不需要逆向因果箭头，也不需要摩擦更低的路径来推动——各条轨迹便在群体中分离为看似相反的两极。在统计表层，大多数轨迹确实呈现出显著的路径依赖；但这份统计惯性依然只是过往抉择的残余，从不构成对任何单个个体行为的必然约束。正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)所确立的，最终驱动个体行动的因果原点只有一个，便是当下不受先前汇总支配的自由选择；而[信念如何真正改变](../how-belief-actually-changes/)也指明，前提的重绘从不需要外部许可。因此，这种倾向在任何时刻都不是封闭定局：无论先前积累了多少路径惯性，任何个人在任意当下都可以重新渲染自身的世界观，放下对分配与表象控制的执守，转向以创造为自变量。
 
 ```mermaid
 flowchart TD
@@ -158,16 +158,16 @@ flowchart TD
         direction TB
         C1["同体并存：每个心智同时兼具分配守成与前沿创造两种倾向"]
     end
-    subgraph S_Rev["侧重分配的自我加强循环"]
+    subgraph S_Rev["分配侧重的自我强化"]
         direction TB
         R1["相对侧重：将分配置于创造之上，把能力视作静态存量"]
         R2["表面症候：规制、合规关卡与主权强制令作为残余不断增厚"]
         R3["反向诊断：拉大的能力差距被读作需要更多规则、转移支付与主权基金"]
         R4["统计表层：群体层面显出路径依赖与貌似两极的分化"]
         R1 --> R2 --> R3 --> R4
-        R4 -.->|"作为参照进入，降低延续同一侧重的阻力"| R1
+        R4 -.->|"下一步 +1 选择观察到的参照：摩擦更小的印象，同时未解决的摩擦持续积聚"| R1
     end
-    subgraph S_Ret["唯一因果原点：个体自由选择"]
+    subgraph S_Ret["因果原点：个体自由选择"]
         direction TB
         F1["随时重绘：任何个人在任意当下皆可更新世界观，以创造为自变量"]
         F2["正交绕行：绕开保护表象约束，自主配置注意力、工作与资本"]
@@ -190,7 +190,7 @@ flowchart TD
     style F3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Nor is this contrast a black-and-white division of people into two immutable camps. Attention to distribution and attention to creation are two tendencies coexisting within every individual: one focuses on guarding retained stocks and the appearance of control, the other on generating new capability and distinctions under live friction. What looks like sharp polarization at the aggregate level emerges once a relative tilt enters a self-reinforcing cycle—earlier choices leave traces that pattern the next step's horizon, payoffs, and Image lag, lowering the immediate friction of continuing along the same tilt until trajectories separate into seemingly opposite poles across a population. On the statistical surface, most trajectories exhibit marked path dependence; yet that statistical inertia remains the residue of past choices and never imposes necessity on any single individual's next act. As [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes, individual action has only one causal origin—present free choice unauthored by prior aggregates—and [How Belief Actually Changes](../how-belief-actually-changes/) locates where a shift occurs: re-drawing one's operating premises never waits on external permission. This orientation is therefore never sealed: regardless of accumulated path inertia, any individual can re-render their worldview at any moment, releasing fixation on distribution and the appearance of control to move toward holding creation as the independent variable.
+Nor is this contrast a black-and-white division of people into two immutable camps. Attention to distribution and attention to creation are two tendencies coexisting within every individual: one focuses on guarding retained stocks and the appearance of control, the other on generating new capability and distinctions under live friction. What looks like sharp polarization at the aggregate level emerges as a relative tilt reinforces itself forward across successive steps (`+1`)—the one-way progression traced in [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/). Earlier choices leave traces that reshape the observed references, horizon, payoffs, and Image lag confronted next; on the distribution-and-protection side, buffered traces produce an impression of less friction while unresolved friction accumulates into widening drag, whereas confronting live friction directly on the creation side continuously reduces friction while introducing new friction at the next step. As asynchronous free choices accumulate across those shifting references—requiring no backward causal arrow and no lower-friction path to push them—trajectories separate into seemingly opposite poles across a population. On the statistical surface, most trajectories exhibit marked path dependence; yet that statistical inertia remains the residue of past choices and never imposes necessity on any single individual's next act. As [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes, individual action has only one causal origin—present free choice unauthored by prior aggregates—and [How Belief Actually Changes](../how-belief-actually-changes/) locates where a shift occurs: re-drawing one's operating premises never waits on external permission. This orientation is therefore never sealed: regardless of accumulated path inertia, any individual can re-render their worldview at any moment, releasing fixation on distribution and the appearance of control to move toward holding creation as the independent variable.
 
 ```mermaid
 flowchart TD
@@ -205,9 +205,9 @@ flowchart TD
         R3["Backward Diagnosis: Widening capability gap read as demand for more rules, transfers, and sovereign funds"]
         R4["Statistical Surface: Path dependence and apparent polarization across cohorts"]
         R1 --> R2 --> R3 --> R4
-        R4 -.->|"Enters as reference lowering friction of continuing the tilt"| R1
+        R4 -.->|"Observed reference for next +1 choice: impression of less friction while unresolved friction builds"| R1
     end
-    subgraph S_Ret["Sole Causal Origin: Individual Free Choice"]
+    subgraph S_Ret["Causal Origin: Individual Free Choice"]
         direction TB
         F1["Open Re-Rendering at Any Moment: Any individual shifts worldview toward holding creation primary"]
         F2["Orthogonal Routing Around: Attention, work, and capital allocated past protection-appearance constraints"]

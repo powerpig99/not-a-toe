@@ -2,9 +2,9 @@
 
 *封闭前提下他人的上升读作损失；进步系于多频繁把潜能视作敞开的地平线 / Under a closed premise another’s rise reads as loss; progress turns on how often potential is met as open horizon.*
 
-在[封闭、零和的现实假设](../the-arithmetic-of-the-register/)之下，另一个人正在显现的潜能被登记为直接的威胁：从地位、安全与认可这份固定存量中减去的一份。推动人的能力、扩展现实边界的那些人，并不是一个固定的阶层；他们是更频繁地以非零和的取向运作的中心，把另一个人的卓越当作启发，而不是侵占。这个频率在一群人中下降时，意识形态便作为集体的症状出现，把共享的信念转成防御性的正统，去监管越出常规的能力。生成的杠杆始终握在每个心智中心未受强迫的当刻抉择里。
+在[封闭、零和的现实假设](../the-arithmetic-of-the-register/)之下，另一个人正在显现的潜能被登记为直接的威胁：从地位、安全与认可这份固定存量中减去的一份。推动人的能力、扩展现实边界的那些人，并不是一个固定的阶层；他们是更频繁地以非零和的取向运作的中心，把另一个人的卓越当作启发，而不是侵占。这个频率在一群人中下降时，意识形态便作为集体的症状出现，共享的信念被硬化为防御性的正统，用以监管越出常规的能力。生成的杠杆始终握在每个心智中心未受强迫的当刻抉择里。
 
-Under the assumption of [a closed, zero-sum reality](../the-arithmetic-of-the-register/), another person’s emerging potential registers as an immediate threat, a subtraction from a fixed stock of status, security and recognition. Those who advance human capability and extend the boundaries of reality are not a permanent caste; they are centers that act more often from a non-zero-sum orientation, taking another’s excellence as inspiration rather than encroachment. When this frequency falls across a group, ideologies appear as its collective symptom, turning shared beliefs into defensive orthodoxies that police outlier capacity. The generative lever stays in the uncoerced, moment-to-moment choice of each minded center.
+Under the assumption of [a closed, zero-sum reality](../the-arithmetic-of-the-register/), another person’s emerging potential registers as an immediate threat, a subtraction from a fixed stock of status, security and recognition. Those who advance human capability and extend the boundaries of reality are not a permanent caste; they are centers that act more often from a non-zero-sum orientation, taking another’s excellence as inspiration rather than encroachment. When this frequency falls across a group, ideologies appear as its collective symptom, with shared beliefs hardened into defensive orthodoxies to police outlier capacity. The generative lever stays in the uncoerced, moment-to-moment choice of each minded center.
 
 ## 一、 封闭的前提制造威胁 / 1. The Closed Premise Manufactures Threat
 
@@ -16,9 +16,9 @@ When reality is modelled as a closed vessel holding a fixed quantity of recognit
 
 Under this premise, relative position is the only readable measure. Another’s ascent is felt as an unprovoked displacement. The posture that follows is defensive: playing achievements down, raising procedural hurdles, imposing regulatory ceilings or enforcing cultural conformity, so that the emerging capability cannot challenge the prevailing baseline.
 
-一个社会环境滑进这种防御的均衡，是因为它在认知上省力，在情感上带来保护：把地形当作固定的，就免去了面对一个开放、扩张、要求持续自我区分的前沿时的不适。[来自个体差异的层级](../hierarchy-from-individual-difference/)正是在一把共同的尺上计分：只有当所有中心被压到同一块封闭的记分板上，差异才被体验为纵向的挤占。
+这种防御的均衡在社会环境中成形，源于异步的自由选择在观察到的参照间累积，而非集体沿着代价更低的路径滑入其中。把地形当作固定的，并未消除任何摩擦：它制造出认知省力与情感保护的印象——看似免去了面对开放、扩张且要求持续自我区分的前沿时的不适——同时，未解决的摩擦与防御性的维持耗费随时间不断积聚。[来自个体差异的层级](../hierarchy-from-individual-difference/)正是在一把共同的尺上计分：只有当所有中心被压到同一块封闭的记分板上，差异才被体验为纵向的挤占。
 
-A social environment drifts into this defensive equilibrium because it is cognitively economical and emotionally protective: treating the landscape as fixed spares the discomfort of an open, expanding frontier that asks for continual self-differentiation. [Hierarchy from individual difference](../hierarchy-from-individual-difference/) is that scoring under one common measure: difference is felt as vertical displacement only when every center is pressed onto one closed scoreboard.
+This defensive equilibrium forms across a social environment as asynchronous free choices accumulate across observed references, rather than through collective drift along a less costly path. Treating the landscape as fixed removes no friction: it creates an impression of cognitive economy and emotional protection—seeming to spare the discomfort of an open, expanding frontier that asks for continual self-differentiation—while unresolved friction and defensive upkeep accumulate over time. [Hierarchy from individual difference](../hierarchy-from-individual-difference/) is that scoring under one common measure: difference is felt as vertical displacement only when every center is pressed onto one closed scoreboard.
 
 ## 二、 进步取决于取向的频率 / 2. Progress as a Function of Orientation Frequency
 
@@ -114,17 +114,17 @@ flowchart TD
 
 Ideologies are institutional monuments raised as the non-zero-sum frequency declines.
 
-每一种意识形态都登记为一套集体的装置，区别只在它神圣化哪一种信条，以及惩罚偏离时有多严厉。即便以个人自由的宣言开端的哲学，一旦其信条被制度化为神圣的教条，也会硬化为部落式的执行机制。
+每一种意识形态都登记为一套集体的装置，区别只在其信奉者神圣化哪一种信条，以及他们惩罚偏离时有多严厉。即便以个人自由的宣言开端的哲学，一旦其信条被制度化为神圣的教条，也会硬化为部落式的执行机制。
 
-Every ideology registers as a collective apparatus, differing only in the doctrine it sanctifies and the severity with which it punishes divergence. Even philosophies that begin as declarations of individual liberty harden into tribal enforcement once their tenets are institutionalized as sacred dogma.
+Every ideology registers as a collective apparatus, differing only in the doctrine its adherents sanctify and the severity with which they punish divergence. Even philosophies that begin as declarations of individual liberty harden into tribal enforcement once their tenets are institutionalized as sacred dogma.
 
-意识形态一旦钙化，离群的表现与未经批准的区分就被归为异端或传染。系统在道德的旗帜下重新引入零和的惊慌：群体的凝聚与信条的纯洁，必须防着个体的差异来守护。[道德语言作为投影](../moral-language-as-projection/)追溯了这面旗帜如何运作：零和的惊慌借伦理的话语标出防御的位置，同时遮住开放边界的生成机制。
+意识形态一旦钙化，离群的表现与未经批准的区分就被归为异端或传染。信奉者将那套信条持作观察到的参照，在道德的旗帜下重演零和的惊慌，坚称群体的凝聚与信条的纯洁必须防着个体的差异来守护。[道德语言作为投影](../moral-language-as-projection/)追溯了这面旗帜如何运作：零和的惊慌借伦理的话语标出防御的位置，同时遮住开放边界的生成机制。
 
-Once an ideology calcifies, outlier performance and unapproved distinctions are classed as heresy or contagion. The system reintroduces zero-sum alarm under moral banners: the group’s cohesion and doctrinal purity must be defended against individual variance. [Moral Language as Projection](../moral-language-as-projection/) traces how that banner works: zero-sum alarm borrows ethical discourse to mark defensive positions while obscuring the generative mechanism of open boundaries.
+Once an ideology calcifies, outlier performance and unapproved distinctions are classed as heresy or contagion. Adherents holding that creed as observed reference re-enact zero-sum alarm under moral banners, insisting that group cohesion and doctrinal purity must be defended against individual variance. [Moral Language as Projection](../moral-language-as-projection/) traces how that banner works: zero-sum alarm borrows ethical discourse to mark defensive positions while obscuring the generative mechanism of open boundaries.
 
-集体主义的信条通过国家指令与明文配额公开执行这种遏制；个人主义的派系则通过社会排斥、凭证把关与信条的纯洁测试来执行。两种表现中，结构上的效果是同一个：借由抬高偏离的代价，压低个体心智进入开放前沿的频率。[限制是选择性的税](../restriction-is-a-selective-tax/)描绘的正是这份制度性的税：最重的负担落在执行者身上，他们的能力被绑在看守这次冻结上。
+集体主义运动通过国家指令与明文配额公开执行这种遏制；个人主义派系则通过社会排斥、凭证把关与信条的纯洁测试来执行。在这两种情形中，已落地的遏制沉淀下持久痕迹，抬高偏离的可见代价，重塑后来选择者所面对、观察到的参照；正如[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)所追溯的，因果始终单向且不可逆，因此，只有当后续选择者把这些抬高的标价当作地基、而非跨过它们时，个体心智面对开放前沿的频率才会下降。[限制是选择性的税](../restriction-is-a-selective-tax/)描绘的正是这份制度性的税：最重的负担落在执行者身上，他们的能力被绑在看守这次冻结上。
 
-Collectivist doctrines carry out this containment openly, through state mandates and explicit quotas; individualist factions carry it out through social ostracism, credentialist gatekeeping and doctrinal purity tests. In both, the structural effect is the same: lowering the frequency with which individual Minds meet the open frontier by raising the cost of divergence. [Restriction is a selective tax](../restriction-is-a-selective-tax/) maps this institutional tax: the heaviest burden falls on the enforcers, whose capacity is bound to policing the freeze.
+Collectivist movements enforce this containment openly, through state mandates and explicit quotas; individualist factions enforce it through social ostracism, credentialist gatekeeping and doctrinal purity tests. In both, enacted containment deposits durable traces that raise the visible cost of divergence and reshape the observed references later choosers meet; causality stays one-way and irreversible, as [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/) traces, so the frequency with which individual Minds meet the open frontier drops only where subsequent choosers treat those raised prices as ground rather than stepping past them. [Restriction is a selective tax](../restriction-is-a-selective-tax/) maps this institutional tax: the heaviest burden falls on the enforcers, whose capacity is bound to policing the freeze.
 
 ## 四、 扩展现实的边界 / 4. Extending the Boundary of Reality
 
