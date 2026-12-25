@@ -1021,9 +1021,9 @@ Constitutional AI presumes ethics can be operationalized via declarative princip
 ### 宪政主义 / Constitutionalism
 `意识形态 / Ideological`
 
-宪政主义预设成文建国宪章对国家权力施加自上而下的独立约束并跨世代保障自由，在参与者按其精神遵循时，作为划定管辖边界与稳定共享默认的明晰协调记录有用；它在执行环节到达边界：羊皮纸条文无力选择或自行执行读法，其有效内容随持续的解释选择而变动，把文本视作自行生效的权威会将杠杆移向官方解释者，而因果力仍留在活态选择者身上。
+宪政主义预设成文建国宪章对国家权力施加自上而下的独立约束并跨世代保障自由，在参与者按其精神遵循时，作为明晰的协调记录有用，用于划定管辖边界并稳定观察到的共享参照；它在执行环节到达边界：羊皮纸条文无力选择或自行执行读法，其有效内容随持续的解释选择而变动，把文本视作自行生效的权威会将杠杆移向官方解释者，而因果力仍留在活态选择者身上。
 
-Constitutionalism presumes that a written founding charter exercises independent top-down constraint over state power and secures liberty across generations, which is of use as an explicit coordination record delineating jurisdictions and stabilizing shared defaults while participants follow it in spirit; it reaches its boundary across implementation, because parchment holds no capacity to choose or enforce its own reading, so its effective content shifts with ongoing interpretive choices and treating the text as self-executing authority shifts leverage toward official interpreters while leaving causal power with living choosers.
+Constitutionalism presumes that a written founding charter exercises independent top-down constraint over state power and secures liberty across generations, which is of use as an explicit coordination record delineating jurisdictions and stabilizing shared observed references while participants follow it in spirit; it reaches its boundary across implementation, because parchment holds no capacity to choose or enforce its own reading, so its effective content shifts with ongoing interpretive choices and treating the text as self-executing authority shifts leverage toward official interpreters while leaving causal power with living choosers.
 
 → [能动性的错配 / The Misallocation of Agency](../../posts/the-misallocation-of-agency/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/) · [形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals](../../posts/formal-unclosability-and-the-forced-compounding-of-residuals/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)
 
