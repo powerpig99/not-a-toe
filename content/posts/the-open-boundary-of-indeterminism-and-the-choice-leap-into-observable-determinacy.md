@@ -106,9 +106,9 @@ flowchart TD
     style D4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-纵使每一次观察都施行了一次局部闭合、令某一确定之物变得可用，开放的地基仍未被穷尽。一旦这次局部闭合落地——无论是化作一项概念区分，还是落为一处物理刻痕——已落定的可观察者之间的后续关系，便可在经校准的边界内以决定论模型加以刻画。主观选择正立在这道发起边界上，分隔开非决定论这一先决条件，与一切可观察者得以存在、决定论描述得以着力的整套体制。
+每一次观察都施行一次局部闭合，令某一确定之物变得可用——观察行动本身划出局部的切，正如[观察即切、组织引力与量子残余](../observing-is-the-cut/)所追溯的那样；纵使如此，开放的地基仍未被穷尽。一旦这次局部闭合落地——无论是化作一项概念区分，还是落为一处物理刻痕——已落定的可观察者之间的后续关系，便可在经校准的边界内以决定论模型加以刻画。主观选择正立在这道发起边界上，分隔开非决定论这一先决条件，与一切可观察者得以存在、决定论描述得以着力的整套体制。
 
-The open ground remains unexhausted even while each observation performs a local closure that makes something definite available. Once that local closure has landed—whether as a conceptual distinction or a physical mark—the subsequent relations among settled observables can be modeled deterministically within their calibrated bounds. Subjective choice stands as the initiating boundary separating the precondition of indeterminism from the entire regime in which observables exist and deterministic descriptions gain purchase.
+The open ground remains unexhausted even while each observation performs a local closure that makes something definite available—the act of observing itself drawing the local cut traced in [Observing Is the Cut, Organizational Gravity, and Quantum Residual](../observing-is-the-cut/). Once that local closure has landed—whether as a conceptual distinction or a physical mark—the subsequent relations among settled observables can be modeled deterministically within their calibrated bounds. Subjective choice stands as the initiating boundary separating the precondition of indeterminism from the entire regime in which observables exist and deterministic descriptions gain purchase.
 
 ## 三、 价值不对称的生成与转移 / 3. The Generation and Transfer of Value Asymmetry
 
