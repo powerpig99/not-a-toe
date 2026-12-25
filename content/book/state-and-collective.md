@@ -34,3 +34,4 @@ The essays in this part examine the vector sum of coercion, the belief in oversi
 - [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
 - [形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals](../../posts/formal-unclosability-and-the-forced-compounding-of-residuals/)
 - [个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk](../../posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk/)
+- [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)

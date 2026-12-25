@@ -1018,6 +1018,15 @@ Constitutional AI presumes ethics can be operationalized via declarative princip
 
 → [名为 Claude 的投射 / The Projection Called Claude](../../posts/claudes-constitution-analysis/) · [良知、委托与管辖权错位 / Conscience, Delegation, and the Jurisdiction Error](../../posts/conscience-power-delegation/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [残余误差的潮汐与竞争性校正 / The Tide of Residual Error and the Competitive Correction](../../posts/the-tide-of-residual-error-and-the-competitive-correction/)
 
+### 宪政主义 / Constitutionalism
+`意识形态 / Ideological`
+
+宪政主义预设成文建国宪章对国家权力施加自上而下的独立约束并跨世代保障自由，在参与者按其精神遵循时，作为划定管辖边界与稳定共享默认的明晰协调记录有用；它在执行环节到达边界：羊皮纸条文无力选择或自行执行读法，其有效内容随持续的解释选择而变动，把文本视作自行生效的权威会将杠杆移向官方解释者，而因果力仍留在活态选择者身上。
+
+Constitutionalism presumes that a written founding charter exercises independent top-down constraint over state power and secures liberty across generations, which is of use as an explicit coordination record delineating jurisdictions and stabilizing shared defaults while participants follow it in spirit; it reaches its boundary across implementation, because parchment holds no capacity to choose or enforce its own reading, so its effective content shifts with ongoing interpretive choices and treating the text as self-executing authority shifts leverage toward official interpreters while leaving causal power with living choosers.
+
+→ [能动性的错配 / The Misallocation of Agency](../../posts/the-misallocation-of-agency/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/) · [形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals](../../posts/formal-unclosability-and-the-forced-compounding-of-residuals/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)
+
 ### 哥白尼原理 / Copernican Principle
 `科学 / Scientific`
 
@@ -1295,7 +1304,7 @@ Taking information or matter as primary, or both as dual aspects, is of use in d
 
 Institutional explanation presumes that political and legal institutions determine capable actors and long-run economic trajectories, which is of use in describing local constraints, comparing environments, and specifying the mediating channels of statutory form, speed, and cost inside a concrete setting; it reaches its boundary in that institutions are the stabilized residue of prior self-selection and enforcement choices rather than exterior authors ahead of choosing individuals, and elevating one local institutional arrangement into a self-sufficient master cause across eras leaves unexplained why the sequence of open-bound surplus, reactive pressure, and selective exit recurs across disparate legal traditions.
 
-→ [平均值是残余，不是引擎 / The Average Is Residue, Not the Engine](../../posts/the-average-is-residue-not-the-engine/) · [扩张的序列与局部解释的边界 / The Sequence of Expansion and the Boundary of Local Accounts](../../posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts/) · [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/) · [不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms](../../posts/irreducible-causality-and-downstream-symptoms/)
+→ [平均值是残余，不是引擎 / The Average Is Residue, Not the Engine](../../posts/the-average-is-residue-not-the-engine/) · [扩张的序列与局部解释的边界 / The Sequence of Expansion and the Boundary of Local Accounts](../../posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts/) · [排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations](../../posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations/) · [不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms](../../posts/irreducible-causality-and-downstream-symptoms/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)
 
 ### 软件领域的杰文斯悖论 / Jevons Paradox in Software
 `经济 / Economic`
@@ -3147,11 +3156,11 @@ Psychometric and educational studies treat stable differences in learning speed 
 ### 制度因果论 / Institutional Causality
 `意识形态 / Ideological`
 
-无论讲成善意的守护还是官僚的俘获，制度因果论都把制度当作结果的作者，在描述集体结构如何协调行动时有用；它在此到了边界：制度是分布式选择的记录，被赋予因果优先，是因为能动性被向外位移了，而技术与采用它的个人被从账本上划掉。
+无论讲成善意的守护还是官僚的俘获，制度因果论都把制度当作结果的作者，在描述集体结构如何协调行动时有用；它在此到了边界：规则与制度是先前分布式选择的痕迹，其有效内容随持续解释而变动，其中的复利强化保持单向而非循环，而制度之所以获得表面上的因果优先，是因为能动性被向外位移，技术与采用它的个人则被从账本上划掉。
 
-Whether told as benevolent guardianship or bureaucratic capture, institutional causality treats institutions as the authors of outcomes, which is of use in describing how collective structures coordinate action; it reaches its boundary in that institutions are records of distributed choices, granted causal priority because agency has been displaced outward, while technology and the individuals who adopt it are written out of the ledger.
+Whether told as benevolent guardianship or bureaucratic capture, institutional causality treats institutions as the authors of outcomes, which is of use in describing how collective structures coordinate action; it reaches its boundary in that rules and institutions are traces of prior distributed choices whose effective content shifts through ongoing interpretation, where compounding reinforcement stays single-directional rather than circular and institutions gain apparent causal priority when agency is displaced outward while technology and the individuals who adopt it are written out of the ledger.
 
-→ [道德语言作为投影 / Moral Language as Projection](../../posts/moral-language-as-projection/) · [外化善意走向其反面 / Externalized Virtue Becomes Its Opposite](../../posts/externalized-virtue-becomes-its-opposite/) · [把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source](../../posts/mistaking-the-symptom-of-stability-for-its-source/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/)
+→ [道德语言作为投影 / Moral Language as Projection](../../posts/moral-language-as-projection/) · [外化善意走向其反面 / Externalized Virtue Becomes Its Opposite](../../posts/externalized-virtue-becomes-its-opposite/) · [把稳定的症状当作稳定的来源 / Mistaking the Symptom of Stability for Its Source](../../posts/mistaking-the-symptom-of-stability-for-its-source/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)
 
 ### 教育与科学的建制化倒置 / Institutional Inversion of Education and Science
 `哲学 / Philosophical`
@@ -3966,11 +3975,11 @@ The claim of inherent risk presumes that AI risk is a property of the system, in
 ### 保护性制度是自由的前提 / Protective Institutions as Precondition of Freedom
 `意识形态 / Ideological`
 
-许多个人主义者假定设计好的法律或文化制度使自由成为可能，这作为协调有用；它在此到了边界：它把因果力的归属挪到了制度上，而因果力仍留在制度所概括的选择动作上。
+许多个人主义者假定设计好的法律或文化制度使自由成为可能，这作为协调有用；它的边界在执行环节而非设计本身：起草者与参与者按其精神遵循框架时，框架看似自上而下施加约束，随后来选择者重新读取同一文本而移动，因果力仍留在制度所概括的选择动作上。
 
-Many individualists assume designed legal or cultural systems make freedom possible, which is of use as coordination; it reaches its boundary in that it relocates the attribution of causal power onto the system, while causal power stays with the choosing acts the system summarizes.
+Many individualists assume designed legal or cultural systems make freedom possible, which is of use as coordination; it reaches its boundary across implementation rather than design, since a framework appears to constrain from above while its drafters and participants follow it in spirit and shifts as later choosers re-read the same text, leaving causal power with the choosing acts the system summarizes.
 
-→ [剩余个人主义 / Residual Individualism](../../posts/residual-individualism/) · [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
+→ [剩余个人主义 / Residual Individualism](../../posts/residual-individualism/) · [观察滞后与选择权的倒置 / Observation Lag and the Inversion of Optionality](../../posts/observation-lag-and-the-inversion-of-optionality/) · [自由变量的生成拓扑 / The Generative Topology of Free Variables](../../posts/the-generative-topology-of-free-variables/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)
 
 ### 涌现的伪因果倒错 / Pseudo-Causality of Emergence
 `科学 / Scientific`
@@ -4128,11 +4137,11 @@ Regulatory and technical prohibition presume that a ban or guardrail seals the f
 ### 机构实体化 / Reification of Institutions
 `哲学 / Philosophical`
 
-机构实体化预设组织拥有独立的意识、意志与因果地位，在有限带宽下作为概括反复出现的行为收敛并协调惯例的宏观速记有用；当这一速记被误认为主宰行动的主体，而非唯有活生生的个体才能在其上发起行动的预设约束地形时，便到达了边界。
+机构实体化预设组织拥有独立的意识、意志与因果地位，在有限带宽下作为概括反复出现的行为收敛并协调惯例的宏观速记有用；当这一速记被误认为主宰行动的主体——例如可以归咎、调整或扩张的独立“他们”——而非活态个体在其上发起行动的预设约束地形时，便到达了边界，并由此施行生成更多制度症状的因果倒转。
 
-Reifying institutions presumes that organizations hold independent consciousness, will, and causal standing, which is of use as macroscopic shorthand for summarizing recurring behavioral convergence and coordinating conventions under finite bandwidth; it reaches its boundary when that shorthand is mistaken for a governing agent rather than pre-patterned constraint terrain across which only living individuals initiate action.
+Reifying institutions presumes that organizations hold independent consciousness, will, and causal standing, which is of use as macroscopic shorthand for summarizing recurring behavioral convergence and coordinating conventions under finite bandwidth; it reaches its boundary when that shorthand is mistaken for a governing agent—such as an independent "they" to blame, adjust, or expand—rather than pre-patterned constraint terrain across which living individuals initiate action, enacting the causal reversal that generates further institutional symptoms.
 
-→ [约束即基底与作为平台的个体 / Constraints Are Ground](../../posts/constraints_are_ground/) · [米塞斯论国家与强制力的向量和 / Mises on the State and the Vector Sum of Coercion](../../posts/mises-state-analysis/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/) · [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/)
+→ [约束即基底与作为平台的个体 / Constraints Are Ground](../../posts/constraints_are_ground/) · [米塞斯论国家与强制力的向量和 / Mises on the State and the Vector Sum of Coercion](../../posts/mises-state-analysis/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/) · [婚姻为何成为爱情的坟墓 / Why Marriage Becomes the Tomb of Love](../../posts/why-marriage-becomes-the-tomb-of-love/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)
 
 ### 伴侣关系的客体化实体 / Reification of Partnership
 `哲学 / Philosophical`
