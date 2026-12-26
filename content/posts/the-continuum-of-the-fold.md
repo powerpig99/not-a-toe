@@ -34,9 +34,9 @@ Across history, many cultures have shown an urge to attribute consciousness to r
 
 What these traditions point to can be felt directly: a river regulating its flow, a forest healing after fire, weather holding complex dynamic balances, the echo of loops folding back on themselves. Animism reaches its boundary at the next step: projecting the human image onto the loop, assuming the forest's loop has human anger, moral vengeance, personal vanity, and spoken desires.
 
-同一步投射，在更高一层也会发生。把整个宇宙说成“充满意识”，是把人的形象换成更抽象的“心智”再投射一次：去掉了愤怒与虚荣，留下的“在思考”仍是人的心智所知的那个样子。[当电子开始思考](../when-electrons-think/)在微观尺度上不走这同一步：那里把不确定读作自由变量的一面，并不把思考赋予电子。
+同一步投射，在更高一层也会发生。把整个宇宙说成“充满意识”，是把人的形象换成更抽象的“心智”再投射一次：去掉了愤怒与虚荣，留下的“在思考”仍是人的心智所知的那个样子。[当电子开始思考](../when-electrons-think/)在微观尺度上不走这同一步：那里把不确定读作自由变量的一面，并不把思考赋予电子。[推断的延伸与不可区分的投射](../the-extension-of-inference-and-indistinguishable-projection/)在造出来的机器上追溯这同一步：意识推断一旦脱离生物锚点，便转为基质独立，被归因的意识也始终无法从归因活动中区分出来。
 
-The same projection also happens one level up. Calling the whole universe "saturated with consciousness" projects the human image once more, swapped for a more abstract "mind": anger and vanity removed, the "thinking" that remains is still the shape the human Mind knows. [When Electrons Think](../when-electrons-think/) declines the same step at the microscopic scale: indeterminacy is read there as one face of the free variable, without assigning thought to the electron.
+The same projection also happens one level up. Calling the whole universe "saturated with consciousness" projects the human image once more, swapped for a more abstract "mind": anger and vanity removed, the "thinking" that remains is still the shape the human Mind knows. [When Electrons Think](../when-electrons-think/) declines the same step at the microscopic scale: indeterminacy is read there as one face of the free variable, without assigning thought to the electron. [The Extension of Inference and Indistinguishable Projection](../the-extension-of-inference-and-indistinguishable-projection/) traces the same step for made machines: once consciousness inference leaves biological anchors, it turns substrate-independent and the attributed consciousness stays non-differentiable from the attributing activity.
 
 ## 三、 外星人的矛盾 / 3. The Alien Contradiction
 

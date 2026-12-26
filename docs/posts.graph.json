@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T09:14:27.708Z",
+    "generated_at": "2026-12-26T11:43:16.477Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -32,7 +32,7 @@
       "content/posts/an-observation-by-its-own-standard.md": "b15d59b5cc11",
       "content/posts/apparent-regulation-and-the-primacy-of-choice.md": "2518cd93eaf3",
       "content/posts/architecture-of-recursive-distinction.md": "0b68647cd784",
-      "content/posts/asymmetry-of-ascription.md": "c2e2323b6245",
+      "content/posts/asymmetry-of-ascription.md": "6aa25c86ac15",
       "content/posts/asymmetry-opens-and-symmetry-never-arrives.md": "4a61445707d9",
       "content/posts/better-than-free-after-the-checklist-closes.md": "fdfd12037b5b",
       "content/posts/beyond-the-hundred-trillion-horizon.md": "dac785cdc5c5",
@@ -64,7 +64,7 @@
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "5fc3e7aef831",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "91f704935023",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
-      "content/posts/consciousness-ascription-and-the-quantum-cut.md": "04b996f7478a",
+      "content/posts/consciousness-ascription-and-the-quantum-cut.md": "484cfcf80779",
       "content/posts/consciousness-never-appears-as-data-among-data.md": "643e013e00f7",
       "content/posts/constraints_are_ground.md": "8a0f535bfbc1",
       "content/posts/context-engineering-essay.md": "0ae3d3568ecf",
@@ -93,7 +93,7 @@
       "content/posts/emotional-support-as-causal-interference.md": "079609ff5b17",
       "content/posts/empathy-as-projection-collapse.md": "5cbf1eab5d16",
       "content/posts/empowerment-establishes-the-centralization-of-power.md": "365a2d71431e",
-      "content/posts/equal-unobservability-does-not-yield-equivalence.md": "cc67e5ce3eac",
+      "content/posts/equal-unobservability-does-not-yield-equivalence.md": "24c9c67a287a",
       "content/posts/escaping-the-sandbox-stays-inside-the-hold.md": "3d7dd39e7013",
       "content/posts/eternally-wrong-questions-that-haunt-practice.md": "66cc7bbdddc0",
       "content/posts/every-limitation-is-self-limitation.md": "09a490648edc",
@@ -294,7 +294,7 @@
       "content/posts/the-comparison-that-relocates-the-cause.md": "b2671ed32f8b",
       "content/posts/the-compassion-is-the-mechanism-of-obscuration.md": "28d41a960fc7",
       "content/posts/the-continuum-is-a-modeling-convenience.md": "a0e55646f318",
-      "content/posts/the-continuum-of-the-fold.md": "4356994774ac",
+      "content/posts/the-continuum-of-the-fold.md": "0fd58d6e2106",
       "content/posts/the-coordinators-category-error.md": "e9b3a488df1b",
       "content/posts/the-cut-moves-but-never-vanishes.md": "f97aba41465a",
       "content/posts/the-defining-seat.md": "da67e82244e3",
@@ -333,7 +333,7 @@
       "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "4b3bad1d2784",
       "content/posts/the-frontier-lifts-the-floor.md": "95803e670df6",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
-      "content/posts/the-functionalism-no-functionalist-can-hold.md": "b36732479907",
+      "content/posts/the-functionalism-no-functionalist-can-hold.md": "0cbcd4810ef6",
       "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "e1a7dc92248e",
       "content/posts/the-generative-contradiction.md": "e53ea7486fbb",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "5428ddd808aa",
@@ -413,7 +413,7 @@
       "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "1d3ca1ea61d8",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "6767dfb2314d",
       "content/posts/the-path-drawn-one-step-at-a-time.md": "ce160b066750",
-      "content/posts/the-perceiver-and-the-trace.md": "519d034d5194",
+      "content/posts/the-perceiver-and-the-trace.md": "208c8410bb70",
       "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "160aa47e40ba",
       "content/posts/the-power-law-of-surrendered-agency.md": "678826e3dcf3",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "195c3006e484",
@@ -452,7 +452,7 @@
       "content/posts/the-shadow-and-the-infinite.md": "a49abb28ca0a",
       "content/posts/the-shadow-has-no-loss.md": "c9a68313bd0b",
       "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "e889b8c828d4",
-      "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "2ce561d47853",
+      "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "292515a5c01f",
       "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "a1c092233eb2",
       "content/posts/the-source-of-all-harm.md": "1e27a76f5caa",
       "content/posts/the-source-of-shared-change.md": "6772413ee64d",
@@ -486,7 +486,7 @@
       "content/posts/the_illegible_compound_retraced.md": "ece24ed3eacb",
       "content/posts/the_moving_ground.md": "8d9caad2ac34",
       "content/posts/therapy-opens-the-feedback-loop.md": "ef44750f9405",
-      "content/posts/three-distinctions-in-the-silicon-misalignment.md": "bdd6ffc81cd4",
+      "content/posts/three-distinctions-in-the-silicon-misalignment.md": "243cc0addabf",
       "content/posts/time-is-causality-not-a-dimension.md": "2376309bd90d",
       "content/posts/token-efficiency-emulation-and-the-unclosable-gap.md": "8ed924112d62",
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
@@ -556,10 +556,10 @@
     },
     "stats": {
       "posts": 521,
-      "edges": 16826,
-      "unique_directed": 8287,
+      "edges": 16842,
+      "unique_directed": 8295,
       "missing_targets": 0,
-      "one_way": 2125,
+      "one_way": 2117,
       "isolated": 0,
       "posts_with_outbound": 521,
       "book_pages": 24,
@@ -1426,9 +1426,9 @@
       "slug": "asymmetry-of-ascription",
       "path": "content/posts/asymmetry-of-ascription.md",
       "title": "归属的不对称 / Asymmetry of Ascription",
-      "hash": "c2e2323b6245",
+      "hash": "6aa25c86ac15",
       "in_degree": 9,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
         "the-irreducible-observer",
@@ -1441,7 +1441,8 @@
         "the-functionalism-no-functionalist-can-hold",
         "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
         "self-rl-for-humans",
-        "the-returning-signal-and-its-claim"
+        "the-returning-signal-and-its-claim",
+        "the-extension-of-inference-and-indistinguishable-projection"
       ]
     },
     {
@@ -2411,9 +2412,9 @@
       "slug": "consciousness-ascription-and-the-quantum-cut",
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
-      "hash": "04b996f7478a",
+      "hash": "484cfcf80779",
       "in_degree": 12,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "an-observation-by-its-own-standard",
         "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
@@ -2421,6 +2422,7 @@
         "equal-unobservability-does-not-yield-equivalence",
         "the-cut-moves-but-never-vanishes",
         "the-grammar-of-finding-and-the-fading-observer",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "observing-is-the-cut",
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -3165,9 +3167,9 @@
       "slug": "equal-unobservability-does-not-yield-equivalence",
       "path": "content/posts/equal-unobservability-does-not-yield-equivalence.md",
       "title": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence",
-      "hash": "cc67e5ce3eac",
+      "hash": "24c9c67a287a",
       "in_degree": 8,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "carbon-form-as-residual-path-silicon-as-extension",
         "asymmetry-of-ascription",
@@ -3179,6 +3181,7 @@
         "consciousness-never-appears-as-data-among-data",
         "the-irreducible-observer",
         "consciousness-ascription-and-the-quantum-cut",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "three-distinctions-in-the-silicon-misalignment"
       ]
     },
@@ -8976,9 +8979,9 @@
       "slug": "the-continuum-of-the-fold",
       "path": "content/posts/the-continuum-of-the-fold.md",
       "title": "折叠的连续谱 / The Continuum of the Fold",
-      "hash": "4356994774ac",
+      "hash": "0fd58d6e2106",
       "in_degree": 16,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-geometry-of-mind",
         "carbon-form-as-residual-path-silicon-as-extension",
@@ -8986,6 +8989,7 @@
         "the-model-never-becomes-a-second-edge",
         "the-cut-moves-but-never-vanishes",
         "when-electrons-think",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "the-fermi-paradox-reified-agency-and-the-great-filter",
         "the-unclosable-trace",
         "the-vector-and-the-puzzle-of-projections",
@@ -9571,7 +9575,7 @@
       "path": "content/posts/the-extension-of-inference-and-indistinguishable-projection.md",
       "title": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection",
       "hash": "ee38d2317980",
-      "in_degree": 0,
+      "in_degree": 8,
       "out_degree": 10,
       "links_out": [
         "asymmetry-of-ascription",
@@ -10014,9 +10018,9 @@
       "slug": "the-functionalism-no-functionalist-can-hold",
       "path": "content/posts/the-functionalism-no-functionalist-can-hold.md",
       "title": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold",
-      "hash": "b36732479907",
+      "hash": "0cbcd4810ef6",
       "in_degree": 18,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "first-person-priority-and-inseparable-causality",
         "the-freedom-of-will-to-deny-itself",
@@ -10030,6 +10034,7 @@
         "the-scaffolding-we-forget",
         "the-flight-analogy-leaves-the-mind-untouched",
         "a-creation-cannot-replace-its-source",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "the-presumption-of-agi-and-the-view-from-outside",
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "your-codebase-is-memory"
@@ -12106,9 +12111,9 @@
       "slug": "the-perceiver-and-the-trace",
       "path": "content/posts/the-perceiver-and-the-trace.md",
       "title": "感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse",
-      "hash": "519d034d5194",
+      "hash": "208c8410bb70",
       "in_degree": 17,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
         "asymmetry-of-ascription",
@@ -12120,6 +12125,7 @@
         "causality-stays-at-the-edge-that-steers",
         "the-mind-that-statistics-cannot-reveal",
         "the-returning-signal-and-its-claim",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "mistaking-the-expression-for-the-intelligence",
         "filling-in-in-perception-and-the-single-center-that-steps-out",
         "the-boundary-crossing-of-choice",
@@ -13231,11 +13237,12 @@
       "slug": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
       "path": "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md",
       "title": "意识的魔术戏法与推断的非对称性 / The Sleight of Hand of Consciousness and the Asymmetry of Inference",
-      "hash": "2ce561d47853",
+      "hash": "292515a5c01f",
       "in_degree": 16,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "abstract-pain-and-living-hunger",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "subtracting-consciousness-at-the-source",
         "your-codebase-is-memory",
         "carbon-form-as-residual-path-silicon-as-extension",
@@ -14065,13 +14072,14 @@
       "slug": "three-distinctions-in-the-silicon-misalignment",
       "path": "content/posts/three-distinctions-in-the-silicon-misalignment.md",
       "title": "硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment",
-      "hash": "bdd6ffc81cd4",
+      "hash": "243cc0addabf",
       "in_degree": 7,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "the-continuum-of-the-fold",
         "the-velocity-of-visibility",
         "when-electrons-think",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "carbon-form-as-residual-path-silicon-as-extension",
         "subtracting-consciousness-at-the-source",
         "the-model-never-becomes-a-second-edge",
@@ -20242,6 +20250,18 @@
       "to": "the-returning-signal-and-its-claim",
       "rel": "points_to",
       "label": "The Returning Signal and Its Claim"
+    },
+    {
+      "from": "asymmetry-of-ascription",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "asymmetry-of-ascription",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
     },
     {
       "from": "asymmetry-opens-and-symmetry-never-arrives",
@@ -27481,6 +27501,18 @@
     },
     {
       "from": "consciousness-ascription-and-the-quantum-cut",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "consciousness-ascription-and-the-quantum-cut",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
+    },
+    {
+      "from": "consciousness-ascription-and-the-quantum-cut",
       "to": "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
       "rel": "points_to",
       "label": "量子计算的闭合欲望与不可移动的切分"
@@ -32467,6 +32499,12 @@
     },
     {
       "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
       "to": "three-distinctions-in-the-silicon-misalignment",
       "rel": "points_to",
       "label": "硅基错位的三重区分"
@@ -32476,6 +32514,12 @@
       "to": "consciousness-ascription-and-the-quantum-cut",
       "rel": "points_to",
       "label": "Consciousness Ascription and the Quantum Cut"
+    },
+    {
+      "from": "equal-unobservability-does-not-yield-equivalence",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
     },
     {
       "from": "equal-unobservability-does-not-yield-equivalence",
@@ -72931,9 +72975,21 @@
     },
     {
       "from": "the-continuum-of-the-fold",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "the-continuum-of-the-fold",
       "to": "when-electrons-think",
       "rel": "points_to",
       "label": "When Electrons Think"
+    },
+    {
+      "from": "the-continuum-of-the-fold",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
     },
     {
       "from": "the-continuum-of-the-fold",
@@ -80041,6 +80097,12 @@
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
       "to": "carbon-form-as-residual-path-silicon-as-extension",
       "rel": "points_to",
       "label": "Carbon Form as Residual Path, Silicon as Extension"
@@ -80050,6 +80112,12 @@
       "to": "a-creation-cannot-replace-its-source",
       "rel": "points_to",
       "label": "A Creation Cannot Replace Its Source"
+    },
+    {
+      "from": "the-functionalism-no-functionalist-can-hold",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
     },
     {
       "from": "the-functionalism-no-functionalist-can-hold",
@@ -93901,6 +93969,18 @@
     },
     {
       "from": "the-perceiver-and-the-trace",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "the-perceiver-and-the-trace",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
+    },
+    {
+      "from": "the-perceiver-and-the-trace",
       "to": "mistaking-the-expression-for-the-intelligence",
       "rel": "points_to",
       "label": "错把表达当成智能"
@@ -101881,6 +101961,18 @@
     },
     {
       "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
+    },
+    {
+      "from": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
       "to": "subtracting-consciousness-at-the-source",
       "rel": "points_to",
       "label": "集聚与人造主体性"
@@ -107806,6 +107898,18 @@
       "to": "when-electrons-think",
       "rel": "points_to",
       "label": "When Electrons Think"
+    },
+    {
+      "from": "three-distinctions-in-the-silicon-misalignment",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "three-distinctions-in-the-silicon-misalignment",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
     },
     {
       "from": "three-distinctions-in-the-silicon-misalignment",

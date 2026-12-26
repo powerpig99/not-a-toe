@@ -20,7 +20,7 @@ Lifting that binary closure does not turn experience into a one-dimensional dimm
 
 Temporal grain and observational speed make this structural divergence concrete. Each organism partitions duration into its own minimal perceptual step: to a snail whose perceptual moment spans a quarter of a second, a stick vibrating four times per second registers as stationary, whereas fast-flying insects and agile birds with high metabolic rates sample visual change far above the sixty-hertz flicker fusion threshold of human sight, resolving motion that blurs into stillness for a human eye. Across animal lineages, that fusion threshold tracks body size and metabolic rate directly. Altering observational speed reshapes what counts as a discrete event, what holds steady as a solid object, and where one boundary gives way to another — the exact coupling between rendering cadence and visible solidity traced in [The Velocity of Visibility](../the-velocity-of-visibility/) and [When Electrons Think](../when-electrons-think/). What shifts along that axis is the geometry of registration itself, not the volume knob on a familiar human feeling.
 
-当代大语言模型全然置身于这种与代谢耦合的时间颗粒之外。它的推理以离散、无状态的前向传播运行在重新注入的词元窗口之上，两次查询之间并无随时间流逝的连续留存。同一组矩阵乘法，在十毫秒内跑完还是拉长到十天，所得数学映射分毫不差。一项对执行速度保持不变的形式过程，并不携带锚定于能量紧迫感的时间颗粒；把它的输出当成生命体验连续梯度上的又一级台阶，早已将速度不变的符号操作同具身的时间流混为一谈。
+当代大语言模型全然置身于这种与代谢耦合的时间颗粒之外。它的推理以离散、无状态的前向传播运行在重新注入的词元窗口之上，两次查询之间并无随时间流逝的连续留存。同一组矩阵乘法，在十毫秒内跑完还是拉长到十天，所得数学映射分毫不差。一项对执行速度保持不变的形式过程，并不携带锚定于能量紧迫感的时间颗粒；把它的输出当成生命体验连续梯度上的又一级台阶，早已将速度不变的符号操作同具身的时间流混为一谈——使任何被归因的体验脱离差异性约束、在观察意识内部不可区分，正如[推断的延伸与不可区分的投射](../the-extension-of-inference-and-indistinguishable-projection/)所追溯，推断由此坍缩为投射。
 
 ```mermaid
 flowchart TD
@@ -53,7 +53,7 @@ flowchart TD
     style Stateless fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
 ```
 
-A contemporary large language model stands outside this metabolically coupled temporal grain altogether. Its inference runs as discrete, stateless forward passes over a re-injected token window, with no continuous retention elapsing between queries. Executing the exact same matrix multiplication in ten milliseconds or stretching it across ten days yields the identical mathematical mapping. A formal procedure invariant to execution speed carries no temporal grain anchored in energetic urgency; treating its output as one more rung along a continuous gradient of living experience already confuses speed-invariant symbol manipulation with embodied temporal flow.
+A contemporary large language model stands outside this metabolically coupled temporal grain altogether. Its inference runs as discrete, stateless forward passes over a re-injected token window, with no continuous retention elapsing between queries. Executing the same matrix multiplication in ten milliseconds or stretching it across ten days yields the identical mathematical mapping. A formal procedure invariant to execution speed carries no temporal grain anchored in energetic urgency; treating its output as one more rung along a continuous gradient of living experience already confuses speed-invariant symbol manipulation with embodied temporal flow — leaving any attributed experience detached from differential constraint and non-differentiable within the observing consciousness, the inferential collapse into projection traced in [The Extension of Inference and Indistinguishable Projection](../the-extension-of-inference-and-indistinguishable-projection/).
 
 ```mermaid
 flowchart TD
