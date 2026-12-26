@@ -42,3 +42,4 @@ The essays in this part explore the hard problem of consciousness, sensing prior
 - [硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment](../../posts/three-distinctions-in-the-silicon-misalignment/)
 - [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/)
 - [同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence](../../posts/equal-unobservability-does-not-yield-equivalence/)
+- [推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection](../../posts/the-extension-of-inference-and-indistinguishable-projection/)

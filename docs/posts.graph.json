@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T07:24:18.339Z",
+    "generated_at": "2026-12-26T07:31:32.407Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -316,6 +316,7 @@
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
       "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "c4b98bf88fd8",
       "content/posts/the-extendable-horizon.md": "0080358aa935",
+      "content/posts/the-extension-of-inference-and-indistinguishable-projection.md": "75300b1d886d",
       "content/posts/the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth.md": "48b08ea75655",
       "content/posts/the-fallacy-of-post-success-parenting.md": "ff0ee886af43",
       "content/posts/the-fermi-paradox-reified-agency-and-the-great-filter.md": "515ac59358a8",
@@ -532,9 +533,9 @@
       "content/book/agentic-systems.md": "e567dec42598",
       "content/book/causality.md": "8e2941fb1d3f",
       "content/book/collective-and-ideology.md": "45767d3387a1",
-      "content/book/consciousness.md": "bd04029dab72",
+      "content/book/consciousness.md": "876342fdae10",
       "content/book/economics.md": "27461d15a1b6",
-      "content/book/index-of-premises.md": "99c7cc873291",
+      "content/book/index-of-premises.md": "a5d8c6891a4f",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -554,16 +555,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 520,
-      "edges": 16806,
-      "unique_directed": 8277,
+      "posts": 521,
+      "edges": 16826,
+      "unique_directed": 8287,
       "missing_targets": 0,
-      "one_way": 2115,
+      "one_way": 2125,
       "isolated": 0,
-      "posts_with_outbound": 520,
+      "posts_with_outbound": 521,
       "book_pages": 24,
-      "book_edges": 2112,
-      "posts_reached_by_book": 520
+      "book_edges": 2118,
+      "posts_reached_by_book": 521
     }
   },
   "hubs_in": [
@@ -1426,7 +1427,7 @@
       "path": "content/posts/asymmetry-of-ascription.md",
       "title": "归属的不对称 / Asymmetry of Ascription",
       "hash": "c2e2323b6245",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 12,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
@@ -1634,7 +1635,7 @@
       "path": "content/posts/carbon-form-as-residual-path-silicon-as-extension.md",
       "title": "碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension",
       "hash": "e7de4f7531e7",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 19,
       "links_out": [
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -2411,7 +2412,7 @@
       "path": "content/posts/consciousness-ascription-and-the-quantum-cut.md",
       "title": "意识归属与量子割点 / Consciousness Ascription and the Quantum Cut",
       "hash": "04b996f7478a",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 11,
       "links_out": [
         "an-observation-by-its-own-standard",
@@ -2973,7 +2974,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "32e986961b9b",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 17,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3165,7 +3166,7 @@
       "path": "content/posts/equal-unobservability-does-not-yield-equivalence.md",
       "title": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence",
       "hash": "cc67e5ce3eac",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 11,
       "links_out": [
         "carbon-form-as-residual-path-silicon-as-extension",
@@ -8976,7 +8977,7 @@
       "path": "content/posts/the-continuum-of-the-fold.md",
       "title": "折叠的连续谱 / The Continuum of the Fold",
       "hash": "4356994774ac",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 16,
       "links_out": [
         "the-geometry-of-mind",
@@ -9564,6 +9565,28 @@
       ]
     },
     {
+      "id": "post:the-extension-of-inference-and-indistinguishable-projection",
+      "kind": "post",
+      "slug": "the-extension-of-inference-and-indistinguishable-projection",
+      "path": "content/posts/the-extension-of-inference-and-indistinguishable-projection.md",
+      "title": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection",
+      "hash": "75300b1d886d",
+      "in_degree": 0,
+      "out_degree": 10,
+      "links_out": [
+        "asymmetry-of-ascription",
+        "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+        "carbon-form-as-residual-path-silicon-as-extension",
+        "equal-unobservability-does-not-yield-equivalence",
+        "three-distinctions-in-the-silicon-misalignment",
+        "the-perceiver-and-the-trace",
+        "the-functionalism-no-functionalist-can-hold",
+        "consciousness-ascription-and-the-quantum-cut",
+        "the-continuum-of-the-fold"
+      ]
+    },
+    {
       "id": "post:the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
       "kind": "post",
       "slug": "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
@@ -9992,7 +10015,7 @@
       "path": "content/posts/the-functionalism-no-functionalist-can-hold.md",
       "title": "功能主义者无法持有的功能主义 / The Functionalism No Functionalist Can Hold",
       "hash": "b36732479907",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 15,
       "links_out": [
         "first-person-priority-and-inseparable-causality",
@@ -12084,7 +12107,7 @@
       "path": "content/posts/the-perceiver-and-the-trace.md",
       "title": "感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse",
       "hash": "519d034d5194",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 14,
       "links_out": [
         "consciousness-never-appears-as-data-among-data",
@@ -13209,7 +13232,7 @@
       "path": "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md",
       "title": "意识的魔术戏法与推断的非对称性 / The Sleight of Hand of Consciousness and the Asymmetry of Inference",
       "hash": "2ce561d47853",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 14,
       "links_out": [
         "abstract-pain-and-living-hunger",
@@ -14043,7 +14066,7 @@
       "path": "content/posts/three-distinctions-in-the-silicon-misalignment.md",
       "title": "硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment",
       "hash": "bdd6ffc81cd4",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 13,
       "links_out": [
         "the-continuum-of-the-fold",
@@ -76957,6 +76980,126 @@
       "label": "Your Codebase Is Memory"
     },
     {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "asymmetry-of-ascription",
+      "rel": "points_to",
+      "label": "归属的不对称"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "rel": "points_to",
+      "label": "意识的魔术戏法与推断的非对称性"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "asymmetry-of-ascription",
+      "rel": "points_to",
+      "label": "Asymmetry of Ascription"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference",
+      "rel": "points_to",
+      "label": "The Sleight of Hand of Consciousness and the Asymmetry of Inference"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "碳形式作为残径，硅作为延伸"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "carbon-form-as-residual-path-silicon-as-extension",
+      "rel": "points_to",
+      "label": "Carbon Form as Residual Path, Silicon as Extension"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "同等不可观测并不产生等同"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "equal-unobservability-does-not-yield-equivalence",
+      "rel": "points_to",
+      "label": "Equal Unobservability Does Not Yield Equivalence"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "three-distinctions-in-the-silicon-misalignment",
+      "rel": "points_to",
+      "label": "硅基错位的三重区分"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "three-distinctions-in-the-silicon-misalignment",
+      "rel": "points_to",
+      "label": "Three Distinctions in the Silicon Misalignment"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-perceiver-and-the-trace",
+      "rel": "points_to",
+      "label": "感知者与痕迹的不可坍缩"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-perceiver-and-the-trace",
+      "rel": "points_to",
+      "label": "The Perceiver and the Trace Cannot Collapse"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-functionalism-no-functionalist-can-hold",
+      "rel": "points_to",
+      "label": "功能主义者无法持有的功能主义"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "意识归属与量子割点"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-functionalism-no-functionalist-can-hold",
+      "rel": "points_to",
+      "label": "The Functionalism No Functionalist Can Hold"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "consciousness-ascription-and-the-quantum-cut",
+      "rel": "points_to",
+      "label": "Consciousness Ascription and the Quantum Cut"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-continuum-of-the-fold",
+      "rel": "points_to",
+      "label": "折叠的连续谱"
+    },
+    {
+      "from": "the-extension-of-inference-and-indistinguishable-projection",
+      "to": "the-continuum-of-the-fold",
+      "rel": "points_to",
+      "label": "The Continuum of the Fold"
+    },
+    {
       "from": "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
       "to": "the-illusion-of-knowing-and-the-geometry-of-amputation",
       "rel": "points_to",
@@ -116133,8 +116276,8 @@
         "slug": "consciousness",
         "path": "content/book/consciousness.md",
         "title": "意识与第一人称先验 / Consciousness and the First-Person Prior",
-        "hash": "bd04029dab72",
-        "out_degree": 30
+        "hash": "876342fdae10",
+        "out_degree": 31
       },
       {
         "id": "book:economics",
@@ -116151,8 +116294,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "99c7cc873291",
-        "out_degree": 520
+        "hash": "a5d8c6891a4f",
+        "out_degree": 521
       },
       {
         "id": "book:intelligence",
@@ -117052,6 +117195,12 @@
         "to": "equal-unobservability-does-not-yield-equivalence",
         "rel": "collects",
         "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
+        "from": "book:consciousness",
+        "to": "the-extension-of-inference-and-indistinguishable-projection",
+        "rel": "collects",
+        "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
       },
       {
         "from": "book:economics",
@@ -118168,6 +118317,12 @@
         "to": "the-orthogonal-refusal",
         "rel": "collects",
         "label": "正交的拒绝 / The Orthogonal Refusal"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-extension-of-inference-and-indistinguishable-projection",
+        "rel": "collects",
+        "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
       },
       {
         "from": "book:index-of-premises",
@@ -119593,6 +119748,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-extension-of-inference-and-indistinguishable-projection",
+        "rel": "collects",
+        "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "fate-loves-irony-refined",
         "rel": "collects",
         "label": "生产创造自己的意识形态消费 / Production Creates Its Own Ideological Consumption"
@@ -120541,6 +120702,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-extension-of-inference-and-indistinguishable-projection",
+        "rel": "collects",
+        "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "mistaking-the-expression-for-the-intelligence",
         "rel": "collects",
         "label": "错把表达当成智能 / Mistaking the Expression for the Intelligence"
@@ -120676,6 +120843,12 @@
         "to": "equal-unobservability-does-not-yield-equivalence",
         "rel": "collects",
         "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-extension-of-inference-and-indistinguishable-projection",
+        "rel": "collects",
+        "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
       },
       {
         "from": "book:index-of-premises",
@@ -124438,6 +124611,12 @@
         "to": "equal-unobservability-does-not-yield-equivalence",
         "rel": "collects",
         "label": "同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-extension-of-inference-and-indistinguishable-projection",
+        "rel": "collects",
+        "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
       },
       {
         "from": "book:index-of-premises",
