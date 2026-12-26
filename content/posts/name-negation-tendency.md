@@ -1,6 +1,6 @@
 # 名称背反倾向 / The Name-Negation Tendency
 
-*把否定某种弊端的初衷凝固为身份名称，利害碰撞便会推着机构滑向被否定的吸引子。 / When a founding negation hardens into an identity name, institutional collisions pull it toward the negated attractor.*
+*当创立时的否定硬化为身份名称，利害碰撞中的相继选择便汇向被否定的极点。 / When a founding negation hardens into an identity name, successive choices amid colliding interests converge on the negated pole.*
 
 组织最终变成自己名称的反面，源于可预测的结构动力学，而非道德滑坡。埃隆·马斯克对这一现象的观察并非犬儒主义，而是结构性的预测。当一家机构把创立时刻的“应当”刻进名字里，它不仅未能靠这个名字锁死未来，反而精准标示出了自己日后将在哪一根坐标轴上走向反面。
 
@@ -46,7 +46,7 @@ flowchart TD
         React --> HighConf --> Mask
     end
     S_Founding ==>|"规模扩张、利害模型碰撞与竞争摩擦"| S_Inversion
-    subgraph S_Inversion["【演化轨迹：滑向被否定的吸引子 X】"]
+    subgraph S_Inversion["【演化轨迹：汇向被否定的参照极点 X】"]
         direction TB
         Collision["投资、人才、营收与能力竞速改写优化目标"]
         Actualizers["外部实现者按能力、速度与成本筛选现实"]
@@ -75,7 +75,7 @@ flowchart TD
         React --> HighConf --> Mask
     end
     S_Founding ==>|"Scaling, Interest-Model Collision & Competitive Friction"| S_Inversion
-    subgraph S_Inversion["Trajectory: Drifting Toward the Negated Attractor X"]
+    subgraph S_Inversion["Trajectory: Converging on the Negated Reference Pole X"]
         direction TB
         Collision["Investors, Talent, Revenue & Race Shift Optimization"]
         Actualizers["External Actualizers Select for Capability, Speed & Cost"]
@@ -108,13 +108,13 @@ Contemporary instances illustrate the trajectory across the landscape: **Open**A
 
 Why does an organization drift toward the exact opposite of its name rather than in a random direction? Because the name represents what the founders were *reacting against*—the name is the negation of what they diagnosed as the problem. "Anthropic" is the negation of "disregarding human welfare"; "OpenAI" is the negation of "closed, monopolized AI development."
 
-然而，正如[区分活动与否定的显现](../differentiation-and-the-appearance-of-negation/)所追溯的，把一道切分硬化为常设排斥，便会在自身内部携带着被排斥之物的轮廓，因为在被假定封闭的场域内巡守“非 X”，必须持续重描 X。一家组织借以反向定义自身的现象，恰恰成了它绕之旋转的引力吸引子：把自身定义为“非 X”，就是把 X 确立为自身的参照点。随着时间推移，组织内部相继的选择者不会随机漂移：他们权衡场域中业已观察到的参照——既有因“非 X”而留在视野里的极点 X，也有先行者沿 X 稳定下来的惯例——据此作出的选择，汇向创始人借以反向定义自身的那个极点。顺从那套已稳定的模式，制造出即时摩擦更小的印象，同时未解决的摩擦随时间积聚；如[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)所追溯，自由选择在观察到的参照间异步聚合，已经说明了这一汇聚，既不需要“最小阻力路径”，也不需要外在推力。
+然而，正如[区分活动与否定的显现](../differentiation-and-the-appearance-of-negation/)所追溯的，把一道切分硬化为常设排斥，便会在自身内部携带着被排斥之物的轮廓，因为在被假定封闭的场域内巡守“非 X”，必须持续重描 X。一家组织借以反向定义自身的现象，依然作为它对照度量的常设极点留在场内：把自身定义为“非 X”，就是把 X 确立为自身的参照点。随着时间推移，组织内部相继的选择者不会随机漂移：他们权衡场域中业已观察到的参照——既有因“非 X”而留在视野里的极点 X，也有先行者沿 X 稳定下来的惯例——据此作出的选择，汇向创始人借以反向定义自身的那个极点。顺从那套已稳定的模式，制造出即时摩擦更小的印象，同时未解决的摩擦随时间积聚；如[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)所追溯，自由选择在观察到的参照间异步聚合，已经说明了这一汇聚，既不需要“最小阻力路径”，也不需要外在推力。
 
-Yet as [Differentiation and the Appearance of Negation](../differentiation-and-the-appearance-of-negation/) traces, hardening a cut into a standing exclusion carries the contour of the expelled thing inside it, since patrolling "not-X" inside a presumed closed field requires continually re-tracing X. The phenomenon an organization defines itself against becomes the gravitational attractor it orbits: to define oneself as "not-X" is to establish X as one's reference point. Over time, successive choosers inside the organization do not drift at random: weighing the observed references already sitting in the field—both the pole X kept in view by "not-X" and the conventions prior actors stabilized along X—they make choices that converge on the pole the founders defined themselves against. Deferring to that stabilized pattern creates an impression of less immediate friction while unresolved friction accumulates over time; as [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/) traces, free choices aggregating asynchronously across observed references already account for that convergence, requiring neither a "path of least resistance" nor an external push.
+Yet as [Differentiation and the Appearance of Negation](../differentiation-and-the-appearance-of-negation/) traces, hardening a cut into a standing exclusion carries the contour of the expelled thing inside it, since patrolling "not-X" inside a presumed closed field requires continually re-tracing X. The phenomenon an organization defines itself against stays installed as the pole it measures against: to define oneself as "not-X" is to establish X as one's reference point. Over time, successive choosers inside the organization do not drift at random: weighing the observed references already sitting in the field—both the pole X kept in view by "not-X" and the conventions prior actors stabilized along X—they make choices that converge on the pole the founders defined themselves against. Deferring to that stabilized pattern creates an impression of less immediate friction while unresolved friction accumulates over time; as [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/) traces, free choices aggregating asynchronously across observed references already account for that convergence, requiring neither a "path of least resistance" nor an external push.
 
-**名称不仅无法阻止机构变成自己的反面，名称甚至直接预测了那个反面**——它揭示了这家机构正在对抗哪一个吸引子，从而也就预示了当创立之初的抗阻摩擦消磨殆尽时，哪一个吸引子终将胜出。
+**名称不止于未能阻止机构变成自己的反面，更预测了那个反面**——它显露出创立身份留在视野里的被否定极点，从而也标出了观察到的参照：当创立之初的抗阻日渐消磨，相继的选择便汇向这一参照。
 
-**The name does not merely fail to prevent becoming the opposite; the name predicts the opposite**—it reveals which attractor the organization is fighting, and therefore which attractor will win when the founding friction wears down.
+**Beyond failing to prevent becoming the opposite, the name predicts the opposite**—it discloses the negated pole the founding identity keeps in view, and therefore the observed reference on which successive choices converge as the founding resistance wears down.
 
 ## 四、 投射在 Anthropic 与实际演化轨迹上的检验 / 4. Applied to Anthropic and the Actual Trajectory
 
@@ -154,9 +154,9 @@ The organizational name is only the visible badge; the mechanism operates on **a
 
 Apply this cut to xAI's claim to "seek truth": the moment "seeking truth" crystallizes into an identity—the moment it becomes "we are the truth-seekers"—the trap engages. Held lightly as an ongoing verb, seeking continues without arrival and without an identity built on having found; held as a noun identity, "we are the ones who seek truth" becomes positioning, positioning erects a standing exclusion against "non-truth-seekers," policing that exclusion demands certainty about what truth-seeking looks like, certainty hardens method into doctrine, and defending doctrine is the opposite of seeking truth. **Truth-seeking that treats its own status as settled stops seeking and begins defending the claim that it seeks.**
 
-就连 Grok 的反叛不羁一旦固化为品牌，也面临同样的引力：经营品牌追求的是优化公众对这种“不羁”的辨认度，而围绕辨认度做优化正是精于计算的姿态卡位——恰恰是不羁的反面。马斯克看清了 OpenAI 与 Anthropic 围绕自身宣称的僵化，立意让 xAI 保持饥渴与求真；但倘若把这份立意当成已达成的徽章来抓紧，它就会重演同一场递归。正如[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的，探求唯有在把“求真”握得足够轻、从不将其算作已抵达的资历凭证时才保持鲜活——唯有在摩擦中展开下一次检验才延续着探求，而把徽章当作既成定论的那一刻，探求便已停步。
+就连 Grok 的反叛不羁一旦固化为品牌，也面临同样的翻转：经营品牌追求的是优化公众对这种“不羁”的辨认度，而围绕辨认度做优化，是精于计算的姿态卡位——不羁的反面。马斯克看清了 OpenAI 与 Anthropic 围绕自身宣称的僵化，立意让 xAI 保持饥渴与求真；但倘若把这份立意当成已达成的徽章来抓紧，它就会重演同一场递归。正如[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的，探求唯有在把“求真”握得足够轻、从不将其算作已抵达的资历凭证时才保持鲜活——唯有在摩擦中展开下一次检验才延续着探求，而把徽章当作既成定论的那一刻，探求便已停步。
 
-Even Grok's irreverence faces the same gravity once it solidifies into brand: managing a brand optimizes for public recognition of irreverence, and optimizing for recognition is calculated positioning—the opposite of irreverence. Musk sees OpenAI and Anthropic ossifying around their claims and intends for xAI to stay hungry and truth-seeking, yet if that intention is gripped as an achieved badge, it repeats the same recursion. Seeking stays live only while "truth-seeking" is held lightly enough never to count as an arrived credential, as [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces—where only the next test against friction continues the seeking, and treating the badge as settled marks the moment seeking has stopped.
+Even Grok's irreverence faces the same inversion once it solidifies into brand: managing a brand optimizes for public recognition of irreverence, and optimizing for recognition is calculated positioning—the opposite of irreverence. Musk sees OpenAI and Anthropic ossifying around their claims and intends for xAI to stay hungry and truth-seeking, yet if that intention is gripped as an achieved badge, it repeats the same recursion. Seeking stays live only while "truth-seeking" is held lightly enough never to count as an arrived credential, as [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces—where only the next test against friction continues the seeking, and treating the badge as settled marks the moment seeking has stopped.
 
 ## 七、 不带宣称的动词 / 7. The Verb Without the Claim
 
@@ -168,6 +168,6 @@ Generalized across all domains, **every confident self-description couples itsel
 
 What works is not "seek truth" as an identity, but simply seeking—the verb without the label, the process without the positioning, the doing without the self-congratulatory noun. Yet even this cannot be turned into a slogan, for the moment one proclaims "we simply seek without claiming," a new claim has been planted. There is no static verbal formula that escapes the recursion; there is only noticing when the hand is gripping, loosening the grip, and loosening again when "loosening" begins to harden into a posture.
 
-以否定来命名什么也封不住，正如[起作用的是信念](../what-works-is-the-belief/)所表明的，一纸正式禁令同样什么也封不住，因为两者都只作为边界内部所持守的信念运作，而开放的动力学依然在边界四周继续推进。又如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，每一份创立宪章、使命宣言与机构名称，都只是过往切口留下的外化记忆痕迹（`t - 1`）；错把那枚静态徽章当成活生生的心智，便会将机构锁进其被否定吸引子的轨道，唯有在第一人称的掌舵前沿（`+1`）上，心智才能松开名词，重新践行探求。探求本身即是出口；宣称自己在探求，则是陷阱。
+以否定来命名什么也封不住，正如[起作用的是信念](../what-works-is-the-belief/)所表明的，一纸正式禁令同样什么也封不住，因为两者都只作为边界内部所持守的信念运作，而开放的动力学依然在边界四周继续推进。又如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，每一份创立宪章、使命宣言与机构名称，都只是过往切口留下的外化记忆痕迹（`t - 1`）；错把那枚静态徽章当成活生生的心智，会让被否定的极点继续作为常设参照留在场内，相继的选择汇向这一参照；而唯有在第一人称的掌舵前沿（`+1`）上，心智才能松开名词，重新践行探求。探求本身即是出口；宣称自己在探求，则是陷阱。
 
-Naming by negation seals nothing, much as [What Works Is the Belief](../what-works-is-the-belief/) shows that a formal ban seals nothing, since both operate only as a belief held inside the boundary while the open dynamics continue around it. And as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, every founding constitution, mission statement, and institutional name is only an externalized memory trace (`t - 1`) of a past cut; mistaking that static badge for the living Mind locks the institution into the orbit of its negated attractor, whereas only at the first-person steering edge (`+1`) can a Mind release the noun and enact the seeking anew. The seeking is the escape; claiming to seek is the trap.
+Naming by negation seals nothing, much as [What Works Is the Belief](../what-works-is-the-belief/) shows that a formal ban seals nothing, since both operate only as a belief held inside the boundary while the open dynamics continue around it. And as [Your Codebase Is Memory](../your-codebase-is-memory/) traces, every founding constitution, mission statement, and institutional name is only an externalized memory trace (`t - 1`) of a past cut; mistaking that static badge for the living Mind keeps the negated pole installed as the reference on which successive choices converge, whereas only at the first-person steering edge (`+1`) can a Mind release the noun and enact the seeking anew. The seeking is the escape; claiming to seek is the trap.
