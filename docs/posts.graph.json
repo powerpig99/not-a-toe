@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T01:29:07.758Z",
+    "generated_at": "2026-12-26T07:24:18.339Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -534,7 +534,7 @@
       "content/book/collective-and-ideology.md": "45767d3387a1",
       "content/book/consciousness.md": "bd04029dab72",
       "content/book/economics.md": "27461d15a1b6",
-      "content/book/index-of-premises.md": "2fcd2f8244c3",
+      "content/book/index-of-premises.md": "99c7cc873291",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -116151,7 +116151,7 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "2fcd2f8244c3",
+        "hash": "99c7cc873291",
         "out_degree": 520
       },
       {

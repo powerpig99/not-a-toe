@@ -2247,9 +2247,9 @@ Every formal theory or diagnostic description first makes a primary cut that bou
 ### 大脑节能本能 / Brain Energy-Conservation Instinct
 `科学 / Scientific`
 
-把防御性的贴标签解释为大脑在节省能量，在描述阻力低的反应为什么常见时有用；它在此到了边界：它把原因移进了生物层面，而即便是外部归因，也是一次选择，选择把环境当作自身反应的原因。
+把防御性的贴标签解释为大脑在节省能量，在追踪熟悉神经通路激活的即时代谢成本时有用；一旦被当作反应的原因，或被视作解释外部归因何以反复出现的“最小阻力路径”，它便到达了边界：因为将防御性贴标签称作低阻力，预设了来自无处的视角——将因果外置并未消除任何摩擦，它制造出摩擦更小的印象，同时未解决的摩擦不断积聚，而即便是外部归因，依然是对照观察到的参照作出的自由选择。
 
-Explaining defensive labelling as the brain saving energy is of use in describing why low-resistance reactions are common; it reaches its boundary in that it moves the cause into biology, while even external attribution is a choice, the choice to treat the surroundings as the cause of one's own reaction.
+Explaining defensive labeling as the brain saving energy is of use in tracking immediate metabolic cost when familiar neural pathways fire; it reaches its boundary when treated as the cause of the reaction or as a "path of least resistance" explaining why external attribution recurs, since calling defensive labeling low-resistance assumes a view from nowhere—externalizing cause removes no friction, creating an impression of less friction while unresolved friction accumulates, and even external attribution remains a free choice made against observed references.
 
 → [目的性的评判与认知的缺省状态 / Judging by Purpose and the Default State of Cognition](../../posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng/)
 
@@ -3048,9 +3048,9 @@ The claim to become the person first presumes identity precedes action, which is
 ### 意识形态 / Ideology
 `意识形态 / Ideological`
 
-意识形态把一套共享信条立为群体凝聚的所在，在协调众人的行动、给共同生活一套可读的语言时有用；它在此到了边界：信条一旦硬化为教条，越出常规的能力被归为异端，群体以凝聚之名压低个体心智面对开放前沿的频率，主张个人自由的信条也不例外。
+意识形态把一套共享信条立为群体凝聚的所在，在协调众人的行动、给共同生活一套可读的语言时有用；它在此到了边界：信奉者一旦把信条硬化为教条，越出常规的能力便被归为异端，以凝聚之名落地的遏制抬高偏离的可见代价，借此重塑观察到的参照，因此，只有当个体心智把这些抬高的标价当作地基时，面对开放前沿的频率才会降低，主张个人自由的信条也不例外。
 
-Ideology sets a shared creed as the seat of a group's cohesion, which is of use in coordinating the action of many and giving common life a readable language; it reaches its boundary in that once the creed hardens into dogma, outlier capacity is classed as heresy and the group, in cohesion's name, lowers the frequency with which individual Minds meet the open frontier, creeds of individual liberty included.
+Ideology sets a shared creed as the seat of a group's cohesion, which is of use in coordinating the action of many and giving common life a readable language; it reaches its boundary in that once adherents harden the creed into dogma, outlier capacity is classed as heresy and containment enacted in cohesion's name reshapes observed references by raising the visible cost of divergence, so individual Minds meet the open frontier less frequently only where they treat those raised prices as ground, creeds of individual liberty included.
 
 → [潜能作为威胁或启发 / One’s Potential as Threat or Inspiration](../../posts/ones-potential-as-threat-or-inspiration/)
 
@@ -3570,9 +3570,9 @@ Moral duty takes an ought binding across persons as shared obligation, which is 
 ### 对成就的完美主义苛责 / Perfectionist Critique of Achievement
 `哲学 / Philosophical`
 
-完美主义苛责拿无瑕理想去衡量已实现的成就，在具体约束之下对称地运用显式共享标准以排查尚存缺口时有用；一旦批评者暗中偷换量具——用无摩擦的纸面理想苛责摩擦中的行动，同时替高踞阳台的评判席豁免代价与执行——便到达了边界。
+完美主义苛责拿无瑕理想去衡量已实现的成就，在具体约束之下对称地运用显式共享标准以排查尚存缺口时有用；一旦批评者暗中偷换量具，它便到达了边界——用无押注的纸面理想苛责摩擦中的行动，同时为高踞阳台的评判席缓冲执行中的运作利害，这是一项不可逆的行动（+1），并未消除任何摩擦，防御维系耗费与滞后随之积聚。
 
-Perfectionist critique evaluates realized achievements against an unblemished ideal, which is of use when an explicit shared standard is applied symmetrically under concrete constraints to spot remaining gaps; it reaches its boundary when the critic switches instruments unmarked—judging action in friction against a frictionless ideal while exempting the judging balcony from cost and execution.
+Perfectionist critique evaluates realized achievements against an unblemished ideal, which is of use when an explicit shared standard is applied symmetrically under concrete constraints to spot remaining gaps; it reaches its boundary when the critic switches instruments unmarked—judging action in friction against an unstaked paper-level ideal while buffering the judging balcony from the operational stakes of execution, an irreversible act (+1) that removes no friction as defensive upkeep and lag accumulate.
 
 → [遮蔽进步的框架 / The Frame That Conceals Improvement](../../posts/the-frame-that-conceals-improvement/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/)
 
@@ -3732,9 +3732,9 @@ The P versus NP problem asks whether every language accepted by a nondeterminist
 ### 范式转移与局部延伸 / Paradigm Shift vs Extension
 `哲学 / Philosophical`
 
-将框内延伸与范式转移视作同一条精度连续谱的预设，在沿着既有坐标轴叠加分辨率、细化细节与推进迭代时有用；它在此到了边界：当框架撞上无法用自身语汇化解的异例时，旨在维持熟悉自我形象的过早微调会耗散由此积聚的张力，而持续抱持该张力则会将旧框架作为原材料消融吸收并重构为新维度，使此前在旧轴线上不可见的清晰性得以在新维度上显现。
+将框内延伸与范式转移视作同一条精度连续谱的预设，在沿着既有坐标轴叠加分辨率、细化细节与推进迭代时有用；它在此到了边界：当框架撞上无法用自身语汇化解的异例时，旨在维持熟悉自我形象的过早微调会缓冲即时接触——将切身势差钝化为摩擦更小的印象，同时未解决的摩擦不断积聚——而持续抱持这股张力则会将旧框架作为原材料消融吸收并重构为新维度，使此前在旧轴线上不可见的清晰性得以在新维度上显现。
 
-Treating intra-frame extension and paradigm shift as a single continuum of increasing precision is of use when stacking resolution, finer detail, and further iteration along an existing coordinate axis; it reaches its boundary when the frame encounters anomalies it cannot resolve on its own terms, where premature micro-shifts that preserve a familiar self-image dissipate the tension, whereas holding that tension consumes the prior frame as raw material and reconstitutes it into a new dimension on which previously invisible clarity registers.
+Treating intra-frame extension and paradigm shift as a single continuum of increasing precision is of use when stacking resolution, finer detail, and further iteration along an existing coordinate axis; it reaches its boundary when the frame encounters anomalies it cannot resolve on its own terms, where premature micro-shifts that preserve a familiar self-image buffer immediate contact—blunting the felt differential into an impression of less friction while unresolved friction accumulates—whereas holding that tension consumes the prior frame as raw material and reconstitutes it into a new dimension on which previously invisible clarity registers.
 
 → [框内延伸与维度跃迁 / Extension and Shift](../../posts/extension-and-shift/)
 
@@ -4560,9 +4560,9 @@ Swarm intelligence presumes that collectives such as ant colonies and neural net
 ### 符号苦难与具身伤害的道德等同 / Moral Equivalence of Symbolic and Embodied Harm
 `哲学 / Philosophical`
 
-将苦难的符号描绘或远方报道等同于切近的具身伤害，在跨越广阔社会距离动员注意力与协调救援时有用；当零摩擦的符号记号索取与鲜活代谢饥饿及切身接触同等的因果紧迫性，任由无代价的修辞展演取代具体的切近责任时，这种等同便到达了边界。
+将苦难的符号描绘或远方报道等同于切近的具身伤害，在跨越广阔社会距离动员注意力与协调救援时有用；当纸面层级的符号记号索取与鲜活代谢饥饿及切身接触同等的因果紧迫性，任由无押注的修辞展演——其受缓冲的发出并未消除任何摩擦——取代具体的切近责任时，这种等同便到达了边界。
 
-Equating symbolic depictions or distant reports of suffering with immediate embodied harm is of use in mobilizing attention and coordinating relief across wide social distances; the equivalence reaches its boundary when frictionless symbolic tokens claim equal causal urgency with living metabolic hunger and immediate bodily contact, allowing costless rhetorical display to displace concrete local responsibility.
+Equating symbolic depictions or distant reports of suffering with immediate embodied harm is of use in mobilizing attention and coordinating relief across wide social distances; the equivalence reaches its boundary when paper-level symbolic tokens claim equal causal urgency with living metabolic hunger and immediate bodily contact, allowing unstaked rhetorical display—whose buffered issuance removes no friction—to displace concrete local responsibility.
 
 → [抽象的苦难与真实的饥饿 / Abstract Pain and Living Hunger](../../posts/abstract-pain-and-living-hunger/)
 
