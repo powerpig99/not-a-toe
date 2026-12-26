@@ -2319,9 +2319,9 @@ Treating prediction and abstraction as the recovery of a causal structure standi
 ### 因果规避 / Causal Evasion
 `成功学 / Self-Help`
 
-因果规避假定避开外部观测或推迟制度惩戒即可免除妥协抉择的代价，在外在执法语境中可充当短期的避摩缓冲；它的边界在于维系规避必须扭曲自身的内在世界模型，使失准不断复利累积，直至后果以更大尺度折返。
+因果规避假定避开外部观测或推迟制度惩戒即可免除妥协抉择的代价，在外在执法语境中起到短期延后即刻惩戒的作用；它的边界在于：将规避称作避免摩擦，预设了来自无处的视角——规避并未消除任何摩擦，制造出摩擦更小的印象，同时未解决的摩擦不断积聚，且维系规避必须扭曲自身的内在世界模型，使失准不断复利累积，直至后果以更大尺度折返。
 
-Causal evasion presumes that avoiding outside observation or delaying institutional penalties waives the cost of a compromised choice, which operates as a short-term friction-avoidance buffer in external enforcement; it reaches its boundary in that sustaining evasion requires warping one's internal world model, compounding miscalibration until consequences return at larger scale.
+Causal evasion presumes that avoiding outside observation or delaying institutional penalties waives the cost of a compromised choice, which operates in external enforcement as a short-term deferral of immediate sanctions; it reaches its boundary in that calling evasion friction-avoiding assumes a view from nowhere—evasion removes no friction, creating an impression of less friction while unresolved friction accumulates, and sustaining it requires warping one's internal world model, compounding miscalibration until consequences return at larger scale.
 
 → [没有外部记账员 / No Outside Scorekeeper](../../posts/no-outside-scorekeeper/)
 
@@ -2346,9 +2346,9 @@ The dispute over whether to change oneself first or change the world first presu
 ### 童年自由在成年时被没收 / Childhood Freedom Confiscated by Adulthood
 `成功学 / Self-Help`
 
-“孩子自由、成年人被现实约束”这句格言，描述了被回收的社会中段的样子，作为对表面的观察有用；把它当作人性规律，在此到了边界：童年看上去的自由是稀疏的历史条件，成年受约束的样子是共享盆地的统计表面，感到的约束是能动性向后分配去守护痕迹时的拖累，而同一个心智在不同的事情上两种分配都会经过。
+“孩子自由、成年人被现实约束”这句格言，描述了聚集的社会中段的样子，作为对表面的观察有用；把它当作人性规律，在此到了边界：童年看上去的自由是稀疏的历史条件，成年受约束的样子是对照共享制度参照相继选择所形成的共享盆地统计表面，感到的约束是能动性向后分配去守护痕迹时的拖累，而同一个心智在不同的事情上两种分配都会经过。
 
-The saying that children are free and adults are constrained by reality describes the look of the recaptured social middle, of use as an observation of the surface; taken as a law of human nature it reaches its boundary, since childhood's apparent freedom is sparse historical conditioning, adulthood's constrained look is the statistical surface of shared basins, felt constraint is the drag of agency allocated backward to defend trace, and one Mind passes through both allocations on different matters.
+The saying that children are free and adults are constrained by reality describes the look of the clustered social middle, of use as an observation of the surface; taken as a law of human nature it reaches its boundary, since childhood's apparent freedom is sparse historical conditioning, adulthood's constrained look is the statistical surface of shared basins formed by successive choices against shared institutional references, felt constraint is the drag of agency allocated backward to defend trace, and one Mind passes through both allocations on different matters.
 
 → [约束的样子不是自由的失去 / The Look of Constraint Is Not the Loss of Freedom](../../posts/the-look-of-constraint-is-not-the-loss-of-freedom/)
 
@@ -3381,9 +3381,9 @@ Crediting Shanghai factories or Chinese manufacturing assumes one salient node e
 ### 魔术即因果的悬置 / Magic as Suspended Causality
 `哲学 / Philosophical`
 
-把看不见来路的结果当成奇迹、天赋或运气，是从结局一侧读因果，在只看结局时有用；它在此到了边界：魔术、举重若轻与他人难解的举动，都是一次中间的反弹落在了感知框架之外，冲突是自己的内部模型缺了一环因果。
+把看不见来路的结果当成奇迹、天赋或运气，是从结局一侧读因果，在只看结局时有用；它在此到了边界：魔术、举重若轻与他人难解的举动，都是一次中间的反弹落在了感知框架之外，令人费解的冲突是自己的内部模型缺了一环因果。
 
-Taking a result whose path is unseen for a miracle, a gift or luck reads causality from the side of the ending, of use when only endings are needed; it reaches its boundary in that magic, effortless ease and another's puzzling act are each an intermediate bounce fallen outside the frame of perception, and conflict is a link missing from one's own inner model.
+Taking a result whose path is unseen for a miracle, a gift or luck reads causality from the side of the ending, of use when only endings are needed; it reaches its boundary in that magic, effortless ease and another's puzzling act are each an intermediate bounce fallen outside the frame of perception, and baffling conflict is a link missing from one's own inner model.
 
 → [翻袋球与魔术戏法 / The Bank Shot and the Magic Trick](../../posts/the-bank-shot-and-the-magic-trick/)
 
@@ -5617,7 +5617,7 @@ First-principles thinking presumes that reasoning can unpack inherited conventio
 
 Solipsism presumes that because direct access never leaves one Mind's first-person field, nothing beyond that field exists; it stays of use insofar as registering the boundary of direct acquaintance blocks dogmatic claims to inspect a perspective-free exterior, yet reaches its boundary by misapplying fallibilism—converting the absence of conclusive verification into conclusive disproof from an unoccupiable perch outside every perspective—whereas continuing external conditions remain the stronger provisional working inference for recurring field regularities.
 
-→ [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/)
+→ [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/) · [座位之内的无限进程 / Infinity Within the Seat](../../posts/infinity-within-the-seat/)
 
 ### 可错论 / Fallibilism
 `哲学 / Philosophical`
