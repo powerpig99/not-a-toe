@@ -30,7 +30,7 @@ When reality is treated as closed, "what it is not" hardens into a preserved exc
 
 A complement `not-A` is well-defined only relative to a fixed, pre-assigned container that serves as the whole—exact inside digital logic gates, database schemas, or explicit finite sample spaces where the enclosure is fixed by design, yet reaching its boundary the moment that enclosure is forgotten and `not-A` is projected onto an open world. Even then, on paper a sealed-container complement sits still at zero ongoing cost, whereas in a living Mind no written boundary polices itself: as [The Mark and the Act](../the-mark-and-the-act/) establishes, a mark is inert residue rather than a second chooser, so upholding a standing exclusion consumes live distinguishing capacity at every step.
 
-活态认知只要把某项排斥安装为常设规则，就要直接支付这笔运作代价。把“非 A”持守为禁令，比直接登记 `A` 需要更多操作：心智必须持续表征被禁目标并反复重描它以排查违规，从而占满有界的容量，在负荷之下反而放大了自己原本试图逐出的那一极。正是同一条重描回路，在[现成接触的因果先验与期望感受的倒置遮蔽](../present-contact-and-the-obscuration-of-desired-feeling/)中割断了当下的登记，在[流动中的坐标](../coordinates-in-flux-negation-and-self-anchoring/)中把自我评估锁死在一维排位的审判席上，又在[名称背反倾向](../name-negation-tendency/)中将围绕创设之“非 X”建立的机构推向被否定的吸引子。
+活态认知只要把某项排斥安装为常设规则，就要直接支付这笔运作代价。把“非 A”持守为禁令，比直接登记 `A` 需要更多操作：心智必须持续表征被禁目标并反复重描它以排查违规，从而占满有界的容量，在负荷之下反而放大了自己原本试图逐出的那一极。同一条重描回路，在[现成接触的因果先验与期望感受的倒置遮蔽](../present-contact-and-the-obscuration-of-desired-feeling/)中割断了当下的登记，在[流动中的坐标](../coordinates-in-flux-negation-and-self-anchoring/)中把自我评估锁死在一维排位的审判席上，又在[名称背反倾向](../name-negation-tendency/)中将被否定的一极留在视野里作为观察到的参照——围绕创设之“非 X”建立的机构内，相继的选择汇向这一参照。
 
 ```mermaid
 flowchart TD
@@ -58,7 +58,7 @@ flowchart TD
     style R_Mon fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Living cognition pays that operational price directly whenever it installs an exclusion as a standing rule. Holding "not-A" as a prohibition requires more operations than registering `A`: the Mind must keep representing the forbidden target and continually re-tracing it to check for violations, tying up bounded capacity and amplifying under load the very pole it set out to expel. That same re-tracing loop severs present registration in [Present Contact as Causal Prior and the Obscuration of Desired Feeling](../present-contact-and-the-obscuration-of-desired-feeling/), locks self-evaluation onto a one-dimensional ranking bench in [Coordinates in Flux](../coordinates-in-flux-negation-and-self-anchoring/), and pulls institutions built around a founding "not-X" toward the negated attractor in [The Name-Negation Tendency](../name-negation-tendency/).
+Living cognition pays that operational price directly whenever it installs an exclusion as a standing rule. Holding "not-A" as a prohibition requires more operations than registering `A`: the Mind must keep representing the forbidden target and continually re-tracing it to check for violations, tying up bounded capacity and amplifying under load the very pole it set out to expel. That same re-tracing loop severs present registration in [Present Contact as Causal Prior and the Obscuration of Desired Feeling](../present-contact-and-the-obscuration-of-desired-feeling/), locks self-evaluation onto a one-dimensional ranking bench in [Coordinates in Flux](../coordinates-in-flux-negation-and-self-anchoring/), and keeps the negated pole in view as an observed reference on which successive choices inside institutions built around a founding "not-X" converge in [The Name-Negation Tendency](../name-negation-tendency/).
 
 ```mermaid
 flowchart TD
