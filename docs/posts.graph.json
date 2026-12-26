@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T20:16:20.881Z",
+    "generated_at": "2026-12-26T20:34:15.442Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -60,7 +60,7 @@
       "content/posts/closed-reality-in-the-pursuit-of-serendipity.md": "a43e0d4723f9",
       "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md": "0f8a12de3a8c",
       "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "ab4a112b99c8",
-      "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "24464f0faac4",
+      "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "efde8de830da",
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "5fc3e7aef831",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "91f704935023",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
@@ -354,7 +354,7 @@
       "content/posts/the-illusion-of-free-intelligence.md": "bf09d1bdba67",
       "content/posts/the-illusion-of-knowing-and-the-geometry-of-amputation.md": "68e7bd8a2901",
       "content/posts/the-illusion-of-multi-agent-collaboration.md": "5a11e77db2cc",
-      "content/posts/the-illusion-of-the-shared-sandbox.md": "523f90b20038",
+      "content/posts/the-illusion-of-the-shared-sandbox.md": "8aebd4cc5544",
       "content/posts/the-illusion-of-the-tool-and-the-inversion-of-time.md": "418680fd6270",
       "content/posts/the-illusion-of-the-unmediated.md": "96b14e0cad56",
       "content/posts/the-imagining-of-ai-risk.md": "143f1e7521db",
@@ -557,10 +557,10 @@
     },
     "stats": {
       "posts": 522,
-      "edges": 16874,
-      "unique_directed": 8311,
+      "edges": 16876,
+      "unique_directed": 8312,
       "missing_targets": 0,
-      "one_way": 2133,
+      "one_way": 2134,
       "isolated": 0,
       "posts_with_outbound": 522,
       "book_pages": 24,
@@ -2303,11 +2303,12 @@
       "slug": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
       "path": "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md",
       "title": "强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback",
-      "hash": "24464f0faac4",
+      "hash": "efde8de830da",
       "in_degree": 8,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "subtracting-consciousness-at-the-source",
+        "the-extension-of-inference-and-indistinguishable-projection",
         "externalized-virtue-becomes-its-opposite",
         "the-source-of-all-harm",
         "the-coin-of-good-and-evil-and-the-road-to-hell",
@@ -9604,7 +9605,7 @@
       "path": "content/posts/the-extension-of-inference-and-indistinguishable-projection.md",
       "title": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection",
       "hash": "ee38d2317980",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 10,
       "links_out": [
         "asymmetry-of-ascription",
@@ -10570,7 +10571,7 @@
       "slug": "the-illusion-of-the-shared-sandbox",
       "path": "content/posts/the-illusion-of-the-shared-sandbox.md",
       "title": "共享沙盒的幻象 / The Illusion of the Shared Sandbox",
-      "hash": "523f90b20038",
+      "hash": "8aebd4cc5544",
       "in_degree": 19,
       "out_degree": 14,
       "links_out": [
@@ -26714,6 +26715,12 @@
     },
     {
       "from": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "推断的延伸与不可区分的投射"
+    },
+    {
+      "from": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
       "to": "externalized-virtue-becomes-its-opposite",
       "rel": "points_to",
       "label": "外化善意走向其反面"
@@ -26723,6 +26730,12 @@
       "to": "the-source-of-all-harm",
       "rel": "points_to",
       "label": "一切伤害的根源"
+    },
+    {
+      "from": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
+      "to": "the-extension-of-inference-and-indistinguishable-projection",
+      "rel": "points_to",
+      "label": "The Extension of Inference and Indistinguishable Projection"
     },
     {
       "from": "compulsory-kindness-and-the-obscuration-of-categorical-feedback",
