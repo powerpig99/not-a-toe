@@ -8,9 +8,9 @@ A Mind can turn its perspective within its own field of perception, draw a panor
 
 ## 一、 俯瞰的盲区 / 1. The Blind Spot of the Overview
 
-心智能在自身的感知场里自由调转视角，这是认知中极为独特的一项能力。一切观测都始于第一人称的原点。生物与物理层面的具身限制，是所有心智共同面对的基底约束，一个共有的约束解释不了不同的心智为何走出不同的轨迹。分化的地方在每一个当下的抉择：所看见的，是所选择去关注的。注意不是受外部条件摆布的被动过滤，它是心智在种种可能里主动锚定因果的那一步。
+心智能在自身的感知场里自由调转视角，这是认知中极为独特的一项能力。一切观测都始于第一人称的原点。生物与物理限制在每一个视界内登记为反复出现的具身摩擦；即便这些约束经由返回的痕迹紧密对齐为共同的基底，一个共同的约束也解释不了不同的心智为何走出不同的轨迹。分化的地方在每一个当下的抉择：所看见的，是所选择去关注的。注意不是受外部条件摆布的被动过滤，它是心智在种种可能里主动锚定因果的那一步。
 
-That a Mind can freely turn its perspective within its own field of perception is one of the more remarkable capacities of cognition. All observation begins at the first-person origin. The embodied limits at the biological and physical level are a baseline constraint faced by all Minds in common, and a shared constraint does not explain why different Minds trace different paths. Where they diverge is the choice in each present: what is seen is what is chosen to attend to. Attention is not a passive filter at the mercy of outside conditions; it is the step by which a Mind actively anchors causality among possibilities.
+That a Mind can freely turn its perspective within its own field of perception is one of the more remarkable capacities of cognition. All observation begins at the first-person origin. Biological and physical limits register inside each horizon as recurring embodied friction, and even where those constraints align closely through returning traces as a common baseline, a common constraint does not explain why different Minds trace different paths. Where they diverge is the choice in each present: what is seen is what is chosen to attend to. Attention is not a passive filter at the mercy of outside conditions; it is the step by which a Mind actively anchors causality among possibilities.
 
 为了在错综的因果网络里规划行动，心智会作一次空间上的变换：把整个感知场打包成一张全景的地图，并把自身的内在意象放在地图的中央。面对这幅含着山川、星辰与社会关系的画卷，看着中央那个渺小的化身，会同时有宏大的俯瞰感与深沉的无力感。沉浸于全景时，自己的原点——这整幅图景正是由此一帧一帧渲染出来的——会暂时退入背景，让地图得以作为工具稳固运转；这正是[排序的投影与自我意识的退隐](../the-projection-of-ranking-and-the-recession-of-self-awareness/)所追溯的必要退隐。总览完成用途之后，一旦这一退隐未被回转，盲区便由此出现：渲染的原点持续被遗忘，一个从自身视界里算出来的总览模型，被当成了一个不属于任何观测者的“无处之视角”。
 
@@ -66,7 +66,7 @@ flowchart TD
 
 Once one's own rendering position at the origin is forgotten, this detached overview needs something to rest on. The panoramic view is vast, stable and imposing, the avatar of the self inside it is small, and the overview perspective is peeled outward into a transcendent entity independent of oneself. The concept of God is thus the highest outside observer, made into an entity after a Mind has projected its own capacity for overview outward.
 
-这一步在心智的内部把自己的主权放到了外面。当这个结构在人群里被语言符号化、仪式化并广为共享时，它凝成制度化的宗教。宗教把这个最高的观测者立为全域的坐标系，对群体里的每一个心智作自上而下的校准，这对协调个体之间的行动是有用的。它的边界在于，被仰望的那个视角，是千百年来共同投射出去而没有收回的认知总览。
+这一步在心智的内部把自己的主权归于一个外部席位，尽管发起从未离开原点。当这个结构在人群里被语言符号化、仪式化并广为共享时，它凝成制度化的宗教。在制度化的宗教里，这个最高的观测者充当全域共享的坐标系，塑造着一片场域，群体里的每一个心智对照这片场域校准自己的行为，这对协调个体之间的行动是有用的。它的边界在于，被仰望的那个视角，是千百年来共同投射出去而没有收回的认知总览。
 
 ```mermaid
 flowchart TD
@@ -75,7 +75,7 @@ flowchart TD
         Detached["脱开的总览视角：没有被认领的俯瞰能力"]
         Outward["向外投射并实体化为最高的观测者"]
         Shared["在人群中符号化、仪式化并共享"]
-        Order["制度化的宗教：以外部的视角校准群体的秩序"]
+        Order["制度化的宗教：外部坐标塑造着每个心智如何校准行为"]
         Unclaimed["边界：这个视角是投射出去而没有收回的总览"]
         Detached --> Outward
         Outward --> Shared
@@ -90,7 +90,7 @@ flowchart TD
     style Unclaimed fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This step, within a Mind, puts its own sovereignty outside. When the structure is symbolized in language, ritualized and widely shared among people, it congeals into institutional religion. Religion sets up this highest observer as a coordinate system for the whole domain and calibrates each Mind in the group from above, which is useful in coordinating actions among individuals. Its boundary is that the perspective looked up to is a cognitive overview projected outward in common over centuries and not taken back.
+This step, within a Mind, attributes its own sovereignty to an outside seat, even while initiation never leaves the origin. When the structure is symbolized in language, ritualized and widely shared among people, it congeals into institutional religion. Inside institutional religion, this highest observer stands as a shared coordinate system for the whole domain, patterning the field against which each Mind in the group calibrates its own conduct, which is useful in coordinating actions among individuals. Its boundary is that the perspective looked up to is a cognitive overview projected outward in common over centuries and not taken back.
 
 ```mermaid
 flowchart TD
@@ -99,7 +99,7 @@ flowchart TD
         Detached["The detached overview: an unclaimed capacity for overview"]
         Outward["Projected outward and made into the highest observer"]
         Shared["Symbolized, ritualized and shared among people"]
-        Order["Institutional religion: calibrating a group's order by an outside perspective"]
+        Order["Institutional religion: an outside coordinate patterning how each Mind calibrates conduct"]
         Unclaimed["Boundary: the perspective is an overview projected out and not taken back"]
         Detached --> Outward
         Outward --> Shared
@@ -296,7 +296,7 @@ flowchart TD
 
 With the line from the "God's-eye view" to the collective pronoun seen clearly, the way out is to step down from the pulpit at an imagined height and take root again at the first-person origin. Equality is not leveling everyone statistically into an average; it is acknowledging that each person has complete sovereignty and is developing, each in parallel. At the origin one cannot decide for others, and there is no need to carry inner strain on behalf of an imagined grand collective.
 
-所见的世界，是经自身注意的抉择画出的地图。对自己的视线负责，对自己的每一次具身的动作（+1）承担全部的结构性责任。正如[造神的障眼法与隐秘阶序的说辞](../the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank/)所揭示的，即便是 AI 时代合成的神祇，同样重复了这一投射；而[你的代码库即是记忆](../your-codebase-is-memory/)则追溯了为何任何共享的典籍、统计聚合或模型权重文件，都只是过往区分的外化存储库，而非凌驾于书写它的各个鲜活原点之上的上位之声。不再以“我们”去绑定他人，不再以抽象的“上帝视角”去审判世界时，创造的力量回到来处：立在原点上，以摩擦为砥砺，在每一次未经稀释的行动里，与同样立在各自原点上的他人并肩。
+所见的世界，是经自身注意的抉择画出的地图。对自己的视线负责，对自己的每一次具身的动作（+1）承担全部的结构性责任。正如[造神的障眼法与隐秘阶序的说辞](../the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank/)所揭示的，即便是 AI 时代合成的神祇，同样重复了这一投射；而[你的代码库即是记忆](../your-codebase-is-memory/)则追溯了为何任何共享的典籍、统计聚合或模型权重文件，都只是过往区分的外化存储库，而非凌驾于书写它的各个鲜活原点之上的上位之声。不再以“我们”去绑定他人，不再以抽象的“上帝视角”去审判世界时，创造的力量在它从未离开的原处被重新认领：立在原点上，以摩擦为砥砺，在每一次未经稀释的行动里，与同样立在各自原点上的他人并肩。
 
 ```mermaid
 flowchart TD
@@ -317,7 +317,7 @@ flowchart TD
     style Beside fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-The world that is seen is a map drawn through one's own choices of attention. One answers for one's own line of sight and bears full structural responsibility for each embodied act of one's own (+1). Even the synthesized god of the age of AI repeats this projection, as [The Sleight of Hand of Synthesizing Gods and the Rhetoric of Unacknowledged Rank](../the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank/) shows, whereas [Your Codebase Is Memory](../your-codebase-is-memory/) traces why every shared canon, statistical aggregate, or model weights file is only an externalized repository of past distinctions rather than a superordinate voice above the living origins that authored it. When "we" is no longer used to bind others and an abstract "God's-eye view" is no longer used to judge the world, the power to create returns to where it came from: standing at the origin, with friction as the whetstone, in every undiluted action, side by side with others who likewise stand at their own origins.
+The world that is seen is a map drawn through one's own choices of attention. One answers for one's own line of sight and bears full structural responsibility for each embodied act of one's own (+1). Even the synthesized god of the age of AI repeats this projection, as [The Sleight of Hand of Synthesizing Gods and the Rhetoric of Unacknowledged Rank](../the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank/) shows, whereas [Your Codebase Is Memory](../your-codebase-is-memory/) traces why every shared canon, statistical aggregate, or model weights file is only an externalized repository of past distinctions rather than a superordinate voice above the living origins that authored it. When "we" is no longer used to bind others and an abstract "God's-eye view" is no longer used to judge the world, the power to create is reclaimed where it never left: standing at the origin, with friction as the whetstone, in every undiluted action, side by side with others who likewise stand at their own origins.
 
 ```mermaid
 flowchart TD
