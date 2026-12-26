@@ -1,6 +1,6 @@
 # 翻袋球与魔术戏法 / The Bank Shot and the Magic Trick
 
-*中间的反弹被遮住，寻常的后果就像魔术，冲突是内部模型缺了一环因果 / A hidden bounce makes an ordinary consequence look like magic, and conflict is a link missing from the inner model.*
+*中间的反弹被遮住，寻常的后果就像魔术，令人费解的冲突是内部模型缺了一环因果 / A hidden bounce makes an ordinary consequence look like magic, and baffling conflict is a link missing from the inner model.*
 
 台球桌上，母球与目标球之间的直线常常被挡住。直打不可能，球手就打翻袋：让母球撞向库边，以一个角度反弹到目标。为了算出这条路线，熟练的球手有一个安静的心算办法：想象目标球在库边后面有一个对称的镜像，直接瞄准这个虚拟的投影。
 
@@ -76,9 +76,9 @@ Third-person onlookers who see effortless ease tend to take the absence of visib
 
 Friction between people works the same way. Each person starts from a first-person coordinate system and moves through a landscape of constraints of their own. At an impasse, a social standoff, a family obligation, a creative dilemma, the straight path to the goal is often blocked entirely. To move on, they play a bank shot: they put their effort into an indirect boundary, an awkward pause, a detour in a career, a counterintuitive concession, only to get the rebound that leads to the actual aim.
 
-从另一个身体与心理角度看过去的旁观者，只看到那一杆打在空着的库边上。重建不了对方的几何，就把这个举动判为不理性、恶意或愚蠢。人与人的冲突大多不是对现实的争执，而是没有看到决定对方路线的那些库边与反射角。[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)分析了一个平行的感知陷阱：外部观察者把共享约束之内的稳健导航，误认为能动性的丧失。
+从另一个身体与心理角度看过去的旁观者，只看到那一杆打在空着的库边上。重建不了对方的几何，就把这个举动判为不理性、恶意或愚蠢。人与人的冲突大多不是对现实的争执，而是没有看到对方借以规划路线的那些库边与反射角。[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)分析了一个平行的感知陷阱：外部观察者把共享约束之内的稳健导航，误认为能动性的丧失。
 
-Onlookers seeing it from a different physical and psychological angle see only the stroke at the empty cushion. Unable to reconstruct the other person's geometry, they judge the act irrational, malicious or foolish. Most conflict between people is not a dispute over reality but a failure to see the cushions and angles of reflection that set the other person's path. [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/) analyses a parallel trap of perception: an outside observer taking steady navigation within shared constraints for a loss of agency.
+Onlookers seeing it from a different physical and psychological angle see only the stroke at the empty cushion. Unable to reconstruct the other person's geometry, they judge the act irrational, malicious or foolish. Most conflict between people is not a dispute over reality but a failure to see the cushions and angles of reflection through which the other person charts their path. [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/) analyses a parallel trap of perception: an outside observer taking steady navigation within shared constraints for a loss of agency.
 
 ## 四、 预判的翻袋与后见之明 / 4. The Anticipatory Bank Shot and Hindsight
 
@@ -96,9 +96,9 @@ Treating statistical conclusions as laws guiding reality forgets that the third-
 
 ## 五、 观察持有结果，原因先行一步 / 5. Observation Holds the Effect, the Cause Stays Ahead
 
-这种归因错误的来源，在感知的一个基本条件里：每一次观察到达时都已是结果。观察总站在完成的后果那一边，生成的原因始终先行一步，[前因，后果](../qian-yin-hou-guo/)论证的正是这一点。落到感官上的是终点，球与球的碰撞、球的偏转、已经做出的裁决；承载动量的中间环节，除非有意去追，否则看不见。孤立地遇到一个陌生的结果时，心智会本能地用魔术般的叙事、系统的阴谋或任意的运气去填这个缺口。理解要求重建完整的传递链，找出动量被转向的那些中间表面。
+这种归因错误的来源，在感知的一个基本条件里：每一次观察到达时都已是结果。观察总站在完成的后果那一边，生成的原因始终先行一步，[前因，后果](../qian-yin-hou-guo/)论证的正是这一点。落到感官上的是终点，球与球的碰撞、球的偏转、已经做出的裁决；承载动量的中间环节，除非有意去追，否则看不见。孤立地遇到一个陌生的结果时，止步于可见终点的心智，选择借熟悉的叙事参照去填这个缺口——魔术般的叙事、系统的阴谋或任意的运气。理解要求沿着动量被转向的那些中间表面，追溯这条传递链。
 
-The source of this misattribution lies in a basic condition of perception: every observation arrives already as an effect. Observation always stands on the side of the finished consequence, while the generating cause stays one step ahead, as [Cause Before, Effect After](../qian-yin-hou-guo/) argues. What lands on the senses is the end point, the collision of the balls, the deflection, the verdict already given; the intermediate links that carried the momentum stay unseen unless deliberately traced. Meeting an unfamiliar effect in isolation, the Mind instinctively fills the gap with magical narratives, systemic conspiracies or arbitrary luck. Understanding requires rebuilding the whole chain of transmission, finding the intermediate surfaces where the momentum was redirected.
+The source of this misattribution lies in a basic condition of perception: every observation arrives already as an effect. Observation always stands on the side of the finished consequence, while the generating cause stays one step ahead, as [Cause Before, Effect After](../qian-yin-hou-guo/) argues. What lands on the senses is the end point, the collision of the balls, the deflection, the verdict already given; the intermediate links that carried the momentum stay unseen unless deliberately traced. Meeting an unfamiliar effect in isolation, a Mind that stops at the visible endpoint chooses to fill the gap from familiar narrative references—magical narratives, systemic conspiracies or arbitrary luck. Understanding requires tracing the chain of transmission across the intermediate surfaces where the momentum was redirected.
 
 这条原则从球桌一直延伸到一切宏观现象。从金融市场到文明的制度，宏观结构都是相互作用的微观选择稳定下来的反馈回路，[宏观现象的生成图谱](../the-generative-atlas-of-macroscopic-phenomena/)展示了这一点；推动任何宏观发展的唯一自由变量，是穿过约束而行动的个体选择，[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)确立了这一点。对一个把能动性剥掉的外部观察者来说，地平线看上去是统计的随机或量子的不确定；从第一人称看，这份不确定正是选择、专注的练习与有后果的行动所在的地方。随机与自由是同一件事的两面，一面从外部登记，一面从内部经历。否认自由意志也是一杆翻袋：这个否认本身就是它所否认的自由，[自由意志的自否自由](../the-freedom-of-will-to-deny-itself/)展示了这一点。
 
@@ -110,15 +110,15 @@ This principle extends from the table to every macroscopic phenomenon. From fina
 
 The deeper recognition is not only returning to the first-person stance but seeing that it was never left. Even the deliberate effort to stand in another's place, infer their hidden constraints and imagine their mirror ball takes place within the aperture of one's own awareness. There is no transcendent leap into another awareness and no detached "view from nowhere", as [The Mirage of the Infinite Totality](../the-mirage-of-the-infinite-totality/) shows. Every model of another actor is drawn on the inner canvas of one's own Mind. Each bounce is a step of causality in time, which [Time Is the Irreversible Direction and Discrete Step of Causality](../time-is-causality-not-a-dimension/) treats as an order of steps rather than a dimension.
 
-于是，凡是感到或看到的冲突、误解或不理性，都是自己对现实的内部模型里缺了的一环因果。冲突不是外部地形固有的属性，它是一张不完整的地图带来的认知摩擦。内部的几何里缺了对方动量被转向的那一段库边，对方的路线就显得是一次不可能的、古怪的跳跃，像一场没经过同意就上演的魔术。
+于是，冲突并不作为外部地形的固有属性落在意识之外；它登记在自己的心智之中。即使在清晰的视野里，不同的轨迹仍可能分道扬镳，但每当他人的举动登记为令人费解的冲突、误解或不理性，自己的内部模型里都缺了一环因果——那是一张不完整的地图带来的认知摩擦。内部的几何里缺了对方动量被转向的那一段库边，对方的路线就显得是一次不可能的、古怪的跳跃，像一场没经过同意就上演的魔术。
 
-So whatever registers as conflict, misunderstanding or irrationality is a causal link missing from one's own inner model of reality. Conflict is not a property of the outer terrain; it is the cognitive friction of an incomplete map. When the inner geometry lacks the stretch of cushion where the other person's momentum was redirected, their path looks like an impossible, erratic leap, a magic trick performed without consent.
+So conflict does not sit outside awareness as an intrinsic property of an external terrain; it registers inside one's own Mind. Distinct trajectories can diverge even in clear view, yet whenever another person's act registers as baffling conflict, misunderstanding or irrationality, a causal link is missing from one's own inner model—the cognitive friction of an incomplete map. When the inner geometry lacks the stretch of cushion where the other person's momentum was redirected, their path looks like an impossible, erratic leap, a magic trick performed without consent.
 
 ## 七、 补上那一环 / 7. Tracing the Missing Link
 
-这样一来，第一人称在现实中导航的办法简单得出奇：找出并追上缺了的那一环因果。凡是出现困惑、人与人的摩擦或看似的不可能，现实并没有坏，只是一次中间的反弹从感知里掉了出去。为了补上这个缺口，任何现成的模型、形式理论或外部视角都可以暂时借来用。正如[框架的边界](../the-boundary-of-the-frame/)所分析的，框架与理论的作用正像库边后面那颗想象的镜像球：有用的几何脚手架与局部的坐标系，帮着推出反射角。可脚手架从来不是地形，那一环因果要从第一人称的立场直接看到、住进去、验证过，才有意义与操作的力量。
+这样一来，第一人称在现实中导航的办法简单得出奇：找出并追上缺了的那一环因果。凡是出现困惑、令人费解的人际摩擦或看似的不可能，现实并没有坏，只是一次中间的反弹从感知里掉了出去。为了补上这个缺口，任何现成的模型、形式理论或外部视角都可以暂时借来用。正如[框架的边界](../the-boundary-of-the-frame/)所分析的，框架与理论的作用就像库边后面那颗想象的镜像球：有用的几何脚手架与局部的坐标系，帮着推出反射角。可脚手架从来不是地形，那一环因果要从第一人称的立场直接看到、住进去、验证过，才有意义与操作的力量。
 
-This makes the method of first-person navigation surprisingly simple: find and trace the missing causal link. Wherever confusion, friction between people or apparent impossibility shows up, reality has not broken; an intermediate bounce has dropped out of perception. To close the gap, any existing model, formal theory or outside view can be borrowed for the time being. As [The Boundary of the Frame](../the-boundary-of-the-frame/) analyses, frameworks and theories work exactly like the imagined mirror ball behind the cushion: useful geometric scaffolding and local coordinate systems that help derive the angle of reflection. Yet the scaffolding is never the terrain, and the causal link has to be seen, inhabited and verified directly from the first-person stance to carry meaning and operating power.
+This makes the method of first-person navigation surprisingly simple: find and trace the missing causal link. Wherever confusion, baffling friction between people or apparent impossibility shows up, reality has not broken; an intermediate bounce has dropped out of perception. To close the gap, any existing model, formal theory or outside view can be borrowed for the time being. As [The Boundary of the Frame](../the-boundary-of-the-frame/) analyses, frameworks and theories work like the imagined mirror ball behind the cushion: useful geometric scaffolding and local coordinate systems that help derive the angle of reflection. Yet the scaffolding is never the terrain, and the causal link has to be seen, inhabited and verified directly from the first-person stance to carry meaning and operating power.
 
 所以追上缺了的那一环，从来不是对别人居高临下的施舍，而是自己感知地平线的主动延展。找到那段未被看见的库边，就把新的因果几何并进内部模型，魔术的幻象随之消散，防御性的评判让位给结构上的清晰。这份延展直接丰富了自己活着的经验，拓宽了选择去看的那个世界，开出一条通向更自洽的感知的路。
 
