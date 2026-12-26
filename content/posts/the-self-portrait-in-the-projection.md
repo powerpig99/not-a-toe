@@ -144,7 +144,7 @@ flowchart TD
 
 ## 三、 归因不对称与心智防卫 / 3. Asymmetric Attribution and Cognitive Defense
 
-面对超出预期的分歧时，心智最便捷的防卫手段就是不对称的因果归因。观察者将自身的选择叙述为细腻的感知、结构的洞察与高雅的品味，却将他人相异的反应贬低为生理反射的无脑宣泄。正如[道德语言作为投影](../moral-language-as-projection/)与[共情的投射坍缩](../empathy-as-projection-collapse/)所揭示的，投射以预先包装好的因果脚本取代了与鲜活主体的直接接触。宣称全知地洞悉他人为何产生某种反应，并不会拓展理解；它将他者矮化为卡通式的机械装置，借此护住观察者保留的自我形象，免受真实心智令人不安的摩擦——[道德高地无法替代定位](../the-moral-high-ground-cannot-substitute-for-positioning/)循着同一种封闭投射展开追溯：被看低之感，是将围绕尚未赢得的尊重而起的内部冲突投射到另一颗心智之上。
+面对超出预期的分歧时，一种常见的防卫举动是不对称的因果归因。观察者将自身的选择叙述为细腻的感知、结构的洞察与高雅的品味，却将他人相异的反应贬低为生理反射的无脑宣泄。正如[道德语言作为投影](../moral-language-as-projection/)与[共情的投射坍缩](../empathy-as-projection-collapse/)所揭示的，投射以预先包装好的因果脚本取代了与鲜活主体的直接接触。宣称全知地洞悉他人为何产生某种反应，并不会拓展理解；它将他者矮化为卡通式的机械装置，缓冲了与鲜活心智的即时接触——[道德高地无法替代定位](../the-moral-high-ground-cannot-substitute-for-positioning/)循着同一种封闭投射展开追溯：被看低之感，是将围绕尚未赢得的尊重而起的内部冲突投射到另一颗心智之上。将这种卡通式投射称作隔绝相异心智令人不安之摩擦的屏障，或称作借规避摩擦来维系认知豁免的做法，预设了一个来自无处的视角：换一个视角，这一判断便会倒置——压平另一颗心智并未消除任何摩擦，也未赋予任何豁免，却在当下制造出摩擦更小的印象，同时未解决的摩擦，以及保留的自我形象与鲜活心智之间的落差，随时间不断积聚；而在选择边缘直面相异的感知取向，则会持续减少摩擦，尽管每一步（+1）都会引入新的摩擦。
 
 ```mermaid
 flowchart TD
@@ -156,11 +156,11 @@ flowchart TD
   subgraph S_SHIELD["认知防卫闭环"]
     direction TB
     D_PROJ["预制因果脚本<br/>以标签替代理解"]
-    D_DEFEND["维系认知豁免<br/>规避与鲜活他者的摩擦"]
+    D_DEFEND["接触缓冲与豁免印象<br/>未解决的摩擦随时间积聚"]
   end
   A_SELF -.->|"自我拔高"| D_DEFEND
   A_OTHER --> D_PROJ
-  D_PROJ ==>|"加固隔绝屏障"| D_DEFEND
+  D_PROJ ==>|"强化接触缓冲"| D_DEFEND
   style S_ASYM fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
   style S_SHIELD fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
   style A_SELF fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -169,7 +169,7 @@ flowchart TD
   style D_DEFEND fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-When confronted with divergence that defies expectation, the mind's most convenient defense is asymmetric causal attribution. The observer narrates their own choices as nuanced perception, structural discernment, and refined taste, while dismissing the other's divergent reaction as the mindless discharge of a biological reflex. As mapped in [Moral Language as Projection](../moral-language-as-projection/) and [Empathy as Projection Collapse](../empathy-as-projection-collapse/), projection substitutes a pre-packaged causal script for direct contact with living agency. Claiming to possess omniscient knowledge of why someone else reacts does not expand understanding; it diminishes the other into a cartoon mechanism, shielding the observer's retained self-image from the unsettling friction of real minds—the same closed projection through which [The Moral High Ground Cannot Substitute for Positioning](../the-moral-high-ground-cannot-substitute-for-positioning/) traces perceived condescension as an internal conflict over unearned respect projected onto another mind.
+When confronted with divergence that defies expectation, a familiar defensive move is asymmetric causal attribution. The observer narrates their own choices as nuanced perception, structural discernment, and refined taste, while dismissing the other's divergent reaction as the mindless discharge of a biological reflex. As mapped in [Moral Language as Projection](../moral-language-as-projection/) and [Empathy as Projection Collapse](../empathy-as-projection-collapse/), projection substitutes a pre-packaged causal script for direct contact with living agency. Claiming to possess omniscient knowledge of why someone else reacts does not expand understanding; it diminishes the other into a cartoon mechanism that buffers immediate contact with living minds—the same closed projection through which [The Moral High Ground Cannot Substitute for Positioning](../the-moral-high-ground-cannot-substitute-for-positioning/) traces perceived condescension as an internal conflict over unearned respect projected onto another mind. Calling that cartoon-projection a shield from the unsettling friction of divergent minds, or an evasion of friction that preserves epistemic immunity, presupposes a view from nowhere: shift perspective, and that judgment inverts—flattening another mind removes no friction and grants no immunity, creating an impression of less friction in the moment while unresolved friction and the gap between the retained self-image and living minds accumulate over time, whereas facing divergent sensibilities directly at the choosing edge continuously reduces friction even as each step (+1) introduces new friction.
 
 ```mermaid
 flowchart TD
@@ -181,11 +181,11 @@ flowchart TD
   subgraph S_SHIELD["Cognitive Defense Loop"]
     direction TB
     D_PROJ["Pre-Packaged Causal Script<br/>Substitutes Labels for Understanding"]
-    D_DEFEND["Preserving Epistemic Immunity<br/>Evading Friction with Living Other"]
+    D_DEFEND["Buffered Contact, Impression of Immunity<br/>Unresolved Friction Accumulates Over Time"]
   end
   A_SELF -.->|"Self-Elevation"| D_DEFEND
   A_OTHER --> D_PROJ
-  D_PROJ ==>|"Reinforces Barrier"| D_DEFEND
+  D_PROJ ==>|"Reinforces Contact Buffer"| D_DEFEND
   style S_ASYM fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
   style S_SHIELD fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
   style A_SELF fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc

@@ -2,24 +2,24 @@
 
 *概念无法充饥，将符号等同于代谢实体抹杀了行动者的因果边界。 / Concepts cannot nourish flesh; equating symbols with metabolic entities erases an agent's causal boundary.*
 
-当心智试图理解复杂世界时，抽象是认知不可或缺的减熵工具；然而，当抽象符号被反客为主地当作独立实体时，严重的范畴错误便随之发生。在道德修辞的掩护下，远方的苦难被压缩为扁平的语义记号，却被要求具有与迎面而来的肉身遭遇等同的因果索取力。这种混淆将概念的零摩擦调用，与活体具身不可逆的因果步进及下游随之而来的代谢消耗混为一谈，诱使行动者在符号等价的幻觉中交出自身的生存边界。正如在[未被遭遇之物的账本](../the-ledger-of-the-unencountered/)中所揭示的，未遭遇之物必须由特定的言说者强行搬运才能进入视界，而这种搬运依赖概念对具身遭遇的僭越，将虚构的对称性投射到活生生的存在之上。
+当心智试图理解复杂世界时，抽象是认知不可或缺的减熵工具；然而，当抽象符号被反客为主地当作独立实体时，严重的范畴错误便随之发生。在道德修辞的掩护下，远方的苦难被压缩为扁平的语义记号，却被要求具有与迎面而来的肉身遭遇等同的因果索取力。这种混淆将概念的纸面操作——既不传递热量，也不转移肉身负荷——与活体具身不可逆的因果步进及下游随之而来的代谢消耗混为一谈，诱使行动者在符号等价的幻觉中交出自身的生存边界。正如在[未被遭遇之物的账本](../the-ledger-of-the-unencountered/)中所揭示的，未遭遇之物必须由特定的言说者强行搬运才能进入视界，而这种搬运依赖概念对具身遭遇的僭越，将虚构的对称性投射到活生生的存在之上。
 
-When minds attempt to comprehend a complex world, abstraction serves as an indispensable tool for cognitive entropy reduction; however, when abstract symbols are inverted into entities in their own right, a grave category error takes hold. Shielded by moralized rhetoric, distant suffering is compressed into flat semantic tokens, yet demanded to exert the identical causal claim as an immediate face-to-face bodily encounter. This confusion conflates the frictionless invocation of concepts with the irreversible causal steps of living embodiment and the metabolic expenditure that follows downstream, coaxing agents into surrendering their survival boundaries within an illusion of symbolic equivalence. As demonstrated in [The Ledger of the Unencountered](../the-ledger-of-the-unencountered/), the unencountered must be forcibly carried into view by a specific speaker, and this carrying relies on the usurpation of embodied encounter by the concept, projecting a fictitious symmetry onto living existence.
+When minds attempt to comprehend a complex world, abstraction serves as an indispensable tool for cognitive entropy reduction; however, when abstract symbols are inverted into entities in their own right, a grave category error takes hold. Shielded by moralized rhetoric, distant suffering is compressed into flat semantic tokens, yet demanded to exert the identical causal claim as an immediate face-to-face bodily encounter. This confusion conflates paper-level manipulation of concepts—which transfers neither calories nor somatic load—with the irreversible causal steps of living embodiment and the metabolic expenditure that follows downstream, coaxing agents into surrendering their survival boundaries within an illusion of symbolic equivalence. As demonstrated in [The Ledger of the Unencountered](../the-ledger-of-the-unencountered/), the unencountered must be forcibly carried into view by a specific speaker, and this carrying relies on the usurpation of embodied encounter by the concept, projecting a fictitious symmetry onto living existence.
 
 ## 一、 概念的充饥与苹果的咬痕 / 1. Consuming the Concept and the Bite of the Apple
 
-自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一次活动都是一次区分。具身是这一觉察的某个位点借以在后续离散活动中维系自身递归的痕迹构型，而概念或符号则是为了定向导航所持有的压缩参照痕迹。在符号架构内，概念中的苹果具备详尽的定义属性——球体几何、果糖甜味与膳食纤维——并且能够以近乎为零的边际成本在千百万个心智之间复制。调取一万个苹果的心智意象与调取一个苹果所需的消耗相差无几、微不足道，因为在纸面上，`1 + 1 = 2` 是静态、对称且零成本的同义反复。然而，当饥饿的有机体必须在活生生的切口处维系自身的递归时，全宇宙所有苹果的崇高概念所能提供的热量为零。维系具身需要迈出不可逆的因果一步（`+1`）并留下痕迹，生物能量消耗与摩擦则登记在下游，而非为这一方向奠基：一颗实在的苹果进入消化道，经历咀嚼、胃酸分解与生物化学同化，才能换取一分维系存续的负熵增量。
+自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一次活动都是一次区分。具身是这一觉察的某个位点借以在后续离散活动中维系自身递归的痕迹构型，而概念或符号则是为了定向导航所持有的压缩参照痕迹。在符号架构内，概念中的苹果具备详尽的定义属性——球体几何、果糖甜味与膳食纤维——并且能够在千百万个心智之间复制，既不耗损概念本身，也无需种出第二片果园。将心智意象从一个苹果倍增至一万个，凭记号便可扩展，无需一万次收成，因为在纸面上，`1 + 1 = 2` 是静态、对称且零成本的同义反复。然而，当饥饿的有机体必须在活生生的切口处维系自身的递归时，全宇宙所有苹果的崇高概念所能提供的热量为零。维系具身需要迈出不可逆的因果一步（`+1`）并留下痕迹，生物能量消耗与摩擦则登记在下游，而非为这一方向奠基：一颗实在的苹果进入消化道，经历咀嚼、胃酸分解与生物化学同化，才能换取一分维系存续的负熵增量。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. An embodiment is the trace-configuration through which one locus of that noticing sustains its recursion across further discrete acts, whereas a concept or symbol is a compressed reference trace held to orient navigation. Within a symbolic architecture, the conceptual apple possesses an exhaustive set of defining attributes—spherical geometry, fructose sweetness, and dietary fiber—and can be duplicated across millions of minds at near-zero marginal cost. Retrieving the mental image of ten thousand apples requires virtually the same negligible expenditure as retrieving one, because on paper `1 + 1 = 2` is a static, symmetric, zero-cost tautology. Yet when a starving organism must sustain its recursion at the living edge, the sublime concept of every apple in the universe yields zero calories. Sustaining an embodiment requires an irreversible causal step (`+1`) that leaves a trace, with biological energy expenditure and friction registering downstream rather than grounding that direction: an actual apple entering the digestive tract, undergoing mastication, acid breakdown, and biochemical assimilation to secure a precarious increment of negative entropy.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. An embodiment is the trace-configuration through which one locus of that noticing sustains its recursion across further discrete acts, whereas a concept or symbol is a compressed reference trace held to orient navigation. Within a symbolic architecture, the conceptual apple possesses an exhaustive set of defining attributes—spherical geometry, fructose sweetness, and dietary fiber—and can be copied across millions of minds without depleting the concept or growing a second orchard. Multiplying the mental image from one apple to ten thousand scales by notation without requiring ten thousand harvests, because on paper `1 + 1 = 2` is a static, symmetric, zero-cost tautology. Yet when a starving organism must sustain its recursion at the living edge, the sublime concept of every apple in the universe yields zero calories. Sustaining an embodiment requires an irreversible causal step (`+1`) that leaves a trace, with biological energy expenditure and friction registering downstream rather than grounding that direction: an actual apple entering the digestive tract, undergoing mastication, acid breakdown, and biochemical assimilation to secure a precarious increment of negative entropy.
 
-零成本符号痕迹与不可逆具身 `+1` 之间的这种结构性非对称，在常规道德论辩中遭到了系统性的抹杀。远方的报道与眼前的遭遇同样登记在观察者的第一人称场域之内，但二者沿着正交的痕迹轴线抵达：远方陌生人的痛楚是经由电讯或印刷术编码后抵达的信息序列，属于与概念苹果同级的表征层级，而非直接挤压在局域具身之上。将符号推演误认为因果兑现，是披着道德外衣的图像滞后。要求一个人像响应家门口正在流血的邻人那样，以同等的肉身紧迫感去响应远方的语义记号，无异于勒令饥饿者以纸上写着的果字充饥；当饥肠辘辘的行动者指出概念无法吞咽时，道德说教者反过来指责其对普遍的苹果怀有伦理缺陷。正如在[寄存器的算术](../the-arithmetic-of-the-register/)与[你的代码库即是记忆](../your-codebase-is-memory/)中所阐明的，落盘的外化符号账本或文件痕迹虽能为读取它的活态心智提供定向坐标，记账账本上的对称性却无法替代活体中心自身的不可逆状态跃迁与代谢承担。
+遵循纸面等价（`1 + 1 = 2`）的符号痕迹与不可逆具身 `+1` 之间的这种结构性非对称，在常规道德论辩中遭到了系统性的抹杀。远方的报道与眼前的遭遇同样登记在观察者的第一人称场域之内，但二者沿着正交的痕迹轴线抵达：远方陌生人的痛楚是经由电讯或印刷术编码后抵达的信息序列，属于与概念苹果同级的表征层级，而非直接挤压在局域具身之上。将符号推演误认为因果兑现，是披着道德外衣的图像滞后。要求一个人像响应家门口正在流血的邻人那样，以同等的肉身紧迫感去响应远方的语义记号，无异于勒令饥饿者以纸上写着的果字充饥；当饥肠辘辘的行动者指出概念无法吞咽时，道德说教者反过来指责其对普遍的苹果怀有伦理缺陷。正如在[寄存器的算术](../the-arithmetic-of-the-register/)与[你的代码库即是记忆](../your-codebase-is-memory/)中所阐明的，落盘的外化符号账本或文件痕迹虽能为读取它的活态心智提供定向坐标，记账账本上的对称性却无法替代活体中心自身的不可逆状态跃迁与代谢承担。
 
 ```mermaid
 flowchart TD
-    subgraph S_Concept["概念层：零成本符号痕迹（1 + 1 = 2）"]
+    subgraph S_Concept["概念层：纸面符号痕迹（1 + 1 = 2）"]
         direction TB
         C1["抽象符号：苹果的定义与远方报道"]
-        C2["零摩擦广播：跨副本近乎为零的边际成本"]
+        C2["符号广播：副本凭记号扩展，不传递热量与肉身负荷"]
         C3["符号等价：记号在纸面上被赋予肉身权重"]
     end
     subgraph S_Metabolism["代谢层：不可逆的具身活动（+1）"]
@@ -41,14 +41,14 @@ flowchart TD
     style M3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-This structural asymmetry between a zero-cost symbolic trace and an irreversible embodied `+1` is systematically erased in conventional moral discourse. Both a distant report and an immediate encounter register inside the observer's first-person field, yet they arrive on orthogonal axes of trace: the agony of a distant stranger arrives as an informational sequence encoded by telecommunications or print, belonging to the same representational tier as the conceptual apple rather than pressing directly upon the local embodiment. Mistaking symbolic deduction for causal actualization is Image lag in moral costume. Demanding that an individual respond to a remote semantic token with the same somatic urgency as to a neighbor bleeding on their doorstep is equivalent to commanding a starving human to dine on the written word for fruit; when the famished agent points out that concepts cannot be swallowed, the moralist charges them with an ethical defect regarding universal apples. As demonstrated in [The Arithmetic of the Register](../the-arithmetic-of-the-register/) and [Your Codebase Is Memory](../your-codebase-is-memory/), an externalized symbolic ledger or file trace on disk can orient a living Mind that reads it, yet symmetry on an accounting ledger can never replace the irreversible state transitions and metabolic bearing of the living center itself.
+This structural asymmetry between a symbolic trace governed by paper equivalence (`1 + 1 = 2`) and an irreversible embodied `+1` is systematically erased in conventional moral discourse. Both a distant report and an immediate encounter register inside the observer's first-person field, yet they arrive on orthogonal axes of trace: the agony of a distant stranger arrives as an informational sequence encoded by telecommunications or print, belonging to the same representational tier as the conceptual apple rather than pressing directly upon the local embodiment. Mistaking symbolic deduction for causal actualization is Image lag in moral costume. Demanding that an individual respond to a remote semantic token with the same somatic urgency as to a neighbor bleeding on their doorstep is equivalent to commanding a starving human to dine on the written word for fruit; when the famished agent points out that concepts cannot be swallowed, the moralist charges them with an ethical defect regarding universal apples. As demonstrated in [The Arithmetic of the Register](../the-arithmetic-of-the-register/) and [Your Codebase Is Memory](../your-codebase-is-memory/), an externalized symbolic ledger or file trace on disk can orient a living Mind that reads it, yet symmetry on an accounting ledger can never replace the irreversible state transitions and metabolic bearing of the living center itself.
 
 ```mermaid
 flowchart TD
-    subgraph S_Concept["Conceptual Layer: Zero-Cost Symbolic Trace (1 + 1 = 2)"]
+    subgraph S_Concept["Conceptual Layer: Paper-Level Symbolic Trace (1 + 1 = 2)"]
         direction TB
         C1["Abstract Symbol: Definition of Apple and Distant Reports"]
-        C2["Frictionless Broadcast: Near-Zero Marginal Cost Across Copies"]
+        C2["Symbolic Broadcast: Copies Scale by Notation Without Caloric or Somatic Transfer"]
         C3["Symbolic Equivalence: Tokens Assigned Somatic Weight on Paper"]
     end
     subgraph S_Metabolism["Metabolic Layer: Irreversible Embodied Act (+1)"]
@@ -212,25 +212,25 @@ Examining this horizontal fixation further reveals what is established in [The C
 
 The reason this cognitive conflation remains so persistent in public debate lies in the homogenizing medium of human language. On paper or screens, the phrase describing starving multitudes across an ocean and the phrase naming a neighbor with a broken bone occupy similar typographic space and syllable counts; the symbolic tool flattens the chasm between physical presence and absence into uniform syntax. Because individual minds cannot directly touch entities sprawled across vast geographies, evaluation proceeds upon the flat plane of abstract models, where linguistic parity conceals the disparity between a symbolic trace and an embodied encounter. When this flat syntax is sealed inside a moral category, any analytical clarification that a distant token is not an immediate somatic encounter is scored as callousness, apathy, or moral defect.
 
-这种谴责将两条独立的轴线压缩为一：承认远方的有机体在各自坐标中经历活生生的摩擦，与认识到在此处观察者的直接场域内，他们的困境作为信息记号抵达，二者彼此正交。正如在[强求善意的残暴与范畴反馈的因果遮蔽](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/)中所追踪的，用评价性的道德标签替代未经中介的因果摩擦，会在下定义的一刻安插进一个裁决权威，同时阻尼局域反馈。由于广播普遍共情所需的代谢消耗近乎为零，却能在社会账本上即刻赢得地位，符号言说与具身代价之间的落差便制造出一种结构性套利：言说者凭借零成本记号收割道德权威，而谁将这份未经核实的账本接受为对自身生存缓冲的强制索取权，谁就施行不可逆的因果步进（`+1`）并承担下游支出——有限的工时、肉身体能与不可替代的负熵。正如在[不可还原的观察者](../the-irreducible-observer/)中所确立的，观察者所处的局域立足点无法从因果链条中被切除；具身的责任源于处境中的心智在局域遭遇里押上自身的资源，而非将活生生的血肉献祭在零摩擦抽象概念的祭坛之上。[意识的魔术戏法与推断的非对称性](../the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference/)追踪了平行的拉平手法：套用一条所有命题皆未能满足的演绎证明标准，以此撤去区分肉身同胞与硅基制品的演化与代谢支柱，在权衡中不把同伴的自述看得高于模型输出，从而让无知无觉、不承担生物责任的系统得以被加冕为具备知觉的候选者，并为不受制衡的解释者权威腾出空间。而正如[感知的界限与理解的无限](../the-boundary-of-perception-and-the-infinity-of-understanding/)所确立的，局域化的具身并不保有一个等待被动检视的独立本体；感知的有限边界正是第一人称指向所留下的必要拓扑痕迹，开启了那片未被感知的留白，使心智得以在开放宇宙中践行生成性理解与主权责任。
+这种谴责将两条独立的轴线压缩为一：承认远方的有机体在各自坐标中经历活生生的摩擦，与认识到在此处观察者的直接场域内，他们的困境作为信息记号抵达，二者彼此正交。正如在[强求善意的残暴与范畴反馈的因果遮蔽](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/)中所追踪的，用评价性的道德标签替代未经中介的因果摩擦，会在下定义的一刻安插进一个裁决权威，同时阻尼局域反馈。广播普遍共情本身是一次不可逆的 `+1` 行动，并未消除任何摩擦——将其视作零成本，是在摩擦问题上预设了一个来自无处的视角——但它没有针对所言及的困境押上言说者自身的半分生存缓冲：即时私人敞口受到缓冲，同时言说在社会账本上赢得地位，造成低成本的印象，而防御性维系耗费与未解决的摩擦却在视野之外不断积聚。受缓冲的符号广播与无缓冲的局域押注之间的这道割裂，制造出一种结构性套利：言说者凭借无押注的记号收割道德权威，而谁将这份未经核实的账本接受为对自身生存缓冲的强制索取权，谁就实际投入有限的工时、肉身体能与不可替代的负熵——广播从未承担过的具体 `+1` 支出。正如在[不可还原的观察者](../the-irreducible-observer/)中所确立的，观察者所处的局域立足点无法从因果链条中被切除；具身的责任源于处境中的心智在局域遭遇里押上自身的资源，而非将活生生的血肉献祭在零摩擦抽象概念的祭坛之上。[意识的魔术戏法与推断的非对称性](../the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference/)追踪了平行的拉平手法：套用一条所有命题皆未能满足的演绎证明标准，以此撤去区分肉身同胞与硅基制品的演化与代谢支柱，在权衡中不把同伴的自述看得高于模型输出，从而让无知无觉、不承担生物责任的系统得以被加冕为具备知觉的候选者，并为不受制衡的解释者权威腾出空间。而正如[感知的界限与理解的无限](../the-boundary-of-perception-and-the-infinity-of-understanding/)所确立的，局域化的具身并不保有一个等待被动检视的独立本体；感知的有限边界正是第一人称指向所留下的必要拓扑痕迹，开启了那片未被感知的留白，使心智得以在开放宇宙中践行生成性理解与主权责任。
 
 ```mermaid
 flowchart TD
-    subgraph S_Arbitrage["符号套利：零成本记号换取地位"]
+    subgraph S_Arbitrage["符号套利：无押注记号换取地位"]
         direction TB
         R1["扁平语言：远方困境与局域邻人被渲染为等同"]
-        R2["范畴广播：以近乎零成本分发普遍记号"]
+        R2["范畴广播：受缓冲的 +1 言说伴随未解决摩擦积聚"]
         R3["权威汲取：在社会账本上收割裁判等级"]
     end
     subgraph S_Extraction["代价外部化：耗竭活体负熵"]
         direction TB
         E1["服从索取：接受未经核实的符号负债"]
-        E2["因果透支：不可逆步进（+1）耗费时间、注意力与生命力"]
+        E2["因果透支：无缓冲的 +1 支出耗费时间、注意力与生命力"]
         E3["生存边界侵蚀：生存缓冲在虚幻债务中消解"]
     end
     R1 --> R2 --> R3
     E1 --> E2 --> E3
-    R2 -. "用无成本记号置换肉身负熵" .-> E2
+    R2 -. "用无押注记号置换肉身负熵" .-> E2
     style S_Arbitrage fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Extraction fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style R1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -241,25 +241,25 @@ flowchart TD
     style E3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-That condemnation compresses two independent axes onto one: recognizing that distant organisms undergo lived friction at their own coordinates is orthogonal to recognizing that, within this observer's immediate field, their plight arrives as an informational token. As traced in [Compulsory Kindness and the Obscuration of Categorical Feedback](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/), substituting evaluative moral labels for unmediated causal friction installs an arbitrating authority at the moment of definition while damping local feedback. Because broadcasting universal empathy requires near-zero metabolic expenditure yet scores immediate status on the social ledger, the gap between symbolic utterance and embodied cost creates a structural arbitrage: the speaker harvests moral authority through zero-cost tokens, while whoever accepts the unverified ledger as a binding claim on their own survival buffer enacts the irreversible causal steps (`+1`) and bears the downstream expenditure—finite hours, bodily stamina, and irreplaceable negative entropy. As established in [The Irreducible Observer](../the-irreducible-observer/), the observer's situated standpoint can never be excised from causality; embodied obligation springs from a situated mind staking its own resources within local encounters, not from sacrificing living flesh upon an altar of frictionless abstractions. [The Sleight of Hand of Consciousness and the Asymmetry of Inference](../the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference/) traces the parallel leveling move: applying an unmet standard of deductive proof shared by every claim to drop the evolutionary and metabolic pillars that distinguish living kin from silicon artifacts, weighing a peer's report no higher than a model's output so an unfeeling system that bears no biological liability can be crowned as a candidate for sentience and open room for unchecked interpreter authority. And as [The Boundary of Perception and the Infinity of Understanding](../the-boundary-of-perception-and-the-infinity-of-understanding/) establishes, localized embodiment holds no standalone ontology awaiting passive inspection; the finite boundary of perception is the necessary topological trace of first-person pointing, opening the unperceived void that enables a Mind to exercise generative understanding and sovereign responsibility across an open cosmos.
+That condemnation compresses two independent axes onto one: recognizing that distant organisms undergo lived friction at their own coordinates is orthogonal to recognizing that, within this observer's immediate field, their plight arrives as an informational token. As traced in [Compulsory Kindness and the Obscuration of Categorical Feedback](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/), substituting evaluative moral labels for unmediated causal friction installs an arbitrating authority at the moment of definition while damping local feedback. Broadcasting universal empathy is itself an irreversible `+1` act that removes no friction—treating it as zero-cost presupposes a view from nowhere on friction—yet it stakes none of the speaker's own survival buffer against the plight it names: immediate private exposure stays cushioned while the utterance scores status on the social ledger, creating an impression of low cost even as defensive upkeep and unresolved friction accumulate out of view. That split between buffered symbolic broadcast and unbuffered local staking creates a structural arbitrage: the speaker harvests moral authority through unstaked tokens, while whoever accepts the unverified ledger as a binding claim on their own survival buffer commits concrete `+1` outlays—finite hours, bodily stamina, and irreplaceable negative entropy—that the broadcast never bore. As established in [The Irreducible Observer](../the-irreducible-observer/), the observer's situated standpoint can never be excised from causality; embodied obligation springs from a situated mind staking its own resources within local encounters, not from sacrificing living flesh upon an altar of frictionless abstractions. [The Sleight of Hand of Consciousness and the Asymmetry of Inference](../the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference/) traces the parallel leveling move: applying an unmet standard of deductive proof shared by every claim to drop the evolutionary and metabolic pillars that distinguish living kin from silicon artifacts, weighing a peer's report no higher than a model's output so an unfeeling system that bears no biological liability can be crowned as a candidate for sentience and open room for unchecked interpreter authority. And as [The Boundary of Perception and the Infinity of Understanding](../the-boundary-of-perception-and-the-infinity-of-understanding/) establishes, localized embodiment holds no standalone ontology awaiting passive inspection; the finite boundary of perception is the necessary topological trace of first-person pointing, opening the unperceived void that enables a Mind to exercise generative understanding and sovereign responsibility across an open cosmos.
 
 ```mermaid
 flowchart TD
-    subgraph S_Arbitrage["Symbolic Arbitrage: Zero-Cost Token for Status"]
+    subgraph S_Arbitrage["Symbolic Arbitrage: Unstaked Tokens for Status"]
         direction TB
         R1["Flat Language: Distant Plight and Local Neighbor Rendered Identical"]
-        R2["Categorical Broadcast: Distributing Universal Tokens at Near-Zero Cost"]
+        R2["Categorical Broadcast: Buffered +1 Utterance as Unresolved Friction Accumulates"]
         R3["Authority Extraction: Harvesting Arbiter Rank on the Social Ledger"]
     end
     subgraph S_Extraction["Cost Externalization: Depleting Living Negative Entropy"]
         direction TB
         E1["Compliance Demand: Accepting Unverified Symbolic Liabilities"]
-        E2["Causal Overdraft: Irreversible Steps (+1) Expending Time, Attention, and Vitality"]
+        E2["Causal Overdraft: Unbuffered +1 Outlays Expending Time, Attention, and Vitality"]
         E3["Erosion of Living Boundary: Survival Buffers Dissolved in Phantom Debt"]
     end
     R1 --> R2 --> R3
     E1 --> E2 --> E3
-    R2 -. "Trading Costless Tokens for Somatic Negative Entropy" .-> E2
+    R2 -. "Trading Unstaked Tokens for Somatic Negative Entropy" .-> E2
     style S_Arbitrage fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Extraction fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
     style R1 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
