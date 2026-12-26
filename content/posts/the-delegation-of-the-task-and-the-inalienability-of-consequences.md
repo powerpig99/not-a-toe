@@ -218,7 +218,7 @@ When the downstream consequence is inverted into the primary goal, a counter-pro
 
 When a platform overextends a computational tool into a decision oracle, it mirrors a cognitive posture analyzed by Jean-Paul Sartre in *Being and Nothingness*: self-objectification.
 
-萨特观察了巴黎咖啡馆里的侍者，其程式化、发条装置般的动作演绎着外部社会对该角色的预期。从第一人称视角来看，这种仪式化的表演充当了一种即时缓解张力的机制：行动者将自身当作预设轨道上的被动构件，借此暂时缓解应对开放抉择时的认知摩擦。
+萨特观察了巴黎咖啡馆里的侍者，他以程式化、发条装置般的动作演绎着外部社会对该角色的预期，将自身当作预设轨道上的被动构件。将这种仪式化的表演称作缓解张力、减轻开放抉择时认知摩擦的机制，预设了一个来自无处的视角。换一个视角，这一判断便会倒置：脚本化的自客体化并未消除任何摩擦，也未卸下任何后果；缓冲即时接触，在当下制造出摩擦更小的印象，同时未解决的摩擦与延宕的后果随时间不断积聚；而在选择边缘直面接触面的摩擦，则会持续减少摩擦，尽管每一步（`+1`）都会引入新的摩擦——[因果的不可逆方向与制度症状的生成](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/)追溯了这一倒置。
 
 ```mermaid
 flowchart TD
@@ -226,7 +226,7 @@ flowchart TD
         direction TB
         S1["开放抉择的认知张力（∇L ≠ 0）"] --> S2["角色扮演与程式化表演"]
         S2 --> S3["将自身定义为被动构件（'只是在执行流程'）"]
-        S3 --> S4["决策摩擦的即时缓解"]
+        S3 --> S4["摩擦更小的印象<br/>（未解决的摩擦不断积聚）"]
     end
     subgraph S_FirstPrinciples["跨中心的因果回响：双重反冲"]
         direction TB
@@ -240,13 +240,13 @@ flowchart TD
     style S1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style S2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style S3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style S4 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style S4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style C_Origin fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style B_Client fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style B_Platform fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Sartre observed the waiter in a Parisian café, whose stylized, clockwork movements perform the external social expectations of his role. From a first-person perspective, this ritualized performance functions as an immediate tension-reduction mechanism: the agent treats itself as a passive component along a predetermined track, temporarily relieving the cognitive friction of navigating open-ended choices.
+Sartre observed the waiter in a Parisian café, whose stylized, clockwork movements perform the external social expectations of his role, treating himself as a passive component along a predetermined track. Calling that ritualized performance a tension-reduction mechanism that relieves the cognitive friction of open-ended choices presupposes a view from nowhere. Shift perspective, and that judgment inverts: scripted self-objectification removes no friction and lifts no consequence; buffering immediate contact creates an impression of less friction in the moment while unresolved friction and deferred consequences accumulate over time, whereas facing contact-surface friction directly at the choosing edge continuously reduces friction even as each step (`+1`) introduces new friction—the inversion traced in [The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/).
 
 ```mermaid
 flowchart TD
@@ -254,7 +254,7 @@ flowchart TD
         direction TB
         S1["Cognitive Tension of Open Choice (∇L ≠ 0)"] --> S2["Role-Playing and Scripted Performance"]
         S2 --> S3["Defining Oneself as Passive Component ('Just executing process')"]
-        S3 --> S4["Immediate Relief from Decision Friction"]
+        S3 --> S4["Impression of Less Friction<br/>(Unresolved Friction Accumulates)"]
     end
     subgraph S_FirstPrinciples["Causal Return Across Centers: The Double Recoil"]
         direction TB
@@ -268,7 +268,7 @@ flowchart TD
     style S1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style S2 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style S3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
-    style S4 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
+    style S4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style C_Origin fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style B_Client fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
     style B_Platform fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc

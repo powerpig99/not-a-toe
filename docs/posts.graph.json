@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T00:11:05.386Z",
+    "generated_at": "2026-12-26T00:22:11.230Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -298,7 +298,7 @@
       "content/posts/the-coordinators-category-error.md": "e9b3a488df1b",
       "content/posts/the-cut-moves-but-never-vanishes.md": "f97aba41465a",
       "content/posts/the-defining-seat.md": "da67e82244e3",
-      "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "e25eac76db38",
+      "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "befc54386cb5",
       "content/posts/the-density-of-judgment.md": "92dc085cc6e7",
       "content/posts/the-descent-that-doesnt-know-where-its-going.md": "1886c3b32d27",
       "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md": "7bf429a5fada",
@@ -555,10 +555,10 @@
     },
     "stats": {
       "posts": 520,
-      "edges": 16802,
-      "unique_directed": 8275,
+      "edges": 16804,
+      "unique_directed": 8276,
       "missing_targets": 0,
-      "one_way": 2113,
+      "one_way": 2114,
       "isolated": 0,
       "posts_with_outbound": 520,
       "book_pages": 24,
@@ -710,15 +710,15 @@
       "out_degree": 38
     },
     {
+      "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "out_degree": 37
+    },
+    {
       "slug": "complexity-obscures-emergence-as-the-act-of-mind",
       "out_degree": 36
     },
     {
       "slug": "not-a-theory-of-everything",
-      "out_degree": 36
-    },
-    {
-      "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "out_degree": 36
     },
     {
@@ -9085,9 +9085,9 @@
       "slug": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "path": "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md",
       "title": "任务的移交与后果的不可让渡 / The Delegation of the Task and the Inalienability of Consequences",
-      "hash": "e25eac76db38",
+      "hash": "befc54386cb5",
       "in_degree": 46,
-      "out_degree": 36,
+      "out_degree": 37,
       "links_out": [
         "the-summary-first-reversal-and-the-command-of-yields",
         "the-insider-presumption-and-the-causal-inversion-of-reactive-containment",
@@ -9105,6 +9105,7 @@
         "the-scaffolding-we-forget",
         "the-illusion-of-the-unmediated",
         "silicon-oracles-and-the-asymmetry-of-consequence",
+        "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "the-model-never-becomes-a-second-edge",
         "one-cannot-escape-ones-own-mind",
@@ -10934,7 +10935,7 @@
       "path": "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md",
       "title": "因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms",
       "hash": "c6f215e89fa8",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 17,
       "links_out": [
         "what-works-is-the-belief",
@@ -73785,6 +73786,18 @@
       "to": "silicon-oracles-and-the-asymmetry-of-consequence",
       "rel": "points_to",
       "label": "Silicon Oracles and the Asymmetry of Consequence"
+    },
+    {
+      "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "因果的不可逆方向与制度症状的生成"
+    },
+    {
+      "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+      "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "rel": "points_to",
+      "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
     },
     {
       "from": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
