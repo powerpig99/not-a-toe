@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T22:34:11.792Z",
+    "generated_at": "2026-12-26T23:14:37.405Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -181,7 +181,7 @@
       "content/posts/no-outside-scorekeeper.md": "5b5f33da42df",
       "content/posts/no-system-can-be-kept-closed.md": "531cdff11937",
       "content/posts/nobody-has-seen-anything-yet.md": "0592ffe11198",
-      "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md": "364e8a906439",
+      "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md": "5925a4a86c2e",
       "content/posts/not-a-theory-of-everything.md": "5795d76570b4",
       "content/posts/not-a-toe-rewrite.md": "57043c166b2d",
       "content/posts/not-predicting-is-predicting-without-awareness.md": "dfeec5ee33c1",
@@ -379,7 +379,7 @@
       "content/posts/the-limitation-is-doing-work.md": "b56857be2204",
       "content/posts/the-living-context.md": "0ca8411e4f09",
       "content/posts/the-local-shield-and-the-residual-lag.md": "b33c687e8d6e",
-      "content/posts/the-local-trap-of-technological-change.md": "05cdabe9b869",
+      "content/posts/the-local-trap-of-technological-change.md": "f3a5b6b94b3c",
       "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "7f5fbe6fa6ec",
       "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "314147b93ff0",
       "content/posts/the-loop-accelerates.md": "e148a32baf20",
@@ -557,10 +557,10 @@
     },
     "stats": {
       "posts": 522,
-      "edges": 16876,
-      "unique_directed": 8312,
+      "edges": 16878,
+      "unique_directed": 8313,
       "missing_targets": 0,
-      "one_way": 2134,
+      "one_way": 2133,
       "isolated": 0,
       "posts_with_outbound": 522,
       "book_pages": 24,
@@ -3421,7 +3421,7 @@
       "path": "content/posts/exponentials-at-relative-speeds.md",
       "title": "相对速度的指数 / Exponentials at Relative Speeds",
       "hash": "7e95f7a25c6f",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 18,
       "links_out": [
         "the-closed-loop-of-representation",
@@ -5685,7 +5685,7 @@
       "slug": "non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future",
       "path": "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md",
       "title": "一个可能的全自动交通未来的非定论预测 / Non-Definitive Forecast of a Possible Fully Autonomous Transportation Future",
-      "hash": "364e8a906439",
+      "hash": "5925a4a86c2e",
       "in_degree": 7,
       "out_degree": 8,
       "links_out": [
@@ -11193,9 +11193,9 @@
       "slug": "the-local-trap-of-technological-change",
       "path": "content/posts/the-local-trap-of-technological-change.md",
       "title": "技术变革的局部陷阱 / The Local Trap of Technological Change",
-      "hash": "05cdabe9b869",
+      "hash": "f3a5b6b94b3c",
       "in_degree": 9,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "the-average-is-residue-not-the-engine",
         "technology-is-residual-of-human-compounding",
@@ -11203,6 +11203,7 @@
         "the-illusion-of-free-intelligence",
         "deceleration-is-the-drag-felt-when-accelerating",
         "accelerating-replacement-and-image-lag",
+        "exponentials-at-relative-speeds",
         "non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future"
       ]
     },
@@ -87753,6 +87754,12 @@
     },
     {
       "from": "the-local-trap-of-technological-change",
+      "to": "exponentials-at-relative-speeds",
+      "rel": "points_to",
+      "label": "相对速度的指数"
+    },
+    {
+      "from": "the-local-trap-of-technological-change",
       "to": "non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future",
       "rel": "points_to",
       "label": "一个可能的全自动交通未来的非定论预测"
@@ -87762,6 +87769,12 @@
       "to": "accelerating-replacement-and-image-lag",
       "rel": "points_to",
       "label": "Accelerating Replacement and Image Lag"
+    },
+    {
+      "from": "the-local-trap-of-technological-change",
+      "to": "exponentials-at-relative-speeds",
+      "rel": "points_to",
+      "label": "Exponentials at Relative Speeds"
     },
     {
       "from": "the-local-trap-of-technological-change",

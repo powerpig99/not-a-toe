@@ -108,9 +108,9 @@ The deepest shift on the consumer side is the move from owning a physical asset 
 
 Human-driven ride-hailing introduced on-demand dispatch, yet because driver compensation accounts for 60% to 75% of the fare, it remains locked at a price floor of $2.00 to $3.50 or more per mile. At that threshold, ride-hailing serves as a discretionary convenience rather than a structural replacement for owning a car.
 
-自动驾驶电动车队将运营成本压缩至电力、算力开销、硬件摊销与日常车队维护的边际支出，预计约为每车英里 0.25 至 0.50 美元。到达这一成本门槛时，经济激励便发生倒转：按需的私人出行，变得明显比购买、投保、保养并停放一辆入门级私家车更便宜。这次倒转让更广泛的全球人口在无需前期资本、信用审查或驾照的情况下，获得私人车辆出行的全部效用。[关闭选择权的代价](../the-price-of-closing-optionality/)阐明了这种松绑的机理：把一件数吨重、持续贬值的资产锚定在自家车道上，是为了对冲偶尔需要司机时的需求而占压资本与物理空间，从而关闭了财务与空间上的选择权；而按需响应的公用服务则在每次行程结束时即刻结清，不留下任何残余拖累。
+自动驾驶电动车队将运营成本压缩至电力、算力开销、硬件摊销与日常车队维护的边际支出，预计约为每车英里 0.25 至 0.50 美元。到达这一成本门槛时，经济激励便发生倒转：按需的私人出行，变得明显比购买、投保、保养并停放一辆入门级私家车更便宜。这次倒转让更广泛的全球人口在无需前期资本、信用审查或驾照的情况下，获得私人车辆出行的全部效用。[关闭选择权的代价](../the-price-of-closing-optionality/)阐明了这种松绑的机理：把一件数吨重、持续贬值的资产锚定在自家车道上，是在司机成本约束下，为了对冲偶尔的出行需求而占压资本与物理空间，从而关闭了财务与空间上的选择权；而按需响应的公用服务则在每次行程结束时即刻结清，不留下任何残余拖累。
 
-Autonomous electric fleets compress operating costs toward the marginal expense of electricity, compute, hardware amortization, and routine fleet maintenance, projected at roughly $0.25 to $0.50 per vehicle-mile. At that cost threshold, the economic incentive inverts: on-demand private transport becomes markedly cheaper than owning, insuring, maintaining, and parking an entry-level personal car. This inversion grants a far wider global population the full utility of private vehicular movement without upfront capital, credit checks, or a driver's license. [The Price of Closing Optionality](../the-price-of-closing-optionality/) clarifies the nature of this release: anchoring a multi-ton depreciating asset in a driveway ties up capital and physical space to hedge against the occasional need for a driver, closing financial and spatial optionality, whereas an on-demand utility clears each trip cleanly without residual drag.
+Autonomous electric fleets compress operating costs toward the marginal expense of electricity, compute, hardware amortization, and routine fleet maintenance, projected at roughly $0.25 to $0.50 per vehicle-mile. At that cost threshold, the economic incentive inverts: on-demand private transport becomes markedly cheaper than owning, insuring, maintaining, and parking an entry-level personal car. This inversion grants a far wider global population the full utility of private vehicular movement without upfront capital, credit checks, or a driver's license. [The Price of Closing Optionality](../the-price-of-closing-optionality/) clarifies the nature of this release: anchoring a multi-ton depreciating asset in a driveway ties up capital and physical space to hedge against the occasional need for transport under the driver-cost constraint, closing financial and spatial optionality, whereas an on-demand utility clears each trip cleanly without residual drag.
 
 ## 三、 数量级的市场扩张 / 3. Order-of-Magnitude Market Expansion
 
@@ -124,7 +124,7 @@ This expansion compounds across three interlocking dimensions. First, asset util
 
 通过从售卖持续贬值的钢铁盒子转向调度数以万亿计的高频出行里程，整个可服务市场比旧汽车产业扩大了一个数量级。[技术变革的局部陷阱](../the-local-trap-of-technological-change/)诊断了金融观察者为何屡屡漏看这十倍的规模：线性分析师用旧容器的单位销量去衡量新兴的前沿，因而看不见在旧约束下无从存在的新需求正如何复利式地激活。
 
-By shifting from selling depreciating steel boxes to orchestrating trillions of high-frequency transport miles, the total addressable market expands by an order of magnitude beyond the legacy car industry. [The Local Trap of Technological Change](../the-local-trap-of-technological-change/) diagnoses why financial observers routinely miss this tenfold scale: linear analysts measure the emerging frontier in the unit volume of the old container, remaining blind to the compounding activation of demand that could not exist under the prior constraint.
+By shifting from selling depreciating steel boxes to dispatching trillions of high-frequency transport miles, the total addressable market expands by an order of magnitude beyond the legacy car industry. [The Local Trap of Technological Change](../the-local-trap-of-technological-change/) diagnoses why financial observers routinely miss this tenfold scale: linear analysts measure the emerging frontier in the unit volume of the old container, remaining blind to the compounding activation of demand that could not exist under the prior constraint.
 
 ## 四、 从硬件装配到软件公用事业的财务蜕变 / 4. Financial Metamorphosis from Hardware Assembly to Software Utility
 
@@ -142,9 +142,9 @@ Traditional discounted cash flow models struggle to register this transition bec
 
 ## 五、 无摩擦空间协调的涌现 / 5. The Emergence of Frictionless Spatial Coordination
 
-沿着这份预测追溯下去，未来的交通形态不会只是个人消费者在同一个产权牢笼里把内燃机换成电池组。它的轮廓生成于一种按需响应的智能出行公用事业：它拆除资本门槛，向不开车的人群敞开移动自由，解锁潜在的出行需求，并将行业的经济重心从低利润的硬件制造，移向一个由软件驱动、规模大一个数量级的高利润生态。
+沿着这份预测追溯下去，未来的交通形态不会是个人消费者在同一个产权牢笼里把内燃机换成电池组。它的轮廓生成于一种按需响应的自动驾驶出行公用事业：它拆除资本门槛，向不开车的人群敞开移动自由，解锁潜在的出行需求，并将行业的经济重心从低利润的硬件制造，移向一个由软件驱动、规模大一个数量级的高利润生态。
 
-Traced along this forecast, the future of transportation will not consist of individual consumers merely trading combustion engines for battery packs inside the same ownership cage. Its shape emerges from an on-demand, intelligent mobility utility that removes capital barriers, opens movement to non-drivers, unlocks latent travel demand, and shifts the industry's economic center of gravity from low-margin hardware manufacturing to a high-margin, software-driven ecosystem an order of magnitude larger.
+Traced along this forecast, the future of transportation will not consist of individual consumers trading combustion engines for battery packs inside the same ownership cage. Its shape emerges from an on-demand, autonomous mobility utility that removes capital barriers, opens movement to non-drivers, unlocks latent travel demand, and shifts the industry's economic center of gravity from low-margin hardware manufacturing to a high-margin, software-driven ecosystem an order of magnitude larger.
 
 至关重要的是，这一转变不需要任何中央政令或自上而下的强制推行。它之所以展开，是因为数以百万计的个体自由选择了更顺畅、更便宜的点到点服务，而不再背负拥有并亲自驾驶一件闲置资产的财务与认知摩擦——这恰恰印证了为什么[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)始终是结构性普及的真正引擎。[开放即一致](../openness-is-consistency/)则在认识论层面为这一结论落了锚：每当人们强行让某个有限的历史折中——无论是市政公交时刻表、车道上的私家车资产，还是按单位销量计价的估值模型——充当人类移动的永久地基时，不一致便随之产生。一旦看清旧的技术边界只是临时的脚手架并将其放下，交通便不再是一本记录强制折中的僵硬账本，而化作一片敞开、连续的地面，任由人的在场与抉择在其上展开。
 
