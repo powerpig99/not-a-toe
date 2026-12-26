@@ -1231,8 +1231,20 @@ def compute_remaining_unvisited() -> int:
     wave_path = ROOT / "work" / "wave.md"
     visited: set[str] = set()
     if wave_path.is_file():
-        for m in re.finditer(r"^-\s+(?:\[[^\]]*\]\s+)?`([^`]+)`", wave_path.read_text(encoding="utf-8"), flags=re.MULTILINE):
-            visited.add(m.group(1).strip())
+        in_batch_or_visited = False
+        for line in wave_path.read_text(encoding="utf-8").splitlines():
+            if line.startswith("## "):
+                in_batch_or_visited = bool(
+                    re.match(r"^##\s+(?:Deep Sleep Batch\s+\d+|Visited)\b", line)
+                )
+                continue
+            m = re.match(r"^-\s+(?:\[[^\]]*\]\s+)?`([^`]+)`", line)
+            if not m:
+                continue
+            slug = m.group(1).strip()
+            if slug.startswith("_book:") and not in_batch_or_visited:
+                continue
+            visited.add(slug)
     all_posts, book_surfaces = valid_corpus_targets()
     unvisited_posts = len(all_posts - visited)
     unvisited_book = len(book_surfaces - visited)
@@ -1902,6 +1914,17 @@ def clean_sleep(dry_run: bool = False) -> int:
                 if round_dir.is_dir() and not round_dir.is_symlink() and round_dir.name not in eligible_names:
                     eligible_names.append(round_dir.name)
 
+    for bs in sorted(checked_book_surfaces):
+        if bs in active_or_hold_slugs:
+            skipped_wave_slugs.append(bs)
+            continue
+        book_path = ROOT / "content" / "book" / f"{bs[6:]}.md"
+        if book_path.is_file():
+            if bs not in eligible_names:
+                eligible_names.append(bs)
+        else:
+            skipped_wave_slugs.append(bs)
+
     for slug in checked_slugs:
         if slug in active_or_hold_slugs:
             skipped_wave_slugs.append(slug)
@@ -1954,7 +1977,7 @@ def clean_sleep(dry_run: bool = False) -> int:
                 eligible_names.append(name)
 
     unsettled_recaps = find_unsettled_recap_logs(work_root / "_logs")
-    if (checked_slugs or checked_specials or orphan_slugs or waking_slugs) and not unsettled_recaps:
+    if (checked_slugs or checked_specials or checked_book_surfaces or orphan_slugs or waking_slugs) and not unsettled_recaps:
         if "_logs" not in eligible_names:
             eligible_names.append("_logs")
 

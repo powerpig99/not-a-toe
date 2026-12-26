@@ -41,8 +41,13 @@ import subprocess
 ROOT = Path(WORKSPACES[0]) if "WORKSPACES" in globals() and WORKSPACES else Path.cwd()
 SITE_BASE = "https://powerpig99.github.io/not-a-toe"
 POST_SLUG_PAT = r"[A-Za-z0-9][A-Za-z0-9_-]*"
+BOOK_SURFACE_PAT = r"_book:[a-z0-9-]+"
 ORIGIN_TOKEN_RE = re.compile(rf"({POST_SLUG_PAT})@([0-9a-fA-F]{{7,40}})\b")
 RESTATER_SLUG_RE = re.compile(rf"({POST_SLUG_PAT}):\d+")
+RESTATER_ENTRY_RE = re.compile(
+    rf"(?<![A-Za-z0-9_-])`?({POST_SLUG_PAT}:(?:\d+(?:\s*[-–]\s*\d+)?)(?:\s*,\s*\d+(?:\s*[-–]\s*\d+)?)*)`?(\s*\(\s*new_claim\s*\))?"
+)
+SIGNOFF_META_PREFIX_PAT = r"(?:VERDICT:|SUMMARY:|DRAFTER:|HANDOFF_CONFIRMED:|TRANSLATOR:|STYLIST:|CRITIC:)"
 VERDICT_LINE_RE = re.compile(
     r"^VERDICT:\s*(DELTA\s*\(\s*(?:terminal|propagates(?:\s*:\s*core)?)\s*\)|NO_DELTA)\s*\|\s*RESTATERS:\s*([^\n]+)$",
     flags=re.MULTILINE,
@@ -471,7 +476,10 @@ def compute_stage3_paths(
     *,
     root: Path = ROOT,
 ) -> list[str]:
-    batch_targets = {f"content/posts/{slug}.md" for slug in delta_slugs} | {"docs/posts.graph.json"}
+    batch_targets = {
+        (f"content/book/{slug[6:]}.md" if slug.startswith("_book:") else f"content/posts/{slug}.md")
+        for slug in delta_slugs
+    } | {"docs/posts.graph.json"}
     out_of_scope_targets = sorted(p for p in batch_targets if not is_in_stage3_scope(p))
     if out_of_scope_targets:
         raise RuntimeError("Stage 3 target(s) outside strict scope: " + ", ".join(out_of_scope_targets))
@@ -641,6 +649,12 @@ def is_sleep_wave_complete(wave_text: str) -> bool:
         for it in lyr["items"]:
             if not it["checked"] or it["hold"]:
                 return False
+    _, sections = parse_wave_sections(wave_text)
+    for heading, body in sections:
+        if heading.startswith("## Sleep Book Sync"):
+            for line in body:
+                if re.match(r"^-\s+\[(?:\s|HOLD[^\]]*)\]\s+", line):
+                    return False
     return True
 
 
@@ -1050,12 +1064,73 @@ def _resolve_layer_notes_path(
     return root / "work" / slug / "notes.md"
 
 
-def parse_restater_slugs_from_notes(
+def _parse_locator_lines(loc: str) -> set[int]:
+    """Expand `slug:L1,L2-L3` locator into 1-based pre-layer line numbers."""
+    if ":" not in loc:
+        return set()
+    spec = loc.split(":", 1)[1]
+    lines: set[int] = set()
+    for part in spec.split(","):
+        part = part.strip()
+        m = re.match(r"^(\d+)(?:\s*[-–]\s*(\d+))?$", part)
+        if not m:
+            return set()
+        start = int(m.group(1))
+        end = int(m.group(2)) if m.group(2) else start
+        if end < start or (end - start) > 500:
+            return set()
+        lines.update(range(start, end + 1))
+    return lines
+
+
+def _commit_modified_old_lines(
+    commit_sha: str,
+    rel_path: str,
+    *,
+    root: Path = ROOT,
+) -> tuple[set[int], set[int]]:
+    """Return (modified_old_lines, blank_old_lines) for `rel_path` in `commit_sha`."""
+    sha = str(commit_sha or "").strip().lower()
+    if not re.fullmatch(r"[0-9a-f]{7,40}", sha):
+        return set(), set()
+    diff_proc = subprocess.run(
+        ["git", "-C", str(root), "diff", "-U0", f"{sha}^", sha, "--", rel_path],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if diff_proc.returncode != 0:
+        return set(), set()
+    changed: set[int] = set()
+    for o_start, o_cnt in re.findall(
+        r"^@@ -(\d+)(?:,(\d+))? \+\d+(?:,\d+)? @@", diff_proc.stdout, flags=re.MULTILINE
+    ):
+        s = int(o_start)
+        c = int(o_cnt) if o_cnt else 1
+        if c == 0:
+            changed.add(s)
+        else:
+            changed.update(range(s, s + c))
+    blank_lines: set[int] = set()
+    blob_proc = subprocess.run(
+        ["git", "-C", str(root), "show", f"{sha}^:{rel_path}"],
+        capture_output=True,
+        check=False,
+    )
+    if blob_proc.returncode == 0 and blob_proc.stdout:
+        for idx, ln in enumerate(blob_proc.stdout.decode("utf-8", errors="replace").splitlines(), 1):
+            if not ln.strip():
+                blank_lines.add(idx)
+    return changed, blank_lines
+
+
+def parse_restater_entries_from_notes(
     slug: str,
     *,
     src_layer_tag: str | None = None,
     root: Path = ROOT,
-) -> list[str]:
+) -> list[dict]:
+    """Parse structured `(slug, loc, lines, is_new_claim)` entries from `VERDICT: ... | RESTATERS:`."""
     notes_path = _resolve_layer_notes_path(slug, src_layer_tag=src_layer_tag, root=root)
     if not notes_path.is_file():
         return []
@@ -1064,12 +1139,38 @@ def parse_restater_slugs_from_notes(
     if not matches:
         return []
     restaters_raw = matches[-1].group(2).strip()
-    if restaters_raw.lower() == "none":
+    if restaters_raw.lower() in ("none", "`none`"):
         return []
+    entries: list[dict] = []
+    seen_locs: set[str] = set()
+    for m in RESTATER_ENTRY_RE.finditer(restaters_raw):
+        loc_clean = re.sub(r"\s+", "", m.group(1))
+        if loc_clean in seen_locs:
+            continue
+        seen_locs.add(loc_clean)
+        r_slug = loc_clean.split(":", 1)[0].removesuffix(".md")
+        entries.append(
+            {
+                "slug": r_slug,
+                "loc": loc_clean,
+                "lines": _parse_locator_lines(loc_clean),
+                "is_new_claim": bool(m.group(2)),
+            }
+        )
+    return entries
+
+
+def parse_restater_slugs_from_notes(
+    slug: str,
+    *,
+    src_layer_tag: str | None = None,
+    root: Path = ROOT,
+) -> list[str]:
+    entries = parse_restater_entries_from_notes(slug, src_layer_tag=src_layer_tag, root=root)
     found: list[str] = []
     seen: set[str] = set()
-    for m in RESTATER_SLUG_RE.finditer(restaters_raw):
-        s = m.group(1)
+    for ent in entries:
+        s = ent["slug"]
         if s not in seen:
             seen.add(s)
             found.append(s)
@@ -1080,22 +1181,90 @@ def compute_next_layer(
     propagating: list[dict],
     graph_maps: dict,
     evaluated: set[tuple[str, str]],
+    *,
+    same_layer_deltas: dict[str, dict] | None = None,
+    root: Path = ROOT,
+    skipped_out: list[str] | None = None,
 ) -> list[dict]:
-    """Compute canonical Lk pairs per docs/wave-refinement-plan.md §4.2 step 4."""
+    """Compute canonical Lk pairs per docs/wave-refinement-plan.md §4.2 step 4.
+
+    Option 2A strict-AND same-layer sibling co-movement filter:
+    For non-core `DELTA (propagates)` parent `p`, skip restater `u` iff ALL FIVE hold:
+      1. `u` shipped `DELTA` in the same layer commit `p_sha`;
+      2. `p` and `u` shared at least one active `Prior` token in this layer;
+      3. none of `p`'s `RESTATERS:` entries for `u` carries `(new_claim)`;
+      4. `git diff -U0 <p_sha>^ <p_sha> -- content/posts/<u>.md` confirms every
+         non-blank pre-layer line cited in `RESTATERS:` was already modified in `p_sha`;
+      5. `p` did not move its core cut (`propagates_core` is False).
+    """
     priors_by_u: dict[str, list[str]] = {}
     all_posts = graph_maps["all_posts"]
+    diff_cache: dict[tuple[str, str], tuple[set[int], set[int]]] = {}
+
     for p_info in propagating:
         p = p_info["slug"]
         p_sha = p_info["commit_sha"]
         prior_tok = f"{p}@{p_sha}"
+        p_priors = {str(x).lower() for x in (p_info.get("priors") or []) if x}
         if p_info.get("propagates_core"):
             candidates = set(graph_maps["links_out"].get(p, [])) | set(graph_maps["links_in"].get(p, []))
-        else:
-            candidates = {s for s in p_info.get("restater_slugs", []) if s in all_posts}
-        for u in sorted(candidates):
-            if u == p or u not in all_posts:
+            for u in sorted(candidates):
+                if u == p or u not in all_posts:
+                    continue
+                if (u, prior_tok) in evaluated:
+                    continue
+                priors_by_u.setdefault(u, [])
+                if prior_tok not in priors_by_u[u]:
+                    priors_by_u[u].append(prior_tok)
+            continue
+
+        entries = p_info.get("restater_entries")
+        if entries is None:
+            entries = [
+                {"slug": s, "loc": s, "lines": set(), "is_new_claim": False}
+                for s in p_info.get("restater_slugs", [])
+            ]
+        by_u: dict[str, dict] = {}
+        for ent in entries:
+            u = ent.get("slug", "")
+            if not u or u == p or u not in all_posts:
                 continue
+            bucket = by_u.setdefault(u, {"lines": set(), "has_new_claim": False, "has_unparsed_loc": False})
+            ent_lines = set(ent.get("lines") or set())
+            if ent_lines:
+                bucket["lines"].update(ent_lines)
+            else:
+                bucket["has_unparsed_loc"] = True
+            if ent.get("is_new_claim"):
+                bucket["has_new_claim"] = True
+
+        for u in sorted(by_u.keys()):
             if (u, prior_tok) in evaluated:
+                continue
+            meta = by_u[u]
+            sib_info = (same_layer_deltas or {}).get(u)
+            skip_co_moving = False
+            if (
+                sib_info
+                and str(sib_info.get("commit_sha") or "").lower() == str(p_sha or "").lower()
+                and not meta["has_new_claim"]
+                and not meta["has_unparsed_loc"]
+                and meta["lines"]
+            ):
+                u_priors = {str(x).lower() for x in (sib_info.get("priors") or []) if x}
+                if p_priors and u_priors and (p_priors & u_priors):
+                    cache_key = (str(p_sha).lower(), u)
+                    if cache_key not in diff_cache:
+                        diff_cache[cache_key] = _commit_modified_old_lines(
+                            p_sha, f"content/posts/{u}.md", root=root
+                        )
+                    changed_old, blank_old = diff_cache[cache_key]
+                    cited_nonblank = meta["lines"] - blank_old
+                    if cited_nonblank and cited_nonblank.issubset(changed_old):
+                        skip_co_moving = True
+            if skip_co_moving:
+                if skipped_out is not None:
+                    skipped_out.append(f"{u}<-{p}@{p_sha}")
                 continue
             priors_by_u.setdefault(u, [])
             if prior_tok not in priors_by_u[u]:
@@ -1106,6 +1275,120 @@ def compute_next_layer(
         key=lambda u: (-graph_maps["out_degree"].get(u, 0), u),
     )
     return [{"slug": u, "priors": priors_by_u[u]} for u in ordered_u]
+
+
+def _is_noop_todo_line(line: str) -> bool:
+    stripped = line.strip()
+    if not stripped or re.match(rf"^{SIGNOFF_META_PREFIX_PAT}", stripped):
+        return True
+    body = re.sub(r"^(?:[-*]\s+)?(?:\[\s*[xX]?\s*\]\s+)?", "", stripped).strip("*_`() \t")
+    if not body:
+        return True
+    if re.match(
+        r"^(?:none|n/?a|no\s+(?:new\s+|cross-node\s+|out-of-file\s+)?items?(?:\s+to\s+(?:add|report|record))?|nothing(?:\s+to\s+(?:add|report|record))?)(?:\s*[.:—–\-;(].*)?$",
+        body,
+        flags=re.IGNORECASE,
+    ):
+        return True
+    if re.search(
+        r"\b(?:already\s+(?:resolved|fixed|settled|covered|updated|addressed)|no\s+further\s+action|can\s+be\s+(?:closed|pruned|removed|cleared))\b",
+        body,
+        flags=re.IGNORECASE,
+    ) and not re.search(
+        r"\b(?:still|remaining|open\s+defect|unfinished|needs?\s+(?:fix|update|edit))\b",
+        body,
+        flags=re.IGNORECASE,
+    ):
+        return True
+    return False
+
+
+def parse_sleep_book_sync_from_wave(wave_text: str) -> list[dict]:
+    """Return `[{slug, checked, hold}]` items under `## Sleep Book Sync` in `work/wave.md`."""
+    _, sections = parse_wave_sections(wave_text)
+    items: list[dict] = []
+    for heading, body in sections:
+        if not heading.startswith("## Sleep Book Sync"):
+            continue
+        for line in body:
+            m = re.match(rf"^-\s+\[([ xX]|HOLD[^\]]*)\]\s+`({BOOK_SURFACE_PAT})`", line)
+            if not m:
+                continue
+            status = m.group(1)
+            items.append(
+                {
+                    "slug": m.group(2),
+                    "checked": status.lower() == "x",
+                    "hold": status.startswith("HOLD"),
+                }
+            )
+    return items
+
+
+def collect_sleep_book_todos(*, root: Path = ROOT) -> dict[str, list[str]]:
+    """Scan completed wave `work/*/notes.md` `### For work/todo.md` blocks for `_book:<name>` items."""
+    work_root = root / "work"
+    book_dir = root / "content" / "book"
+    if not work_root.is_dir() or not book_dir.is_dir():
+        return {}
+    valid_books = {f"_book:{p.stem}" for p in book_dir.glob("*.md") if p.is_file()}
+    wave_path = work_root / "wave.md"
+    wave_text = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
+    checked_books = {
+        it["slug"] for it in parse_sleep_book_sync_from_wave(wave_text) if it["checked"] or it["hold"]
+    }
+
+    heading_re = re.compile(
+        r"^#{2,4}\s+For\s+`?work/todo\.md`?\b[^\n]*$",
+        flags=re.IGNORECASE | re.MULTILINE,
+    )
+    stop_re = re.compile(
+        rf"\n(?:#{{1,6}}\s+|{SIGNOFF_META_PREFIX_PAT}|---+\s*$)",
+        flags=re.MULTILINE,
+    )
+    book_ref_re = re.compile(rf"(?<![A-Za-z0-9_/-])`?({BOOK_SURFACE_PAT})`?(?![A-Za-z0-9_/@-])")
+
+    grouped: dict[str, list[str]] = {}
+    seen_per_book: dict[str, set[str]] = {}
+    for entry in sorted(work_root.iterdir()):
+        if not entry.is_dir() or entry.is_symlink():
+            continue
+        name = entry.name
+        if name in ("_wake", "plan", "_logs") or name.startswith("_book:"):
+            continue
+        notes_path = entry / "notes.md"
+        if not notes_path.is_file():
+            continue
+        text = notes_path.read_text(encoding="utf-8", errors="replace")
+        for hm in heading_re.finditer(text):
+            after = text[hm.end() :]
+            sm = stop_re.search(after)
+            chunk = after[: sm.start()] if sm else after
+            for raw_line in chunk.splitlines():
+                stripped = raw_line.strip()
+                if not stripped or not stripped.startswith("- "):
+                    continue
+                if re.match(r"^-\s+\[[xX]\]\s+", stripped):
+                    continue
+                if _is_noop_todo_line(stripped):
+                    continue
+                matched_books = [b for b in book_ref_re.findall(stripped) if b in valid_books]
+                for b in matched_books:
+                    if b in checked_books:
+                        continue
+                    norm = re.sub(r"\s+", " ", stripped).strip()
+                    if norm not in seen_per_book.setdefault(b, set()):
+                        seen_per_book[b].add(norm)
+                        grouped.setdefault(b, []).append(f"{stripped} (from `{name}/notes.md`)")
+
+    def _sort_key(b: str) -> tuple[int, str]:
+        if b == "_book:preface":
+            return (0, b)
+        if b == "_book:index-of-premises":
+            return (2, b)
+        return (1, b)
+
+    return {b: grouped[b] for b in sorted(grouped.keys(), key=_sort_key)}
 
 
 def archive_prior_workspace(slug: str, prev_tag: str, *, root: Path = ROOT) -> Path | None:
@@ -1440,10 +1723,53 @@ def build_sleep_drafter_prompt(
         "- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, `AGENTS.md`, `content/posts/README.md`, `work/carry-over.md` (if present), the active prior post(s), `content/posts/<slug>.md`, linked neighbors as needed, and relevant entries in `content/book/index-of-premises.md`. NEVER read `work/wave.md`.\n"
         f"- Put `# {layer_label} Evaluation ({slug}) — Prior: {prior_str}` on line 1 of `work/{slug}/notes.md`.\n"
         "- Never open `DELTA` for minor improvements, optional polish, thematic link-stuffing, or external \"ground truth\" rechecking.\n"
-        f"- If `NO_DELTA`: write a 1-paragraph causal proof relative to `{prior_str}` in `work/{slug}/notes.md` (plus any 1-line `### For work/todo.md` note if an out-of-file Index/cross-node issue applies), append `VERDICT: NO_DELTA | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed_no_delta (file: content/posts/{slug}.md, sha256: <64-hex>, date: {today})`, and run `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
+        "- **Book / Index updates (`### For work/todo.md`, never inline staged prose):** Never stage inline `content/book/index-of-premises.md` replacements in `work/<slug>/notes.md` during `/sleep`. If your moved cut contradicts any entry in `content/book/index-of-premises.md` or another `content/book/<name>.md` surface, record a **self-contained** 1-line `_book:<name>` item under `### For work/todo.md` naming the exact `### ` heading, line numbers, contradicted wording, and moved cut (never pointing to ephemeral `work/<slug>/notes.md`); `/sleep`'s conditional final `Sleep Book Sync` pass settles flagged `_book:<name>` surfaces directly after `_post-wave-sweep`.\n"
+        f"- If `NO_DELTA`: write a 1-paragraph causal proof relative to `{prior_str}` in `work/{slug}/notes.md` (plus any self-contained 1-line `### For work/todo.md` note if an out-of-file `_book:<name>`/cross-node issue applies), append `VERDICT: NO_DELTA | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed_no_delta (file: content/posts/{slug}.md, sha256: <64-hex>, date: {today})`, and run `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
         f"- If `DELTA`: run `python3 scripts/interleave-post.py --split {slug}`, edit pure English Markdown in `work/{slug}/en.md`, inspect `node scripts/project-posts-graph.mjs --interfaces {slug}`, document whether the core cut moved and any restating `links_in({slug})` members (plus a full-text search across `content/posts/` for any `(new_claim)` moved beyond the active prior) in `work/{slug}/notes.md`, run `python3 scripts/audit-post.py work/{slug}/en.md`, append `VERDICT: DELTA (terminal|propagates|propagates: core) | RESTATERS: ...` (`DELTA (propagates: core)` when the core cut moved; `DELTA (propagates)` with explicit `RESTATERS: <slug:line>[ (new_claim)], ...` when the core cut is unchanged and secondary restaters exist; `DELTA (terminal) | RESTATERS: none` otherwise), `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/{slug}/en.md, sha256: <64-hex>, date: {today})`, and verify via `python3 scripts/check-signoffs.py --stage1 {slug}`.\n"
         f"{repair_block}"
         f"**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"`, `\"NO_DELTA\"`, or `\"HOLD\"`, `sha256`: exact 64-hex hash you signed in `notes.md`, `log`: `\"work/{slug}/notes.md\"`). Do NOT call `send_message`."
+    )
+
+
+def build_sleep_book_drafter_prompt(
+    book_slug: str,
+    todo_items: list[str],
+    origins: list[tuple[str, str]],
+    *,
+    today: str,
+    repair_error: str | None = None,
+    reopen_t_items: bool = False,
+) -> str:
+    target_rel = f"content/book/{book_slug[6:]}.md"
+    origin_str = format_origins(origins)
+    items_block = "\n".join(f"  {item}" for item in todo_items) if todo_items else "  (inspect active wave DELTA posts linked in this book surface)"
+    repair_block = ""
+    if repair_error:
+        repair_block = (
+            "\n**REPAIR PASS (previous Stage 1 verification failed — fix this exact defect and re-verify):**\n"
+            f"```text\n{repair_error}\n```\n"
+        )
+    elif reopen_t_items:
+        repair_block = (
+            f"\n**REOPENED STAGE 1 (Translator logged T-item(s) in `work/{book_slug}/notes.md`):**\n"
+            f"Read `work/{book_slug}/notes.md`, resolve every logged T-item cleanly in `work/{book_slug}/en.md`, "
+            f"re-verify `AGENTS.md` book invariants manually (do NOT run `audit-post.py`) and `python3 scripts/check-signoffs.py --stage1 {book_slug}`, "
+            "and update `DRAFTER: confirmed` with the new 64-hex `sha256`.\n"
+        )
+    return (
+        f"Stage 1 `/sleep` conditional `Sleep Book Sync` evaluation for `{book_slug}` in `{ROOT}`.\n"
+        f"- Active Wave Origin(s): `{origin_str}`\n"
+        f"- Target book surface: `{target_rel}`\n"
+        f"- Workspace: `work/{book_slug}/` (`work/{book_slug}/notes.md`, plus `work/{book_slug}/en.md` if `DELTA`)\n"
+        f"- Today's sign-off date: `{today}`\n"
+        "- Flagged wave item(s) to evaluate and align strictly against the committed `content/posts/*.md` edge (do NOT audit unrelated entries):\n"
+        f"{items_block}\n"
+        f"- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, `AGENTS.md` (§6 Book prose invariants), `{target_rel}`, and each cited source post in `content/posts/`. NEVER read `work/wave.md`.\n"
+        f"- Open `DELTA` strictly where `{target_rel}` contradicts a cut moved by this wave (or has a broken `AGENTS.md` §6 invariant in a flagged entry). Leave all unflagged entries untouched.\n"
+        f"- If `NO_DELTA`: write your concise causal trace in `work/{book_slug}/notes.md`, append `VERDICT: NO_DELTA | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed_no_delta (file: {target_rel}, sha256: <64-hex>, date: {today})`, and run `python3 scripts/check-signoffs.py --stage1 {book_slug}`.\n"
+        f"- If `DELTA`: run `python3 scripts/interleave-post.py --split {book_slug}`, update strictly the flagged English sentences in `work/{book_slug}/en.md`, verify `AGENTS.md` §6 book prose invariants manually (do NOT run `audit-post.py` on `_book:` surfaces), write a concise Stage 1 → Stage 2 structural & ZH-only handoff checklist in `work/{book_slug}/notes.md` listing every edited heading/entry, append `VERDICT: DELTA (terminal) | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/{book_slug}/en.md, sha256: <64-hex>, date: {today})`, and verify via `python3 scripts/check-signoffs.py --stage1 {book_slug}`.\n"
+        f"{repair_block}"
+        f"**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"`, `\"NO_DELTA\"`, or `\"HOLD\"`, `sha256`: exact 64-hex hash you signed in `notes.md`, `log`: `\"work/{book_slug}/notes.md\"`). Do NOT call `send_message`."
     )
 
 
@@ -1454,6 +1780,17 @@ def build_translator_prompt(
     today: str,
     repair_error: str | None = None,
 ) -> str:
+    is_book = slug.startswith("_book:")
+    check_line = (
+        f"- Otherwise run `python3 scripts/interleave-post.py --check {slug}` (do NOT run `audit-post.py` on `_book:` surfaces; verify `AGENTS.md` §6 book prose invariants manually), then append `TRANSLATOR: confirmed (file: work/{slug}/zh.md, sha256: <64-hex>, source_sha256: {en_sha}, date: {today})` to `work/{slug}/notes.md`.\n"
+        if is_book
+        else f"- Otherwise run `python3 scripts/interleave-post.py --check {slug}` and `python3 scripts/audit-post.py work/{slug}/zh.md`, then append `TRANSLATOR: confirmed (file: work/{slug}/zh.md, sha256: <64-hex>, source_sha256: {en_sha}, date: {today})` to `work/{slug}/notes.md`.\n"
+    )
+    scope_line = (
+        f"- Read `AGENTS.md` and the Stage 1 → Stage 2 handoff checklist in `work/{slug}/notes.md`. Sync strictly the edited entries in `work/{slug}/zh.md` against locked `work/{slug}/en.md` with 1:1 `信` fidelity and native Chinese `达/雅` cadence, leaving all untouched entries intact.\n"
+        if is_book
+        else f"- Read `AGENTS.md` and the linked posts/Index entries in context. Audit the entire `work/{slug}/zh.md` line-by-line against `work/{slug}/en.md` for 1:1 `信` fidelity, native Chinese `达/雅` cadence, and pure-Chinese headers/anchors/diagrams.\n"
+    )
     repair_block = ""
     if repair_error:
         repair_block = (
@@ -1467,9 +1804,9 @@ def build_translator_prompt(
         f"- Notes / handoff file: `work/{slug}/notes.md`\n"
         f"- Today's sign-off date: `{today}`\n"
         "- Follow `docs/charters/translator.md`: recompute `sha256(work/<slug>/en.md)`, verify it matches `DRAFTER: confirmed`, and write `HANDOFF_CONFIRMED: work/<slug>/en.md (sha256: <hash>)` on its own line in `work/{slug}/notes.md`.\n"
-        "- Read `AGENTS.md` and the linked posts/Index entries in context. Audit the entire `work/{slug}/zh.md` line-by-line against `work/{slug}/en.md` for 1:1 `信` fidelity, native Chinese `达/雅` cadence, and pure-Chinese headers/anchors/diagrams.\n"
+        f"{scope_line}"
         "- If `en.md` has a source flaw or ambiguity, log T-items (`T1..Tn`) in `work/{slug}/notes.md` and call `finish` with `status=\"REOPEN_STAGE1\"`.\n"
-        f"- Otherwise run `python3 scripts/interleave-post.py --check {slug}` and `python3 scripts/audit-post.py work/{slug}/zh.md`, then append `TRANSLATOR: confirmed (file: work/{slug}/zh.md, sha256: <64-hex>, source_sha256: {en_sha}, date: {today})` to `work/{slug}/notes.md`.\n"
+        f"{check_line}"
         f"{repair_block}"
         f"**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"`, `\"REOPEN_STAGE1\"`, `\"FAIL\"`, or `\"HOLD\"`, `sha256`: exact 64-hex hash of `work/{slug}/zh.md` if `PASS`, `t_items`: integer count if `REOPEN_STAGE1`, `log`: `\"work/{slug}/notes.md\"`). Do NOT call `send_message`."
     )
@@ -1523,6 +1860,7 @@ async def verify_stage1_node(
     *,
     root: Path = ROOT,
 ) -> tuple[bool, str | None, str | None, str]:
+    is_book = slug.startswith("_book:")
     proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--stage1", slug], cwd=root)
     if proc.returncode != 0:
         return False, None, None, f"check-signoffs --stage1 failed:\n{tail_output(proc)}"
@@ -1530,7 +1868,12 @@ async def verify_stage1_node(
     if not verdict:
         return False, None, None, f"Could not parse verdict from --stage1 output: {proc.stdout!r}"
     if verdict == "NO_DELTA":
-        disk_sha = sha256_file(root / "content" / "posts" / f"{slug}.md")
+        target_path = (
+            root / "content" / "book" / f"{slug[6:]}.md"
+            if is_book
+            else root / "content" / "posts" / f"{slug}.md"
+        )
+        disk_sha = sha256_file(target_path)
         return True, "NO_DELTA", disk_sha, ""
     en_path = root / "work" / slug / "en.md"
     if not en_path.is_file():
@@ -1538,9 +1881,10 @@ async def verify_stage1_node(
     en_sha = sha256_file(en_path)
     if expected_sha != en_sha:
         return False, None, None, f"Stage 1 DELTA sha256 mismatch: finish reported {expected_sha}, disk en.md is {en_sha}"
-    audit = await run_cmd(["python3", "scripts/audit-post.py", f"work/{slug}/en.md"], cwd=root)
-    if audit.returncode != 0:
-        return False, None, None, f"audit-post.py work/{slug}/en.md failed:\n{tail_output(audit)}"
+    if not is_book:
+        audit = await run_cmd(["python3", "scripts/audit-post.py", f"work/{slug}/en.md"], cwd=root)
+        if audit.returncode != 0:
+            return False, None, None, f"audit-post.py work/{slug}/en.md failed:\n{tail_output(audit)}"
     return True, verdict, en_sha, ""
 
 
@@ -1550,12 +1894,14 @@ async def verify_stage2_node(
     *,
     root: Path = ROOT,
 ) -> tuple[bool, str | None, str | None, str]:
+    is_book = slug.startswith("_book:")
     chk = await run_cmd(["python3", "scripts/interleave-post.py", "--check", slug], cwd=root)
     if chk.returncode != 0:
         return False, None, None, f"interleave-post --check failed:\n{tail_output(chk)}"
-    audit = await run_cmd(["python3", "scripts/audit-post.py", f"work/{slug}/zh.md"], cwd=root)
-    if audit.returncode != 0:
-        return False, None, None, f"audit-post.py work/{slug}/zh.md failed:\n{tail_output(audit)}"
+    if not is_book:
+        audit = await run_cmd(["python3", "scripts/audit-post.py", f"work/{slug}/zh.md"], cwd=root)
+        if audit.returncode != 0:
+            return False, None, None, f"audit-post.py work/{slug}/zh.md failed:\n{tail_output(audit)}"
     zh_path = root / "work" / slug / "zh.md"
     if not zh_path.is_file():
         return False, None, None, f"Missing work/{slug}/zh.md after Stage 2"
@@ -1690,7 +2036,12 @@ async def watch_and_verify_deploy(
 async def verify_live_urls(delta_slugs: list[str]) -> list[str]:
     bad: list[str] = []
     for slug in delta_slugs:
-        url = f"{SITE_BASE}/posts/{slug}/"
+        if slug == "_book:preface":
+            url = f"{SITE_BASE}/"
+        elif slug.startswith("_book:"):
+            url = f"{SITE_BASE}/book/{slug[6:]}/"
+        else:
+            url = f"{SITE_BASE}/posts/{slug}/"
         code = "000"
         for attempt in range(8):
             proc = await run_cmd(["curl", "-sS", "-L", "-o", "/dev/null", "-w", "%{http_code}", url])
@@ -1851,13 +2202,16 @@ async def run_sleep_node(
                 if not ok2:
                     return {"slug": slug, "state": "FAIL", "error": err2, "repair_notes": repair_notes}
 
+            restater_entries = parse_restater_entries_from_notes(slug, root=ROOT)
             return {
                 "slug": slug,
                 "state": "DONE",
                 "verdict": verdict2,
+                "priors": list(node.get("priors") or []),
                 "en_sha256": en_sha,
                 "zh_sha256": zh_sha,
-                "restater_slugs": parse_restater_slugs_from_notes(slug, root=ROOT),
+                "restater_slugs": [e["slug"] for e in restater_entries],
+                "restater_entries": restater_entries,
                 "repairs": repairs,
                 "repair_notes": repair_notes,
             }
@@ -1981,21 +2335,291 @@ async def run_layer_stage3(
         {
             "slug": r["slug"],
             "commit_sha": commit_sha,
+            "priors": list(r.get("priors") or []),
             "restater_slugs": r.get("restater_slugs", []),
+            "restater_entries": r.get("restater_entries"),
             "propagates_core": "propagates: core" in r["verdict"].lower(),
         }
         for r in delta_nodes
         if "propagates" in r["verdict"].lower() and commit_sha != "none"
     ]
+    same_layer_deltas = (
+        {
+            r["slug"]: {"commit_sha": commit_sha, "priors": list(r.get("priors") or [])}
+            for r in delta_nodes
+        }
+        if commit_sha != "none"
+        else {}
+    )
     return {
         "layer": layer_label,
         "delta_slugs": delta_slugs,
         "no_delta_slugs": no_delta_slugs,
         "propagating": propagating,
+        "same_layer_deltas": same_layer_deltas,
         "commit": commit_sha,
         "deploy_run": deploy_run_id,
         "problems": layer_problems,
     }
+
+
+async def run_sleep_book_node(
+    book_slug: str,
+    todo_items: list[str],
+    origins: list[tuple[str, str]],
+    *,
+    drafter_type: str,
+    translator_type: str,
+    agent_model: str,
+) -> dict:
+    today = datetime.now().strftime("%Y-%m-%d")
+    if (ROOT / "work" / "_wake" / "interrupt").exists():
+        return {"slug": book_slug, "state": "SKIPPED_FOR_WAKE"}
+
+    shutil.rmtree(ROOT / "work" / book_slug, ignore_errors=True)
+    (ROOT / "work" / book_slug).mkdir(parents=True, exist_ok=True)
+    repairs = 0
+    repair_notes: list[str] = []
+
+    dres = await agent(
+        prompt=build_sleep_book_drafter_prompt(book_slug, todo_items, origins, today=today),
+        schema=DRAFTER_SCHEMA,
+        role=f"Drafter (Sleep Book Sync): {book_slug}",
+        type_name=drafter_type,
+        workspace="inherit",
+        model=agent_model,
+    )
+    if dres["status"] == "FAIL":
+        return {"slug": book_slug, "state": "FAIL", "error": dres.get("note") or "Book Drafter FAIL", "repair_notes": repair_notes}
+    if dres["status"] == "HOLD" or dres["verdict"] == "HOLD":
+        return {"slug": book_slug, "state": "HOLD", "note": dres.get("note", ""), "repair_notes": repair_notes}
+
+    ok1, verdict1, sha1, err1 = await verify_stage1_node(book_slug, dres["sha256"])
+    if not ok1:
+        repairs += 1
+        repair_notes.append(f"Stage 1 ({summarize_gate_error(err1)})")
+        dres = await agent(
+            prompt=build_sleep_book_drafter_prompt(book_slug, todo_items, origins, today=today, repair_error=err1),
+            schema=DRAFTER_SCHEMA,
+            role=f"Drafter Repair (Sleep Book Sync): {book_slug}",
+            type_name=drafter_type,
+            workspace="inherit",
+            model=agent_model,
+        )
+        if dres["status"] == "FAIL":
+            return {"slug": book_slug, "state": "FAIL", "error": dres.get("note") or "Book Drafter repair FAIL", "repair_notes": repair_notes}
+        if dres["status"] == "HOLD" or dres["verdict"] == "HOLD":
+            return {"slug": book_slug, "state": "HOLD", "note": dres.get("note", ""), "repair_notes": repair_notes}
+        ok1, verdict1, sha1, err1 = await verify_stage1_node(book_slug, dres["sha256"])
+        if not ok1:
+            return {"slug": book_slug, "state": "FAIL", "error": err1, "repair_notes": repair_notes}
+
+    if verdict1 == "NO_DELTA":
+        return {
+            "slug": book_slug,
+            "state": "DONE",
+            "verdict": "NO_DELTA",
+            "sha256": sha1,
+            "repairs": repairs,
+            "repair_notes": repair_notes,
+        }
+
+    en_sha = sha1
+    for round_idx in range(3):
+        tres = await agent(
+            prompt=build_translator_prompt(book_slug, en_sha=en_sha, today=today),
+            schema=TRANSLATOR_SCHEMA,
+            role=f"Translator (Sleep Book Sync): {book_slug}",
+            type_name=translator_type,
+            workspace="inherit",
+            model=agent_model,
+        )
+        if tres["status"] == "REOPEN_STAGE1":
+            if round_idx >= 2:
+                return {"slug": book_slug, "state": "FAIL", "error": f"Exceeded max REOPEN_STAGE1 cycles (t_items={tres.get('t_items')})", "repair_notes": repair_notes}
+            dres = await agent(
+                prompt=build_sleep_book_drafter_prompt(book_slug, todo_items, origins, today=today, reopen_t_items=True),
+                schema=DRAFTER_SCHEMA,
+                role=f"Drafter Reopen (Sleep Book Sync): {book_slug}",
+                type_name=drafter_type,
+                workspace="inherit",
+                model=agent_model,
+            )
+            if dres["status"] == "FAIL":
+                return {"slug": book_slug, "state": "FAIL", "error": dres.get("note") or "Reopened Book Drafter FAIL", "repair_notes": repair_notes}
+            if dres["status"] == "HOLD" or dres["verdict"] == "HOLD":
+                return {"slug": book_slug, "state": "HOLD", "note": dres.get("note", ""), "repair_notes": repair_notes}
+            ok1, verdict1, en_sha_new, err1 = await verify_stage1_node(book_slug, dres["sha256"])
+            if not ok1:
+                return {"slug": book_slug, "state": "FAIL", "error": f"Reopened Stage 1 failed: {err1}", "repair_notes": repair_notes}
+            if verdict1 == "NO_DELTA":
+                return {"slug": book_slug, "state": "DONE", "verdict": "NO_DELTA", "sha256": en_sha_new, "repairs": repairs, "repair_notes": repair_notes}
+            en_sha = en_sha_new
+            continue
+
+        if tres["status"] == "HOLD":
+            return {"slug": book_slug, "state": "HOLD", "note": tres.get("note", ""), "repair_notes": repair_notes}
+        if tres["status"] == "FAIL":
+            return {"slug": book_slug, "state": "FAIL", "error": tres.get("note") or "Book Translator FAIL", "repair_notes": repair_notes}
+
+        ok2, verdict2, zh_sha, err2 = await verify_stage2_node(book_slug, tres["sha256"])
+        if not ok2:
+            repairs += 1
+            repair_notes.append(f"Stage 2 ({summarize_gate_error(err2)})")
+            tres = await agent(
+                prompt=build_translator_prompt(book_slug, en_sha=en_sha, today=today, repair_error=err2),
+                schema=TRANSLATOR_SCHEMA,
+                role=f"Translator Repair (Sleep Book Sync): {book_slug}",
+                type_name=translator_type,
+                workspace="inherit",
+                model=agent_model,
+            )
+            if tres["status"] == "HOLD":
+                return {"slug": book_slug, "state": "HOLD", "note": tres.get("note", ""), "repair_notes": repair_notes}
+            if tres["status"] != "PASS":
+                return {"slug": book_slug, "state": "FAIL", "error": f"Book Translator repair returned {tres['status']}", "repair_notes": repair_notes}
+            ok2, verdict2, zh_sha, err2 = await verify_stage2_node(book_slug, tres["sha256"])
+            if not ok2:
+                return {"slug": book_slug, "state": "FAIL", "error": err2, "repair_notes": repair_notes}
+
+        return {
+            "slug": book_slug,
+            "state": "DONE",
+            "verdict": verdict2,
+            "en_sha256": en_sha,
+            "zh_sha256": zh_sha,
+            "repairs": repairs,
+            "repair_notes": repair_notes,
+        }
+
+    return {"slug": book_slug, "state": "FAIL", "error": "Unexpected Stage 2 loop exit", "repair_notes": repair_notes}
+
+
+async def run_sleep_book_sync(
+    origins: list[tuple[str, str]],
+    *,
+    drafter_type: str,
+    translator_type: str,
+    agent_model: str,
+    problems: list[str],
+) -> tuple[str | None, dict | None, list[dict], list[dict]]:
+    """Conditional final `_book:<name>` settlement strictly after `_post-wave-sweep` settles.
+
+    Never adds `_book:<name>` to `## Visited` in `work/wave.md` so `/deep-sleep` Queue 2 still
+    performs its full first-time audit across all book surfaces.
+    """
+    wave_path = ROOT / "work" / "wave.md"
+    wave_text = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
+    existing_sync = parse_sleep_book_sync_from_wave(wave_text)
+    pending_from_wave = [it["slug"] for it in existing_sync if not it["checked"] and not it["hold"]]
+    todo_by_book = collect_sleep_book_todos(root=ROOT)
+    book_targets: list[str] = list(dict.fromkeys(pending_from_wave + list(todo_by_book.keys())))
+    if not book_targets:
+        return None, None, [], []
+
+    phase(f"Sleep Book Sync ({len(book_targets)} surface(s))")
+    section_prefix = "## Sleep Book Sync ("
+    append_layer_section("Sleep Book Sync", [{"slug": b, "priors": []} for b in book_targets], root=ROOT)
+
+    completed_books: list[dict] = []
+    hold_books: list[dict] = []
+    failed_books: list[dict] = []
+    skipped = False
+
+    for b_slug in book_targets:
+        if (ROOT / "work" / "_wake" / "interrupt").exists() or not wave_matches_origins(origins, root=ROOT):
+            skipped = True
+            break
+        try:
+            res = await run_sleep_book_node(
+                b_slug,
+                todo_by_book.get(b_slug, []),
+                origins,
+                drafter_type=drafter_type,
+                translator_type=translator_type,
+                agent_model=agent_model,
+            )
+        except Exception as exc:
+            res = {"slug": b_slug, "state": "FAIL", "error": f"{type(exc).__name__}: {exc}", "repair_notes": []}
+
+        if res["state"] == "SKIPPED_FOR_WAKE":
+            skipped = True
+            break
+        if res["state"] == "HOLD":
+            upsert_wave_checkbox(section_prefix, b_slug, "HOLD — awaiting Operator", root=ROOT)
+            hold_books.append(res)
+        elif res["state"] == "FAIL":
+            failed_books.append(res)
+        else:
+            completed_books.append(res)
+
+    for r in failed_books:
+        notes = r.get("repair_notes") or []
+        prefix = f"[{'; '.join(notes)}] " if notes else ""
+        problems.append(f"Sleep Book Sync/{r['slug']}: {prefix}{summarize_gate_error(r['error'])}")
+    for r in completed_books:
+        if r.get("repairs", 0) > 0:
+            notes = r.get("repair_notes") or []
+            detail = "; ".join(notes) if notes else f"required {r['repairs']} repair pass(es)"
+            problems.append(f"Sleep Book Sync/{r['slug']}: {detail}")
+
+    completed_slugs = [r["slug"] for r in completed_books]
+    delta_books = [r["slug"] for r in completed_books if r["verdict"] != "NO_DELTA"]
+    no_delta_books = [r["slug"] for r in completed_books if r["verdict"] == "NO_DELTA"]
+    commit_sha = "none"
+    deploy_run_id: str | None = None
+
+    if completed_slugs:
+        await run_cmd(["python3", "scripts/check-signoffs.py", *completed_slugs], check=True)
+        if delta_books:
+            pre_dirty = await prepare_stage3_git_snapshot(root=ROOT)
+            await run_cmd(["python3", "scripts/interleave-post.py", *delta_books], check=True)
+            await run_cmd(["python3", "scripts/audit-book.py"], check=True)
+            await run_cmd(["node", "build.mjs"], check=True)
+            await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
+            stage_paths = await stage_stage3_paths(delta_books, pre_dirty, root=ROOT)
+            if stage_paths:
+                origins_tag = ", ".join(s for s, _ in origins[:2])
+                if len(origins) > 2:
+                    origins_tag += ", ..."
+                book_summary = ", ".join(b[6:] for b in delta_books)
+                await run_cmd(
+                    ["git", "commit", "-m", f"Sleep Book Sync (N={origins_tag}): {book_summary}"],
+                    check=True,
+                )
+                commit_sha = (await run_cmd(["git", "rev-parse", "--short", "HEAD"], check=True)).stdout.strip()
+                await run_cmd(["git", "push", "origin", "main"], check=True)
+
+        for r in completed_books:
+            if r["verdict"] == "NO_DELTA":
+                upsert_wave_checkbox(section_prefix, r["slug"], "x", " (NO_DELTA)", root=ROOT)
+            else:
+                upsert_wave_checkbox(section_prefix, r["slug"], "x", f" (DELTA {commit_sha}; terminal)", root=ROOT)
+
+        if delta_books and commit_sha != "none":
+            deploy_run_id, deploy_problems = await watch_and_verify_deploy(
+                commit_sha,
+                delta_books,
+                label="Sleep Book Sync",
+                root=ROOT,
+            )
+            problems.extend(deploy_problems)
+
+    summary = {
+        "targets": book_targets,
+        "delta_books": delta_books,
+        "no_delta_books": no_delta_books,
+        "commit": commit_sha,
+        "deploy_run": deploy_run_id,
+    }
+    log(f"Sleep Book Sync: delta={delta_books}, no_delta={no_delta_books}, commit={commit_sha}")
+    halt = (
+        "HOLD" if hold_books
+        else "NODE_FAILURE" if failed_books
+        else "PAUSED_FOR_WAKE" if skipped
+        else None
+    )
+    return halt, summary, hold_books, failed_books
 
 
 async def run_conditional_sleep_recap(
@@ -2165,18 +2789,27 @@ async def execute_layer_ripple(
         # Include any nodes in cur_label that already completed as DELTA (propagates) before a resume
         propagating_all = list(s3["propagating"])
         prop_seen = {p["slug"] for p in propagating_all}
+        same_layer_deltas = dict(s3.get("same_layer_deltas") or {})
         for lyr in parse_sleep_layers_from_wave((ROOT / "work" / "wave.md").read_text(encoding="utf-8")):
             if lyr["label"] == cur_label:
                 for it in lyr["items"]:
+                    if it["checked"] and it["delta_sha"]:
+                        same_layer_deltas.setdefault(
+                            it["slug"],
+                            {"commit_sha": it["delta_sha"], "priors": list(it["priors"])},
+                        )
                     if it["checked"] and it["propagates"] and it["delta_sha"] and it["slug"] not in prop_seen:
                         prop_seen.add(it["slug"])
+                        r_entries = parse_restater_entries_from_notes(
+                            it["slug"], src_layer_tag=cur_label, root=ROOT
+                        )
                         propagating_all.append(
                             {
                                 "slug": it["slug"],
                                 "commit_sha": it["delta_sha"],
-                                "restater_slugs": parse_restater_slugs_from_notes(
-                                    it["slug"], src_layer_tag=cur_label, root=ROOT
-                                ),
+                                "priors": list(it["priors"]),
+                                "restater_slugs": [e["slug"] for e in r_entries],
+                                "restater_entries": r_entries,
                                 "propagates_core": it.get("propagates_core", False),
                             }
                         )
@@ -2198,7 +2831,17 @@ async def execute_layer_ripple(
 
         await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
         graph_maps = load_graph_maps(root=ROOT)
-        next_nodes = compute_next_layer(propagating_all, graph_maps, evaluated)
+        skipped_siblings: list[str] = []
+        next_nodes = compute_next_layer(
+            propagating_all,
+            graph_maps,
+            evaluated,
+            same_layer_deltas=same_layer_deltas,
+            root=ROOT,
+            skipped_out=skipped_siblings,
+        )
+        if skipped_siblings:
+            log(f"{cur_label} -> next layer: skipped {len(skipped_siblings)} co-moving sibling pair(s) via strict-AND filter")
         if not next_nodes:
             break
 
@@ -2526,22 +3169,41 @@ async def main() -> dict:
     if pending_layer is None and existing_layers and not is_wave_item_checked(wave_text, "_post-wave-sweep"):
         last_lyr = existing_layers[-1]
         if all(it["checked"] or it["hold"] for it in last_lyr["items"]):
-            last_prop = [
-                {
-                    "slug": it["slug"],
-                    "commit_sha": it["delta_sha"],
-                    "restater_slugs": parse_restater_slugs_from_notes(
-                        it["slug"], src_layer_tag=last_lyr["label"], root=ROOT
-                    ),
-                    "propagates_core": it.get("propagates_core", False),
-                }
+            last_same_layer_deltas = {
+                it["slug"]: {"commit_sha": it["delta_sha"], "priors": list(it["priors"])}
                 for it in last_lyr["items"]
-                if it["checked"] and it["propagates"] and it["delta_sha"]
-            ]
+                if it["checked"] and it["delta_sha"]
+            }
+            last_prop = []
+            for it in last_lyr["items"]:
+                if it["checked"] and it["propagates"] and it["delta_sha"]:
+                    r_entries = parse_restater_entries_from_notes(
+                        it["slug"], src_layer_tag=last_lyr["label"], root=ROOT
+                    )
+                    last_prop.append(
+                        {
+                            "slug": it["slug"],
+                            "commit_sha": it["delta_sha"],
+                            "priors": list(it["priors"]),
+                            "restater_slugs": [e["slug"] for e in r_entries],
+                            "restater_entries": r_entries,
+                            "propagates_core": it.get("propagates_core", False),
+                        }
+                    )
             if last_prop:
                 await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
                 graph_maps = load_graph_maps(root=ROOT)
-                next_nodes = compute_next_layer(last_prop, graph_maps, evaluated)
+                skipped_resume: list[str] = []
+                next_nodes = compute_next_layer(
+                    last_prop,
+                    graph_maps,
+                    evaluated,
+                    same_layer_deltas=last_same_layer_deltas,
+                    root=ROOT,
+                    skipped_out=skipped_resume,
+                )
+                if skipped_resume:
+                    log(f"{last_lyr['label']} (resume) -> next layer: skipped {len(skipped_resume)} co-moving sibling pair(s) via strict-AND filter")
                 if next_nodes:
                     next_l_num = max_l_num_in_wave(wave_text) + 1
                     next_label = f"L{next_l_num}"
@@ -2777,6 +3439,21 @@ async def main() -> dict:
         prev_round_deltas = round_deltas
         round_num += 1
 
+    # Step 4.5: Conditional Sleep Book Sync for flagged `_book:<name>` todo items (strictly after `_post-wave-sweep`)
+    book_sync_summary: dict | None = None
+    if halt_reason is None and is_wave_item_checked(wave_path.read_text(encoding="utf-8"), "_post-wave-sweep"):
+        bs_halt, book_sync_summary, bs_holds, bs_fails = await run_sleep_book_sync(
+            origins,
+            drafter_type=drafter_type,
+            translator_type=translator_type,
+            agent_model=agent_model,
+            problems=problems,
+        )
+        hold_nodes.extend(bs_holds)
+        failed_nodes.extend(bs_fails)
+        if bs_halt is not None:
+            halt_reason = bs_halt
+
     # Step 5: Conditional Recap on confirmed problems/repairs; preserve workspaces on zero-fault completion
     open_issues = 0
     recap_log: str | None = None
@@ -2812,6 +3489,7 @@ async def main() -> dict:
         "clean_sleep": clean_sleep_summary,
         "layers_run": len(layers_summary),
         "layers": layers_summary,
+        "book_sync": book_sync_summary,
         "delta_slugs": wave_deltas,
         "no_delta_slugs": wave_no_deltas,
         "hold_nodes": hold_nodes,

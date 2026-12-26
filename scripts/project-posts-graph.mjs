@@ -661,10 +661,14 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
       const status = itemMatch[1] ?? null;
       const slug = itemMatch[2].trim();
       const isChecked = status === 'x' || status === 'X';
-      visited.add(slug);
+      const isSleepScopedBookSync =
+        slug.startsWith('_book:') && currentBatchSection === null && !inVisitedSection;
+      if (!isSleepScopedBookSync) {
+        visited.add(slug);
+      }
       if (currentBatchSection === null) {
         if (inVisitedSection && status === null) visitedSectionSlugs.add(slug);
-        if (status === null || isChecked) settledVisited.add(slug);
+        if (!isSleepScopedBookSync && (status === null || isChecked)) settledVisited.add(slug);
       } else {
         if (isChecked) {
           settledVisited.add(slug);
