@@ -1,14 +1,14 @@
 # 价值、市场与经济秩序 / Value, Markets, and Economic Order
 
-*宏观指标是已发生抉择的记账，价值在信息不对称与微观涉险中生成 / Macro metrics are historical accounts; value arises in information asymmetry and microscopic venture*
+*宏观指标是已发生抉择的记账，价值在信息不对称与微观涉险中生成 / Macro metrics are accounts of past choices; value arises in information asymmetry and microscopic venture*
 
-宏观经济学、会计核算与计量模型通过价格指数、利率曲线、市值重定价与产出统计来汇总已完成的交易，在事后记账、历史对比与局部财务评估中具有清晰的参考价值。它们的不完备始于把事后结算的账单倒置为事前驱动经济的原因，或把“理性选择”与静态存量奉为跨越所有心智的齐一公设——每一个宏观参数与成交价都是无数微观个体在具体处境中权衡试错之后留下的公开残余。
+宏观经济学、会计核算与计量模型通过价格指数、利率曲线、财务报表与产出统计来记录已完成的交易与出清读数，在事后记账、历史对比与局部财务评估中具有清晰的参考价值。它们的不完备始于把事后结算的账单倒置为事前驱动经济的原因，把“理性选择”奉为跨越所有心智的齐一公设，或将开放生成封固为静态存量——每一个宏观读数与成交价都是个体在具体处境中权衡取舍后留下的公开残余。
 
-Macroeconomics, accounting, and econometric models tally completed transactions through price indices, yield curves, equity repricing, and output statistics, offering clear utility for retrospective bookkeeping, historical comparison, and bounded financial evaluation. Their incompleteness begins when a settled invoice is inverted into the prior cause driving economic life, or when "rational choice" and static stocks are held as uniform axioms across minds—every macro print and transaction price is the public residue left by countless individuals weighing tradeoffs in concrete situations.
+Macroeconomics, accounting, and econometric models record completed transactions and clearing prints through price indices, yield curves, financial statements, and output statistics, offering clear utility for retrospective bookkeeping, historical comparison, and bounded financial evaluation. Their incompleteness begins when a settled invoice is inverted into the prior cause driving economic life, when "rational choice" is held as a uniform axiom across minds, or when open generation is sealed into static stocks—every macro print and transaction price is the public residue left by individuals weighing tradeoffs in concrete situations.
 
-本部随笔考察了理性选择公设的封闭前提、作为跨心智言说的价格、价值与货币及比特币储存童话的边界、智能成本通缩下的度量时滞、投资决策的第一人称自负盈亏，以及信息不对称如何在开启价值、向对称扩散却永不闭合的运动中驱动市场。价值的生成始终扎根于微观心智在未知边界上的区分、下注与承担后果。
+本部随笔考察了理性选择公设的封闭前提，作为心智间言说与边界的价格，价值、货币与财富的生成机制，比特币作为价值储存童话的边界，智能成本通缩下的度量时滞，投资决策的第一人称自负盈亏，以及价值如何在信息不对称中开启、在市场中向对称扩散却永不闭合。价值的生成始终扎根于微观心智在未知边界上的区分、下注与承担后果。
 
-The essays in this part examine the closed premises of the rational choice postulate, price as utterance across minds, the generative mechanics of value, money, and the boundary of Bitcoin as a storage fairytale, measurement lag amid intelligence-cost deflation, first-person profit and loss in investing, and how information asymmetry drives markets by opening value and diffusing toward symmetry without ever closing. Value generation remains anchored in microscopic minds making distinctions, placing stakes, and bearing outcomes at the unknown edge.
+The essays in this part examine the closed premises of the rational choice postulate, price as utterance and boundary between minds, the generative mechanics of value, money, and wealth, the boundary of Bitcoin as a storage fairytale, measurement lag amid intelligence-cost deflation, first-person profit and loss in investing, and how value opens in information asymmetry and diffuses toward symmetry across markets without ever closing. Value generation remains anchored in microscopic minds making distinctions, placing stakes, and bearing outcomes at the unknown edge.
 
 ## 篇目 / Essays
 

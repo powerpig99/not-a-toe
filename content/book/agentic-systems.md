@@ -2,13 +2,13 @@
 
 *代码库与技能回路承载层叠残余，驾驶位与验证标准始终锚定在人类外环 / Codebases and skill loops carry stacked residue; the driver's seat and verification criteria stay anchored in the human outer loop*
 
-软件工程、命令行接口、代码库、上下文脚手架与多智能体工作流把心智的既有区分外化为可执行、可复用的持久制品，大幅压缩了重复构建与调度开销。它们的不完备始于把外化框架误认作能够自我闭合的自主同侪——当团队把系统提示词硬化为教条、把常驻共享语境池当成共同理解、把多智能体马尔可夫流转看作自主协作，或把工具输出当作验证本身时，架构的复杂度便开始反噬决策的清晰度。
+软件工程、命令行接口、代码库、上下文脚手架与多智能体工作流把心智的既有区分外化为可执行、可复用的持久制品，大幅压缩了重复构建与调度开销。它们的不完备始于把外化框架误认作能够自我闭合的自主同侪——当团队把系统提示词硬化为教条、把常驻共享语境池当成共同理解、把多智能体马尔可夫流转看作自主协作，或把工具输出当作验证本身时，他们便将既有痕迹冻结为常驻参照，使边缘处的活态判断闲置不用。
 
-Software engineering, command-line interfaces, codebases, context harnesses, and multi-agent workflows externalize a mind's prior distinctions into executable, reusable artifacts, sharply compressing repeated construction and dispatch overhead. Their incompleteness begins when an externalized harness is mistaken for a self-closing autonomous peer—when teams harden system prompts into dogma, treat standing context pools as shared understanding, read multi-agent Markov flows as independent collaboration, or substitute tool output for verification, architectural complexity turns against clarity of judgment.
+Software engineering, command-line interfaces, codebases, context harnesses, and multi-agent workflows externalize a mind's prior distinctions into executable, reusable artifacts, sharply compressing repeated construction and dispatch overhead. Their incompleteness begins when an externalized harness is mistaken for a self-closing autonomous peer—when teams harden system prompts into dogma, treat standing context pools as shared understanding, read multi-agent Markov flows as independent collaboration, or substitute tool output for verification, they freeze prior traces into a standing reference and leave live judgment at the edge unexercised.
 
-本部随笔追溯了代码库作为外化记忆、按需加载并及时丢弃语境的流水线设计、边界条件图与动态残差技能回路、驾驶位的主权非对称、内部人防护假定的倒置，以及人类干预在比例退隐中依然作为不可动摇的因果锚点。执行层越薄、回路越快，稀缺性便越汇聚于操作者在边界上的定义、抽检与果断接管。
+本部随笔追溯了代码库作为外化记忆、按需全新加载并在交接后丢弃语境的流水线、边界条件图与动态残差技能回路、驾驶位的主权非对称、内部人防护假定的倒置，以及人类干预在比例退隐中依然作为不可动摇的因果锚点。随着底层手工工作变薄、回路运转加快，稀缺性愈发汇聚于操作者的边界定义、验证与直接掌舵。
 
-The essays in this part trace the codebase as externalized memory, on-demand context pipelines that discard state after handoff, boundary-condition graphs and dynamic residual skill loops, driver-seat sovereignty asymmetry, the inversion of insider-risk containment, and how human intervention stays the immovable causal anchor even as it recedes proportionally. The thinner the execution substrate and the faster the loop, the more scarcity concentrates on the operator's boundary definition, verification, and direct steering.
+The essays in this part trace the codebase as externalized memory, on-demand pipelines that load context fresh and discard it after handoff, boundary-condition graphs and dynamic residual skill loops, driver-seat sovereignty asymmetry, the inversion of insider-risk containment, and how human intervention stays the immovable causal anchor even as it recedes proportionally. As manual substrate work thins and loops run faster, scarcity concentrates increasingly on the operator's boundary definition, verification, and direct steering.
 
 ## 篇目 / Essays
 
