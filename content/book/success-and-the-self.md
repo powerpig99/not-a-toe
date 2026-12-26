@@ -33,3 +33,4 @@ The essays in this part explore illegible long-term compounding, how a closed ma
 - [“普通人视角”的解释陷阱 / The Explanatory Trap of the "Ordinary Perspective"](../../posts/the-explanatory-trap-of-the-ordinary-perspective/)
 - [隐性自由变量与权力的事后幻相 / The Invisible Free Variable and the Retrospective Illusion of Power](../../posts/the-free-variable-and-the-retrospective-illusion-of-power/)
 - [动态发现的损失函数与残余误差的转化 / The Dynamically Discovered Loss Function and the Conversion of Residual Error](../../posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error/)
+- [较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status](../../posts/reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status/)

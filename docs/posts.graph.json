@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T15:43:39.239Z",
+    "generated_at": "2026-12-26T16:42:55.404Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -224,6 +224,7 @@
       "content/posts/reality-is-the-minds-ongoing-realization.md": "229919144bdc",
       "content/posts/rebellion-as-symptom-not-property.md": "173dbf1aeb71",
       "content/posts/recursive-contradiction-of-entrusted-morality.md": "ff43164c1c71",
+      "content/posts/reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status.md": "da298e16969d",
       "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md": "e768d751c615",
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "59a66237ac24",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "79763f02ce03",
@@ -535,7 +536,7 @@
       "content/book/collective-and-ideology.md": "45767d3387a1",
       "content/book/consciousness.md": "876342fdae10",
       "content/book/economics.md": "27461d15a1b6",
-      "content/book/index-of-premises.md": "a5d8c6891a4f",
+      "content/book/index-of-premises.md": "ad058dd387f6",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "c5227116e05c",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -550,21 +551,21 @@
       "content/book/relations-and-empathy.md": "18a81c926a96",
       "content/book/self-image-and-projection.md": "9bf6870d51fe",
       "content/book/state-and-collective.md": "250a22ff1ccc",
-      "content/book/success-and-the-self.md": "e860c470707b",
+      "content/book/success-and-the-self.md": "7adcb39c598d",
       "content/book/surplus-and-redistribution.md": "69ee05034184",
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 521,
-      "edges": 16844,
-      "unique_directed": 8296,
+      "posts": 522,
+      "edges": 16870,
+      "unique_directed": 8309,
       "missing_targets": 0,
-      "one_way": 2118,
+      "one_way": 2131,
       "isolated": 0,
-      "posts_with_outbound": 521,
+      "posts_with_outbound": 522,
       "book_pages": 24,
-      "book_edges": 2118,
-      "posts_reached_by_book": 521
+      "book_edges": 2125,
+      "posts_reached_by_book": 522
     }
   },
   "hubs_in": [
@@ -578,7 +579,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 135
+      "in_degree": 136
     },
     {
       "slug": "openness-is-consistency",
@@ -1861,7 +1862,7 @@
       "path": "content/posts/cheng-gong-xue.md",
       "title": "成功学 / Theories After Success",
       "hash": "fe265e6d153f",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 21,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -2223,7 +2224,7 @@
       "path": "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md",
       "title": "关闭场域与价值生成的因果倒置 / Closing the Field and the Causal Reversal of Value Generation",
       "hash": "0f8a12de3a8c",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 19,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
@@ -3331,7 +3332,7 @@
       "path": "content/posts/exceptionality-perception-and-the-self-limiting-field-of-problems.md",
       "title": "卓异、感知与自我设限的问题场域 / Exceptionality, Perception, and the Self-Limiting Field of Problems",
       "hash": "886ec4eb1c87",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 29,
       "links_out": [
         "causality-all-the-way",
@@ -3706,7 +3707,7 @@
       "path": "content/posts/first-person-priority-and-inseparable-causality.md",
       "title": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality",
       "hash": "e515d7eff673",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 16,
       "links_out": [
         "the-functionalism-no-functionalist-can-hold",
@@ -4216,7 +4217,7 @@
       "path": "content/posts/having-more-is-never-the-cause.md",
       "title": "拥有更多从不是原因 / Having More Is Never the Cause",
       "hash": "fff7b1e393f6",
-      "in_degree": 32,
+      "in_degree": 33,
       "out_degree": 22,
       "links_out": [
         "not-predicting-is-predicting-without-awareness",
@@ -4300,7 +4301,7 @@
       "path": "content/posts/hierarchy-from-individual-difference.md",
       "title": "来自个体差异的层级 / Hierarchy from Individual Difference",
       "hash": "9234919828f3",
-      "in_degree": 36,
+      "in_degree": 37,
       "out_degree": 32,
       "links_out": [
         "the-generative-contradiction",
@@ -4505,7 +4506,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "8c4d2a5b89f8",
-      "in_degree": 135,
+      "in_degree": 136,
       "out_degree": 103,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -6374,7 +6375,7 @@
       "path": "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md",
       "title": "回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction",
       "hash": "1792d7ce223f",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 13,
       "links_out": [
         "qian-yin-hou-guo",
@@ -7000,6 +7001,31 @@
       ]
     },
     {
+      "id": "post:reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "kind": "post",
+      "slug": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "path": "content/posts/reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status.md",
+      "title": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status",
+      "hash": "da298e16969d",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "hierarchy-from-individual-difference",
+        "having-more-is-never-the-cause",
+        "cheng-gong-xue",
+        "payoff-as-precondition-and-the-reversal-of-causal-direction",
+        "individual-choices-as-the-only-causal-levers",
+        "the-free-variable-and-the-retrospective-illusion-of-power",
+        "the-geometry-of-success",
+        "the-reality-distortion-field-inverts-the-baseline",
+        "exceptionality-perception-and-the-self-limiting-field-of-problems",
+        "first-person-priority-and-inseparable-causality",
+        "the-explanatory-trap-of-the-ordinary-perspective",
+        "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+        "closing-the-field-and-the-causal-reversal-of-value-generation"
+      ]
+    },
+    {
       "id": "post:relation-is-no-shared-structure-and-the-lag-of-image",
       "kind": "post",
       "slug": "relation-is-no-shared-structure-and-the-lag-of-image",
@@ -7365,7 +7391,7 @@
       "path": "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md",
       "title": "自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success",
       "hash": "c1c18d726886",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 9,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -9515,7 +9541,7 @@
       "path": "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md",
       "title": "“普通人视角”的解释陷阱 / The Explanatory Trap of the \"Ordinary Perspective\"",
       "hash": "c4b98bf88fd8",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 19,
       "links_out": [
         "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
@@ -9891,7 +9917,7 @@
       "path": "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md",
       "title": "隐性自由变量与权力的事后幻相 / The Invisible Free Variable and the Retrospective Illusion of Power",
       "hash": "bf8da2e6415d",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 13,
       "links_out": [
         "cheng-gong-xue",
@@ -10248,7 +10274,7 @@
       "path": "content/posts/the-geometry-of-success.md",
       "title": "成功的几何学 / The Geometry of Success",
       "hash": "a9a36b3ceb22",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 14,
       "links_out": [
         "cheng-gong-xue",
@@ -12450,7 +12476,7 @@
       "path": "content/posts/the-reality-distortion-field-inverts-the-baseline.md",
       "title": "现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline",
       "hash": "6b1aed012a8e",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 25,
       "links_out": [
         "the-reality-distortion-field-names-the-closed-map",
@@ -59851,6 +59877,162 @@
       "to": "sovereignty-belief-and-regulatory-structures",
       "rel": "points_to",
       "label": "Sovereignty, Belief, and the Generation of Regulatory Structures"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "hierarchy-from-individual-difference",
+      "rel": "points_to",
+      "label": "来自个体差异的层级"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "hierarchy-from-individual-difference",
+      "rel": "points_to",
+      "label": "Hierarchy from Individual Difference"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "having-more-is-never-the-cause",
+      "rel": "points_to",
+      "label": "拥有更多从不是原因"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "cheng-gong-xue",
+      "rel": "points_to",
+      "label": "成功学"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
+      "rel": "points_to",
+      "label": "回报作为前提与因果方向的逆转"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "having-more-is-never-the-cause",
+      "rel": "points_to",
+      "label": "Having More Is Never the Cause"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "cheng-gong-xue",
+      "rel": "points_to",
+      "label": "Theories After Success"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
+      "rel": "points_to",
+      "label": "Payoff as Precondition and the Reversal of Causal Direction"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-free-variable-and-the-retrospective-illusion-of-power",
+      "rel": "points_to",
+      "label": "隐性自由变量与权力的事后幻相"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-free-variable-and-the-retrospective-illusion-of-power",
+      "rel": "points_to",
+      "label": "The Invisible Free Variable and the Retrospective Illusion of Power"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-geometry-of-success",
+      "rel": "points_to",
+      "label": "成功的几何学"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-reality-distortion-field-inverts-the-baseline",
+      "rel": "points_to",
+      "label": "现实扭曲力场颠倒了基线"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "exceptionality-perception-and-the-self-limiting-field-of-problems",
+      "rel": "points_to",
+      "label": "卓异、感知与自我设限的问题场域"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-geometry-of-success",
+      "rel": "points_to",
+      "label": "The Geometry of Success"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-reality-distortion-field-inverts-the-baseline",
+      "rel": "points_to",
+      "label": "The Reality Distortion Field Inverts the Baseline"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "exceptionality-perception-and-the-self-limiting-field-of-problems",
+      "rel": "points_to",
+      "label": "Exceptionality, Perception, and the Self-Limiting Field of Problems"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-explanatory-trap-of-the-ordinary-perspective",
+      "rel": "points_to",
+      "label": "“普通人视角”的解释陷阱"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "the-explanatory-trap-of-the-ordinary-perspective",
+      "rel": "points_to",
+      "label": "The Explanatory Trap of the \"Ordinary Perspective\""
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+      "rel": "points_to",
+      "label": "自我价值、反向财富转移与过去成功的陷阱"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "关闭场域与价值生成的因果倒置"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+      "rel": "points_to",
+      "label": "Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success"
+    },
+    {
+      "from": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
+      "rel": "points_to",
+      "label": "Closing the Field and the Causal Reversal of Value Generation"
     },
     {
       "from": "relation-is-no-shared-structure-and-the-lag-of-image",
@@ -116411,8 +116593,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "a5d8c6891a4f",
-        "out_degree": 521
+        "hash": "ad058dd387f6",
+        "out_degree": 522
       },
       {
         "id": "book:intelligence",
@@ -116546,8 +116728,8 @@
         "slug": "success-and-the-self",
         "path": "content/book/success-and-the-self.md",
         "title": "成功学公式与复利路径 / The Formula of Success and Compounding",
-        "hash": "e860c470707b",
-        "out_degree": 21
+        "hash": "7adcb39c598d",
+        "out_degree": 22
       },
       {
         "id": "book:surplus-and-redistribution",
@@ -121683,6 +121865,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "everything-is-changing-as-always",
         "rel": "collects",
         "label": "万物一如既往地流变 / Everything Is Changing, as Always"
@@ -122883,6 +123071,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
         "rel": "collects",
         "label": "回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction"
@@ -122904,6 +123098,12 @@
         "to": "exceptionality-perception-and-the-self-limiting-field-of-problems",
         "rel": "collects",
         "label": "卓异、感知与自我设限的问题场域 / Exceptionality, Perception, and the Self-Limiting Field of Problems"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
       },
       {
         "from": "book:index-of-premises",
@@ -123414,6 +123614,12 @@
         "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
         "rel": "collects",
         "label": "回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
       },
       {
         "from": "book:index-of-premises",
@@ -127017,6 +127223,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "first-person-priority-and-inseparable-causality",
         "rel": "collects",
         "label": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality"
@@ -127038,6 +127250,12 @@
         "to": "observing-is-the-cut",
         "rel": "collects",
         "label": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
       },
       {
         "from": "book:intelligence",
@@ -128952,6 +129170,12 @@
         "to": "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
         "rel": "collects",
         "label": "动态发现的损失函数与残余误差的转化 / The Dynamically Discovered Loss Function and the Conversion of Residual Error"
+      },
+      {
+        "from": "book:success-and-the-self",
+        "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+        "rel": "collects",
+        "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
       },
       {
         "from": "book:surplus-and-redistribution",
