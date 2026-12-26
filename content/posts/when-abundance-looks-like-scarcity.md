@@ -12,9 +12,9 @@ A well-constructed scenario imagines AI capability improving so fast that it tri
 
 The piece treats the current set of economic activities as the complete set. White-collar work is what it is today, consumer spending patterns are what they are today, and the mortgage market, tax base, and labor market are all calibrated to the present. Then it lets AI capability grow exponentially within that fixed space.
 
-结果只是简单的算术。如果蛋糕没有变大，而 AI 切走了更大的一块，人类分到的那一块就会变小。沿着收入、支出、信贷、住房和税收一路推导下去，你就会得到一场危机。要得出这个结论，你并不需要五千字的金融分析；你只需要“总量固定”的假设外加减法。[剩余个人主义](../residual-individualism/)在源头处追踪了同一种执念：固定总量心态源于把集体存量当成一个静态容器，认为它只能在既有之物中进行瓜分。
+结果只是简单的算术。如果蛋糕没有变大，而 AI 切走了更大的一块，人类分到的那一块就会变小。沿着收入、支出、信贷、住房和税收一路推导下去，你就会得到一场危机。要得出这个结论，你并不需要五千字的金融分析；你只需要“总量固定”的假设外加减法。[剩余个人主义](../residual-individualism/)在源头处追踪了同一种执念：固定总量心态源于把集体本身当作基本单位——一种设想出来的存量，预设它先于产生既有之物的个体离散动作而存在。
 
-The result is simple arithmetic. If the pie does not grow while AI takes a larger slice, humans get a smaller one. Trace that through income, spending, credit, housing, and tax receipts, and you get a crisis. You do not need five thousand words of financial analysis to get there; you need the fixed-pie assumption and subtraction. [Residual Individualism](../residual-individualism/) traces the same hold at its source: fixed-pie mentality arises from treating the collective stock as a static container that merely divides what already exists.
+The result is simple arithmetic. If the pie does not grow while AI takes a larger slice, humans get a smaller one. Trace that through income, spending, credit, housing, and tax receipts, and you get a crisis. You do not need five thousand words of financial analysis to get there; you need the fixed-pie assumption and subtraction. [Residual Individualism](../residual-individualism/) traces the same hold at its source: fixed-pie mentality arises from treating the collective itself as the primary unit—an imagined stock presumed to precede the discrete individual acts that produce what exists.
 
 那五千字的金融细节服务于另一项功能：让前提本身变得不可见。当你顺着贷款违约机制与保险资本要求一路往下读时，你就不再追问这块蛋糕是否真的固定不变。技术上的繁复掩盖了初始切分的简单粗暴。
 
