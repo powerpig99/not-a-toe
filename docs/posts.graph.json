@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-27T06:59:39.728Z",
+    "generated_at": "2026-12-27T15:47:28.012Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -85,7 +85,7 @@
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
       "content/posts/displayed-solitude-is-residual-after-secured-connection.md": "084dfa083081",
       "content/posts/distillation-compression-agency.md": "77d1de4313df",
-      "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md": "32e986961b9b",
+      "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md": "a32335ce0512",
       "content/posts/du-zhongwen-zhexue-jianshi-you-gan.md": "b64fa4420bd4",
       "content/posts/dynamic-resnet-of-skill-loops.md": "57cca0493ef9",
       "content/posts/e-shi-feng-bi-de-shan.md": "53ebdd84cb01",
@@ -113,7 +113,7 @@
       "content/posts/felt-resistance-and-the-speed-differential.md": "c96f0dd24d21",
       "content/posts/fidelity-not-optimality.md": "cb95891a004e",
       "content/posts/filling-in-in-perception-and-the-single-center-that-steps-out.md": "dde905b69ac4",
-      "content/posts/first-person-priority-and-inseparable-causality.md": "e515d7eff673",
+      "content/posts/first-person-priority-and-inseparable-causality.md": "26facc3bfabd",
       "content/posts/fixed-by-nothing.md": "c0fde94fda8a",
       "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md": "c66c1408f8e7",
       "content/posts/four-night-questions.md": "0dd0e30a4771",
@@ -146,7 +146,7 @@
       "content/posts/incompleteness-exhibited-twice.md": "645a4635b750",
       "content/posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk.md": "6d8804613eb8",
       "content/posts/individual-choices-as-the-only-causal-levers.md": "8c4d2a5b89f8",
-      "content/posts/infinity-within-the-seat.md": "868d6ca15a21",
+      "content/posts/infinity-within-the-seat.md": "f855f9138d0d",
       "content/posts/information-asymmetry-destroyed-before-locking.md": "1f5ed98aad2e",
       "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "f73b94cf5173",
       "content/posts/intelligence-belongs-only-to-the-mind.md": "bfd73b9fcf30",
@@ -186,10 +186,10 @@
       "content/posts/not-a-theory-of-everything.md": "5795d76570b4",
       "content/posts/not-a-toe-rewrite.md": "57043c166b2d",
       "content/posts/not-predicting-is-predicting-without-awareness.md": "dfeec5ee33c1",
-      "content/posts/objects-are-stabilized-relationships.md": "94d0e6437a8b",
+      "content/posts/objects-are-stabilized-relationships.md": "a58d47996902",
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
-      "content/posts/observing-is-the-cut.md": "b0aa042aff66",
+      "content/posts/observing-is-the-cut.md": "7e328224d039",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "2169a4c521b1",
@@ -226,7 +226,7 @@
       "content/posts/rebellion-as-symptom-not-property.md": "173dbf1aeb71",
       "content/posts/recursive-contradiction-of-entrusted-morality.md": "ff43164c1c71",
       "content/posts/reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status.md": "c4036f0fbbb7",
-      "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md": "e768d751c615",
+      "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md": "cfb3bc7fa0ed",
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "59a66237ac24",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "79763f02ce03",
       "content/posts/residual-control-recedes-to-the-edge.md": "74dff1c481e3",
@@ -288,7 +288,7 @@
       "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "077ecb5284b3",
       "content/posts/the-causal-overstep-of-observation-and-the-first-person-surplus.md": "b9514dcda0a0",
       "content/posts/the-climate-problem-registers-only-as-perception.md": "c138f1002466",
-      "content/posts/the-closed-loop-of-representation.md": "9f155afb8725",
+      "content/posts/the-closed-loop-of-representation.md": "89cb98555d6b",
       "content/posts/the-closed-n-and-the-open-reality.md": "93e6b5688da5",
       "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "91f98b3513be",
       "content/posts/the-collapsed-debate.md": "9621562f14eb",
@@ -298,7 +298,7 @@
       "content/posts/the-continuum-is-a-modeling-convenience.md": "a0e55646f318",
       "content/posts/the-continuum-of-the-fold.md": "0fd58d6e2106",
       "content/posts/the-coordinators-category-error.md": "e9b3a488df1b",
-      "content/posts/the-cut-moves-but-never-vanishes.md": "8dfca96e3acb",
+      "content/posts/the-cut-moves-but-never-vanishes.md": "b5189406dc9f",
       "content/posts/the-defining-seat.md": "da67e82244e3",
       "content/posts/the-delegation-of-the-task-and-the-inalienability-of-consequences.md": "befc54386cb5",
       "content/posts/the-density-of-judgment.md": "92dc085cc6e7",
@@ -416,7 +416,7 @@
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "6767dfb2314d",
       "content/posts/the-path-drawn-one-step-at-a-time.md": "ce160b066750",
       "content/posts/the-perceiver-and-the-trace.md": "208c8410bb70",
-      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "160aa47e40ba",
+      "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "a069872d91c4",
       "content/posts/the-power-law-of-surrendered-agency.md": "678826e3dcf3",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "195c3006e484",
       "content/posts/the-price-of-closing-optionality.md": "c6027c3a1cb2",
@@ -509,7 +509,7 @@
       "content/posts/what-works-is-the-belief.md": "b871f538bad0",
       "content/posts/whatever-is-one-prompt-away.md": "033b7b868993",
       "content/posts/when-abundance-looks-like-scarcity.md": "464d58eea8f1",
-      "content/posts/when-electrons-think.md": "14d1d9b3becb",
+      "content/posts/when-electrons-think.md": "78a041b912f0",
       "content/posts/when-i-claims-we-and-the-return-to-the-first-person.md": "eacca1dcd706",
       "content/posts/when-malfunction-is-scored-as-intelligence.md": "1dec121720ad",
       "content/posts/when-need-stops-being-the-measure.md": "097c1f161cab",
@@ -558,10 +558,10 @@
     },
     "stats": {
       "posts": 523,
-      "edges": 16912,
-      "unique_directed": 8330,
+      "edges": 16932,
+      "unique_directed": 8340,
       "missing_targets": 0,
-      "one_way": 2140,
+      "one_way": 2130,
       "isolated": 0,
       "posts_with_outbound": 523,
       "book_pages": 24,
@@ -2980,9 +2980,9 @@
       "slug": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
-      "hash": "32e986961b9b",
+      "hash": "a32335ce0512",
       "in_degree": 15,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
         "the-closed-loop-of-representation",
@@ -2992,6 +2992,7 @@
         "causality-and-the-irreducible-prior",
         "eternally-wrong-questions-that-haunt-practice",
         "objects-are-stabilized-relationships",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "infinity-within-the-seat",
         "the-illusion-of-the-shared-sandbox",
         "shared-consciousness-is-intersecting-individualities",
@@ -3709,9 +3710,9 @@
       "slug": "first-person-priority-and-inseparable-causality",
       "path": "content/posts/first-person-priority-and-inseparable-causality.md",
       "title": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality",
-      "hash": "e515d7eff673",
+      "hash": "26facc3bfabd",
       "in_degree": 15,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-functionalism-no-functionalist-can-hold",
         "the-irreducible-observer",
@@ -3726,6 +3727,7 @@
         "agency-does-not-arise",
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "when-i-claims-we-and-the-return-to-the-first-person",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "the-freedom-of-will-to-deny-itself",
         "the-boundary-of-the-frame",
         "openness-is-consistency"
@@ -4624,9 +4626,9 @@
       "slug": "infinity-within-the-seat",
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
-      "hash": "868d6ca15a21",
+      "hash": "f855f9138d0d",
       "in_degree": 25,
-      "out_degree": 26,
+      "out_degree": 27,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
         "the-defining-seat",
@@ -4652,6 +4654,7 @@
         "the-mirage-of-the-infinite-totality",
         "reality-is-the-minds-ongoing-realization",
         "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "the-reality-distortion-field-inverts-the-baseline",
         "the-boundary-of-perception-and-the-infinity-of-understanding"
       ]
@@ -5189,7 +5192,7 @@
       "path": "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md",
       "title": "物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception",
       "hash": "2c2715c7edc2",
-      "in_degree": 0,
+      "in_degree": 10,
       "out_degree": 11,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -5819,9 +5822,9 @@
       "slug": "objects-are-stabilized-relationships",
       "path": "content/posts/objects-are-stabilized-relationships.md",
       "title": "对象是被稳定化的关系 / Objects Are Stabilized Relationships",
-      "hash": "94d0e6437a8b",
+      "hash": "a58d47996902",
       "in_degree": 18,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "when-electrons-think",
@@ -5829,6 +5832,7 @@
         "on-the-boundaries-of-what-can-be-said-about-p-and-np",
         "the-invisible-gods-eye",
         "the-cut-moves-but-never-vanishes",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "infinity-within-the-seat",
         "the-orthogonal-refusal",
         "dropping-the-independent-world-presumption-and-open-practical-inquiry",
@@ -5900,9 +5904,9 @@
       "slug": "observing-is-the-cut",
       "path": "content/posts/observing-is-the-cut.md",
       "title": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual",
-      "hash": "b0aa042aff66",
+      "hash": "7e328224d039",
       "in_degree": 12,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "the-scaffolding-we-forget-local-models-as-default",
         "the-power-law-of-surrendered-agency",
@@ -5920,6 +5924,7 @@
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
         "consciousness-ascription-and-the-quantum-cut",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "causality-and-the-irreducible-prior",
         "dropping-the-independent-world-presumption-and-open-practical-inquiry"
       ]
@@ -7059,13 +7064,14 @@
       "slug": "relation-is-no-shared-structure-and-the-lag-of-image",
       "path": "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md",
       "title": "关系非共同结构，乃各自感知与形象滞后 / Relation Is No Shared Structure, Only Each Perception and the Lag of Image",
-      "hash": "e768d751c615",
+      "hash": "cfb3bc7fa0ed",
       "in_degree": 9,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-causal-inversion-of-partnership",
         "the-illusion-of-the-shared-sandbox",
         "infinity-within-the-seat",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "shared-consciousness-is-intersecting-individualities",
         "when-i-claims-we-and-the-return-to-the-first-person",
         "ownership-and-self-worthiness",
@@ -8843,15 +8849,16 @@
       "slug": "the-closed-loop-of-representation",
       "path": "content/posts/the-closed-loop-of-representation.md",
       "title": "表征的闭环 / The Closed Loop of Representation",
-      "hash": "9f155afb8725",
+      "hash": "89cb98555d6b",
       "in_degree": 22,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "reality-is-the-minds-ongoing-realization",
         "what-information-is",
         "the-scaffolding-we-forget",
         "moral-language-as-projection",
         "when-i-claims-we-and-the-return-to-the-first-person",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "zi-you-de-ce-bu-zhun",
         "stability-and-excess",
@@ -9102,12 +9109,13 @@
       "slug": "the-cut-moves-but-never-vanishes",
       "path": "content/posts/the-cut-moves-but-never-vanishes.md",
       "title": "割点可移不可除 / The Cut Moves but Never Vanishes",
-      "hash": "8dfca96e3acb",
+      "hash": "b5189406dc9f",
       "in_degree": 37,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "observing-is-the-cut",
         "demanding-a-toe-freezes-time-into-a-catalog",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "objects-are-stabilized-relationships",
@@ -12199,11 +12207,12 @@
       "slug": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
-      "hash": "160aa47e40ba",
+      "hash": "a069872d91c4",
       "in_degree": 13,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "objects-are-stabilized-relationships",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
@@ -14776,9 +14785,9 @@
       "slug": "when-electrons-think",
       "path": "content/posts/when-electrons-think.md",
       "title": "当电子开始思考 / When Electrons Think",
-      "hash": "14d1d9b3becb",
+      "hash": "78a041b912f0",
       "in_degree": 11,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "objects-are-stabilized-relationships",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe",
@@ -14786,6 +14795,7 @@
         "the-cut-moves-but-never-vanishes",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "your-codebase-is-memory"
       ]
     },
@@ -31420,9 +31430,21 @@
     },
     {
       "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
       "to": "objects-are-stabilized-relationships",
       "rel": "points_to",
       "label": "Objects Are Stabilized Relationships"
+    },
+    {
+      "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
@@ -36208,9 +36230,21 @@
     },
     {
       "from": "first-person-priority-and-inseparable-causality",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "first-person-priority-and-inseparable-causality",
       "to": "when-i-claims-we-and-the-return-to-the-first-person",
       "rel": "points_to",
       "label": "When \"I\" Claims \"We\" and the Return to the First Person"
+    },
+    {
+      "from": "first-person-priority-and-inseparable-causality",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "first-person-priority-and-inseparable-causality",
@@ -42640,6 +42674,12 @@
     },
     {
       "from": "infinity-within-the-seat",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "infinity-within-the-seat",
       "to": "objects-are-stabilized-relationships",
       "rel": "points_to",
       "label": "Objects Are Stabilized Relationships"
@@ -42655,6 +42695,12 @@
       "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
       "rel": "points_to",
       "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
+      "from": "infinity-within-the-seat",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "infinity-within-the-seat",
@@ -51112,9 +51158,21 @@
     },
     {
       "from": "objects-are-stabilized-relationships",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "objects-are-stabilized-relationships",
       "to": "the-cut-moves-but-never-vanishes",
       "rel": "points_to",
       "label": "The Cut Moves but Never Vanishes"
+    },
+    {
+      "from": "objects-are-stabilized-relationships",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "objects-are-stabilized-relationships",
@@ -51778,9 +51836,21 @@
     },
     {
       "from": "observing-is-the-cut",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "observing-is-the-cut",
       "to": "causality-and-the-irreducible-prior",
       "rel": "points_to",
       "label": "因果与不可化约的先在"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "observing-is-the-cut",
@@ -60280,9 +60350,21 @@
     },
     {
       "from": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "relation-is-no-shared-structure-and-the-lag-of-image",
       "to": "infinity-within-the-seat",
       "rel": "points_to",
       "label": "Infinity Within the Seat"
+    },
+    {
+      "from": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "relation-is-no-shared-structure-and-the-lag-of-image",
@@ -72232,9 +72314,21 @@
     },
     {
       "from": "the-closed-loop-of-representation",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "the-closed-loop-of-representation",
       "to": "when-i-claims-we-and-the-return-to-the-first-person",
       "rel": "points_to",
       "label": "When \"I\" Claims \"We\" and the Return to the First Person"
+    },
+    {
+      "from": "the-closed-loop-of-representation",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "the-closed-loop-of-representation",
@@ -73870,6 +73964,12 @@
     },
     {
       "from": "the-cut-moves-but-never-vanishes",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "the-cut-moves-but-never-vanishes",
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "确定性是微观不确定性的统计签名"
@@ -73879,6 +73979,12 @@
       "to": "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
       "rel": "points_to",
       "label": "时间之箭的伪悖论与对称模拟的边界"
+    },
+    {
+      "from": "the-cut-moves-but-never-vanishes",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "the-cut-moves-but-never-vanishes",
@@ -94516,9 +94622,21 @@
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
       "to": "objects-are-stabilized-relationships",
       "rel": "points_to",
       "label": "Objects Are Stabilized Relationships"
+    },
+    {
+      "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -113167,6 +113285,18 @@
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "Determinism is the Statistical Signature of Micro-Indeterminism"
+    },
+    {
+      "from": "when-electrons-think",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "when-electrons-think",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
     },
     {
       "from": "when-electrons-think",

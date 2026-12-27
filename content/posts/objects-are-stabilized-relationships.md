@@ -56,9 +56,9 @@ Thought does not have to choose between freestanding billiard balls and boundary
 
 The razor that resolves this impasse: **Objects are stabilized relationships.**
 
-这一命题同时消解了实体化惯性与无界流变消解：针对实体化，并不存在游离于关系交互之外的自存孤立基质，任何被称为“对象”的事物在审视之下都是一张紧密耦合的动态过程网络；针对无界流变，关系并非转瞬即逝的虚构，因为只要一束关系**在外部扰动下维持住动态平衡、结构不变性与因果稳定**，它就会在宏观上显现为坚实的物体。
+这一命题同时消解了实体化惯性与无界流变消解：针对实体化，凡所遭遇并被称为“对象”的事物，在审视之下显现的并非自存的孤立基质，而是一张紧密耦合的动态过程网络；针对无界流变，关系并非转瞬即逝的虚构，因为只要一束关系**在外部扰动下维持住动态平衡、结构不变性与因果稳定**，它就会在宏观上显现为坚实的物体。
 
-This single formulation dissolves both substance reification and unbounded-flux dissolution: against substance reification, no self-existing, isolated essence stands outside relational interaction, since every entity labeled an "object" reveals itself under inspection to be a tightly coupled network of dynamic processes; against unbounded flux, relations are not ephemeral fictions, because a relational bundle registers as a solid macroscopic object whenever **it maintains dynamic equilibrium, structural invariance, and causal stability under external perturbation.**
+This single formulation dissolves both substance reification and unbounded-flux dissolution: against substance reification, every entity encountered and labeled an "object" reveals itself under inspection not as a self-existing, isolated essence, but as a tightly coupled network of dynamic processes; against unbounded flux, relations are not ephemeral fictions, because a relational bundle registers as a solid macroscopic object whenever **it maintains dynamic equilibrium, structural invariance, and causal stability under external perturbation.**
 
 是什么让一段关系显现为稳定？它在**因果摩擦**的反复考验中维系不散。对岩石而言，关系经由束缚态的电磁与核相互作用维系，对电子而言，则经由不变的场耦合维系——物理学在下游将这些反复呈现的不变性记录为守恒定律，它们并非自上而下支配系统的先在定律；对纸币而言，关系经由法律执行与使用者持续的信任维系。因果摩擦，则是每当不可逆接触检验这种维系时，在下游登记出的阻力与代价。
 
@@ -116,9 +116,9 @@ In conventional academic treatments, relational physics leaves an unclosed loop:
 
 That floating web anchors only when traced back to its irreducible prior: **third-person physical description is the stabilized trace registered by first-person centers, and its ground is first-person perspective and causality, two faces of one coin.**
 
-关系并不悬浮在脱离观察者的真空中。正如[割点可移不可除](../the-cut-moves-but-never-vanishes/)所追溯的，**一段关系唯有在局域的第一人称中心划出操作性切口并记录接触之处，才得以被实际实现、检验并赋予权重。**
+正如[割点可移不可除](../the-cut-moves-but-never-vanishes/)所追溯的，**在局域的第一人称中心划出操作性切口并遭遇接触之处，确定的关系形态得以登记、经受检验并具有权重。** 守住这道边界，既不在表象背后推设脱离观察者的关系底板，也不从外部裁定感知之外没有底层持续存在：如[物质是相对意识感知而稳定的关系](../matter-as-relationships-stabilized-relative-to-conscious-perception/)所追溯的，肯定与否认任何脱离感知的底层——无论是实体，还是独立于观察者的关系结构——两者都发生在意识之内，使这一问题保持不可决断。
 
-Relations do not hover in an observerless vacuum. **A relation is actualized, tested, and weighted only where a localized first-person center draws an operational cut and registers the contact**, as [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) traces.
+**Determinate relational form registers, is tested, and carries weight where a localized first-person center draws an operational cut and encounters contact**, as [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) traces. Holding that boundary neither posits an observer-free relational floor behind appearances nor rules from outside that no substrate persists apart from perception: as [Matter as Relationships Stabilized Relative to Conscious Perception](../matter-as-relationships-stabilized-relative-to-conscious-perception/) traces, affirming and denying any perception-free substrate—whether substance or an observer-independent relational structure—both occur inside consciousness, leaving the question undecidable.
 
 当手掌按在桌面上时，由分子斥力显现出的“对象性”，并不是宇宙计算机在后台运行的一行抽象代码，而是鲜活的意图与肌肉在切近当下遭遇不变量晶格时的直接触觉阻力。所谓“客观物理宇宙”，是一种跨主体不变性：当外化痕迹经由交互返回，加强每个第一人称中心在自身视界内遭遇的稳定化关系时，这种不变性便在该中心内部登记为共振——正如[座位之内的无限进程](../infinity-within-the-seat/)所追溯的，并无高台立于不同座位之外来认证独立于座位的对象。并不存在“客观实在”与“主观实在”的二元割裂——第一人称视角就是实在得以显现的基底，而对象则是在其持续展开中沉淀出来的稳固岛屿。
 

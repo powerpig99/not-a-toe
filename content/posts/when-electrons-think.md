@@ -282,7 +282,7 @@ When explaining the irreversibility of macroscopic change, physics mostly turns 
 
 Its boundary is that it is a statistic downstream. Heat and entropy are macroscopic measures taken of structures that have already stabilized, as they exchange momentum. Placing the source of irreversibility in entropy reverses the order: time as experienced moves forward because every contact is an irreducible act that cannot be taken back (+1), and its statistical footprint in the sediment is recorded as an increase of entropy. Reckoning backward and forward along a dimension of time is a projection made conceptually from the present registration.
 
-由此，物质与心智之间不需要两种实体。皮尔士写过：“物质是衰竭的心智，根深蒂固的习惯成了物理定律。”物质是沉淀下来的关系，因果的交握重复到成了习惯，变化的节律慢到在一次又一次的登记里见不出差别。
+由此，物质与心智之间不需要两种实体。皮尔士写过：“物质是衰竭的心智，根深蒂固的习惯成了物理定律。”物质是沉淀下来的关系，因果的交握重复到成了习惯，变化的节律慢到在一次又一次的登记里见不出差别，[物质是相对意识感知而稳定的关系](../matter-as-relationships-stabilized-relative-to-conscious-perception/)追溯了这一稳定过程。
 
 ```mermaid
 flowchart TD
@@ -303,7 +303,7 @@ flowchart TD
     style Entropy fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
-It follows that no two substances are needed between matter and mind. Peirce wrote: "matter is effete mind, inveterate habits becoming physical laws." Matter is relationship that has settled, causal handshakes repeated until they are habit, with a cadence of change so slow that registration after registration shows no difference.
+It follows that no two substances are needed between matter and mind. Peirce wrote: "matter is effete mind, inveterate habits becoming physical laws." Matter is relationship that has settled, causal handshakes repeated until they are habit, with a cadence of change so slow that registration after registration shows no difference, and [Matter as Relationships Stabilized Relative to Conscious Perception](../matter-as-relationships-stabilized-relative-to-conscious-perception/) traces that stabilization.
 
 ```mermaid
 flowchart TD
