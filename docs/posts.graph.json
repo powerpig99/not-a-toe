@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-27T16:05:19.280Z",
+    "generated_at": "2026-12-27T17:00:44.391Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -396,6 +396,7 @@
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "70fd709a5b65",
       "content/posts/the-mirror-handshake-of-power.md": "5d955e5b3cab",
       "content/posts/the-misallocation-of-agency.md": "681f65f062c2",
+      "content/posts/the-misplacement-of-form-and-knowledge-acquired-in-relation.md": "372045330689",
       "content/posts/the-model-never-becomes-a-second-edge.md": "d5b133db0ca7",
       "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md": "ea8f2dbfb24e",
       "content/posts/the-moral-reversal-and-the-scripted-subject.md": "1b86fef66a2e",
@@ -537,9 +538,9 @@
       "content/book/collective-and-ideology.md": "45767d3387a1",
       "content/book/consciousness.md": "876342fdae10",
       "content/book/economics.md": "069c09d7e96d",
-      "content/book/index-of-premises.md": "09b8119dba1f",
+      "content/book/index-of-premises.md": "7f741c02d9d1",
       "content/book/intelligence.md": "fca3208569b2",
-      "content/book/knowledge-and-learning.md": "c5227116e05c",
+      "content/book/knowledge-and-learning.md": "089e1ea56a3d",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
       "content/book/life-and-statistics.md": "4e589eadc3ac",
       "content/book/machine-learning.md": "6b8fd498a67c",
@@ -557,22 +558,22 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 523,
-      "edges": 16934,
-      "unique_directed": 8341,
+      "posts": 524,
+      "edges": 16966,
+      "unique_directed": 8357,
       "missing_targets": 0,
-      "one_way": 2131,
+      "one_way": 2147,
       "isolated": 0,
-      "posts_with_outbound": 523,
+      "posts_with_outbound": 524,
       "book_pages": 24,
-      "book_edges": 2133,
-      "posts_reached_by_book": 523
+      "book_edges": 2138,
+      "posts_reached_by_book": 524
     }
   },
   "hubs_in": [
     {
       "slug": "your-codebase-is-memory",
-      "in_degree": 418
+      "in_degree": 419
     },
     {
       "slug": "beyond-the-projection",
@@ -648,7 +649,7 @@
     },
     {
       "slug": "closed-reality-in-benchmark-maxing",
-      "in_degree": 39
+      "in_degree": 40
     }
   ],
   "hubs_out": [
@@ -2148,7 +2149,7 @@
       "path": "content/posts/closed-reality-in-benchmark-maxing.md",
       "title": "基准刷榜中的封闭实存 / Closed Reality in Benchmark Maxing",
       "hash": "d48f8bf1d450",
-      "in_degree": 39,
+      "in_degree": 40,
       "out_degree": 38,
       "links_out": [
         "abstraction-boundaries-and-the-moving-edge-of-reality",
@@ -2360,7 +2361,7 @@
       "path": "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md",
       "title": "从形式迷思到逻辑闭环 / From the Myth of Form to the Closed Loop of Logic",
       "hash": "91f704935023",
-      "in_degree": 20,
+      "in_degree": 21,
       "out_degree": 22,
       "links_out": [
         "data-is-local-intelligence-is-allocated",
@@ -2821,7 +2822,7 @@
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
       "hash": "253aa70127c7",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 13,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -3768,7 +3769,7 @@
       "path": "content/posts/formal-unclosability-and-the-forced-compounding-of-residuals.md",
       "title": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals",
       "hash": "c66c1408f8e7",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 15,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -5168,7 +5169,7 @@
       "path": "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md",
       "title": "作为职业的数学不是作为追求的数学 / Math as a Career Is Not Math as a Pursuit",
       "hash": "1a80b026467d",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 12,
       "links_out": [
         "why-mathematics-can-never-be-solved",
@@ -5990,7 +5991,7 @@
       "path": "content/posts/on-education.md",
       "title": "论教育、共振与给人真东西 / On Education, Resonance, and Giving Someone the Real Thing",
       "hash": "2169a4c521b1",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 7,
       "links_out": [
         "the-fallacy-of-post-success-parenting",
@@ -7065,7 +7066,7 @@
       "path": "content/posts/relation-is-no-shared-structure-and-the-lag-of-image.md",
       "title": "关系非共同结构，乃各自感知与形象滞后 / Relation Is No Shared Structure, Only Each Perception and the Lag of Image",
       "hash": "cfb3bc7fa0ed",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 15,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -7296,7 +7297,7 @@
       "path": "content/posts/school_essay_final.md",
       "title": "人工智能为何正在暴露现代学校教育的致命缺陷 / Why AI Is Exposing the Fatal Flaw in Modern Schooling",
       "hash": "5bdfe8795113",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 8,
       "links_out": [
         "on-education",
@@ -7769,7 +7770,7 @@
       "path": "content/posts/successive-reading-and-the-negotiated-boundary-of-language.md",
       "title": "接续阅读与协商中的语言边界 / Successive Reading and the Negotiated Boundary of Language",
       "hash": "e01a27e7d1d7",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 10,
       "links_out": [
         "self-image-speaks-as-if-from-nowhere",
@@ -10801,7 +10802,7 @@
       "path": "content/posts/the-inversion-of-reading-and-the-order-of-inference.md",
       "title": "阅读的倒错与推断的次序 / The Inversion of Reading and the Order of Inference",
       "hash": "a16f0140f938",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 6,
       "links_out": [
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
@@ -10929,7 +10930,7 @@
       "path": "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md",
       "title": "观察者的隐身与无损传递的妄念 / The Invisible Observer and the Delusion of Lossless Transmission",
       "hash": "b87af4026bf1",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 11,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
@@ -11622,6 +11623,34 @@
         "causality-stays-at-the-edge-that-steers",
         "moral-language-as-projection",
         "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng"
+      ]
+    },
+    {
+      "id": "post:the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "kind": "post",
+      "slug": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "path": "content/posts/the-misplacement-of-form-and-knowledge-acquired-in-relation.md",
+      "title": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation",
+      "hash": "372045330689",
+      "in_degree": 0,
+      "out_degree": 16,
+      "links_out": [
+        "the-invisible-observer-and-the-delusion-of-lossless-transmission",
+        "relation-is-no-shared-structure-and-the-lag-of-image",
+        "the-reversal-of-education-and-science",
+        "closed-reality-in-benchmark-maxing",
+        "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "the-unobservable-driver-of-learning",
+        "math-as-a-career-is-not-math-as-a-pursuit",
+        "your-codebase-is-memory",
+        "successive-reading-and-the-negotiated-boundary-of-language",
+        "the-returning-signal-and-its-claim",
+        "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
+        "trusting-the-reader-is-the-last-overstep",
+        "the-inversion-of-reading-and-the-order-of-inference",
+        "formal-unclosability-and-the-forced-compounding-of-residuals",
+        "school_essay_final",
+        "on-education"
       ]
     },
     {
@@ -12771,7 +12800,7 @@
       "path": "content/posts/the-returning-signal-and-its-claim.md",
       "title": "回返的信号与认领 / The Returning Signal and Its Claim",
       "hash": "e9405b460da1",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 14,
       "links_out": [
         "filling-in-in-perception-and-the-single-center-that-steps-out",
@@ -12865,7 +12894,7 @@
       "path": "content/posts/the-reversal-of-education-and-science.md",
       "title": "教育与科学的倒置 / The Inversion of Education and Science",
       "hash": "61a687596ed8",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 5,
       "links_out": [
         "math-as-a-career-is-not-math-as-a-pursuit",
@@ -13954,7 +13983,7 @@
       "path": "content/posts/the-unobservable-driver-of-learning.md",
       "title": "学习中不可观测的驱动力 / The Unobservable Driver of Learning",
       "hash": "2f0e4408b6cf",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 16,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -14364,7 +14393,7 @@
       "path": "content/posts/trusting-the-reader-is-the-last-overstep.md",
       "title": "信任读者是最后的越界 / Trusting the Reader Is the Last Overstep",
       "hash": "2d19c48777e5",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 16,
       "links_out": [
         "rationality-never-travels-across-the-mind",
@@ -15167,7 +15196,7 @@
       "path": "content/posts/your-codebase-is-memory.md",
       "title": "你的代码库即是记忆 / Your Codebase Is Memory",
       "hash": "89d64a78d4b7",
-      "in_degree": 418,
+      "in_degree": 419,
       "out_degree": 16,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -90536,6 +90565,198 @@
       "label": "Judging by Purpose and the Default State of Cognition"
     },
     {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-invisible-observer-and-the-delusion-of-lossless-transmission",
+      "rel": "points_to",
+      "label": "观察者的隐身与无损传递的妄念"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "rel": "points_to",
+      "label": "关系非共同结构，乃各自感知与形象滞后"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-invisible-observer-and-the-delusion-of-lossless-transmission",
+      "rel": "points_to",
+      "label": "The Invisible Observer and the Delusion of Lossless Transmission"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "relation-is-no-shared-structure-and-the-lag-of-image",
+      "rel": "points_to",
+      "label": "Relation Is No Shared Structure, Only Each Perception and the Lag of Image"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-reversal-of-education-and-science",
+      "rel": "points_to",
+      "label": "教育与科学的倒置"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "closed-reality-in-benchmark-maxing",
+      "rel": "points_to",
+      "label": "基准刷榜中的封闭实存"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-reversal-of-education-and-science",
+      "rel": "points_to",
+      "label": "The Inversion of Education and Science"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "closed-reality-in-benchmark-maxing",
+      "rel": "points_to",
+      "label": "Closed Reality in Benchmark Maxing"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "微观聚合的确定性与宏观参照的非强制"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-unobservable-driver-of-learning",
+      "rel": "points_to",
+      "label": "学习中不可观测的驱动力"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "rel": "points_to",
+      "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-unobservable-driver-of-learning",
+      "rel": "points_to",
+      "label": "The Unobservable Driver of Learning"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "math-as-a-career-is-not-math-as-a-pursuit",
+      "rel": "points_to",
+      "label": "作为职业的数学不是作为追求的数学"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "math-as-a-career-is-not-math-as-a-pursuit",
+      "rel": "points_to",
+      "label": "Math as a Career Is Not Math as a Pursuit"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "successive-reading-and-the-negotiated-boundary-of-language",
+      "rel": "points_to",
+      "label": "接续阅读与协商中的语言边界"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-returning-signal-and-its-claim",
+      "rel": "points_to",
+      "label": "回返的信号与认领"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "your-codebase-is-memory",
+      "rel": "points_to",
+      "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "successive-reading-and-the-negotiated-boundary-of-language",
+      "rel": "points_to",
+      "label": "Successive Reading and the Negotiated Boundary of Language"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-returning-signal-and-its-claim",
+      "rel": "points_to",
+      "label": "The Returning Signal and Its Claim"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
+      "rel": "points_to",
+      "label": "从形式迷思到逻辑闭环"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "trusting-the-reader-is-the-last-overstep",
+      "rel": "points_to",
+      "label": "信任读者是最后的越界"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-inversion-of-reading-and-the-order-of-inference",
+      "rel": "points_to",
+      "label": "阅读的倒错与推断的次序"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
+      "rel": "points_to",
+      "label": "From the Myth of Form to the Closed Loop of Logic"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "trusting-the-reader-is-the-last-overstep",
+      "rel": "points_to",
+      "label": "Trusting the Reader Is the Last Overstep"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "the-inversion-of-reading-and-the-order-of-inference",
+      "rel": "points_to",
+      "label": "The Inversion of Reading and the Order of Inference"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "形式不可闭合与残余的强制复利累积"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "school_essay_final",
+      "rel": "points_to",
+      "label": "人工智能为何正在暴露现代学校教育的致命缺陷"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "on-education",
+      "rel": "points_to",
+      "label": "论教育、共振与给人真东西"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
+      "rel": "points_to",
+      "label": "Formal Unclosability and the Forced Compounding of Residuals"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "school_essay_final",
+      "rel": "points_to",
+      "label": "Why AI Is Exposing the Fatal Flaw in Modern Schooling"
+    },
+    {
+      "from": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "to": "on-education",
+      "rel": "points_to",
+      "label": "On Education, Resonance, and Giving Someone the Real Thing"
+    },
+    {
       "from": "the-model-never-becomes-a-second-edge",
       "to": "machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence",
       "rel": "points_to",
@@ -117022,8 +117243,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "09b8119dba1f",
-        "out_degree": 523
+        "hash": "7f741c02d9d1",
+        "out_degree": 524
       },
       {
         "id": "book:intelligence",
@@ -117040,8 +117261,8 @@
         "slug": "knowledge-and-learning",
         "path": "content/book/knowledge-and-learning.md",
         "title": "教育建制与活态求知 / Education, Expertise, and Live Inquiry",
-        "hash": "c5227116e05c",
-        "out_degree": 20
+        "hash": "089e1ea56a3d",
+        "out_degree": 21
       },
       {
         "id": "book:language-and-expression",
@@ -122132,6 +122353,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+        "rel": "collects",
+        "label": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "data-is-local-intelligence-is-allocated",
         "rel": "collects",
         "label": "数据是局部的，智能是分配的 / Data Is Local, Intelligence Is Allocated"
@@ -122858,6 +123085,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+        "rel": "collects",
+        "label": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "externalized-virtue-becomes-its-opposite",
         "rel": "collects",
         "label": "外化善意走向其反面 / Externalized Virtue Becomes Its Opposite"
@@ -123101,6 +123334,12 @@
         "to": "math-as-a-career-is-not-math-as-a-pursuit",
         "rel": "collects",
         "label": "作为职业的数学不是作为追求的数学 / Math as a Career Is Not Math as a Pursuit"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+        "rel": "collects",
+        "label": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation"
       },
       {
         "from": "book:index-of-premises",
@@ -125828,6 +126067,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+        "rel": "collects",
+        "label": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-receptionist-parable-and-the-causal-inversion-of-absence",
         "rel": "collects",
         "label": "前台的寓言与缺席的因果倒置 / The Receptionist Parable and the Causal Inversion of Absence"
@@ -128069,6 +128314,12 @@
         "to": "math-as-a-career-is-not-math-as-a-pursuit",
         "rel": "collects",
         "label": "作为职业的数学不是作为追求的数学 / Math as a Career Is Not Math as a Pursuit"
+      },
+      {
+        "from": "book:knowledge-and-learning",
+        "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+        "rel": "collects",
+        "label": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation"
       },
       {
         "from": "book:language-and-expression",

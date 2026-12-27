@@ -32,3 +32,4 @@ The essays here examine how modern schooling bundles instruction with credential
 - [切平面的行者与完美球面的踩空者 / The Walking Tangent and the Stumbling Sphere](../../posts/the-walking-tangent-and-the-stumbling-sphere/)
 - [回返的信号与认领 / The Returning Signal and Its Claim](../../posts/the-returning-signal-and-its-claim/)
 - [作为职业的数学不是作为追求的数学 / Math as a Career Is Not Math as a Pursuit](../../posts/math-as-a-career-is-not-math-as-a-pursuit/)
+- [形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation](../../posts/the-misplacement-of-form-and-knowledge-acquired-in-relation/)
