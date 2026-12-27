@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-26T23:59:31.363Z",
+    "generated_at": "2026-12-27T01:31:49.643Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -134,7 +134,7 @@
       "content/posts/hardware-locality-is-not-the-information-boundary.md": "419ebce0f180",
       "content/posts/hassabis-einstein-test.md": "2378a6fc0399",
       "content/posts/hassabis-frontier-agi-premise.md": "541fc0653aa1",
-      "content/posts/having-more-is-never-the-cause.md": "fff7b1e393f6",
+      "content/posts/having-more-is-never-the-cause.md": "f466d40c4dcf",
       "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31903eec26ec",
       "content/posts/help-is-half-the-problem.md": "f5e19ffbc7d2",
       "content/posts/hierarchy-from-individual-difference.md": "9234919828f3",
@@ -203,7 +203,7 @@
       "content/posts/overfitting-as-the-follower-mode.md": "775fad0ee9d3",
       "content/posts/ownership-and-self-worthiness.md": "3ad150588b40",
       "content/posts/ownership-cost-freezes-lagged-averages-as-vehicle-property.md": "75a4f4b296e2",
-      "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md": "1792d7ce223f",
+      "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md": "e07053bebe8b",
       "content/posts/perception-perspective-refined.md": "ea1ae6a3aa20",
       "content/posts/performative-hindsight-that-pretends-to-be-foresight.md": "850e16e03824",
       "content/posts/pessimism-is-the-shadow-of-optimism.md": "3c4676b736d5",
@@ -237,7 +237,7 @@
       "content/posts/selection-contradiction-and-open-reality.md": "77d7e2d1b501",
       "content/posts/self-image-speaks-as-if-from-nowhere.md": "e1d3910f12c2",
       "content/posts/self-rl-for-humans.md": "219a4d1e6699",
-      "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md": "c1c18d726886",
+      "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md": "cc602135f05b",
       "content/posts/sensing-before-interpretation.md": "5d3d5257f316",
       "content/posts/shared-boundaries-not-shared-context.md": "2f6c6d06b4b2",
       "content/posts/shared-consciousness-is-intersecting-individualities.md": "3715ba330898",
@@ -284,7 +284,7 @@
       "content/posts/the-category-error-of-better.md": "210708ccfb46",
       "content/posts/the-causal-inversion-of-partnership.md": "cb75b4eb009e",
       "content/posts/the-causal-inversion-of-philosophical-agency.md": "d9297e97d7d6",
-      "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "b166c9ef950f",
+      "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md": "077ecb5284b3",
       "content/posts/the-causal-overstep-of-observation-and-the-first-person-surplus.md": "b9514dcda0a0",
       "content/posts/the-climate-problem-registers-only-as-perception.md": "c138f1002466",
       "content/posts/the-closed-loop-of-representation.md": "9f155afb8725",
@@ -315,7 +315,7 @@
       "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "e466a8952768",
       "content/posts/the-dual-cut.md": "406622cef4e2",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
-      "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "c4b98bf88fd8",
+      "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md": "40abdb3ceb90",
       "content/posts/the-extendable-horizon.md": "0080358aa935",
       "content/posts/the-extension-of-inference-and-indistinguishable-projection.md": "ee38d2317980",
       "content/posts/the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth.md": "48b08ea75655",
@@ -342,7 +342,7 @@
       "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md": "5dd6c762a993",
       "content/posts/the-geometry-of-emergence.md": "214dc705eecb",
       "content/posts/the-geometry-of-mind.md": "cc89e49c21e8",
-      "content/posts/the-geometry-of-success.md": "a9a36b3ceb22",
+      "content/posts/the-geometry-of-success.md": "e2c4370a561c",
       "content/posts/the-geometry-of-the-cut.md": "1fc2cc0a5e0c",
       "content/posts/the-grammar-of-finding-and-the-fading-observer.md": "f0dd9ffb5a15",
       "content/posts/the-hard-problem-of-consciousness-is-consistent-with-learning.md": "0e102ab77e95",
@@ -557,10 +557,10 @@
     },
     "stats": {
       "posts": 522,
-      "edges": 16878,
-      "unique_directed": 8313,
+      "edges": 16890,
+      "unique_directed": 8319,
       "missing_targets": 0,
-      "one_way": 2133,
+      "one_way": 2129,
       "isolated": 0,
       "posts_with_outbound": 522,
       "book_pages": 24,
@@ -4218,9 +4218,9 @@
       "slug": "having-more-is-never-the-cause",
       "path": "content/posts/having-more-is-never-the-cause.md",
       "title": "拥有更多从不是原因 / Having More Is Never the Cause",
-      "hash": "fff7b1e393f6",
+      "hash": "f466d40c4dcf",
       "in_degree": 33,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "not-predicting-is-predicting-without-awareness",
         "performative-hindsight-that-pretends-to-be-foresight",
@@ -4237,6 +4237,7 @@
         "exceptionality-perception-and-the-self-limiting-field-of-problems",
         "the-utility-men-of-progress",
         "symptom-and-cause-in-the-narratives-of-progress",
+        "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
         "hierarchy-from-individual-difference",
         "two-failures-of-trace",
         "ownership-and-self-worthiness",
@@ -6376,9 +6377,9 @@
       "slug": "payoff-as-precondition-and-the-reversal-of-causal-direction",
       "path": "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md",
       "title": "回报作为前提与因果方向的逆转 / Payoff as Precondition and the Reversal of Causal Direction",
-      "hash": "1792d7ce223f",
+      "hash": "e07053bebe8b",
       "in_degree": 15,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "qian-yin-hou-guo",
         "curiosity-first-the-hidden-engine-of-talent-and-development",
@@ -6392,7 +6393,8 @@
         "the-invisible-first-move",
         "the-path-drawn-one-step-at-a-time",
         "causality-all-the-way",
-        "the-dynamically-discovered-loss-function-and-the-conversion-of-error"
+        "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
+        "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status"
       ]
     },
     {
@@ -7009,7 +7011,7 @@
       "path": "content/posts/reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status.md",
       "title": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status",
       "hash": "c4036f0fbbb7",
-      "in_degree": 0,
+      "in_degree": 6,
       "out_degree": 13,
       "links_out": [
         "hierarchy-from-individual-difference",
@@ -7392,11 +7394,12 @@
       "slug": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
       "path": "content/posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success.md",
       "title": "自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success",
-      "hash": "c1c18d726886",
+      "hash": "cc602135f05b",
       "in_degree": 8,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
+        "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
         "ownership-and-self-worthiness",
         "judgment-is-not-a-stock",
         "closing-the-field-and-the-causal-reversal-of-value-generation",
@@ -8739,11 +8742,12 @@
       "slug": "the-causal-order-of-private-residuals-and-social-surplus",
       "path": "content/posts/the-causal-order-of-private-residuals-and-social-surplus.md",
       "title": "私人残差与社会剩余的因果次序 / The Causal Order of Private Residuals and Social Surplus",
-      "hash": "b166c9ef950f",
+      "hash": "077ecb5284b3",
       "in_degree": 24,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "having-more-is-never-the-cause",
+        "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
         "the-frontier-lifts-the-floor",
         "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
         "order-surplus-and-the-moral-intercept",
@@ -9543,9 +9547,9 @@
       "slug": "the-explanatory-trap-of-the-ordinary-perspective",
       "path": "content/posts/the-explanatory-trap-of-the-ordinary-perspective.md",
       "title": "“普通人视角”的解释陷阱 / The Explanatory Trap of the \"Ordinary Perspective\"",
-      "hash": "c4b98bf88fd8",
+      "hash": "40abdb3ceb90",
       "in_degree": 18,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
@@ -9560,6 +9564,7 @@
         "your-codebase-is-memory",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "choice-itself-has-no-inherent-weight",
+        "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
         "coordinate-systems-mind-and-degrees-of-freedom",
         "the-geometry-of-the-cut",
         "one-cannot-escape-ones-own-mind",
@@ -10276,11 +10281,12 @@
       "slug": "the-geometry-of-success",
       "path": "content/posts/the-geometry-of-success.md",
       "title": "成功的几何学 / The Geometry of Success",
-      "hash": "a9a36b3ceb22",
+      "hash": "e2c4370a561c",
       "in_degree": 14,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "cheng-gong-xue",
+        "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
         "the-generative-atlas-of-macroscopic-phenomena",
         "the-extendable-horizon",
         "closed-assumptions-squeeze-compounding-into-s-curves",
@@ -39334,6 +39340,12 @@
     },
     {
       "from": "having-more-is-never-the-cause",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "较少恐惧的区分与后来地位的叙事倒置"
+    },
+    {
+      "from": "having-more-is-never-the-cause",
       "to": "exceptionality-perception-and-the-self-limiting-field-of-problems",
       "rel": "points_to",
       "label": "Exceptionality, Perception, and the Self-Limiting Field of Problems"
@@ -39349,6 +39361,12 @@
       "to": "symptom-and-cause-in-the-narratives-of-progress",
       "rel": "points_to",
       "label": "Symptom and Cause in the Narratives of Progress"
+    },
+    {
+      "from": "having-more-is-never-the-cause",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "Reduced Fear of Distinction and the Narrative Inversion of Later Status"
     },
     {
       "from": "having-more-is-never-the-cause",
@@ -55455,6 +55473,18 @@
       "label": "The Dynamically Discovered Loss Function and the Conversion of Residual Error"
     },
     {
+      "from": "payoff-as-precondition-and-the-reversal-of-causal-direction",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "较少恐惧的区分与后来地位的叙事倒置"
+    },
+    {
+      "from": "payoff-as-precondition-and-the-reversal-of-causal-direction",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "Reduced Fear of Distinction and the Narrative Inversion of Later Status"
+    },
+    {
       "from": "perception-perspective-refined",
       "to": "filling-in-in-perception-and-the-single-center-that-steps-out",
       "rel": "points_to",
@@ -62677,6 +62707,18 @@
       "to": "the-generative-mechanics-of-value-money-and-wealth",
       "rel": "points_to",
       "label": "The Generative Mechanics of Value, Money, and Wealth"
+    },
+    {
+      "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "较少恐惧的区分与后来地位的叙事倒置"
+    },
+    {
+      "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "Reduced Fear of Distinction and the Narrative Inversion of Later Status"
     },
     {
       "from": "self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success",
@@ -71482,9 +71524,21 @@
     },
     {
       "from": "the-causal-order-of-private-residuals-and-social-surplus",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "较少恐惧的区分与后来地位的叙事倒置"
+    },
+    {
+      "from": "the-causal-order-of-private-residuals-and-social-surplus",
       "to": "having-more-is-never-the-cause",
       "rel": "points_to",
       "label": "Having More Is Never the Cause"
+    },
+    {
+      "from": "the-causal-order-of-private-residuals-and-social-surplus",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "Reduced Fear of Distinction and the Narrative Inversion of Later Status"
     },
     {
       "from": "the-causal-order-of-private-residuals-and-social-surplus",
@@ -76972,6 +77026,18 @@
     },
     {
       "from": "the-explanatory-trap-of-the-ordinary-perspective",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "较少恐惧的区分与后来地位的叙事倒置"
+    },
+    {
+      "from": "the-explanatory-trap-of-the-ordinary-perspective",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "Reduced Fear of Distinction and the Narrative Inversion of Later Status"
+    },
+    {
+      "from": "the-explanatory-trap-of-the-ordinary-perspective",
       "to": "coordinate-systems-mind-and-degrees-of-freedom",
       "rel": "points_to",
       "label": "坐标系、心智与自由度"
@@ -81814,9 +81880,21 @@
     },
     {
       "from": "the-geometry-of-success",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "较少恐惧的区分与后来地位的叙事倒置"
+    },
+    {
+      "from": "the-geometry-of-success",
       "to": "cheng-gong-xue",
       "rel": "points_to",
       "label": "Theories After Success"
+    },
+    {
+      "from": "the-geometry-of-success",
+      "to": "reduced-fear-of-distinction-and-the-narrative-inversion-of-later-status",
+      "rel": "points_to",
+      "label": "Reduced Fear of Distinction and the Narrative Inversion of Later Status"
     },
     {
       "from": "the-geometry-of-success",
