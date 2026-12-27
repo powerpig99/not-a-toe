@@ -3526,12 +3526,7 @@ async def main() -> dict:
                 s_post_nodes.append(node_entry)
 
         if not s_post_nodes:
-            last_layer_prefix = (
-                f"## {layers_summary[-1]['layer']} ("
-                if layers_summary
-                else (f"## {existing_layers[-1]['label']} (" if existing_layers else sleep_section_prefix)
-            )
-            upsert_wave_checkbox(last_layer_prefix, "_post-wave-sweep", "x", " (NO_DELTA; `S_post = ∅`)", root=ROOT)
+            upsert_wave_checkbox(sleep_section_prefix, "_post-wave-sweep", "x", " (NO_DELTA; `S_post = ∅`)", root=ROOT)
             log(f"_post-wave-sweep (r{round_num}): NO_DELTA (S_post = ∅)")
             break
 
@@ -3571,13 +3566,8 @@ async def main() -> dict:
         failed_nodes.extend(sp_fails)
         wave_text = wave_path.read_text(encoding="utf-8")
         if halt_reason is None and not round_deltas:
-            last_layer_prefix = (
-                f"## {layers_summary[-1]['layer']} ("
-                if layers_summary
-                else f"## {sp_label} ("
-            )
             upsert_wave_checkbox(
-                last_layer_prefix,
+                sleep_section_prefix,
                 "_post-wave-sweep",
                 "x",
                 f" (NO_DELTA; `S_post = ∅` — zero new DELTA commits from `{sp_label}`)",
