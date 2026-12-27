@@ -147,7 +147,7 @@ flowchart TD
     subgraph S_Final["Stage 3: Deterministic Assembly, Audits, Publish, Recap & Sleep Dispatch"]
         LockZH --> B5["Dispatcher / Assembler & Post-Run Recap<br/>1. Recompute & confirm en.md + zh.md sha256 (Stage 2 context drops)<br/>2. Interleave locked en.md + zh.md into content/posts/slug.md<br/>3. Sync Book Part, Index of Premises, title-translations.json & incoming anchors<br/>4. Run audit-post.py, audit-book.py, build.mjs, project-posts-graph.mjs<br/>5. Run Recap (settled per §4.5)<br/>6. Commit (tracked paths only), push, verify live HTTP 200, delete work/slug/ once settled"]
         B5 -->|"After New Post N"| Sleep1["/sleep: Shallow Sleep<br/>L1 = (links_out(N) ∪ S_pre) - {N}; DELTA wave per §4.2"]
-        Sleep1 -->|"After the DELTA ripple converges"| SleepK["/deep-sleep: Deep Sleep<br/>All remaining unvisited posts + book/site contents<br/>in batches per §4.3 until next /wake"]
+        Sleep1 -->|"After the DELTA ripple converges"| SleepK["/deep-sleep: Deep Sleep<br/>All remaining unvisited posts + book/site contents<br/>in batches per §4.3 until the Living Book consolidates"]
         Sleep1 -.->|"Each node in Lk"| B1
         SleepK -.->|"Each node in a batch"| B1
     end

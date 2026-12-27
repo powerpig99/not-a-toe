@@ -21,7 +21,7 @@ Checks for each `work/<slug>/` node:
   4. With `--record-batch <m> --commit <sha> <slug1> ...`, deterministically updates
      `work/wave.md` checkboxes, prunes completed items and appends `DELTA (propagates)`
      and `### For work/todo.md` items in `work/todo.md`, and writes `work/_logs/batch-<m>.md`.
-  5. With `--clean-sleep [--dry-run]`, first checks `work/_logs/` for any active
+  5. With `--clean-sleep [--dry-run] [--force]`, first checks `work/_logs/` for any active
      `recap.md` / `*-recap.md` carrying `STATUS: IN_PROGRESS` (without `RECAP: confirmed`),
      deferring cleanup with `CLEAN_SLEEP_DEFERRED` (exit 0) while a `/recap` is actively
      reading `work/`; otherwise deterministically harvests any unrecorded
@@ -29,8 +29,9 @@ Checks for each `work/<slug>/` node:
      directories to be deleted into `work/todo.md` and deletes completed `[x]` `/sleep` node
      and sweep directories recorded in `work/wave.md` (`_plan-consolidation`,
      `_reverse-link-sweep`, `_post-wave-sweep` and `_post-wave-sweep-r*` round archives,
-     `_logs` when at least one wave node, sweep, or settled prior-wave orphan is cleaned and
-     no unsettled `work/_logs/*-recap.md` with `open_issues > 0` remains, and `[x]` node
+     `_logs` when `work/wave.md` has zero unchecked `[ ]` items and
+     `compute_remaining_unvisited() == 0` — or `--force` is passed — and no unsettled
+     `work/_logs/*-recap.md` with `open_issues > 0` remains, and `[x]` node
      slugs—along with their `_l*-<slug>` and `_sp*-<slug>` prior-pass archives—whose post
      exists in `content/posts/<slug>.md` and that have no pending `work/_wake/<slug>/handoff.md`),
      as well as settled prior-wave orphan `work/<slug>/` directories satisfying all four
@@ -38,7 +39,9 @@ Checks for each `work/<slug>/` node:
      in `work/wave.md`, and complete Stage 1/2 sign-off with clean post git status whose
      explicit `Prior:` origin differs from active `- N:` and active wave `DELTA` commits)
      and settled deferred `/wake` or direct-refinement workspaces satisfying all five
-     strict guards (Stage 3 post-publish `work/<slug>/_wake/` marker directory exists
+     strict guards (preserved while an active wave is incomplete or when the slug is newer
+     than the active wave's `- N:` origin frontier unless `--force` is passed; Stage 3
+     post-publish `work/<slug>/_wake/` marker directory exists
      OR—with no `.h1-sync.json`, no active-wave `Prior:`, and no untucked flat
      `work/_wake/` seed files—locked `work/<slug>/{en,zh}.md` interleave byte-identically
      to git-clean `content/posts/<slug>.md`, published post exists with clean git status,
@@ -52,7 +55,7 @@ Usage:
   python3 scripts/check-signoffs.py --stage1 [--commit <sha>] <slug> [<slug2> ...]
   python3 scripts/check-signoffs.py --locators [--commit <sha>] <notes.md> [<notes2.md> ...]
   python3 scripts/check-signoffs.py --record-batch <m> --commit <sha> [--deploy-run <id>] [--problem <note>] <slug1> [<slug2> ...]
-  python3 scripts/check-signoffs.py --clean-sleep [--dry-run]
+  python3 scripts/check-signoffs.py --clean-sleep [--dry-run] [--force]
 """
 
 from __future__ import annotations
@@ -1227,12 +1230,74 @@ def filter_and_dedup_todo_items(
     return accepted_lines
 
 
+def compute_origin_frontier_posts(wave_text: str) -> set[str] | None:
+    """Return union of post slugs present in `content/posts/` across resolvable `- N:` SHAs.
+
+    Returns None when `work/wave.md` carries no `- N: <slug>@<sha>` origin tokens or
+    none of those SHAs resolve in git (keeping all live posts eligible for standalone runs).
+    """
+    origins, _ = _extract_active_wave_origins(wave_text)
+    shas: list[str] = []
+    for _, sha in origins:
+        if sha not in shas:
+            shas.append(sha)
+    if not shas:
+        return None
+
+    frontier: set[str] = set()
+    resolved_any = False
+    for sha in shas:
+        if sha.startswith("-") or not _SAFE_REV_RE.match(sha):
+            continue
+        try:
+            proc = subprocess.run(
+                ["git", "-C", str(ROOT), "ls-tree", "--name-only", "-z", sha, "--", "content/posts/"],
+                capture_output=True,
+                check=False,
+            )
+        except OSError:
+            continue
+        if proc.returncode != 0:
+            continue
+        sha_posts: set[str] = set()
+        for raw_entry in proc.stdout.decode("utf-8", errors="replace").split("\0"):
+            if not raw_entry or not raw_entry.startswith("content/posts/"):
+                continue
+            name = raw_entry[len("content/posts/") :]
+            if "/" in name or not name.endswith(".md") or name == "README.md":
+                continue
+            sha_posts.add(name[:-3])
+        if sha_posts:
+            resolved_any = True
+            frontier.update(sha_posts)
+    return frontier if resolved_any else None
+
+
+def _extract_unchecked_todo_eval_posts(
+    valid_posts: set[str],
+    valid_books: set[str],
+) -> set[str]:
+    todo_path = ROOT / "work" / "todo.md"
+    if not todo_path.is_file():
+        return set()
+    targets: set[str] = set()
+    for line in todo_path.read_text(encoding="utf-8").splitlines():
+        if not re.match(r"^-\s+\[\s\]\s+", line):
+            continue
+        spec = parse_todo_item(line, valid_posts, valid_books)
+        if spec["kind"] == "eval_post":
+            for slug in spec["targets"]:  # type: ignore[union-attr]
+                targets.add(str(slug))
+    return targets
+
+
 def compute_remaining_unvisited() -> int:
     wave_path = ROOT / "work" / "wave.md"
+    wave_text = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
     visited: set[str] = set()
-    if wave_path.is_file():
+    if wave_text:
         in_batch_or_visited = False
-        for line in wave_path.read_text(encoding="utf-8").splitlines():
+        for line in wave_text.splitlines():
             if line.startswith("## "):
                 in_batch_or_visited = bool(
                     re.match(r"^##\s+(?:Deep Sleep Batch\s+\d+|Visited)\b", line)
@@ -1246,7 +1311,13 @@ def compute_remaining_unvisited() -> int:
                 continue
             visited.add(slug)
     all_posts, book_surfaces = valid_corpus_targets()
-    unvisited_posts = len(all_posts - visited)
+    frontier_posts = compute_origin_frontier_posts(wave_text) if wave_text else None
+    if frontier_posts is not None:
+        todo_eval_posts = _extract_unchecked_todo_eval_posts(all_posts, book_surfaces)
+        eligible_posts = (all_posts & frontier_posts) | (all_posts & todo_eval_posts)
+    else:
+        eligible_posts = all_posts
+    unvisited_posts = len(eligible_posts - visited)
     unvisited_book = len(book_surfaces - visited)
     return unvisited_posts + unvisited_book
 
@@ -1774,7 +1845,18 @@ def _is_settled_waking_workspace(
     active_origins: list[tuple[str, str]] | tuple[tuple[str, str], ...] = (),
     active_wave_shas: set[str] | frozenset[str] = frozenset(),
     has_flat_wake_seeds: bool | None = None,
+    frontier_posts: set[str] | None = None,
+    wave_incomplete: bool = False,
+    force: bool = False,
 ) -> bool:
+    # Lifecycle guard (Option 1A + 2A): never delete a concurrent /wake workspace while
+    # an active wave is incomplete, nor a post-frontier /wake workspace belonging to the
+    # next wave, unless --force is explicitly passed.
+    if not force:
+        if frontier_posts is not None and slug not in frontier_posts:
+            return False
+        if wave_incomplete:
+            return False
     # Guard 1: either explicit post-publish Stage 3 tuck marker `work/<slug>/_wake/`
     # OR (for direct Stage 1–3 refinements without Stage 0 `_wake/` seed files)
     # byte-exact interleave parity against git-clean `content/posts/<slug>.md` (verified after Guard 5)
@@ -1858,7 +1940,7 @@ def _is_settled_waking_workspace(
         return False
 
 
-def clean_sleep(dry_run: bool = False) -> int:
+def clean_sleep(dry_run: bool = False, force: bool = False) -> int:
     work_root = ROOT / "work"
     active_recaps = find_active_recap_logs(work_root / "_logs")
     if active_recaps:
@@ -1870,9 +1952,15 @@ def clean_sleep(dry_run: bool = False) -> int:
         return 0
 
     wave_path = work_root / "wave.md"
-    wave_text = wave_path.read_text(encoding="utf-8") if wave_path.is_file() else ""
+    wave_exists = wave_path.is_file()
+    wave_text = wave_path.read_text(encoding="utf-8") if wave_exists else ""
     active_origins, active_wave_shas = _extract_active_wave_origins(wave_text)
     active_or_hold_slugs = _extract_unchecked_or_hold_slugs(wave_text)
+    frontier_posts = compute_origin_frontier_posts(wave_text) if wave_text else None
+    has_unchecked_wave = bool(re.search(r"^-\s+\[\s\]\s+", wave_text, flags=re.MULTILINE))
+    remaining_unvisited = compute_remaining_unvisited()
+    wave_incomplete = has_unchecked_wave or (remaining_unvisited > 0)
+    active_wave_incomplete = wave_exists and wave_incomplete
     special_sweeps = ("_plan-consolidation", "_reverse-link-sweep", "_post-wave-sweep")
     checked_specials: list[str] = []
     checked_slugs: list[str] = []
@@ -1972,12 +2060,22 @@ def clean_sleep(dry_run: bool = False) -> int:
                 active_origins=active_origins,
                 active_wave_shas=active_wave_shas,
                 has_flat_wake_seeds=has_flat_wake_seeds,
+                frontier_posts=frontier_posts,
+                wave_incomplete=active_wave_incomplete,
+                force=force,
             ):
                 waking_slugs.append(name)
                 eligible_names.append(name)
 
     unsettled_recaps = find_unsettled_recap_logs(work_root / "_logs")
-    if (checked_slugs or checked_specials or checked_book_surfaces or orphan_slugs or waking_slugs) and not unsettled_recaps:
+    logs_eligible = not unsettled_recaps and (
+        force
+        or (
+            not wave_incomplete
+            and bool(checked_slugs or checked_specials or checked_book_surfaces or orphan_slugs or waking_slugs)
+        )
+    )
+    if logs_eligible:
         if "_logs" not in eligible_names:
             eligible_names.append("_logs")
 
@@ -2052,6 +2150,11 @@ def clean_sleep(dry_run: bool = False) -> int:
         if unsettled_recaps:
             unsettled_rel = [str(p.relative_to(ROOT)) for p in unsettled_recaps]
             print(f"UNSETTLED_RECAP_LOGS: {', '.join(unsettled_rel)}")
+        if wave_incomplete and not force and not unsettled_recaps and (work_root / "_logs").is_dir():
+            print(
+                f"PRESERVED_LOGS_INCOMPLETE_WAVE: has_unchecked={has_unchecked_wave} "
+                f"remaining={remaining_unvisited}"
+            )
         return 0
 
     if new_todo_lines:
@@ -2112,11 +2215,12 @@ def normalize_slug_arg(raw: str) -> str:
 def main(argv: list[str]) -> int:
     if "--clean-sleep" in argv[1:]:
         dry_run = "--dry-run" in argv[1:]
-        extra = [a for a in argv[1:] if a not in ("--clean-sleep", "--dry-run")]
+        force = "--force" in argv[1:]
+        extra = [a for a in argv[1:] if a not in ("--clean-sleep", "--dry-run", "--force")]
         if extra:
-            print("Usage: python3 scripts/check-signoffs.py --clean-sleep [--dry-run]", file=sys.stderr)
+            print("Usage: python3 scripts/check-signoffs.py --clean-sleep [--dry-run] [--force]", file=sys.stderr)
             return 2
-        return clean_sleep(dry_run=dry_run)
+        return clean_sleep(dry_run=dry_run, force=force)
 
     if "--locators" in argv[1:]:
         usage = "Usage: python3 scripts/check-signoffs.py --locators [--commit <sha>] <notes.md> [<notes2.md> ...]"

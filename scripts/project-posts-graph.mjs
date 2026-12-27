@@ -19,6 +19,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
@@ -574,6 +575,58 @@ function deriveConcurrency(r) {
   return 12;
 }
 
+/**
+ * Compute the union of post slugs present in `content/posts/` across all resolvable
+ * `@<sha>` tokens in `- N:` lines of `work/wave.md` via O(1) `git ls-tree`.
+ * Returns null when no `- N:` SHA exists or none resolve in git (all live posts eligible).
+ */
+function computeOriginFrontierPosts(waveText) {
+  if (!waveText) return null;
+  const shas = [];
+  const seenShas = new Set();
+  const originLineRe = /^-\s+N:\s*(.+)$/gm;
+  const originTokenRe = /([A-Za-z0-9][A-Za-z0-9_-]*)@([0-9a-fA-F]{7,40})\b/g;
+  let lineMatch;
+  while ((lineMatch = originLineRe.exec(waveText)) !== null) {
+    let tokMatch;
+    while ((tokMatch = originTokenRe.exec(lineMatch[1])) !== null) {
+      const sha = tokMatch[2].toLowerCase();
+      if (!seenShas.has(sha)) {
+        seenShas.add(sha);
+        shas.push(sha);
+      }
+    }
+  }
+  if (shas.length === 0) return null;
+
+  const frontier = new Set();
+  let resolvedAny = false;
+  for (const sha of shas) {
+    let stdout;
+    try {
+      stdout = execFileSync(
+        'git',
+        ['-C', root, 'ls-tree', '--name-only', '-z', sha, '--', 'content/posts/'],
+        { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] },
+      );
+    } catch {
+      continue;
+    }
+    const shaPosts = [];
+    for (const rawEntry of stdout.split('\0')) {
+      if (!rawEntry || !rawEntry.startsWith('content/posts/')) continue;
+      const name = rawEntry.slice('content/posts/'.length);
+      if (name.includes('/') || !name.endsWith('.md') || name === 'README.md') continue;
+      shaPosts.push(name.slice(0, -3));
+    }
+    if (shaPosts.length > 0) {
+      resolvedAny = true;
+      for (const s of shaPosts) frontier.add(s);
+    }
+  }
+  return resolvedAny ? frontier : null;
+}
+
 /** Write docs/posts.graph.json only when content beyond meta.generated_at changed. */
 function writeGraphIfChanged(builtGraph) {
   if (fs.existsSync(outJson)) {
@@ -722,6 +775,23 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     }
   }
 
+  const frontierPosts = computeOriginFrontierPosts(waveText);
+  const deferredSet = new Set();
+  const deferredPostFrontier = [];
+  if (frontierPosts !== null) {
+    for (const item of orderedEssays) {
+      if (!frontierPosts.has(item.slug) && !todoPostMeta.has(item.slug)) {
+        deferredSet.add(item.slug);
+        if (!settledVisited.has(item.slug) && !deferredPostFrontier.includes(item.slug)) {
+          deferredPostFrontier.push(item.slug);
+        }
+      }
+    }
+  }
+  const eligibleEssays = deferredSet.size > 0
+    ? orderedEssays.filter((e) => !deferredSet.has(e.slug))
+    : orderedEssays;
+
   // Case A: resume unchecked nodes in the latest batch if any remain
   // (skipping slugs already settled unless an open work/todo.md item explicitly requests re-evaluation)
   const latestItems = batches.get(lastBatchNum) || [];
@@ -729,6 +799,7 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     (it) =>
       !it.checked &&
       !(it.rawStatus || '').startsWith('HOLD') &&
+      !deferredSet.has(it.slug) &&
       (todoPostMeta.has(it.slug) || todoBookSurfaceSet.has(it.slug) || !settledVisited.has(it.slug)),
   );
   if (uncheckedInLatest.length > 0) {
@@ -752,7 +823,7 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
         related: meta ? meta.related : 'none',
       };
     });
-    const unvisitedPosts = orderedEssays.filter((e) => !visited.has(e.slug)).length;
+    const unvisitedPosts = eligibleEssays.filter((e) => !visited.has(e.slug)).length;
     const bookAll = ['_book:preface', ...partOrder.map((p) => `_book:${p}`), '_book:index-of-premises'];
     const unvisitedBook = partFilter ? 0 : bookAll.filter((b) => !visited.has(b)).length;
     const w = deriveConcurrency(selected.length);
@@ -762,6 +833,9 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     selected.forEach((item, i) => {
       console.log(`${i + 1}. ${item.slug} | part=${item.part} | source=${item.source} | related=${item.related}`);
     });
+    if (deferredPostFrontier.length > 0) {
+      console.log(`DEFERRED_POST_FRONTIER: ${deferredPostFrontier.join(', ')}`);
+    }
     return;
   }
 
@@ -782,7 +856,7 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
     queuedSet.add(slug);
   }
 
-  for (const item of orderedEssays) {
+  for (const item of eligibleEssays) {
     if (visited.has(item.slug) || queuedSet.has(item.slug)) continue;
     queue.push({
       slug: item.slug,
@@ -812,7 +886,7 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   const nextNum = lastBatchNum + 1;
   const selected = queue.slice(0, bSize);
   const visitedAfter = new Set([...visited, ...selected.map((x) => x.slug)]);
-  const remPosts = orderedEssays.filter((e) => !visitedAfter.has(e.slug)).length;
+  const remPosts = eligibleEssays.filter((e) => !visitedAfter.has(e.slug)).length;
   const remBook = partFilter ? 0 : bookSurfaces.filter((b) => !visitedAfter.has(b)).length;
   const remainingAfter = remPosts + remBook;
   const w = deriveConcurrency(selected.length);
@@ -862,6 +936,9 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   selected.forEach((item, i) => {
     console.log(`${i + 1}. ${item.slug} | part=${item.part} | source=${item.source} | related=${item.related}`);
   });
+  if (deferredPostFrontier.length > 0) {
+    console.log(`DEFERRED_POST_FRONTIER: ${deferredPostFrontier.join(', ')}`);
+  }
 }
 
 if (wantNextBatch) {

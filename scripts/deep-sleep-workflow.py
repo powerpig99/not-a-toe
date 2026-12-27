@@ -164,12 +164,14 @@ async def run_cmd(
     cmd: list[str],
     *,
     cwd: Path | None = None,
+    env: dict[str, str] | None = None,
     check: bool = False,
 ) -> subprocess.CompletedProcess[str]:
     proc = await asyncio.to_thread(
         subprocess.run,
         cmd,
         cwd=str(cwd or ROOT),
+        env=env,
         stdin=subprocess.DEVNULL,
         capture_output=True,
         text=True,
@@ -333,15 +335,14 @@ def diff_snapshots(before: dict[str, str], after: dict[str, str]) -> list[str]:
     ]
 
 
-def parse_porcelain_z_paths(stdout: str) -> list[str]:
-    """Parse NUL-delimited `git status --porcelain -z` output into unique repo-relative paths.
+def parse_porcelain_z_entries(stdout: str) -> list[tuple[str, list[str]]]:
+    """Parse NUL-delimited `git status --porcelain -z` output into `(xy, [paths])` entries.
 
     For rename (`R`) and copy (`C`) entries (`XY dest\\0orig\\0`), both destination
-    and original paths are returned so guards catch moves touching protected anchors.
+    and original paths are included so guards catch moves touching protected anchors.
     """
     tokens = stdout.split("\0")
-    paths: list[str] = []
-    seen: set[str] = set()
+    entries: list[tuple[str, list[str]]] = []
     i = 0
     while i < len(tokens):
         entry = tokens[i]
@@ -350,16 +351,31 @@ def parse_porcelain_z_paths(stdout: str) -> list[str]:
             continue
         xy = entry[:2]
         dest = entry[3:]
-        if dest and dest not in seen:
-            seen.add(dest)
-            paths.append(dest)
+        paths = [dest] if dest else []
         if xy[0] in ("R", "C") or xy[1] in ("R", "C"):
             if i < len(tokens):
                 orig = tokens[i]
                 i += 1
-                if orig and orig not in seen:
-                    seen.add(orig)
+                if orig and orig not in paths:
                     paths.append(orig)
+        if paths:
+            entries.append((xy, paths))
+    return entries
+
+
+def parse_porcelain_z_paths(stdout: str) -> list[str]:
+    """Parse NUL-delimited `git status --porcelain -z` output into unique repo-relative paths.
+
+    For rename (`R`) and copy (`C`) entries (`XY dest\\0orig\\0`), both destination
+    and original paths are returned so guards catch moves touching protected anchors.
+    """
+    paths: list[str] = []
+    seen: set[str] = set()
+    for _, entry_paths in parse_porcelain_z_entries(stdout):
+        for p in entry_paths:
+            if p not in seen:
+                seen.add(p)
+                paths.append(p)
     return paths
 
 
@@ -467,7 +483,7 @@ async def finalize_batch_recap(
         await run_cmd(["git", "add", "--", *dirty_recap_files], cwd=root, check=True)
         await run_cmd(["git", "commit", "-m", f"Apply Deep Sleep Batch {batch_num} recap"], cwd=root, check=True)
         if push:
-            await run_cmd(["git", "push", "origin", "main"], cwd=root, check=True)
+            await push_with_bounded_rebase(root=root, reverify_site=True, label=f"Batch {batch_num} recap")
     return open_issues, [], None
 
 
@@ -900,10 +916,10 @@ async def safe_run_node(
         }
 
 
-def mark_hold_in_wave(batch_num: int, hold_slugs: list[str]) -> None:
+def mark_hold_in_wave(batch_num: int, hold_slugs: list[str], *, root: Path = ROOT) -> None:
     if not hold_slugs:
         return
-    wave_path = ROOT / "work" / "wave.md"
+    wave_path = root / "work" / "wave.md"
     if not wave_path.is_file():
         return
     lines = wave_path.read_text(encoding="utf-8").splitlines()
@@ -991,6 +1007,215 @@ async def snapshot_dirty_paths(*, root: Path = ROOT) -> set[str]:
         check=True,
     )
     return set(parse_porcelain_z_paths(proc.stdout))
+
+
+_NON_FF_PUSH_RE = re.compile(
+    r"non-fast-forward|fetch first|tip of your current branch is behind|"
+    r"remote contains work that you do not have locally",
+    flags=re.IGNORECASE,
+)
+
+
+def is_non_fast_forward_push_error(output: str) -> bool:
+    return bool(_NON_FF_PUSH_RE.search(output or ""))
+
+
+def _git_dir(root: Path) -> Path:
+    dot_git = root / ".git"
+    if dot_git.is_dir():
+        return dot_git
+    if dot_git.is_file():
+        text = dot_git.read_text(encoding="utf-8", errors="replace").strip()
+        if text.startswith("gitdir:"):
+            raw = text.split(":", 1)[1].strip()
+            p = Path(raw)
+            return p if p.is_absolute() else (root / p).resolve()
+    return dot_git
+
+
+def _is_rebase_in_progress(root: Path) -> bool:
+    gd = _git_dir(root)
+    return (gd / "rebase-merge").exists() or (gd / "rebase-apply").exists()
+
+
+async def check_stage3_preconditions(
+    delta_slugs: list[str],
+    *,
+    require_git_clean: bool = True,
+    root: Path = ROOT,
+) -> str | None:
+    """Fail-closed Stage 3 gate checked before mutating `content/` or staging.
+
+    Returns a human-readable pause reason (signaling `PAUSED_FOR_WAKE` without
+    corrupting verified `work/<slug>/` sign-offs), or None when clear to proceed.
+    """
+    if (root / "work" / "_wake" / "interrupt").exists():
+        return "work/_wake/interrupt is present"
+    if not require_git_clean:
+        return None
+    if (_git_dir(root) / "index.lock").exists():
+        return ".git/index.lock is present"
+
+    batch_scope = {
+        target_path_for(slug, root=root)[1].relative_to(root).as_posix()
+        for slug in delta_slugs
+    } | {"docs/posts.graph.json"}
+
+    status_proc = await run_cmd(
+        ["git", "status", "--porcelain", "-z", "-uall"],
+        cwd=root,
+        check=True,
+    )
+    staged: list[str] = []
+    unexpected_tracked: list[str] = []
+    unexpected_untracked_in_scope: list[str] = []
+    for xy, paths in parse_porcelain_z_entries(status_proc.stdout):
+        if xy == "!!":
+            continue
+        is_untracked = xy == "??"
+        if not is_untracked and xy[0] not in (" ", "?"):
+            for p in paths:
+                if p not in staged:
+                    staged.append(p)
+        for p in paths:
+            if p in batch_scope:
+                continue
+            if is_untracked:
+                if is_in_stage3_scope(p) and p not in unexpected_untracked_in_scope:
+                    unexpected_untracked_in_scope.append(p)
+            else:
+                if p not in unexpected_tracked:
+                    unexpected_tracked.append(p)
+
+    if staged:
+        return "pre-staged git index entries present: " + ", ".join(sorted(staged))
+    if unexpected_tracked:
+        return "unexpected dirty tracked files outside batch scope: " + ", ".join(sorted(unexpected_tracked))
+    if unexpected_untracked_in_scope:
+        return "unexpected untracked Stage 3 files outside batch scope: " + ", ".join(sorted(unexpected_untracked_in_scope))
+    return None
+
+
+async def push_with_bounded_rebase(
+    *,
+    root: Path = ROOT,
+    remote: str = "origin",
+    branch: str = "main",
+    reverify_site: bool = True,
+    label: str = "Stage 3",
+) -> str:
+    """Push `branch` to `remote`, running at most 1 bounded `git pull --rebase` on non-fast-forward rejection.
+
+    If rebase succeeds cleanly OR only the derived `docs/posts.graph.json` conflicts
+    (resolved via `node scripts/project-posts-graph.mjs`, `git add`, `git rebase --continue`),
+    re-verifies `audit-book.py`, `build.mjs`, and `project-posts-graph.mjs` (amending
+    `docs/posts.graph.json` if regenerated cleanly) before retrying `git push` once.
+    Any authored-file conflict or rebase failure aborts via `git rebase --abort` and raises
+    without force-pushing or touching user work. Returns the final short `HEAD` SHA.
+    """
+    push1 = await run_cmd(["git", "push", remote, branch], cwd=root, check=False)
+    if push1.returncode == 0:
+        return (await run_cmd(["git", "rev-parse", "--short", "HEAD"], cwd=root, check=True)).stdout.strip()
+
+    push1_detail = tail_output(push1) or f"exit code {push1.returncode}"
+    if not is_non_fast_forward_push_error(push1_detail):
+        raise RuntimeError(f"Command failed (git push {remote} {branch}): {push1_detail}")
+
+    if (_git_dir(root) / "index.lock").exists():
+        raise RuntimeError(
+            f"{label}: git push {remote} {branch} rejected (non-fast-forward) and .git/index.lock is present; halting cleanly"
+        )
+
+    if "log" in globals() and callable(globals()["log"]):
+        log(f"{label}: git push {remote} {branch} rejected (non-fast-forward); executing bounded 1-shot git pull --rebase")
+
+    rebase_env = {**os.environ, "GIT_EDITOR": "true"}
+    pull = await run_cmd(["git", "pull", "--rebase", remote, branch], cwd=root, env=rebase_env, check=False)
+    if pull.returncode != 0:
+        resolved = False
+        last_err = tail_output(pull) or f"exit code {pull.returncode}"
+        for _ in range(3):
+            if not _is_rebase_in_progress(root):
+                break
+            unmerged_proc = await run_cmd(
+                ["git", "diff", "--name-only", "--diff-filter=U", "-z"],
+                cwd=root,
+                check=False,
+            )
+            unmerged = parse_nul_paths(unmerged_proc.stdout)
+            if unmerged != ["docs/posts.graph.json"]:
+                await run_cmd(["git", "rebase", "--abort"], cwd=root, check=False)
+                conflict_desc = ", ".join(unmerged) if unmerged else "unknown/non-graph conflict"
+                raise RuntimeError(
+                    f"{label}: bounded 1-shot rebase aborted (git rebase --abort) due to conflict in {conflict_desc}: {last_err}"
+                )
+            proj = await run_cmd(["node", "scripts/project-posts-graph.mjs"], cwd=root, check=False)
+            if proj.returncode != 0:
+                await run_cmd(["git", "rebase", "--abort"], cwd=root, check=False)
+                raise RuntimeError(
+                    f"{label}: bounded 1-shot rebase aborted; project-posts-graph.mjs failed during docs/posts.graph.json conflict recovery: {tail_output(proj)}"
+                )
+            add_graph = await run_cmd(["git", "add", "--", "docs/posts.graph.json"], cwd=root, check=False)
+            if add_graph.returncode != 0:
+                await run_cmd(["git", "rebase", "--abort"], cwd=root, check=False)
+                raise RuntimeError(
+                    f"{label}: bounded 1-shot rebase aborted; git add docs/posts.graph.json failed: {tail_output(add_graph)}"
+                )
+            cont = await run_cmd(
+                ["git", "-c", "core.editor=true", "rebase", "--continue"],
+                cwd=root,
+                env=rebase_env,
+                check=False,
+            )
+            if cont.returncode == 0:
+                resolved = True
+                break
+            last_err = tail_output(cont) or f"exit code {cont.returncode}"
+        if not resolved:
+            if _is_rebase_in_progress(root):
+                await run_cmd(["git", "rebase", "--abort"], cwd=root, check=False)
+            raise RuntimeError(
+                f"{label}: bounded 1-shot git pull --rebase {remote} {branch} failed and was aborted cleanly: {last_err}"
+            )
+
+    if reverify_site:
+        await run_cmd(["python3", "scripts/audit-book.py"], cwd=root, check=True)
+        await run_cmd(["node", "build.mjs"], cwd=root, check=True)
+        await run_cmd(["node", "scripts/project-posts-graph.mjs"], cwd=root, check=True)
+        graph_status = await run_cmd(
+            ["git", "status", "--porcelain", "-z", "--", "docs/posts.graph.json"],
+            cwd=root,
+            check=True,
+        )
+        if parse_porcelain_z_paths(graph_status.stdout):
+            staged_now = await list_staged_paths(root=root)
+            if staged_now:
+                raise RuntimeError(
+                    f"{label}: refusing to amend docs/posts.graph.json with unexpected staged entries: {', '.join(staged_now)}"
+                )
+            ahead_proc = await run_cmd(
+                ["git", "rev-list", "--count", f"{remote}/{branch}..HEAD"],
+                cwd=root,
+                check=True,
+            )
+            ahead_count = int(ahead_proc.stdout.strip() or "0")
+            await run_cmd(["git", "add", "--", "docs/posts.graph.json"], cwd=root, check=True)
+            if ahead_count > 0:
+                await run_cmd(["git", "commit", "--amend", "--no-edit"], cwd=root, check=True)
+            else:
+                await run_cmd(
+                    ["git", "commit", "-m", "chore: refresh docs/posts.graph.json after rebase"],
+                    cwd=root,
+                    check=True,
+                )
+
+    push2 = await run_cmd(["git", "push", remote, branch], cwd=root, check=False)
+    if push2.returncode != 0:
+        detail2 = tail_output(push2) or f"exit code {push2.returncode}"
+        raise RuntimeError(
+            f"{label}: git push {remote} {branch} failed after bounded 1-shot rebase: {detail2}"
+        )
+    return (await run_cmd(["git", "rev-parse", "--short", "HEAD"], cwd=root, check=True)).stdout.strip()
 
 
 async def prepare_stage3_git_snapshot(*, root: Path = ROOT) -> set[str]:
@@ -1113,8 +1338,18 @@ async def watch_and_verify_deploy(
                 check=False,
             )
             if retry_commit.returncode == 0:
-                retry_push = await run_cmd(["git", "push", "origin", "main"], cwd=root, check=False)
-                if retry_push.returncode == 0:
+                try:
+                    await push_with_bounded_rebase(
+                        root=root,
+                        reverify_site=False,
+                        label=f"{label} deploy retry",
+                    )
+                    retry_push_ok = True
+                    retry_push_err = ""
+                except RuntimeError as exc:
+                    retry_push_ok = False
+                    retry_push_err = str(exc)
+                if retry_push_ok:
                     retry_dispatch = await run_cmd(
                         ["gh", "workflow", "run", "deploy.yml", "--ref", "main"],
                         cwd=root,
@@ -1151,7 +1386,7 @@ async def watch_and_verify_deploy(
                     return f"failed ({first_run_id})", problems
                 problems.append(
                     f"watch-deploy.sh failed after push {commit_sha} (run {first_run_id}); "
-                    f"1-shot retry push failed ({summarize_gate_error(tail_output(retry_push))})"
+                    f"1-shot retry push failed ({summarize_gate_error(retry_push_err)})"
                 )
                 return f"failed ({first_run_id})", problems
             problems.append(
@@ -1183,8 +1418,47 @@ async def run_batch_stage3(
     *,
     recap_type: str,
     agent_model: str,
+    root: Path = ROOT,
 ) -> dict:
-    mark_hold_in_wave(batch_num, [r["slug"] for r in hold_nodes])
+    completed_slugs = [r["slug"] for r in completed_nodes]
+    delta_slugs = [r["slug"] for r in completed_nodes if r["verdict"] != "NO_DELTA"]
+    log_path = f"work/_logs/batch-{batch_num}.md"
+
+    # Fail-closed gate (Option 3A): check work/_wake/interrupt, .git/index.lock, and
+    # unexpected dirty tracked files outside batch scope BEFORE mutating content/ or staging,
+    # preserving verified work/<slug>/ sign-offs intact on PAUSED_FOR_WAKE.
+    pause_reason = await check_stage3_preconditions(
+        delta_slugs,
+        require_git_clean=bool(delta_slugs),
+        root=root,
+    )
+    if pause_reason:
+        if "log" in globals() and callable(globals()["log"]):
+            log(
+                f"Batch {batch_num}: Stage 3 fail-closed pause ({pause_reason}); "
+                "preserving verified work/<slug>/ sign-offs without mutating content/ or git"
+            )
+        return {
+            "batch": batch_num,
+            "delta": 0,
+            "no_delta": 0,
+            "hold": len(hold_nodes),
+            "failed": len(failed_nodes),
+            "open_issues": 0,
+            "quota_exhausted": False,
+            "paused_for_wake": True,
+            "pause_reason": pause_reason,
+            "remaining": None,
+            "commit": "none",
+            "log": log_path,
+            "recap_log": None,
+            "protected_outer_anchors": [],
+            "guard_note": None,
+            "hold_nodes": hold_nodes,
+            "failed_nodes": failed_nodes,
+        }
+
+    mark_hold_in_wave(batch_num, [r["slug"] for r in hold_nodes], root=root)
     problems: list[str] = []
     for r in failed_nodes:
         notes = r.get("repair_notes") or []
@@ -1200,43 +1474,44 @@ async def run_batch_stage3(
             detail = "; ".join(notes) if notes else f"required {r['repairs']} Stage 1/2 repair pass(es)"
             problems.append(f"{r['slug']}: {detail}")
 
-    completed_slugs = [r["slug"] for r in completed_nodes]
     commit_sha = "none"
     deploy_run_id: str | None = None
     delta_count = 0
     no_delta_count = 0
     remaining = None
-    log_path = f"work/_logs/batch-{batch_num}.md"
 
     if completed_slugs:
-        await run_cmd(["python3", "scripts/check-signoffs.py", *completed_slugs], check=True)
-        delta_slugs = [r["slug"] for r in completed_nodes if r["verdict"] != "NO_DELTA"]
+        await run_cmd(["python3", "scripts/check-signoffs.py", *completed_slugs], cwd=root, check=True)
         if delta_slugs:
-            pre_dirty = await prepare_stage3_git_snapshot(root=ROOT)
-            await run_cmd(["python3", "scripts/interleave-post.py", *delta_slugs], check=True)
+            pre_dirty = await prepare_stage3_git_snapshot(root=root)
+            await run_cmd(["python3", "scripts/interleave-post.py", *delta_slugs], cwd=root, check=True)
             essay_deltas = [s for s in delta_slugs if not s.startswith("_book:")]
             if essay_deltas:
-                await run_cmd(["python3", "scripts/audit-post.py", *essay_deltas], check=True)
-            await run_cmd(["python3", "scripts/audit-book.py"], check=True)
-            await run_cmd(["node", "build.mjs"], check=True)
-            await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
+                await run_cmd(["python3", "scripts/audit-post.py", *essay_deltas], cwd=root, check=True)
+            await run_cmd(["python3", "scripts/audit-book.py"], cwd=root, check=True)
+            await run_cmd(["node", "build.mjs"], cwd=root, check=True)
+            await run_cmd(["node", "scripts/project-posts-graph.mjs"], cwd=root, check=True)
 
-            stage_paths = await stage_stage3_paths(delta_slugs, pre_dirty, root=ROOT)
+            stage_paths = await stage_stage3_paths(delta_slugs, pre_dirty, root=root)
             if stage_paths:
                 slug_summary = ", ".join(delta_slugs[:3])
                 if len(delta_slugs) > 3:
                     slug_summary = f"refine {len(delta_slugs)} nodes ({slug_summary}, ...)"
                 await run_cmd(
                     ["git", "commit", "-m", f"Consolidate Deep Sleep Batch {batch_num}: {slug_summary}"],
+                    cwd=root,
                     check=True,
                 )
-                commit_sha = (await run_cmd(["git", "rev-parse", "--short", "HEAD"], check=True)).stdout.strip()
-                await run_cmd(["git", "push", "origin", "main"], check=True)
+                commit_sha = await push_with_bounded_rebase(
+                    root=root,
+                    reverify_site=True,
+                    label=f"Batch {batch_num}",
+                )
                 deploy_run_id, deploy_problems = await watch_and_verify_deploy(
                     commit_sha,
                     delta_slugs,
                     label=f"Batch {batch_num}",
-                    root=ROOT,
+                    root=root,
                 )
                 problems.extend(deploy_problems)
 
@@ -1253,7 +1528,7 @@ async def run_batch_stage3(
         if problems:
             rec_cmd.extend(["--problem", "; ".join(problems)])
         rec_cmd.extend(completed_slugs)
-        rec = await run_cmd(rec_cmd, check=True)
+        rec = await run_cmd(rec_cmd, cwd=root, check=True)
         rm = RECORDED_RE.search(rec.stdout)
         if not rm:
             raise RuntimeError(f"Unable to parse --record-batch output: {rec.stdout!r}")
@@ -1273,11 +1548,11 @@ async def run_batch_stage3(
             log(f"Batch {batch_num}: provider quota exhausted (HTTP 429); skipping LLM Recap and halting cleanly")
     elif problems:
         recap_log = f"work/_logs/batch-{batch_num}-recap.md"
-        protected_prefix_before = snapshot_protected_prefixes()
+        protected_prefix_before = snapshot_protected_prefixes(root=root)
         try:
             recap_res = await agent(
                 prompt=(
-                    f"Batch {batch_num} `/recap` in `{ROOT}` per `docs/charters/recap.md` and `docs/wave-refinement-plan.md` §4.5.\n"
+                    f"Batch {batch_num} `/recap` in `{root}` per `docs/charters/recap.md` and `docs/wave-refinement-plan.md` §4.5.\n"
                     f"- Confirmed problem(s): {'; '.join(problems)}\n"
                     f"- Inspect `{log_path}` (if present) and affected `work/<slug>/` directories strictly on a need-to-know basis against `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`.\n"
                     f"- Write the concise report, sha256 table of any modified files, open_issues count, and `RECAP: confirmed (log: {recap_log}, files: <N>, date: {datetime.now().strftime('%Y-%m-%d')})` to `{recap_log}`.\n"
@@ -1292,7 +1567,7 @@ async def run_batch_stage3(
             )
         except Exception as exc:
             quota_exhausted = is_quota_exhaustion_error(str(exc))
-            cleanup_crashed_recap_stub(recap_log, exc, quota=quota_exhausted, root=ROOT)
+            cleanup_crashed_recap_stub(recap_log, exc, quota=quota_exhausted, root=root)
             if quota_exhausted:
                 recap_log = None
                 if "log" in globals() and callable(globals()["log"]):
@@ -1307,11 +1582,12 @@ async def run_batch_stage3(
                 log_path=log_path,
                 recap_log=recap_log,
                 prefix_snapshot_before=protected_prefix_before,
+                root=root,
             )
 
     if open_issues == 0:
         for slug in completed_slugs:
-            shutil.rmtree(ROOT / "work" / slug, ignore_errors=True)
+            shutil.rmtree(root / "work" / slug, ignore_errors=True)
 
     return {
         "batch": batch_num,
@@ -1321,6 +1597,8 @@ async def run_batch_stage3(
         "failed": len(failed_nodes),
         "open_issues": open_issues,
         "quota_exhausted": quota_exhausted,
+        "paused_for_wake": False,
+        "pause_reason": None,
         "remaining": remaining,
         "commit": commit_sha,
         "log": log_path,
@@ -1345,24 +1623,6 @@ async def main() -> dict:
     batches_summary: list[dict] = []
     batches_run = 0
     stop_reason = "DONE"
-
-    clean_sleep_deferred = False
-    clean_sleep_summary: str | None = None
-    has_post_workspaces = any(
-        p.parent.name not in ("_wake", "plan") and not p.parent.name.startswith("_")
-        for p in (ROOT / "work").glob("*/notes.md")
-    )
-    if (ROOT / "work" / "wave.md").is_file() or has_post_workspaces:
-        clean_proc = await run_cmd(["python3", "scripts/check-signoffs.py", "--clean-sleep"], check=False)
-        clean_lines = clean_proc.stdout.strip().splitlines()
-        clean_sleep_summary = (
-            clean_lines[0]
-            if clean_lines
-            else (tail_output(clean_proc) or f"exit {clean_proc.returncode}")
-        )
-        clean_sleep_deferred = ("CLEAN_SLEEP_DEFERRED" in clean_proc.stdout) or (clean_proc.returncode != 0)
-        if (clean_sleep_deferred or not re.search(r"\bdeleted=0\b", clean_sleep_summary)) and "log" in globals() and callable(globals()["log"]):
-            log(f"Startup --clean-sleep: {clean_sleep_summary}")
 
     while True:
         if max_batches > 0 and batches_run >= max_batches:
@@ -1419,6 +1679,7 @@ async def main() -> dict:
 
         batch_status = (
             "QUOTA_EXHAUSTED" if s3.get("quota_exhausted")
+            else "PAUSED_FOR_WAKE" if s3.get("paused_for_wake")
             else "OPEN_ISSUES" if s3.get("protected_outer_anchors")
             else "HOLD" if hold_nodes
             else "OPEN_ISSUES" if s3["open_issues"] > 0
@@ -1435,6 +1696,9 @@ async def main() -> dict:
 
         if s3.get("quota_exhausted"):
             stop_reason = "QUOTA_EXHAUSTED"
+            break
+        if s3.get("paused_for_wake"):
+            stop_reason = "PAUSED_FOR_WAKE"
             break
         if s3.get("protected_outer_anchors"):
             stop_reason = "OPEN_ISSUES"
@@ -1455,8 +1719,6 @@ async def main() -> dict:
     return {
         "stop_reason": stop_reason,
         "batches_run": batches_run,
-        "clean_sleep_deferred": clean_sleep_deferred,
-        "clean_sleep": clean_sleep_summary,
         "batches": batches_summary,
     }
 
