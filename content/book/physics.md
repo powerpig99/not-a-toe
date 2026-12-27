@@ -36,3 +36,4 @@ The essays in this part step into the twin paradox, the quantum measurement cut,
 - [尺度差与即将同时占据两个时间点的错觉 / The Scale Difference and the Illusion of Being About to Occupy Two Points of Time at Once](../../posts/the-scale-difference-and-the-illusion-of-occupying-two-points-of-time/)
 - [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/)
 - [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
+- [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)

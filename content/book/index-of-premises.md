@@ -991,6 +991,15 @@ The Church-Turing thesis identifies effectively calculable functions with those 
 
 → [令人彻夜难眠的四个追问与投射的边界 / Four Questions That Keep You Up at Night](../../posts/four-night-questions/) · [保真度而非最优化 / Fidelity, Not Optimality](../../posts/fidelity-not-optimality/) · [底层表面 / The Surface Beneath](../../posts/the-surface-beneath/)
 
+### 经典唯心主义 / Classical Idealism
+`哲学 / Philosophical`
+
+经典唯心主义主张物理对象是心智观念、离开感知便无存在，在将第一人称亲知守在源头、使任何模型都无法绕过觉知去检视未经体验的原本时有用；一旦它将觉知与不可逆的因果摩擦割裂开来——把持久而伴随代价的关系不变量化约为毫无摩擦的观念——或将亲知的优先转化为一纸外部存在论裁决、宣称意识之外一无所有，它便到达了边界。
+
+Classical idealism holds that physical objects are mental ideas with no existence apart from perception, which is of use in keeping first-person acquaintance at the origin so no model bypasses awareness to inspect an unexperienced original; it reaches its boundary when it severs awareness from irreversible causal friction—reducing durable, cost-bearing relational invariants to frictionless ideas—or converts the priority of acquaintance into an exterior ontological ruling declaring that nothing exists beyond consciousness.
+
+→ [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
+
 ### 古典功利主义 / Classical Utilitarianism
 `哲学 / Philosophical`
 
@@ -1628,7 +1637,7 @@ Carl Schmitt posits the friend-enemy distinction as the criterion of the politic
 
 Realism assumes mind-independent reality precedes and produces the mind—the strongest ordinary inference retained even inside standard readings of the von Neumann chain and Wigner's friend, useful where predictive models organize recurring traces; it reaches its boundary in that every description of that substrate is already an act of understanding, predictive success selects among models without deriving the posit, and claiming continuation in the absence of every Mind remains an optional extrapolation neither confirmable nor refutable from inside observation.
 
-→ [因果与不可化约的先在 / Causality and the Irreducible Prior](../../posts/causality-and-the-irreducible-prior/) · [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
+→ [因果与不可化约的先在 / Causality and the Irreducible Prior](../../posts/causality-and-the-irreducible-prior/) · [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/) · [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
 
 ### 后发优势 / Second-Mover (Fast Follower) Advantage
 `经济 / Economic`
@@ -4510,7 +4519,7 @@ Substrate independence presumes that the Mind is a functional organization that 
 
 Substance metaphysics presumes that freestanding objects exist prior to interaction, which is of use as a compression scaffold for finite cognitive capacity whenever internal binding far exceeds external perturbation; it reaches its boundary when that shorthand is inverted into observerless essences or when precipitated institutions and rules are treated as absolutes carrying independent causal power over the next act—objects are relational nodes stabilized through causal friction and registered at the first-person edge.
 
-→ [对象是被稳定化的关系 / Objects Are Stabilized Relationships](../../posts/objects-are-stabilized-relationships/)
+→ [对象是被稳定化的关系 / Objects Are Stabilized Relationships](../../posts/objects-are-stabilized-relationships/) · [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
 
 ### 成功学 / Success Literature
 `成功学 / Self-Help`
@@ -5095,7 +5104,7 @@ The Upanishadic tradition presumes the recognition of awareness prior to every f
 
 The premise of a static observer-independent reality assumes that a standalone world exists fixed in advance beyond first-person perception waiting for theories to uncover, which is of use in coordinating shared measurements across observers within stable regimes; it reaches its boundary in leaving out that physical regularities register as the invariant friction produced where cognitive models meet perception rather than as an observer-free inventory waiting outside awareness.
 
-→ [切平面的行者与完美球面的踩空者 / The Walking Tangent and the Stumbling Sphere](../../posts/the-walking-tangent-and-the-stumbling-sphere/) · [模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge](../../posts/the-model-never-becomes-a-second-edge/) · [调速者的幻觉与行动的活态摩擦 / The Fallacy of Pacing and the Felt Friction of Ground Truth](../../posts/the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth/) · [座位之内的无限进程 / Infinity Within the Seat](../../posts/infinity-within-the-seat/) · [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/) · [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/)
+→ [切平面的行者与完美球面的踩空者 / The Walking Tangent and the Stumbling Sphere](../../posts/the-walking-tangent-and-the-stumbling-sphere/) · [模型永远无法成为第二重前沿 / The Model Never Becomes a Second Edge](../../posts/the-model-never-becomes-a-second-edge/) · [调速者的幻觉与行动的活态摩擦 / The Fallacy of Pacing and the Felt Friction of Ground Truth](../../posts/the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth/) · [座位之内的无限进程 / Infinity Within the Seat](../../posts/infinity-within-the-seat/) · [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/) · [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/) · [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
 
 ### 冯·诺依曼割点 / The von Neumann Cut
 `科学 / Scientific`
@@ -5104,7 +5113,7 @@ The premise of a static observer-independent reality assumes that a standalone w
 
 Quantum measurement formalism places a movable Heisenberg–von Neumann cut between unitary wave-function evolution and recorded classical outcomes, which is of use in preserving predictive invariance wherever the apparatus boundary is drawn; it reaches its boundary when theorists try to freeze the cut into an objective physical threshold or erase it inside a universal wave function, when classifying the cut-allocating act along realized hardware reenacts that allocation as the immovable cut, or when standard chains overlook that each observing Mind holds one local cut—the act of observing itself, isomorphic to fixing a closed strategy space—and retain a mind-independent world as an unconfirmable extrapolation.
 
-→ [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [意识归属与量子割点 / Consciousness Ascription and the Quantum Cut](../../posts/consciousness-ascription-and-the-quantum-cut/) · [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/)
+→ [割点可移不可除 / The Cut Moves but Never Vanishes](../../posts/the-cut-moves-but-never-vanishes/) · [算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records](../../posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) · [意识归属与量子割点 / Consciousness Ascription and the Quantum Cut](../../posts/consciousness-ascription-and-the-quantum-cut/) · [词元与观测边界 / Tokens and the Observational Boundary](../../posts/tokens-and-the-observational-boundary/) · [抉择的跨界 / The Boundary Crossing of Choice](../../posts/the-boundary-crossing-of-choice/) · [量子计算的闭合欲望与不可移动的切分 / The Desire for Closure in Quantum Computing and the Immovable Cut](../../posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut/) · [观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual](../../posts/observing-is-the-cut/) · [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
 
 ### 开悟门槛论与苦修条件主义 / The Checklist of Enlightenment and Ascetic Gatekeeping
 `宗教 / Religious`
@@ -5617,7 +5626,7 @@ First-principles thinking presumes that reasoning can unpack inherited conventio
 
 Solipsism presumes that because direct access never leaves one Mind's first-person field, nothing beyond that field exists; it stays of use insofar as registering the boundary of direct acquaintance blocks dogmatic claims to inspect a perspective-free exterior, yet reaches its boundary by misapplying fallibilism—converting the absence of conclusive verification into conclusive disproof from an unoccupiable perch outside every perspective—whereas continuing external conditions remain the stronger provisional working inference for recurring field regularities.
 
-→ [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/) · [座位之内的无限进程 / Infinity Within the Seat](../../posts/infinity-within-the-seat/)
+→ [以我为众与第一人称的还原 / When "I" Claims "We" and the Return to the First Person](../../posts/when-i-claims-we-and-the-return-to-the-first-person/) · [座位之内的无限进程 / Infinity Within the Seat](../../posts/infinity-within-the-seat/) · [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
 
 ### 可错论 / Fallibilism
 `哲学 / Philosophical`
