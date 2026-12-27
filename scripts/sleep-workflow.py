@@ -1307,7 +1307,7 @@ def parse_restater_entries_from_notes(
             {
                 "slug": r_slug,
                 "loc": loc_clean,
-                "lines": _parse_locator_lines(loc_clean),
+                "lines": sorted(_parse_locator_lines(loc_clean)),
                 "is_new_claim": bool(m.group(2)),
             }
         )
@@ -1375,7 +1375,7 @@ def compute_next_layer(
         entries = p_info.get("restater_entries")
         if entries is None:
             entries = [
-                {"slug": s, "loc": s, "lines": set(), "is_new_claim": False}
+                {"slug": s, "loc": s, "lines": [], "is_new_claim": False}
                 for s in p_info.get("restater_slugs", [])
             ]
         by_u: dict[str, dict] = {}
