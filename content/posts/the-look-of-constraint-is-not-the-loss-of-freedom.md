@@ -22,9 +22,9 @@ Every distinction drawn in contact with the environment leaves a trace at that l
 
 ## 二、 中段为何变硬 / 2. Why the Middle Hardens
 
-多数人的生活不会一直散在高维的外围。成长的过程里，人穿过大规模的、共享的制度训练：标准化的语言、学校、职场的层级、地位的竞赛、货币体系、社会声誉的游戏与当地的法律框架。这些制度作为持久的共享痕迹运作，充当观察到的参照与回报地形，塑形哪些区分在中心之间被强化、易于取得；随着个体在选择中一再权衡这些参照，散开分布的一大部分便汇入几个深而稳定的统计盆地。
+多数人的生活不会一直散在高维的外围。成长的过程里，人穿过大规模的、共享的制度训练：标准化的语言、学校、职场的层级、地位的竞赛、货币体系、社会声誉的游戏与当地的法律框架。这些制度是持久的共享痕迹——是观察到的参照，也是回报地形的形状，由各中心先前与正在进行的行动塑形而成，那些行动所强化的区分在其中易于取得；随着个体在选择中一再权衡这些参照，散开分布的一大部分便汇入几个深而稳定的统计盆地。
 
-Most lives do not stay fanned out across the high-dimensional periphery. Growing up, people pass through large shared institutional training: standardised language, schooling, workplace hierarchies, status tournaments, monetary systems, games of social reputation and local legal frameworks. These regimes operate as durable shared traces—observed references and payoff landscapes that pattern which distinctions are reinforced and readily available across centres—and as individuals repeatedly weigh those references in their choices, a large part of the fanned distribution converges into a few deep, stable statistical basins.
+Most lives do not stay fanned out across the high-dimensional periphery. Growing up, people pass through large shared institutional training: standardised language, schooling, workplace hierarchies, status tournaments, monetary systems, games of social reputation and local legal frameworks. These regimes are durable shared traces—observed references and the shape of the payoff terrain formed by prior and ongoing acts across centres, where the distinctions those acts reinforce are readily available—and as individuals repeatedly weigh those references in their choices, a large part of the fanned distribution converges into a few deep, stable statistical basins.
 
 经由这种持续的汇聚，成年人口宽阔的中段看上去相当一致：规范、谨慎、可预测、受约束；分布的两尾仍是两尾，保留各自独特的轨迹；童年与成年之间的视觉对照，就很容易被读错。童年是个体在共享制度常规中还没累积多少痕迹的阶段；成年是大多数轨迹已经汇入这些公共盆地的阶段。这种统计上的聚集，是对照共享参照相继选择所形成的平常聚合结果，用不着一个神话式的“从原初恩典中的堕落”。成年看上去像没收，只是因为中间的选择被遮住了，就是[翻袋球与魔术戏法](../the-bank-shot-and-the-magic-trick/)所描述的那一杆翻袋。
 

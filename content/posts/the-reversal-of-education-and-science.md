@@ -194,7 +194,7 @@ When the aim of schooling shifts from tracing the patterns of reality to outrank
 
 Mathematics took shape as a precise language for geometry, transformation, and symmetry; physics as an inquiry into the interaction of matter and energy; history as a tracing of human causal chains. Each discipline opens a distinct window onto high-dimensional reality. Yet inside the standardized arena, **every discipline is stripped of the problem that gave rise to it and reduced to a catalog of exam routines**—treating delivered forms as containers of knowledge, the misplacement traced in [The Misplacement of Form and Knowledge Acquired in Relation](../the-misplacement-of-form-and-knowledge-acquired-in-relation/).
 
-在这条流水线上，如果一个学生被某个方程背后的机制所吸引，停下来花三个小时去检验它的边界，评分进度表就会惩罚这次绕行：那三个小时本可以用来刷完十套标准化题集。以优化排位为目标的体制把行动与直接后果之间的紧耦合回路掩埋在标准化评分量表与统一进度之下（这正是[人工智能为何正在暴露现代学校教育的致命缺陷](../school_essay_final/)所剖析的结构性缺陷），于是剧本之外的好奇被登记为负资产，停下来理解疆域本身，成了拖慢提分速度的累赘。这些评分量表与进度安排严格作为宏观参照进入场域，塑形制度内的代价与回报，而非施加强制：凡是学习者与家庭把这张记分卡视作约束之处，零和竞赛便得以生根。
+在这条流水线上，如果一个学生被某个方程背后的机制所吸引，停下来花三个小时去检验它的边界，按这套进度打分的评估者就会惩罚这次绕行：那三个小时本可以用来刷完十套标准化题集。以优化排位为目标的体制把行动与直接后果之间的紧耦合回路掩埋在标准化评分量表与统一进度之下（这正是[人工智能为何正在暴露现代学校教育的致命缺陷](../school_essay_final/)所剖析的结构性缺陷），于是剧本之外的好奇被登记为负资产，停下来理解疆域本身，成了拖慢提分速度的累赘。这些评分量表与进度安排记录着一片地形的可观察轮廓——这片地形由持续作出的个体抉择塑形，教师、考官与管理者的具体回应在其中承载着学生遭遇的制度代价与回报——并作为可供取用的宏观参照进入场域，而非设定回报或强制抉择的力量：凡是学习者与家庭把这张记分卡视作约束之处，零和竞赛便得以生根。
 
 ```mermaid
 flowchart TD
@@ -232,7 +232,7 @@ flowchart TD
     style ZeroSumResult fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Along this conveyor belt, if a student becomes fascinated by the mechanism behind an equation and pauses for three hours to test its boundary, the grading schedule penalizes the detour: those three hours could have been spent drilling ten standardized problem sets. By burying the tight loop between action and direct consequence beneath standardized rubrics and uniform pacing—the structural flaw [Why AI Is Exposing the Fatal Flaw in Modern Schooling](../school_essay_final/) dissects—a rank-optimizing regime registers unscripted curiosity as a liability, turning the pause to understand the territory into a drag on score velocity. Those rubrics and pacing schedules enter strictly as a macro reference patterning institutional costs and rewards rather than compulsion: the zero-sum race takes hold wherever learners and families treat that scorecard as binding.
+Along this conveyor belt, if a student becomes fascinated by the mechanism behind an equation and pauses for three hours to test its boundary, evaluators grading on that schedule penalize the detour: those three hours could have been spent drilling ten standardized problem sets. By burying the tight loop between action and direct consequence beneath standardized rubrics and uniform pacing—the structural flaw [Why AI Is Exposing the Fatal Flaw in Modern Schooling](../school_essay_final/) dissects—a rank-optimizing regime registers unscripted curiosity as a liability, turning the pause to understand the territory into a drag on score velocity. Those rubrics and pacing schedules record the observed contour of a terrain shaped by ongoing individual choices—where the concrete responses of teachers, examiners, and administrators carry the institutional costs and rewards a student meets—and enter the field as an available macro reference rather than a force setting payoffs or compelling choice: the zero-sum race takes hold wherever learners and families treat that scorecard as binding.
 
 ```mermaid
 flowchart TD
