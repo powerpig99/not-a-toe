@@ -88,9 +88,9 @@ In the concrete friction of capacity buildout, then, stretched timelines and the
 
 ## 二、 偏好是惰性残余，选择才是切割 / 2. Preferences as Inert Residue, Choice as the Cut
 
-自我区分的活动在发生——无因，不息。称之为心智：已在进行中的观察者，它的每一个动作都是一次区分。每一次离散行动都在具体情境中划出边界，留下一道单向痕迹，塑造后续行动将要遭遇之物，而心智则保留参照，用以衡量自身的移动。在这一几何之中，“更好”与“更坏”、“最好”与“最差”，并不隐含任何嵌入场域的固定完美标准。它们登记为比生出它们的具体情境持有得更一般的偏好。正如[「更好」的范畴谬误](../the-category-error-of-better/)所展示的，“更好”是在某一中心所保留的投射内部算出的标量输出，而非独立于观察者的属性；而正如[偏好聚类与评判语言](../preference-clusters-and-the-language-of-judgment/)所追溯的，跨中心对齐的评价会致密化为共享的记分牌，却并不因此获得因果的作者身份。偏好并不生成行动；它们作为过往选择的复合残余而形成。只有新鲜的选择才产生下一次切割——投资、延迟、倡导、克制或沉默。偏好提供继承的语境；选择提供切割。
+自我区分的活动在发生——无因，不息。称之为心智：已在进行中的观察者，它的每一个动作都是一次区分。每一次离散行动都在具体情境中划出边界，塑造后续行动将要遭遇之物，并将这一改变留作一道单向痕迹，而心智则保留参照，用以衡量自身的移动。在这一几何之中，“更好”与“更坏”、“最好”与“最差”，并不隐含任何嵌入场域的固定完美标准。它们登记为比生出它们的具体情境持有得更一般的偏好。正如[「更好」的范畴谬误](../the-category-error-of-better/)所展示的，“更好”是在某一中心所保留的投射内部算出的标量输出，而非独立于观察者的属性；而正如[偏好聚类与评判语言](../preference-clusters-and-the-language-of-judgment/)所追溯的，跨中心对齐的评价会致密化为共享的记分牌，却并不因此获得因果的作者身份。偏好并不生成行动；它们作为过往选择的复合残余而形成。只有新鲜的选择才产生下一次切割——投资、延迟、倡导、克制或沉默。偏好提供继承的语境；选择提供切割。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Each discrete act draws a boundary in a concrete situation and leaves a one-way trace shaping what later acts encounter, while the Mind retains references against which to measure movement. Inside that geometry, "better" and "worse," "best" and "worst," imply no fixed standard of perfection embedded in the field. They register as preferences held more generally than the specific situations that produced them. As [The Category Error of Better](../the-category-error-of-better/) shows, "better" is a scalar output computed inside one center's retained projection rather than an observer-independent property, and as [Preference Clusters and the Language of Judgment](../preference-clusters-and-the-language-of-judgment/) traces, aligned evaluations across centers densify into shared scoreboards without gaining causal authorship. Preferences do not generate action; they form as the compounded residue of earlier choices. Fresh choices alone produce the next cut—investment, delay, advocacy, restraint, or silence. Preference supplies inherited context; choice supplies the cut.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Each discrete act draws a boundary in a concrete situation, shapes what later acts encounter, and leaves that alteration as a one-way trace, while the Mind retains references against which to measure movement. Inside that geometry, "better" and "worse," "best" and "worst," imply no fixed standard of perfection embedded in the field. They register as preferences held more generally than the specific situations that produced them. As [The Category Error of Better](../the-category-error-of-better/) shows, "better" is a scalar output computed inside one center's retained projection rather than an observer-independent property, and as [Preference Clusters and the Language of Judgment](../preference-clusters-and-the-language-of-judgment/) traces, aligned evaluations across centers densify into shared scoreboards without gaining causal authorship. Preferences do not generate action; they form as the compounded residue of earlier choices. Fresh choices alone produce the next cut—investment, delay, advocacy, restraint, or silence. Preference supplies inherited context; choice supplies the cut.
 
 形式决策理论屡屡将这道因果方向颠倒过来。即便起初只把“偏好”当作从已完成选择中读出的事后摘要，这类建模也很快把过往选择的链条重新缝合成一条平滑不变的效用函数——或将先前选择的层叠历史打包进常设的习惯存量——转而把这份数学重构当成向前驱策未来决定的引擎。在习惯、价格与框架保持稳定的狭窄域内，理性选择模型依然是事后核算与局部比较的有效工具。它们的边界恰好落在[理性选择公设是原罪](../the-rational-choice-postulate-is-the-original-sin/)指认冻结的那个位置：围绕已完成行动重构出一致的偏好排序，既不足以确立一条跨时间迁移的不变偏好表，也不能充当在私人而变动的前提之下驱动下一次决定的因果马达。
 
@@ -112,7 +112,7 @@ flowchart TD
         direction TB
         C_Mind["活的心智：无因、不息的自我区分活动"]
         C_Elect["当下抉择：投资、等待、倡导、约束、加速或保持沉默"]
-        C_Trace["新的单向痕迹：重塑语境而不预先决定未来行动"]
+        C_Trace["新的单向痕迹：由切割重塑的语境，不预先决定未来行动"]
         C_Mind --> C_Elect --> C_Trace
     end
     I_Pref ==>|"提供承袭语境，未获抉择前保持惰性"| C_Mind
@@ -143,7 +143,7 @@ flowchart TD
         direction TB
         C_Mind["Living Mind: Uncaused, unceasing self-distinguishing activity"]
         C_Elect["Present Election: Invest, wait, advocate, constrain, accelerate, or stay silent"]
-        C_Trace["New One-Way Trace: Reshapes context without predetermining future acts"]
+        C_Trace["New One-Way Trace: Context reshaped by the cut without predetermining future acts"]
         C_Mind --> C_Elect --> C_Trace
     end
     I_Pref ==>|"Supplies inherited context, inert until elected"| C_Mind
