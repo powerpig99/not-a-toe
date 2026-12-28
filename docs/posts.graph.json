@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-28T06:36:07.535Z",
+    "generated_at": "2026-12-28T06:55:40.137Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -69,7 +69,7 @@
       "content/posts/constraints_are_ground.md": "8a0f535bfbc1",
       "content/posts/context-engineering-essay.md": "0ae3d3568ecf",
       "content/posts/continuous-learning-as-expression-and-simulation.md": "b44756982153",
-      "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "e260e400a3d0",
+      "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "fb1357217956",
       "content/posts/coordinates-in-flux-negation-and-self-anchoring.md": "3982e33b5e12",
       "content/posts/cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi.md": "1da47f25b2c3",
       "content/posts/curiosity-first-the-hidden-engine-of-talent-and-development.md": "91877d117d0b",
@@ -213,7 +213,7 @@
       "content/posts/politicians-appear-as-visible-symptoms-of-responsibility-diffusion.md": "a3ae8d63ddc2",
       "content/posts/potential-infinity-and-the-temporary-closures-of-mathematical-thought.md": "aac2ba3537c5",
       "content/posts/power-law-is-the-long-term-consequence-of-normal-distribution.md": "10e5610e6469",
-      "content/posts/precision-and-resolution.md": "6a62412fc47d",
+      "content/posts/precision-and-resolution.md": "a2e659ae1628",
       "content/posts/preference-clusters-and-the-language-of-judgment.md": "2d03b778d075",
       "content/posts/present-contact-and-the-obscuration-of-desired-feeling.md": "68b68f17d7ed",
       "content/posts/price-as-utterance-understanding-as-trade.md": "ff89d2510b64",
@@ -312,7 +312,7 @@
       "content/posts/the-discrete-fold.md": "5928db9811b8",
       "content/posts/the-dissolution-of-the-great-reversal.md": "832e3c3b5160",
       "content/posts/the-distant-silhouette-and-the-inventory-from-nowhere.md": "3ddd9dc69b58",
-      "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "ec55a21f96b0",
+      "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md": "64894d361c05",
       "content/posts/the-distillable-boundary-of-digital-intelligence-and-physical-correspondence.md": "e466a8952768",
       "content/posts/the-dual-cut.md": "406622cef4e2",
       "content/posts/the-dynamically-discovered-loss-function-and-the-conversion-of-error.md": "4880aae63259",
@@ -559,10 +559,10 @@
     },
     "stats": {
       "posts": 524,
-      "edges": 16982,
-      "unique_directed": 8365,
+      "edges": 16986,
+      "unique_directed": 8367,
       "missing_targets": 0,
-      "one_way": 2141,
+      "one_way": 2143,
       "isolated": 0,
       "posts_with_outbound": 524,
       "book_pages": 24,
@@ -2561,10 +2561,11 @@
       "slug": "coordinate-systems-mind-and-degrees-of-freedom",
       "path": "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md",
       "title": "坐标系、心智与自由度 / Coordinate Systems, the Mind, and Degrees of Freedom",
-      "hash": "e260e400a3d0",
+      "hash": "fb1357217956",
       "in_degree": 7,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "the-orthogonal-refusal",
         "the-mind-as-vector-and-coordinate-system",
         "the-explanatory-trap-of-the-ordinary-perspective",
@@ -6676,9 +6677,9 @@
       "slug": "precision-and-resolution",
       "path": "content/posts/precision-and-resolution.md",
       "title": "精度与分辨率 / Precision and Resolution",
-      "hash": "6a62412fc47d",
+      "hash": "a2e659ae1628",
       "in_degree": 21,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-comment-is-not-the-code",
         "residual-control-recedes-to-the-edge",
@@ -6686,6 +6687,7 @@
         "the-living-context",
         "minimizing-path",
         "the-reversal-of-verification",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
         "abstraction-boundaries-and-the-moving-edge-of-reality",
         "the-sovereign-blinding",
@@ -9480,7 +9482,7 @@
       "slug": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
       "path": "content/posts/the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern.md",
       "title": "对“AI 糟粕”的反感是反复出现的模式 / The Distaste for “AI Slop” Is a Recurring Pattern",
-      "hash": "ec55a21f96b0",
+      "hash": "64894d361c05",
       "in_degree": 15,
       "out_degree": 17,
       "links_out": [
@@ -11638,7 +11640,7 @@
       "path": "content/posts/the-misplacement-of-form-and-knowledge-acquired-in-relation.md",
       "title": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation",
       "hash": "3c47a49dbabe",
-      "in_degree": 8,
+      "in_degree": 10,
       "out_degree": 16,
       "links_out": [
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
@@ -28567,6 +28569,18 @@
       "to": "intelligence-belongs-only-to-the-mind",
       "rel": "points_to",
       "label": "Intelligence Belongs Only to the Mind"
+    },
+    {
+      "from": "coordinate-systems-mind-and-degrees-of-freedom",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "coordinate-systems-mind-and-degrees-of-freedom",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "coordinate-systems-mind-and-degrees-of-freedom",
@@ -57634,9 +57648,21 @@
     },
     {
       "from": "precision-and-resolution",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "precision-and-resolution",
       "to": "the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern",
       "rel": "points_to",
       "label": "对“AI 糟粕”的反感是反复出现的模式"
+    },
+    {
+      "from": "precision-and-resolution",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "precision-and-resolution",

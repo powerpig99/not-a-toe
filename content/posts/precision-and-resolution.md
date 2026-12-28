@@ -76,11 +76,11 @@ flowchart TD
     style H_Fit fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-## 二、 写作与思考：传递区分与校准粒度 / 2. Writing and Thinking: Transmitting Distinctions and Calibrating Grain Size
+## 二、 写作与思考：呈现区分与校准粒度 / 2. Writing and Thinking: Presenting Distinctions and Calibrating Grain Size
 
-写作处在中间层。清晰的写作传递已在思考中达成的分辨率；含糊的写作则将其耗散。一个解析清晰的想法，用平实的语言便能表达清楚并为人理解，因为其中的区分已经锋利。相反，一个尚未解析清楚的想法，无法靠更繁复的修辞来挽救。行文可以合乎语法，甚至颇为典雅，读者却依然无从分辨哪些主张承重、哪些只是附带。有了 AI 写作工具，同样的规律再度显现：流利的句子唾手可得，但它们继承的是提示词与底层思考的分辨率。学会不再被表面流利度迷惑的读者，如今会穿透文辞去寻找那些区分确已作出的证据：就内容本身而非出处作出评价，如[对“AI 糟粕”的反感是反复出现的模式](../the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern/)所追溯的那样。
+写作处在中间层。如同[形式的错置与关系中的知识获取](../the-misplacement-of-form-and-knowledge-acquired-in-relation/)所论的一切交付形式，文字充当场合，而非在心智之间原封不动搬运理解的容器：清晰的写作呈现思考中已解析出的区分，不使其模糊——给出锋利的切分供读者与之相遇，并向下游代码交付明确的先决条件——而含糊的写作则把这些区分重新坍缩在一起。一个解析清晰的想法，用平实的语言便能说清，因为承重的切分已经与附带枝节剥离开来；至于读者从这些印迹中建构出什么，仍在读者一侧成形。相反，一个尚未解析清楚的想法，无法靠更繁复的修辞来挽救。行文可以合乎语法，甚至颇为典雅，读者却依然无从分辨哪些主张承重、哪些只是附带。有了 AI 写作工具，同样的规律再度显现：流利的句子唾手可得，但它们继承的是提示词与底层思考的分辨率。学会不再被表面流利度迷惑的读者，如今会穿透文辞去寻找那些区分确已作出的证据：就内容本身而非出处作出评价，如[对“AI 糟粕”的反感是反复出现的模式](../the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern/)所追溯的那样。
 
-Writing occupies the intermediate layer. Clear writing transmits the resolution already achieved in thought; unclear writing dissipates it. A well-resolved idea can be expressed in relatively ordinary language and still be understood, because the distinctions are already sharp. An unresolved idea, by contrast, cannot be rescued by more elaborate phrasing. The prose may be grammatical, even elegant, yet the reader is left unable to tell which claims are load-bearing and which are incidental. In the presence of AI writing tools, the same pattern appears: fluent sentences are easy to produce, but they inherit the resolution of the prompt and the underlying thought. Readers who have learned to discount surface fluency now look through the prose for evidence that the distinctions have actually been made, evaluating the content rather than the provenance as [The Distaste for “AI Slop” Is a Recurring Pattern](../the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern/) traces.
+Writing occupies the intermediate layer. Like any delivered form in [The Misplacement of Form and Knowledge Acquired in Relation](../the-misplacement-of-form-and-knowledge-acquired-in-relation/), prose serves as an occasion rather than a container carrying understanding intact across Minds: clear writing presents the distinctions already resolved in thought without blurring them—offering a reader sharp cuts to meet and handing explicit preconditions to downstream code—whereas unclear writing collapses them back together. A well-resolved idea can be stated in plain language because the load-bearing cuts are already separated from the incidental, while what a reader makes of those marks still forms on the reader's side. An unresolved idea, by contrast, cannot be rescued by more elaborate phrasing. The prose may be grammatical, even elegant, yet the reader is left unable to tell which claims are load-bearing and which are incidental. In the presence of AI writing tools, the same pattern appears: fluent sentences are easy to produce, but they inherit the resolution of the prompt and the underlying thought. Readers who have learned to discount surface fluency now look through the prose for evidence that the distinctions have actually been made, evaluating the content rather than the provenance as [The Distaste for “AI Slop” Is a Recurring Pattern](../the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern/) traces.
 
 思考是这样一个层级：每一轮推进中，分辨率首先在这里达成或丧失；当某个区分被证明缺失，来自写作或运行代码的阻力也折返到这里。它在于选定手头目的所要求的粒度，把相关的区分在心中握持足够久，直到看清它们如何相互作用，并舍弃那些不影响结果的细节——这是一种选择性压缩，靠舍弃与处境无关的维度而奏效，如[抽象、边界与现实的移动边缘](../abstraction-boundaries-and-the-moving-edge-of-reality/)所追溯。这件事取决于语境。决定一项功能是否上线，可能只需要在用户影响与工程成本上保持较粗的分辨率；同一个人在一小时后排查某个并发原语的失效模式时，则可能需要远为细腻的分辨率。这项能力不在于堆积越来越精确的事实，而在于随当下的要求调整分辨率，并及时察觉——常常是在一句话说不到位或一段程序在负荷下失效之时——当前粒度何时不够用。
 
@@ -99,9 +99,9 @@ flowchart TD
     subgraph S_Hierarchy["语境之下分辨率的三重层级"]
         direction TB
         T_Think["1. 思考（上游定框与感知）<br/>（在处境约束下选定并动态调整粒度）"]
-        T_Write["2. 写作（中层传递）<br/>（以平实文辞传递承重区分，或在流利修辞中将其耗散）"]
+        T_Write["2. 写作（中层呈现）<br/>（将承重区分呈现为场合，或将其坍缩为流利的模糊）"]
         T_Code["3. 编码（下游形式执行）<br/>（在规约界限内实现语法、算法与测试）"]
-        T_Think -->|"达成并校准粒度"| T_Write -->|"传递已解析的区分"| T_Code
+        T_Think -->|"达成并校准粒度"| T_Write -->|"呈现已解析的区分"| T_Code
         T_Code -.->|"接触中的失配重开粒度"| T_Think
     end
     subgraph S_Shift["AI 如何改变相对成本而不消除层级顺序"]
@@ -127,9 +127,9 @@ flowchart TD
     subgraph S_Hierarchy["The Three-Layer Hierarchy of Resolution Under Context"]
         direction TB
         T_Think["1. Thinking (Upstream Framing & Sensing)<br/>(Selects and dynamically adjusts grain size under situational constraints)"]
-        T_Write["2. Writing (Intermediate Transmission)<br/>(Transmits load-bearing distinctions in plain prose or dissipates them into fluent blur)"]
+        T_Write["2. Writing (Intermediate Presentation)<br/>(Presents load-bearing distinctions as an occasion or collapses them into fluent blur)"]
         T_Code["3. Coding (Downstream Formal Execution)<br/>(Implements syntax, algorithms, and tests within the specified bounds)"]
-        T_Think -->|"Achieves and adjusts grain size"| T_Write -->|"Transmits resolved distinctions"| T_Code
+        T_Think -->|"Achieves and adjusts grain size"| T_Write -->|"Presents resolved distinctions"| T_Code
         T_Code -.->|"Misfit on contact re-opens the grain"| T_Think
     end
     subgraph S_Shift["How AI Shifts Relative Cost Without Eliminating the Hierarchy"]

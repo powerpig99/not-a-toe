@@ -12,9 +12,9 @@ Self-distinguishing activity occurs—uncaused, unceasing. At every concrete mom
 
 Public space—constituted by institutional protocols, quantitative performance reviews, market pricing, and the division of labor—operates by aggressive lossy compression. In the immediate first-person field, a living center navigates subtle intuitive shifts, somatic friction, unscripted exploration, and real-time causal feedback across countless independent axes. A large-scale coordination protocol cannot process that limit-resolution complexity without grinding to a halt; it must project the multidimensional trajectory of each participant onto a small set of discrete scalar coordinates that can be compared, audited, and settled at a glance.
 
-当中心遗忘了这些公共坐标只是专为行政分拣投下的低维影子，反将其误认作存在论的基底时，四重环环相扣的倒置便接踵而至。第一，中心把知识的载体误当成直接认知。文凭、发表记录、机构头衔与标准化行话，是为了在公共场域中低摩擦流通和定价而打造的外壳；一旦将它们与对运作机制的领会混为一谈，心智在脱离制度量表后便丧失了直接判读具体阻力的能力。第二，沙盘内的概念熟练度取代了活的边缘上的亲身涉险。中心不再将理解作为切入敞开现实的工具——在那里，每一次推进（+1）都是不可逆的因果步进，会留下痕迹，摩擦、失败风险与任何能量消耗都登记在下游——而是退缩进闭合的推演模型，在符号重言式（`1 + 1 = 2`）的零因果成本中寻求庇护。第三，在古德哈特定律的作用下，中间导航信标篡夺了存在目的的位置：原本作为航程反馈信号而设立的考核分数、财务筹码与社会认可，变成了运动的目的，把活的中心窄化为追逐单一标量最大值的优化例程。
+当中心遗忘了这些公共坐标只是专为行政分拣投下的低维影子，反将其误认作存在论的基底时，四重环环相扣的倒置便接踵而至。第一，中心把公共形式视作知识的载体，并将其误当成直接认知。文凭、发表记录、机构头衔与标准化行话内部并不携带知识；正如 [形式的错置与关系中的知识获取](../the-misplacement-of-form-and-knowledge-acquired-in-relation/) 所追溯的，它们充当的或是为公共场域低摩擦流通与定价打造的标记，或是心智借以建构关系的场合。一旦将它们与对运作机制的领会混为一谈，心智在脱离制度量表后便丧失了直接判读具体阻力的能力。第二，沙盘内的概念熟练度取代了活的边缘上的亲身涉险。中心不再将理解作为切入敞开现实的工具——在那里，每一次推进（+1）都是不可逆的因果步进，会留下痕迹，摩擦、失败风险与任何能量消耗都登记在下游——而是退缩进闭合的推演模型，在符号重言式（`1 + 1 = 2`）的零因果成本中寻求庇护。第三，在古德哈特定律的作用下，中间导航信标篡夺了存在目的的位置：原本作为航程反馈信号而设立的考核分数、财务筹码与社会认可，变成了运动的目的，把活的中心窄化为追逐单一标量最大值的优化例程。
 
-When a center forgets that these public coordinates are low-dimensional shadows cast for administrative sorting and mistakes them for ontological ground, four interlocking inversions follow. First, the center mistakes the carrier of knowledge for direct cognition. Diplomas, publications, institutional titles, and standardized jargon are outer shells engineered for low-friction circulation and pricing in public arenas; when they are conflated with a grasp of operative mechanisms, the mind loses its capacity to read concrete resistance once removed from the institutional rubric. Second, conceptual fluency inside a sandbox replaces exposure at the living edge. Instead of using understanding as an instrument to engage open reality—where every advance (+1) is an irreversible causal step that leaves a trace, with friction, risk of failure, and any energy expenditure registering downstream—the center retreats into closed deductive models where symbolic tautologies (`1 + 1 = 2`) carry zero causal cost. Third, through Goodhart's Law, intermediate navigation beacons usurp the role of existential ends: evaluation scores, financial tokens, and social approval, originally built as feedback signals along a course, become the purpose of movement, reducing a living center to an optimization routine chasing a single scalar maximum.
+When a center forgets that these public coordinates are low-dimensional shadows cast for administrative sorting and mistakes them for ontological ground, four interlocking inversions follow. First, the center treats public forms as carriers of knowledge and mistakes them for direct cognition. Diplomas, publications, institutional titles, and standardized jargon carry no knowledge inside themselves; as [The Misplacement of Form and Knowledge Acquired in Relation](../the-misplacement-of-form-and-knowledge-acquired-in-relation/) traces, they function as markers engineered for low-friction circulation and pricing in public arenas, or as occasions from which a Mind constructs relations. When they are conflated with a grasp of operative mechanisms, the mind loses its capacity to read concrete resistance once removed from the institutional rubric. Second, conceptual fluency inside a sandbox replaces exposure at the living edge. Instead of using understanding as an instrument to engage open reality—where every advance (+1) is an irreversible causal step that leaves a trace, with friction, risk of failure, and any energy expenditure registering downstream—the center retreats into closed deductive models where symbolic tautologies (`1 + 1 = 2`) carry zero causal cost. Third, through Goodhart's Law, intermediate navigation beacons usurp the role of existential ends: evaluation scores, financial tokens, and social approval, originally built as feedback signals along a course, become the purpose of movement, reducing a living center to an optimization routine chasing a single scalar maximum.
 
 第四，将正交可能性的敞开流形压缩到一条一维标量轴上，在几何上强制形成了僵硬的全序排位，同时困住了阶梯的两端。在未经压缩的第一人称场域中，各个中心可以张成彼此独立的方向而不发生零和碰撞；可一旦被投影到净资产、考试分数或机构职级的单一垂直数轴上，所有参与者都被迫挤上同一架狭窄的梯子。对于夺得顶端席位的极少数人而言，指标达成通向的是意义真空：经验共鸣是由高维因果反馈生成的，无法靠一个被压缩的标量数字维系，即便赢下了牌面上的全部筹码，共鸣依然得不到滋养。反过来，由于标量阶梯顶端的席位在结构上高度稀缺，绝大多数人被锁死在无休止的向上攀比中，长期承受能力不足的挫败感与人为制造的匮乏。这种枯竭并非对个人容量的裁决，而是把一条拥挤的一维投影误当成整个宇宙所带来的几何后果。
 
@@ -48,7 +48,7 @@ flowchart TD
     end
     subgraph S_Trap["身份绑定的标量坍缩（法庭倒置）"]
         direction TB
-        Mistake["载体与沙盘倒置：把文凭外壳误作直接领会"]
+        Mistake["形式与沙盘倒置：把文凭误作直接领会"]
         Goodhart["古德哈特篡位：一维指标被奉为存在目的"]
         DualTrap["全序排位困局：胜出者意义真空与多数人慢性匮乏"]
         Mistake --> Goodhart --> DualTrap
@@ -88,7 +88,7 @@ flowchart TD
     end
     subgraph S_Trap["Identity-Bound Scalar Collapse (Courtroom Inversion)"]
         direction TB
-        Mistake["Carrier & Sandbox Inversion: Credentials Mistaken for Direct Grasp"]
+        Mistake["Form & Sandbox Inversion: Credentials Mistaken for Direct Grasp"]
         Goodhart["Goodhart Usurpation: 1D Metrics Crowned as Existential Purpose"]
         DualTrap["Total Ordering Trap: Winner Vacuum vs. Majority Chronic Scarcity"]
         Mistake --> Goodhart --> DualTrap
@@ -116,7 +116,7 @@ flowchart TD
     style Ortho fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-这一操作性切分在四个实践维度上恢复了测量心智与其参考工具之间的因果关系。在空间定位上，受困的中心把公共空间当成全部现实与终极人生赛场，而主权践行者则认出它是嵌入在广阔感知场域内部的一个压缩且稳定的参考子空间。在规则性质上，受困视角将制度量表奉为裁决个人价值的权威法庭，践行者则将其视作降低人际摩擦的低成本协作协议。在知识运用上，让渡主动性会导致囤积文凭外壳、将其作为向外部裁判证明自身合格的筹码，而主权实践则将领悟力当作活的工具，用来检验假说、构建器物并直面原始阻力。在主动性归属上，受困的参与者如同被外部考评与榜单起落驱赶的棋子，而导航者则将外部坐标当作经纬度，用来校准漂移、获取物资补给并驶向更深的维度。
+这一操作性切分在四个实践维度上恢复了测量心智与其参考工具之间的因果关系。在空间定位上，受困的中心把公共空间当成全部现实与终极人生赛场，而主权践行者则认出它是嵌入在广阔感知场域内部的一个压缩且稳定的参考子空间。在规则性质上，受困视角将制度量表奉为裁决个人价值的权威法庭，践行者则将其视作降低人际摩擦的低成本协作协议。在知识运用上，让渡主动性会导致囤积文凭、将其作为向外部裁判证明自身合格的筹码，而主权实践则将领悟力当作活的工具，用来检验假说、构建器物并直面原始阻力。在主动性归属上，受困的参与者如同被外部考评与榜单起落驱赶的棋子，而导航者则将外部坐标当作经纬度，用来校准漂移、获取物资补给并驶向更深的维度。
 
 The operative cut restores the causal relation between the measuring Mind and its reference instrument across four dimensions of practice. On spatial stance, an entangled center treats public space as total reality and the ultimate arena of life, whereas a sovereign practitioner recognizes it as a compressed, stable reference subspace embedded within a much larger perceptual field. On the nature of rules, the entangled view submits to institutional rubrics as an authoritative tribunal ruling on personal worth, while the practitioner treats them as low-cost coordination protocols designed to reduce interpersonal friction. On the use of knowledge, surrendering agency leads to hoarding credentials as chips to prove adequacy to external arbiters, whereas sovereign practice wields comprehension as a live instrument to test hypotheses, build artifacts, and engage raw resistance. On the locus of agency, the entangled participant moves as a pawn driven by external evaluations and leaderboard shifts, while the navigator uses external coordinates as latitude and longitude to calibrate drift, secure material supplies, and steer into deeper dimensions.
 
