@@ -1,6 +1,6 @@
 # 剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation
 
-*剩余催生无均衡的因果方向，被读作互不相容的局部斜率；实在回馈检验每次看见，道德化补偿其中落差 / Surplus drives a non-equilibrium causal direction read as incompatible local gradients, where actualized reward tests each seeing and moralizing compensates for the shortfall*
+*围绕剩余的抉择驱动无均衡的因果方向，被读作互不相容的局部斜率；实在回馈检验每次看见，道德化补偿其中落差 / Choices over surplus drive a non-equilibrium causal direction read as incompatible local gradients, where actualized reward tests each seeing and moralizing compensates for the shortfall*
 
 改变《小红母鸡》中的产出尺度，其道德几何便随之翻转：在稀缺之下，留下那条面包直接显现为自保；一旦出现集中的剩余，分享的表观边际成本趋近于零，索取方由此获得开口，将保留产出改写为冷酷，并借此协调强制转移。支配这一演进的，既不是外在的优化者，也不是静止的均衡；宏观尺度上所见，是过往抉择留下的持续因果方向，它在当下充当参照点，供身处各自处境的心智读出互不相容的局部斜率，不断重估生产与消费之间的权衡。放下农场之外的叙述者栖木，寓言里工整的角色分工便消解为彼此重叠的第一人称主角，却不因此将各方主张抹平为相对主义。自我叙事不受约束，付诸实施的步骤却不可逆，且直面下游摩擦；实在产出由此标示出局部看见与生产约束的对齐程度，而道德化则作为补偿性通货介入，用以弥补生成回报上的落差。
 
@@ -71,7 +71,7 @@ flowchart TD
     subgraph S_Casc["四、 异步级联"]
         direction TB
         C1["独立的微观重估：个体阈值在不同时刻因互不相容的理由被跨过"]
-        C2["轨迹的下一拍：剩余变动并写下更新后的参照点"]
+        C2["轨迹的下一拍：重估令剩余变动，留下更新后的参照点"]
         C1 --> C2
     end
     F2 ==>|"打开收益梯度"| D1
@@ -81,7 +81,7 @@ flowchart TD
     G1 --> C1
     G2 --> C1
     G3 --> C1
-    C2 -.->|"递归更新宏观参照"| D1
+    C2 -.->|"作为更新后的宏观参照进入"| D1
     style S_Flip fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Dir fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Grad fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -122,7 +122,7 @@ flowchart TD
     subgraph S_Casc["4. Asynchronous Cascade"]
         direction TB
         C1["Independent Micro Re-Pricing: Thresholds crossed at different moments for incompatible reasons"]
-        C2["Next Turn of the Trajectory: Surplus shifts and writes an updated reference point"]
+        C2["Next Turn of the Trajectory: Re-pricings shift surplus, leaving an updated reference point"]
         C1 --> C2
     end
     F2 ==>|"Opens payoff gradient"| D1
@@ -132,7 +132,7 @@ flowchart TD
     G1 --> C1
     G2 --> C1
     G3 --> C1
-    C2 -.->|"Recursively updates macro reference"| D1
+    C2 -.->|"Enters as updated macro reference"| D1
     style S_Flip fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Dir fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Grad fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -264,6 +264,6 @@ flowchart TD
     style G2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-站在农场内部的第一人称边缘，两重幻象同时消散：既没有可供俯瞰并掌舵聚合体的抽离阳台，也没有能把叙事变出面包的道德法庭。每个心智早已立于自己的栖木之上，读取着由先前痕迹塑形出的局部斜率，同时对下一次努力的配置握有作者身份。当心智将实在回馈直接认领为自己的材料——即[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的功能性闭合——它便借着回返的摩擦磨砺出能够生成剩余的区分，而不再动用道德补偿去护卫一幅陈旧的自我形象。无论下一步是扩大生产、重新商定条件，还是将努力改配他处，落脚点都在这道边缘之上：读取脚下的局部斜率而不把栖木错认作全貌，对照实在回馈重新渲染自身区分，而非护卫自我叙事。
+站在农场内部的第一人称边缘，两重幻象同时消散：既没有可供俯瞰并掌舵聚合体的抽离阳台，也没有能把叙事变出面包的道德法庭。每个心智早已立于自己的栖木之上，读取着由先前抉择塑形出的局部斜率，同时对下一次努力的配置握有作者身份。当心智将实在回馈直接认领为自己的材料——即[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的功能性闭合——它便借着回返的摩擦磨砺出能够生成剩余的区分，而不再动用道德补偿去护卫一幅陈旧的自我形象。无论下一步是扩大生产、重新商定条件，还是将努力改配他处，落脚点都在这道边缘之上：读取脚下的局部斜率而不把栖木错认作全貌，对照实在回馈重新渲染自身区分，而非护卫自我叙事。
 
-At the first-person edge inside the barnyard, both illusions dissolve at once: there is neither a detached balcony from which to manage the aggregate nor a moral tribunal able to convert narration into loaves. Every mind already stands at its own perch, reading a local gradient shaped by prior traces while carrying authorship over its next allocation of effort. When a mind claims actualized return directly as its own material—the functional closure traced in [Ownership and Self-Worthiness](../ownership-and-self-worthiness/)—it sharpens the distinctions that produce surplus against returning friction instead of deploying moral compensation to shield a stale self-image. Whether a step expands production, renegotiates terms, or reallocates effort elsewhere, the move settles at this edge: reading the local slope without mistaking the perch for the whole, and re-rendering one's distinctions against actualized return rather than shielding self-narration.
+At the first-person edge inside the barnyard, both illusions dissolve at once: there is neither a detached balcony from which to manage the aggregate nor a moral tribunal able to convert narration into loaves. Every mind already stands at its own perch, reading a local gradient shaped by prior choices while carrying authorship over its next allocation of effort. When a mind claims actualized return directly as its own material—the functional closure traced in [Ownership and Self-Worthiness](../ownership-and-self-worthiness/)—it sharpens the distinctions that produce surplus against returning friction instead of deploying moral compensation to shield a stale self-image. Whether a step expands production, renegotiates terms, or reallocates effort elsewhere, the move settles at this edge: reading the local slope without mistaking the perch for the whole, and re-rendering one's distinctions against actualized return rather than shielding self-narration.

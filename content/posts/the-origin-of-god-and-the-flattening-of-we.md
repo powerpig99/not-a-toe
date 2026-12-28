@@ -66,7 +66,7 @@ flowchart TD
 
 Once one's own rendering position at the origin is forgotten, this detached overview needs something to rest on. The panoramic view is vast, stable and imposing, the avatar of the self inside it is small, and the overview perspective is peeled outward into a transcendent entity independent of oneself. The concept of God is thus the highest outside observer, made into an entity after a Mind has projected its own capacity for overview outward.
 
-这一步在心智的内部把自己的主权归于一个外部席位，尽管发起从未离开原点。当这个结构在人群里被语言符号化、仪式化并广为共享时，它凝成制度化的宗教。在制度化的宗教里，这个最高的观测者充当全域共享的坐标系，塑造着一片场域，群体里的每一个心智对照这片场域校准自己的行为，这对协调个体之间的行动是有用的。它的边界在于，被仰望的那个视角，是千百年来共同投射出去而没有收回的认知总览。
+这一步在心智的内部把自己的主权归于一个外部席位，尽管发起从未离开原点。当这个结构在人群里被语言符号化、仪式化并广为共享时，它凝成制度化的宗教。在制度化的宗教里，这个最高的观测者充当全域共享的坐标系，是场域里观察到的参照，这片场域由先前与正在进行的行动塑形；群体里的每一个心智对照这一参照校准自己的行为，这对协调个体之间的行动是有用的。它的边界在于，被仰望的那个视角，是千百年来共同投射出去而没有收回的认知总览。
 
 ```mermaid
 flowchart TD
@@ -75,7 +75,7 @@ flowchart TD
         Detached["脱开的总览视角：没有被认领的俯瞰能力"]
         Outward["向外投射并实体化为最高的观测者"]
         Shared["在人群中符号化、仪式化并共享"]
-        Order["制度化的宗教：外部坐标塑造着每个心智如何校准行为"]
+        Order["制度化的宗教：外部坐标，每个心智对照它校准行为"]
         Unclaimed["边界：这个视角是投射出去而没有收回的总览"]
         Detached --> Outward
         Outward --> Shared
@@ -90,7 +90,7 @@ flowchart TD
     style Unclaimed fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-This step, within a Mind, attributes its own sovereignty to an outside seat, even while initiation never leaves the origin. When the structure is symbolized in language, ritualized and widely shared among people, it congeals into institutional religion. Inside institutional religion, this highest observer stands as a shared coordinate system for the whole domain, patterning the field against which each Mind in the group calibrates its own conduct, which is useful in coordinating actions among individuals. Its boundary is that the perspective looked up to is a cognitive overview projected outward in common over centuries and not taken back.
+This step, within a Mind, attributes its own sovereignty to an outside seat, even while initiation never leaves the origin. When the structure is symbolized in language, ritualized and widely shared among people, it congeals into institutional religion. Inside institutional religion, this highest observer stands as a shared coordinate system for the whole domain, an observed reference in a field shaped by prior and ongoing acts; each Mind in the group calibrates its own conduct against this reference, which is useful in coordinating actions among individuals. Its boundary is that the perspective looked up to is a cognitive overview projected outward in common over centuries and not taken back.
 
 ```mermaid
 flowchart TD
@@ -99,7 +99,7 @@ flowchart TD
         Detached["The detached overview: an unclaimed capacity for overview"]
         Outward["Projected outward and made into the highest observer"]
         Shared["Symbolized, ritualized and shared among people"]
-        Order["Institutional religion: an outside coordinate patterning how each Mind calibrates conduct"]
+        Order["Institutional religion: an outside coordinate against which each Mind calibrates conduct"]
         Unclaimed["Boundary: the perspective is an overview projected out and not taken back"]
         Detached --> Outward
         Outward --> Shared

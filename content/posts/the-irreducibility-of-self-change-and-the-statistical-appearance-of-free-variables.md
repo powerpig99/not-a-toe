@@ -12,9 +12,9 @@ Once self-initiation is held as the prior, regularities treated as separate psyc
 
 ## 一、 不可还原的自我发动 / 1. The Irreducible Self-Initiation
 
-自我区分的活动发生着——无因，不息。称之为心智：已在进行中的观察者，其每一个行动都是一次区分。每一次行动都在具体中心处有界发生，沉淀下一道单向痕迹，塑形后续行动所遭遇的场域。在这一因果次序中，“自我”指称正在执行区分的活态中心，而非封闭的内在容器；个人改变则指称该中心在划定、持守或重新呈现其活跃对齐方式时发生的不可逆转向（`+1`）。活态中心的改变从不由外部注入。
+自我区分的活动发生着——无因，不息。称之为心智：已在进行中的观察者，其每一个行动都是一次区分。每一次行动都在具体中心处有界发生，不可逆地塑形后续行动遭遇的场域，所留下的单向痕迹则登记为那片观察到的地形。在这一因果次序中，“自我”指称正在执行区分的活态中心，而非封闭的内在容器；个人改变则指称该中心在划定、持守或重新呈现其活跃对齐方式时发生的不可逆转向（`+1`）。活态中心的改变从不由外部注入。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Each act is bounded at a concrete center and deposits a one-way trace that shapes the field subsequent acts meet. Within this causal order, "self" names that living center executing distinctions rather than a sealed inner container, and personal change names an irreversible shift (`+1`) in how that center draws, holds, or re-renders its active alignments. Change of a living center is never injected from outside.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Each act is bounded at a concrete center, irreversibly shaping the field subsequent acts meet while the one-way trace it leaves registers as that observed terrain. Within this causal order, "self" names that living center executing distinctions rather than a sealed inner container, and personal change names an irreversible shift (`+1`) in how that center draws, holds, or re-renders its active alignments. Change of a living center is never injected from outside.
 
 外部的压力、劝说，以及中心周遭他人行动方式的变化——无论是通过给出激励还是回应危机——会剧烈改变可见的选项地形与局部代价，行为转向也因此与之相伴发生，外部杠杆从远处看显得颇具威力。然而在不同中心之间，传递的是可得性的排布：外化痕迹并不在事后起作用、让路径变得低廉或高昂，而是构成观察到的地形；在这片地形上，某些路径登记为清晰可见、代价低廉或紧迫凸显，另一些则登记为代价高昂或隐晦。没有任何中心能够跨越这道边界去替另一中心执行切分。任何看似由外力推动的转变，仍由接收中心自身对输入的处理、接纳、拒绝或整合来完成。正如[共同改变的本源](../the-source-of-shared-change/)从发起一侧所追溯的，外化的行动与论证作为残余抵达其他中心，是否被接过，已落在生成它们的行动之外。
 
@@ -48,7 +48,7 @@ Arnold Beisser's Paradoxical Theory of Change (1970), distilled from Fritz Perls
 flowchart TD
     subgraph S_Prior["单一先验：不可还原的自我发动"]
         direction TB
-        P1["外部输入：压力、建议或支持排布可得选项"]
+        P1["其他中心：施压、建议或支持之举塑形场域；痕迹登记为观察到的地形"]
         P2["活态中心：直面实际状态并执行选择（+1）"]
         P3["开放延续：启动重组或重复熟悉痕迹"]
         P1 --> P2 --> P3
@@ -85,7 +85,7 @@ Held under one constraint, SDT's motivational spectrum and Beisser's clinical ob
 flowchart TD
     subgraph S_Prior["Single Prior: Irreducible Self-Initiation"]
         direction TB
-        P1["External Input: Pressure, advice, or support patterns available options"]
+        P1["Other Centers: Acts of pressure, advice, or support shape the field; traces register as observed terrain"]
         P2["Living Center: Meets actual state and executes selection (+1)"]
         P3["Open Continuation: Launches reorganization or repeats familiar trace"]
         P1 --> P2 --> P3

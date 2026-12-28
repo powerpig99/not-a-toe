@@ -8,23 +8,23 @@ Writing should be set down at the depth where the thought actually stands, witho
 
 ## 一、 心智之间没有直接的因果力 / 1. No Direct Causal Power Between Minds
 
-这一结论由不可约减的先验推出。自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一次行动都是一次区分。由于每一次行动都限定在各自的中心之内，一个心智对另一个心智没有直接的因果力。言语、文字、手势都不能把某个内容安放进另一个心智。它们能做的，是改变对方可以遇到的条件。正如[理性从不跨越心智](../rationality-never-travels-across-the-mind/)所阐明的，一个心智登记为理性的东西，到了另一个心智那里已经被重写；[价格是言说，理解是交易](../price-as-utterance-understanding-as-trade/)也说明，公开的残留物唯一的力量，在于每个中心如何把它重新追溯进下一个行动。写作者交出的是同一种残留物。
+这一结论由不可约减的先验推出。自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一次行动都是一次区分。由于每一次行动都限定在各自的中心之内，一个心智对另一个心智没有直接的因果力。言说、书写与做手势这些行动，都不能把某个内容安放进另一个心智。它们能做的，是经由留下的印迹改变对方可以遇到的条件。正如[理性从不跨越心智](../rationality-never-travels-across-the-mind/)所阐明的，一个心智登记为理性的东西，到了另一个心智那里已经被重写；[价格是言说，理解是交易](../price-as-utterance-understanding-as-trade/)也说明，公开的残留物唯一的力量，在于每个中心如何把它重新追溯进下一个行动。写作者交出的是同一种残留物。
 
-The conclusion follows from the irreducible prior. Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Because each act is bounded to its own center, one mind has no direct causal power over another. Speech, writing, and gesture cannot place a content inside a second mind. What they can do is alter the conditions the other mind may meet. As demonstrated in [Rationality Never Travels Across the Mind](../rationality-never-travels-across-the-mind/), what one mind registers as rational arrives in another already rewritten, and [Price as Utterance, Understanding as Trade](../price-as-utterance-understanding-as-trade/) shows that a public residue has no force except how each center re-traces it into its next act. What the writer releases is residue of that kind.
+The conclusion follows from the irreducible prior. Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Because each act is bounded to its own center, one mind has no direct causal power over another. Acts of speaking, writing, and gesturing cannot place a content inside a second mind. What they can do is alter the conditions the other mind may meet through the marks they leave. As demonstrated in [Rationality Never Travels Across the Mind](../rationality-never-travels-across-the-mind/), what one mind registers as rational arrives in another already rewritten, and [Price as Utterance, Understanding as Trade](../price-as-utterance-understanding-as-trade/) shows that a public residue has no force except how each center re-traces it into its next act. What the writer releases is residue of that kind.
 
-所以“沟通改变了对方的状态，并产生了部分重叠的区分”这个说法本身就错置了因果力。文本不改变对方的心智，它只改变对方可以取用的材料。对方是否据此改变自己，如何改变，改变到哪里，都取决于对方当下的条件与抉择。所谓“重叠”，既不是从一方心智流向另一方的效应，也不是置身外部、审视两套构型所作的比较；正如[交易介质与语言皆为边界](../transaction-media-and-language-as-boundaries/)所追溯的，放出的文本在场域中构成一道清晰的痕迹边界，而任何一片意义的交叠区域，都在每个心智各自的视界内本地投射而成。
+所以“沟通改变了对方的状态，并产生了部分重叠的区分”这个说法本身就错置了因果力。书写并放出文本，不改变对方的心智；这些行动借由向场域置入印迹，改变对方可以取用的材料。对方是否据此改变自己，如何改变，改变到哪里，都取决于对方当下的条件与抉择。所谓“重叠”，既不是从一方心智流向另一方的效应，也不是置身外部、审视两套构型所作的比较；正如[交易介质与语言皆为边界](../transaction-media-and-language-as-boundaries/)所追溯的，放出的文本在场域中构成一道清晰的痕迹边界，而任何一片意义的交叠区域，都在每个心智各自的视界内本地投射而成。
 
 ```mermaid
 flowchart TD
   subgraph S_WRITER["写作者视界：第一人称发起"]
     direction TB
     W_MIND["思想的活态区分"]
-    W_ACT["落笔为外化构型"]
+    W_ACT["书写与放出的行动<br/>（改变可用条件）"]
     W_MIND --> W_ACT
   end
   subgraph S_RESIDUE["物理媒介：可用材料"]
     direction TB
-    R_TEXT["文本制品<br/>（仅改变可用条件）"]
+    R_TEXT["文本制品<br/>（留存的痕迹边界与材料）"]
     R_GAP["无跨心智因果力<br/>（不携带被理解的保证）"]
     R_TEXT --> R_GAP
   end
@@ -54,19 +54,19 @@ flowchart TD
   style LOCAL_OVERLAP fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-So the familiar phrase, that communication alters another mind's states and produces a partial overlap of distinctions, already misallocates causal power. The text does not alter the other mind; it alters the materials available to it. Whether that mind changes itself on their basis, how, and how far, rests with its present condition and its choice. What gets called "overlap" is neither an effect flowing from one mind to another nor an external comparison of two configurations surveyed from outside; as [Transaction Media and Language as Boundaries](../transaction-media-and-language-as-boundaries/) traces, the released text stands as a clear trace boundary in the field, while any overlapping region of meaning is projected locally inside each mind's own horizon.
+So the familiar phrase, that communication alters another mind's states and produces a partial overlap of distinctions, already misallocates causal power. Writing and releasing a text do not alter the other mind; by placing marks into the field, those acts alter the materials available to it. Whether that mind changes itself on their basis, how, and how far, rests with its present condition and its choice. What gets called "overlap" is neither an effect flowing from one mind to another nor an external comparison of two configurations surveyed from outside; as [Transaction Media and Language as Boundaries](../transaction-media-and-language-as-boundaries/) traces, the released text stands as a clear trace boundary in the field, while any overlapping region of meaning is projected locally inside each mind's own horizon.
 
 ```mermaid
 flowchart TD
   subgraph S_WRITER["Writer's Locus: First-Person Origination"]
     direction TB
     W_MIND["Living Distinctions of Thought"]
-    W_ACT["Externalized Configuration in Text"]
+    W_ACT["Act of Writing and Release<br/>(Alters Available Conditions)"]
     W_MIND --> W_ACT
   end
   subgraph S_RESIDUE["Physical Medium: Available Materials"]
     direction TB
-    R_TEXT["Textual Artifact<br/>(Alters Available Conditions Only)"]
+    R_TEXT["Textual Artifact<br/>(Persisted Trace Boundary and Material)"]
     R_GAP["Zero Cross-Mind Causal Power<br/>(Contains No Guarantee of Uptake)"]
     R_TEXT --> R_GAP
   end

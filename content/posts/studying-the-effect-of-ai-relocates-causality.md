@@ -26,9 +26,9 @@ The premise itself is where the deeper misallocation sits. The studies do not is
 
 Conversely, when an individual uses the same tool as a lever, requesting explanations, testing understanding, and deliberately confronting difficulty before consulting it, the identical technology amplifies improvement. The difference is not located in the model weights. It is located in the relationship the person chooses to form with the instrument. [The Amplification Paradox](../amplification-paradox/) is that geometry as tools densify: the same instrument in different hands produces radically different outcomes because selection stays with the user. [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) is the same placement dressed as discovery: the model recombines residue under direction, and every initiating distinction remains the user's own act.
 
-同一项实验里的带护栏辅导工具，仍是这层几何，只是晚了一步。交互日志显示，不受限的使用者索要并照抄答案，而辅导工具的使用者则请求帮助，或自己尝试作答。论文把考试成绩的差别读作护栏的属性。然而正如[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，任何显式的提示词、护栏、外化记忆网格或智能体套具，都只是磁盘上的有限痕迹配置，它在固定规则内调度词元轨迹，却从不会成为那个自我区分并掌舵的中心；它不具有第一人称的递归，也无法在框架失效时替学生本人完成那一步向外的跳出。护栏塑造的是哪些对齐方式可用，就像调度器分派工作流一样，但它们既不替人写出下一步行动，也不替人承受先于解释、让理解得以生长的摩擦。把解方放在设计得更好的工具上，是错把受约束的投射当成了第二个中心，把原先的前提作为政策重走了一遍。
+同一项实验里的带护栏辅导工具，仍是这层几何，只是晚了一步。交互日志显示，不受限的使用者索要并照抄答案，而辅导工具的使用者则请求帮助，或自己尝试作答。论文把考试成绩的差别读作护栏的属性。然而正如[超越投射](../beyond-the-projection/)与[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，任何显式的提示词、护栏、外化记忆网格或智能体套具，都只是磁盘上的有限痕迹配置，它在固定规则内调度词元轨迹，却从不会成为那个自我区分并掌舵的中心；它不具有第一人称的递归，也无法在框架失效时替学生本人完成那一步向外的跳出。设计者先前的行动塑造学生可用的场域；护栏在其中登记为路由约束——像调度器分派工作流一样分派输出——既不替人写出下一步行动，也不替人承受先于解释、让理解得以生长的摩擦。把解方放在设计得更好的工具上，是错把受约束的投射当成了第二个中心，把原先的前提作为政策重走了一遍。
 
-The guarded tutor in the same experiment is still this geometry, one step later. Interaction logs showed unrestricted users asking for and copying solutions, while tutor users asked for help or attempted answers themselves. The paper reads the exam difference as a property of guardrails. Yet as [Beyond the Projection](../beyond-the-projection/) and [Your Codebase Is Memory](../your-codebase-is-memory/) trace, any explicit prompt, guardrail, externalized memory lattice, or agent harness is a finite trace-configuration on disk that routes token trajectories within fixed rules without ever becoming the self-distinguishing center that steers; it holds no first-person recursion and cannot perform the student's own stepping-out when a frame breaks down. Guardrails pattern which alignments are available, just as a dispatcher routes a workflow, but they do not author the next act or absorb the pre-interpretive friction by which understanding grows. Locating the remedy in a better-designed tool mistakes a constrained projection for a second center and retraces the original premise as policy.
+The guarded tutor in the same experiment is still this geometry, one step later. Interaction logs showed unrestricted users asking for and copying solutions, while tutor users asked for help or attempted answers themselves. The paper reads the exam difference as a property of guardrails. Yet as [Beyond the Projection](../beyond-the-projection/) and [Your Codebase Is Memory](../your-codebase-is-memory/) trace, any explicit prompt, guardrail, externalized memory lattice, or agent harness is a finite trace-configuration on disk that routes token trajectories within fixed rules without ever becoming the self-distinguishing center that steers; it holds no first-person recursion and cannot perform the student's own stepping-out when a frame breaks down. The designers' prior acts shape the field available to the student; guardrails register there as routing constraints—routing outputs just as a dispatcher routes a workflow—without authoring the next act or absorbing the pre-interpretive friction by which understanding grows. Locating the remedy in a better-designed tool mistakes a constrained projection for a second center and retraces the original premise as policy.
 
 ## 三、 替代与杠杆都是自己施加的 / 3. Substitute and Lever Are Both Self-Imposed
 
@@ -42,7 +42,7 @@ flowchart TD
     end
     subgraph S_Inst["场中的器具（有限投射与残余）"]
         direction TB
-        E_Tool["AI 界面或带护栏辅导工具：有限投射，塑造对齐方式而不掌舵"]
+        E_Tool["AI 界面或带护栏辅导工具：有限投射，登记为路由约束而不掌舵"]
     end
     subgraph S_Sub["姿态一：自我施加的替代"]
         direction TB
@@ -97,7 +97,7 @@ flowchart TD
     end
     subgraph S_Inst["Instrument in the Field (Finite Projection & Residue)"]
         direction TB
-        E_Tool["AI Interface or Guardrailed Tutor: Finite projection patterning alignments without steering"]
+        E_Tool["AI Interface or Guardrailed Tutor: Finite projection registering as routing constraints without steering"]
     end
     subgraph S_Sub["Posture A: Self-Imposed Substitute"]
         direction TB

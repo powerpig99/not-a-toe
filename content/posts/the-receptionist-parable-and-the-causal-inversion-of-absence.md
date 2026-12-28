@@ -6,9 +6,9 @@
 
 A workplace parable circulates endlessly across digital networks, inviting immediate identification from anyone who has ever felt overlooked inside an institution. After eleven years at the front desk, a receptionist hands in her notice, and her manager dismisses the departure without looking up, remarking that anyone can learn to answer phones in a week. She compiles a thorough handover binder covering contacts, scheduling quirks, and unwritten exceptions before walking out; once she is gone, the office stumbles over the tacit coordination that never fit onto the page. The company eventually splits her former workload across three roles while she steps into a better title elsewhere, yet years later her former manager still refers to her in public as the person who answered phones. The story endures because it promises the unseen contributor that silent endurance will be vindicated by downstream collapse, yet that consolation inverts the direction of causality.
 
-自我区分的活动发生在鲜活的边缘，第一人称视界与因果律在那里作为同一枚硬币的两面运作：每一次划出或隐而不发的区分都会留下痕迹，塑造后续行动的场域。当个体耗费十年光阴无偿吸纳摩擦、只等未来的缺席来证明自身价值时，她便切断了当下行动权能与因果回响之间的联结，错把滞后的自我形象当成了真实的筹码。
+自我区分的活动发生在鲜活的边缘，第一人称视界与因果律在那里作为同一枚硬币的两面运作：每一次划出或隐而不发的区分都会塑造后续行动可用的场域，其痕迹则登记为这些行动所遇的可观察地形。当个体耗费十年光阴无偿吸纳摩擦、只等未来的缺席来证明自身价值时，她便切断了当下行动权能与因果回响之间的联结，错把滞后的自我形象当成了真实的筹码。
 
-Self-distinguishing activity occurs at the living edge, where the first-person perspective and causality operate as two sides of one coin: every distinction drawn or withheld leaves a trace that shapes the field of subsequent acts. When an individual spends a decade absorbing unpriced friction while waiting for future absence to prove her worth, she severs her present agency from its causal return and mistakes a lagging self-image for real leverage.
+Self-distinguishing activity occurs at the living edge, where the first-person perspective and causality operate as two sides of one coin: every distinction drawn or withheld shapes the field available to subsequent acts, its trace registering as the observed terrain those acts meet. When an individual spends a decade absorbing unpriced friction while waiting for future absence to prove her worth, she severs her present agency from its causal return and mistakes a lagging self-image for real leverage.
 
 ## 一、 缺席的剧场与受害者叙事的抚慰 / 1. The Theatre of Absence and the Consolation of the Victim Narrative
 

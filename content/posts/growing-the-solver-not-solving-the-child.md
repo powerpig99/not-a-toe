@@ -12,9 +12,9 @@ Sealing monitorable channels never installs internal self-regulation; at most it
 
 ## 一、 容易混淆的区分 / 1. The Confusable Distinction
 
-自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一行动都是一次区分。每一个离散行动都有边界，发生在各自独立的中心，留下的痕迹只沿单一方向塑形后续行动可及的场域——自先前的选择流向后来的场域。由于每个中心各自运行自身的递归，没有任何心智能够步入另一颗心智内部，替它执行选择或完成学习；跨越中心传递的严格只是可得性的排布——改变哪些选项变得可见、易行或代价高昂。
+自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一行动都是一次区分。每一个离散行动都有边界，发生在各自独立的中心；先前的行动只沿单一方向塑形后续行动可及的场域，自先前的选择流向后来的场域，而它们留下的痕迹登记为后续行动所遇的可观察地形。由于每个中心各自运行自身的递归，没有任何心智能够步入另一颗心智内部，替它执行选择或完成学习；跨越中心传递的是可得性的排布——痕迹构成那片可观察地形，选项在其上登记为可见、易行或代价高昂。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every discrete act is bounded and occurs at a distinct center, leaving traces that shape the field available to later acts in one direction only, from earlier choices to later fields. Because each center runs its own recursion, no Mind can step inside another Mind to execute its choices or complete its learning; what passes across centers is strictly availability-patterning, shifting which options are visible, easy, or costly.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every discrete act is bounded and occurs at a distinct center; earlier acts shape the field available to later ones in one direction only, from earlier choices to later fields, while the traces they leave register as the observed terrain later acts meet. Because each center runs its own recursion, no Mind can step inside another Mind to execute its choices or complete its learning; what passes across centers is availability-patterning—traces constituting that observed terrain across which options register as visible, easy, or costly.
 
 有两种父母姿态从外部看几乎别无二致——两者都倾注了关切、专注、技术能力，以及父母一方主动解决问题的热情——但它们在“父母究竟把什么当作问题”以及“谁留住了练习”这两处干净利落地分了叉。当父母把孩子的行为当作留待自己解决的问题，父母的巧思便用来直接抹除不合意的行为，将孩子当下的练习压缩为服从壁垒或设法绕行。当父母把帮助孩子长出解决问题的能力当作有趣的挑战，父母的巧思则会投入到让条件保持开放、清晰并挡住不可逆灾难之上，使察觉取舍、创生选项与承担后果始终留在孩子自己的练习里。
 

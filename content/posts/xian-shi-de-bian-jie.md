@@ -132,9 +132,9 @@ flowchart TD
 
 ## 五、 可追溯却不可穷尽的片段 / 5. A Fragment Traceable but Never Exhausted
 
-凡是被看见、被理解的事物，都早已带着先前行动的痕迹。在每一个被辨认出的原因背后，都躺着更深的条件痕迹；在每一层解释之上，都可以再划出一层背景框架。
+凡是被看见、被理解的事物，都早已带着先前行动的痕迹。在每一个被辨认出的原因背后，都有一次更深的先前行动塑造了场域，留下的痕迹登记为可观察地形；在每一层解释之上，都可以再划出一层背景框架。
 
-Whatever is seen and understood already carries the trace of an earlier act. Behind every identified cause lies a deeper conditioning trace, and above every layer of explanation another background framing can be drawn.
+Whatever is seen and understood already carries the trace of an earlier act. Behind every identified cause lies a deeper prior act that shaped the field, leaving a trace that registers as observed terrain; above every layer of explanation, another background framing can be drawn.
 
 追溯始终可能，穷尽链条则不可能。这并非人类带宽暂时的短缺、只待一台更大的计算器来填补，而是理解本身的构成性几何：理解一个显现，就是将它安放在因果之网中；而一旦安放，因果链条便向后延伸进先前的痕迹、向前延伸进随后的效果，没有终点的闭合。松开决定论自我闭合的要求，将那条无尽倒退保持为开放潜在，便消解了这一两难陷阱——要么在有限边界处截断链条，要么将其冻结为已完成的实无限——正如[决定论的自我解释边界与开放潜在](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/)所追溯的那样。
 
