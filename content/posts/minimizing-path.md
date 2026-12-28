@@ -100,13 +100,13 @@ This means radical individual customization is not a UX ornament; it is a compre
 
 ## 四、 不可让渡的感知端 / 4. The Irreducible Sensing End
 
-构建问题的每一层都变得可以委派：构建、测试、压缩、迭代。留存下来、无法被委派的，是感知本身——而非言说。言说可以在感知未曾发生的情况下被生成；而当它脱离感知生成时，它什么也没有传递。字词抵达了，所指却缺席了；接收者可以复述这番言说，而内在的感知却分毫未被激活。
+构建问题的每一层都变得可以委派：构建、测试、压缩、迭代。留存下来、无法被委派的，是感知本身——而非言说。言说从不在心智之间搬运感知：交付的字词充当场合，而非原封不动盛装理解的容器，因此无论生出何种辨认，都在接收者自己一侧经由接触成形。言说也可以在感知未曾发生的情况下被生成——流畅的字词抵达时未锚定于切身接触，接收者可以复述这番措辞，却并未感知到贴合或失配。
 
-Every layer of the construction problem becomes delegatable: building, testing, compressing, iterating. What remains—what cannot be delegated—is the sensing itself, not articulation. Articulation can be produced without the sensing having occurred, and when it is, it transmits nothing: the words arrive, the referent does not, and the receiver can repeat the articulation without the sensing being activated.
+Every layer of the construction problem becomes delegatable: building, testing, compressing, iterating. What remains—what cannot be delegated—is the sensing itself, not articulation. Articulation never carries sensing across Minds: delivered words serve as an occasion rather than a container holding understanding intact, so whatever recognition takes shape forms on the receiver's own side through contact. Articulation can also be produced without the sensing having occurred—fluent words arrive unanchored in lived contact, and a receiver can repeat the phrasing without sensing fit or misfit.
 
-模型产出了它从未亲历过的感知痕迹——流畅、匀称、指向看似合理的方向，却在指称上空无一物；这种空洞从外部看难以分辨，从第一人称内部看却泾渭分明。唯有当现场已经存在着有待映照的鲜活接触时，循环才能运转。
+模型产出了它从未亲历过的感知痕迹——流畅、匀称、指向看似合理的方向，却未锚定于任何属于它自己的切身接触；从外部看，其形式难以分辨，而从鲜活接触内部看，差别依然泾渭分明。唯有当现场已经存在着有待映照的鲜活接触时，循环才能运转。
 
-The model produces traces of sensing it has never had—fluent, well-shaped, pointing in a plausible direction, yet referentially empty in a way that looks indistinguishable from outside and remains distinct from inside. The loop works only when there is living contact already present to reflect.
+The model produces traces of sensing it has never had—fluent, well-shaped, pointing in a plausible direction, yet unanchored in any lived contact of its own; from outside the form looks indistinguishable, while from inside living contact the difference remains distinct. The loop works only when there is living contact already present to reflect.
 
 这正是为什么构建能力无论多么强大，都无法独自闭合循环。埃隆·马斯克在 2026 年 2 月初的 xAI 全员大会上宣称，“到今年年底你甚至不必再费心写代码，AI 会直接生成二进制文件……而且 AI 生成的二进制文件比任何编译器所能做到的都要高效得多”——这一判断准确读出了构建曲线。指数级跃升是切切实实的，但瓶颈从来不在构建。随着构建成本逼近于零，瓶颈汇聚到了感知端——它不在任何算力曲线上，靠与现实的接触而非模型扩增来淬炼，而且它的分布并不均匀，也不跟随工具的普及，因为工具可以放大既有的感知，却无法供给感知。
 
@@ -132,10 +132,10 @@ The mechanism is the same each time: a tool removes a construction bottleneck, a
 
 ## 六、 持续移动的落差 / 6. The Gap That Moves
 
-感知与可传递的言说之间的落差是不可化约的。这并非缺陷：如果感知可以被毫无余地地言说殆尽，循环就会闭合停转。正是这道落差让运动保持鲜活——每一次言说都未能穷尽感知，每一次传递都未能完满落地，而每一次未尽都在生成下一次尝试。这种不可化约性正是引擎本身，而非障碍。
+感知与外化言说之间的落差是不可化约的。这并非缺陷：如果感知可以被毫无余地地言说殆尽，循环就会闭合停转。这道落差让运动保持鲜活——每一次言说都未能穷尽感知；每一次交付的形式都充当场合，而非将感知搬运过去；而每一次未尽都在生成下一次尝试。这种不可化约性正是引擎本身，而非障碍。
 
-The gap between sensing and transmissible articulation is irreducible, and this is not a defect: if sensing were exhaustively articulable, the loop would close and stop. The gap is what keeps the movement alive—each articulation falls short of the sensing, each transmission lands incompletely, and each incompleteness generates the next attempt. The irreducibility is the engine, not the obstacle.
+The gap between sensing and externalized articulation is irreducible, and this is not a defect: if sensing were exhaustively articulable, the loop would close and stop. The gap is what keeps the movement alive—each articulation falls short of the sensing, each delivered form serves as an occasion rather than carrying sensing across, and each shortfall generates the next attempt. The irreducibility is the engine, not the obstacle.
 
-这意味着：尝试并不是在朝某个“传递终将完满”的终点趋近；那个静态终点只会终结运动，而非成全运动。落差并未阻碍探触，落差正是探触本身。因为[你的代码库即是记忆](../your-codebase-is-memory/)——每一份规约、源码文件与编译后的二进制文件都只是过往切分留下的外化痕迹——没有任何造物能独自闭合循环；唯有处在感知端的活态心智才能觉察失配的摩擦，并引导下一轮迭代。这一运动仍在继续，而[底层表面](../the-surface-beneath/)则追踪了它迈出的下一步——去辨认形式模型本身也是投射，而它们所模拟的过程运作在比离散枚举更细腻的粒度之上。
+这意味着：尝试并不是在朝某种“交付形式穷尽感知，或将感知原封不动搬运过去”的终点状态趋近；那种状态会终结运动，而非成全运动。落差并未阻碍探触，落差正是探触本身。因为[你的代码库即是记忆](../your-codebase-is-memory/)——每一份规约、源码文件与编译后的二进制文件都只是过往切分留下的外化痕迹——没有任何造物能独自闭合循环；唯有处在感知端的活态心智才能觉察失配的摩擦，并引导下一轮迭代。这一运动仍在继续，而[底层表面](../the-surface-beneath/)则追踪了它迈出的下一步——去辨认形式模型本身也是投射，而它们所模拟的过程运作在比离散枚举更细腻的粒度之上。
 
-Which means the trying is not moving toward a terminal state where transmission becomes complete; that state would terminate the movement rather than fulfill it. The gap does not prevent the reaching; the gap is what reaching is. Because [Your Codebase Is Memory](../your-codebase-is-memory/)—every specification, source file, and compiled binary functioning only as an externalized trace of prior cuts—no artifact can close the loop on its own; only the living mind at the sensing end registers the friction of misfit and steers the next iteration. The move continues, and [The Surface Beneath](../the-surface-beneath/) traces where it steps next—into the recognition that formal models themselves are projections, and that the process they model operates at finer grain than discrete enumeration can capture.
+Which means the trying is not moving toward a terminal state where delivered form exhausts sensing or carries it across intact; that state would terminate the movement rather than fulfill it. The gap does not prevent the reaching; the gap is what reaching is. Because [Your Codebase Is Memory](../your-codebase-is-memory/)—every specification, source file, and compiled binary functioning only as an externalized trace of prior cuts—no artifact can close the loop on its own; only the living mind at the sensing end registers the friction of misfit and steers the next iteration. The move continues, and [The Surface Beneath](../the-surface-beneath/) traces where it steps next—into the recognition that formal models themselves are projections, and that the process they model operates at finer grain than discrete enumeration can capture.
