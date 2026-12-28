@@ -36,3 +36,4 @@ The essays here trace the recursive contradiction of entrusted morality, how ext
 - [审美的自动扶梯与阳台的忧郁 / The Aesthetic Escalator and the Melancholy of the Balcony](../../posts/the-aesthetic-escalator-and-the-melancholy-of-the-balcony/)
 - [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/)
 - [道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning](../../posts/the-moral-high-ground-cannot-substitute-for-positioning/)
+- [地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity](../../posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)
