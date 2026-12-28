@@ -37,7 +37,7 @@ flowchart TD
         F_Actors --> F_Acts --> F_Lag --> F_Record
     end
     P_Ref ==>|"消解外部基座，将所有行动者还原至同一场域"| F_Actors
-    F_Record -.->|"为下一次行动定型回报与约束"| F_Actors
+    F_Record -.->|"作为回报与约束的可观察地形进入"| F_Actors
     style S_Split fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Field fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style P_Mkt fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -70,7 +70,7 @@ flowchart TD
         F_Actors --> F_Acts --> F_Lag --> F_Record
     end
     P_Ref ==>|"Dissolve exterior pedestal; restore all actors inside one field"| F_Actors
-    F_Record -.->|"Patterns payoffs and constraints for the next act"| F_Actors
+    F_Record -.->|"Enters as observed terrain of payoffs and constraints"| F_Actors
     style S_Split fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Field fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style P_Mkt fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
@@ -158,9 +158,9 @@ flowchart TD
     style C_Trace fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-一切总量、价格历史与被保留的偏好都在塑形行动者所面对的回报之场，却没有任何一项能够生成这一步行动。正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)横跨社会与经济条件所追溯的，承袭下来的倾向会改变何者显得熟悉或昂贵，却从未在选择本身之外增添第二根因果杠杆。在[唯一自洽的无因之果](../the-only-coherent-uncaused-effect/)中，那根杠杆从第一人称原点显现为进入序列的唯一无因切割：建设者积淀的审慎、官员的程序习惯，或投资者的先前信念，在这个心智于当下情境中选出下一次切割之前，始终只是惰性记忆。
+总量或价格历史并不塑形行动者面对的回报之场；它是可观察的地形形状，由先前个体选择持续塑形而成——亦即[地图的权威化与实时摩擦感知的消退](../the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)所追溯的边界——而被保留的偏好提供惰性语境，而非生成这一步行动。行动者对照承袭下来的倾向读取何者显得熟悉或昂贵；正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)横跨社会与经济条件所追溯的，无论是这片可观察地形，还是这些承袭倾向，都未在选择本身之外增添第二根因果杠杆。在[唯一自洽的无因之果](../the-only-coherent-uncaused-effect/)中，那根杠杆从第一人称原点显现为进入序列的唯一无因切割：建设者积淀的审慎、官员的程序习惯，或投资者的先前信念，在这个心智于当下情境中选出下一次切割之前，始终只是惰性记忆。
 
-Every aggregate, price history, and retained preference shapes the payoff field facing the actor, yet none of them generates the move. As [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) traces across social and economic conditions, inherited dispositions alter what feels familiar or costly without adding a second causal lever beside the choice itself. In [The Only Coherent Uncaused Effect](../the-only-coherent-uncaused-effect/), that lever appears from the first-person origin as the one uncaused cut entering the sequence: a builder's accumulated caution, an official's procedural habit, or an investor's prior conviction remains inert memory until this Mind elects the next cut in the present situation.
+An aggregate or price history does not shape the payoff field facing the actor; it is the observed shape of the terrain continuously formed by prior individual choices—the boundary traced in [The Authorization of the Map and the Fading of Friction Sensitivity](../the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)—while a retained preference supplies inert context rather than generating the move. As [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) traces across social and economic conditions, neither the observed terrain nor the inherited dispositions against which an actor reads what feels familiar or costly add a second causal lever beside the choice itself. In [The Only Coherent Uncaused Effect](../the-only-coherent-uncaused-effect/), that lever appears from the first-person origin as the one uncaused cut entering the sequence: a builder's accumulated caution, an official's procedural habit, or an investor's prior conviction remains inert memory until this Mind elects the next cut in the present situation.
 
 ## 三、 没有外部记分牌的回路与当下的下一次切割 / 3. Feedback Without an Exterior Scoreboard and the Next Present Cut
 

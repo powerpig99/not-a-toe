@@ -74,7 +74,7 @@ flowchart TD
 
 ## 三、 极限是被硬化的反馈 / 3. Limits Are Hardened Feedback
 
-协调成本、外部性与非互惠的行动者在接触时登记为意外。另一个中心的非互惠行动依然由那个中心自身的边缘所缔造，从不会被吸纳到此处、仿佛此处替他人作出了抉择；抵达此处的是接触所产生的摩擦。若在能够调整的这一侧边缘被持守为回返信号，该意外便依然是此位置作出下一次区分的参考点。若反过来被当作必须由某个集体余项去吸纳的极限，摩擦便硬化为常设的制度事实——将无从决断的余留回导进视作闭合的形式，这与[形式不可闭合与残余的强制复利累积](../formal-unclosability-and-the-forced-compounding-of-residuals/)在各类形式系统中所追溯的转引同出一辙。由于因果发起位于每一次离散的个体行动，他人的行动属于他人的边缘，此处的回应属于此处的边缘；当针对这一回应的功劳与归责被留在自身边缘时，意外便继续作为下一次区分的数据，而非设立永久外在作者的根据。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)将发起权留在了离散的行动处：聚合体塑造了后续抉择所面对的场域，却从不共同缔造下一根杠杆。实际的边界作为亲历的摩擦而登记；将它转化为常设的政治实体，则是把反馈向外转引的进一步抉择。
+协调成本、外部性与非互惠的行动者在接触时登记为意外。另一个中心的非互惠行动依然由那个中心自身的边缘所缔造，从不会被吸纳到此处、仿佛此处替他人作出了抉择；抵达此处的是接触所产生的摩擦。若在能够调整的这一侧边缘被持守为回返信号，该意外便依然是此位置作出下一次区分的参考点。若反过来被当作必须由某个集体余项去吸纳的极限，摩擦便硬化为常设的制度事实——将无从决断的余留回导进视作闭合的形式，这与[形式不可闭合与残余的强制复利累积](../formal-unclosability-and-the-forced-compounding-of-residuals/)在各类形式系统中所追溯的转引同出一辙。由于因果发起位于每一次离散的个体行动，他人的行动属于他人的边缘，此处的回应属于此处的边缘；当针对这一回应的功劳与归责被留在自身边缘时，意外便继续作为下一次区分的数据，而非设立永久外在作者的根据。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)将发起权留在了离散的行动处：正如[地图的权威化与实时摩擦感知的消退](../the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)所追溯的，持久的聚合体是地形的形状，由先前个体抉择形成，从不是塑形这片地形或共同缔造下一根杠杆的行动者。实际的边界作为亲历的摩擦而登记；将它转化为常设的政治实体，则是把反馈向外转引的进一步抉择。
 
 ```mermaid
 flowchart TD
@@ -88,7 +88,7 @@ flowchart TD
     subgraph S_Hard["将反馈向外转引为制度事实"]
         direction TB
         D["外化给集体余项：把摩擦当作需要常设政治作者来承接的事物"]
-        E["硬化的制度事实：聚合残余塑造后续抉择所穿行的收益场域"]
+        E["硬化的制度事实：聚合残余是收益地形的形状，由先前抉择形成"]
         D --> E
     end
     B ==>|"当回应的功劳与归责被向外转引时"| D
@@ -101,7 +101,7 @@ flowchart TD
     style E fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Coordination costs, externalities, and non-reciprocal actors register as surprises at contact. Another center's non-reciprocal act remains authored at that center's own edge, never absorbed here as if this locus authored another's choice; what arrives here is the resulting contact friction. Held as a returning signal at the edge that can adjust here, that surprise remains a reference point for the next distinction made at this locus. Treated instead as a limit that must be absorbed by a collective remainder, the friction hardens into a standing institutional fact—the same routing of undecided remainders back into a form held as closed that [Formal Unclosability and the Forced Compounding of Residuals](../formal-unclosability-and-the-forced-compounding-of-residuals/) traces across formal systems. Since causal initiation sits at each discrete individual act, another's act belongs to that actor's edge and the response here belongs to this edge; when credit and blame for that response are kept at this edge, the surprise continues as data for the next distinction rather than as ground for a permanent external author. [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) keeps initiation with the discrete acts: aggregates pattern the field later choices meet, yet never co-author the next lever. The practical bound registers as lived friction; its conversion into a standing political entity is the further choice to route that feedback outward.
+Coordination costs, externalities, and non-reciprocal actors register as surprises at contact. Another center's non-reciprocal act remains authored at that center's own edge, never absorbed here as if this locus authored another's choice; what arrives here is the resulting contact friction. Held as a returning signal at the edge that can adjust here, that surprise remains a reference point for the next distinction made at this locus. Treated instead as a limit that must be absorbed by a collective remainder, the friction hardens into a standing institutional fact—the same routing of undecided remainders back into a form held as closed that [Formal Unclosability and the Forced Compounding of Residuals](../formal-unclosability-and-the-forced-compounding-of-residuals/) traces across formal systems. Since causal initiation sits at each discrete individual act, another's act belongs to that actor's edge and the response here belongs to this edge; when credit and blame for that response are kept at this edge, the surprise continues as data for the next distinction rather than as ground for a permanent external author. [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) keeps initiation with the discrete acts: as [The Authorization of the Map and the Fading of Friction Sensitivity](../the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/) traces, a durable aggregate is the shape of the terrain formed by prior individual choices, never an actor shaping that terrain or co-authoring the next lever. The practical bound registers as lived friction; its conversion into a standing political entity is the further choice to route that feedback outward.
 
 ```mermaid
 flowchart TD
@@ -115,7 +115,7 @@ flowchart TD
     subgraph S_Hard["Routing Feedback Outward into Institutional Facts"]
         direction TB
         D["Externalized to a Collective Remainder: Friction treated as requiring a standing political author"]
-        E["Hardened Institutional Fact: Aggregate residue patterns the payoff field that later choices navigate"]
+        E["Hardened Institutional Fact: Aggregate residue is the shape of the payoff terrain formed by prior choices"]
         D --> E
     end
     B ==>|"When credit and blame for the response are routed outward"| D
