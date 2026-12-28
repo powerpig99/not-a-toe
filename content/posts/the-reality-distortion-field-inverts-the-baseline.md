@@ -8,9 +8,9 @@ The phrase "reality distortion field" freezes the average picture as the field i
 
 ## 一、 这个说法把大众的一致冻结为地基 / 1. The Phrase Freezes the Mass's Internal Consistency as Ground
 
-自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。每一个动作都划出一道边界；较早动作的残余，塑造较晚的动作所能找到的东西。在许多中心之间，这份残余变密为共享的对齐：一幅关于什么算作现实、可行、胜任或已经定下的图景。这幅图景在画出它的那些动作上成立。它让协调变密。它不是进一步的区分所能逼开之物的穷尽地基。
+自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。每一个动作都划出一道边界。较早的动作塑造较晚动作可得的场；它们的残余登记为较晚动作所遇的可观察地形。在许多中心之间，这份残余变密为共享的对齐：一幅关于什么算作现实、可行、胜任或已经定下的图景。这幅图景在画出它的那些动作上成立。它让协调变密。它不是进一步的区分所能逼开之物的穷尽地基。
 
-Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every act draws a bound; residue of earlier acts shapes what later acts find available. Among many centers, that residue densifies as shared alignment: a picture of what counts as real, feasible, competent, or already settled. The picture holds at the acts that drew it. It densifies coordination. It is not the exhaustive ground of what further distinguishing can force open.
+Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every act draws a bound. Earlier acts shape the field available to later ones; their residue registers as the observed terrain later acts meet. Among many centers, that residue densifies as shared alignment: a picture of what counts as real, feasible, competent, or already settled. The picture holds at the acts that drew it. It densifies coordination. It is not the exhaustive ground of what further distinguishing can force open.
 
 常见的故事把这个顺序倒过来。广泛的接受被讲成自然的进程；最初少数人的实现被讲成暂时的反常。“现实扭曲力场”就是借物理学的说法完成的这次倒转：罕见的结果被命名为大众之图的弯曲，于是这张图可以仍是未受扰动的基线。[现实扭曲力场指认的是封闭的地图](../the-reality-distortion-field-names-the-closed-map/)是相伴的一面：被登记为扭曲世界之力的东西，是从一个内部位置持续进行的活动，被拿去对照一张被当作可能之物之封闭场域的共识之图来计分，而滞后随后被合理化为特殊的力量。这里的冻结是基线本身：大众的一致被装为一直都在那里的场，每一次未被绘入的延续都被记为对这个场的扭曲，而不是越过一个持守的活动。
 

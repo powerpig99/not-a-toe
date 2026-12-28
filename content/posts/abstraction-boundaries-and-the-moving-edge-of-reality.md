@@ -8,9 +8,9 @@ Successful perception and prediction are highly abstracted information systems, 
 
 ## 一、 抽象靠舍弃维度而成功 / 1. Abstraction Succeeds by Dropping Axes
 
-自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。每一个动作都划出一条界限，下一个动作再划一次；先前动作的残余塑造了后来动作可用的场。观察握住的是结果，产生它的原因总在前面一步。[一步一步绘制出的路径](../the-path-drawn-one-step-at-a-time/)把这种不对称写成了序列。
+自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。每一个动作都划出一条界限，下一个动作再划一次。先前的动作塑造后来动作可用的场；它们的残余登记为后来动作所遇的可观察地形。观察握住的是结果，产生它的原因总在前面一步。[一步一步绘制出的路径](../the-path-drawn-one-step-at-a-time/)把这种不对称写成了序列。
 
-Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every act draws a bound, and the next act draws again; the residue of earlier acts shapes the field available to later ones. Observation holds the effect, while the cause that produced it stays one step ahead. [The Path Drawn One Step at a Time](../the-path-drawn-one-step-at-a-time/) is that asymmetry as sequence.
+Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every act draws a bound, and the next act draws again. Earlier acts shape the field available to later ones; their residue registers as the observed terrain later acts meet. Observation holds the effect, while the cause that produced it stays one step ahead. [The Path Drawn One Step at a Time](../the-path-drawn-one-step-at-a-time/) is that asymmetry as sequence.
 
 感官系统与科学模型都在压缩。它们舍弃维度，留下在有限容量下仍然有用的东西。预测之所以奏效，是因为压缩追踪到了在进一步接触中一再回来的规律，而不是因为场的一份无损档案已被找回。[开放场域中的无损知识不自洽](../lossless-knowledge-of-an-open-field-is-incoherent/)在压缩的层面说出了这条界限：要求一份有限的登记无损地收住进行中的区分，与一个有中心的活动这一前提本身相矛盾，这不是一种难以达到的完备，而是不自洽。正如[精度与分辨率](../precision-and-resolution/)在思考与工程实践中所追溯的，舍弃维度若能在手头目的所要求的粒度上，把事关结果的区分与附带的枝节剥离开来，便达成高分辨率；而精度只衡量已选定框架之内的严密准确，一旦接触暴露出某道缺失的区分，精度也代替不了对粒度的重新切分。测量与建模的成功，证明的是足以开展工作的对应；穷尽性并不随这份成功而来。
 
@@ -124,7 +124,7 @@ The most durable advances keep their own boundaries provisional: large enough to
 
 ## 四、 移动的边缘改写赛道 / 4. The Moving Edge Redefines the Course
 
-同样的模式也支配着智识与技术的前沿。走在前面的人更快、更早，或装备更好。别人主要看见的，是他们留下的痕迹：公开的数据库、发表的方法、公共的基准。等到这些痕迹被追上，边缘已经移到更远处，而且常常在复利的优势下加速。这像是一场赛跑，领先者一边跑，一边在延长跑道。
+同样的模式也贯穿智识与技术的前沿。走在前面的人更快、更早，或装备更好。别人主要看见的，是他们留下的痕迹：公开的数据库、发表的方法、公共的基准。等到这些痕迹被追上，边缘已经移到更远处，而且常常在复利的优势下加速。这像是一场赛跑，领先者一边跑，一边在延长跑道。
 
 The same pattern runs through intellectual and technological frontiers. Those ahead are faster, earlier, or better equipped. What others mainly see are the traces left behind: released databases, published methods, public benchmarks. By the time those traces are reached, the edge has moved farther out, often accelerating under compounding advantages. It resembles a race in which the leaders are also extending the track.
 

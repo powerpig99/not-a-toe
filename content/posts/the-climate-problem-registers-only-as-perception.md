@@ -44,9 +44,9 @@ None of these compressions requires deception or bad faith. Under cognitive and 
 
 ## 三、 持守解决不了它所命名的东西 / 3. The Hold Does Not Solve What It Names
 
-把气候感知为一个问题，并不是一件把行星动态的众多原因引向一个偏好热力状态的工具。装上这份感知持守，主要是为人与人之间的对齐定出样式：决定什么可以说、可以资助、可以监管、可以谴责或可以颂扬。这些样式构成结构意义上的权力，即被稳定下来的痕迹——作为社会上的可得性是真的，而不是对大气热力学的控制。大气不会对着一张道德计分板校准自己；它在任何正在起作用的物理原因之下继续，包括计分板遗漏的那些原因。
+把气候感知为一个问题，并不是一件把行星动态的众多原因引向一个偏好热力状态的工具。在各中心把这份感知持守安装为地基之处，它们的选择让人与人之间的对齐变密，构成可观察的地形：后续行动在其上所遇，是言说、资助、监管、谴责或颂扬时，什么省力、什么代价高昂。这些被稳定下来的痕迹构成结构意义上的权力——作为社会上的可得性是真的，而不是对大气热力学的控制。大气不会对着一张道德计分板校准自己；它在任何正在起作用的物理原因之下继续，包括计分板遗漏的那些原因。
 
-Perceiving climate as a problem is not an instrument that steers the manifold causes of planetary dynamics toward a preferred thermal state. Installing that perceptual hold primarily patterns alignments among people: determining what can be said, funded, regulated, censured, or celebrated. Those patterns constitute power in the structural sense of stabilized traces—real as social availability, not as control over atmospheric thermodynamics. The atmosphere does not calibrate itself against a moral scoreboard; it continues under whatever physical causes operate, including those the scoreboard omitted.
+Perceiving climate as a problem is not an instrument that steers the manifold causes of planetary dynamics toward a preferred thermal state. Where centers install that perceptual hold as ground, their choices densify alignments among people, forming the observed terrain of what later acts meet as easy or costly to say, fund, regulate, censure, or celebrate. Those stabilized traces constitute power in the structural sense—real as social availability, not as control over atmospheric thermodynamics. The atmosphere does not calibrate itself against a moral scoreboard; it continues under whatever physical causes operate, including those the scoreboard omitted.
 
 因此，问题的持守并不拥有它所声称的那种杠杆。它维持的是“问题”的身份本身：一个参照，生成它的那一步早已过去，它却仍被保存，并被每一次可以被解读为计分板上残余的气象事件重新授权。当一套封闭的核算被强加在一个敞开、持续的行星之场上，地球持续的物理流变总会超出那个封闭的指标；把这份差额当作持久的短缺，就产生持续的必要性，而这份必要性不过是持守在维持它自己的相关性。
 
@@ -180,6 +180,6 @@ Dissolving this reification does not mean offering a rival monocausal doctrine. 
 
 Planetary climate continues either way. What falls away upon analysis is a threefold false necessity: the belief that problem-status was a demand imposed by the atmosphere itself, the presumption that wearing the moralized package was equivalent to scientific method, and the assumption that the institutional solution economy was oriented toward concluding the task it proclaims. What remains available is the sober practice of distinguishing phenomena under empirical load: measurement stripped of moral dress, pragmatic human coordination free from a cosmic moral seat, disagreement conducted without totalizing counterparts into existential enemies, and a clear view that ongoing residual within a closed accounting suite feeds those paid and celebrated to manage it—whether by widening descriptive labels or by transferring standing into the next urgent campaign.
 
-被设想为一场封闭的生存紧急状态的气候问题，只在维持它的那些中心的认知表征之内被登记。那份登记有力地为认同其前提的人之间的言说、制度权力与职业生计定出样式。然而，它并不会成为它声称所命名的那个场。
+被设想为一场封闭的生存紧急状态的气候问题，只在维持它的那些中心的认知表征之内被登记。认同其前提的人依那份登记行事，围绕它组织自己的言说、制度权力与职业生计，在彼此之间将其维系为观察到的可得性。然而，那份登记并不会成为它声称所命名的那个场。
 
-The climate problem, conceived as a closed existential emergency, registers only within the cognitive representations of the centers that maintain it. That registration powerfully patterns speech, institutional power, and professional livelihoods among those who subscribe to its premises. It does not, however, become the field it claims to name.
+The climate problem, conceived as a closed existential emergency, registers only within the cognitive representations of the centers that maintain it. Acting on that registration, those who subscribe to its premises organize their speech, institutional power, and professional livelihoods around it, sustaining it as observed availability among themselves. That registration does not, however, become the field it claims to name.

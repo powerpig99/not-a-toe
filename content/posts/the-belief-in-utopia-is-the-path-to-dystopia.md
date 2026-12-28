@@ -44,9 +44,9 @@ Observation holds effect; the cause that produced the preferred order remains on
 
 ## 三、 私人的愿景邀请，强加则计分 / 3. Private Vision Invites; Imposition Scores
 
-反乌托邦的转换，不来自私下持有一种乌托邦信念。一个心智可以自由地珍视任何关于完美秩序的愿景。这份珍视停在它的位置上。它塑形的，只是同一个中心后来的动作所能得到的对齐，以及那些自由地把这愿景当作地基的人的对齐：这是邀请，别的位置可以拾起，也可以不拾起。
+反乌托邦的转换，不来自私下持有一种乌托邦信念。一个心智可以自由地珍视任何关于完美秩序的愿景。这份珍视停在它的位置上。这愿景充当同一个中心后来动作的方向，向外仍是一份邀请——别的位置可以拾起，也可以不拾起——只在那些以自由选择把它当作地基的人之间，登记为可观察的对齐地形。
 
-The dystopian conversion does not arise from the private holding of a utopian belief. A mind may freely cherish any vision of the perfect order. That cherishing stays at its locus. It patterns only the alignments available to later acts of the same center, and of those who freely treat the vision as ground: an invitation that other loci may take up or not.
+The dystopian conversion does not arise from the private holding of a utopian belief. A mind may freely cherish any vision of the perfect order. That cherishing stays at its locus. The vision serves as a heading for later acts of the same center, and outward it stays an invitation that other loci may take up or not, registering as observed alignment terrain only among those whose choices freely treat it as ground.
 
 信念一旦被外化并强加，后果便变密：一个理想被抬升为别的心智必须接受的权威尺度。在那一刻，心智之间的差异不再被原样留下。它们被当作有待纠正的缺陷。强制，无论经由制度的权力、社会的压力，还是道德的谴责，都是那次抬升的实际表达。尺度把别的目的计为缺陷；它支配另一片场，只在那个位置上的又一个动作，即顺从或授予，让它支配的地方。在中心之间登记的，是可得之物的塑形；从另一个位置之外替它完成它的回返，是不可得的。把一个理想当作对每一个位置都已完成，就是那个让压过感觉像服务的范畴错误。
 
