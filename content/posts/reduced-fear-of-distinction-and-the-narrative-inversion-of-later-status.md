@@ -34,7 +34,7 @@ flowchart TD
         direction TB
         F1["较弱的地位附着<br/>既有层级之下残余不符的个人代价更低"]
         F2["约束之下的早期非对齐切分<br/>在规模、缓冲或同侪认可到来之前实施区分"]
-        F3["经由活态摩擦的复利累积<br/>先前痕迹重塑后续行动所能进入的场域"]
+        F3["经由活态摩擦的复利累积<br/>先前切分塑造后续行动可得的场域"]
         F4["后来地位与文化光环<br/>财富、能见度与声望作为下游残余登记下来"]
         F1 --> F2 --> F3 --> F4
     end
@@ -65,7 +65,7 @@ flowchart TD
         direction TB
         F1["Weaker Status Attachment<br/>Lower personal cost of mismatch under prevailing hierarchies"]
         F2["Early Unaligned Cuts Under Constraint<br/>Distinctions enacted before scale, buffer, or peer approval"]
-        F3["Compounding Through Live Friction<br/>Earlier traces reshape the field available to later acts"]
+        F3["Compounding Through Live Friction<br/>Earlier cuts shape the field available to later acts"]
         F4["Later Status & Cultural Aura<br/>Wealth, visibility, and standing register as downstream residue"]
         F1 --> F2 --> F3 --> F4
     end
@@ -88,9 +88,9 @@ flowchart TD
     style I3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-当一位业已积累起相当地位的行动者再度作出非常规切分时，要保持这一因果次序清晰，就需将地形与作者身份区分开来。先前的财富或声望会改变周遭地形：它拓宽物质缓冲，改变愿意倾听的对手方，并延缓社会摩擦回返的速度。即便如此，既有地位仍是过往抉择沉淀的累积残余，既不是当初筑就它的那些切分的追溯原因，也不会替代此刻正在抉择的心智去主笔下一次切分——这种排他性在[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)中已有追溯。许多坐拥巨额财富与制度声望的人物依然紧缚于同侪认可，回绝任何危及自身形象的偏离；累积地位重塑了回报地貌，作者身份却始终留在行动本身。
+当一位业已积累起相当地位的行动者再度作出非常规切分时，要保持这一因果次序清晰，就需将地形与作者身份区分开来。先前的财富或声望并不从外部作用于周遭地形；它是那片地形的可观察形状，由先前与正在进行的抉择塑形而成——物质缓冲更宽，不同的对手方选择倾听，社会摩擦回返更慢。即便如此，既有地位仍是过往抉择沉淀的累积残余，既不是当初筑就它的那些切分的追溯原因，也不会替代此刻正在抉择的心智去主笔下一次切分——这种排他性在[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)中已有追溯。许多坐拥巨额财富与制度声望的人物依然紧缚于同侪认可，回绝任何危及自身形象的偏离；先前行动塑造了那片回报地貌，累积地位是下一步所遇的地形，而作者身份始终留在行动本身。
 
-Keeping this order sharp requires separating terrain from authorship when an actor who already holds accumulated standing makes a subsequent unconventional cut. Prior wealth or prestige alters the surrounding terrain: it widens material buffer, changes which counterparties listen, and delays how rapidly social friction returns. Even then, prior standing acts as accumulated residue of earlier choices rather than a retroactive cause of the cuts that built it, and it never authors the next cut in place of the Mind now choosing—the exclusivity traced in [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/). Many figures holding immense wealth and institutional prestige remain tightly bound to peer approval and decline every departure that risks their image; accumulated standing reshapes the payoff landscape while authorship stays with the act.
+Keeping this order sharp requires separating terrain from authorship when an actor who already holds accumulated standing makes a subsequent unconventional cut. Prior wealth or prestige does not act on the surrounding terrain from outside; it is the observed shape of that terrain formed by prior and ongoing choices—a wider material buffer, different counterparties choosing to listen, and slower return of social friction. Even then, prior standing remains accumulated residue of earlier choices rather than a retroactive cause of the cuts that built it, and it never authors the next cut in place of the Mind now choosing—the exclusivity traced in [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/). Many figures holding immense wealth and institutional prestige remain tightly bound to peer approval and decline every departure that risks their image; prior acts formed that payoff landscape, accumulated standing is the terrain met by the next step, and authorship stays with the act.
 
 ## 三、 巴菲特与早于光环的切分 / 3. Buffett and the Cuts That Preceded the Halo
 
@@ -146,7 +146,7 @@ flowchart TD
     end
     subgraph S_Edge["第一人称活边沿（敞开的区分）"]
         direction TB
-        E1["结果持作下游痕迹，而非许可证<br/>地位塑形局部地形，却不主笔行动"]
+        E1["结果持作下游痕迹，而非许可证<br/>地位是由先前切分塑形的局部地形，从非主笔"]
         E2["较弱的地位附着压低偏离代价<br/>在无遮护的摩擦中令下一次切分保持敞开"]
         E1 --> E2
     end
@@ -185,7 +185,7 @@ flowchart TD
     end
     subgraph S_Edge["First-Person Living Edge (Open Distinction)"]
         direction TB
-        E1["Outcomes Held as Downstream Trace, Never License<br/>Standing shapes local terrain without authoring the act"]
+        E1["Outcomes Held as Downstream Trace, Never License<br/>Standing is local terrain formed by prior cuts, never the author"]
         E2["Weaker Status Attachment Lowers Deviation Cost<br/>Next cut stays open under unshielded friction"]
         E1 --> E2
     end
@@ -204,6 +204,6 @@ flowchart TD
     style E2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-回到第一人称边缘，既让结果作为下游痕迹保持可用，也标出推论的边界：地位、资本与文化权威记录的是先前切分复利沉淀的成果，从不是主笔这些切分的许可证。降低对既有层级的附着并不担保回报，因为无遮护的切分会直面活态摩擦，也可能在接触中折损；当周围共识仍在惩罚偏离时，它压低的是作出下一次区分的个人代价。一旦某条轨迹完成复利，其残余便成为他人向往的标准，而他们却犹疑于沿同一条非对齐之路靠近。不断将后来地位倒读为许可的评论，把鲜活的摩擦冻结成封闭的终态叙事；把地位留在下游位置，则让下一次切分就在心智此刻立足之处保持敞开。
+回到第一人称边缘，既让结果作为下游痕迹保持可用，也标出推论的边界：地位、资本与文化权威记录的是先前切分复利沉淀的成果，从不是主笔这些切分的许可证。降低对既有层级的附着并不担保回报，因为无遮护的切分会直面活态摩擦，也可能在接触中折损；当持守周围共识的同侪仍在惩罚偏离时，它压低的是作出下一次区分的个人代价。一旦某条轨迹完成复利，其残余便成为他人向往的标准，而他们却犹疑于沿同一条非对齐之路靠近。不断将后来地位倒读为许可的评论，把鲜活的摩擦冻结成封闭的终态叙事；把地位留在下游位置，则让下一次切分就在心智此刻立足之处保持敞开。
 
-Returning to the first-person edge keeps outcomes usable as downstream traces while marking the boundary of inference: status, capital, and cultural authority record what prior cuts compounded into, never the license that authored them. Lowering attachment to prevailing hierarchies guarantees no reward, since unshielded cuts meet live friction and can fail under contact; it lowers the personal cost of making the next distinction when surrounding consensus still penalizes departure. Once a trajectory compounds, its residue becomes the standard others desire yet hesitate to approach by the same unaligned road. Commentary that keeps reading later status backward as permission freezes living friction into a closed end-state narrative; leaving status in its downstream place keeps the next cut open right where the Mind already stands.
+Returning to the first-person edge keeps outcomes usable as downstream traces while marking the boundary of inference: status, capital, and cultural authority record what prior cuts compounded into, never the license that authored them. Lowering attachment to prevailing hierarchies guarantees no reward, since unshielded cuts meet live friction and can fail under contact; it lowers the personal cost of making the next distinction when peers holding the surrounding consensus still penalize departure. Once a trajectory compounds, its residue becomes the standard others desire yet hesitate to approach by the same unaligned road. Commentary that keeps reading later status backward as permission freezes living friction into a closed end-state narrative; leaving status in its downstream place keeps the next cut open right where the Mind already stands.
