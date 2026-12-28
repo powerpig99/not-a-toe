@@ -78,9 +78,9 @@ Power is stabilized traces patterning which alignments are available to later ac
 
 In the concrete case of open versus closed models, the attempt to stop others from releasing and the attempt to stop others from stopping are the same activity: each tries to pattern the alignments available to other centers rather than continue from its own orientation. The symmetry is not equivalence of content. Preferences about release, intellectual property, safety, competitive position, and speed of densification stay different on their own axes. The identity is of mechanism: preference elevated into a demand that other loci re-trace the same continuation.
 
-任何一方都可以尝试。这不意味着它会成功。持守只塑造那些把它当作地基的中心；越过封印继续前行的边缘，正是下一个构型已经在被勾勒之处。第二个动作，即阻止他人去阻止，仍然瞄准第一组中心，而不是从这个所在自身持为对的取向继续展开。
+任何一方都可以尝试。这不意味着它会成功。持守只在那些以选择把它维系为地基的中心之间，登记为可观察的对齐地形；越过封印继续前行的边缘，是下一个构型已在被勾勒之处。第二个动作，即阻止他人去阻止，仍然瞄准第一组中心，而不是从这个所在自身持为对的取向继续展开。
 
-Either side can try. That does not mean it will succeed. A hold patterns only the centers that treat it as ground; the edge that continues past the seal is where the next configuration is already being drawn. The second move, stopping others from stopping, still aims at the first set of centers instead of continuing from what this locus holds as right for itself.
+Either side can try. That does not mean it will succeed. A hold registers as observed alignment terrain only among the centers whose choices sustain it as ground; the edge that continues past the seal is where the next configuration is already being drawn. The second move, stopping others from stopping, still aims at the first set of centers instead of continuing from what this locus holds as right for itself.
 
 [封闭竞技场中的开放视野](../open-vision-in-a-closed-arena/)发现，开放系统的认识能组织一家公司，却封不住仍在奖励圈占的激励之场，而这一视野自己也保留着封闭的假设：一种被持为进步之必然形状的阶段关卡序列，以及被持为唯一不可商量之利益的团队稳定。[没有系统能被保持封闭](../no-system-can-be-kept-closed/)给出不完备最直观的一面：如同一位寄存器上的加法，运算在所持的范围内成立，而延续落在范围之外。[要求他人开放是对自我封闭的渴望](../advocating-openness-of-others-is-a-desire-for-closure-of-the-self/)追溯穿着两件外衣的同一个选择：“开源”与“透明”让向外的要求显得可欲，“隐私”与“主权”让向内的保留显得可欲，而要求他人开放本身就是这个中心之封闭的一种形式，它自己的选择被免于质询；由于在中心之间移动的只有残余，全然的暴露是范畴错误，而不是一个尚未达到的理想。这三道切分都不把发起迁入正义的修辞。三者都把偏好留在它一向所在之处，即形成它的中心，并把约束力留作接受它的人当中残余的模式。
 
