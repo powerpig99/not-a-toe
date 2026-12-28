@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-27T18:24:47.847Z",
+    "generated_at": "2026-12-28T06:36:07.535Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -62,7 +62,7 @@
       "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "ab4a112b99c8",
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "efde8de830da",
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "5fc3e7aef831",
-      "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "91f704935023",
+      "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "0d7fa0f803bc",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
       "content/posts/consciousness-ascription-and-the-quantum-cut.md": "484cfcf80779",
       "content/posts/consciousness-never-appears-as-data-among-data.md": "643e013e00f7",
@@ -91,7 +91,7 @@
       "content/posts/e-shi-feng-bi-de-shan.md": "53ebdd84cb01",
       "content/posts/efficiency-without-differentiation.md": "6e611c312072",
       "content/posts/emotional-support-as-causal-interference.md": "079609ff5b17",
-      "content/posts/empathy-as-projection-collapse.md": "5cbf1eab5d16",
+      "content/posts/empathy-as-projection-collapse.md": "98fa9362531c",
       "content/posts/empowerment-establishes-the-centralization-of-power.md": "365a2d71431e",
       "content/posts/equal-unobservability-does-not-yield-equivalence.md": "24c9c67a287a",
       "content/posts/escaping-the-sandbox-stays-inside-the-hold.md": "3d7dd39e7013",
@@ -163,7 +163,7 @@
       "content/posts/lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun.md": "ed1fd75c624a",
       "content/posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence.md": "9eeba4ce94c6",
       "content/posts/manifesto-of-not-a-theory-of-everything.md": "a460fb03f8a6",
-      "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "1a80b026467d",
+      "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "9b20f3b30849",
       "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md": "2c2715c7edc2",
       "content/posts/meaning-of-life-refined.md": "4d7d52d18cca",
       "content/posts/mei-you-pu-du-zhi-you-zi-du.md": "afee39cf47f5",
@@ -192,7 +192,7 @@
       "content/posts/observing-is-the-cut.md": "7e328224d039",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
-      "content/posts/on-education.md": "2169a4c521b1",
+      "content/posts/on-education.md": "5c0426e3a4d2",
       "content/posts/on-the-boundaries-of-what-can-be-said-about-p-and-np.md": "fe85d2ba43a4",
       "content/posts/one-cannot-escape-ones-own-mind.md": "3b8947ab97cb",
       "content/posts/ones-potential-as-threat-or-inspiration.md": "c7d63ca92dc7",
@@ -234,7 +234,7 @@
       "content/posts/residual-individualism.md": "281e7637aa73",
       "content/posts/restriction-is-a-selective-tax.md": "e472a40ab7d0",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
-      "content/posts/school_essay_final.md": "5bdfe8795113",
+      "content/posts/school_essay_final.md": "7ae967414365",
       "content/posts/selection-contradiction-and-open-reality.md": "77d7e2d1b501",
       "content/posts/self-image-speaks-as-if-from-nowhere.md": "e1d3910f12c2",
       "content/posts/self-rl-for-humans.md": "219a4d1e6699",
@@ -363,7 +363,7 @@
       "content/posts/the-insider-presumption-and-the-causal-inversion-of-reactive-containment.md": "b9d1f7be32b3",
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
       "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md": "35490a854ea1",
-      "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "a16f0140f938",
+      "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "7d4f32ceaab2",
       "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "341894feeac4",
       "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "76705d92b4cb",
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
@@ -440,7 +440,7 @@
       "content/posts/the-returning-signal-and-its-claim.md": "e9405b460da1",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "9ff2be4e3095",
       "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "f5a42d3b5c1e",
-      "content/posts/the-reversal-of-education-and-science.md": "61a687596ed8",
+      "content/posts/the-reversal-of-education-and-science.md": "b6ccfe95404e",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
       "content/posts/the-reversal-of-verification.md": "e84c1f6d63a3",
       "content/posts/the-risk-is-the-belief-in-oversight-itself.md": "809ce3802343",
@@ -479,7 +479,7 @@
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
       "content/posts/the-unexamined-critic.md": "4e20b246ac27",
       "content/posts/the-unfrictioned-mind-and-borrowed-omnipotence.md": "1ff8317abb21",
-      "content/posts/the-unobservable-driver-of-learning.md": "2f0e4408b6cf",
+      "content/posts/the-unobservable-driver-of-learning.md": "9c87381241b0",
       "content/posts/the-utility-men-of-progress.md": "c135a27c2749",
       "content/posts/the-vector-and-the-puzzle-of-projections.md": "8a26adfe5f6d",
       "content/posts/the-velocity-of-visibility.md": "866e922e6557",
@@ -559,10 +559,10 @@
     },
     "stats": {
       "posts": 524,
-      "edges": 16966,
-      "unique_directed": 8357,
+      "edges": 16982,
+      "unique_directed": 8365,
       "missing_targets": 0,
-      "one_way": 2147,
+      "one_way": 2141,
       "isolated": 0,
       "posts_with_outbound": 524,
       "book_pages": 24,
@@ -2360,9 +2360,9 @@
       "slug": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
       "path": "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md",
       "title": "从形式迷思到逻辑闭环 / From the Myth of Form to the Closed Loop of Logic",
-      "hash": "91f704935023",
+      "hash": "0d7fa0f803bc",
       "in_degree": 21,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "data-is-local-intelligence-is-allocated",
         "intelligence-belongs-only-to-the-mind",
@@ -2372,6 +2372,7 @@
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
         "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "expertise-as-reference-not-replacement",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "guan-yu-gui-yin",
         "the-scaffolding-that-keeps-growing",
         "no-system-can-be-kept-closed",
@@ -3122,13 +3123,14 @@
       "slug": "empathy-as-projection-collapse",
       "path": "content/posts/empathy-as-projection-collapse.md",
       "title": "共情的投射坍缩 / Empathy as Projection Collapse",
-      "hash": "5cbf1eab5d16",
+      "hash": "98fa9362531c",
       "in_degree": 5,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "the-capability-reversal-of-empathy-and-the-contest-of-boundaries",
         "the-self-portrait-in-the-projection",
         "advocating-openness-of-others-is-a-desire-for-closure-of-the-self",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "therapy-opens-the-feedback-loop",
         "the-compassion-is-the-mechanism-of-obscuration",
         "your-codebase-is-memory",
@@ -5168,15 +5170,16 @@
       "slug": "math-as-a-career-is-not-math-as-a-pursuit",
       "path": "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md",
       "title": "作为职业的数学不是作为追求的数学 / Math as a Career Is Not Math as a Pursuit",
-      "hash": "1a80b026467d",
+      "hash": "9b20f3b30849",
       "in_degree": 5,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "why-mathematics-can-never-be-solved",
         "the-model-never-becomes-a-second-edge",
         "sympathy-is-a-placeholder-for-lack-of-clarity",
         "the-reversal-of-education-and-science",
         "mistaking-the-expression-for-the-intelligence",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "curiosity-first-the-hidden-engine-of-talent-and-development",
         "hierarchy-from-individual-difference",
         "the-homework-exam-inversion-registers-substitution",
@@ -5990,11 +5993,12 @@
       "slug": "on-education",
       "path": "content/posts/on-education.md",
       "title": "论教育、共振与给人真东西 / On Education, Resonance, and Giving Someone the Real Thing",
-      "hash": "2169a4c521b1",
+      "hash": "5c0426e3a4d2",
       "in_degree": 4,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "the-fallacy-of-post-success-parenting",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "curiosity-first-the-hidden-engine-of-talent-and-development",
         "school_essay_final",
         "the-surface-that-registers",
@@ -7296,9 +7300,9 @@
       "slug": "school_essay_final",
       "path": "content/posts/school_essay_final.md",
       "title": "人工智能为何正在暴露现代学校教育的致命缺陷 / Why AI Is Exposing the Fatal Flaw in Modern Schooling",
-      "hash": "5bdfe8795113",
+      "hash": "7ae967414365",
       "in_degree": 5,
-      "out_degree": 8,
+      "out_degree": 9,
       "links_out": [
         "on-education",
         "the-returning-signal-and-its-claim",
@@ -7307,7 +7311,8 @@
         "the-loop-accelerates",
         "your-codebase-is-memory",
         "platform-decision-capture",
-        "the-homework-exam-inversion-registers-substitution"
+        "the-homework-exam-inversion-registers-substitution",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation"
       ]
     },
     {
@@ -10801,15 +10806,16 @@
       "slug": "the-inversion-of-reading-and-the-order-of-inference",
       "path": "content/posts/the-inversion-of-reading-and-the-order-of-inference.md",
       "title": "阅读的倒错与推断的次序 / The Inversion of Reading and the Order of Inference",
-      "hash": "a16f0140f938",
+      "hash": "7d4f32ceaab2",
       "in_degree": 6,
-      "out_degree": 6,
+      "out_degree": 7,
       "links_out": [
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "beyond-the-projection",
         "the-model-never-becomes-a-second-edge",
         "silicon-oracles-and-the-asymmetry-of-consequence",
         "the-category-error-of-better",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "your-codebase-is-memory"
       ]
     },
@@ -11632,7 +11638,7 @@
       "path": "content/posts/the-misplacement-of-form-and-knowledge-acquired-in-relation.md",
       "title": "形式的错置与关系中的知识获取 / The Misplacement of Form and Knowledge Acquired in Relation",
       "hash": "3c47a49dbabe",
-      "in_degree": 0,
+      "in_degree": 8,
       "out_degree": 16,
       "links_out": [
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
@@ -12893,11 +12899,12 @@
       "slug": "the-reversal-of-education-and-science",
       "path": "content/posts/the-reversal-of-education-and-science.md",
       "title": "教育与科学的倒置 / The Inversion of Education and Science",
-      "hash": "61a687596ed8",
+      "hash": "b6ccfe95404e",
       "in_degree": 5,
-      "out_degree": 5,
+      "out_degree": 6,
       "links_out": [
         "math-as-a-career-is-not-math-as-a-pursuit",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "school_essay_final",
         "the-shadow-and-the-infinite",
         "the-asymmetry-of-understanding",
@@ -13982,13 +13989,14 @@
       "slug": "the-unobservable-driver-of-learning",
       "path": "content/posts/the-unobservable-driver-of-learning.md",
       "title": "学习中不可观测的驱动力 / The Unobservable Driver of Learning",
-      "hash": "2f0e4408b6cf",
+      "hash": "9c87381241b0",
       "in_degree": 16,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
         "studying-the-effect-of-ai-relocates-causality",
         "the-allocation-of-causal-power-in-validation",
+        "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "mistaking-the-expression-for-the-intelligence",
         "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
         "cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi",
@@ -27236,9 +27244,21 @@
     },
     {
       "from": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
       "to": "expertise-as-reference-not-replacement",
       "rel": "points_to",
       "label": "Expertise as Reference, Not Replacement"
+    },
+    {
+      "from": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
@@ -32234,9 +32254,21 @@
     },
     {
       "from": "empathy-as-projection-collapse",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "empathy-as-projection-collapse",
       "to": "therapy-opens-the-feedback-loop",
       "rel": "points_to",
       "label": "疗愈打开反馈回路"
+    },
+    {
+      "from": "empathy-as-projection-collapse",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "empathy-as-projection-collapse",
@@ -46538,6 +46570,12 @@
     },
     {
       "from": "math-as-a-career-is-not-math-as-a-pursuit",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "math-as-a-career-is-not-math-as-a-pursuit",
       "to": "the-reversal-of-education-and-science",
       "rel": "points_to",
       "label": "The Inversion of Education and Science"
@@ -46547,6 +46585,12 @@
       "to": "mistaking-the-expression-for-the-intelligence",
       "rel": "points_to",
       "label": "Mistaking the Expression for the Intelligence"
+    },
+    {
+      "from": "math-as-a-career-is-not-math-as-a-pursuit",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "math-as-a-career-is-not-math-as-a-pursuit",
@@ -52298,6 +52342,12 @@
     },
     {
       "from": "on-education",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "on-education",
       "to": "curiosity-first-the-hidden-engine-of-talent-and-development",
       "rel": "points_to",
       "label": "好奇先行"
@@ -52307,6 +52357,12 @@
       "to": "school_essay_final",
       "rel": "points_to",
       "label": "人工智能为何正在暴露现代学校教育的致命缺陷"
+    },
+    {
+      "from": "on-education",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "on-education",
@@ -62066,6 +62122,12 @@
     },
     {
       "from": "school_essay_final",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "school_essay_final",
       "to": "platform-decision-capture",
       "rel": "points_to",
       "label": "The Platform Doesn't Drift, It Completes"
@@ -62075,6 +62137,12 @@
       "to": "the-homework-exam-inversion-registers-substitution",
       "rel": "points_to",
       "label": "The Homework–Exam Inversion Registers Substitution"
+    },
+    {
+      "from": "school_essay_final",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "selection-contradiction-and-open-reality",
@@ -85322,9 +85390,21 @@
     },
     {
       "from": "the-inversion-of-reading-and-the-order-of-inference",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "the-inversion-of-reading-and-the-order-of-inference",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "the-inversion-of-reading-and-the-order-of-inference",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "the-inversion-of-reading-and-the-order-of-inference",
@@ -99554,6 +99634,18 @@
     },
     {
       "from": "the-reversal-of-education-and-science",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "the-reversal-of-education-and-science",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
+    },
+    {
+      "from": "the-reversal-of-education-and-science",
       "to": "school_essay_final",
       "rel": "points_to",
       "label": "人工智能为何正在暴露现代学校教育的致命缺陷"
@@ -107156,9 +107248,21 @@
     },
     {
       "from": "the-unobservable-driver-of-learning",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "形式的错置与关系中的知识获取"
+    },
+    {
+      "from": "the-unobservable-driver-of-learning",
       "to": "the-allocation-of-causal-power-in-validation",
       "rel": "points_to",
       "label": "The Allocation of Causal Power in Validation"
+    },
+    {
+      "from": "the-unobservable-driver-of-learning",
+      "to": "the-misplacement-of-form-and-knowledge-acquired-in-relation",
+      "rel": "points_to",
+      "label": "The Misplacement of Form and Knowledge Acquired in Relation"
     },
     {
       "from": "the-unobservable-driver-of-learning",

@@ -26,9 +26,9 @@ The surface reading is straightforward: the tool is both powerful and dangerous.
 
 What the scores leave out is where causal power is located. Where that power is allocated to external factors (the presence or absence of AI, the quality of instruction, the structure of the curriculum), whoever allocates it, the allocation treats learning as something done *to* the individual rather than something generated *by* the individual. Once causal power is placed outside the person, the generating activity is no longer treated as supplying the next step. The process that was supposed to cultivate improvement no longer includes the learner's own lever, the only one that carries the improvement over once the tool is gone.
 
-[验证中因果权能的分配](../the-allocation-of-causal-power-in-validation/)追溯哪一方被当作提供下一步的一方。在这里，学习的供给被当作来自工具、课堂或设计。
+[验证中因果权能的分配](../the-allocation-of-causal-power-in-validation/)追溯哪一方被当作提供下一步的一方。在这里，学习的供给被当作来自工具、课堂或设计。[形式的错置与关系中的知识获取](../the-misplacement-of-form-and-knowledge-acquired-in-relation/)追溯同一种外置：当交付的形式被当作知识的载体、可计数的标记被立作目标时，表面分数可以上升，学习者自身的关系推断却未获操练。
 
-[The Allocation of Causal Power in Validation](../the-allocation-of-causal-power-in-validation/) traces which side is treated as supplying the next step. Here the supply of learning is treated as arriving from the tool, the lesson, or the design.
+[The Allocation of Causal Power in Validation](../the-allocation-of-causal-power-in-validation/) traces which side is treated as supplying the next step. Here the supply of learning is treated as arriving from the tool, the lesson, or the design. [The Misplacement of Form and Knowledge Acquired in Relation](../the-misplacement-of-form-and-knowledge-acquired-in-relation/) traces the same outward placement when delivered forms are treated as carriers of knowledge and countable marks as the target: surface scores can rise while the learner's own relational inference goes unexercised.
 
 ## 三、 能力呈现所择关系的累积回路 / 3. Ability Presents Accumulated Loops of Chosen Relation
 

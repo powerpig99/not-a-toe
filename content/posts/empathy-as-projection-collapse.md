@@ -34,7 +34,7 @@ flowchart TD
     S_Orthogonal ==>|"被强行压入单一公共语词（“共情”）"| S_Collapse
     subgraph S_Collapse["【公共坐标中的投射坍缩】"]
         direction TB
-        Dropped["感知拓宽脱落<br/>缺乏外显展示切面，无法公开计分"]
+        Dropped["感知拓宽脱落<br/>没有外显展示切面"]
         Survives["信号与定位主导<br/>高度可读、可表演且可被强制索取"]
         Dropped ==> Survives
     end
@@ -134,9 +134,9 @@ The imperative to "practice empathy quietly" also dissolves as a prescription, b
 
 Education and therapy are sometimes offered as domains where encouraging empathy avoids the collapse: the teacher models perspective-taking rather than demanding it, or the therapist holds the asymmetry consciously and coaches the client toward self-initiated practice.
 
-这套叙述描绘的是理想，而非实际运转的机制。在实践中，一旦把共情当作课程目标来教授，它就会滑向信号轴——孩子们学会表演受期待的剧本，因为剧本是可读、可打分的，而底下的内在拓宽操作却原封未动。心理咨询语境同样会引入它自己的坍缩：执业者的解释框架充当了来访者经验被投射上去的那根坐标轴，而“示范共情”则成了另一种关系定位——把执业者定位为拓宽者，把来访者定位为那个需要由别人替他完成拓宽的人，从而以[疗愈打开反馈回路](../therapy-opens-the-feedback-loop/)所追溯的方式拆开了第一人称反馈回路。
+这套叙述描绘的是理想，而非实际运转的机制。在实践中，一旦把共情当作课程目标来教授，它就会滑向信号轴：孩子们学会表演受期待的剧本，因为剧本可读、可打分。随着注意力与精力流向能够得分之处，围绕这一计分形式的最优化会主动筛除底下未被计数的内在拓宽，上演[形式的错置与关系中的知识获取](../the-misplacement-of-form-and-knowledge-acquired-in-relation/)所追溯的目标倒置。心理咨询语境同样会引入它自己的坍缩：执业者的解释框架充当了来访者经验被投射上去的那根坐标轴，而“示范共情”则成了另一种关系定位——把执业者定位为拓宽者，把来访者定位为那个需要由别人替他完成拓宽的人，从而以[疗愈打开反馈回路](../therapy-opens-the-feedback-loop/)所追溯的方式拆开了第一人称反馈回路。
 
-That story describes the ideal rather than the mechanism. In practice, teaching empathy as a curriculum target shifts onto the signaling axis—children learn to perform the expected script, which is legible and graded, while the internal widening operation remains untouched underneath. Therapeutic contexts introduce their own collapse: the practitioner's interpretive frame functions as the axis onto which the client's experience gets projected, and "modeling empathy" becomes another way of positioning the practitioner as the widener and the client as the one who needs widening done to them, opening the first-person feedback loop in the way [Therapy Opens the Feedback Loop](../therapy-opens-the-feedback-loop/) traces.
+That story describes the ideal rather than the mechanism. In practice, teaching empathy as a curriculum target shifts onto the signaling axis: children learn to perform the expected script because it is legible and graded. Optimizing for that graded form actively selects against the uncounted internal widening underneath as attention and effort flow to what scores, enacting the target inversion traced in [The Misplacement of Form and Knowledge Acquired in Relation](../the-misplacement-of-form-and-knowledge-acquired-in-relation/). Therapeutic contexts introduce their own collapse: the practitioner's interpretive frame functions as the axis onto which the client's experience gets projected, and "modeling empathy" becomes another way of positioning the practitioner as the widener and the client as the one who needs widening done to them, opening the first-person feedback loop in the way [Therapy Opens the Feedback Loop](../therapy-opens-the-feedback-loop/) traces.
 
 善意或专业框架并不能阻止坍缩，因为坍缩是坐标压缩本身的属性。无论在哪里，只要“共情”作为一项显性的制度目标登场——变成某种需要被传授、被考核、被测量或被证明的东西——它就已经从拓宽轴移位到了信号轴，重现了[慈悲即遮蔽的机制](../the-compassion-is-the-mechanism-of-obscuration/)在制度化慈善中所追溯的那种施予者与受助者之间自我维持的非对称关系。
 

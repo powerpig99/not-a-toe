@@ -190,9 +190,9 @@ Once this substitution locks in, Goodhart's Law follows by necessity: **when a m
 
 When the aim of schooling shifts from tracing the patterns of reality to outranking peers on the institutional register, the daily structure of learning inverts.
 
-数学成形于刻画几何、变换与对称的精确语言，物理成形于对物质与能量相互作用的探求，历史成形于对人类因果链条的追踪。每一门学科都开启了一扇通往高维实在的独特窗口。然而在标准化的竞技场内，**每一门学科都被剥离了催生它的问题源头，简化为一本应试套路的目录。**
+数学成形于刻画几何、变换与对称的精确语言，物理成形于对物质与能量相互作用的探求，历史成形于对人类因果链条的追踪。每一门学科都开启了一扇通往高维实在的独特窗口。然而在标准化的竞技场内，**每一门学科都被剥离了催生它的问题源头，简化为一本应试套路的目录**——将交付的形式视作知识的容器，即[形式的错置与关系中的知识获取](../the-misplacement-of-form-and-knowledge-acquired-in-relation/)所追溯的错置。
 
-Mathematics took shape as a precise language for geometry, transformation, and symmetry; physics as an inquiry into the interaction of matter and energy; history as a tracing of human causal chains. Each discipline opens a distinct window onto high-dimensional reality. Yet inside the standardized arena, **every discipline is stripped of the problem that gave rise to it and reduced to a catalog of exam routines.**
+Mathematics took shape as a precise language for geometry, transformation, and symmetry; physics as an inquiry into the interaction of matter and energy; history as a tracing of human causal chains. Each discipline opens a distinct window onto high-dimensional reality. Yet inside the standardized arena, **every discipline is stripped of the problem that gave rise to it and reduced to a catalog of exam routines**—treating delivered forms as containers of knowledge, the misplacement traced in [The Misplacement of Form and Knowledge Acquired in Relation](../the-misplacement-of-form-and-knowledge-acquired-in-relation/).
 
 在这条流水线上，如果一个学生被某个方程背后的机制所吸引，停下来花三个小时去检验它的边界，评分进度表就会惩罚这次绕行：那三个小时本可以用来刷完十套标准化题集。以优化排位为目标的体制把行动与直接后果之间的紧耦合回路掩埋在标准化评分量表与统一进度之下（这正是[人工智能为何正在暴露现代学校教育的致命缺陷](../school_essay_final/)所剖析的结构性缺陷），于是剧本之外的好奇被登记为负资产，停下来理解疆域本身，成了拖慢提分速度的累赘。这些评分量表与进度安排严格作为宏观参照进入场域，塑形制度内的代价与回报，而非施加强制：凡是学习者与家庭把这张记分卡视作约束之处，零和竞赛便得以生根。
 
