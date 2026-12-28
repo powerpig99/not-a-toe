@@ -90,9 +90,9 @@ What avoids the substitution is carrying only what the child cannot yet carry �
 
 Parents cannot make children into anything. Any attempt to shape outcomes — emotional buffering, steering, heavy guidance — interposes the parent’s preferences between the child and the encounter. Two operations interfere with the same chain: stepping in to absorb what the child could carry, and pressing onto the child loads that are not theirs. Where the child relies on that cushion or takes on that external load, both buffer or obscure the action-result contact that internal attribution grows from. What remains past the narrow limit of unreadiness is non-replacement: contact with reality left available so the child can form structure through it. Between minds there is only what is available to be taken up; no mind completes another’s return. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) is that cut under parenting costume, and [Guidance Is Not Ownership](../guidance-is-not-ownership/) traces the same governance boundary against deterministic usurpation. Parents who clear every friction from a child’s path commit the same interference, as [The Fallacy of Post-Success Parenting](../the-fallacy-of-post-success-parenting/) details.
 
-当对感受状态的管控被固化为先验前提，在接触发生之前就预先重排了整个场域——以至于连克制情绪调节的动作本身都被直接解读为伤害——这种替代就不再是偶发的，而是结构性的。[当效果主宰了框架的叙事](../when-the-effect-authors-the-frame/)展现的，正是同一拓扑结构以先验框架面目出现的形态。
+一旦将对感受状态的管控持守为常驻先验，这一持守在接触发生之前便重组了场域——以至于连克制情绪调节本身都已被解读为伤害——这种替代就不再是偶发的，而是结构性的。[当效果主宰了框架的叙事](../when-the-effect-authors-the-frame/)展现的，正是同一拓扑结构以先验框架面目出现的形态。
 
-When management of the felt state is installed as the prior that reorganizes the field before contact — so that restraint of modulation already reads as harm — the substitution is structural rather than occasional. [When the Effect Authors the Frame](../when-the-effect-authors-the-frame/) is that prior-as-frame face of the same topology.
+When holding management of the felt state as a standing prior reorganizes the field before contact — so that restraint of modulation already reads as harm — the substitution is structural rather than occasional. [When the Effect Authors the Frame](../when-the-effect-authors-the-frame/) is that prior-as-frame face of the same topology.
 
 ## 三、 在成人关系中 / 3. In Adult Relationships
 

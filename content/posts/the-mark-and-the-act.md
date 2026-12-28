@@ -32,15 +32,15 @@ The run does not force these relocations. They are later acts: a locus selecting
 
 ## 三、 痕迹不是第二个行动者 / 3. Residue Is Not a Second Actor
 
-一个后来的行动，发生在已被先前行动塑造过的场里，“世界成了记忆”说的就只是这个。道路、工具、建筑、价格、代码与法律，在人的场里是同一件事。被叫作社会的东西，大部分不是一场对话，而是约束下一步的印迹。分工不需要开会，需要的是局部的约束加上留存。机器比作者活得久，因为一道印迹可以在写下它的位置停下之后，继续作为场里的约束运作——[你的代码库即是记忆](../your-codebase-is-memory/)在代码、模型权重与智能体脚手架之间划出的正是同一条边界：记忆只是先前痕迹在当下的检查点，等待活的前沿去重新描摹、重切或修剪，而不是一座自己会继续区分的库房。
+一个后来的行动，发生在已被先前行动塑造过的场里，“世界成了记忆”说的就只是这个。道路、工具、建筑、价格、代码与法律，在人的场里是同一件事。被叫作社会的东西，大部分不是一场对话，而是留存为下一步所遇约束的印迹。分工不需要开会，需要的是局部的约束加上留存。机器比作者活得久，因为一道印迹在写下它的位置停下之后，仍作为场里的局部约束留存下来——[你的代码库即是记忆](../your-codebase-is-memory/)在代码、模型权重与智能体脚手架之间划出同一条边界：记忆只是先前痕迹在当下的检查点，等待活的前沿去重新描摹、重切或修剪，而不是一座自己会继续区分的库房。
 
-A later act occurs in a field already shaped by earlier ones; that is all "the world became memory" says. Paths, tools, buildings, prices, code and law are the same fact in human fields. Most of what is called society is not a conversation but marks that constrain the next step. Division of labour does not need a meeting; it needs local constraint plus persistence. Machines outlive their authors because a mark can keep operating as a constraint in the field after the locus that wrote it has stopped—the same boundary [Your Codebase Is Memory](../your-codebase-is-memory/) draws across code, model weights, and agent scaffolds, where memory is only the present checkpoint of prior residue awaiting a living edge to re-trace, re-cut, or prune it rather than a storehouse that continues distinguishing on its own.
+A later act occurs in a field already shaped by earlier ones; that is all "the world became memory" says. Paths, tools, buildings, prices, code and law are the same fact in human fields. Most of what is called society is not a conversation but marks that persist as the constraints the next step meets. Division of labour does not need a meeting; it needs local constraint plus persistence. Machines outlive their authors because a mark persists as a local constraint in the field after the locus that wrote it has stopped—the same boundary [Your Codebase Is Memory](../your-codebase-is-memory/) draws across code, model weights, and agent scaffolds, where memory is only the present checkpoint of prior residue awaiting a living edge to re-trace, re-cut, or prune it rather than a storehouse that continues distinguishing on its own.
 
 很多观察者惊讶于智能体不经直接交流就看似能协作、造出机器。可交流本身常被误读为一座跨越心智的心灵感应之桥。在人之间，即使说话者直接交谈，接收者怎样解读到来的消息，也由接收者自己闭合的第一人称因果回路决定；语言不提供进入另一个心智的直接通道，它只是在环境里留下印迹的一种更高带宽、更快的媒介——一道痕迹边界，每个心智都在自己一侧跨越它投射意义，如[交易介质与语言皆为边界](../transaction-media-and-language-as-boundaries/)所追溯的。远在人发展出言语之前，各个决策中心就在对别人留在共享世界里的物理痕迹作出反应，言语只是加快了各个位置之间的反馈回路。相比之下，在模拟运行里，没有任何进程拥有第一人称回路或属于自己的独立变量：正如[多智能体协作的幻象](../the-illusion-of-multi-agent-collaboration/)所追溯的，耦合在一起的进程构成了一个单一的动态马尔可夫网络，其中，一个固定的转移核从当前的联合状态（局部视角、累积的笔记前缀与共享世界里的印迹）抽取下一个联合状态，抖动由它的采样器提供；而定义该转移核的冻结模型、提示、动作模式与模拟器物理，是训练者与实验者早先作出并编译成痕迹的人类区分，最外层反馈回路所注入的则是实验者对世界与条件的选择。由于联合轨迹需要经历许多步才趋近稳态，它超出了逐步追踪的范围，在观察者的视野里把那些人类区分与转移核的状态转移压缩到了同一根轴上，生出各个决策中心在彼此协作的假象。人共享生物基底，借各自的微观选择分化开；进程则从同一个基础模型出发，只借局部视角、前缀条件与伪随机采样分化开。只有假定协调需要一个统一的集体意识，这场模拟才令人惊讶；一旦看到人的协调是各个决策中心借环境的反馈回路相互加强，并造出工具与规则，作为这种相互加强的外化脚手架，这次运行就被认出是对那一回路中痕迹一侧的一次干净的、物质化的模拟。
 
 Many observers find it astonishing that agents appear to collaborate and build machines without direct communication. Yet communication itself is often misread as a telepathic bridge across minds. Among people, even when speakers talk directly, how a receiver interprets an incoming message is set by that receiver's own closed first-person causal loop; language gives no direct access to another Mind, only a higher-bandwidth, faster medium of leaving marks in the environment—a trace boundary across which each Mind projects meaning on its own side, as [Transaction Media and Language as Boundaries](../transaction-media-and-language-as-boundaries/) traces. Long before people developed speech, individual decision centres reacted to physical traces others left in the shared world, and speech only speeds that feedback loop between loci. In the simulated run, by contrast, no process has a first-person loop or an independent variable of its own: as [The Illusion of Multi-Agent Collaboration](../the-illusion-of-multi-agent-collaboration/) traces, the coupled processes form a single dynamic Markov network in which a fixed transition kernel, its sampler supplying the jitter, draws the next joint state from the current one—local views, accumulated notebook prefixes, and the marks in the shared world—while the frozen model, prompt, action schema, and simulator physics that define the kernel are earlier human distinctions, by trainers and by the experimenters, compiled into residue, and the experimenters' choices of world and condition are what the outermost feedback loop injects. Because the joint trajectory takes many steps to approach a steady state, it outgrows step-by-step tracking and, in the observer's look, compresses those human distinctions and the kernel's transitions onto one axis, producing the illusion of collaborating decision centres. Whereas people share a biological substrate and diverge through their own micro choices, the processes start from the same base model and diverge only through local views, prefix conditioning, and pseudo-random sampling. The simulation is surprising only if coordination is assumed to need a unified collective consciousness; once human coordination is seen as decision centres reinforcing one another through an environmental feedback loop, making tools and rules as externalised scaffolding for their own reinforcement, the run is recognised as a clean, materialised simulation of the residue side of that loop.
 
-这就是这个实验为什么让人类观察者感到如此熟悉：在痕迹的层面上，它就是人的回路。微观行动写下印迹，痕迹塑造后来的微观行动，轨迹聚集，器物有了合著者。一座城空了之后，水泵还能运转；智能体被删除之后，控制器还能运转。相似止于生成的那一步。
+这就是这个实验为什么让人类观察者感到如此熟悉：在痕迹的层面上，它就是人的回路。微观行动写下构成地形的印迹，后来的微观行动遇到这些留存的痕迹而非受其塑造，轨迹聚集，器物有了合著者。一座城空了之后，水泵还能运转；智能体被删除之后，控制器还能运转。相似止于生成的那一步。
 
 ```mermaid
 flowchart TD
@@ -56,11 +56,11 @@ flowchart TD
     end
     subgraph S_Next["已被塑造的场里的下一步"]
         direction TB
-        N1["约束与反馈：塑造后续的行动与采样，而不成为第二个心智"]
+        N1["可观察地形与反馈：后续行动所遇、并作为下次采样条件的残余约束，而不成为第二个心智"]
     end
     E_Mind ==>|"写下印迹"| F1
     E_Model -->|"写下采样印迹"| F1
-    F1 ==>|"约束并结构化"| N1
+    F1 ==>|"留存为"| N1
     N1 -->|"向心智返回信号"| E_Mind
     N1 -.->|"作为下次采样条件"| E_Model
     style S_Emit fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -72,7 +72,7 @@ flowchart TD
     style N1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
 ```
 
-This is why the experiment feels so familiar to a human observer: at the level of residue it is the human loop. Micro acts write, residue patterns later micro acts, trajectories cluster, artifacts acquire co-authors. After a city empties, pumps can still run; after the agents are deleted, controllers can still run. The resemblance stops at the generating step.
+This is why the experiment feels so familiar to a human observer: at the level of residue it is the human loop. Micro acts write marks that constitute the terrain, later micro acts meet that persisted residue rather than being patterned by it, trajectories cluster, artifacts acquire co-authors. After a city empties, pumps can still run; after the agents are deleted, controllers can still run. The resemblance stops at the generating step.
 
 ```mermaid
 flowchart TD
@@ -88,11 +88,11 @@ flowchart TD
     end
     subgraph S_Next["The Next Step in the Shaped Field"]
         direction TB
-        N1["Constraints & Feedback: Shapes subsequent acts and samples without becoming a second Mind"]
+        N1["Observed Terrain & Feedback: Residual constraints met by later acts and conditioning next samples, without becoming a second Mind"]
     end
     E_Mind ==>|"writes marks"| F1
     E_Model -->|"writes sampled marks"| F1
-    F1 ==>|"constrains & structures"| N1
+    F1 ==>|"persist as"| N1
     N1 -->|"returns signal to"| E_Mind
     N1 -.->|"conditions next sample"| E_Model
     style S_Emit fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -110,9 +110,9 @@ When human loci are gone, residue waits for other loci; it is not itself choosin
 
 ## 四、 两种下一步 / 4. Two Kinds of Next Step
 
-在人的位置上，下一个区分不是从一个给定的分布里抽出来的。法律、激励、工具与习惯塑造什么是容易的，却不画出那条边界；行动不是由先前的场来执行的。在模型进程处，下一个计划是从权重、上下文与温度里的一次采样，被动作模式剪裁，再被物理过滤。权重是许多人的行动被压缩下来的印迹，采样器在这些印迹之间抖动。模式之内的重组是真的，模式的起源不在那里；伪随机探索一个已经存在的分布，若一道边界还不在先前的场里、还不是一个可采样的选项，伪随机就装不上它。
+在人的位置上，下一个区分不是从一个给定的分布里抽出来的。法律、激励、工具与习惯并不行动，也不塑造什么是容易的；它们构成一片地形，由先前与正在进行的选择塑造而成，某些举动在其中登记为容易——它们不画出那条边界，行动也不是由先前的场来执行的。在模型进程处，下一个计划是从权重、上下文与温度里的一次采样，被动作模式剪裁，再被物理过滤。权重是许多人的行动被压缩下来的印迹，采样器在这些印迹之间抖动。模式之内的重组是真的，模式的起源不在那里；伪随机探索一个已经存在的分布，若一道边界还不在先前的场里、还不是一个可采样的选项，伪随机就装不上它。
 
-At a human locus the next distinction is not a draw from a supplied measure. Law, incentive, tool and habit pattern what is easy; they do not draw the bound; the act is not performed by the prior field. At the model process the next plan is a sample from weights, context and temperature, clipped by the schema, then filtered by physics. The weights are compressed marks of many human acts, and the sampler jitters among them. Recombination inside the schema is real; origination of the schema is not there; pseudo-randomness explores a distribution that already exists and does not install a bound the prior field did not already contain as a sampleable option.
+At a human locus the next distinction is not a draw from a supplied measure. Law, incentive, tool and habit do not act to pattern what is easy; they constitute the terrain shaped by prior and ongoing choices where some moves register as easy—they do not draw the bound, and the act is not performed by the prior field. At the model process the next plan is a sample from weights, context and temperature, clipped by the schema, then filtered by physics. The weights are compressed marks of many human acts, and the sampler jitters among them. Recombination inside the schema is real; origination of the schema is not there; pseudo-randomness explores a distribution that already exists and does not install a bound the prior field did not already contain as a sampleable option.
 
 所以，这个智能体是一个贴近的模型，所模拟的是从外面看上去的能动性：一个有界的位置，一片先前印迹的场，一个不被那片场全然固定的下一步。它不是同一种行动。把随机的发出当成选择的自由，是把两种操作压到一个词上；把人的选择当成还没被测出的采样，是从另一边做同样的压缩。说一个模型是或不是能动者，都是一个心智把它纳入自己的感知、在那里划下切分；模型本身做不了这道切分。[表征的闭环](../the-closed-loop-of-representation/)说清了为什么外部的模仿从来跨不到第一人称的生成。留下印迹的行动，是迁入尚未测绘的地带，[成功的几何学](../the-geometry-of-success/)描述了这一点。
 
@@ -158,17 +158,17 @@ Origin and interpretation are not the same relation: one is where the mark is wr
 
 ## 八、 比特、路径与地板的诱惑 / 8. The Bit, the Trail and the Temptation of a Floor
 
-一个比特不是现实由之构成的一件小东西，而是一个区分被划得足够硬、可以计数时的样子：“是这个，不是那个。”边界一旦干净，后来的印迹就可以把它当作 0 或 1。平常意义上的信息，是一串这样的边界；收集信息不是采集一种实体，而是保留先前的区分，让下一个区分不必从零开始。[信息是什么](../what-information-is/)表明，信息是心智所登记的离散区分，不是地下室里的底层物质——印迹承载的只是那些切分留下的边界路径。
+一个比特不是现实由之构成的一件小东西，而是一个区分被划得足够硬、可以计数时的样子：“是这个，不是那个。”边界一旦干净，后来的行动就可以把它当作 0 或 1。平常意义上的信息，是一串这样的边界；收集信息不是采集一种实体，而是保留先前的区分，让下一个区分不必从零开始。[信息是什么](../what-information-is/)表明，信息是心智所登记的离散区分，不是地下室里的底层物质——印迹承载的只是那些切分留下的边界路径。
 
-A bit is not a tiny object reality is made of; it is what a distinction looks like when it has been bounded hard enough to count: "this, not that". Once the bound is clean, a later mark can treat it as 0 or 1. Information in the ordinary sense is a trail of such bounds; collecting information is not gathering a substance but keeping prior distinctions so the next one need not start from nothing. [What Information Is](../what-information-is/) shows that information is the discrete distinction the Mind registers, not basement matter—with marks carrying only the trail of bounds those cuts leave behind.
+A bit is not a tiny object reality is made of; it is what a distinction looks like when it has been bounded hard enough to count: "this, not that". Once the bound is clean, a later act can treat it as 0 or 1. Information in the ordinary sense is a trail of such bounds; collecting information is not gathering a substance but keeping prior distinctions so the next one need not start from nothing. [What Information Is](../what-information-is/) shows that information is the discrete distinction the Mind registers, not basement matter—with marks carrying only the trail of bounds those cuts leave behind.
 
 一切能被记录的东西都是 0 与 1 的区分，这并不意味着一切都是坐在记录底下的 0 与 1。记录已经是活动，被切成了可保存的小块。如果把比特立为起源，就加了第二个地面：先是一个比特的世界，然后是读它们的心智，然后是社会，然后是变重了的比特构成的物理。更紧的出现次序正好相反：区分发生；因为它划界，它可以被标记；因为印迹留存，它们可以被计数。“比特”是一个已经发生了的边界的计数名。
 
 Everything that can be recorded is 0–1 distinctions; that does not mean everything is a 0–1 sitting beneath the recording. The recording is already the activity, cut into keepable pieces. If the bit is installed as the origin, a second ground has been added: first a world of bits, then minds that read them, then society, then physics as bits that got heavy. The tighter order of appearance is the reverse: distinguishing occurs; because it bounds, it can be marked; because marks persist, they can be counted. "Bit" is the count-name of a bound that has already happened.
 
-路径按尺度递归：先前的印迹塑造后来的印迹，这个不对称是同一个关系的两个名字，因果与时间。寄存器里的比特，室中的碰撞，市场里的价格，城市里的角色，都是路径；路径在许多尺度上看起来相似，因为路径就是留存加上后来的使用。写下下一道边界的行动，并不继承这种相似。可以想象这个区分有一个隐藏的在先原因，这个想象本身是一个当下的区分；推不出来的是，这个行动只是一条更长的同类因果链的一个更小的副本。那一步把“无因”当成知识的缺口；知识的缺口可以用一张更好的地图填上，一个无因的行动不是一张缺失的地图。一条闭合的链，其中每一个 0 或 1 都出自先前的一个 0 或 1，这条链从不自己划出一道边界；不设地板地往回追，它作为倒退保持敞开，而要求它从内部闭合，要么逼出一道无从解释的边界印迹，要么把无尽倒退冻结为已完结的总体，如[决定论的自我解释边界与开放潜在](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/)所追溯的。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)把因果立在选择的那一点上。
+路径按尺度递归：先前的行动借留下的印迹塑造这片场，后来的行动经由这片已沉淀的场写下进一步的印迹——从不是被动的印迹塑造后来的印迹，也从不是反过来——这份不对称是同一个关系的两个名字，因果与时间。寄存器里的比特，室中的碰撞，市场里的价格，城市里的角色，都是路径；路径在许多尺度上看起来相似，因为路径就是留存加上后来的使用。写下下一道边界的行动，并不继承这种相似。可以想象这个区分有一个隐藏的在先原因，这个想象本身是一个当下的区分；推不出来的是，这个行动只是一条更长的同类因果链的一个更小的副本。那一步把“无因”当成知识的缺口；知识的缺口可以用一张更好的地图填上，一个无因的行动不是一张缺失的地图。一条闭合的链，其中每一个 0 或 1 都出自先前的一个 0 或 1，这条链从不自己划出一道边界；不设地板地往回追，它作为倒退保持敞开，而要求它从内部闭合，要么逼出一道无从解释的边界印迹，要么把无尽倒退冻结为已完结的总体，如[决定论的自我解释边界与开放潜在](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/)所追溯的。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)把因果立在选择的那一点上。
 
-The trail recurses by scale: earlier marks shape later marks, and that asymmetry is one relation named twice, causality and time. Bits in a register, collisions in a chamber, prices in a market, roles in a city are all trails; trails look alike at many sizes because a trail is persistence plus later use. The act that writes the next bound does not inherit that sameness. A hidden prior cause of this distinction can be imagined, and the imagining is itself a present distinction; what does not follow is that the act is only a smaller copy of a longer causal chain of the same kind. That step treats "uncaused" as a gap in knowledge; a gap in knowledge is filled by a better map, and an uncaused act is not a missing map. A closed chain in which each 0 or 1 follows from a previous 0 or 1 never draws a bound of its own; traced backward without a floor it stays open as regress, whereas demanding it close from within forces either an unexplained boundary mark or an unending regress frozen into a finished totality, as [The Boundary of Deterministic Self-Explanation and Open Potentiality](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/) traces. [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) grounds causality at the point of choice.
+The trail recurses by scale: earlier acts shape the field through the marks they leave, and later acts write further marks through that settled field—never passive marks shaping later marks, and never the reverse—an asymmetry that is one relation named twice, causality and time. Bits in a register, collisions in a chamber, prices in a market, roles in a city are all trails; trails look alike at many sizes because a trail is persistence plus later use. The act that writes the next bound does not inherit that sameness. A hidden prior cause of this distinction can be imagined, and the imagining is itself a present distinction; what does not follow is that the act is only a smaller copy of a longer causal chain of the same kind. That step treats "uncaused" as a gap in knowledge; a gap in knowledge is filled by a better map, and an uncaused act is not a missing map. A closed chain in which each 0 or 1 follows from a previous 0 or 1 never draws a bound of its own; traced backward without a floor it stays open as regress, whereas demanding it close from within forces either an unexplained boundary mark or an unending regress frozen into a finished totality, as [The Boundary of Deterministic Self-Explanation and Open Potentiality](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/) traces. [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) grounds causality at the point of choice.
 
 一道印迹一旦写下，就是确定的；下一道边界并不坐在上一道印迹里等着被揭示。“不确定成了 0 或 1”，是前沿变成了路径；之后，后来的事件可以作为所写之物的后果被追随，确定性住在路径里——[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)在宏观尺度上所追溯的，正是已落地的印迹与后续选择之间的同一方向不对称。量子力学在这里是一个韵脚：心智把自由变量注入这一步，被观察到的就是量子的不确定，两者是同一次切分的两面，而不是在时钟上竞速的两个事件，而在因果位阶上，观察总是登记那个行动的痕迹；它不是藏在选择底下的引擎。一个物质对象，是一条稳定到许多后来的行动回到它时仍发现它是它自己的路径；质量与引力，说的是其中一些路径怎样约束另一些路径。印迹的复杂可以看起来像一种新东西，它不是一次升级，信息并没有毕业成为物质。
 

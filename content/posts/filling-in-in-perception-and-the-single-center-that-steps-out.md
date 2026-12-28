@@ -116,7 +116,7 @@ For any Mind, only one center can perform the step: itself. Another Mind's stepp
 
 This locality follows directly from how distinct centers meet. Minds never open into one another through an unmediated interior channel; what passes between centers is externalized residue, as [The Source of Shared Change](../the-source-of-shared-change/) and [The Perceiver and the Trace Cannot Collapse](../the-perceiver-and-the-trace/) establish. Even the cleanest separation of arriving wording from supplied motive performed elsewhere enters this field only as public marks awaiting local reception.
 
-其他中心留下的痕迹依然具有实际价值。一个出人意料的问题、一次对塞入动机的拒绝背书，或落于文字的一道清晰区分，都会向场域引入摩擦，拓宽可供承接的区分范围。然而，正如[信念如何真正改变](../how-belief-actually-changes/)所追溯的，证据、论证与他人清晰可见的克制，仍要穿过当下生效前提的诠释之筛。它们塑造场中可得性的排布，却不替另一颗心智代为迈出那暂定的一步。
+其他中心留下的痕迹依然具有实际价值。一个出人意料的问题、一次对塞入动机的拒绝背书，或落于文字的一道清晰区分，都会向场域引入摩擦，拓宽可供承接的区分范围。然而，正如[信念如何真正改变](../how-belief-actually-changes/)所追溯的，证据、论证与他人清晰可见的克制，仍要穿过当下生效前提的诠释之筛。先前行动塑造后续行动可得的场域；那些痕迹登记为后续行动所遇的可观察地形，却不替另一颗心智代为迈出那暂定的一步。
 
 ```mermaid
 flowchart TD
@@ -157,7 +157,7 @@ flowchart TD
     style T_Step fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Traces left by other centers still carry practical value. An unexpected question, a refusal to endorse an inserted motive, or an explicit distinction laid out in writing introduces friction into the field and widens the pool of distinctions available for pickup. Yet evidence, argument, and another person's visible restraint still pass through the interpretive filter of premises held in force, as [How Belief Actually Changes](../how-belief-actually-changes/) traces. They pattern availability across the field without executing the provisional step on another Mind's behalf.
+Traces left by other centers still carry practical value. An unexpected question, a refusal to endorse an inserted motive, or an explicit distinction laid out in writing introduces friction into the field and widens the pool of distinctions available for pickup. Yet evidence, argument, and another person's visible restraint still pass through the interpretive filter of premises held in force, as [How Belief Actually Changes](../how-belief-actually-changes/) traces. Earlier acts shape the field available to later ones; those traces register as the observed terrain later acts meet, without executing the provisional step on another Mind's behalf.
 
 ```mermaid
 flowchart TD
