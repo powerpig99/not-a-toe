@@ -12,9 +12,9 @@ Across the orthogonal dimensions a Mind can open, distinct individuals can unfol
 
 Self-distinguishing activity occurs—uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. In it, the first-person perspective and causality operate as two sides of the same coin. At any discrete instant, the degrees of freedom actively resolved in awareness are strictly finite, yet that boundary is never fixed or closed; it shifts and opens continuously as attention draws new distinctions (+1). Across human existence, this unclosed frontier surfaces as three intertwined layers of potential infinity.
 
-第一重无限，是感知基底的深度相通。每一个活着的人类，都在生理结构上继承了高度一致的感官与生物硬件：视网膜对同一窄带电磁波产生光化学反应，耳蜗将空气振动转化为可比的神经脉冲，数十亿皮层神经元在相近的生物化学节律中脉动。这一演化基底所能登记的体验组合，在任一时刻都有限，就一切人类实践而言却始终敞开。正因为这种同构的具身结构，来自不同观察者的返回痕迹得以彼此强化——让不同的心智能够凝望同一轮明月，回应同一组和弦，感知相同的寒意，并坐在一起分食面包。它构成了共鸣、语言与共有文化的生物基石。
+第一重无限，是感知基底的深度相通。在活着的人类之间，具身高度一致：生理学与神经科学有效追踪的较慢具身构型——视网膜对同一窄带电磁波敏感，耳蜗将空气振动转化为可比的神经脉冲，数十亿皮层神经元在相近的生物化学节律中脉动——皆呈现在显现之流内部，而非在心智底下运作的生物硬件（[光速的局部模型与不可约残余的开放](../the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual/)）。心智经由这种趋同的具身所能登记的体验组合，在任一时刻都有限，就一切人类实践而言却始终敞开。由于这种趋同的具身，来自不同观察者的返回痕迹得以在每个心智自身的场域内部彼此强化——让不同的心智能够凝望同一轮明月，回应同一组和弦，感知相同的寒意，并坐在一起分食面包。借由这种一致的具身，共鸣、语言与共有文化得以稳定。
 
-The first infinity is the deep convergence of the perceptual substrate. Every living human inherits closely aligned sensory and biological hardware: retinas sensitive to the same narrow band of electromagnetic waves, cochleas converting air oscillations into comparable neural impulses, and billions of cortical neurons pulsing to kindred biochemical rhythms. While finite at any single moment, the experiential combinations this evolutionary substrate can register remain open-ended for all practical human purposes. Because of this convergent embodiment, returning traces from distinct observers can reinforce one another—allowing different Minds to gaze at the same moon, respond to the same chord, register the same cold, and break bread together. It forms the biological ground of resonance, language, and shared culture.
+The first infinity is the deep convergence of the perceptual substrate. Across living human beings, embodiment aligns closely—the slower embodied configurations that physiology and neuroscience usefully track as retinas sensitive to the same narrow band of electromagnetic waves, cochleas converting air oscillations into comparable neural impulses, and billions of cortical neurons pulsing to kindred biochemical rhythms, appearing inside the stream of appearance rather than as biological hardware operating beneath the Mind ([The Local Model of Light Speed and the Opening of the Irreducible Residual](../the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual/)). While finite at any single moment, the experiential combinations a Mind can register through this convergent embodiment remain open-ended for all practical human purposes. Because of this convergent embodiment, returning traces from distinct observers can reinforce one another inside each Mind's own field—allowing different Minds to gaze at the same moon, respond to the same chord, register the same cold, and break bread together. Through this aligned embodiment, resonance, language, and shared culture stabilize.
 
 第二重无限，是第一人称视角的发散。跨越共有基底的共鸣是彼此强化，从不是共享同一个内部世界：从来没有两个人栖居在同一个感知世界里。每一个有意识的观察者都坐落在不可复制的原点上，由不可逆的个体记忆、成长创伤与注意力取向塑造成型。每一个心智都作为独立的主权中心，在当下做出自主的因果切分（+1）。三个人站在同一棵橡树下，一人登记到正午烈日下的荫蔽，另一人回想起童年从树枝上跌落的经历，第三人则估算着木材的价值。由于每个心智的递归都沿着各自的路径复利累积，人类心智之间的发散同样保持敞开。
 
@@ -26,7 +26,7 @@ The second infinity is the divergence of the first-person vantage. Resonance acr
 flowchart TD
     subgraph ThreefoldInfinity["三重潜在无限"]
         direction TB
-        SubstrateFold["共有感知基底：支撑共鸣的生物与神经硬件"]
+        SubstrateFold["共有感知基底：使共鸣对齐的趋同具身构型"]
         PerspectiveFold["独一意识视角：不可复制的原点与主权因果切分 +1"]
         TerritoryFold["敞开的生命领地：超出压缩模型的超高维递归区分（步长 ≠ 0）"]
         SubstrateFold --> PerspectiveFold
@@ -47,7 +47,7 @@ The third infinity is the asymmetric chasm between living reality and informatio
 flowchart TD
     subgraph ThreefoldInfinity["The Threefold Potential Infinity"]
         direction TB
-        SubstrateFold["Shared Perceptual Substrate: Biological and neural hardware grounding resonance"]
+        SubstrateFold["Shared Perceptual Substrate: Convergent embodied configurations aligning resonance"]
         PerspectiveFold["Singular Conscious Vantage: Irreplicable origin and sovereign causal cut +1"]
         TerritoryFold["Open Living Territory: Ultra-high-dimensional recursive distinctions (step ≠ 0) outrunning compressed models"]
         SubstrateFold --> PerspectiveFold
@@ -314,9 +314,9 @@ First is instrumental clarity: holding the model as a replaceable instrument, ne
 
 Second is orthogonal expansion: stepping off the one-dimensional track. Whenever an individual finds themselves trapped in chronic status envy, defensive posturing, or ideological hostility, they can inspect which low-dimensional screen they are standing upon. Others may battle over a corporate title, a net worth metric, or an ideological orthodoxy along their chosen linear corridor, yet no Mind is obliged to remain on that one-dimensional track. A Mind can always open new orthogonal axes—toward open curiosity, unmapped creative crafts, direct care, and new causal frontiers. The moment a Mind pivots ninety degrees into a new orthogonal dimension and acts through an irreversible causal step (+1)—with any energy expenditure registering downstream—competitors on the old line lose the geometric ability to collide with it on that ranking axis. Freedom from the line is taken by the step that opens an uncrowded axis.
 
-第三项是主体间敬畏：直面不可穷尽的他人。凝视另一个人的眼睛，意味着放下由先入之见拼凑出的向内扁平投影。餐桌对面的那个人既共享着支撑共鸣的生物基底，又从一个由独特记忆、隐秘悲欢与主权抉择构成的独立第一人称原点出发运作，其正交残差超出了任何外部观察者的基向量。对方的突然爆发、陌生决定或相异观点，背后都有一条辽阔的因果历史在支撑，非任何标量标签所能囊括。不把另一个人强行压入单一坐标轴而走近对方，低维摩擦便会平息，为相互共鸣腾出场域，而双方谁也无需让渡自己的位置。
+第三项是主体间敬畏：直面不可穷尽的他人。凝视另一个人的眼睛，意味着放下由先入之见拼凑出的向内扁平投影。餐桌对面的那个人既共享着共鸣借以稳定的趋同具身，又从一个由独特记忆、隐秘悲欢与主权抉择构成的独立第一人称原点出发运作，其正交残差超出了任何外部观察者的基向量。对方的突然爆发、陌生决定或相异观点，背后都有一条辽阔的因果历史在支撑，非任何标量标签所能囊括。不把另一个人强行压入单一坐标轴而走近对方，低维摩擦便会平息，为相互共鸣腾出场域，而双方谁也无需让渡自己的位置。
 
-Third is intersubjective reverence: facing the inexhaustible other. Looking into the eyes of another person means setting aside the flat inward projection constructed by preconceptions. The person across the table shares the biological substrate that enables resonance, while operating from an independent first-person origin of unique memories, private sorrows, and sovereign choices whose orthogonal residual exceeds any external observer's basis. Their sudden outburst, their unfamiliar decision, or their divergent viewpoint is upheld by an expansive causal history that no scalar label can encompass. Approaching another person without forcing them onto a single coordinate axis lets low-dimensional friction subside, clearing the field for mutual resonance without either Mind surrendering its position.
+Third is intersubjective reverence: facing the inexhaustible other. Looking into the eyes of another person means setting aside the flat inward projection constructed by preconceptions. The person across the table shares the convergent embodiment through which resonance stabilizes, while operating from an independent first-person origin of unique memories, private sorrows, and sovereign choices whose orthogonal residual exceeds any external observer's basis. Their sudden outburst, their unfamiliar decision, or their divergent viewpoint is upheld by an expansive causal history that no scalar label can encompass. Approaching another person without forcing them onto a single coordinate axis lets low-dimensional friction subside, clearing the field for mutual resonance without either Mind surrendering its position.
 
 ## 六、 在无边的场域中自由呼吸 / 6. Breathing Freely in the Unbounded Field
 

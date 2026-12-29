@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-29T15:44:42.848Z",
+    "generated_at": "2026-12-29T20:22:38.659Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -39,7 +39,7 @@
       "content/posts/beyond-the-projection.md": "31c88adb9cdc",
       "content/posts/boletus-compute-storm-and-promethean-fire.md": "bc4af4be9924",
       "content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md": "0ff597e3465b",
-      "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "874bb2db3d7b",
+      "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "11e1743251c3",
       "content/posts/carbon-form-as-residual-path-silicon-as-extension.md": "e7de4f7531e7",
       "content/posts/causality-all-the-way.md": "8f2304448ac8",
       "content/posts/causality-and-the-irreducible-prior.md": "e12362f8d886",
@@ -164,7 +164,7 @@
       "content/posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence.md": "9eeba4ce94c6",
       "content/posts/manifesto-of-not-a-theory-of-everything.md": "a460fb03f8a6",
       "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "9b20f3b30849",
-      "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md": "2c2715c7edc2",
+      "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md": "ebbb9a27edbf",
       "content/posts/meaning-of-life-refined.md": "4d7d52d18cca",
       "content/posts/mei-you-pu-du-zhi-you-zi-du.md": "afee39cf47f5",
       "content/posts/mi-lv-shi-jie-guo-de-biao-xiang.md": "838280739a81",
@@ -268,12 +268,12 @@
       "content/posts/the-bank-shot-and-the-magic-trick.md": "4dc0b1b8ae63",
       "content/posts/the-belief-in-utopia-is-the-path-to-dystopia.md": "d0f82bf278d6",
       "content/posts/the-binary-of-egg-and-wall.md": "e3a4eb34a09a",
-      "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "4c6bdd13ab7b",
+      "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md": "8e44eda82004",
       "content/posts/the-blind-cut-and-the-naming-mind.md": "5d1da39f48d6",
       "content/posts/the-blind-spot-of-the-frame.md": "85896a597817",
       "content/posts/the-boundary-crossing-of-choice.md": "a4219538ff96",
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "085e3163a98b",
-      "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
+      "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "a0ae36efeb7f",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "93aa1b3ea547",
       "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
@@ -454,9 +454,9 @@
       "content/posts/the-scaling-loop.md": "5c41eaddbd11",
       "content/posts/the-self-portrait-in-the-projection.md": "28dcfed3d011",
       "content/posts/the-sequence-of-expansion-and-the-boundary-of-local-accounts.md": "0a7849872fd9",
-      "content/posts/the-shadow-and-the-infinite.md": "a49abb28ca0a",
+      "content/posts/the-shadow-and-the-infinite.md": "5d9dacdf34ac",
       "content/posts/the-shadow-has-no-loss.md": "c9a68313bd0b",
-      "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "3323b5f7505c",
+      "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md": "a26494079b1c",
       "content/posts/the-sleight-of-hand-of-consciousness-and-the-asymmetry-of-inference.md": "29cfea5b8ccd",
       "content/posts/the-sleight-of-hand-of-synthesizing-gods-and-unacknowledged-rank.md": "a1c092233eb2",
       "content/posts/the-source-of-all-harm.md": "1e27a76f5caa",
@@ -473,7 +473,7 @@
       "content/posts/the-three-shadows-of-the-cut.md": "ba0d6dfd3531",
       "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "557595ec8218",
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
-      "content/posts/the-twin-paradox-and-the-hidden-observer.md": "dcbc9d7d2c53",
+      "content/posts/the-twin-paradox-and-the-hidden-observer.md": "21dc4d2b46da",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
       "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "2316479accbe",
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "7d3dbdfb4fc2",
@@ -484,8 +484,8 @@
       "content/posts/the-unobservable-driver-of-learning.md": "9c87381241b0",
       "content/posts/the-utility-men-of-progress.md": "c135a27c2749",
       "content/posts/the-vector-and-the-puzzle-of-projections.md": "8a26adfe5f6d",
-      "content/posts/the-velocity-of-visibility.md": "866e922e6557",
-      "content/posts/the-walking-tangent-and-the-stumbling-sphere.md": "1e36e9336123",
+      "content/posts/the-velocity-of-visibility.md": "575fd0e7c9d6",
+      "content/posts/the-walking-tangent-and-the-stumbling-sphere.md": "6ac8927c7cf0",
       "content/posts/the-welfare-state-illusion-cost-diffusion-and-agency-atrophy.md": "9ce9d2da13f1",
       "content/posts/the_analogy_trap.md": "61e499723e5f",
       "content/posts/the_illegible_compound_retraced.md": "ece24ed3eacb",
@@ -561,10 +561,10 @@
     },
     "stats": {
       "posts": 526,
-      "edges": 17088,
-      "unique_directed": 8415,
+      "edges": 17106,
+      "unique_directed": 8424,
       "missing_targets": 0,
-      "one_way": 2167,
+      "one_way": 2160,
       "isolated": 0,
       "posts_with_outbound": 526,
       "book_pages": 24,
@@ -1616,14 +1616,15 @@
       "slug": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
       "path": "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md",
       "title": "隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open",
-      "hash": "874bb2db3d7b",
+      "hash": "11e1743251c3",
       "in_degree": 11,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "the-open-question-is-determinisms-demand",
         "the-mirage-of-times-arrow-and-the-boundaries-of-simulation",
         "the-boundary-of-perception-and-the-infinity-of-understanding",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "infinity-within-the-seat",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -5201,9 +5202,9 @@
       "slug": "matter-as-relationships-stabilized-relative-to-conscious-perception",
       "path": "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md",
       "title": "物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception",
-      "hash": "2c2715c7edc2",
+      "hash": "ebbb9a27edbf",
       "in_degree": 12,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "objects-are-stabilized-relationships",
@@ -5215,7 +5216,8 @@
         "dropping-the-independent-world-presumption-and-open-practical-inquiry",
         "observing-is-the-cut",
         "the-cut-moves-but-never-vanishes",
-        "infinity-within-the-seat"
+        "infinity-within-the-seat",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual"
       ]
     },
     {
@@ -8354,14 +8356,15 @@
       "slug": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "path": "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md",
       "title": "黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe",
-      "hash": "4c6bdd13ab7b",
+      "hash": "8e44eda82004",
       "in_degree": 10,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "the-twin-paradox-and-the-hidden-observer",
         "the-illusion-of-the-shared-sandbox",
         "time-is-causality-not-a-dimension",
         "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
         "the-continuum-is-a-modeling-convenience",
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
@@ -8475,13 +8478,14 @@
       "slug": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
-      "hash": "3537e796ecc4",
+      "hash": "a0ae36efeb7f",
       "in_degree": 14,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
         "failure-as-information",
         "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe",
         "boundary-of-the-isolation-idealization-and-the-non-closable-open",
         "the-boundary-of-the-frame",
@@ -11253,7 +11257,7 @@
       "path": "content/posts/the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual.md",
       "title": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual",
       "hash": "4e019900fd5d",
-      "in_degree": 0,
+      "in_degree": 9,
       "out_degree": 17,
       "links_out": [
         "dropping-the-independent-world-presumption-and-open-practical-inquiry",
@@ -13338,10 +13342,11 @@
       "slug": "the-shadow-and-the-infinite",
       "path": "content/posts/the-shadow-and-the-infinite.md",
       "title": "阴影与无限 / The Shadow and the Infinite",
-      "hash": "a49abb28ca0a",
+      "hash": "5d9dacdf34ac",
       "in_degree": 8,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "your-codebase-is-memory",
         "the-asymmetry-of-understanding",
         "potential-infinity-and-the-temporary-closures-of-mathematical-thought",
@@ -13383,13 +13388,14 @@
       "slug": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
       "path": "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md",
       "title": "“物理学才是定律”的障眼法 / The Sleight of Hand in \"Physics Is the Law\"",
-      "hash": "3323b5f7505c",
+      "hash": "a26494079b1c",
       "in_degree": 25,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
         "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
         "the-illusion-of-the-unmediated",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence",
         "the-risk-you-delegate-is-the-risk-you-create",
         "ownership-and-self-worthiness",
@@ -13834,9 +13840,9 @@
       "slug": "the-twin-paradox-and-the-hidden-observer",
       "path": "content/posts/the-twin-paradox-and-the-hidden-observer.md",
       "title": "双生子佯谬与隐秘观察者 / The Twin Paradox and the Hidden Observer",
-      "hash": "dcbc9d7d2c53",
+      "hash": "21dc4d2b46da",
       "in_degree": 14,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
         "the-illusion-of-the-shared-sandbox",
@@ -13850,6 +13856,7 @@
         "the-free-variable-and-the-retrospective-illusion-of-power",
         "the-irreducible-observer",
         "no-system-can-be-kept-closed",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "boundary-of-the-isolation-idealization-and-the-non-closable-open",
         "cong-xing-shi-mi-si-dao-luo-ji-bi-huan",
         "causality-all-the-way",
@@ -14159,14 +14166,15 @@
       "slug": "the-velocity-of-visibility",
       "path": "content/posts/the-velocity-of-visibility.md",
       "title": "可见性的速度差 / The Velocity of Visibility",
-      "hash": "866e922e6557",
+      "hash": "575fd0e7c9d6",
       "in_degree": 10,
-      "out_degree": 11,
+      "out_degree": 12,
       "links_out": [
         "objects-are-stabilized-relationships",
         "infinity-within-the-seat",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe",
         "time-is-causality-not-a-dimension",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "your-codebase-is-memory",
         "when-electrons-think",
@@ -14182,14 +14190,15 @@
       "slug": "the-walking-tangent-and-the-stumbling-sphere",
       "path": "content/posts/the-walking-tangent-and-the-stumbling-sphere.md",
       "title": "切平面的行者与完美球面的踩空者 / The Walking Tangent and the Stumbling Sphere",
-      "hash": "1e36e9336123",
+      "hash": "6ac8927c7cf0",
       "in_degree": 7,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun",
         "the-mind-as-vector-and-coordinate-system",
         "the-unexamined-critic",
         "no-genius-can-solve-the-knowledge-problem",
+        "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
         "the-closed-n-and-the-open-reality",
         "po-chu-gai-nian-de-jian-yue",
         "the-model-never-becomes-a-second-edge",
@@ -21560,9 +21569,21 @@
     },
     {
       "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
       "to": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "rel": "points_to",
       "label": "The Black-and-White Sample Frame and the Extrapolated Universe"
+    },
+    {
+      "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
     },
     {
       "from": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
@@ -46933,6 +46954,18 @@
       "label": "Infinity Within the Seat"
     },
     {
+      "from": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
+    },
+    {
       "from": "meaning-of-life-refined",
       "to": "you-wu-zhi-bian",
       "rel": "points_to",
@@ -69290,6 +69323,18 @@
     },
     {
       "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
+    },
+    {
+      "from": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
       "rel": "points_to",
       "label": "“物理学才是定律”的障眼法"
@@ -70046,6 +70091,12 @@
     },
     {
       "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
       "to": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
       "rel": "points_to",
       "label": "黑白采样帧与外推宇宙"
@@ -70061,6 +70112,12 @@
       "to": "the-boundary-of-the-frame",
       "rel": "points_to",
       "label": "框架的边界"
+    },
+    {
+      "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
     },
     {
       "from": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
@@ -102974,6 +103031,18 @@
     },
     {
       "from": "the-shadow-and-the-infinite",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-shadow-and-the-infinite",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
+    },
+    {
+      "from": "the-shadow-and-the-infinite",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "你的代码库即是记忆"
@@ -103295,6 +103364,18 @@
       "to": "the-illusion-of-the-unmediated",
       "rel": "points_to",
       "label": "The Illusion of the Unmediated"
+    },
+    {
+      "from": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
     },
     {
       "from": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
@@ -106442,9 +106523,21 @@
     },
     {
       "from": "the-twin-paradox-and-the-hidden-observer",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-twin-paradox-and-the-hidden-observer",
       "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
       "rel": "points_to",
       "label": "隔离理想化的边界与不可闭合的开放"
+    },
+    {
+      "from": "the-twin-paradox-and-the-hidden-observer",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
     },
     {
       "from": "the-twin-paradox-and-the-hidden-observer",
@@ -108686,6 +108779,18 @@
     },
     {
       "from": "the-velocity-of-visibility",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-velocity-of-visibility",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
+    },
+    {
+      "from": "the-velocity-of-visibility",
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "确定性是微观不确定性的统计签名"
@@ -108818,6 +108923,12 @@
     },
     {
       "from": "the-walking-tangent-and-the-stumbling-sphere",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "光速的局部模型与不可约残余的开放"
+    },
+    {
+      "from": "the-walking-tangent-and-the-stumbling-sphere",
       "to": "the-closed-n-and-the-open-reality",
       "rel": "points_to",
       "label": "闭合的N与开放的现实"
@@ -108827,6 +108938,12 @@
       "to": "po-chu-gai-nian-de-jian-yue",
       "rel": "points_to",
       "label": "破除概念的僭越"
+    },
+    {
+      "from": "the-walking-tangent-and-the-stumbling-sphere",
+      "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "rel": "points_to",
+      "label": "The Local Model of Light Speed and the Opening of the Irreducible Residual"
     },
     {
       "from": "the-walking-tangent-and-the-stumbling-sphere",
