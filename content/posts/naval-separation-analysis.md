@@ -2,9 +2,9 @@
 
 *分离是感知得以运作的划界操作，孤独则是次生的匮乏解读。 / Separation is the boundary-drawing operation by which perception works, while loneliness is a secondary interpretation of lack.*
 
-纳瓦尔·拉维坎特将分离框定为人类的病根，而把孤独当成它的症状。这句格言听起来颇具灵性深度，但顺着它的运作机制追溯下去，就会看到其中暗藏着一个范畴谬误——它正在加固它声称要治愈的苦闷。
+纳瓦尔·拉维坎特将分离框定为人类的病根，而把孤独当成它的症状。这句格言听起来颇具灵性深度，但顺着运作机制追溯下去，便会显露出一个范畴谬误：持守这一框定的人，正在加固自己试图治愈的苦闷。
 
-Naval Ravikant frames separation as the fundamental human disease, with loneliness as its symptom. That aphorism sounds like spiritual depth, yet tracing its mechanism reveals a category error that reinforces the very distress it claims to cure.
+Naval Ravikant frames separation as the fundamental human disease, with loneliness as its symptom. That aphorism sounds like spiritual depth, yet tracing the mechanism reveals a category error: those who hold that framing reinforce the distress they seek to cure.
 
 ## 一、 病理化框架遮蔽了机制 / 1. The Medical Framing Obscures Mechanism
 
@@ -18,7 +18,7 @@ The hidden rhetorical move smuggles in the premise that separation ought not to 
 
 ## 二、 苦闷源于匮乏覆写，而非边界本身 / 2. Distress Comes from the Deficit Overlay, Not the Boundary
 
-将这句格言压扁的各个层级剥离开来，四个分明的步骤便显现出来。第一步，区分作为一项结构性操作而非病症，使感知与关系成为可能。第二步，一套解释性叙事将这道结构边界概念化为“与失落整体的割裂”，拿想象中无条件的统一体去衡量有界的个体性——这正如同[作茧不是自缚](../zuo-jian-bu-shi-zi-fu/)中所剖析的，一旦拿无条件的空白去衡量，正在成形的茧就会被读成枷锁。第三步，心智抗拒这种被解读出来的失落，从而产生摩擦与痛苦。第四步，这种抗拒被实体化，并被命名为“孤独”。苦闷从来不是源于区分的原生边界，而是源于把边界框定为剥夺的次生解释覆写。
+将压缩在这句格言中的各个层级剥离开来，四个分明的步骤便显现出来。第一步，区分作为一项结构性操作而非病症，使感知与关系成为可能。第二步，心智借由一套解释性叙事，将这道结构边界概念化为“与失落整体的割裂”，拿想象中无条件的统一体去衡量有界的个体性——如同[作茧不是自缚](../zuo-jian-bu-shi-zi-fu/)中所剖析的，一旦拿无条件的空白去衡量，正在成形的茧就会被读成枷锁。第三步，心智抗拒这种被解读出来的失落，从而产生摩擦与痛苦。第四步，这种抗拒被实体化，并被命名为“孤独”。苦闷从来不是源于区分的原生边界，而是源于给这道边界覆写上剥夺的解读，以及对这份失落的抗拒。
 
 ```mermaid
 flowchart TD
@@ -47,7 +47,7 @@ flowchart TD
     style D_Move fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Separating the layers that the aphorism collapses brings four distinct steps into view. First, distinction enables perception and relation as a structural operation rather than a pathology. Second, an interpretive narrative conceptualizes that structural boundary as "separation from a lost wholeness," measuring bounded individuality against an imagined, unconditioned unity in the same way a forming cocoon is read as chains when measured against an unconditioned blank slate in [Spinning a Cocoon Is Not Binding Oneself](../zuo-jian-bu-shi-zi-fu/). Third, the mind resists that interpreted loss, generating friction and suffering. Fourth, that resistance is reified and named "loneliness." The distress never came from the primary boundary of distinction; it came from the secondary interpretive overlay that framed the boundary as a deprivation.
+Separating the layers compressed in the aphorism brings four distinct steps into view. First, distinction enables perception and relation as a structural operation rather than a pathology. Second, through an interpretive narrative, the mind conceptualizes that structural boundary as "separation from a lost wholeness," measuring bounded individuality against an imagined, unconditioned unity in the same way a forming cocoon is read as chains when measured against an unconditioned blank slate in [Spinning a Cocoon Is Not Binding Oneself](../zuo-jian-bu-shi-zi-fu/). Third, the mind resists that interpreted loss, generating friction and suffering. Fourth, that resistance is reified and named "loneliness." The distress never came from the primary boundary of distinction; it came from overlaying that boundary with an interpretation of deprivation and resisting the loss.
 
 ```mermaid
 flowchart TD
@@ -76,21 +76,21 @@ flowchart TD
     style D_Move fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-## 三、 格言在践行它所诊断的疾病 / 3. The Quote Performs What It Diagnoses
+## 三、 诊断分离就在践行所谴责的分离 / 3. Diagnosing Separation Enacts What It Condemns
 
-要把分离诊断为人类的疾病，诊断者就必须从人类处境中抽身退后、对其加以审视——而这一抽身本身就是一次分离行动。这句智慧宣称恰恰在践行它所哀叹的距离。
+要把分离诊断为人类的疾病，诊断者就必须从人类处境中抽身退后、对其加以审视——而这一抽身本身就是一次分离行动。说出这句智慧宣称，便在践行说话者所哀叹的距离。
 
-To diagnose separation as the human disease requires stepping back from the human condition to evaluate it—which is itself an act of separation. The wisdom claim enacts the exact distance it laments.
+To diagnose separation as the human disease requires stepping back from the human condition to evaluate it—which is itself an act of separation. Making that wisdom claim enacts the distance the speaker laments.
 
 观察者越是极力宣称看清了分离是一种病，就越是锋利地在自己开悟的制高点与迷妄处境之间划下边界。没有任何一个把分离当作问题来观察的视角，其自身不是由区分所构成的。把诊断席位从它所谴责的边界中豁免出来，恰恰重演了[旁观者洞察的悖论](../the-paradoxical-nature-of-bystander-insights/)所追溯的旁观者冻结，并将第一人称的参照变成了搬上舞台的定式，正如[当观察变成表演](../when-observation-becomes-performance/)所揭示的那样。
 
 The more emphatically an observer claims to see separation as a disease, the more sharply they draw the boundary between their enlightened vantage and the deluded condition. There is no vantage point from which to observe separation as a problem that is not itself constituted by distinction. Exempting the diagnostic seat from the boundary it condemns repeats the bystander freeze traced in [The Paradoxical Nature of Bystander Insights](../the-paradoxical-nature-of-bystander-insights/) and turns a first-person reference into a staged formula, as [When Observation Becomes Performance](../when-observation-becomes-performance/) shows.
 
-## 四、 便于引用的标签将死结包装成纪念碑 / 4. A Quotable Label Packages the Knot into a Monument
+## 四、 将死结包装成便于引用的纪念碑 / 4. Packaging the Knot into a Quotable Monument
 
-这句格言给听众提供了一个紧凑的公式，让人觉得自己已经领悟。这种领悟感能带来片刻的宽慰，但把分离当成疾病来对待，依然维系着那套制造隐痛的解释框架：一旦这枚病理标签被留存为常驻的参照系，每一次寻常的感知与个体性活动都会被它记作患病的新证据。格言并没有解开死结，而是把死结包装成一座便于引用的纪念碑，将贴上工整标签所带来的轻松感错当成了结构上的澄明。
+这句格言给听众提供了一个紧凑的公式，让人觉得自己已经领悟。这种领悟感能带来片刻的宽慰，但把分离当成疾病来对待，依然维系着那套解释框架，心智在其中不断生出隐痛：听众将这枚病理标签持守为常驻的参照系，便会把每一次寻常的感知与个体性活动都记作患病的新证据。采纳这句格言并不会解开死结；听众把死结包装成一座便于引用的纪念碑，将贴上工整标签所带来的轻松感错当成结构上的澄明。
 
-The aphorism gives the listener a compact formula to feel they have understood. That feeling of comprehension provides momentary relief, yet relating to separation as a disease maintains the exact interpretive frame that generates the ache: preserved as a standing reference frame, the medical label scores every ordinary act of perception and individuality as fresh evidence of illness. The aphorism does not dissolve the knot; it packages the knot into a quotable monument, mistaking the relief of a neat label for structural clarity.
+The aphorism gives the listener a compact formula to feel they have understood. That feeling of comprehension provides momentary relief, yet relating to separation as a disease maintains the interpretive frame within which the mind keeps generating the ache: holding the medical label as a standing reference frame, the listener scores every ordinary act of perception and individuality as fresh evidence of illness. Adopting the aphorism does not dissolve the knot; the listener packages the knot into a quotable monument, mistaking the relief of a neat label for structural clarity.
 
 ## 五、 孤独是心智与匮乏叙事结成的关系 / 5. Loneliness Is a Relationship to a Story of Deficit
 
@@ -98,12 +98,12 @@ The aphorism gives the listener a compact formula to feel they have understood. 
 
 Stated without medicalized packaging: separation is distinction, and distinction is how anything registers as anything. Loneliness arises only when the structural boundary of individuality is overlaid with a story of deficit. That story is not identical with the boundary it interprets. Loneliness is not a symptom of separation; it is a relationship to an interpretation of distinction, and collapsing those three layers into "disease and symptom" obscures the very mechanism that can shift.
 
-## 六、 口号冻结痕迹，清晰在边界处运动 / 6. Slogans Freeze the Trace; Clarity Moves at the Boundary
+## 六、 持守口号会冻结痕迹，清晰在边界处运动 / 6. Holding Slogans Freezes the Trace; Clarity Moves at the Boundary
 
-格言式的表述先是登记了体验中感受到的摩擦，随后却将它压缩成一句定型口号——易于复述，却难以拆解。正如[你的代码库即是记忆](../your-codebase-is-memory/)所揭示的，任何外化的语言或符号压缩都是过往切分留存下来的痕迹：一旦把它当成竣工的纪念碑，而不是在鲜活的当下边缘重新追溯，这句浓缩的口号就会把扭曲原地冻结；这就好比在[不预测是没有觉察的预测](../not-predicting-is-predicting-without-awareness/)中，永远停留在硬币空的那一面，反而会把不执着变成一次未经审视的预测。
+格言式的表述先是登记了体验中感受到的摩擦，随后却将它压缩成一句定型口号——易于复述，却难以拆解。正如[你的代码库即是记忆](../your-codebase-is-memory/)所揭示的，任何外化的语言或符号压缩都是过往切分留存下来的痕迹：将这句浓缩的口号当成竣工的纪念碑、而非在鲜活的当下边缘重新追溯，便会把扭曲原地冻结；这就好比在[不预测是没有觉察的预测](../not-predicting-is-predicting-without-awareness/)中，永远停留在硬币空的那一面，反而会把不执着变成一次未经审视的预测。
 
-Aphoristic formulation registers felt friction in experience and then compresses it into a finalized slogan that is easy to repeat and hard to unpack. As [Your Codebase Is Memory](../your-codebase-is-memory/) shows, any externalized verbal or symbolic compression is a stored trace of a prior cut: when treated as a finished monument rather than re-traced at the living edge, the compressed slogan freezes the distortion in place, just as staying permanently on the empty face of the coin in [Not Predicting Is Predicting Without Awareness](../not-predicting-is-predicting-without-awareness/) turns non-attachment into an unexamined prediction.
+Aphoristic formulation registers felt friction in experience and then compresses it into a finalized slogan that is easy to repeat and hard to unpack. As [Your Codebase Is Memory](../your-codebase-is-memory/) shows, any externalized verbal or symbolic compression is a retained trace of a prior cut: treating the compressed slogan as a finished monument rather than re-tracing it at the living edge freezes the distortion in place, just as staying permanently on the empty face of the coin in [Not Predicting Is Predicting Without Awareness](../not-predicting-is-predicting-without-awareness/) turns non-attachment into an unexamined prediction.
 
-这种冻结的标志就是终局感——让人觉得已经抵达了终极答案。正如[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的，清晰是在边界处持续展开的运动，而非抵达某个终点；任何将分离诊断为疾病的公式，都在加深它所命名的困境。
+这种冻结的标志就是终局感——让人觉得已经抵达了终极答案。正如[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的，清晰是在边界处持续展开的运动，而非抵达某个终点；把分离诊断为疾病，并将这一判定持守为公式，便会加深所命名的处境。
 
-The hallmark of that freeze is the feeling of finality—the sense that one has arrived at the ultimate answer. As [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces, clarity is repeated movement at the boundary rather than arrival; any formula that diagnoses separation as a disease deepens what it names.
+The hallmark of that freeze is the feeling of finality—the sense that one has arrived at the ultimate answer. As [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) traces, clarity is repeated movement at the boundary rather than arrival; diagnosing separation as a disease and holding that verdict as a formula deepens the condition named.

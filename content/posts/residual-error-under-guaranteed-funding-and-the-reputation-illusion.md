@@ -110,9 +110,9 @@ flowchart TD
 
 ## 三、 框架作为遮蔽而非反驳 / 3. Framing as Occlusion Rather than Refutation
 
-当累积的残余变得可观察时，道德与公共品语言、章程义务与声誉存量的援引便被提出作为反驳。这些框架把“应有的效果”重新安放在地面位置，声称声誉动机、法定监管或普遍公民福祉足以抵消经缓冲的筹资安排内部所生的漂移。检视声誉约束与监管督导这两项运作制衡，便会显露各自内嵌的循环；余下由道德与公共品框架承担的功能，是遮蔽折返的摩擦，令个体家庭继续接受这片借来的地面。
+当累积的残余变得可观察时，道德与公共品语言、章程义务与声誉存量的援引便被提出作为反驳。援引这些框架的人把“应有的效果”重新安放在地面位置，声称声誉动机、法定监管或普遍公民福祉足以抵消经缓冲的筹资安排内部所生的漂移。检视声誉约束与监管督导这两项运作制衡，便会显露各自内嵌的循环；余下的道德与公共品框架成为掩护，辩护者借以遮蔽折返的摩擦，而接过这套框架的家庭则不断延续对借用地面的接受。
 
-When accumulated residual becomes observable, the language of morality and public goods, the invocation of charter duties, and the citation of reputation stocks are offered as refutation. These frames place "the effects that ought to obtain" back in the seat of ground, claiming that reputational motives, statutory oversight, or universal civic benefit offset the drift generated inside a buffered funding arrangement. Examining the two operational counterweights—reputational discipline and regulatory oversight—exposes the circularity built into each, leaving moral and public-goods framing to occlude returning friction so individual households keep renewing acceptance of the borrowed ground.
+When accumulated residual becomes observable, the language of morality and public goods, the invocation of charter duties, and the citation of reputation stocks are offered as refutation. Those invoking these frames place "the effects that ought to obtain" back in the seat of ground, claiming that reputational motives, statutory oversight, or universal civic benefit offset the drift generated inside a buffered funding arrangement. Examining the two operational counterweights—reputational discipline and regulatory oversight—exposes the circularity built into each, leaving moral and public-goods framing as the cover through which defenders occlude returning friction while households taking up that frame keep renewing acceptance of the borrowed ground.
 
 对声誉的关切并非悬于个体抉择之上的独立制衡，而是个体行动者用来追踪“当下是谁的抉择决定自身地位与回报”的方式。在观众逐轮决定是否付费与观看之处，声誉作为当下受众匹配度的速记迅速更新。而在持续的公众接受令收入不顾日常观众反应、经由法定协议照常流入之处，声誉动机并未消失，而是被主持人、编辑与高管等个体理性地调转了朝向。职业晋升、同行奖项与机构地位转而面向以自身抉择决定任命与预算的人：政治委托方、议会委员会、专业同行与精英评论圈，而非缴纳年费的分散家庭。援引声誉动机来制衡保证资金，所预设的直接信号回路早已被对强制筹资的持续接受推到一旁：这一说法无异于先行规定，只要声誉仍与缴费公众对齐，声誉便能阻止漂移，而实际的对齐状况却被悬置未查。
 
@@ -122,9 +122,9 @@ Reputational concern is not an independent check hovering above individual choic
 
 Regulatory mandates exhibit the same circularity one layer further downstream. Under the 2017–2027 Royal Charter, the BBC operates under five formal Public Purposes—covering impartial news, universal learning, distinctive creativity, regional representation, and cultural reach—paired since 2017 with external oversight by Ofcom through an Operating Licence, a statutory Broadcasting Code, and a "BBC First" complaints channel requiring most complaints to exhaust internal BBC review before escalating. Adding a regulator does not restore direct choice between producer and viewer; it adds another layer of individuals operating inside the same delegated belief, lengthening the causal chain, lowering observability, and substituting procedural compliance, output quotas, and complaints routing for live audience match. As [The Risk Is the Belief in Oversight Itself](../the-risk-is-the-belief-in-oversight-itself/) traces, a supervisory rubric updates inside its own fixed premises and cannot register lag outside its checklist; as [Sovereignty, Belief, and the Generation of Regulatory Structures](../sovereignty-belief-and-regulatory-structures/) shows, charters and regulatory bodies are stabilized residues of the collective belief that individual judgment can be delegated, never a separate seat that restores direct accountability. Invoking formal mandates to refute selection drift asserts that oversight checks guaranteed funding on the circular assumption that the oversight layer itself escapes the same buffered margin. Carving "impartiality" and "public service" into permanent constitutional badges then supplies cover under which daily individual choices drift toward internal standing while the badge stays on the door—the mission-hardening pattern tracked in [The Name-Negation Tendency](../name-negation-tendency/).
 
-当转向的声誉与循环的监管均未能弥合可见落差时，道德与公共品框架便执行遮蔽而非校正。把强制缴费称作共同的公民义务，等于在输出与折返的摩擦之间插入一层评价覆层——这与[道德语言稀释自由复利的反馈](../moral-language-dilutes-the-feedback-that-scales-freedom/)所追溯的反馈稀释同属一脉。对内部人而言，这套框架将任何指出残余误差的观察——高薪配以强制收费、下滑的编采评分或萎缩的触达率——改写为对公共职能的意识形态攻击，从而护住借来的地面完好无损。对家庭而言，它以公民愧疚感或承袭的顺从邀人继续合规，取代对当下作品的鲜活评估。这些框架反复现身，本身是一份可读信号。在个体抉择经由日常自愿交易维系一项供给之处，这一关系无需沉重的章程义务或公民美德说教便能延续；道德与法定语言密度的攀升，标示着借用地面与实际匹配之间不断拉宽的距离。
+当转向的声誉与循环的监管均未能弥合可见落差时，辩护者便将道德与公共品框架用于遮蔽而非校正。把强制缴费称作共同的公民义务，等于在输出与折返的摩擦之间插入一层评价覆层——这与[道德语言稀释自由复利的反馈](../moral-language-dilutes-the-feedback-that-scales-freedom/)所追溯的反馈稀释同属一脉。持守这套框架的内部人将任何指出残余误差的观察——高薪配以强制收费、下滑的编采评分或萎缩的触达率——改写为对公共职能的意识形态攻击，从而护住借来的地面完好无损。接过这套框架的家庭则出于公民愧疚感或承袭的顺从延续合规，而非对当下作品作鲜活评估。这些框架反复现身，本身是一份可读信号。在个体抉择经由日常自愿交易维系一项供给之处，这一关系无需沉重的章程义务或公民美德说教便能延续；道德与法定语言密度的攀升，标示着借用地面与实际匹配之间不断拉宽的距离。
 
-When neither re-oriented reputation nor circular oversight closes the visible gap, moral and public-goods framing performs occlusion rather than correction. Calling compulsory payment a shared civic duty interposes an evaluative overlay between output and returning friction—the feedback dilution traced in [Moral Language Dilutes the Feedback That Scales Freedom](../moral-language-dilutes-the-feedback-that-scales-freedom/). For insiders, the frame keeps borrowed ground intact by recoding any notice of residual error—high salaries paired with compulsory fees, sliding editorial scores, or shrinking reach—as ideological attack on public function. For households, it invites continued compliance out of civic guilt or inherited deference rather than live evaluation of the work. The recurring presence of these frames is itself a readable signal. Where individual choices sustain an offering through daily voluntary trade, the relationship persists without heavy lectures on charter duty or civic virtue; the rising density of moral and statutory language marks the widening distance between borrowed ground and actual match.
+When neither re-oriented reputation nor circular oversight closes the visible gap, defenders deploy moral and public-goods framing for occlusion rather than correction. Calling compulsory payment a shared civic duty interposes an evaluative overlay between output and returning friction—the feedback dilution traced in [Moral Language Dilutes the Feedback That Scales Freedom](../moral-language-dilutes-the-feedback-that-scales-freedom/). Insiders who hold that frame keep borrowed ground intact by recoding any notice of residual error—high salaries paired with compulsory fees, sliding editorial scores, or shrinking reach—as ideological attack on public function. Households that take up that frame renew compliance out of civic guilt or inherited deference rather than live evaluation of the work. The recurring presence of these frames is itself a readable signal. Where individual choices sustain an offering through daily voluntary trade, the relationship persists without heavy lectures on charter duty or civic virtue; the rising density of moral and statutory language marks the widening distance between borrowed ground and actual match.
 
 ## 四、 声誉的滞后与经由个体抉择的化解 / 4. The Lag of Reputation and Resolution Through Individual Choice
 
@@ -141,7 +141,7 @@ flowchart TD
         direction TB
         O_Rep["转向的声誉：内部人面向政治委托方、同行评委与精英圈层优化"]
         O_Reg["下游监管：特许状宗旨与通信管理局层级拉长委托链条"]
-        O_Mor["道德与公共品框架：将折返摩擦改写为对公民义务的攻击"]
+        O_Mor["道德与公共品框架：辩护者将折返摩擦改写为对公民义务的攻击"]
         O_Lag["滞后的品牌存量：只要足够多心智延续合规，承袭声望便继续留存"]
         O_Rep --> O_Mor
         O_Reg --> O_Mor
@@ -184,7 +184,7 @@ flowchart TD
         direction TB
         O_Rep["Re-Oriented Reputation: Insiders optimize for political principals, peer panels & elite circles"]
         O_Reg["Downstream Oversight: Charter purposes & Ofcom layers lengthen the delegated chain"]
-        O_Mor["Moral & Public-Goods Framing: Recodes returning friction as attack on civic duty"]
+        O_Mor["Moral & Public-Goods Framing: Defenders recode returning friction as attack on civic duty"]
         O_Lag["Lagging Brand Stock: Inherited standing persists while enough minds renew compliance"]
         O_Rep --> O_Mor
         O_Reg --> O_Mor

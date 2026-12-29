@@ -2,15 +2,15 @@
 
 *理解凌驾自卫且被设为既得能力，共情在定义上即自毁 / Elevating understanding above self-defense while presuming it as an ability is how empathy becomes definitionally suicidal.*
 
-围绕所谓自杀式共情的公共争议，表面上是一场关于同情心是否应当设立节制的道德辩论，深层却潜藏着人类语言在定义心智互动时所埋下的认知倒错。当人们将共情轻巧地表述为理解他人想法或感受的能力时，便悄然将一种受限于视界与稀疏证据的试探性推断，偷换成了主体已经稳固持有的确定性权能。这种语言上的微妙僭越不仅抹除了离散心智之间不可跨越的本体边界，更将一种描述性的心理假设转化为不容协商的道德要求；行动者凡是将这一要求采纳为自身约束，便会为了内部投射而献祭自身的结构完整性。诉诸设立合理边界的方案并未化解底层的张力，因为边界从来不是客观的技术调节旋钮，而是主体在严格物理上限的约束下对存续优先序做出的排他性裁决。
+围绕所谓自杀式共情的公共争议，表面上是一场关于同情心是否应当设立节制的道德辩论，深层却潜藏着嵌于人类互动日常词汇中的认识论倒错。当人们将共情轻巧地表述为理解他人想法或感受的能力时，便悄然将一种受限于视界与稀疏证据的试探性推断，偷换成了主体已经稳固持有的确定性权能。这种语言上的微妙僭越不仅抹除了离散心智之间不可跨越的本体边界，更将一种描述性的心理假设转化为不容协商的道德要求；行动者凡是将这一要求采纳为自身约束，便会为了内部投射而献祭自身的结构完整性。诉诸设立合理边界的方案并未化解底层的张力，因为边界从来不是客观的技术调节旋钮，而是主体在严格物理上限的约束下对存续优先序做出的排他性裁决。
 
 The recurring public controversy surrounding suicidal empathy appears on the surface as a moral dispute over whether compassion requires restraint, yet it conceals a deeper epistemological inversion embedded in the ordinary vocabulary of human interaction. When empathy is casually defined as the ability to understand how others think or feel, an ongoing and fallible attempt to infer mental states from sparse external evidence is quietly converted into an achieved possession. This subtle linguistic overreach erases the insurmountable ontological boundary separating discrete minds, transforming a descriptive psychological hypothesis into an unnegotiable moral demand; wherever an agent adopts that demand as binding, they sacrifice their own structural coherence for an internal projection. Appealing to proper boundaries fails to resolve the underlying tension, because a boundary is never an objective technical dial, but an active, exclusionary ranking of survival priorities negotiated under strict physical limits.
 
 ## 一、 善意的界定与“自杀式共情”的表层防御 / 1. The Definition of Benevolence and the Surface Defense of "Suicidal Empathy"
 
-针对“自杀式共情”指控的辩护，惯常退守到一道熟悉的概念防火墙之后，甚至在开篇便直截了当地宣称自己讨厌“自杀式共情”这个词本身。这种修辞选择在一开始就显露出刺眼的施演自相矛盾：辩护者试图将共情确立为理解他人想法与感受的核心能力，却在起手的第一瞬间做出了理解的反面动作——用直白的生理性厌恶将批评者的视角一把推开。辩护者拒绝探究究竟是何种具身的边界侵蚀、生存摩擦或下游损害促使观察者铸造并调用这一诊断性词汇，而是直接用道德化的反感将其逐出讨论。这种一边布道无中介的理解、一边拒绝去理解报警者声音的施演断裂之所以发生，正如[共情的投射坍缩](../empathy-as-projection-collapse/)所追溯的，是因为公共语境中的这一词汇将私密的感知拓宽、道德信号的释放与义务座次的排定压缩到了同一条坐标轴上，使辩护者得以一边释放美德信号并将批评者定性为残缺，一边对批评者所登记的边界侵蚀直接舍弃感知拓宽。
+针对“自杀式共情”指控的辩护，惯常退守到一道熟悉的概念防火墙之后，甚至在开篇便直截了当地宣称自己讨厌“自杀式共情”这个词本身。这种修辞选择在一开始就显露出刺眼的施演自相矛盾：辩护者试图将共情确立为理解他人想法与感受的核心能力，却在起手的第一瞬间做出了理解的反面动作——用直白的生理性厌恶将批评者的视角一把推开。辩护者拒绝探究究竟是何种具身的边界侵蚀、生存摩擦或下游损害促使观察者铸造并调用这一诊断性词汇，而是直接用道德化的反感将其逐出讨论。这种一边布道无中介的理解、一边拒绝去理解报警者声音的施演断裂之所以发生，正如[共情的投射坍缩](../empathy-as-projection-collapse/)所追溯的，是因为说话者在这一公共语词之下，将私密的感知拓宽、道德信号的释放与义务座次的排定压缩到了同一条坐标轴上，辩护者于是得以一边释放美德信号并将批评者定性为残缺，一边对批评者所登记的边界侵蚀直接舍弃感知拓宽。
 
-The defense mounted against the accusation of suicidal empathy routinely retreats behind a familiar conceptual firewall, often opening with the stark declaration that one hates the term suicidal empathy itself. This rhetorical choice immediately exposes a glaring performative self-contradiction: while attempting to vindicate empathy as the vital capacity to understand how others think and feel, the defender enacts the precise antithesis of understanding in their opening gesture, casting aside the critic's perspective with visceral antipathy. They refuse to inquire into what embodied boundary erosion, existential friction, or downstream damage prompted observers to coin and invoke that diagnostic phrase, choosing instead to banish it with moralized distaste. This performative rupture—preaching unmediated comprehension while refusing to understand the very voices sounding the alarm—occurs because, as [Empathy as Projection Collapse](../empathy-as-projection-collapse/) traces, the public term compresses private perceptual widening, moral signaling, and obligation-positioning onto a single axis, allowing the defender to signal virtue and position critics as defective while dropping perceptual widening toward the boundary erosion those critics register.
+The defense mounted against the accusation of suicidal empathy routinely retreats behind a familiar conceptual firewall, often opening with the stark declaration that one hates the term suicidal empathy itself. This rhetorical choice immediately exposes a glaring performative self-contradiction: while attempting to vindicate empathy as the vital capacity to understand how others think and feel, the defender enacts the precise antithesis of understanding in their opening gesture, casting aside the critic's perspective with visceral antipathy. They refuse to inquire into what embodied boundary erosion, existential friction, or downstream damage prompted observers to coin and invoke that diagnostic phrase, choosing instead to banish it with moralized distaste. This performative rupture—preaching unmediated comprehension while refusing to understand the very voices sounding the alarm—occurs because, as [Empathy as Projection Collapse](../empathy-as-projection-collapse/) traces, speakers compress private perceptual widening, moral signaling, and obligation-positioning onto a single axis under that public term, so the defender can signal virtue and position critics as defective while dropping perceptual widening toward the boundary erosion those critics register.
 
 在这种情绪化的拒斥背后，立着一道僵硬的理论切割：共情被界定为理解他人想法或感受的珍贵能力，而毁灭性的后果则被归咎于失去边界的过度同情，即那种牺牲个人福祉或共同体安全的冲动。顺着这一诊断切割，药方显得格外轻巧：只需保留那份认知洞察，同时装上合理的边界，便能防止善意冲动滑向自我毁灭。在这一框架下，人们被鼓励去领会伤害行为背后的动因而不予纵容，去关切他人的苦难而无需为化解苦难承担直接责任。
 
@@ -22,9 +22,9 @@ This surface defense conveniently evades the locus where the distortion actually
 
 ## 二、 从有限推断到预设能力的本体论倒错 / 2. From Finite Inference to the Ontological Reversal of Presumed Capability
 
-要定位这一因果倒错的起点，就必须审视日常语境对“共情”这一词汇未经省察的调用。日常语言将共情描述为主体所掌握的一种“能力”——仿佛意识持有一副光学透镜，能够直接窥入另一个心智的内部体验。然而，由于每一次区分活动都在划定边界，鲜活体验仅在每个心智自身的递归回路中登记显现；没有任何心智能够跨出自身的第一人称视角，去直接栖居于另一个心智的内部。跨越边界所能触及的，仅仅是基于稀疏的外部痕迹、行为碎片与沟通符号所做出的可错的、持续演进的推断。推断是在特定视角内构建的内部假说；而能力则预设了一种经核实的、稳固持有的占有。
+要定位这一因果倒错的起点，就必须审视日常语境对“共情”这一词汇未经省察的调用。在日常用法中，说话者将共情描述为主体所掌握的一种“能力”——仿佛意识持有一副光学透镜，能够直接窥入另一个心智的内部体验。然而，由于每一次区分活动都在划定边界，鲜活体验仅在每个心智自身的递归回路中登记显现；没有任何心智能够跨出自身的第一人称视角，去直接栖居于另一个心智的内部。跨越边界所能触及的，是基于稀疏外部痕迹、行为碎片与沟通符号所做出的可错且持续演进的推断。推断是在特定视角内构建的内部假说；而能力则预设了一种经核实的、稳固持有的占有。
 
-Locating where that causal inversion begins requires questioning the unexamined invocation of the word empathy itself. Ordinary language frames empathy as an ability possessed by the subject, as though consciousness held an optical instrument capable of peering directly into the interiority of another Mind. Yet because every act of distinguishing draws a boundary, lived experience registers only within each Mind's own recursive loop; no Mind can step outside its own first-person perspective to inhabit another's interior directly. What is available across boundaries consists solely of fallible, ongoing inferences derived from sparse external traces, behavioral fragments, and communicative tokens. An inference is an internal hypothesis formulated within a specific perspective; an ability presumes a verified, stable possession.
+Locating where that causal inversion begins requires questioning the unexamined invocation of the word empathy itself. In ordinary usage, speakers frame empathy as an ability possessed by the subject, as though consciousness held an optical instrument capable of peering directly into the interiority of another Mind. Yet because every act of distinguishing draws a boundary, lived experience registers only within each Mind's own recursive loop; no Mind can step outside its own first-person perspective to inhabit another's interior directly. What is available across boundaries consists of fallible, ongoing inferences derived from sparse external traces, behavioral fragments, and communicative tokens. An inference is an internal hypothesis formulated within a specific perspective; an ability presumes a verified, stable possession.
 
 将脆弱的推断尝试转化为现成的理解能力，构成了灾难性的认知僭越。当共情被表述为一种能力时，观察者与被观察者之间的生成距离便被抹除了。观察者声称自己所把握到的他人苦难或意图，归根结底只是观察者基于自身记忆痕迹与认知偏向所拼凑出的低维模拟。正如[前台的寓言与缺席的因果倒置](../the-receptionist-parable-and-the-causal-inversion-of-absence/)所展示的，行动者惯于将私密的心理投射误认为客观的结构现实。将这一内部心智渲染直接等同于另一个心智的异质内部体验，抹平了观察者所驻留的意象与他者自身递归之间的构成性间距，植入了一种虚假的确信，并为系统性的扭曲铺平了道路。正如[自由意志的自否自由](../the-freedom-of-will-to-deny-itself/)所剖析的，观察者固然可以在自身内部将意识建模为无作者的自动机，却无法设立一座外部法庭去宣判另一个心智的主权能动性缺席；那种宣称无中介共情的姿态犯下了同样的错误，即企图进驻一个无处落脚的虚构俯瞰视点。
 
@@ -36,7 +36,7 @@ Converting a precarious attempt to infer into a settled capacity to understand c
 graph TD
     subgraph S_Inference ["有限推断的认知根基"]
         direction TB
-        INF1["离散的心智<br/>鲜活体验仅在自身递归中登记"] --> INF2["稀疏的外部痕迹<br/>生成受情境约束的可错推断"]
+        INF1["离散的心智<br/>鲜活体验仅在自身递归中登记"] --> INF2["稀疏的外部痕迹<br/>心智据此做出受情境约束的可错推断"]
     end
     subgraph S_Reversal ["预设能力的本体倒错"]
         direction TB
@@ -44,7 +44,7 @@ graph TD
     end
     subgraph S_Imposition ["道德强加与自毁义务"]
         direction TB
-        IMP1["道德化的期待<br/>场域规范要求具备无中介的共情洞察"] -->|"被采纳为约束性前提"| IMP2["双向抹除个体性<br/>闭环中的自我献祭与客体扁平化"]
+        IMP1["道德化的期待<br/>说话者要求具备无中介的共情洞察"] -->|"被采纳为约束性前提"| IMP2["双向抹除个体性<br/>闭环中的自我献祭与客体扁平化"]
     end
     INF2 -->|"被表述为既得能力"| REV1
     REV2 -->|"将洞察转化为道德要求"| IMP1
@@ -65,7 +65,7 @@ Once this bounded inference is reified into a possessed ability, it is elevated 
 graph TD
     subgraph S_Inference ["Epistemic Ground of Finite Inference"]
         direction TB
-        INF1["Discrete Mind<br/>Lived experience registers within own recursion"] --> INF2["Sparse External Traces<br/>Generates fallible context-bound inferences"]
+        INF1["Discrete Mind<br/>Lived experience registers within own recursion"] --> INF2["Sparse External Traces<br/>Mind draws fallible context-bound inferences"]
     end
     subgraph S_Reversal ["Ontological Inversion of Presumed Ability"]
         direction TB
@@ -73,7 +73,7 @@ graph TD
     end
     subgraph S_Imposition ["Moral Imposition and Suicidal Obligation"]
         direction TB
-        IMP1["Moralized Expectation<br/>Field norm demands unmediated empathic insight"] -->|"Adopted as binding premise"| IMP2["Mutual Erasure of Individuality<br/>Self-sacrifice and object flattening in closed loop"]
+        IMP1["Moralized Expectation<br/>Speakers demand unmediated empathic insight"] -->|"Adopted as binding premise"| IMP2["Mutual Erasure of Individuality<br/>Self-sacrifice and object flattening in closed loop"]
     end
     INF2 -->|"Framed as possessed ability"| REV1
     REV2 -->|"Converts insight to moral demand"| IMP1
@@ -104,9 +104,9 @@ This transposition from fallible hypothesis to moral imperative transforms benev
 
 When confronted with the destructive outcomes of untethered empathy, commentators frequently fall back on the comforting slogan of establishing healthy boundaries. Yet a boundary is not an objective calibration dial upon which universal consensus can be mechanically reached. Within living systems bounded by physical friction, tracing a boundary is an inherently exclusionary decision. When attention, material energy, and defensive resources are strictly finite, drawing a line mandates an explicit hierarchy: whose survival, whose security, and whose stability take precedence when resources run thin.
 
-当理解另一个心智的尝试牢固锚定在第一人称的自卫与具身自身利益之上时——这并非以损人为代价的攫取，而是行动主体为了在摩擦中穿行、预判危险并维系自身结构完整所展开的认知探测——它便是一项清醒而不可或缺的心智工具。一旦理解被抬升到自卫与生存利益之上，它便在那一刻滑向了自杀。通俗文化对共情的拔高，惯常要求行动者解除内部的安全警报、压制自我保全信号，并将外部状态置于自身系统存续之前。由此观之，所谓自杀式共情并非边界刻度盘安放失当所导致的偶然误用，而是共情在脱离自卫锚点后的必然形态。被通俗道德化了的共情，在定义上就是自杀性的。
+当理解另一个心智的尝试牢固锚定在第一人称的自卫与具身自身利益之上时——这并非以损人为代价的攫取，而是行动主体为了在摩擦中穿行、预判危险并维系自身结构完整所展开的认知探测——它便是一项清醒而不可或缺的心智工具。一旦理解被抬升到自卫与生存利益之上，它便在那一刻滑向了自杀。在通俗文化中拔高共情的人，惯常要求行动者解除内部的安全警报、压制自我保全信号，并将外部状态置于自身系统存续之前。由此观之，所谓自杀式共情并非边界刻度盘安放失当所导致的偶然误用，而是共情在脱离自卫锚点后的必然形态。被通俗道德化了的共情，在定义上就是自杀性的。
 
-When the attempt to understand another Mind is firmly anchored in first-person self-defense and embodied self-interest—not extraction at another's expense, but a cognitive probe for navigating friction, anticipating hazards, and maintaining structural integrity—it functions as a lucid and indispensable mental instrument. It becomes suicidal the moment understanding is elevated above self-defense and survival interests. The cultural elevation of empathy routinely demands that agents disarm their internal security alarms, suppress self-preservation signals, and prioritize external states over their own systemic viability. In this light, suicidal empathy is not an accidental misapplication resulting from a misplaced boundary dial; it is what empathy becomes when untethered from self-defense. Empathy as popularly moralized is definitionally suicidal.
+When the attempt to understand another Mind is firmly anchored in first-person self-defense and embodied self-interest—not extraction at another's expense, but a cognitive probe for navigating friction, anticipating hazards, and maintaining structural integrity—it functions as a lucid and indispensable mental instrument. It becomes suicidal the moment understanding is elevated above self-defense and survival interests. Those who elevate empathy in popular culture routinely demand that agents disarm their internal security alarms, suppress self-preservation signals, and prioritize external states over their own systemic viability. In this light, suicidal empathy is not an accidental misapplication resulting from a misplaced boundary dial; it is what empathy becomes when untethered from self-defense. Empathy as popularly moralized is definitionally suicidal.
 
 围绕自杀式共情所爆发的激烈文化撕裂，并非源于某一方偶然忘记了适用边界，而是折射出各方在等级与优先序上不可调和的冲突。那些坚称只需加上边界就能轻松净化共情的人，不过是在用技术官僚的修辞掩盖对生命与忠诚所做出的残酷排序。正如[权力的镜像握手](../the-mirror-handshake-of-power/)与[契约的因果倒置](../the-causal-inversion-of-partnership/)所探讨的，系统结构的完整性建立在正视摩擦与承担不可让渡的后果之上，而非沉溺于无摩擦的道德幻想。边界的划定同样无法外包给预先写就的章程或外化的痕迹架构：正如[你的代码库即是记忆](../your-codebase-is-memory/)所确立的，外化记忆仅仅保存着过往区分所沉淀的痕迹，而在实时负荷下裁定哪道边界生效，始终是掌舵边缘不可代庖的决断。主权心智会卸下无中介理解的伪装，坦然承认自身对他者的把握不过是受情境约束的假说，并为有限承载力所迫使做出的排他性排序承担责任。唯有剥除共情的神圣豁免权，善意才能作为一项清醒、有界的抉择发挥作用，而非沦为集体自焚的器械。
 
