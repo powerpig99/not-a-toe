@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-29T08:14:12.280Z",
+    "generated_at": "2026-12-29T09:01:33.508Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -380,6 +380,7 @@
       "content/posts/the-ledger-of-the-unencountered.md": "acbded4a4dd5",
       "content/posts/the-limitation-is-doing-work.md": "b56857be2204",
       "content/posts/the-living-context.md": "0ca8411e4f09",
+      "content/posts/the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual.md": "e458507785b8",
       "content/posts/the-local-shield-and-the-residual-lag.md": "b33c687e8d6e",
       "content/posts/the-local-trap-of-technological-change.md": "f3a5b6b94b3c",
       "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "7f5fbe6fa6ec",
@@ -539,7 +540,7 @@
       "content/book/collective-and-ideology.md": "45767d3387a1",
       "content/book/consciousness.md": "876342fdae10",
       "content/book/economics.md": "069c09d7e96d",
-      "content/book/index-of-premises.md": "49ca5f4426b9",
+      "content/book/index-of-premises.md": "013925c21064",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "089e1ea56a3d",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -549,7 +550,7 @@
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "dfd1b1426dfa",
       "content/book/morality.md": "dd4bb4334ba2",
-      "content/book/physics.md": "aa5362129825",
+      "content/book/physics.md": "6ae30d09651e",
       "content/book/preface.md": "09791dd76ace",
       "content/book/relations-and-empathy.md": "18a81c926a96",
       "content/book/self-image-and-projection.md": "9bf6870d51fe",
@@ -559,16 +560,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 525,
-      "edges": 17054,
-      "unique_directed": 8398,
+      "posts": 526,
+      "edges": 17088,
+      "unique_directed": 8415,
       "missing_targets": 0,
-      "one_way": 2150,
+      "one_way": 2167,
       "isolated": 0,
-      "posts_with_outbound": 525,
+      "posts_with_outbound": 526,
       "book_pages": 24,
-      "book_edges": 2144,
-      "posts_reached_by_book": 525
+      "book_edges": 2151,
+      "posts_reached_by_book": 526
     }
   },
   "hubs_in": [
@@ -586,7 +587,7 @@
     },
     {
       "slug": "openness-is-consistency",
-      "in_degree": 117
+      "in_degree": 118
     },
     {
       "slug": "intelligence-belongs-only-to-the-mind",
@@ -1616,7 +1617,7 @@
       "path": "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md",
       "title": "隔离理想化的边界与不可闭合的开放 / Boundary of the Isolation Idealization and the Non-Closable Open",
       "hash": "874bb2db3d7b",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 13,
       "links_out": [
         "the-open-question-is-determinisms-demand",
@@ -1776,7 +1777,7 @@
       "path": "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md",
       "title": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere",
       "hash": "7808383577a9",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 24,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
@@ -2986,7 +2987,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "a32335ce0512",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 18,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3601,7 +3602,7 @@
       "path": "content/posts/failure-as-information.md",
       "title": "失败即信息 / Failure as Information",
       "hash": "57a1683209b5",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 14,
       "links_out": [
         "hardness-is-not-inherent-in-the-action",
@@ -3718,7 +3719,7 @@
       "path": "content/posts/first-person-priority-and-inseparable-causality.md",
       "title": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality",
       "hash": "26facc3bfabd",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 17,
       "links_out": [
         "the-functionalism-no-functionalist-can-hold",
@@ -5201,7 +5202,7 @@
       "path": "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md",
       "title": "物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception",
       "hash": "2c2715c7edc2",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 11,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -6173,7 +6174,7 @@
       "path": "content/posts/openness-is-consistency.md",
       "title": "开放即一致 / Openness Is Consistency",
       "hash": "ef8cf9004ad6",
-      "in_degree": 117,
+      "in_degree": 118,
       "out_degree": 90,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -8172,7 +8173,7 @@
       "path": "content/posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity.md",
       "title": "地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity",
       "hash": "7991458f56c5",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 19,
       "links_out": [
         "how-belief-actually-changes",
@@ -8354,7 +8355,7 @@
       "path": "content/posts/the-black-and-white-sample-frame-and-the-extrapolated-universe.md",
       "title": "黑白采样帧与外推宇宙 / The Black-and-White Sample Frame and the Extrapolated Universe",
       "hash": "4c6bdd13ab7b",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 9,
       "links_out": [
         "the-twin-paradox-and-the-hidden-observer",
@@ -8475,7 +8476,7 @@
       "path": "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md",
       "title": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality",
       "hash": "3537e796ecc4",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 18,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -8555,7 +8556,7 @@
       "path": "content/posts/the-boundary-of-the-frame.md",
       "title": "框架的边界 / The Boundary of the Frame",
       "hash": "60e0633745c9",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 24,
       "links_out": [
         "what-information-is",
@@ -8929,7 +8930,7 @@
       "path": "content/posts/the-closed-n-and-the-open-reality.md",
       "title": "闭合的N与开放的现实 / The Closed N and the Open Reality",
       "hash": "93e6b5688da5",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 11,
       "links_out": [
         "the-category-error-of-better",
@@ -11246,6 +11247,35 @@
       ]
     },
     {
+      "id": "post:the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "kind": "post",
+      "slug": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "path": "content/posts/the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual.md",
+      "title": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual",
+      "hash": "e458507785b8",
+      "in_degree": 0,
+      "out_degree": 17,
+      "links_out": [
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
+        "the-velocity-of-visibility",
+        "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+        "first-person-priority-and-inseparable-causality",
+        "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+        "the-twin-paradox-and-the-hidden-observer",
+        "the-boundary-of-the-frame",
+        "the-walking-tangent-and-the-stumbling-sphere",
+        "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+        "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+        "the-map-after-the-territory",
+        "the-closed-n-and-the-open-reality",
+        "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+        "failure-as-information",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+        "openness-is-consistency"
+      ]
+    },
+    {
       "id": "post:the-local-shield-and-the-residual-lag",
       "kind": "post",
       "slug": "the-local-shield-and-the-residual-lag",
@@ -11411,7 +11441,7 @@
       "path": "content/posts/the-map-after-the-territory.md",
       "title": "行路之后的地图 / The Map After the Territory",
       "hash": "75f02b269267",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 6,
       "links_out": [
         "cheng-gong-xue",
@@ -13354,7 +13384,7 @@
       "path": "content/posts/the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality.md",
       "title": "“物理学才是定律”的障眼法 / The Sleight of Hand in \"Physics Is the Law\"",
       "hash": "3323b5f7505c",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 22,
       "links_out": [
         "the-dilution-of-the-causal-loop-and-the-misallocation-of-agency",
@@ -13805,7 +13835,7 @@
       "path": "content/posts/the-twin-paradox-and-the-hidden-observer.md",
       "title": "双生子佯谬与隐秘观察者 / The Twin Paradox and the Hidden Observer",
       "hash": "dcbc9d7d2c53",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 16,
       "links_out": [
         "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
@@ -14130,7 +14160,7 @@
       "path": "content/posts/the-velocity-of-visibility.md",
       "title": "可见性的速度差 / The Velocity of Visibility",
       "hash": "866e922e6557",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 11,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -14153,7 +14183,7 @@
       "path": "content/posts/the-walking-tangent-and-the-stumbling-sphere.md",
       "title": "切平面的行者与完美球面的踩空者 / The Walking Tangent and the Stumbling Sphere",
       "hash": "1e36e9336123",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 10,
       "links_out": [
         "lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun",
@@ -88363,6 +88393,210 @@
       "label": "Your Codebase Is Memory"
     },
     {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-velocity-of-visibility",
+      "rel": "points_to",
+      "label": "可见性的速度差"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+      "rel": "points_to",
+      "label": "黑白采样帧与外推宇宙"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-velocity-of-visibility",
+      "rel": "points_to",
+      "label": "The Velocity of Visibility"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-black-and-white-sample-frame-and-the-extrapolated-universe",
+      "rel": "points_to",
+      "label": "The Black-and-White Sample Frame and the Extrapolated Universe"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "因果的自反性与物理的无源假定"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "Causality is Irreducible; The Physical is a View from Nowhere"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-twin-paradox-and-the-hidden-observer",
+      "rel": "points_to",
+      "label": "双生子佯谬与隐秘观察者"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-boundary-of-the-frame",
+      "rel": "points_to",
+      "label": "框架的边界"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-twin-paradox-and-the-hidden-observer",
+      "rel": "points_to",
+      "label": "The Twin Paradox and the Hidden Observer"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-boundary-of-the-frame",
+      "rel": "points_to",
+      "label": "The Boundary of the Frame"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-walking-tangent-and-the-stumbling-sphere",
+      "rel": "points_to",
+      "label": "切平面的行者与完美球面的踩空者"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-walking-tangent-and-the-stumbling-sphere",
+      "rel": "points_to",
+      "label": "The Walking Tangent and the Stumbling Sphere"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+      "rel": "points_to",
+      "label": "隔离理想化的边界与不可闭合的开放"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "决定论的自我解释边界与开放潜在"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "boundary-of-the-isolation-idealization-and-the-non-closable-open",
+      "rel": "points_to",
+      "label": "Boundary of the Isolation Idealization and the Non-Closable Open"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+      "rel": "points_to",
+      "label": "The Boundary of Deterministic Self-Explanation and Open Potentiality"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-map-after-the-territory",
+      "rel": "points_to",
+      "label": "行路之后的地图"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-map-after-the-territory",
+      "rel": "points_to",
+      "label": "The Map After the Territory"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-closed-n-and-the-open-reality",
+      "rel": "points_to",
+      "label": "闭合的N与开放的现实"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-closed-n-and-the-open-reality",
+      "rel": "points_to",
+      "label": "The Closed N and the Open Reality"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+      "rel": "points_to",
+      "label": "“物理学才是定律”的障眼法"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "failure-as-information",
+      "rel": "points_to",
+      "label": "失败即信息"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-sleight-of-hand-in-physics-is-the-law-and-the-friction-of-reality",
+      "rel": "points_to",
+      "label": "The Sleight of Hand in \"Physics Is the Law\""
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "failure-as-information",
+      "rel": "points_to",
+      "label": "Failure as Information"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "开放即一致"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
+    },
+    {
+      "from": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+      "to": "openness-is-consistency",
+      "rel": "points_to",
+      "label": "Openness Is Consistency"
+    },
+    {
       "from": "the-local-shield-and-the-residual-lag",
       "to": "the-invisible-first-move",
       "rel": "points_to",
@@ -117825,8 +118059,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "49ca5f4426b9",
-        "out_degree": 525
+        "hash": "013925c21064",
+        "out_degree": 526
       },
       {
         "id": "book:intelligence",
@@ -117915,8 +118149,8 @@
         "slug": "physics",
         "path": "content/book/physics.md",
         "title": "物理即定律的迷思 / The Myth of Physics Is the Law",
-        "hash": "aa5362129825",
-        "out_degree": 25
+        "hash": "6ae30d09651e",
+        "out_degree": 26
       },
       {
         "id": "book:preface",
@@ -119314,6 +119548,12 @@
         "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
         "rel": "collects",
         "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+        "rel": "collects",
+        "label": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual"
       },
       {
         "from": "book:index-of-premises",
@@ -121405,6 +121645,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+        "rel": "collects",
+        "label": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-invisible-first-move",
         "rel": "collects",
         "label": "看不见的第一步 / The Invisible First Move"
@@ -121558,6 +121804,12 @@
         "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
         "rel": "collects",
         "label": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+        "rel": "collects",
+        "label": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual"
       },
       {
         "from": "book:index-of-premises",
@@ -125899,6 +126151,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+        "rel": "collects",
+        "label": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-irreducible-prior-of-decision-and-consequence",
         "rel": "collects",
         "label": "决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence"
@@ -128586,6 +128844,18 @@
         "label": "较少恐惧的区分与后来地位的叙事倒置 / Reduced Fear of Distinction and the Narrative Inversion of Later Status"
       },
       {
+        "from": "book:index-of-premises",
+        "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+        "rel": "collects",
+        "label": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
+        "rel": "collects",
+        "label": "决定论的自我解释边界与开放潜在 / The Boundary of Deterministic Self-Explanation and Open Potentiality"
+      },
+      {
         "from": "book:intelligence",
         "to": "hassabis-einstein-test",
         "rel": "collects",
@@ -129940,6 +130210,12 @@
         "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
         "rel": "collects",
         "label": "物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception"
+      },
+      {
+        "from": "book:physics",
+        "to": "the-local-model-of-light-speed-and-the-opening-of-the-irreducible-residual",
+        "rel": "collects",
+        "label": "光速的局部模型与不可约残余的开放 / The Local Model of Light Speed and the Opening of the Irreducible Residual"
       },
       {
         "from": "book:preface",
