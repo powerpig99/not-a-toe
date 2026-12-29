@@ -289,6 +289,264 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
             self.assertEqual(v3, "HOLD")
             self.assertEqual(d3["unexpected_dirty"], ["content/posts/p1.md"])
 
+    def test_post_sweep_diff_targets_includes_midwave_origin_refinements(self) -> None:
+        # Round 1 includes origin_slugs + wave_deltas (deduplicated), even if wave_deltas is empty
+        self.assertEqual(
+            SW.compute_post_sweep_diff_targets(["origin-n"], ["delta-a", "origin-n", "delta-b"], [], incremental=False),
+            ["origin-n", "delta-a", "delta-b"],
+        )
+        self.assertEqual(
+            SW.compute_post_sweep_diff_targets(["origin-n"], [], [], incremental=False),
+            ["origin-n"],
+        )
+        # Incremental round r >= 2 stays strictly scoped to prev_round_deltas
+        self.assertEqual(
+            SW.compute_post_sweep_diff_targets(["origin-n"], ["delta-a"], ["sp-1", "sp-2"], incremental=True),
+            ["sp-1", "sp-2"],
+        )
+
+        # End-to-end git diff check: untouched origin emits zero hunks; refined origin emits its hunk
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.email", "test@example.com"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.name", "Test"], cwd=root, check=True)
+            posts = root / "content" / "posts"
+            posts.mkdir(parents=True)
+            (posts / "origin-n.md").write_text("# Origin\n\nOld origin sentence.\n", encoding="utf-8")
+            (posts / "delta-a.md").write_text("# Delta A\n\nOld A.\n", encoding="utf-8")
+            subprocess.run(["git", "add", "."], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-q", "-m", "base"], cwd=root, check=True)
+            base_sha = subprocess.run(
+                ["git", "rev-parse", "--short", "HEAD"], cwd=root, capture_output=True, text=True, check=True
+            ).stdout.strip()
+
+            (posts / "delta-a.md").write_text("# Delta A\n\nNew A.\n", encoding="utf-8")
+            subprocess.run(["git", "add", "."], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-q", "-m", "l1"], cwd=root, check=True)
+
+            targets = SW.compute_post_sweep_diff_targets(["origin-n"], ["delta-a"], [], incremental=False)
+            diff1 = subprocess.run(
+                ["git", "diff", "-U0", base_sha, "HEAD", "--", *[f"content/posts/{s}.md" for s in targets]],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                check=True,
+            ).stdout
+            self.assertIn("content/posts/delta-a.md", diff1)
+            self.assertNotIn("content/posts/origin-n.md", diff1)
+
+            # Mid-wave origin refinement (e.g., SURPRISE_HOLD Option 2)
+            (posts / "origin-n.md").write_text("# Origin\n\nRefined origin sentence.\n", encoding="utf-8")
+            subprocess.run(["git", "add", "."], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-q", "-m", "option2"], cwd=root, check=True)
+
+            diff2 = subprocess.run(
+                ["git", "diff", "-U0", base_sha, "HEAD", "--", *[f"content/posts/{s}.md" for s in targets]],
+                cwd=root,
+                capture_output=True,
+                text=True,
+                check=True,
+            ).stdout
+            self.assertIn("content/posts/delta-a.md", diff2)
+            self.assertIn("content/posts/origin-n.md", diff2)
+            self.assertIn("+Refined origin sentence.", diff2)
+
+    def test_execute_layer_ripple_resume_full_layer_count_and_consecutive_surprise(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "docs" / "charters").mkdir(parents=True)
+            for role in ("drafter", "translator", "recap"):
+                (root / "docs" / "charters" / f"{role}.md").write_text(f"# {role}\n", encoding="utf-8")
+            types_map = {
+                role: f"{role}-{SW.sha256_file(root / 'docs' / 'charters' / f'{role}.md')[:8]}"
+                for role in ("drafter", "translator", "recap")
+            }
+
+            (root / "work").mkdir(parents=True)
+            l1_items = [
+                f"- [x] `l1-done-{i}` (Prior: `origin-n@aaaa1111`) (NO_DELTA)"
+                for i in range(18)
+            ] + ["- [ ] `l1-last` (Prior: `origin-n@aaaa1111`)"]
+            (root / "work" / "wave.md").write_text(
+                "# Sleep Consolidation Wave\n\n"
+                "- N: origin-n@aaaa1111\n"
+                "- Status: /sleep in progress\n\n"
+                "## L1 (19)\n"
+                + "\n".join(l1_items)
+                + "\n\n## Visited (20)\n- `origin-n`\n",
+                encoding="utf-8",
+            )
+
+            next_six = [f"l2-{i}" for i in range(6)]
+            graph_data = {
+                "nodes": [
+                    {"kind": "post", "slug": s, "out_degree": 1, "in_degree": 1, "links_out": []}
+                    for s in (["origin-n", "l1-last"] + next_six)
+                ],
+                "edges": [],
+            }
+            (root / "docs" / "posts.graph.json").write_text(SW.json.dumps(graph_data), encoding="utf-8")
+
+            # Capture detect_convergence_surprise calls and avoid real subprocess/LLM calls
+            seen_cur_counts: list[int] = []
+            orig_detect = SW.detect_convergence_surprise
+            orig_root = SW.ROOT
+            orig_parallel = getattr(SW, "parallel", None)
+            orig_phase = getattr(SW, "phase", None)
+            orig_log = getattr(SW, "log", None)
+            orig_safe_run = SW.safe_run_sleep_node
+            orig_stage3 = SW.run_layer_stage3
+            orig_run_cmd = SW.run_cmd
+            orig_agent = getattr(SW, "agent", None)
+
+            def spy_detect(next_nodes, **kwargs):
+                seen_cur_counts.append(kwargs["cur_node_count"])
+                return orig_detect(next_nodes, **kwargs)
+
+            async def fake_parallel(items, fn):
+                return [await fn(it) for it in items]
+
+            async def fake_run_cmd(cmd, **kwargs):
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+            async def fake_safe_run(node, sem, **kwargs):
+                if node["slug"] == "l1-last":
+                    return {
+                        "slug": "l1-last",
+                        "state": "DONE",
+                        "verdict": "DELTA (propagates)",
+                        "priors": ["origin-n@aaaa1111"],
+                        "restater_slugs": next_six,
+                        "restater_entries": [{"slug": s, "loc": f"{s}:1", "lines": [1], "is_new_claim": False} for s in next_six],
+                        "repairs": 0,
+                        "repair_notes": [],
+                    }
+                return {"slug": node["slug"], "state": "DONE", "verdict": "NO_DELTA", "restater_slugs": [], "repairs": 0, "repair_notes": []}
+
+            async def fake_stage3(layer_label, origins, completed_nodes, hold_nodes, failed_nodes):
+                delta_nodes = [r for r in completed_nodes if r["verdict"] != "NO_DELTA"]
+                return {
+                    "layer": layer_label,
+                    "delta_slugs": [r["slug"] for r in delta_nodes],
+                    "no_delta_slugs": [r["slug"] for r in completed_nodes if r["verdict"] == "NO_DELTA"],
+                    "propagating": [
+                        {
+                            "slug": r["slug"],
+                            "commit_sha": "bbbb2222",
+                            "priors": r.get("priors", []),
+                            "restater_slugs": r.get("restater_slugs", []),
+                            "restater_entries": r.get("restater_entries"),
+                            "propagates_core": False,
+                        }
+                        for r in delta_nodes
+                    ],
+                    "same_layer_deltas": {},
+                    "commit": "bbbb2222" if delta_nodes else "none",
+                    "deploy_run": None,
+                    "problems": [],
+                }
+
+            agent_calls = 0
+
+            async def fake_agent(**kwargs):
+                nonlocal agent_calls
+                agent_calls += 1
+                return {"verdict": "PROCEED", "log": "work/_logs/x.md", "summary": "ok"}
+
+            try:
+                SW.ROOT = root
+                SW.detect_convergence_surprise = spy_detect
+                SW.parallel = fake_parallel
+                SW.phase = lambda msg: None
+                SW.log = lambda msg: None
+                SW.safe_run_sleep_node = fake_safe_run
+                SW.run_layer_stage3 = fake_stage3
+                SW.run_cmd = fake_run_cmd
+                SW.agent = fake_agent
+
+                # Case 1: Mid-layer resume of 1 remaining node in 19-node L1 -> 6 nodes in L2
+                # Must pass cur_node_count=19 (not 1), so 19 -> 6 damps cleanly with ZERO surprises!
+                ev_list: list[dict] = []
+                halt, _, _, shold = asyncio.run(
+                    SW.execute_layer_ripple(
+                        "L1",
+                        [{"slug": "l1-last", "priors": ["origin-n@aaaa1111"]}],
+                        origins=[("origin-n", "aaaa1111")],
+                        evaluated={("l1-last", "origin-n@aaaa1111")},
+                        visited_sleep={"origin-n", "l1-last"},
+                        slug_eval_counts={},
+                        prior_layer_of_slug={},
+                        prior_commit_layer={},
+                        latest_commit_of_slug={"origin-n": "aaaa1111"},
+                        wave_deltas=[],
+                        wave_no_deltas=[],
+                        layers_summary=[],
+                        problems=[],
+                        surprise_evaluations=ev_list,
+                        concurrency_override=2,
+                        drafter_type=types_map["drafter"],
+                        translator_type=types_map["translator"],
+                        recap_type=types_map["recap"],
+                        agent_model="inherit",
+                        initial_hop=1,
+                    )
+                )
+                self.assertIsNone(halt)
+                self.assertIsNone(shold)
+                self.assertEqual(seen_cur_counts, [19])
+                self.assertEqual(ev_list, [])
+                self.assertEqual(agent_calls, 0)
+
+                # Case 2: Resume carrying initial_consecutive_surprises=1 escalates directly to SURPRISE_HOLD
+                # on a 2nd consecutive surprise (here hop=4 extended_chain_depth) without calling agent()
+                ev_list2: list[dict] = []
+                halt2, _, _, shold2 = asyncio.run(
+                    SW.execute_layer_ripple(
+                        "L3",
+                        [{"slug": "l1-last", "priors": ["origin-n@aaaa1111"]}],
+                        origins=[("origin-n", "aaaa1111")],
+                        evaluated=set(),
+                        visited_sleep={"origin-n", "l1-last"},
+                        slug_eval_counts={},
+                        prior_layer_of_slug={},
+                        prior_commit_layer={},
+                        latest_commit_of_slug={"origin-n": "aaaa1111"},
+                        wave_deltas=[],
+                        wave_no_deltas=[],
+                        layers_summary=[],
+                        problems=[],
+                        surprise_evaluations=ev_list2,
+                        concurrency_override=2,
+                        drafter_type=types_map["drafter"],
+                        translator_type=types_map["translator"],
+                        recap_type=types_map["recap"],
+                        agent_model="inherit",
+                        initial_hop=3,
+                        initial_consecutive_surprises=1,
+                        initial_last_surprise_log="work/_logs/sleep-origin-n-surprise-l3.md",
+                    )
+                )
+                self.assertEqual(halt2, "SURPRISE_HOLD")
+                self.assertIsNotNone(shold2)
+                self.assertEqual(shold2["reason"], "consecutive_unresolved_surprise")
+                self.assertEqual(shold2["previous_surprise_log"], "work/_logs/sleep-origin-n-surprise-l3.md")
+                self.assertEqual(agent_calls, 0)
+            finally:
+                SW.ROOT = orig_root
+                SW.detect_convergence_surprise = orig_detect
+                if orig_parallel is not None:
+                    SW.parallel = orig_parallel
+                if orig_phase is not None:
+                    SW.phase = orig_phase
+                if orig_log is not None:
+                    SW.log = orig_log
+                SW.safe_run_sleep_node = orig_safe_run
+                SW.run_layer_stage3 = orig_stage3
+                SW.run_cmd = orig_run_cmd
+                if orig_agent is not None:
+                    SW.agent = orig_agent
+
 
 if __name__ == "__main__":
     unittest.main()

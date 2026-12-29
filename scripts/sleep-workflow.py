@@ -1526,6 +1526,18 @@ def detect_convergence_surprise(
     }
 
 
+def compute_post_sweep_diff_targets(
+    origin_slugs: list[str],
+    wave_deltas: list[str],
+    prev_round_deltas: list[str],
+    *,
+    incremental: bool,
+) -> list[str]:
+    """Return ordered post slugs for `work/_post-wave-sweep/moved.md` (`origin_slugs + wave_deltas` in r1)."""
+    raw = prev_round_deltas if incremental else (origin_slugs + wave_deltas)
+    return list(dict.fromkeys(raw))
+
+
 def retire_carry_over_after_l1(*, root: Path = ROOT) -> bool:
     """Archive `work/carry-over.md` into `work/_plan-consolidation/carry-over-consumed.md` after L1 settles."""
     src = root / "work" / "carry-over.md"
@@ -2130,7 +2142,7 @@ def build_post_sweep_prompt(
     else:
         priors_line = f"- Active Priors: origins `{origin_str}` and wave `DELTA` posts: {deltas_str}\n"
         iface_desc = "unvisited inbound interfaces into origins and wave `DELTA` posts"
-        moved_desc = "git diff of shipped wave `DELTA` edits"
+        moved_desc = "git diff of shipped wave `DELTA` and any mid-wave origin edits"
         scope_line = ""
     return (
         f"Stage 1 `/sleep` Post-Wave Cross-Link Sweep (`_post-wave-sweep`, round {round_num}) in `{ROOT}`.\n"
@@ -3236,6 +3248,8 @@ async def execute_layer_ripple(
     recap_type: str,
     agent_model: str,
     initial_hop: int = 1,
+    initial_consecutive_surprises: int = 0,
+    initial_last_surprise_log: str | None = None,
     extended_hop_cue: int = SURPRISE_EXTENDED_HOP,
     ignore_convergence_gate: bool = False,
     round_deltas: list[str] | None = None,
@@ -3244,8 +3258,8 @@ async def execute_layer_ripple(
     cur_label = initial_label
     cur_nodes = initial_nodes
     cur_hop = max(1, initial_hop)
-    consecutive_surprises = 0
-    last_surprise_log: str | None = None
+    consecutive_surprises = max(0, initial_consecutive_surprises)
+    last_surprise_log: str | None = initial_last_surprise_log
     origin_slugs = [slug for slug, _ in origins]
     primary_origin = origin_slugs[0]
 
@@ -3323,8 +3337,10 @@ async def execute_layer_ripple(
         propagating_all = list(s3["propagating"])
         prop_seen = {p["slug"] for p in propagating_all}
         same_layer_deltas = dict(s3.get("same_layer_deltas") or {})
+        cur_layer_total = len(cur_nodes)
         for lyr in parse_sleep_layers_from_wave((ROOT / "work" / "wave.md").read_text(encoding="utf-8")):
             if lyr["label"] == cur_label:
+                cur_layer_total = max(len(lyr["items"]), len(cur_nodes))
                 for it in lyr["items"]:
                     if it["checked"] and it["delta_sha"]:
                         same_layer_deltas.setdefault(
@@ -3389,7 +3405,7 @@ async def execute_layer_ripple(
             surprise = detect_convergence_surprise(
                 next_nodes,
                 cur_label=cur_label,
-                cur_node_count=len(cur_nodes),
+                cur_node_count=cur_layer_total,
                 next_label=next_label,
                 next_hop=next_hop,
                 origin_slugs=origin_slugs,
@@ -3728,6 +3744,8 @@ async def main() -> dict:
 
     # If the last existing layer finished completely with DELTA (propagates) before a pause, expand Lk now
     halt_reason: str | None = None
+    resume_consecutive_surprises = 0
+    resume_last_surprise_log: str | None = None
     if pending_layer is None and existing_layers and not is_wave_item_checked(wave_text, "_post-wave-sweep"):
         last_lyr = existing_layers[-1]
         if all(it["checked"] or it["hold"] for it in last_lyr["items"]):
@@ -3808,6 +3826,8 @@ async def main() -> dict:
                                 surprise_hold = ev_detail
                                 proceed_resume = False
                             else:
+                                resume_consecutive_surprises = 1
+                                resume_last_surprise_log = ev_detail.get("log")
                                 log(f"Convergence surprise (resume) before {next_label}: PROCEED ({ev_detail.get('summary', '')})")
                     if proceed_resume:
                         append_layer_section(next_label, next_nodes, root=ROOT)
@@ -3843,6 +3863,8 @@ async def main() -> dict:
             recap_type=recap_type,
             agent_model=agent_model,
             initial_hop=ripple_initial_hop,
+            initial_consecutive_surprises=resume_consecutive_surprises,
+            initial_last_surprise_log=resume_last_surprise_log,
             extended_hop_cue=extended_hop_cue,
             ignore_convergence_gate=ignore_convergence_gate,
         )
@@ -3895,9 +3917,15 @@ async def main() -> dict:
         (post_dir / "interfaces.md").write_text(iface_proc.stdout, encoding="utf-8")
 
         diff_base = prev_sweep_head if incremental and prev_sweep_head else wave_base_sha
-        if sweep_deltas:
+        diff_targets = compute_post_sweep_diff_targets(
+            origin_slugs,
+            wave_deltas,
+            prev_round_deltas,
+            incremental=incremental,
+        )
+        if diff_targets:
             diff_proc = await run_cmd(
-                ["git", "diff", "-U0", diff_base, "HEAD", "--", *[f"content/posts/{s}.md" for s in sweep_deltas]],
+                ["git", "diff", "-U0", diff_base, "HEAD", "--", *[f"content/posts/{s}.md" for s in diff_targets]],
                 check=False,
             )
             moved_text = (
