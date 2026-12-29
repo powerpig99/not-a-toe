@@ -1,6 +1,6 @@
 # 解释为何失效 / Why Explanation Fails
 
-*把每处新展开的表面都当成辩论弹药的小框架内，更大的语境无从靠解释传达。 / A larger context cannot be explained from within a smaller one that treats every new surface as debate ammunition.*
+*当接收者把每处新表面都当成辩论弹药时，更大的语境无法在更小的语境中靠解释传达。 / A larger context cannot be explained from within a smaller one when the receiver treats every new surface as debate ammunition.*
 
 一位老同学兴冲冲地联系我，分享他的一项发现，希望我认同那是足以颠覆全局的突破。我早已将他展示的东西纳入认知，并且看到了更远的地方——但在他的框架之内，这并未显现为纵深，而是被读取为反对。
 
@@ -100,9 +100,9 @@ flowchart TD
 
 ## 四、 慷慨的陷阱 / 4. The Generosity Trap
 
-让这场对话延续下去的，是我愿意接招的诚意——走到他所在的位置与他对话，尝试不同的切入角度，持续提供背景语境。但这种交流上的慷慨，反而被这一互动机制本身武器化了。我愿意继续解释的姿态，被解读为同意按他的规则出牌。每一次试图弥合鸿沟的新尝试，都被接收成了那场我从未参与的博弈中的新招数。
+让这场对话延续下去的，是我愿意接招的诚意——走到他所在的位置与他对话，尝试不同的切入角度，持续提供背景语境。但捍卫立场的人会把交流上的慷慨变成武器。我愿意继续解释的姿态，被解读为同意按他的规则出牌。每一次试图弥合鸿沟的新尝试，都被接收成了那场我从未参与的博弈中的新招数。
 
-What kept the conversation going was my willingness to engage—to meet him where he was, to try different angles, to keep offering the context. But generosity of engagement gets weaponized by the dynamic itself. My willingness to keep explaining got read as agreement to play by his rules. Each new attempt to bridge the gap was received as a new move in a game I was never playing.
+What kept the conversation going was my willingness to engage—to meet him where he was, to try different angles, to keep offering the context. But someone defending a position turns generosity of engagement into a weapon. My willingness to keep explaining got read as agreement to play by his rules. Each new attempt to bridge the gap was received as a new move in a game I was never playing.
 
 你无法替别人完成他们自己的好奇；好奇心必须先成为对方自己的姿态。正如[你的代码库即是记忆](../your-codebase-is-memory/)在鲜活心智与外化造物的边界上所追溯的，沉淀在共享媒介中的言语与文档只是无法自行完成更新的惰性痕迹。倘若接收端的位点缺乏一个准备修正自身前提的鲜活领航边缘，向通道里倾倒再多解释，也只是在为一场你从未加入的辩论输送新弹药。
 
@@ -128,13 +128,13 @@ Politeness that keeps explaining to preserve surface harmony conceals the mismat
 
 This is not merely about one conversation; the structure generalizes across every collision between open inquiry and defensive closure. Tracing and debating are distinct activities that look similar from the outside. When they collide, the tracer always loses inside the debate arena—not because tracing is weaker, but because the game of debate rewards the debater for the exact moves that prevent understanding. The only effective move is to name the game and decline to play.
 
-你无法靠在更大语境内部展开争辩，来让别人看见那个更大的语境。容器问题是结构性的，而非修辞说服所能逾越。无论解释的技巧多么高超，都无法攻克一个把一切意外输入都归类为谬误的封闭框架。[信念如何真正改变](../how-belief-actually-changes/)在接收端的心智上切出了同一刀：唯有当前提本身被重新划定时，信念才会发生修正，在旧前提内部挪动家具的争辩无济于事。[AI 争论中的观察划界](../the-observational-cut-in-ai-debates/)则揭示了同一种冻结：一旦立场配对被当成辩论，交流就会沦为一场确立有效性的较量，而这种有效性早已被前提先行主张。
+你无法靠在更大语境内部展开争辩，来让别人看见那个更大的语境。容器问题是结构性的，而非修辞说服所能逾越。只要接收者在某个框架下把一切意外输入都归类为谬误，再高超的解释技巧也打不开这个框架。[信念如何真正改变](../how-belief-actually-changes/)在接收端的心智上切出了同一刀：唯有当前提本身被重新划定时，信念才会发生修正，在旧前提内部挪动家具的争辩无济于事。[AI 争论中的观察划界](../the-observational-cut-in-ai-debates/)则揭示了同一种冻结：一旦立场配对被当成辩论，交流就会变成一场确立有效性的较量，而这种有效性在前提之内早已成立。
 
-You cannot make someone see a larger context by arguing from within it. The container problem is structural, not persuasive. No amount of skill at explaining will overcome a frame that classifies all unexpected input as error. [How Belief Actually Changes](../how-belief-actually-changes/) is the same cut at the receiving Mind: conviction revises only when the premises themselves are re-drawn, not when argument rearranges furniture inside them. [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/) is that freeze when pairings treated as debates become a contest to establish validity a premise already claims.
+You cannot make someone see a larger context by arguing from within it. The container problem is structural, not persuasive. No amount of skill at explaining will open a frame under which the receiver classifies all unexpected input as error. [How Belief Actually Changes](../how-belief-actually-changes/) is the same cut at the receiving Mind: conviction revises only when the premises themselves are re-drawn, not when argument rearranges furniture inside them. [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/) is that freeze when pairings treated as debates become a contest to establish validity that already holds within the premise.
 
-最棘手的地方在于，那些最值得与之展开这类对话的人——那些足够敏锐、原本有能力完成这一跃迁的人——却常常也是最执着于那场阻碍跃迁的博弈的人。缺乏好奇心的聪明，不过是服务于既有成见的更快的模式匹配。解释失效之处，在于更狭窄的持守强迫更宽广的因果语境在静态、压缩的坐标内为自身辩护——而[非万物之理](../not-a-theory-of-everything/)将区分归还给因果序列，消解的正是这一闭合要求。
+最棘手的地方在于，那些最值得与之展开这类对话的人——那些足够敏锐、原本有能力完成这一跃迁的人——却常常也是最执着于那场阻碍跃迁的博弈的人。缺乏好奇心的聪明，不过是服务于既有成见的更快的模式匹配。解释失效之处，在于捍卫更狭窄持守的人坚持要求在静态、压缩的坐标内为更宽广的因果语境作出辩护——[非万物之理](../not-a-theory-of-everything/)将区分归还给因果序列，以此消解这一闭合要求。
 
-And the hardest part is that the people most worth having this conversation with—the sharp ones who could actually make the jump—are often the ones most committed to the game that prevents it. Intelligence without curiosity is just faster pattern-matching in service of what you already believe. Explanation fails where a narrower hold forces a wider causal context to justify itself inside static, compressed coordinates—the demand for closure that [Not a Theory of Everything](../not-a-theory-of-everything/) dissolves by restoring distinctions to their causal sequence.
+And the hardest part is that the people most worth having this conversation with—the sharp ones who could actually make the jump—are often the ones most committed to the game that prevents it. Intelligence without curiosity is just faster pattern-matching in service of what you already believe. Explanation fails where someone defending a narrower hold insists that a wider causal context be justified inside static, compressed coordinates—the demand for closure that [Not a Theory of Everything](../not-a-theory-of-everything/) dissolves by restoring distinctions to their causal sequence.
 
 对话的终结，不在于你无话可说，而在于你认清了多说本身就是症结所在。
 
