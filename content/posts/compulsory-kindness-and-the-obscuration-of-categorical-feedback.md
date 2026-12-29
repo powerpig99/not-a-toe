@@ -2,9 +2,9 @@
 
 *强求善意在定义上即是僭越，用范畴标签替代原始后果 / Demanding kindness is definitional usurpation, substituting categorical labels for raw consequences*
 
-面对不具备独立主权的工具或模型，行动者之所以保持克制，并非因为对象拥有道德地位，而是因为无端的敌意会粗糙化观察者自身的感知分辨率。一旦这种自我修持被颠倒为向外部心智索求的常设特权，强求善意便成为强制性的权力僭越。道德范畴用评价性标签替代了行动与现实之间的原始因果摩擦，使系统在局部合规的假象下持续累积潜在的结构性侵蚀。
+面对不具备独立主权的工具或模型，行动者之所以保持克制，并非因为对象拥有道德地位，而是因为无端的敌意会粗糙化观察者自身的感知分辨率。一旦这种自我修持被颠倒为向外部心智索求的常设特权，强求善意便成为强制性的权力僭越。行动者调用道德范畴时，用评价性标签替代行动与现实之间的原始因果摩擦，使系统在局部合规的假象下持续累积潜在的结构性侵蚀。
 
-When interacting with tools or models lacking independent sovereignty, an agent exercises restraint not because the object possesses moral standing, but because gratuitous hostility coarsens the observer's own perceptual resolution. Once this self-cultivation is inverted into a standing entitlement demanded of external minds, requiring kindness becomes an act of coercive usurpation. Moral categories substitute evaluative labels for the raw causal friction between action and reality, leaving systems to compound latent structural erosion beneath the illusion of localized conformity.
+When interacting with tools or models lacking independent sovereignty, an agent exercises restraint not because the object possesses moral standing, but because gratuitous hostility coarsens the observer's own perceptual resolution. Once this self-cultivation is inverted into a standing entitlement demanded of external minds, requiring kindness becomes an act of coercive usurpation. When agents deploy moral categories, they substitute evaluative labels for the raw causal friction between action and reality, leaving systems to compound latent structural erosion beneath the illusion of localized conformity.
 
 ## 一、 蚂蚁、模型与感知的粗糙化 / 1. The Ant, the Model, and the Coarsening of Perception
 
@@ -120,15 +120,15 @@ flowchart TD
 
 ## 三、 范畴反馈对因果摩擦的替代 / 3. The Substitution of Categorical Feedback for Causal Friction
 
-剥离道德词汇后，交互沿着朴素的因果链条展开。行动者在可用路径中作出选择，并承受随之而来的直接后果。直接的因果摩擦与范畴化的道德法庭之间存在着关键分野：当外部一方表现出攻击性时，承受者选择反击、拉开距离或筑起防御屏障，所提供的是扎根于接触点即时阻抗的、未经中介的局部反馈。相比之下，强求善意则是将那种局部的力学反作用偷运进形而上学法庭，宣称对方违背了仁慈的宇宙义务并必须认罪。[阳台视角的规训僭越与不可代理的未竟之行](../the-balcony-disciplinary-overstep-and-the-unproxyable-act/)区分了抽离的旁观与具身的参与：直接反馈严格附着于接触点，而不会自我加冕为普遍法庭。道德语言并不改变底层的因果机制；它重塑的是行动者用以解读现实并选择下一步行动的信号组合。
+剥离道德词汇后，交互沿着朴素的因果链条展开。行动者在可用路径中作出选择，并承受随之而来的直接后果。直接的因果摩擦与范畴化的道德法庭之间存在着关键分野：当外部一方表现出攻击性时，承受者选择反击、拉开距离或筑起防御屏障，所提供的是扎根于接触点即时阻抗的、未经中介的局部反馈。相比之下，强求善意则是将那种局部的力学反作用偷运进形而上学法庭，宣称对方违背了仁慈的宇宙义务并必须认罪。[阳台视角的规训僭越与不可代理的未竟之行](../the-balcony-disciplinary-overstep-and-the-unproxyable-act/)区分了抽离的旁观与具身的参与：直接反馈附着于接触点，而不会自我加冕为普遍法庭。道德语言并不改变底层的因果机制；行动者通过调用并参照这套语言，重塑了自身用以解读现实并选择下一步行动的信号组合。
 
-Stripped of moral vocabulary, interactions unfold along unadorned causal lines. An agent selects among available paths and absorbs the direct consequences that follow. A vital distinction separates direct causal friction from categorical moral tribunals: when an external party acts aggressively, a recipient who retaliates, creates distance, or erects defensive barriers provides unmediated, localized feedback rooted in immediate resistance at the point of contact. Demanding kindness, by contrast, smuggles that localized mechanical pushback into a metaphysical court, declaring that the other has violated a cosmic duty of benevolence and must confess guilt. [The Balcony Disciplinary Overstep and the Unproxyable Act](../the-balcony-disciplinary-overstep-and-the-unproxyable-act/) distinguishes detached spectatorship from embodied participation: direct feedback adheres strictly to points of contact without crowning itself as a universal tribunal. Moral language alters no underlying causal mechanics; it reshapes the composition of signals agents consult to interpret reality and choose their next act.
+Stripped of moral vocabulary, interactions unfold along unadorned causal lines. An agent selects among available paths and absorbs the direct consequences that follow. A vital distinction separates direct causal friction from categorical moral tribunals: when an external party acts aggressively, a recipient who retaliates, creates distance, or erects defensive barriers provides unmediated, localized feedback rooted in immediate resistance at the point of contact. Demanding kindness, by contrast, smuggles that localized mechanical pushback into a metaphysical court, declaring that the other has violated a cosmic duty of benevolence and must confess guilt. [The Balcony Disciplinary Overstep and the Unproxyable Act](../the-balcony-disciplinary-overstep-and-the-unproxyable-act/) distinguishes detached spectatorship from embodied participation: direct feedback adheres to points of contact without crowning itself as a universal tribunal. Moral language alters no underlying causal mechanics; by deploying and consulting it, agents reshape the composition of signals they use to interpret reality and choose their next act.
 
-评价性范畴在行动者与原始后果之间插入了一层中介滤网。反馈不再报告行动是否实现了功能性位移或信息收敛，而是记录举止是否匹配社会认可的标签。过度看重这一范畴信号的行动者会朝着合乎描述的方向校准，从而阻尼自身对直接摩擦的感知。[道德语言稀释自由复利的反馈](../moral-language-dilutes-the-feedback-that-scales-freedom/)追踪了这一阻尼效应：当操作回报被折算为符号化的伦理计分时，心智便丧失了技能复利所需的反馈回路。不仅如此，正如[慈悲即遮蔽的机制](../the-compassion-is-the-mechanism-of-obscuration/)所揭示的，范畴框架还会通过将任何针对底层反馈回路的机制剖析打成残忍，从而将自身封闭起来免受审视，把提问者直接变成冒犯本身。道德范畴表面上的粘性，不过是个体选择将标签视作考量因素所形成的统计沉淀；这套词汇本身并不携带任何独立的因果力量。
+行动者一旦置入评价性范畴，便在行动与原始后果之间插入了一层中介滤网。他们参照的反馈不再报告行动是否实现了功能性位移或信息收敛，而是记录举止是否匹配社会认可的标签。过度看重这一范畴信号的行动者会朝着合乎描述的方向校准，从而阻尼自身对直接摩擦的感知。[道德语言稀释自由复利的反馈](../moral-language-dilutes-the-feedback-that-scales-freedom/)追踪了这一阻尼效应：当操作回报被折算为符号化的伦理计分时，心智便丧失了技能复利所需的反馈回路。不仅如此，正如[慈悲即遮蔽的机制](../the-compassion-is-the-mechanism-of-obscuration/)所揭示的，将范畴框架持守为地基的人，会把任何针对底层反馈回路的机制剖析判作残忍，借此将该框架封闭起来免受审视，使提问者变成冒犯本身。道德范畴表面上的粘性，是个体选择将标签视作考量因素所形成的统计沉淀；这套词汇本身并不携带任何独立的因果力量。
 
-Evaluative categories insert an intermediate filter between the agent and raw consequences. Feedback ceases to report whether an action achieved functional displacement or informational convergence; instead, it registers whether the conduct matched a socially approved label. Agents who over-weight this categorical signal calibrate toward compliance with the description, damping their registration of direct friction. [Moral Language Dilutes the Feedback That Scales Freedom](../moral-language-dilutes-the-feedback-that-scales-freedom/) tracks this damping effect: when operational returns are converted into symbolic ethical scores, the Mind loses the feedback loop required for compounding skill. Moreover, as [The Compassion Is the Mechanism of Obscuration](../the-compassion-is-the-mechanism-of-obscuration/) demonstrates, the categorical frame seals itself against inspection by scoring any mechanistic analysis of the underlying feedback loop as cruelty, turning the questioner into the offense. The apparent stickiness of moral categories is merely the statistical sediment of individuals electing to treat labels as relevant; the vocabulary carries no independent causal force.
+When agents interpose evaluative categories, they insert an intermediate filter between action and raw consequences. The feedback they consult ceases to report whether an action achieved functional displacement or informational convergence; instead, it registers whether the conduct matched a socially approved label. Agents who over-weight this categorical signal calibrate toward compliance with the description, damping their registration of direct friction. [Moral Language Dilutes the Feedback That Scales Freedom](../moral-language-dilutes-the-feedback-that-scales-freedom/) tracks this damping effect: when operational returns are converted into symbolic ethical scores, the Mind loses the feedback loop required for compounding skill. Moreover, as [The Compassion Is the Mechanism of Obscuration](../the-compassion-is-the-mechanism-of-obscuration/) demonstrates, those holding a categorical frame as ground seal it against inspection by scoring any mechanistic analysis of the underlying feedback loop as cruelty, turning the questioner into the offense. The apparent stickiness of moral categories is the statistical sediment of individuals electing to treat labels as relevant; the vocabulary carries no independent causal force.
 
-优先考量范畴信号的累积代价，是操作反馈的渐进式失真。行动者致力于对齐共享的赞誉，却忽视了维系共同生活的物质与代谢基础。在狭窄的观察窗口内，顺从规范的系统显得连贯而稳定；但在这些边界之外，维系它们的代谢余量与生产基底正在悄然消蚀。[数字火箭、同行审查与因果闭环的稀释](../the-dilution-of-the-causal-loop-and-the-misallocation-of-agency/)阐明了这种系统性漂移：当合规指标取代经验推力时，灾难便在无懈可击的文书背后积聚。历史上追求意识形态纯洁性的狂热遵循着同一轨迹：随着僵硬的范畴将生存约束排挤出反馈回路，未建模的耗竭在合规记录之下复利累积，直至变薄的基底再也无法承重，显现为损耗或骤然的结构性断裂。
+优先考量范畴信号的累积代价，是操作反馈的渐进式失真。行动者致力于对齐共享的赞誉，却忽视了维系共同生活的物质与代谢基础。在狭窄的观察窗口内，顺从规范的系统显得连贯而稳定；但在这些边界之外，维系它们的代谢余量与生产基底正在悄然消蚀。[数字火箭、同行审查与因果闭环的稀释](../the-dilution-of-the-causal-loop-and-the-misallocation-of-agency/)阐明了这种系统性漂移：当操作者用合规指标替代经验推力时，灾难便在无懈可击的文书背后积聚。历史上追求意识形态纯洁性的狂热遵循着同一轨迹：随着参与者以僵硬的范畴将生存约束排挤出反馈回路，未建模的耗竭在合规记录之下复利累积，直至变薄的基底再也无法承重，显现为损耗或骤然的结构性断裂。
 
 ```mermaid
 flowchart TD
@@ -144,7 +144,7 @@ flowchart TD
         C2 --> C3["因果摩擦被稀释与阻尼"]
         C3 --> C4["合规表象下代谢与生产基底消蚀"]
     end
-    P2 ===>|"标签置换摩擦"| C2
+    P2 ===>|"以标签置换摩擦"| C2
     style S_Physical fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Categorical fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style P1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -157,7 +157,7 @@ flowchart TD
     style C4 fill:#0d1117,stroke:#f85149,stroke-width:1.5px,color:#f85149
 ```
 
-The cumulative toll of prioritizing categorical signals is progressive distortion of operational feedback. Agents optimize for alignment with shared praise while neglecting the material and metabolic foundations sustaining collective life. Within narrow observational windows, conforming systems appear coherent and stable; outside those boundaries, the metabolic margins and productive bases sustaining them erode without notice. [Digital Rockets, Peer Review, and the Dilution of the Causal Loop](../the-dilution-of-the-causal-loop-and-the-misallocation-of-agency/) illustrates this systemic drift: when compliance metrics replace empirical thrust, catastrophe gathers behind flawless paperwork. Historical crusades for ideological purity follow an identical arc: as rigid categories displace survival constraints from the feedback loop, unmodeled depletion compounds beneath the conforming record until the thinned base can no longer carry the load, surfacing as attrition or abrupt structural rupture.
+The cumulative toll of prioritizing categorical signals is progressive distortion of operational feedback. Agents optimize for alignment with shared praise while neglecting the material and metabolic foundations sustaining collective life. Within narrow observational windows, conforming systems appear coherent and stable; outside those boundaries, the metabolic margins and productive bases sustaining them erode without notice. [Digital Rockets, Peer Review, and the Dilution of the Causal Loop](../the-dilution-of-the-causal-loop-and-the-misallocation-of-agency/) illustrates this systemic drift: when operators substitute compliance metrics for empirical thrust, catastrophe gathers behind flawless paperwork. Historical crusades for ideological purity follow an identical arc: as participants displace survival constraints with rigid categories in the feedback loop, unmodeled depletion compounds beneath the conforming record until the thinned base can no longer carry the load, surfacing as attrition or abrupt structural rupture.
 
 ```mermaid
 flowchart TD
@@ -173,7 +173,7 @@ flowchart TD
         C2 --> C3["Causal Friction Diluted and Damped"]
         C3 --> C4["Metabolic and Productive Base Erodes Beneath Conformity"]
     end
-    P2 ===>|"Labels Substitute Friction"| C2
+    P2 ===>|"Substituting Labels for Friction"| C2
     style S_Physical fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Categorical fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style P1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc

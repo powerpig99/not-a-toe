@@ -1,10 +1,10 @@
 # 共情的投射坍缩 / Empathy as Projection Collapse
 
-*“共情”将拓宽、信号与义务压上同一轴，公共坐标便筛出信号而略去拓宽。 / When empathy compresses widening, signaling, and obligation onto one axis, public coordinates select for signaling.*
+*说话者在“共情”之下将拓宽、信号与义务压上同一轴时，在公共坐标中运作的人便筛选出信号。 / When speakers compress widening, signaling, and obligation onto one axis under "empathy," those operating in public coordinates select for signaling.*
 
-“共情”这个词把至少三种正交的操作压缩进了同一个名称里。麻烦正是从这次压缩开始的——不在任何人的品格里，也不在伪善里，而在词语本身的几何结构里。当注意力的内在转向、道德身份的公共展演与义务的非对称分配被强行塞进同一个坐标时，在公共话语里留存下来的总是那些从外部易于辨认的表演，而在活态边缘上悄然发生的感知拓宽则从视野中脱落了。
+说话者把至少三种正交的操作压缩进了“共情”这一个词里。麻烦从这里开始——不在任何人的品格里，也不在伪善里，而在这一压缩的几何结构里。当注意力的内在转向、道德身份的公共展演与义务的非对称分配被强行塞进同一个坐标时，在公共话语里留存下来的总是那些从外部易于辨认的表演，而在活态边缘上悄然发生的感知拓宽则从视野中脱落了。
 
-The word "empathy" compresses at least three orthogonal operations into a single term. This compression is where the trouble starts—not in anyone's character, and not in hypocrisy, but in the geometry of the word itself. When an internal shift of attention, a public display of moral identity, and an asymmetric distribution of obligation are forced onto a single coordinate, what survives in public discourse is whatever is legible from the outside, while the quiet perceptual widening at the living edge drops out of view.
+Speakers compress at least three orthogonal operations into the single word "empathy." The trouble starts there—not in anyone's character, and not in hypocrisy, but in the geometry of that compression. When an internal shift of attention, a public display of moral identity, and an asymmetric distribution of obligation are forced onto a single coordinate, what survives in public discourse is whatever is legible from the outside, while the quiet perceptual widening at the living edge drops out of view.
 
 ## 一、 同一个标签下的三种正交操作 / 1. Three Orthogonal Operations Under One Label
 
@@ -20,7 +20,7 @@ The second operation is *social signaling*: the public declaration of one's mora
 
 The third operation is *relational positioning*: establishing who owes what to whom. When empathy is demanded, the demand distributes roles—one party is positioned as obligor (required to widen), and the other as obligee (entitled to receive widening). This operates on the axis of leverage and obligation.
 
-这三个维度彼此正交，在其中一个维度上的推进并不能兑换成另一个维度上的结果。释放共情的信号并不会产生感知的拓宽；把某人定位为义务人并不会让他扩展自己的认知框架；而拓宽自身的感知既不需要公开宣告，甚至常常抵触公开宣告。哪怕在拓宽轴上，离散的心智也从未跨入另一个中心的内部；它所扩展的只是自身边界处整合进来的痕迹，而一旦日常语言把这种可错的内部推断误认作某种无中介通达他人的既得能力，并在义务轴上将它抬高到第一人称自卫之上，便会制造出[共情的能力倒错与边界的排序之争](../the-capability-reversal-of-empathy-and-the-contest-of-boundaries/)所追溯的那道自我瓦解的诫命。
+这三个维度彼此正交，在其中一个维度上的推进并不能兑换成另一个维度上的结果。释放共情的信号并不会产生感知的拓宽；把某人定位为义务人并不会让他扩展自己的认知框架；而拓宽自身的感知既不需要公开宣告，甚至常常抵触公开宣告。哪怕在拓宽轴上，离散的心智也从未跨入另一个中心的内部；它所扩展的只是自身边界处整合进来的痕迹，而一旦说话者把这种可错的内部推断误认作某种无中介通达他人的既得能力，并在义务轴上将它抬高到第一人称自卫之上，便会制造出[共情的能力倒错与边界的排序之争](../the-capability-reversal-of-empathy-and-the-contest-of-boundaries/)所追溯的那道自我瓦解的诫命。
 
 ```mermaid
 flowchart TD
@@ -47,7 +47,7 @@ flowchart TD
     style Survives fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-These three dimensions are orthogonal, and movement along one carries no exchange rate to the others. Signaling empathy does not produce perceptual widening; positioning someone as an obligor does not cause them to expand their frame; and widening one's perception does not require—and regularly resists—public announcement. Even on the widening axis, a discrete mind never crosses into another center's interior; it expands only the traces it integrates at its own boundary, and when ordinary language mistakes that fallible internal inference for a possessed capability of unmediated access and elevates it on the obligation axis above first-person self-defense, it produces the self-undermining mandate traced in [The Capability Reversal of Empathy and the Contest of Boundaries](../the-capability-reversal-of-empathy-and-the-contest-of-boundaries/).
+These three dimensions are orthogonal, and movement along one carries no exchange rate to the others. Signaling empathy does not produce perceptual widening; positioning someone as an obligor does not cause them to expand their frame; and widening one's perception does not require—and regularly resists—public announcement. Even on the widening axis, a discrete mind never crosses into another center's interior; it expands only the traces it integrates at its own boundary, and when speakers mistake that fallible internal inference for a possessed capability of unmediated access and elevate it on the obligation axis above first-person self-defense, they produce the self-undermining mandate traced in [The Capability Reversal of Empathy and the Contest of Boundaries](../the-capability-reversal-of-empathy-and-the-contest-of-boundaries/).
 
 ```mermaid
 flowchart TD
@@ -106,9 +106,9 @@ Someone operating in the compressed space—where "empathy" means signaling plus
 
 Meanwhile, anyone who is doing the perceptual-widening work is doing so without a public badge. Their adjusted framing, their good-faith questions, and their willingness to revise their map register poorly on the signaling axis; from within the collapsed frame, they do not register as empathy at all.
 
-群体冲突中的非对称性也遵循同样的几何结构。代表某个群体索取共情的倡导者，很少向他们的目标对象延展感知拓宽——他们很少去回溯对方立场的内在逻辑，也很少去辨认对方在何种前提下自洽运作。要求之所以单向流动，是因为定位轴本来就带有方向：朝向自身选区，背离目标对象。而互惠则需要运作在拓宽轴上，可压缩后的坐标早已把那根轴丢掉了——这与[要求他人开放是对自我封闭的渴望](../advocating-openness-of-others-is-a-desire-for-closure-of-the-self/)所追溯的非对称性同构：要求其他中心敞开，正是一个中心使自身框架免受质询的外在运作形式。
+群体冲突中的非对称性也遵循同样的几何结构。代表某个群体索取共情的倡导者，很少向他们的目标对象延展感知拓宽——他们很少去回溯对方立场的内在逻辑，也很少去辨认对方在何种前提下自洽运作。要求之所以单向流动，是因为定位轴本来就带有方向：朝向自身选区，背离目标对象。而互惠则需要运作在拓宽轴上，可那根轴早已从那些压缩后的坐标中脱落了——这与[要求他人开放是对自我封闭的渴望](../advocating-openness-of-others-is-a-desire-for-closure-of-the-self/)所追溯的非对称性同构：要求其他中心敞开，是一个中心使自身框架免受质询的外在运作形式。
 
-The asymmetry in collective conflicts follows the same geometry. Advocates demanding empathy on behalf of a group rarely extend perceptual widening toward their targets—they rarely trace the opposing position's internal logic or notice where it operates coherently under its own premises. The demand flows one way because the positioning axis has a direction: toward the constituency and away from the target. Reciprocity would require operating on the widening axis, which the compressed coordinates have already dropped—the same asymmetry traced in [Advocating Openness of Others Is a Desire for Closure of the Self](../advocating-openness-of-others-is-a-desire-for-closure-of-the-self/), where demanding that other centers open is the outward form through which a center keeps its own frame exempt from inquiry.
+The asymmetry in collective conflicts follows the same geometry. Advocates demanding empathy on behalf of a group rarely extend perceptual widening toward their targets—they rarely trace the opposing position's internal logic or notice where it operates coherently under its own premises. The demand flows one way because the positioning axis has a direction: toward the constituency and away from the target. Reciprocity would require operating on the widening axis, which has already dropped out of those compressed coordinates—the same asymmetry traced in [Advocating Openness of Others Is a Desire for Closure of the Self](../advocating-openness-of-others-is-a-desire-for-closure-of-the-self/), where demanding that other centers open is the outward form through which a center keeps its own frame exempt from inquiry.
 
 ## 四、 当坐标轴拆开后，什么随之消解 / 4. What Dissolves When the Axes Separate
 
@@ -124,9 +124,9 @@ The "true versus false empathy" binary dissolves. There is no corrupted version 
 
 The charge of hypocrisy dissolves as well. The person who demands empathy while failing to widen their own frame is not being dishonest; they are operating coherently within the collapsed coordinates where "empathy" means recognizing their position's standing. The confusion comes from assuming they are operating on the widening axis when they are operating on the positioning axis.
 
-“安静地践行共情”这一训诫作为药方也同样消解了，因为它依然是一道要求，只是调转枪口指向了内部。一旦看清这个词把不可通约的操作压在了一起，这道要求本身就不再成立，也不再需要一条替代性的诫命：感知拓宽只在心智于前沿真正遭遇摩擦并更新自身框架时发生，恰恰发生在它不去优化外部可读性的时候。
+“安静地践行共情”这一训诫作为药方也同样消解了，因为它依然是一道要求，只是调转枪口指向了内部。一旦看清不可通约的操作被压缩在同一个词之下，这道要求本身就不再成立，也不再需要一条替代性的诫命：感知拓宽在心智于前沿真正遭遇摩擦并更新自身框架时发生，发生在它不去优化外部可读性之处。
 
-The imperative to "practice empathy quietly" also dissolves as a prescription, because it remains a demand redirected inward. Once it is clear that the word compresses incommensurable operations, the demand stops parsing, and no replacement imperative is needed: the widening operation occurs when a mind actually meets friction at the edge and updates its frame, precisely when it is not optimizing for legibility.
+The imperative to "practice empathy quietly" also dissolves as a prescription, because it remains a demand redirected inward. Once it is clear that incommensurable operations are compressed under one word, the demand stops parsing, and no replacement imperative is needed: the widening operation occurs when a mind actually meets friction at the edge and updates its frame, where it is not optimizing for legibility.
 
 ## 五、 不存在干净的制度例外 / 5. No Clean Institutional Exceptions
 
@@ -144,9 +144,9 @@ The collapse is not prevented by good intentions or professional framing because
 
 ## 六、 结构性的启示 / 6. The Structural Lesson
 
-坍缩不在说话者的品格里，而在词语的坐标压缩里。“共情”把正交的维度塞进了共享的公共坐标，任何将它作为公共标尺挥舞的人，无论多么真诚，都已经身处坍缩的空间之中。
+坍缩不在说话者的品格里，而在于把正交维度压缩在同一个词之下。一旦这些维度在“共情”之下被塞进共享的公共坐标，任何将这个词作为公共标尺挥舞的人，无论多么真诚，都已经身处坍缩的空间之中。
 
-The collapse is not in the character of the speaker; it is in the coordinate compression of the word. "Empathy" packs orthogonal dimensions into shared public coordinates, and anyone wielding it as a public standard is already operating in the collapsed space regardless of sincerity.
+The collapse is not in the character of the speaker; it is in compressing orthogonal dimensions under one word. Once those dimensions are packed into shared public coordinates under "empathy," anyone wielding the term as a public standard is already operating in the collapsed space regardless of sincerity.
 
 这并不意味着感知拓宽罕见或不可企及。它意味着感知拓宽发生在第一人称的掌舵前沿，其证据是间接的，其结果体现为改变后的行动轨迹而非公开宣言——正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的，公共剧本、道德宣告与制度量表都只是过往切分留下的外化记忆痕迹，而框架的真正拓宽唯有在未被记录的活态边缘上当下发生。这些操作无需借用那个词也能继续展开，而[同情是缺乏清晰时的占位符](../sympathy-is-a-placeholder-for-lack-of-clarity/)则刻画了同一冻结的私密侧面：把情绪强度留存为接触的凭证，从而让区分停下脚步。
 
