@@ -1957,9 +1957,9 @@ Turing's halting problem proves by diagonalization that no general algorithm can
 ### 二项分布 / Binomial Distribution
 `数学 / Mathematical`
 
-二项分布刻画重复独立二元试验汇总结果的频率轮廓，在概括总体规律与界定大样本方差时有用；一旦将由此得出的曲线或公式倒读为支配单次试验的因果法则，或摆在那些自由、内在自洽且经由痕迹耦合的选择之前——而它后置描述的是这些选择被计数后的残余——便到达了边界。
+二项分布刻画重复独立二元试验汇总结果的频率轮廓，在概括集体规律与界定大样本方差时有用；一旦将由此得出的曲线或公式倒读为支配单次试验的因果法则，坍缩到第一人称框架上而把观察投影误认作因果推断，或摆在那些自由、内在自洽且经由痕迹耦合的选择之前——而它后置描述的是这些选择的聚合残余——便到达了边界。
 
-The binomial distribution models the frequency contour of summed outcomes across repeated independent binary trials, which is of use in summarizing aggregate regularities and bounding sample variance across large pools; it reaches its boundary when the resulting curve or formula is read backward as a causal law governing single trials or placed ahead of the free, internally coherent, trace-coupled choices whose counted residue it later describes.
+The binomial distribution models the frequency contour of summed outcomes across repeated independent binary trials, which is of use in summarizing collective regularities and bounding sample variance across large pools; it reaches its boundary when the resulting curve or formula is read backward as a causal law governing single trials, collapsed onto the first-person frame to mistake observational projection for causal inference, or placed ahead of the free, internally coherent, trace-coupled choices whose aggregated residue it later describes.
 
 → [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/) · [自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../../posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/) · [能动性与模式 / Agency and the Pattern](../../posts/agency-and-the-pattern/) · [因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms](../../posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms/) · [自由选择的集体表象与描述的次级位置 / The Collective Appearance of Free Choice and the Secondary Place of Description](../../posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/)
 
@@ -4042,7 +4042,7 @@ Randomized trials of AI in education treat access as the independent variable an
 
 Calling residual variation intrinsic randomness is of use in accounting for uncertainty where models cannot resolve individual trajectories; it reaches its boundary in projecting an observer's horizon limit onto the activity itself, since external statistical unpredictability registers unfixed micro-openness alongside unmodeled conditions and the across-horizon boundary of another locus's choice—one opening lived from within as choice and met from outside as indeterminism.
 
-→ [幂律是正态分布的长期后果 / Power Law Is the Long-Term Consequence of Normal Distribution](../../posts/power-law-is-the-long-term-consequence-of-normal-distribution/) · [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/) · [确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism](../../posts/determinism-is-the-statistical-signature-of-micro-indeterminism/) · [没有固定者的固定 / Fixed by Nothing](../../posts/fixed-by-nothing/)
+→ [幂律是正态分布的长期后果 / Power Law Is the Long-Term Consequence of Normal Distribution](../../posts/power-law-is-the-long-term-consequence-of-normal-distribution/) · [自由的测不准 / The Uncertainty of Freedom](../../posts/zi-you-de-ce-bu-zhun/) · [确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism](../../posts/determinism-is-the-statistical-signature-of-micro-indeterminism/) · [没有固定者的固定 / Fixed by Nothing](../../posts/fixed-by-nothing/) · [自由选择的集体表象与描述的次级位置 / The Collective Appearance of Free Choice and the Secondary Place of Description](../../posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/)
 
 ### 理性主义辩论观 / Rationalist Debate
 `哲学 / Philosophical`
