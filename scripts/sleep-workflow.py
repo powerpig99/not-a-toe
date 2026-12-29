@@ -1549,6 +1549,116 @@ def retire_carry_over_after_l1(*, root: Path = ROOT) -> bool:
     return True
 
 
+def _sweep_reasons_candidates(
+    layer_label: str,
+    *,
+    root: Path = ROOT,
+    for_write: bool = False,
+) -> list[Path]:
+    work_root = root / "work"
+    if layer_label == "L1":
+        return [work_root / "_reverse-link-sweep" / "sweep-reasons.json"]
+    if layer_label == "S_post":
+        if for_write:
+            return [work_root / "_post-wave-sweep" / "sweep-reasons.json"]
+        return [
+            work_root / "_post-wave-sweep-r1" / "sweep-reasons.json",
+            work_root / "_post-wave-sweep" / "sweep-reasons.json",
+        ]
+    m = re.fullmatch(r"S_post r(\d+)", layer_label)
+    if m:
+        if for_write:
+            return [work_root / "_post-wave-sweep" / "sweep-reasons.json"]
+        return [
+            work_root / f"_post-wave-sweep-r{m.group(1)}" / "sweep-reasons.json",
+            work_root / "_post-wave-sweep" / "sweep-reasons.json",
+        ]
+    return []
+
+
+def save_sweep_reasons(
+    layer_label: str,
+    reasons: dict[str, str],
+    *,
+    root: Path = ROOT,
+) -> Path | None:
+    """Persist sweep trigger locators/reasons for `L1` (`S_pre`) or `S_post*` inside the sweep dir."""
+    clean = {
+        str(k).strip(): str(v).strip()
+        for k, v in (reasons or {}).items()
+        if str(k).strip() and str(v).strip()
+    }
+    targets = _sweep_reasons_candidates(layer_label, root=root, for_write=True)
+    if not clean or not targets:
+        return None
+    out_path = targets[0]
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    payload = {"layer": layer_label, "reasons": clean}
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    return out_path
+
+
+def load_sweep_reasons(layer_label: str, *, root: Path = ROOT) -> dict[str, str]:
+    """Load persisted sweep trigger locators/reasons matching `layer_label` (if any)."""
+    for cand in _sweep_reasons_candidates(layer_label, root=root, for_write=False):
+        if not cand.is_file():
+            continue
+        try:
+            data = json.loads(cand.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if not isinstance(data, dict):
+            continue
+        if "layer" in data and "reasons" in data:
+            if data.get("layer") != layer_label or not isinstance(data.get("reasons"), dict):
+                continue
+            raw_map = data["reasons"]
+        else:
+            raw_map = data
+        return {
+            str(k).strip(): str(v).strip()
+            for k, v in raw_map.items()
+            if str(k).strip() and str(v).strip()
+        }
+    return {}
+
+
+def build_pending_layer_nodes(
+    lyr: dict,
+    origin_tokens: list[str],
+    *,
+    root: Path = ROOT,
+) -> list[dict]:
+    """Build unchecked layer node payloads from `work/wave.md`, re-hydrating persisted `sweep_reason`s."""
+    reasons = load_sweep_reasons(lyr["label"], root=root)
+    return [
+        {
+            "slug": it["slug"],
+            "priors": it["priors"] or list(origin_tokens),
+            **({"sweep_reason": reasons[it["slug"]]} if it["slug"] in reasons else {}),
+        }
+        for it in lyr["items"]
+        if not it["checked"] and not it["hold"]
+    ]
+
+
+def record_wave_outcome(
+    slug: str,
+    *,
+    is_delta: bool,
+    wave_deltas: list[str],
+    wave_no_deltas: list[str],
+) -> None:
+    """Keep top-level `wave_deltas` and `wave_no_deltas` strictly disjoint across re-evaluated layers."""
+    if is_delta:
+        if slug not in wave_deltas:
+            wave_deltas.append(slug)
+        if slug in wave_no_deltas:
+            wave_no_deltas.remove(slug)
+    elif slug not in wave_no_deltas and slug not in wave_deltas:
+        wave_no_deltas.append(slug)
+
+
 async def write_surprise_input_report(
     primary_origin: str,
     origins: list[tuple[str, str]],
@@ -2099,7 +2209,7 @@ def build_reverse_sweep_prompt(
         f"  - If `S_pre` is non-empty: list each confirmed candidate with its triggering origin(s) `N_i@sha_i`, append `VERDICT: DELTA (terminal) | RESTATERS: none`, `SUMMARY: <1-line>`, and `DRAFTER: confirmed (file: work/_reverse-link-sweep/catalog.md, sha256: <64-hex>, date: {today})`.\n"
         "- Verify Stage 1 exit via `python3 scripts/check-signoffs.py --stage1 _reverse-link-sweep` before calling `finish`.\n"
         f"{repair_block}"
-        "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"` if `S_pre` non-empty else `\"NO_DELTA\"`, `sha256`: exact 64-hex hash of `work/_reverse-link-sweep/catalog.md`, `candidates`: array of `{slug, priors, reason}` for `S_pre`, `log`: `\"work/_reverse-link-sweep/notes.md\"`). Do NOT call `send_message`."
+        "**Mandatory completion rule:** Call `finish` matching the schema (`status`: `\"PASS\"` or `\"HOLD\"`, `verdict`: `\"DELTA\"` if `S_pre` non-empty else `\"NO_DELTA\"`, `sha256`: exact 64-hex hash of `work/_reverse-link-sweep/catalog.md`, `candidates`: array of `{slug, priors, reason}` for `S_pre` where `reason` gives target/prior locators, `log`: `\"work/_reverse-link-sweep/notes.md\"`). Do NOT call `send_message`."
     )
 
 
@@ -3318,8 +3428,7 @@ async def execute_layer_ripple(
         layers_summary.append(s3)
         problems.extend(s3["problems"])
         for s in s3["delta_slugs"]:
-            if s not in wave_deltas:
-                wave_deltas.append(s)
+            record_wave_outcome(s, is_delta=True, wave_deltas=wave_deltas, wave_no_deltas=wave_no_deltas)
             if round_deltas is not None and s not in round_deltas:
                 round_deltas.append(s)
             if s3["commit"] != "none":
@@ -3327,8 +3436,7 @@ async def execute_layer_ripple(
                 prior_commit_layer[(s, sha_low)] = cur_label
                 latest_commit_of_slug[s] = sha_low
         for s in s3["no_delta_slugs"]:
-            if s not in wave_no_deltas:
-                wave_no_deltas.append(s)
+            record_wave_outcome(s, is_delta=False, wave_deltas=wave_deltas, wave_no_deltas=wave_no_deltas)
         for r in completed_nodes:
             prior_layer_of_slug[r["slug"]] = cur_label
             slug_eval_counts[r["slug"]] = slug_eval_counts.get(r["slug"], 0) + 1
@@ -3552,10 +3660,19 @@ async def main() -> dict:
                     sha_low = it["delta_sha"].lower()
                     prior_commit_layer[(it["slug"], sha_low)] = lyr["label"]
                     latest_commit_of_slug[it["slug"]] = sha_low
-                    if it["slug"] not in wave_deltas:
-                        wave_deltas.append(it["slug"])
-                elif it["slug"] not in wave_no_deltas:
-                    wave_no_deltas.append(it["slug"])
+                    record_wave_outcome(
+                        it["slug"],
+                        is_delta=True,
+                        wave_deltas=wave_deltas,
+                        wave_no_deltas=wave_no_deltas,
+                    )
+                else:
+                    record_wave_outcome(
+                        it["slug"],
+                        is_delta=False,
+                        wave_deltas=wave_deltas,
+                        wave_no_deltas=wave_no_deltas,
+                    )
 
     sleep_section_prefix = "## Sleep Wave"
 
@@ -3721,6 +3838,7 @@ async def main() -> dict:
             }
             for s in ordered_l1
         ]
+        save_sweep_reasons("L1", l1_reasons_by_slug, root=ROOT)
         append_layer_section("L1", l1_nodes, root=ROOT)
         for n in l1_nodes:
             visited_sleep.add(n["slug"])
@@ -3733,11 +3851,7 @@ async def main() -> dict:
     existing_layers = parse_sleep_layers_from_wave(wave_text)
     pending_layer = None
     for lyr in existing_layers:
-        unchecked = [
-            {"slug": it["slug"], "priors": it["priors"] or list(origin_tokens)}
-            for it in lyr["items"]
-            if not it["checked"] and not it["hold"]
-        ]
+        unchecked = build_pending_layer_nodes(lyr, origin_tokens, root=ROOT)
         if unchecked:
             pending_layer = (lyr["label"], unchecked)
             break
@@ -4020,6 +4134,11 @@ async def main() -> dict:
 
         sp_label = "S_post" if round_num == 1 else f"S_post r{round_num}"
         s_post_nodes.sort(key=lambda n: (-graph_maps["out_degree"].get(n["slug"], 0), n["slug"]))
+        save_sweep_reasons(
+            sp_label,
+            {n["slug"]: n["sweep_reason"] for n in s_post_nodes if n.get("sweep_reason")},
+            root=ROOT,
+        )
         append_layer_section(sp_label, s_post_nodes, root=ROOT)
         for n in s_post_nodes:
             visited_sleep.add(n["slug"])

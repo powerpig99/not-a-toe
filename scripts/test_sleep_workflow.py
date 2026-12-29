@@ -547,6 +547,269 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
                 if orig_agent is not None:
                     SW.agent = orig_agent
 
+    def test_sweep_reasons_persist_across_l1_and_spost_resume(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "work").mkdir(parents=True)
+            (root / "work" / "wave.md").write_text(
+                "# Sleep Consolidation Wave\n\n"
+                "- N: origin-n@d2a02590\n"
+                "- Status: /sleep in progress\n\n"
+                "## Sleep Wave (`origin-n@d2a02590`)\n"
+                "- [x] `_plan-consolidation` (NO_DELTA)\n"
+                "- [x] `_reverse-link-sweep` (DELTA; `S_pre = s-pre-node`)\n\n"
+                "## Visited (3)\n"
+                "- `origin-n`\n"
+                "- `direct-link-node`\n"
+                "- `s-pre-node`\n",
+                encoding="utf-8",
+            )
+
+            l1_nodes = [
+                {"slug": "direct-link-node", "priors": ["origin-n@d2a02590"]},
+                {
+                    "slug": "s-pre-node",
+                    "priors": ["origin-n@d2a02590"],
+                    "sweep_reason": "s-pre-node:41,43 contradicts origin-n:19,21",
+                },
+            ]
+            SW.save_sweep_reasons(
+                "L1",
+                {"s-pre-node": "s-pre-node:41,43 contradicts origin-n:19,21"},
+                root=root,
+            )
+            SW.append_layer_section("L1", l1_nodes, root=root)
+
+            layers = SW.parse_sleep_layers_from_wave((root / "work" / "wave.md").read_text(encoding="utf-8"))
+            rebuilt = SW.build_pending_layer_nodes(layers[0], ["origin-n@d2a02590"], root=root)
+            by_slug = {n["slug"]: n for n in rebuilt}
+            self.assertNotIn("sweep_reason", by_slug["direct-link-node"])
+            self.assertEqual(
+                by_slug["s-pre-node"]["sweep_reason"],
+                "s-pre-node:41,43 contradicts origin-n:19,21",
+            )
+
+            old_root = SW.ROOT
+            try:
+                SW.ROOT = root
+                prompt_spre = SW.build_sleep_drafter_prompt(
+                    by_slug["s-pre-node"],
+                    layer_label="L1",
+                    today="2026-12-29",
+                    origins=[("origin-n", "d2a02590")],
+                )
+                prompt_direct = SW.build_sleep_drafter_prompt(
+                    by_slug["direct-link-node"],
+                    layer_label="L1",
+                    today="2026-12-29",
+                    origins=[("origin-n", "d2a02590")],
+                )
+            finally:
+                SW.ROOT = old_root
+
+            self.assertIn(
+                "- Sweep trigger locator/reason: s-pre-node:41,43 contradicts origin-n:19,21",
+                prompt_spre,
+            )
+            self.assertNotIn("Sweep trigger locator/reason", prompt_direct)
+
+            # S_post round 1 -> archived to _post-wave-sweep-r1 -> round 2 S_post r2: zero cross-round bleed
+            SW.save_sweep_reasons("S_post", {"sp-1": "sp-1:25,27 restates moved claim"}, root=root)
+            self.assertEqual(
+                SW.load_sweep_reasons("S_post", root=root),
+                {"sp-1": "sp-1:25,27 restates moved claim"},
+            )
+            self.assertEqual(SW.load_sweep_reasons("S_post r2", root=root), {})
+            (root / "work" / "_post-wave-sweep").rename(root / "work" / "_post-wave-sweep-r1")
+            SW.save_sweep_reasons("S_post r2", {"sp-2": "sp-2:9,11 restates r1 moved claim"}, root=root)
+            self.assertEqual(
+                SW.load_sweep_reasons("S_post", root=root),
+                {"sp-1": "sp-1:25,27 restates moved claim"},
+            )
+            self.assertEqual(
+                SW.load_sweep_reasons("S_post r2", root=root),
+                {"sp-2": "sp-2:9,11 restates r1 moved claim"},
+            )
+            self.assertEqual(SW.load_sweep_reasons("L2", root=root), {})
+
+    def test_record_wave_outcome_keeps_top_level_delta_and_no_delta_disjoint(self) -> None:
+        # Unit transitions: NO_DELTA -> DELTA promotes cleanly; DELTA -> NO_DELTA stays in wave_deltas only
+        deltas: list[str] = []
+        no_deltas: list[str] = []
+        SW.record_wave_outcome("post-a", is_delta=False, wave_deltas=deltas, wave_no_deltas=no_deltas)
+        SW.record_wave_outcome("post-b", is_delta=True, wave_deltas=deltas, wave_no_deltas=no_deltas)
+        self.assertEqual(deltas, ["post-b"])
+        self.assertEqual(no_deltas, ["post-a"])
+
+        SW.record_wave_outcome("post-a", is_delta=True, wave_deltas=deltas, wave_no_deltas=no_deltas)
+        SW.record_wave_outcome("post-b", is_delta=False, wave_deltas=deltas, wave_no_deltas=no_deltas)
+        self.assertEqual(deltas, ["post-b", "post-a"])
+        self.assertEqual(no_deltas, [])
+
+        # End-to-end through execute_layer_ripple: L1 (post-a NO_DELTA, post-p DELTA propagates->post-a) -> L2 (post-a DELTA)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "docs" / "charters").mkdir(parents=True)
+            for role in ("drafter", "translator", "recap"):
+                (root / "docs" / "charters" / f"{role}.md").write_text(f"# {role}\n", encoding="utf-8")
+            types_map = {
+                role: f"{role}-{SW.sha256_file(root / 'docs' / 'charters' / f'{role}.md')[:8]}"
+                for role in ("drafter", "translator", "recap")
+            }
+            (root / "work").mkdir(parents=True)
+            (root / "work" / "wave.md").write_text(
+                "# Sleep Consolidation Wave\n\n"
+                "- N: origin-n@aaaa1111\n"
+                "- Status: /sleep in progress\n\n"
+                "## L1 (2)\n"
+                "- [ ] `post-a` (Prior: `origin-n@aaaa1111`)\n"
+                "- [ ] `post-p` (Prior: `origin-n@aaaa1111`)\n\n"
+                "## Visited (3)\n"
+                "- `origin-n`\n"
+                "- `post-a`\n"
+                "- `post-p`\n",
+                encoding="utf-8",
+            )
+            graph_data = {
+                "nodes": [
+                    {"kind": "post", "slug": s, "out_degree": 1, "in_degree": 1, "links_out": []}
+                    for s in ("origin-n", "post-a", "post-p")
+                ],
+                "edges": [],
+            }
+            (root / "docs" / "posts.graph.json").write_text(SW.json.dumps(graph_data), encoding="utf-8")
+
+            orig_root = SW.ROOT
+            orig_parallel = getattr(SW, "parallel", None)
+            orig_phase = getattr(SW, "phase", None)
+            orig_log = getattr(SW, "log", None)
+            orig_safe_run = SW.safe_run_sleep_node
+            orig_stage3 = SW.run_layer_stage3
+            orig_run_cmd = SW.run_cmd
+
+            async def fake_parallel(items, fn):
+                return [await fn(it) for it in items]
+
+            async def fake_run_cmd(cmd, **kwargs):
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+            async def fake_safe_run(node, sem, **kwargs):
+                layer_label = kwargs["layer_label"]
+                slug = node["slug"]
+                if layer_label == "L1" and slug == "post-p":
+                    return {
+                        "slug": "post-p",
+                        "state": "DONE",
+                        "verdict": "DELTA (propagates)",
+                        "priors": ["origin-n@aaaa1111"],
+                        "restater_slugs": ["post-a"],
+                        "restater_entries": [{"slug": "post-a", "loc": "post-a:41,43", "lines": [41, 43], "is_new_claim": False}],
+                        "repairs": 0,
+                        "repair_notes": [],
+                    }
+                if layer_label == "L2" and slug == "post-a":
+                    return {
+                        "slug": "post-a",
+                        "state": "DONE",
+                        "verdict": "DELTA (terminal)",
+                        "priors": ["post-p@bbbb2222"],
+                        "restater_slugs": [],
+                        "repairs": 0,
+                        "repair_notes": [],
+                    }
+                return {
+                    "slug": slug,
+                    "state": "DONE",
+                    "verdict": "NO_DELTA",
+                    "priors": node.get("priors", []),
+                    "restater_slugs": [],
+                    "repairs": 0,
+                    "repair_notes": [],
+                }
+
+            async def fake_stage3(layer_label, origins, completed_nodes, hold_nodes, failed_nodes):
+                delta_nodes = [r for r in completed_nodes if r["verdict"] != "NO_DELTA"]
+                no_delta_nodes = [r for r in completed_nodes if r["verdict"] == "NO_DELTA"]
+                sha = "bbbb2222" if layer_label == "L1" else "cccc3333"
+                return {
+                    "layer": layer_label,
+                    "delta_slugs": [r["slug"] for r in delta_nodes],
+                    "no_delta_slugs": [r["slug"] for r in no_delta_nodes],
+                    "propagating": [
+                        {
+                            "slug": r["slug"],
+                            "commit_sha": sha,
+                            "priors": r.get("priors", []),
+                            "restater_slugs": r.get("restater_slugs", []),
+                            "restater_entries": r.get("restater_entries"),
+                            "propagates_core": False,
+                        }
+                        for r in delta_nodes
+                        if "propagates" in r["verdict"]
+                    ],
+                    "same_layer_deltas": {},
+                    "commit": sha if delta_nodes else "none",
+                    "deploy_run": None,
+                    "problems": [],
+                }
+
+            try:
+                SW.ROOT = root
+                SW.parallel = fake_parallel
+                SW.phase = lambda msg: None
+                SW.log = lambda msg: None
+                SW.safe_run_sleep_node = fake_safe_run
+                SW.run_layer_stage3 = fake_stage3
+                SW.run_cmd = fake_run_cmd
+
+                w_deltas: list[str] = []
+                w_no_deltas: list[str] = []
+                layers_sum: list[dict] = []
+                halt, _, _, _ = asyncio.run(
+                    SW.execute_layer_ripple(
+                        "L1",
+                        [
+                            {"slug": "post-a", "priors": ["origin-n@aaaa1111"]},
+                            {"slug": "post-p", "priors": ["origin-n@aaaa1111"]},
+                        ],
+                        origins=[("origin-n", "aaaa1111")],
+                        evaluated={("post-a", "origin-n@aaaa1111"), ("post-p", "origin-n@aaaa1111")},
+                        visited_sleep={"origin-n", "post-a", "post-p"},
+                        slug_eval_counts={},
+                        prior_layer_of_slug={},
+                        prior_commit_layer={},
+                        latest_commit_of_slug={"origin-n": "aaaa1111"},
+                        wave_deltas=w_deltas,
+                        wave_no_deltas=w_no_deltas,
+                        layers_summary=layers_sum,
+                        problems=[],
+                        surprise_evaluations=[],
+                        concurrency_override=2,
+                        drafter_type=types_map["drafter"],
+                        translator_type=types_map["translator"],
+                        recap_type=types_map["recap"],
+                        agent_model="inherit",
+                        initial_hop=1,
+                    )
+                )
+                self.assertIsNone(halt)
+                self.assertEqual(w_deltas, ["post-p", "post-a"])
+                self.assertEqual(w_no_deltas, [])
+                # Per-layer summaries still preserve each layer's own verdict
+                self.assertEqual(layers_sum[0]["no_delta_slugs"], ["post-a"])
+                self.assertEqual(layers_sum[1]["delta_slugs"], ["post-a"])
+            finally:
+                SW.ROOT = orig_root
+                if orig_parallel is not None:
+                    SW.parallel = orig_parallel
+                if orig_phase is not None:
+                    SW.phase = orig_phase
+                if orig_log is not None:
+                    SW.log = orig_log
+                SW.safe_run_sleep_node = orig_safe_run
+                SW.run_layer_stage3 = orig_stage3
+                SW.run_cmd = orig_run_cmd
+
 
 if __name__ == "__main__":
     unittest.main()
