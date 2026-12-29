@@ -34,3 +34,4 @@ The essays in this part trace determinism's boundary of self-explanation, the on
 - [非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../../posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)
 - [自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../../posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/)
 - [第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality](../../posts/first-person-priority-and-inseparable-causality/)
+- [自由选择的集体表象与描述的次级位置 / The Collective Appearance of Free Choice and the Secondary Place of Description](../../posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/)
