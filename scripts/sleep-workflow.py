@@ -148,6 +148,17 @@ RECAP_SCHEMA = {
     "required": ["status", "open_issues", "log"],
 }
 
+CONVERGENCE_EVAL_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "verdict": {"type": "string", "enum": ["PROCEED", "HOLD"]},
+        "log": {"type": "string"},
+        "summary": {"type": "string"},
+        "drift_origin": {"type": "string"},
+    },
+    "required": ["verdict", "log", "summary"],
+}
+
 
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -1431,6 +1442,323 @@ def compute_next_layer(
     return [{"slug": u, "priors": priors_by_u[u]} for u in ordered_u]
 
 
+SURPRISE_NON_DAMPING_MIN_NODES = 5
+SURPRISE_RE_EVAL_RATIO = 0.50
+SURPRISE_SLUG_RE_EVAL_COUNT = 3
+SURPRISE_EXTENDED_HOP = 4
+MAX_CONSECUTIVE_UNRESOLVED_SURPRISES = 2
+
+
+def count_trailing_ripple_hops(existing_layers: list[dict]) -> int:
+    """Count consecutive layers in the active ripple (resetting at the latest `S_post*` section)."""
+    hops = 0
+    for lyr in reversed(existing_layers):
+        hops += 1
+        if lyr["label"].startswith("S_post"):
+            break
+    return max(1, hops)
+
+
+def detect_convergence_surprise(
+    next_nodes: list[dict],
+    *,
+    cur_label: str,
+    cur_node_count: int,
+    next_label: str,
+    next_hop: int,
+    origin_slugs: list[str],
+    slug_eval_counts: dict[str, int],
+    extended_hop_cue: int = SURPRISE_EXTENDED_HOP,
+) -> dict | None:
+    """Detect structural convergence surprises as attention triggers (NOT yes/no halt laws).
+
+    Returns a telemetry dict when the proposed layer departs from a decaying bounded
+    ripple, prompting a cold read-only `/ontological-clarity` evaluation before dispatch.
+    """
+    if not next_nodes:
+        return None
+    origin_set = set(origin_slugs)
+    next_slugs = [n["slug"] for n in next_nodes]
+    next_count = len(next_slugs)
+    origin_reentry = [s for s in next_slugs if s in origin_set]
+    re_eval_slugs = [s for s in next_slugs if slug_eval_counts.get(s, 0) >= 1]
+    re_eval_ratio = len(re_eval_slugs) / next_count
+    cycling_slugs = {
+        s: slug_eval_counts.get(s, 0) + 1
+        for s in next_slugs
+        if slug_eval_counts.get(s, 0) + 1 >= SURPRISE_SLUG_RE_EVAL_COUNT
+    }
+
+    cues: list[str] = []
+    if origin_reentry:
+        cues.append(f"origin_reentry({', '.join(origin_reentry)})")
+    if next_hop >= 2 and next_count >= cur_node_count and next_count >= SURPRISE_NON_DAMPING_MIN_NODES:
+        cues.append(
+            f"non_damping_frontier(hop={next_hop}, {cur_label}={cur_node_count}->{next_label}={next_count})"
+        )
+    if cycling_slugs:
+        sample = ", ".join(f"{s}:{c}x" for s, c in sorted(cycling_slugs.items())[:5])
+        cues.append(f"slug_cycling(>={SURPRISE_SLUG_RE_EVAL_COUNT}x: {sample})")
+    if next_count >= SURPRISE_NON_DAMPING_MIN_NODES and re_eval_ratio >= SURPRISE_RE_EVAL_RATIO:
+        cues.append(
+            f"re_eval_ratio({len(re_eval_slugs)}/{next_count}={re_eval_ratio:.1%} >= {SURPRISE_RE_EVAL_RATIO:.0%})"
+        )
+    if next_hop >= extended_hop_cue:
+        cues.append(f"extended_chain_depth(hop={next_hop} >= {extended_hop_cue})")
+
+    if not cues:
+        return None
+    return {
+        "cur_label": cur_label,
+        "cur_node_count": cur_node_count,
+        "proposed_layer": next_label,
+        "proposed_node_count": next_count,
+        "next_hop": next_hop,
+        "cues": cues,
+        "origin_reentry": origin_reentry,
+        "re_eval_count": len(re_eval_slugs),
+        "re_eval_ratio": round(re_eval_ratio, 4),
+        "cycling_slugs": cycling_slugs,
+        "proposed_preview": [
+            {"slug": n["slug"], "priors": n.get("priors", [])}
+            for n in next_nodes[:20]
+        ],
+    }
+
+
+def retire_carry_over_after_l1(*, root: Path = ROOT) -> bool:
+    """Archive `work/carry-over.md` into `work/_plan-consolidation/carry-over-consumed.md` after L1 settles."""
+    src = root / "work" / "carry-over.md"
+    if not src.is_file():
+        return False
+    dst_dir = root / "work" / "_plan-consolidation"
+    dst_dir.mkdir(parents=True, exist_ok=True)
+    shutil.move(str(src), str(dst_dir / "carry-over-consumed.md"))
+    return True
+
+
+async def write_surprise_input_report(
+    primary_origin: str,
+    origins: list[tuple[str, str]],
+    surprise_info: dict,
+    propagating_parents: list[dict],
+    layers_summary: list[dict],
+    *,
+    cur_label: str,
+    root: Path = ROOT,
+) -> str:
+    """Write concrete diff/notes evidence for a cold read-only convergence surprise evaluation."""
+    next_label = surprise_info["proposed_layer"]
+    safe_next = _safe_layer_tag(next_label)
+    rel = f"work/_logs/sleep-{primary_origin}-surprise-{safe_next}-input.md"
+    p = root / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+
+    lines = [
+        f"# Convergence Surprise Evidence (`{primary_origin}` before `{next_label}`)",
+        "",
+        f"- **Wave Origin(s) (`N`):** `{format_origins(origins)}`",
+        f"- **Triggered Surprise Cue(s):** {'; '.join(surprise_info['cues'])}",
+        f"- **Transition:** `{surprise_info['cur_label']}` (`{surprise_info['cur_node_count']}` nodes) -> proposed `{next_label}` (`{surprise_info['proposed_node_count']}` nodes, ripple hop `{surprise_info['next_hop']}`)",
+        f"- **Re-evaluation Share:** `{surprise_info['re_eval_count']}/{surprise_info['proposed_node_count']}` (`{surprise_info['re_eval_ratio']:.1%}`)",
+    ]
+    if surprise_info["origin_reentry"]:
+        lines.append(f"- **Origin Re-entry:** {', '.join(f'`{s}`' for s in surprise_info['origin_reentry'])}")
+    if surprise_info["cycling_slugs"]:
+        cyc = ", ".join(f"`{s}` ({c}x)" for s, c in sorted(surprise_info["cycling_slugs"].items()))
+        lines.append(f"- **Cycling Slugs (`>={SURPRISE_SLUG_RE_EVAL_COUNT}x`):** {cyc}")
+
+    if layers_summary:
+        lines.extend(["", "## Layer Progression So Far", ""])
+        for s3 in layers_summary:
+            lines.append(
+                f"- `{s3['layer']}` (`{s3['commit']}`): `delta={len(s3['delta_slugs'])}`, "
+                f"`no_delta={len(s3['no_delta_slugs'])}`, `propagating={len(s3['propagating'])}`"
+            )
+
+    lines.extend(["", f"## Propagating Parents in `{cur_label}`", ""])
+    commit_shas: list[str] = []
+    parent_paths: list[str] = []
+    for p_info in propagating_parents[:20]:
+        pslug = p_info["slug"]
+        psha = str(p_info.get("commit_sha") or "")
+        if psha and psha not in commit_shas:
+            commit_shas.append(psha)
+        post_rel = f"content/posts/{pslug}.md"
+        if post_rel not in parent_paths:
+            parent_paths.append(post_rel)
+        notes_path = _resolve_layer_notes_path(pslug, src_layer_tag=cur_label, root=root)
+        notes_rel = notes_path.relative_to(root).as_posix() if notes_path.is_file() else f"work/{pslug}/notes.md"
+        summary_line = ""
+        if notes_path.is_file():
+            nt = notes_path.read_text(encoding="utf-8", errors="replace")
+            sm = re.findall(r"^SUMMARY:\s*(.+)$", nt, flags=re.MULTILINE)
+            if sm:
+                summary_line = sm[-1].strip()
+        r_cnt = len(p_info.get("restater_slugs") or [])
+        mode = "propagates: core" if p_info.get("propagates_core") else f"propagates ({r_cnt} restaters)"
+        lines.append(f"- `{pslug}@{psha}` ({mode}, `{notes_rel}`): {summary_line or '(see notes.md)'}")
+
+    lines.extend(["", f"## Proposed `{next_label}` Preview (Not Yet Dispatched)", ""])
+    for item in surprise_info["proposed_preview"]:
+        lines.append(f"- `{item['slug']}` <- {', '.join(f'`{pr}`' for pr in item['priors'])}")
+
+    if commit_shas and parent_paths:
+        lines.extend(["", f"## Shipped Diff Excerpt from `{cur_label}`", ""])
+        diff_chunks: list[str] = []
+        for sha in commit_shas[:3]:
+            proc = await run_cmd(
+                ["git", "diff", "-U1", f"{sha}^", sha, "--", *parent_paths[:12]],
+                cwd=root,
+                check=False,
+            )
+            if proc.returncode == 0 and proc.stdout.strip():
+                diff_chunks.append(proc.stdout.strip())
+        combined_diff = "\n\n".join(diff_chunks)
+        if len(combined_diff) > 12000:
+            combined_diff = combined_diff[:12000] + "\n... [truncated; inspect full commits via `git show <sha>`]"
+        if combined_diff:
+            lines.append("```diff")
+            lines.append(combined_diff)
+            lines.append("```")
+
+    p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return rel
+
+
+async def evaluate_convergence_surprise(
+    primary_origin: str,
+    origins: list[tuple[str, str]],
+    surprise_info: dict,
+    propagating_parents: list[dict],
+    layers_summary: list[dict],
+    *,
+    cur_label: str,
+    consecutive_surprises: int,
+    last_surprise_log: str | None,
+    recap_type: str,
+    agent_model: str,
+    root: Path = ROOT,
+) -> tuple[str, dict]:
+    """Evaluate a structural convergence surprise under `/ontological-clarity`.
+
+    First surprise in a ripple invokes ONE fresh cold read-only `recap-<sha8>` pass
+    over the actual diffs and Origin `N` (`PROCEED` vs `HOLD`). A 2nd consecutive
+    unresolved surprise in the same ripple escalates directly to `HOLD` without
+    asking the finite model to self-certify indefinitely.
+    """
+    next_label = surprise_info["proposed_layer"]
+    safe_next = _safe_layer_tag(next_label)
+    eval_log_rel = f"work/_logs/sleep-{primary_origin}-surprise-{safe_next}.md"
+    input_log_rel = await write_surprise_input_report(
+        primary_origin,
+        origins,
+        surprise_info,
+        propagating_parents,
+        layers_summary,
+        cur_label=cur_label,
+        root=root,
+    )
+
+    if consecutive_surprises + 1 >= MAX_CONSECUTIVE_UNRESOLVED_SURPRISES:
+        eval_path = root / eval_log_rel
+        eval_path.parent.mkdir(parents=True, exist_ok=True)
+        eval_path.write_text(
+            f"# Convergence Surprise Hold (`{primary_origin}` before `{next_label}`)\n\n"
+            f"- **Verdict:** `HOLD` (consecutive unresolved surprise #{consecutive_surprises + 1} >= {MAX_CONSECUTIVE_UNRESOLVED_SURPRISES} — escalated to Operator per `the-folded-self-image-and-the-bound-of-simulation`)\n"
+            f"- **Previous Surprise Evaluation (`PROCEED`):** `{last_surprise_log or 'n/a'}`\n"
+            f"- **Current Evidence File:** `{input_log_rel}`\n"
+            f"- **Triggered Cue(s):** {'; '.join(surprise_info['cues'])}\n\n"
+            "## Operator Next Step\n\n"
+            "Inspect the previous `PROCEED` log and the current evidence file to decide whether a secondary ground overextended past `/ontological-clarity` and `N`, or whether a genuine corpus-wide shift belongs in `/deep-sleep` (or override explicitly with `ignore_convergence_gate=true`).\n",
+            encoding="utf-8",
+        )
+        return "HOLD", {
+            **surprise_info,
+            "verdict": "HOLD",
+            "reason": "consecutive_unresolved_surprise",
+            "input_log": input_log_rel,
+            "log": eval_log_rel,
+            "previous_surprise_log": last_surprise_log,
+            "summary": f"Escalated to Operator on consecutive unresolved surprise #{consecutive_surprises + 1} before {next_label}.",
+        }
+
+    origin_str = format_origins(origins)
+    origin_paths = ", ".join(f"`content/posts/{slug}.md`" for slug, _ in origins)
+    pre_dirty = await snapshot_dirty_paths(root=root)
+    prompt = (
+        f"Read-only mid-ripple `/sleep` convergence surprise evaluation before `{next_label}` in `{root}`.\n"
+        f"- Wave Origin(s) (`N`): `{origin_str}` ({origin_paths})\n"
+        f"- Concrete surprise evidence (cues, layer progression, parent summaries, shipped diffs, proposed `{next_label}` preview): `{input_log_rel}`\n"
+        f"- Target evaluation output file (ONLY file you may write): `{eval_log_rel}`\n"
+        f"- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md` first (*The Premise*, *Method: On failure or surprise*, *Self-Check*, *Renewal*), then read Wave Origin(s) `N`, `{input_log_rel}`, and any specific `{cur_label}` parent `notes.md` or `git show` hunks needed to trace the actual edits.\n"
+        "- **STRICTLY READ-ONLY ON TRACKED FILES:** Do NOT modify any file under `content/`, `docs/`, `scripts/`, `AGENTS.md`, `work/wave.md`, or `~/.grok/skills/`. Do NOT write a `STATUS: IN_PROGRESS` stub or `RECAP: confirmed`.\n"
+        f"- Apply `/ontological-clarity` (*On failure or surprise*): treat the structural cue strictly as a surprise to evaluate (never a blind yes/no law). Trace the actual shipped edits in `{cur_label}` and queued `{next_label}` pairs back to `/ontological-clarity` and Wave Origin `N`:\n"
+        f"  - Return `verdict=\"PROCEED\"` ONLY if the edits in `{cur_label}` and queued `{next_label}` targets remain strictly anchored to `/ontological-clarity` and `N`'s bounded cut with zero secondary-ground hardening (e.g., genuine hub fan-out or a distinct orthogonal interface).\n"
+        "  - Return `verdict=\"HOLD\"` if a shorthand has hardened into a secondary ground, drifted beyond `N`, collided with `/ontological-clarity` itself, or surfaced a genuine premise tension looping back onto Origin `N` (naming the exact `drift_origin` commit/slug/passage).\n"
+        f"- Write your concise causal trace and verdict (`SURPRISE_EVAL: PROCEED` or `SURPRISE_EVAL: HOLD`) to `{eval_log_rel}`.\n"
+        f"**Mandatory completion rule:** Call `finish` matching the schema (`verdict`: `\"PROCEED\"` or `\"HOLD\"`, `log`: `\"{eval_log_rel}\"`, `summary`: 1-sentence causal finding, `drift_origin`: exact slug/commit/passage if `HOLD` else `\"none\"`). Do NOT call `send_message`."
+    )
+
+    try:
+        ev = await agent(
+            prompt=prompt,
+            schema=CONVERGENCE_EVAL_SCHEMA,
+            role=f"Surprise Evaluator (before {next_label}): {primary_origin}",
+            type_name=recap_type,
+            workspace="inherit",
+            model=agent_model,
+        )
+    except Exception as exc:
+        if is_quota_exhaustion_error(str(exc)):
+            return "QUOTA_EXHAUSTED", {
+                **surprise_info,
+                "verdict": "HOLD",
+                "reason": "quota_exhausted",
+                "input_log": input_log_rel,
+                "log": eval_log_rel,
+                "summary": f"Surprise evaluator hit HTTP 429 quota exhaustion before {next_label}.",
+            }
+        eval_path = root / eval_log_rel
+        eval_path.parent.mkdir(parents=True, exist_ok=True)
+        eval_path.write_text(
+            f"# Convergence Surprise Hold (`{primary_origin}` before `{next_label}`)\n\n"
+            f"- **Verdict:** `HOLD` (evaluator error: `{type(exc).__name__}: {exc}`)\n"
+            f"- **Evidence File:** `{input_log_rel}`\n",
+            encoding="utf-8",
+        )
+        return "HOLD", {
+            **surprise_info,
+            "verdict": "HOLD",
+            "reason": f"evaluator_error: {type(exc).__name__}",
+            "input_log": input_log_rel,
+            "log": eval_log_rel,
+            "summary": f"Surprise evaluator crashed before {next_label}: {type(exc).__name__}: {exc}",
+        }
+
+    post_dirty = await snapshot_dirty_paths(root=root)
+    unexpected_dirty = sorted(post_dirty - pre_dirty)
+    verdict = str(ev.get("verdict") or "HOLD").strip().upper()
+    summary = str(ev.get("summary") or "").strip()
+    drift_origin = str(ev.get("drift_origin") or "").strip()
+    if unexpected_dirty:
+        verdict = "HOLD"
+        summary = f"Read-only surprise evaluator modified tracked file(s): {', '.join(unexpected_dirty)}. {summary}".strip()
+    if verdict not in ("PROCEED", "HOLD"):
+        verdict = "HOLD"
+
+    return verdict, {
+        **surprise_info,
+        "verdict": verdict,
+        "reason": "evaluated_proceed" if verdict == "PROCEED" else "evaluated_hold",
+        "input_log": input_log_rel,
+        "log": eval_log_rel,
+        "summary": summary,
+        "drift_origin": drift_origin,
+        "unexpected_dirty": unexpected_dirty,
+    }
+
+
 def _is_noop_todo_line(line: str) -> bool:
     stripped = line.strip()
     if not stripped or re.match(rf"^{SIGNOFF_META_PREFIX_PAT}", stripped):
@@ -1831,6 +2159,7 @@ def build_sleep_drafter_prompt(
     *,
     layer_label: str,
     today: str,
+    origins: list[tuple[str, str]] | None = None,
     repair_error: str | None = None,
     reopen_t_items: bool = False,
 ) -> str:
@@ -1847,10 +2176,23 @@ def build_sleep_drafter_prompt(
         if prior_notes
         else ""
     )
+    origin_anchor_line = ""
+    if not is_l1 and origins:
+        origin_str = format_origins(origins)
+        origin_paths = ", ".join(f"`content/posts/{o_slug}.md`" for o_slug, _ in origins)
+        origin_anchor_line = (
+            f"- Wave Origin Anchor (`N`): `{origin_str}` ({origin_paths}) — read alongside active prior(s) so any `{layer_label}` refinement stays bounded to `N` and `/ontological-clarity` "
+            "(test the actual causal mechanism in context, never hardening a previous hop's shorthand into a standing verbal/stylistic rule; if aligning to `Prior` would overextend beyond `N` or collide with `/ontological-clarity`, do not propagate it—return `NO_DELTA` where the target holds under `/ontological-clarity` and `N`, or `HOLD` on a genuine premise conflict).\n"
+        )
+    carry_over_ref = (
+        "`work/carry-over.md`, "
+        if is_l1 and (ROOT / "work" / "carry-over.md").is_file()
+        else ""
+    )
     layer_rule = (
         "In `L1`, test strictly whether the target has an obvious contradiction or logical inconsistency against `N`'s cut, OR requires the direct reverse link `[<N>](../<N>/)` at a step its derivation already takes (which is `DELTA (terminal)` when no claim is contradicted), OR has a broken repository / 1:1 EN-ZH `信` invariant."
         if is_l1
-        else f"In `{layer_label}`, test strictly whether the target has an obvious contradiction or logical inconsistency with the claim moved by active prior(s) `{prior_str}`{notes_hint}."
+        else f"In `{layer_label}`, test strictly whether the target has an obvious contradiction or logical inconsistency with the claim moved by active prior(s) `{prior_str}`{notes_hint}, anchored to Wave Origin `N` and `/ontological-clarity`."
     )
     repair_block = ""
     if repair_error:
@@ -1869,12 +2211,13 @@ def build_sleep_drafter_prompt(
     return (
         f"Stage 1 `/sleep` `{layer_label}` prior-conditioned evaluation for `{slug}` in `{ROOT}`.\n"
         f"- Active Prior(s): `{prior_str}` ({prior_files})\n"
+        f"{origin_anchor_line}"
         f"{sweep_reason_line}"
         f"- Target file: `content/posts/{slug}.md`\n"
         f"- Workspace: `work/{slug}/` (`work/{slug}/notes.md`, plus `work/{slug}/en.md` if `DELTA`)\n"
         f"- Today's sign-off date: `{today}`\n"
         f"- Mode: `/sleep` (`{layer_label}`) under `/ontological-clarity` and `\"非必要不变更，防止无意识漂移\"`. {layer_rule}\n"
-        "- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, `AGENTS.md`, `content/posts/README.md`, `work/carry-over.md` (if present), the active prior post(s), `content/posts/<slug>.md`, linked neighbors as needed, and relevant entries in `content/book/index-of-premises.md`. NEVER read `work/wave.md`.\n"
+        f"- Read `/Users/jingliang/.gemini/config/plugins/ontological-clarity/skills/ontological-clarity/SKILL.md`, `AGENTS.md`, `content/posts/README.md`, {carry_over_ref}the active prior post(s), `content/posts/<slug>.md`, linked neighbors as needed, and relevant entries in `content/book/index-of-premises.md`. NEVER read `work/wave.md`.\n"
         f"- Put `# {layer_label} Evaluation ({slug}) — Prior: {prior_str}` on line 1 of `work/{slug}/notes.md`.\n"
         "- Never open `DELTA` for minor improvements, optional polish, thematic link-stuffing, or external \"ground truth\" rechecking.\n"
         "- **Book / Index updates (`### For work/todo.md`, never inline staged prose):** Never stage inline `content/book/index-of-premises.md` replacements in `work/<slug>/notes.md` during `/sleep`. If your moved cut contradicts any entry in `content/book/index-of-premises.md` or another `content/book/<name>.md` surface, record a **self-contained** 1-line `_book:<name>` item under `### For work/todo.md` naming the exact `### ` heading, line numbers, contradicted wording, and moved cut (never pointing to ephemeral `work/<slug>/notes.md`); `/sleep`'s conditional final `Sleep Book Sync` pass settles flagged `_book:<name>` surfaces directly after `_post-wave-sweep`.\n"
@@ -2227,6 +2570,7 @@ async def run_sleep_node(
     sem: asyncio.Semaphore,
     *,
     layer_label: str,
+    origins: list[tuple[str, str]],
     drafter_type: str,
     translator_type: str,
     agent_model: str,
@@ -2246,7 +2590,7 @@ async def run_sleep_node(
 
         # Stage 1: Drafter (+ at most 1 repair pass)
         dres = await agent(
-            prompt=build_sleep_drafter_prompt(node, layer_label=layer_label, today=today),
+            prompt=build_sleep_drafter_prompt(node, layer_label=layer_label, today=today, origins=origins),
             schema=DRAFTER_SCHEMA,
             role=f"Drafter ({layer_label}): {slug}",
             type_name=drafter_type,
@@ -2263,7 +2607,7 @@ async def run_sleep_node(
             repairs += 1
             repair_notes.append(f"Stage 1 ({summarize_gate_error(err1)})")
             dres = await agent(
-                prompt=build_sleep_drafter_prompt(node, layer_label=layer_label, today=today, repair_error=err1),
+                prompt=build_sleep_drafter_prompt(node, layer_label=layer_label, today=today, origins=origins, repair_error=err1),
                 schema=DRAFTER_SCHEMA,
                 role=f"Drafter Repair ({layer_label}): {slug}",
                 type_name=drafter_type,
@@ -2309,7 +2653,7 @@ async def run_sleep_node(
                         "repair_notes": repair_notes,
                     }
                 dres = await agent(
-                    prompt=build_sleep_drafter_prompt(node, layer_label=layer_label, today=today, reopen_t_items=True),
+                    prompt=build_sleep_drafter_prompt(node, layer_label=layer_label, today=today, origins=origins, reopen_t_items=True),
                     schema=DRAFTER_SCHEMA,
                     role=f"Drafter Reopen ({layer_label}): {slug}",
                     type_name=drafter_type,
@@ -2388,6 +2732,7 @@ async def safe_run_sleep_node(
     sem: asyncio.Semaphore,
     *,
     layer_label: str,
+    origins: list[tuple[str, str]],
     drafter_type: str,
     translator_type: str,
     agent_model: str,
@@ -2397,6 +2742,7 @@ async def safe_run_sleep_node(
             node,
             sem,
             layer_label=layer_label,
+            origins=origins,
             drafter_type=drafter_type,
             translator_type=translator_type,
             agent_model=agent_model,
@@ -2875,6 +3221,7 @@ async def execute_layer_ripple(
     origins: list[tuple[str, str]],
     evaluated: set[tuple[str, str]],
     visited_sleep: set[str],
+    slug_eval_counts: dict[str, int],
     prior_layer_of_slug: dict[str, str],
     prior_commit_layer: dict[tuple[str, str], str],
     latest_commit_of_slug: dict[str, str],
@@ -2882,22 +3229,32 @@ async def execute_layer_ripple(
     wave_no_deltas: list[str],
     layers_summary: list[dict],
     problems: list[str],
+    surprise_evaluations: list[dict],
     concurrency_override: object,
     drafter_type: str,
     translator_type: str,
+    recap_type: str,
     agent_model: str,
+    initial_hop: int = 1,
+    extended_hop_cue: int = SURPRISE_EXTENDED_HOP,
+    ignore_convergence_gate: bool = False,
     round_deltas: list[str] | None = None,
-) -> tuple[str | None, list[dict], list[dict]]:
+) -> tuple[str | None, list[dict], list[dict], dict | None]:
     """Run L_k ripple from `initial_nodes` until `DELTA_k^propagates = ∅` or halt."""
     cur_label = initial_label
     cur_nodes = initial_nodes
+    cur_hop = max(1, initial_hop)
+    consecutive_surprises = 0
+    last_surprise_log: str | None = None
+    origin_slugs = [slug for slug, _ in origins]
+    primary_origin = origin_slugs[0]
 
     while cur_nodes:
         if (ROOT / "work" / "_wake" / "interrupt").exists() or not wave_matches_origins(origins, root=ROOT):
-            return "PAUSED_FOR_WAKE", [], []
-        mismatches = check_charter_hashes(drafter_type, translator_type, args["recap_type"], root=ROOT)
+            return "PAUSED_FOR_WAKE", [], [], None
+        mismatches = check_charter_hashes(drafter_type, translator_type, recap_type, root=ROOT)
         if mismatches:
-            return f"CHARTER_CHANGED:{mismatches}", [], []
+            return f"CHARTER_CHANGED:{mismatches}", [], [], None
 
         w = (
             max(1, int(concurrency_override))
@@ -2925,6 +3282,7 @@ async def execute_layer_ripple(
                 n,
                 sem,
                 layer_label=cur_label,
+                origins=origins,
                 drafter_type=drafter_type,
                 translator_type=translator_type,
                 agent_model=agent_model,
@@ -2959,6 +3317,7 @@ async def execute_layer_ripple(
                 wave_no_deltas.append(s)
         for r in completed_nodes:
             prior_layer_of_slug[r["slug"]] = cur_label
+            slug_eval_counts[r["slug"]] = slug_eval_counts.get(r["slug"], 0) + 1
 
         # Include any nodes in cur_label that already completed as DELTA (propagates) before a resume
         propagating_all = list(s3["propagating"])
@@ -2994,11 +3353,14 @@ async def execute_layer_ripple(
         )
 
         if hold_nodes:
-            return "HOLD", hold_nodes, failed_nodes
+            return "HOLD", hold_nodes, failed_nodes, None
         if failed_nodes:
-            return "NODE_FAILURE", hold_nodes, failed_nodes
+            return "NODE_FAILURE", hold_nodes, failed_nodes, None
         if skipped_nodes or (ROOT / "work" / "_wake" / "interrupt").exists():
-            return "PAUSED_FOR_WAKE", hold_nodes, failed_nodes
+            return "PAUSED_FOR_WAKE", hold_nodes, failed_nodes, None
+
+        if cur_label == "L1" and retire_carry_over_after_l1(root=ROOT):
+            log("Retired work/carry-over.md -> work/_plan-consolidation/carry-over-consumed.md after L1 settlement")
 
         if not propagating_all:
             break
@@ -3020,7 +3382,51 @@ async def execute_layer_ripple(
             break
 
         next_l_num = max_l_num_in_wave((ROOT / "work" / "wave.md").read_text(encoding="utf-8")) + 1
-        cur_label = f"L{next_l_num}"
+        next_label = f"L{next_l_num}"
+        next_hop = cur_hop + 1
+
+        if not ignore_convergence_gate:
+            surprise = detect_convergence_surprise(
+                next_nodes,
+                cur_label=cur_label,
+                cur_node_count=len(cur_nodes),
+                next_label=next_label,
+                next_hop=next_hop,
+                origin_slugs=origin_slugs,
+                slug_eval_counts=slug_eval_counts,
+                extended_hop_cue=extended_hop_cue,
+            )
+            if surprise is None:
+                consecutive_surprises = 0
+                last_surprise_log = None
+            else:
+                phase(f"Convergence surprise evaluation (before {next_label})")
+                log(f"Convergence surprise before {next_label}: {'; '.join(surprise['cues'])}")
+                ev_verdict, ev_detail = await evaluate_convergence_surprise(
+                    primary_origin,
+                    origins,
+                    surprise,
+                    propagating_all,
+                    layers_summary,
+                    cur_label=cur_label,
+                    consecutive_surprises=consecutive_surprises,
+                    last_surprise_log=last_surprise_log,
+                    recap_type=recap_type,
+                    agent_model=agent_model,
+                    root=ROOT,
+                )
+                surprise_evaluations.append(ev_detail)
+                if ev_verdict == "QUOTA_EXHAUSTED":
+                    return "QUOTA_EXHAUSTED", [], [], ev_detail
+                if ev_verdict != "PROCEED":
+                    log(f"Convergence surprise before {next_label}: HOLD ({ev_detail.get('summary', '')})")
+                    return "SURPRISE_HOLD", [], [], ev_detail
+                consecutive_surprises += 1
+                last_surprise_log = ev_detail.get("log")
+                log(f"Convergence surprise before {next_label}: PROCEED ({ev_detail.get('summary', '')})")
+
+        cur_label = next_label
+        cur_hop = next_hop
         append_layer_section(cur_label, next_nodes, root=ROOT)
         for n in next_nodes:
             visited_sleep.add(n["slug"])
@@ -3029,7 +3435,7 @@ async def execute_layer_ripple(
         union_visited_in_wave([n["slug"] for n in next_nodes], root=ROOT)
         cur_nodes = next_nodes
 
-    return None, [], []
+    return None, [], [], None
 
 
 async def main() -> dict:
@@ -3039,6 +3445,8 @@ async def main() -> dict:
     concurrency_override = args.get("concurrency")
     agent_model = args.get("model", "inherit")
     raw_origins = args.get("origins")
+    extended_hop_cue = max(2, int(args.get("extended_hop_cue", SURPRISE_EXTENDED_HOP)))
+    ignore_convergence_gate = bool(args.get("ignore_convergence_gate", False))
 
     today = datetime.now().strftime("%Y-%m-%d")
     mismatches = check_charter_hashes(drafter_type, translator_type, recap_type, root=ROOT)
@@ -3095,8 +3503,11 @@ async def main() -> dict:
     wave_no_deltas: list[str] = []
     hold_nodes: list[dict] = []
     failed_nodes: list[dict] = []
+    surprise_evaluations: list[dict] = []
+    surprise_hold: dict | None = None
     evaluated: set[tuple[str, str]] = set()
     visited_sleep: set[str] = set(origin_slugs)
+    slug_eval_counts: dict[str, int] = {}
     prior_layer_of_slug: dict[str, str] = {}
     prior_commit_layer: dict[tuple[str, str], str] = {}
     latest_commit_of_slug: dict[str, str] = {slug: sha.lower() for slug, sha in origins}
@@ -3120,6 +3531,7 @@ async def main() -> dict:
                 evaluated.add((it["slug"], p_tok))
             if it["checked"]:
                 prior_layer_of_slug[it["slug"]] = lyr["label"]
+                slug_eval_counts[it["slug"]] = slug_eval_counts.get(it["slug"], 0) + 1
                 if it["delta_sha"]:
                     sha_low = it["delta_sha"].lower()
                     prior_commit_layer[(it["slug"], sha_low)] = lyr["label"]
@@ -3315,6 +3727,7 @@ async def main() -> dict:
             break
 
     # If the last existing layer finished completely with DELTA (propagates) before a pause, expand Lk now
+    halt_reason: str | None = None
     if pending_layer is None and existing_layers and not is_wave_item_checked(wave_text, "_post-wave-sweep"):
         last_lyr = existing_layers[-1]
         if all(it["checked"] or it["hold"] for it in last_lyr["items"]):
@@ -3356,24 +3769,66 @@ async def main() -> dict:
                 if next_nodes:
                     next_l_num = max_l_num_in_wave(wave_text) + 1
                     next_label = f"L{next_l_num}"
-                    append_layer_section(next_label, next_nodes, root=ROOT)
-                    for n in next_nodes:
-                        visited_sleep.add(n["slug"])
-                        for p_tok in n["priors"]:
-                            evaluated.add((n["slug"], p_tok))
-                    union_visited_in_wave([n["slug"] for n in next_nodes], root=ROOT)
-                    wave_text = wave_path.read_text(encoding="utf-8")
-                    pending_layer = (next_label, next_nodes)
+                    next_hop = count_trailing_ripple_hops(existing_layers) + 1
+                    proceed_resume = True
+                    if not ignore_convergence_gate:
+                        surprise = detect_convergence_surprise(
+                            next_nodes,
+                            cur_label=last_lyr["label"],
+                            cur_node_count=len(last_lyr["items"]),
+                            next_label=next_label,
+                            next_hop=next_hop,
+                            origin_slugs=origin_slugs,
+                            slug_eval_counts=slug_eval_counts,
+                            extended_hop_cue=extended_hop_cue,
+                        )
+                        if surprise is not None:
+                            phase(f"Convergence surprise evaluation (resume before {next_label})")
+                            log(f"Convergence surprise (resume) before {next_label}: {'; '.join(surprise['cues'])}")
+                            ev_verdict, ev_detail = await evaluate_convergence_surprise(
+                                primary_origin,
+                                origins,
+                                surprise,
+                                last_prop,
+                                layers_summary,
+                                cur_label=last_lyr["label"],
+                                consecutive_surprises=0,
+                                last_surprise_log=None,
+                                recap_type=recap_type,
+                                agent_model=agent_model,
+                                root=ROOT,
+                            )
+                            surprise_evaluations.append(ev_detail)
+                            if ev_verdict == "QUOTA_EXHAUSTED":
+                                halt_reason = "QUOTA_EXHAUSTED"
+                                surprise_hold = ev_detail
+                                proceed_resume = False
+                            elif ev_verdict != "PROCEED":
+                                halt_reason = "SURPRISE_HOLD"
+                                surprise_hold = ev_detail
+                                proceed_resume = False
+                            else:
+                                log(f"Convergence surprise (resume) before {next_label}: PROCEED ({ev_detail.get('summary', '')})")
+                    if proceed_resume:
+                        append_layer_section(next_label, next_nodes, root=ROOT)
+                        for n in next_nodes:
+                            visited_sleep.add(n["slug"])
+                            for p_tok in n["priors"]:
+                                evaluated.add((n["slug"], p_tok))
+                        union_visited_in_wave([n["slug"] for n in next_nodes], root=ROOT)
+                        wave_text = wave_path.read_text(encoding="utf-8")
+                        pending_layer = (next_label, next_nodes)
 
-    halt_reason: str | None = None
-    if pending_layer is not None:
+    if halt_reason is None and pending_layer is not None:
         p_label, p_nodes = pending_layer
-        halt_reason, hold_nodes, failed_nodes = await execute_layer_ripple(
+        ripple_initial_hop = count_trailing_ripple_hops(parse_sleep_layers_from_wave(wave_text))
+        halt_reason, hold_nodes, failed_nodes, surprise_hold = await execute_layer_ripple(
             p_label,
             p_nodes,
             origins=origins,
             evaluated=evaluated,
             visited_sleep=visited_sleep,
+            slug_eval_counts=slug_eval_counts,
             prior_layer_of_slug=prior_layer_of_slug,
             prior_commit_layer=prior_commit_layer,
             latest_commit_of_slug=latest_commit_of_slug,
@@ -3381,10 +3836,15 @@ async def main() -> dict:
             wave_no_deltas=wave_no_deltas,
             layers_summary=layers_summary,
             problems=problems,
+            surprise_evaluations=surprise_evaluations,
             concurrency_override=concurrency_override,
             drafter_type=drafter_type,
             translator_type=translator_type,
+            recap_type=recap_type,
             agent_model=agent_model,
+            initial_hop=ripple_initial_hop,
+            extended_hop_cue=extended_hop_cue,
+            ignore_convergence_gate=ignore_convergence_gate,
         )
         wave_text = wave_path.read_text(encoding="utf-8")
 
@@ -3543,12 +4003,13 @@ async def main() -> dict:
         prev_sweep_head = head_proc.stdout.strip().lower()
         round_deltas: list[str] = []
 
-        halt_reason, sp_holds, sp_fails = await execute_layer_ripple(
+        halt_reason, sp_holds, sp_fails, sp_surprise_hold = await execute_layer_ripple(
             sp_label,
             s_post_nodes,
             origins=origins,
             evaluated=evaluated,
             visited_sleep=visited_sleep,
+            slug_eval_counts=slug_eval_counts,
             prior_layer_of_slug=prior_layer_of_slug,
             prior_commit_layer=prior_commit_layer,
             latest_commit_of_slug=latest_commit_of_slug,
@@ -3556,14 +4017,21 @@ async def main() -> dict:
             wave_no_deltas=wave_no_deltas,
             layers_summary=layers_summary,
             problems=problems,
+            surprise_evaluations=surprise_evaluations,
             concurrency_override=concurrency_override,
             drafter_type=drafter_type,
             translator_type=translator_type,
+            recap_type=recap_type,
             agent_model=agent_model,
+            initial_hop=1,
+            extended_hop_cue=extended_hop_cue,
+            ignore_convergence_gate=ignore_convergence_gate,
             round_deltas=round_deltas,
         )
         hold_nodes.extend(sp_holds)
         failed_nodes.extend(sp_fails)
+        if sp_surprise_hold is not None:
+            surprise_hold = sp_surprise_hold
         wave_text = wave_path.read_text(encoding="utf-8")
         if halt_reason is None and not round_deltas:
             upsert_wave_checkbox(
@@ -3598,8 +4066,8 @@ async def main() -> dict:
     recap_log: str | None = None
     protected_outer_anchors: list[str] = []
     guard_note: str | None = None
-    quota_exhausted = False
-    if problems:
+    quota_exhausted = halt_reason == "QUOTA_EXHAUSTED"
+    if problems and halt_reason not in ("SURPRISE_HOLD", "QUOTA_EXHAUSTED"):
         open_issues, protected_outer_anchors, recap_log, guard_note, quota_exhausted = await run_conditional_sleep_recap(
             primary_origin,
             problems,
@@ -3609,6 +4077,7 @@ async def main() -> dict:
 
     stop_reason = (
         "QUOTA_EXHAUSTED" if quota_exhausted
+        else "SURPRISE_HOLD" if halt_reason == "SURPRISE_HOLD"
         else "OPEN_ISSUES" if (protected_outer_anchors or open_issues > 0)
         else halt_reason if halt_reason is not None
         else "DONE"
@@ -3617,6 +4086,9 @@ async def main() -> dict:
         has_deep_sleep_tail = "## Deep Sleep Batch" in wave_path.read_text(encoding="utf-8")
         tail_note = " (paused /deep-sleep tail preserved)" if has_deep_sleep_tail else ""
         update_wave_status(f"/sleep complete — ready for /deep-sleep{tail_note}", root=ROOT)
+    elif stop_reason == "SURPRISE_HOLD" and wave_matches_origins(origins, root=ROOT):
+        prop_layer = surprise_hold.get("proposed_layer", "next layer") if surprise_hold else "next layer"
+        update_wave_status(f"/sleep paused (SURPRISE_HOLD before {prop_layer})", root=ROOT)
     elif wave_matches_origins(origins, root=ROOT):
         update_wave_status(f"/sleep paused ({stop_reason})", root=ROOT)
 
@@ -3631,6 +4103,8 @@ async def main() -> dict:
         "no_delta_slugs": wave_no_deltas,
         "hold_nodes": hold_nodes,
         "failed_nodes": failed_nodes,
+        "surprise_hold": surprise_hold,
+        "surprise_evaluations": surprise_evaluations,
         "problems": problems,
         "open_issues": open_issues,
         "recap_log": recap_log,
