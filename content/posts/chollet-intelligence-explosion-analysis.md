@@ -12,7 +12,7 @@ François Chollet's 2017 essay "The Impossibility of Intelligence Explosion" arg
 
 Chollet's strongest observation is that intelligence requires environmental coupling—a brain in a vacuum with zero sensory or tool feedback resolves nothing. Yet his argument slides from "operation requires coupling to a context" to "capability is bounded by the current context." Every human tool from fire and script to semiconductors required environmental coupling, and at no step did situatedness prevent the Mind from restructuring the environment it coupled to; the existence of a coupling describes how action gains traction, not the velocity at which the Mind can modify and compound those couplings through externalized instruments.
 
-援引“没有免费午餐定理”来否定通用能力，是把通用性的连续谱系压扁成了非此即彼的二元对立。该定理成立在数学上一切可能问题空间的均匀分布之上——那是一片早先步骤对后续步骤不留任何痕迹的最大熵噪声基底。相比之下，学习在由先前行动塑造的因果场中展开，这些行动的痕迹在其中登记为可观察地形，具体约束让规律得以跨越相继行动而持续留存；通用性衡量压缩结构的迁移广度，所跨越的是心智在摩擦中界定的诸问题族，而非白噪声。
+援引“没有免费午餐定理”来否定通用能力，是把通用性的连续谱系压扁成了非此即彼的二元对立。该定理成立在数学上一切可能问题空间的均匀分布之上——那是一片早先步骤对后续步骤不留任何痕迹的最大熵噪声基底。相比之下，学习是在由痕迹塑形的因果场中展开的：具体约束让规律得以跨越相继行动而持续留存；而通用性衡量的，正是经过压缩的结构在心智于摩擦中界定的诸问题族之间迁移的跨度，而非在白噪声中的迁移。
 
 ```mermaid
 flowchart TD
@@ -39,7 +39,7 @@ flowchart TD
     style Shift fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Invoking the No Free Lunch theorem to deny general capability collapses a continuum of generality into an all-or-nothing binary. The theorem holds over the uniform distribution of all mathematically possible problem spaces—a maximum-entropy noise floor where earlier steps leave no trace on later ones. Learning, by contrast, unfolds inside a causal field shaped by prior acts, where their traces register as observed terrain and concrete constraints keep regularities persistent across successive acts; generality measures how broadly compressed structure transfers across the problem families the Mind defines under friction rather than across white noise.
+Invoking the No Free Lunch theorem to deny general capability collapses a continuum of generality into an all-or-nothing binary. The theorem holds over the uniform distribution of all mathematically possible problem spaces—a maximum-entropy noise floor where earlier steps leave no trace on later ones. Learning, by contrast, unfolds inside a trace-shaped causal field where concrete constraints keep regularities persistent across acts, and generality measures how broadly compressed structure transfers across the problem families the Mind defines under friction rather than across white noise.
 
 ```mermaid
 flowchart TD

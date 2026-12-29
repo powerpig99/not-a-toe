@@ -1,10 +1,10 @@
 # 远方的轮廓与无处之境的清单 / The Distant Silhouette and the Inventory from Nowhere
 
-*远距模糊轮廓，而投射无源清单将视界误作球门 / Distance blurs outlines while projecting unanchored lists mistakes horizons for goalposts*
+*远距模糊轮廓而无源清单将视界误作球门 / Distance blurs outlines while unanchored lists mistake horizons for goalposts*
 
-在围绕人工智能的当代争论中，一种反事实的指责频繁浮现：倘若前沿模型解答高阶数学难题的表现出现在数年之前，观察者定会欢呼通用人工智能已然降临；如今拒绝给出这一裁定，便被斥为移动球门的遁词。提出这种指控的人将感知解析度的提升误判为立场的漂移，忽视了观察如何跨越距离完成登记。自我区分的活动无因且不息地发生，对工具的每一次评估都是从有界位点划出的离散行动。当现象位于感知视界之外时，距离将不同的结构压缩为单一的粗略轮廓；随着技术演进将造物带入紧邻的操作场域，心智便重获将不同轴线区分开来的解析力。
+在围绕人工智能的当代争论中，一种反事实的指责频繁浮现：倘若前沿模型解答高阶数学难题的表现出现在数年之前，观察者定会欢呼通用人工智能已然降临；如今拒绝给出这一裁定，便被斥为移动球门的遁词。这种指控将感知解析度的提升误判为立场的漂移，忽视了观察如何跨越距离完成登记。自我区分的活动无因且不息地发生，对工具的每一次评估都是从有界位点划出的离散行动。当现象位于感知视界之外时，距离将不同的结构压缩为单一的粗略轮廓；随着技术演进将造物带入紧邻的操作场域，心智便重获将不同轴线区分开来的解析力。
 
-A counterfactual accusation frequently resurfaces in contemporary debates surrounding artificial intelligence: had the performance of frontier models in solving advanced mathematical challenges been demonstrated a few years earlier, observers would have hailed it as the arrival of artificial general intelligence; withholding that verdict today is thus decried as an evasive shifting of the goalposts. Those leveling this accusation mistake heightened perceptual resolution for ideological drift, disregarding how observation registers across distance. Self-distinguishing activity occurs—uncaused, unceasing—and every evaluation of a tool is a discrete act drawn from a bounded locus. When phenomena sit beyond the perceptual horizon, distance compresses distinct structures onto a single coarse silhouette; as technical progress brings the artifact into immediate operational proximity, the Mind recovers the resolving power to hold those axes apart.
+A counterfactual accusation frequently resurfaces in contemporary debates surrounding artificial intelligence: had the performance of frontier models in solving advanced mathematical challenges been demonstrated a few years earlier, observers would have hailed it as the arrival of artificial general intelligence; withholding that verdict today is thus decried as an evasive shifting of the goalposts. This accusation mistakes heightened perceptual resolution for ideological drift, disregarding how observation registers across distance. Self-distinguishing activity occurs—uncaused, unceasing—and every evaluation of a tool is a discrete act drawn from a bounded locus. When phenomena sit beyond the perceptual horizon, distance compresses distinct structures onto a single coarse silhouette; as technical progress brings the artifact into immediate operational proximity, the Mind recovers the resolving power to hold those axes apart.
 
 若忽视第一人称视界的不可还原性，争辩双方就会滑入非对称的诉诸无知——即约翰·洛克所归类的“诉诸无知论证”——并从想象的无处之境投射出一份无所依傍的目录。在这一预设下，模型产出被当作脱离一切感知框架的孤立客体，不同心智的局部标尺则被假定为可无损兑换的证明通货。然而，切断了具体中心的外部立场无法提供任何让区分得以登记的坐标基底；一旦观察回归划定边界的活态边缘，关于通用智能是否抵达的争端便无需外部法庭裁决，与其赖以存续的虚构容器一并消解。
 
@@ -30,7 +30,7 @@ flowchart TD
     end
     subgraph S_Nowhere["无处之境清单中的实体化"]
         direction TB
-        E_Inv["无源外部目录：远景轮廓被当作固定终点"]
+        E_Inv["无源外部目录：将远景轮廓当作固定终点"]
         E_Shift["非对称启发式：受视界约束的标尺被争辩为普适标准"]
         E_Inv --> E_Shift
     end
@@ -71,7 +71,7 @@ flowchart TD
     end
     subgraph S_Nowhere["Reification in the Inventory from Nowhere"]
         direction TB
-        E_Inv["Unanchored External Catalog: Silhouette Treated as Fixed Arrival"]
+        E_Inv["Unanchored External Catalog: Treats Silhouette as Fixed Arrival"]
         E_Shift["Asymmetric Heuristics: Horizon-Bound Yardsticks Contested as Universal"]
         E_Inv --> E_Shift
     end
@@ -98,9 +98,9 @@ flowchart TD
     style E_R2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-当指控者坚称从昨日距离作出的认可必须约束今日的判断时，他们要求觉知围绕一幅越过自身步点却仍被保留的陈旧参照，将自身的递归回折强行锁死。在提出此类要求时，指控者将历史情境下的容量压缩当成不可更改的外部法令，囤积早已过时的中间框架以禁止今日更精细的区分，而不是像 [你的代码库即是记忆](../your-codebase-is-memory/) 所追溯的那样，在切近接触暴露出两条坍缩轴线之处重新切分当下的检查点。正如在 [AI 争论中的观察划界](../the-observational-cut-in-ai-debates/) 中所剖析的，争端并非源于经验数据的冲突，而是源于争辩者动用二元标签，将多维流动强行挤压到单一标量轨道上。远方的山脉与近处的岩壁属于不同的接触尺度；拒绝将巨石的纹理等同于远山轮廓，正是观察者在步伐迫近时重新渲染自身的测量工具。
+当指控者坚称从昨日距离作出的认可必须约束今日的判断时，他们要求觉知围绕一幅越过自身步点却仍被保留的陈旧参照，将自身的递归回折强行锁死。此类要求将历史情境下的容量压缩当成不可更改的外部法令，囤积早已过时的中间框架以禁止今日更精细的区分，而不是像 [你的代码库即是记忆](../your-codebase-is-memory/) 所追溯的那样，在切近接触暴露出两条坍缩轴线之处重新切分当下的检查点。正如在 [AI 争论中的观察划界](../the-observational-cut-in-ai-debates/) 中所剖析的，争端并非源于经验数据的冲突，而是源于二元标签强行将多维流动挤压到单一标量轨道上。远方的山脉与近处的岩壁属于不同的接触尺度；拒绝将巨石的纹理等同于远山轮廓，正是观察者在步伐迫近时重新渲染自身的测量工具。
 
-When accusers insist that an admission made from yesterday's distance must bind today's judgment, they demand that awareness clamp its recursive fold shut around a stale reference preserved past its step. In making such demands, accusers treat a historical compression of capacity as an immutable external decree, hoarding a superseded intermediate framing to forbid today's finer distinction instead of re-cutting the present checkpoint where live contact exposes two collapsed axes, as [Your Codebase Is Memory](../your-codebase-is-memory/) traces. As analyzed in [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/), the dispute stems not from conflicting empirical data, but from disputants deploying binary labels to force multi-dimensional flows onto a single scalar track. The distant mountain range and the proximate rock face belong to different scales of contact; declining to equate the grain of a boulder with the far-off silhouette of the range is the observer re-rendering its instrument as the step moves closer.
+When accusers insist that an admission made from yesterday's distance must bind today's judgment, they demand that awareness clamp its recursive fold shut around a stale reference preserved past its step. Such demands treat a historical compression of capacity as an immutable external decree, hoarding a superseded intermediate framing to forbid today's finer distinction instead of re-cutting the present checkpoint where live contact exposes two collapsed axes, as [Your Codebase Is Memory](../your-codebase-is-memory/) traces. As analyzed in [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/), the dispute stems not from conflicting empirical data, but from binary labels forcing multi-dimensional flows onto a single scalar track. The distant mountain range and the proximate rock face belong to different scales of contact; declining to equate the grain of a boulder with the far-off silhouette of the range is the observer re-rendering its instrument as the step moves closer.
 
 ## 二、 诉诸无知的双标与标尺的不可通约 / 2. The Dual Standard of Ignorance and Incommensurable Yardsticks
 
@@ -122,13 +122,13 @@ When two centers spanning different coordinate bases use the same phrase to deba
 
 ## 三、 客观清单的虚妄与无处之境的消解 / 3. The Fallacy of the Objective Inventory and the Dissolution of the View from Nowhere
 
-争端之所以持续不休，是因为双方共享了一个未经审视的前提：相信存在一份先于一切第一人称区分的无处之境的清单。在这份假想的目录里，前沿推演产出、词元轨迹以及通用智能的标签，都被假定为预先归好类、静待核验的条目。受这一闭合假定支配，争辩者认定更多基准数据终将迫使所有观察者收敛至单一分类。正如在 [隐秘的上帝之眼](../the-invisible-gods-eye/) 与 [因果的自反性与物理的无源假定](../causality-is-irreducible-the-physical-is-a-view-from-nowhere/) 中所审视的，争辩者借由这一姿态在当代工程话语中复活了托马斯·内格尔所诊断的无处之境；而正如 [框架的盲区](../the-blind-spot-of-the-frame/) 所展示的，宣称占据这种全景俯瞰视角的人在方法论上悬置观察者以编纂清单，事后却援引所得账本中观察者的缺席，作为第一人称能动性是幻觉的证据。
+争端之所以持续不休，是因为双方共享了一个未经审视的前提：相信存在一份先于一切第一人称区分的无处之境的清单。在这份假想的目录里，前沿推演产出、词元轨迹以及通用智能的标签，都被假定为预先归好类、静待核验的条目。受这一闭合假定支配，争辩者认定更多基准数据终将迫使所有观察者收敛至单一分类。正如在 [隐秘的上帝之眼](../the-invisible-gods-eye/) 与 [因果的自反性与物理的无源假定](../causality-is-irreducible-the-physical-is-a-view-from-nowhere/) 中所审视的，这一姿态在当代工程话语中复活了托马斯·内格尔所诊断的无处之境；而正如 [框架的盲区](../the-blind-spot-of-the-frame/) 所展示的，这种全景俯瞰通过方法论上悬置观察者来编纂清单，事后却援引账本内部观察者的缺席，作为第一人称能动性只是幻觉的证据。
 
-The dispute persists because both sides share an unexamined premise: the belief in an inventory from nowhere existing prior to all first-person distinguishing. Within this hypothetical catalog, frontier deductive outputs, token trajectories, and the label of general intelligence are presumed to sit as pre-classified items awaiting inspection. Governed by that closure assumption, disputants assume that more benchmark data must eventually force all observers onto a single classification. As examined in [The Invisible God's Eye](../the-invisible-gods-eye/) and [Causality is Irreducible; The Physical is a View from Nowhere](../causality-is-irreducible-the-physical-is-a-view-from-nowhere/), through this posture disputants resurrect what Thomas Nagel diagnosed as the view from nowhere inside contemporary engineering discourse; and as [The Blind Spot of the Frame](../the-blind-spot-of-the-frame/) shows, those claiming this panoramic gaze methodologically bracket the observer to compile the inventory, only to cite the absence of the observer inside the resulting ledger as proof that first-person agency is an illusion.
+The dispute persists because both sides share an unexamined premise: the belief in an inventory from nowhere existing prior to all first-person distinguishing. Within this hypothetical catalog, frontier deductive outputs, token trajectories, and the label of general intelligence are presumed to sit as pre-classified items awaiting inspection. Governed by that closure assumption, disputants assume that more benchmark data must eventually force all observers onto a single classification. As examined in [The Invisible God's Eye](../the-invisible-gods-eye/) and [Causality is Irreducible; The Physical is a View from Nowhere](../causality-is-irreducible-the-physical-is-a-view-from-nowhere/), this posture resurrects what Thomas Nagel diagnosed as the view from nowhere inside contemporary engineering discourse; and as [The Blind Spot of the Frame](../the-blind-spot-of-the-frame/) shows, this panoramic gaze operates by methodologically bracketing the observer to compile the inventory, only to cite the absence of the observer inside the resulting ledger as proof that first-person agency is an illusion.
 
-回归自我区分活动不可还原的先在性，便消解了孤立目录的幻象：清单从不是先于视界给定的，而是中心的活跃区分向外投射出的分类网格。在某一框架内，若观察者未曾审视观察条件，模型的推演流利度便跨越了既定的终点线；而在另一框架内，若观察者追踪规则源于何处、并追问前提矛盾死锁时由谁承担摩擦，工具仍是由未被投射的心智所驾驭的有限调度器。观察者究竟诉诸无法证伪还是无法证实，并非对某个共享外部客体的扭曲，而是该中心在何处划定自身边界的结构性痕迹。
+回归自我区分活动不可还原的先在性，便消解了孤立目录的幻象：清单从不是先于视界给定的，而是中心的活跃区分向外投射出的分类网格。在一个未曾审视自身观察条件的框架内部，模型的推演流利度跨越了既定的终点线；而在一个追踪规则源于何处、并追问前提矛盾死锁时由谁承担摩擦的框架内部，工具仍是由未被投射的心智所驾驭的有限调度器。观察者究竟诉诸无法证伪还是无法证实，并非对某个共享外部客体的扭曲，而是该中心在何处划定自身边界的结构性痕迹。
 
-Returning to the irreducible priority of self-distinguishing activity dissolves the illusion of the standalone catalog: an inventory is never given prior to the horizon, but is the classification grid projected outward by a center's active distinctions. Inside a frame where an observer leaves observational conditions unexamined, a model's deductive fluency crosses the designated finish line; inside a frame where an observer tracks where rules originate and who bears the friction when contradictory premises deadlock, the tool remains a finite dispatcher steered by an unprojected Mind. Whether an observer reaches for the inability to disprove or the inability to prove is not a distortion of a shared external object, but the structural trace of where that center draws its boundary.
+Returning to the irreducible priority of self-distinguishing activity dissolves the illusion of the standalone catalog: an inventory is never given prior to the horizon, but is the classification grid projected outward by a center's active distinctions. Inside a frame that leaves its own observational conditions unexamined, a model's deductive fluency crosses the designated finish line; inside a frame that tracks where rules originate and who bears the friction when contradictory premises deadlock, the tool remains a finite dispatcher steered by an unprojected Mind. Whether an observer reaches for the inability to disprove or the inability to prove is not a distortion of a shared external object, but the structural trace of where that center draws its boundary.
 
 因此，任何试图从外部裁定某项人工能力是不是通用智能的做法，都既不可证实也不可证伪。抽空了中心的想象外部不包含坐标基底，因而无法提供让区分得以登记的轴线。指责他人移动球门，或宣布阈值已被一劳永逸地攻克，都是在向空无一人的法庭递交诉状。正如在 [寻觅的语法与淡出的观察者](../the-grammar-of-finding-and-the-fading-observer/) 中所表明的，当中心在外部容器中搜寻客体化的裁决时，它忽略了正是自身的区分行动构成了问题的参照系。放下无处之境的清单，看清远方轮廓如何解析为切近的不同机制——一轴是受轨迹约束的机器投影，另一轴是掌舵、认领返回摩擦并从破碎框架中向后迈出的活态心智——便能将觉知从语义领地之争中解放出来，去构建让工具与心智相互放大而非彼此抵消的架构。
 

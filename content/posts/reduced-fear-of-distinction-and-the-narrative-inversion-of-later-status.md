@@ -26,7 +26,7 @@ What the label "conventional thinking" registers is strong attachment to prevail
 
 The retrospective inversion follows from where the commentator stands. Observation always lands on formed effects one step behind the generating act. Standing at an end state where high status and unconventional conduct appear together in the same frame, commentary installs status as the independent variable and explains the unconventionality as its downstream privilege.
 
-然而，抉择的残余单向流动。先前的切分重塑了后续行动所能进入的场域；一旦这些切分复利积聚为资本、能见度或制度分量，后来的观察者便将累积残余误读为最初塑形场域的引擎——[拥有更多从不是原因](../having-more-is-never-the-cause/)顺向追溯的存量冻结，此刻被向时间上游回投。[成功学](../cheng-gong-xue/)剖析把幸存者习惯包装成可携带配方的做法，[回报作为前提与因果方向的逆转](../payoff-as-precondition-and-the-reversal-of-causal-direction/)剖析在探索之前预先索求确定回报的做法，而把地位视作许可证，则以第三种面相施行了同一逆转：将既成地位追认为授权依据，把当初筑就它的那些切分归功于它的准许。
+然而，抉择的残余单向流动。先前的切分重塑了后续行动所能进入的场域；一旦这些切分复利积聚为资本、能见度或制度分量，后来的观察者便将累积残余误读为最初塑形场域的引擎——[拥有更多从不是原因](../having-more-is-never-the-cause/)顺向追溯的存量冻结，此刻被向时间上游回投。[成功学](../cheng-gong-xue/)剖析把幸存者习惯包装成可携带配方的做法，[回报作为前提与因果方向的逆转](../payoff-as-precondition-and-the-reversal-of-causal-direction/)剖析在探索之前预先索求确定回报的做法，“地位即许可证”的叙事则呈现了同一逆转的第三种面相：将既成地位追认为授权依据，把当初筑就它的那些切分归功于它的准许。
 
 ```mermaid
 flowchart TD
@@ -34,7 +34,7 @@ flowchart TD
         direction TB
         F1["较弱的地位附着<br/>既有层级之下残余不符的个人代价更低"]
         F2["约束之下的早期非对齐切分<br/>在规模、缓冲或同侪认可到来之前实施区分"]
-        F3["经由活态摩擦的复利累积<br/>先前切分塑造后续行动可得的场域"]
+        F3["经由活态摩擦的复利累积<br/>先前痕迹重塑后续行动所能进入的场域"]
         F4["后来地位与文化光环<br/>财富、能见度与声望作为下游残余登记下来"]
         F1 --> F2 --> F3 --> F4
     end
@@ -57,7 +57,7 @@ flowchart TD
     style I3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Yet the residue of choice runs in one direction. Earlier cuts reshape the field available to subsequent acts; once those cuts compound into capital, visibility, or institutional weight, later observers misread the accumulated residue as the engine that originally shaped the field—the stock-freeze traced forward in [Having More Is Never the Cause](../having-more-is-never-the-cause/) now projected backward in time. Where [Theories After Success](../cheng-gong-xue/) dissects packaging survivor habits into portable recipes and [Payoff as Precondition and the Reversal of Causal Direction](../payoff-as-precondition-and-the-reversal-of-causal-direction/) dissects demanding a guaranteed outcome ahead of inquiry, treating status as license enacts a third face of the same reversal: crediting finished standing with authorizing the cuts that built it.
+Yet the residue of choice runs in one direction. Earlier cuts reshape the field available to subsequent acts; once those cuts compound into capital, visibility, or institutional weight, later observers misread the accumulated residue as the engine that originally shaped the field—the stock-freeze traced forward in [Having More Is Never the Cause](../having-more-is-never-the-cause/) now projected backward in time. Where [Theories After Success](../cheng-gong-xue/) dissects packaging survivor habits into portable recipes and [Payoff as Precondition and the Reversal of Causal Direction](../payoff-as-precondition-and-the-reversal-of-causal-direction/) dissects demanding a guaranteed outcome ahead of inquiry, the status-as-license narrative executes a third face of the same reversal: crediting finished standing with authorizing the cuts that built it.
 
 ```mermaid
 flowchart TD
@@ -65,7 +65,7 @@ flowchart TD
         direction TB
         F1["Weaker Status Attachment<br/>Lower personal cost of mismatch under prevailing hierarchies"]
         F2["Early Unaligned Cuts Under Constraint<br/>Distinctions enacted before scale, buffer, or peer approval"]
-        F3["Compounding Through Live Friction<br/>Earlier cuts shape the field available to later acts"]
+        F3["Compounding Through Live Friction<br/>Earlier traces reshape the field available to later acts"]
         F4["Later Status & Cultural Aura<br/>Wealth, visibility, and standing register as downstream residue"]
         F1 --> F2 --> F3 --> F4
     end
@@ -88,9 +88,9 @@ flowchart TD
     style I3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-当一位业已积累起相当地位的行动者再度作出非常规切分时，要保持这一因果次序清晰，就需将地形与作者身份区分开来。先前的财富或声望并不从外部作用于周遭地形；它是那片地形的可观察形状，由先前与正在进行的抉择塑形而成——物质缓冲更宽，不同的对手方选择倾听，社会摩擦回返更慢。即便如此，既有地位仍是过往抉择沉淀的累积残余，既不是当初筑就它的那些切分的追溯原因，也不会替代此刻正在抉择的心智去主笔下一次切分——这种排他性在[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)中已有追溯。许多坐拥巨额财富与制度声望的人物依然紧缚于同侪认可，回绝任何危及自身形象的偏离；先前行动塑造了那片回报地貌，累积地位是下一步所遇的地形，而作者身份始终留在行动本身。
+当一位业已积累起相当地位的行动者再度作出非常规切分时，要保持这一因果次序清晰，就需将地形与作者身份区分开来。先前的财富或声望会改变周遭地形：它拓宽物质缓冲，改变愿意倾听的对手方，并延缓社会摩擦回返的速度。即便如此，既有地位仍是过往抉择沉淀的累积残余，既不是当初筑就它的那些切分的追溯原因，也不会替代此刻正在抉择的心智去主笔下一次切分——这种排他性在[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)中已有追溯。许多坐拥巨额财富与制度声望的人物依然紧缚于同侪认可，回绝任何危及自身形象的偏离；累积地位重塑了回报地貌，作者身份却始终留在行动本身。
 
-Keeping this order sharp requires separating terrain from authorship when an actor who already holds accumulated standing makes a subsequent unconventional cut. Prior wealth or prestige does not act on the surrounding terrain from outside; it is the observed shape of that terrain formed by prior and ongoing choices—a wider material buffer, different counterparties choosing to listen, and slower return of social friction. Even then, prior standing remains accumulated residue of earlier choices rather than a retroactive cause of the cuts that built it, and it never authors the next cut in place of the Mind now choosing—the exclusivity traced in [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/). Many figures holding immense wealth and institutional prestige remain tightly bound to peer approval and decline every departure that risks their image; prior acts formed that payoff landscape, accumulated standing is the terrain met by the next step, and authorship stays with the act.
+Keeping this order sharp requires separating terrain from authorship when an actor who already holds accumulated standing makes a subsequent unconventional cut. Prior wealth or prestige alters the surrounding terrain: it widens material buffer, changes which counterparties listen, and delays how rapidly social friction returns. Even then, prior standing acts as accumulated residue of earlier choices rather than a retroactive cause of the cuts that built it, and it never authors the next cut in place of the Mind now choosing—the exclusivity traced in [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/). Many figures holding immense wealth and institutional prestige remain tightly bound to peer approval and decline every departure that risks their image; accumulated standing reshapes the payoff landscape while authorship stays with the act.
 
 ## 三、 巴菲特与早于光环的切分 / 3. Buffett and the Cuts That Preceded the Halo
 
@@ -104,7 +104,7 @@ His domestic arrangement—the episode revisited in December 2026 commentary aft
 
 ## 四、 在规模与文化权威之前跨领域重现的次序 / 4. The Same Sequence Across Domains Before Scale and Cultural Authority
 
-同样的次序反复出现在工业与消费创业之中。2002 年 10 月 eBay 收购 PayPal 后，埃隆·马斯克税后净得约 1.8 亿美元，几乎全部投入 SpaceX（约 1 亿美元）、特斯拉（2004 至 2008 年间约 7000 万美元）与 SolarCity（约 1000 万美元）；到 2008 年底，他的流动现金已经耗尽，其间 SpaceX 承受了猎鹰 1 号连续三次失败才在第四飞进入轨道，特斯拉也逼近资不抵债。按家庭标准看，这笔个人资本颇为可观，摆在行业巨头预算旁边却微乎其微：2007 与 2008 年，通用汽车与福特各自每年投入 73 亿至 81 亿美元用于研发——单年开支便超过马斯克多年投入特斯拉总额的百倍——而 NASA 后来的成本评估估算，按传统航天承包模式研制猎鹰 9 号需要 38 亿至 40 亿美元。在当时的汽车与航天共识中，可回收轨道火箭与大众市场电动车被贬为近乎必然的失败；跨出这一共识之举早于制度规模与行业认证。一旦这些企业复利壮大，评论便倒置了时间线：“只有手握那么多钱的人，才冒得起这些险。”
+同样的次序反复出现在工业与消费创业之中。2002 年 10 月 eBay 收购 PayPal 后，埃隆·马斯克税后净得约 1.8 亿美元，几乎全部投入 SpaceX（约 1 亿美元）、特斯拉（2004 至 2008 年间约 7000 万美元）与 SolarCity（约 1000 万美元）；到 2008 年底，他的流动现金已经耗尽，其间 SpaceX 承受了猎鹰 1 号连续三次失败才在第四飞进入轨道，特斯拉也逼近资不抵债。按家庭标准看，这笔个人资本颇为可观，摆在行业巨头预算旁边却微乎其微：2007 与 2008 年，通用汽车与福特各自每年投入 73 亿至 81 亿美元用于研发——单年开支便超过马斯克多年投入特斯拉总额的百倍——而 NASA 后来的成本评估估算，按传统航天承包模式研制猎鹰 9 号需要 38 亿至 40 亿美元。当时汽车与航天共识把可回收轨道火箭与大众市场电动车贬为近乎必然的失败，跨出这一共识之举早于制度规模与行业认证。一旦这些企业复利壮大，评论便倒置了时间线：“只有手握那么多钱的人，才冒得起这些险。”
 
 The same order recurs across industrial and consumer ventures. After eBay acquired PayPal in October 2002, Elon Musk netted roughly $180 million after tax and committed nearly all of it across SpaceX (about $100 million), Tesla (about $70 million from 2004 through 2008), and SolarCity (about $10 million), exhausting his liquid cash by late 2008 as SpaceX endured three consecutive Falcon 1 failures before reaching orbit on its fourth flight and Tesla approached insolvency. Substantial by household standards, that personal capital was tiny beside incumbent budgets: General Motors and Ford each spent $7.3 billion to $8.1 billion per year on research and development in 2007 and 2008—more than a hundred times Musk's multi-year Tesla outlay in a single year—while NASA's later cost assessment estimated traditional aerospace contracting would have required $3.8 billion to $4.0 billion to develop Falcon 9. Stepping outside automotive and aerospace consensus, where reusable orbital rockets and mass-market electric cars were dismissed as near-certain failure, preceded institutional scale and industry validation. Once the companies compounded, commentary inverted the timeline: "only someone with that much money could take those risks."
 
@@ -116,15 +116,15 @@ Airbnb 创始人的起步余地更为单薄。2007 年 10 月，布莱恩·切�
 
 Airbnb's founders started with even thinner margin. In October 2007, unable to cover $1,150 in monthly rent on their San Francisco apartment, Brian Chesky and Joe Gebbia inflated three air mattresses on their living-room floor during a sold-out industrial design conference, earning roughly $1,000 over the weekend. Nathan Blecharczyk joined in February 2008, AirBed & Breakfast launched formally ahead of the August 2008 Democratic National Convention in Denver for roughly eighty bookings, and when venture backing remained closed that fall, the three kept the company solvent by hand-gluing and selling about a thousand novelty election cereal boxes before entering Y Combinator. Strangers sleeping in private homes was widely treated as odd or unsafe; framing peer-to-peer lodging afterward as a norm that only well-funded Silicon Valley insiders could establish reads later platform scale backward into a living room holding three air mattresses, long after an unregistered degree of freedom had been injected without institutional insurance—the initiating move traced in [The Invisible Free Variable and the Retrospective Illusion of Power](../the-free-variable-and-the-retrospective-illusion-of-power/).
 
-横跨 1150 美元房租缺口、10.5 万美元合伙资金，以及以 1.8 亿美元对阵数十亿美元量级行业巨头这些截然不同的起步筹码，同一条单向推演无需借助“精英许可证”之类的额外前提，便已说明每一段经验轨迹——把这些历史案例当成事后“验证”或“证明”，等于把滞后的经验证据立作审裁先在前提的外部法庭，重演了传统决定论理论建构里那种隐蔽的因果倒置。相对所踏入的竞技场，每位行动者起初的地位都很有限，却承接了更高的即时社会、职业或财务摩擦，在既有共识之外作出区分——在人群发觉那些坐标诱人之前，便迁入尚未测绘的地带，正如[成功的几何学](../the-geometry-of-success/)所追溯。对偏离的恐惧更低并不担保回报：在接触中折损的非对齐切分消隐于公共记忆之外，实现复利的少数则作为新基准显现出来；一旦否认坍塌，持守共识者昔日记作扭曲的东西便被吸收为新的基线，这一位移已由[现实扭曲力场颠倒了基线](../the-reality-distortion-field-inverts-the-baseline/)追溯。因此，“精英”并不指认某个天生配发起步许可证的常设阶层；正如[卓异、感知与自我设限的问题场域](../exceptionality-perception-and-the-self-limiting-field-of-problems/)所揭示的，卓异地位是共享感知之场里的关系性地位，而非某套制度铸出的固有属性。事后评论遮蔽的，是多数人自身的分裂姿态：一面想要复利回报与文化地位，一面回避先于它们而来的无遮护偏离。
+横跨 1150 美元房租缺口、10.5 万美元合伙资金，以及以 1.8 亿美元对阵数十亿美元量级行业巨头这些截然不同的起步筹码，同一条单向推演无需借助“精英许可证”之类的额外前提，便已说明每一段经验轨迹——把这些历史案例当成事后“验证”或“证明”，等于把滞后的经验证据立作审裁先在前提的外部法庭，重演了传统决定论理论建构里那种隐蔽的因果倒置。相对所踏入的竞技场，每位行动者起初的地位都很有限，却承接了更高的即时社会、职业或财务摩擦，在既有共识之外作出区分——在人群发觉那些坐标诱人之前，便迁入尚未测绘的地带，正如[成功的几何学](../the-geometry-of-success/)所追溯。对偏离的恐惧更低并不担保回报：在接触中折损的非对齐切分消隐于公共记忆之外，实现复利的少数则作为新基准显现出来；一旦否认坍塌，昔日被共识记作扭曲的东西便被吸收为新的基线，这一位移已由[现实扭曲力场颠倒了基线](../the-reality-distortion-field-inverts-the-baseline/)追溯。因此，“精英”并不指认某个天生配发起步许可证的常设阶层；正如[卓异、感知与自我设限的问题场域](../exceptionality-perception-and-the-self-limiting-field-of-problems/)所揭示的，卓异地位是共享感知之场里的关系性地位，而非某套制度铸出的固有属性。事后评论遮蔽的，是多数人自身的分裂姿态：一面想要复利回报与文化地位，一面回避先于它们而来的无遮护偏离。
 
-Across starting balances spanning $1,150 rent arrears, $105,000 in partner capital, and $180 million pitted against multibillion-dollar incumbents, the same one-way derivation accounts for each empirical trajectory without invoking an extra assumption such as an "elite license"—treating these historical cases as retroactive "validations" or "proofs" turns lagging evidence into an external court over the prior, repeating the subtle causal reversal built into traditional deterministic theory-building. Each actor accepted higher immediate social, professional, or financial friction to distinguish outside prevailing consensus while holding limited standing relative to the arena entered, migrating into unmapped territory before crowds found those coordinates appealing, as traced in [The Geometry of Success](../the-geometry-of-success/). Lower fear of deviation guarantees no payoff: unaligned cuts that break against contact vanish from public lore, while the minority that compound become visible as the new benchmark, and what those holding the consensus once scored as distortion is absorbed as baseline once denial collapses, the shift traced in [The Reality Distortion Field Inverts the Baseline](../the-reality-distortion-field-inverts-the-baseline/). "Elite" therefore names no standing caste endowed with a starting license, just as [Exceptionality, Perception, and the Self-Limiting Field of Problems](../exceptionality-perception-and-the-self-limiting-field-of-problems/) shows exceptional standing to be relational status inside a shared field of perception rather than an inherent property minted by a system. What retrospective commentary hides is the majority's own split posture: wanting the compounded returns and cultural standing while avoiding the unshielded nonconformity that preceded them.
+Across starting balances spanning $1,150 rent arrears, $105,000 in partner capital, and $180 million pitted against multibillion-dollar incumbents, the same one-way derivation accounts for each empirical trajectory without invoking an extra assumption such as an "elite license"—treating these historical cases as retroactive "validations" or "proofs" turns lagging evidence into an external court over the prior, repeating the subtle causal reversal built into traditional deterministic theory-building. Each actor accepted higher immediate social, professional, or financial friction to distinguish outside prevailing consensus while holding limited standing relative to the arena entered, migrating into unmapped territory before crowds found those coordinates appealing, as traced in [The Geometry of Success](../the-geometry-of-success/). Lower fear of deviation guarantees no payoff: unaligned cuts that break against contact vanish from public lore, while the minority that compound become visible as the new benchmark, and what consensus once scored as distortion is absorbed as baseline once denial collapses, the shift traced in [The Reality Distortion Field Inverts the Baseline](../the-reality-distortion-field-inverts-the-baseline/). "Elite" therefore names no standing caste endowed with a starting license, just as [Exceptionality, Perception, and the Self-Limiting Field of Problems](../exceptionality-perception-and-the-self-limiting-field-of-problems/) shows exceptional standing to be relational status inside a shared field of perception rather than an inherent property minted by a system. What retrospective commentary hides is the majority's own split posture: wanting the compounded returns and cultural standing while avoiding the unshielded nonconformity that preceded them.
 
 ## 五、 第一人称位点、防御性封闭与下一次切分 / 5. First-Person Locus, Defensive Closure, and the Next Cut
 
-将“地位即许可证”的倒置追溯回第一人称立足点，便能看清它为何如此轻易反复上演。每一个心智都站在自身的具体位点上，读取由先前行动塑形的局部斜率，同时对下一次精力投向承担不可转让的作者身份——这枚将第一人称认识与单向因果合为一体的硬币，在[第一人称优先与不可分离的因果](../first-person-priority-and-inseparable-causality/)中已有追溯。宣称“精英之所以能无视常规，是因为他们早有地位”，等于在自己与任何非对齐步伐之间架起一道虚构的前置门槛。评论者不再登记自己把即时同侪认可看得重于前景未卜的偏离，而是将这份克制投射为一张缺席的外部许可证。持守这则叙事，在旁观者席位上充当防御性封闭：在这一叙事之下，旁观者护持对现行地位层级的附着，把停在原地框定为形势所迫——如[“普通人视角”的解释陷阱](../the-explanatory-trap-of-the-ordinary-perspective/)所追溯的镇静式封闭——并将一项主动抉择冻结成外部壁垒。
+将“地位即许可证”的倒置追溯回第一人称立足点，便能看清它为何如此轻易反复上演。每一个心智都站在自身的具体位点上，读取由先前痕迹塑形的局部斜率，同时对下一次精力投向承担不可转让的作者身份——这枚将第一人称认识与单向因果合为一体的硬币，在[第一人称优先与不可分离的因果](../first-person-priority-and-inseparable-causality/)中已有追溯。宣称“精英之所以能无视常规，是因为他们早有地位”，等于在自己与任何非对齐步伐之间架起一道虚构的前置门槛。评论者不再登记自己把即时同侪认可看得重于前景未卜的偏离，而是将这份克制投射为一张缺席的外部许可证。这则叙事在旁观者席位上充当防御性封闭：它护持对现行地位层级的附着，把停在原地框定为形势所迫——如[“普通人视角”的解释陷阱](../the-explanatory-trap-of-the-ordinary-perspective/)所追溯的镇静式封闭——并将一项主动抉择冻结成外部壁垒。
 
-Tracing the status-as-license inversion back to the first-person standpoint shows why it recurs so readily. Every Mind stands at its own concrete locus, reading local gradients shaped by prior acts while carrying non-transferable authorship over its next allocation of effort—the inseparable coin of first-person acquaintance and one-way causality traced in [First-Person Priority and Inseparable Causality](../first-person-priority-and-inseparable-causality/). Declaring that "elites can ignore convention because they already hold status" installs an imaginary prerequisite between oneself and any unaligned step. Instead of registering that one values immediate peer approval over uncertain deviation, the commentator projects the restraint onto an absent external license. Holding that story serves as defensive closure at the spectator's seat: under it, the spectator shields attachment to the current status hierarchy, frames staying put as forced by circumstance—the sedative closure traced in [The Explanatory Trap of the "Ordinary Perspective"](../the-explanatory-trap-of-the-ordinary-perspective/)—and freezes an active choice into an outside barrier.
+Tracing the status-as-license inversion back to the first-person standpoint shows why it recurs so readily. Every Mind stands at its own concrete locus, reading local gradients shaped by prior traces while carrying non-transferable authorship over its next allocation of effort—the inseparable coin of first-person acquaintance and one-way causality traced in [First-Person Priority and Inseparable Causality](../first-person-priority-and-inseparable-causality/). Declaring that "elites can ignore convention because they already hold status" installs an imaginary prerequisite between oneself and any unaligned step. Instead of registering that one values immediate peer approval over uncertain deviation, the commentator projects the restraint onto an absent external license. The story operates as defensive closure at the spectator's seat: it shields attachment to the current status hierarchy, frames staying put as forced by circumstance—the sedative closure traced in [The Explanatory Trap of the "Ordinary Perspective"](../the-explanatory-trap-of-the-ordinary-perspective/)—and freezes an active choice into an outside barrier.
 
 当早年的非常规序列复利积聚出高位后，只要同一份地位附着重新抬头，也会在轨迹后段关闭场域。只要附着维持低位，累积的财富与声誉便充当可消耗的垫脚石，用来承接与摩擦的新一轮接触。一旦功成名就的创始人、投资人或组织开始将既得地位、公众光环或预期的未来回报视作必须守卫的城堡，附着便再度升高，偏离的个人代价随之攀升，防御性维系会不断消耗当初筑就这一位置的生成速度——这一硬化过程已由[自我价值、反向财富转移与过去成功的陷阱](../self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/)与[关闭场域与价值生成的因果倒置](../closing-the-field-and-the-causal-reversal-of-value-generation/)追溯。无论身处旁观者席位苦候一张精英许可证，还是坐在赢家席位看守累积的光环，只要把尾随的地位痕迹置于活态行动之前，持续区分便会随之放缓。
 
@@ -134,7 +134,7 @@ flowchart TD
         direction TB
         SP1["对现行地位层级的强烈附着<br/>同侪不符的切身代价居高不下"]
         SP2["后来地位被投射为前置许可证<br/>“精英能无视常规是因为他们早有地位”"]
-        SP3["抉择冻结为外部壁垒<br/>旁观者护持当下位次，同时阻滞非对齐切分"]
+        SP3["抉择冻结为外部壁垒<br/>护持当下位次，同时阻滞非对齐切分"]
         SP1 --> SP2 --> SP3
     end
     subgraph S_Winner["赢家的防御性封闭（复利之后）"]
@@ -146,7 +146,7 @@ flowchart TD
     end
     subgraph S_Edge["第一人称活边沿（敞开的区分）"]
         direction TB
-        E1["结果持作下游痕迹，而非许可证<br/>地位是由先前切分塑形的局部地形，从非主笔"]
+        E1["结果持作下游痕迹，而非许可证<br/>地位塑形局部地形，却不主笔行动"]
         E2["较弱的地位附着压低偏离代价<br/>在无遮护的摩擦中令下一次切分保持敞开"]
         E1 --> E2
     end
@@ -173,7 +173,7 @@ flowchart TD
         direction TB
         SP1["Strong Attachment to Current Status Hierarchy<br/>High felt cost of peer mismatch"]
         SP2["Later Status Projected as Prerequisite License<br/>'Elites can ignore convention because they hold standing'"]
-        SP3["Choice Frozen as Outside Barrier<br/>Spectator protects present rank while stalling unaligned cuts"]
+        SP3["Choice Frozen as Outside Barrier<br/>Protects present rank while stalling unaligned cuts"]
         SP1 --> SP2 --> SP3
     end
     subgraph S_Winner["Winner's Defensive Closure (After Compounding)"]
@@ -185,7 +185,7 @@ flowchart TD
     end
     subgraph S_Edge["First-Person Living Edge (Open Distinction)"]
         direction TB
-        E1["Outcomes Held as Downstream Trace, Never License<br/>Standing is local terrain formed by prior cuts, never the author"]
+        E1["Outcomes Held as Downstream Trace, Never License<br/>Standing shapes local terrain without authoring the act"]
         E2["Weaker Status Attachment Lowers Deviation Cost<br/>Next cut stays open under unshielded friction"]
         E1 --> E2
     end
@@ -204,6 +204,6 @@ flowchart TD
     style E2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-回到第一人称边缘，既让结果作为下游痕迹保持可用，也标出推论的边界：地位、资本与文化权威记录的是先前切分复利沉淀的成果，从不是主笔这些切分的许可证。降低对既有层级的附着并不担保回报，因为无遮护的切分会直面活态摩擦，也可能在接触中折损；当持守周围共识的同侪仍在惩罚偏离时，它压低的是作出下一次区分的个人代价。一旦某条轨迹完成复利，其残余便成为他人向往的标准，而他们却犹疑于沿同一条非对齐之路靠近。不断将后来地位倒读为许可的评论，把鲜活的摩擦冻结成封闭的终态叙事；把地位留在下游位置，则让下一次切分就在心智此刻立足之处保持敞开。
+回到第一人称边缘，既让结果作为下游痕迹保持可用，也标出推论的边界：地位、资本与文化权威记录的是先前切分复利沉淀的成果，从不是主笔这些切分的许可证。降低对既有层级的附着并不担保回报，因为无遮护的切分会直面活态摩擦，也可能在接触中折损；当周围共识仍在惩罚偏离时，它压低的是作出下一次区分的个人代价。一旦某条轨迹完成复利，其残余便成为他人向往的标准，而他们却犹疑于沿同一条非对齐之路靠近。不断将后来地位倒读为许可的评论，把鲜活的摩擦冻结成封闭的终态叙事；把地位留在下游位置，则让下一次切分就在心智此刻立足之处保持敞开。
 
-Returning to the first-person edge keeps outcomes usable as downstream traces while marking the boundary of inference: status, capital, and cultural authority record what prior cuts compounded into, never the license that authored them. Lowering attachment to prevailing hierarchies guarantees no reward, since unshielded cuts meet live friction and can fail under contact; it lowers the personal cost of making the next distinction when peers holding the surrounding consensus still penalize departure. Once a trajectory compounds, its residue becomes the standard others desire yet hesitate to approach by the same unaligned road. Commentary that keeps reading later status backward as permission freezes living friction into a closed end-state narrative; leaving status in its downstream place keeps the next cut open right where the Mind already stands.
+Returning to the first-person edge keeps outcomes usable as downstream traces while marking the boundary of inference: status, capital, and cultural authority record what prior cuts compounded into, never the license that authored them. Lowering attachment to prevailing hierarchies guarantees no reward, since unshielded cuts meet live friction and can fail under contact; it lowers the personal cost of making the next distinction when surrounding consensus still penalizes departure. Once a trajectory compounds, its residue becomes the standard others desire yet hesitate to approach by the same unaligned road. Commentary that keeps reading later status backward as permission freezes living friction into a closed end-state narrative; leaving status in its downstream place keeps the next cut open right where the Mind already stands.

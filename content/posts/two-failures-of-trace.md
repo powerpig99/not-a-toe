@@ -16,9 +16,9 @@ Intelligence is the action: uncaused self-distinguishing already underway at a l
 
 The word *creation* carries both product and act at once. The product is the artifact; the act is intelligence. Observation holds effect, while the cause that produced it remains one step ahead. In the look, only the product is available, so the act is routinely frozen onto the product. Denser residue registers as greater intelligence created, as if the scale of distinguishing stood independent of the activity and the artifact held the capacity of which it is only residue. The dual load of *creation* is the freeze itself: product and act collapsed onto the single readable term.
 
-因果随之在抵达其自变量——心智这一不可化约的先在——之前被截断。[智能只属于心智](../intelligence-belongs-only-to-the-mind/)守住了这一先在，而[Token 效率、模拟与无法弥合的间隙](../token-efficiency-emulation-and-the-unclosable-gap/)则在压缩之下追溯了同一种几何结构：简短形态是走过路径之后结出的果，而不是跳过行走的替代品。[悲观是乐观的阴影](../pessimism-is-the-shadow-of-optimism/)是同一种冻结在心境中的显现：区分是运动，稳定是它留下的痕迹，而阴影并不是第二重边缘。场域由先前与仍在进行的行动不断塑形，更高的速率标示着其中更密集的可用性，却不会扩张递归的边界。变厚的是离散行动借以重新进入的介质；不会迁移的，是发起这些行动的边缘。器物与行动作为果与因分离开来，这正是[非万物之理](../not-a-theory-of-everything/)所阐明的二重性。
+因果随之在抵达其自变量——心智这一不可化约的先在——之前被截断。[智能只属于心智](../intelligence-belongs-only-to-the-mind/)守住了这一先在，而[Token 效率、模拟与无法弥合的间隙](../token-efficiency-emulation-and-the-unclosable-gap/)则在压缩之下追溯了同一种几何结构：简短形态是走过路径之后结出的果，而不是跳过行走的替代品。[悲观是乐观的阴影](../pessimism-is-the-shadow-of-optimism/)是同一种冻结在心境中的显现：区分是运动，稳定是它留下的痕迹，而阴影并不是第二重边缘。速率塑形着可用性，却不会扩张递归的边界。变厚的是离散行动借以重新进入的介质；不会迁移的，是发起这些行动的边缘。器物与行动作为果与因分离开来，这正是[非万物之理](../not-a-theory-of-everything/)所阐明的二重性。
 
-Causality is then cut short of its independent variable, the irreducible prior of the Mind. [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) holds that prior, and [Token Efficiency, Emulation, and the Unclosable Gap](../token-efficiency-emulation-and-the-unclosable-gap/) traces the same geometry under compression: the short form is the effect of a path already walked, not a substitute for walking it. [Pessimism Is the Shadow of Optimism](../pessimism-is-the-shadow-of-optimism/) is that freeze in mood: distinguishing is the movement, steadiness is the trace it leaves, and the shadow is not a second edge. Higher rate marks denser availability in a field continuously formed by prior and ongoing acts, without expanding the boundary of the recursion. What thickens is the medium through which discrete acts re-enter; what does not migrate is the edge that initiates them. Artifact and act separate as effect and cause, the dual [Not a Theory of Everything](../not-a-theory-of-everything/) sets out.
+Causality is then cut short of its independent variable, the irreducible prior of the Mind. [Intelligence Belongs Only to the Mind](../intelligence-belongs-only-to-the-mind/) holds that prior, and [Token Efficiency, Emulation, and the Unclosable Gap](../token-efficiency-emulation-and-the-unclosable-gap/) traces the same geometry under compression: the short form is the effect of a path already walked, not a substitute for walking it. [Pessimism Is the Shadow of Optimism](../pessimism-is-the-shadow-of-optimism/) is that freeze in mood: distinguishing is the movement, steadiness is the trace it leaves, and the shadow is not a second edge. Rate patterns availability without expanding the boundary of the recursion. What thickens is the medium through which discrete acts re-enter; what does not migrate is the edge that initiates them. Artifact and act separate as effect and cause, the dual [Not a Theory of Everything](../not-a-theory-of-everything/) sets out.
 
 ## 二、 他人的表达被冻结为器物的智能 / 2. Others' Expression Frozen as the Artifact's
 
@@ -44,7 +44,7 @@ flowchart TD
         Res["器物残余：外化以扩展带宽的更密集痕迹"]
         Other["其他中心：在自身负荷下重新追溯残余"]
         Mind -->|"划出并外化"| Res
-        Res -->|"可供承接或搁置"| Other
+        Res -->|"塑形可用性"| Other
     end
     subgraph S_F1["第一种失效：行动被冻结在残余之上"]
         direction TB
@@ -82,7 +82,7 @@ flowchart TD
         Res["Artifact-Residue: Denser trace externalized to expand bandwidth"]
         Other["Other Centers: Re-trace residue under their own load"]
         Mind -->|"Draws & externalizes"| Res
-        Res -->|"Available to take up or leave aside"| Other
+        Res -->|"Patterns availability for"| Other
     end
     subgraph S_F1["Failure One: The Act Frozen onto Residue"]
         direction TB

@@ -12,9 +12,9 @@ Sealing monitorable channels never installs internal self-regulation; at most it
 
 ## 一、 容易混淆的区分 / 1. The Confusable Distinction
 
-自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一行动都是一次区分。每一个离散行动都有边界，发生在各自独立的中心；先前的行动只沿单一方向塑形后续行动可及的场域，自先前的选择流向后来的场域，而它们留下的痕迹登记为后续行动所遇的可观察地形。由于每个中心各自运行自身的递归，没有任何心智能够步入另一颗心智内部，替它执行选择或完成学习；跨越中心传递的是可得性的排布——痕迹构成那片可观察地形，选项在其上登记为可见、易行或代价高昂。
+自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一行动都是一次区分。每一个离散行动都有边界，发生在各自独立的中心，留下的痕迹只沿单一方向塑形后续行动可及的场域——自先前的选择流向后来的场域。由于每个中心各自运行自身的递归，没有任何心智能够步入另一颗心智内部，替它执行选择或完成学习；跨越中心传递的严格只是可得性的排布——改变哪些选项变得可见、易行或代价高昂。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every discrete act is bounded and occurs at a distinct center; earlier acts shape the field available to later ones in one direction only, from earlier choices to later fields, while the traces they leave register as the observed terrain later acts meet. Because each center runs its own recursion, no Mind can step inside another Mind to execute its choices or complete its learning; what passes across centers is availability-patterning—traces constituting that observed terrain across which options register as visible, easy, or costly.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Every discrete act is bounded and occurs at a distinct center, leaving traces that shape the field available to later acts in one direction only, from earlier choices to later fields. Because each center runs its own recursion, no Mind can step inside another Mind to execute its choices or complete its learning; what passes across centers is strictly availability-patterning, shifting which options are visible, easy, or costly.
 
 有两种父母姿态从外部看几乎别无二致——两者都倾注了关切、专注、技术能力，以及父母一方主动解决问题的热情——但它们在“父母究竟把什么当作问题”以及“谁留住了练习”这两处干净利落地分了叉。当父母把孩子的行为当作留待自己解决的问题，父母的巧思便用来直接抹除不合意的行为，将孩子当下的练习压缩为服从壁垒或设法绕行。当父母把帮助孩子长出解决问题的能力当作有趣的挑战，父母的巧思则会投入到让条件保持开放、清晰并挡住不可逆灾难之上，使察觉取舍、创生选项与承担后果始终留在孩子自己的练习里。
 
@@ -124,9 +124,9 @@ flowchart TD
 
 Empirical studies of children and screen time remain tangled because almost every observed child already lives inside layered restrictions—from household rules, school schedules, prior cutoffs, and shifting enforcement. Clean counterfactuals comparing children who have never been rationed against children shaped by scarcity framing are nearly absent from the record. What surveys of loosely regulated homes, low-structure settings, and adolescents newly released from tighter caps capture is a mixture: young people still acting from an entrenched scarcity baseline, young people mid-transition after rules loosened, and a smaller share whose baseline has settled into abundance. At the same time, removing external caps on its own does not eliminate late nights. Even when locks disappear, sleep loss still recurs where children navigate reinforcing game loops, developing time horizons, thin competing projects, and above all the stickiness of a previously formed scarcity mentality. Re-drawing a scarcity baseline into an abundance baseline takes sustained, consistent alternative experience, and human Minds—children and adults alike—do not execute that shift instantaneously or uniformly. That slow, uneven movement explains why the empirical record stays noisy without contradicting the scarcity mechanism.
 
-同样的干预落到不同的孩子身上，结果也各不相同，因为每个孩子都是一颗独立的心智，带着各自的性情、年龄、既有习惯以及能带来胜任感的其他来源。有的孩子把清晰稳定的边界当作有用信息，在界内待得从容自在；有的孩子把同一道技术锁具视作有待绕开或熬过去的障碍；还有的孩子将其登记为消磨兴致的摩擦，既削弱了乐趣，又未生出内在标准或创造性的问题解决。因此，在 `Java Window` 之上部署定制限制工具，对一个孩子而言只是临时护栏，对另一个孩子而言却是升级军备竞赛的开场一步。依赖平均化育儿方法的父母，将这种个体差异压平成单一的机械规则，重演了[成功之后的育儿谬误](../the-fallacy-of-post-success-parenting/)所追溯的隔离谬误，以及[未历摩擦的心智与借来的全能](../the-unfrictioned-mind-and-borrowed-omnipotence/)所审视的消除摩擦脚本，并把受控作息表呈现出的外在安静误认为内在掌控——这与[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)所剖析的误读正好反向：外部观察只看得到一层表面，在那里，稳健的导航与停顿下来对过往痕迹的守护看上去一样。
+同样的干预落到不同的孩子身上，结果也各不相同，因为每个孩子都是一颗独立的心智，带着各自的性情、年龄、既有习惯以及能带来胜任感的其他来源。有的孩子把清晰稳定的边界当作有用信息，在界内待得从容自在；有的孩子把同一道技术锁具视作有待绕开或熬过去的障碍；还有的孩子将其登记为消磨兴致的摩擦，既削弱了乐趣，又未生出内在标准或创造性的问题解决。因此，在 `Java Window` 之上部署定制限制工具，对一个孩子而言只是临时护栏，对另一个孩子而言却是升级军备竞赛的开场一步。平均化的育儿方法将这种个体差异压平成单一的机械规则，重演了[成功之后的育儿谬误](../the-fallacy-of-post-success-parenting/)所追溯的隔离谬误，以及[未历摩擦的心智与借来的全能](../the-unfrictioned-mind-and-borrowed-omnipotence/)所审视的消除摩擦脚本，同时又把受控作息表呈现出的外在安静误认为内在掌控——这与[约束的样子不是自由的失去](../the-look-of-constraint-is-not-the-loss-of-freedom/)所剖析的误读正好反向：外部观察只看得到一层表面，在那里，稳健的导航与停顿下来对过往痕迹的守护看上去一样。
 
-The same intervention also lands differently across individual children because each child is a distinct Mind with specific temperament, age, prior habits, and competing sources of competence. One child treats a clear, steady boundary as useful information and stays comfortably inside it; another treats the same technical lock as an obstacle to route around or wait out; a third registers it as dulling friction that shrinks enjoyment without producing either internal standards or creative problem-solving. Deploying a custom limiter over `Java Window` therefore acts as a temporary guardrail for one child and as the opening move of an escalating arms race for another. A parent relying on averaged parenting methods flattens this heterogeneity into a single mechanical rule, repeating the insulation error traced in [The Fallacy of Post-Success Parenting](../the-fallacy-of-post-success-parenting/) and the friction-clearing scripts examined in [The Unfrictioned Mind and Borrowed Omnipotence](../the-unfrictioned-mind-and-borrowed-omnipotence/), and mistakes the outward stillness of a constrained schedule for internal mastery—reversing the misreading dissected in [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/), where outside observation sees only a surface on which steady navigation and a paused defense of past traces look alike.
+The same intervention also lands differently across individual children because each child is a distinct Mind with specific temperament, age, prior habits, and competing sources of competence. One child treats a clear, steady boundary as useful information and stays comfortably inside it; another treats the exact same technical lock as an obstacle to route around or wait out; a third registers it as dulling friction that shrinks enjoyment without producing either internal standards or creative problem-solving. Deploying a custom limiter over `Java Window` therefore acts as a temporary guardrail for one child and as the opening move of an escalating arms race for another. Averaged parenting methods flatten this heterogeneity into a single mechanical rule, repeating the insulation error traced in [The Fallacy of Post-Success Parenting](../the-fallacy-of-post-success-parenting/) and the friction-clearing scripts examined in [The Unfrictioned Mind and Borrowed Omnipotence](../the-unfrictioned-mind-and-borrowed-omnipotence/), while mistaking the outward stillness of a constrained schedule for internal mastery—reversing the misreading dissected in [The Look of Constraint Is Not the Loss of Freedom](../the-look-of-constraint-is-not-the-loss-of-freedom/), where outside observation sees only a surface on which steady navigation and a paused defense of past traces look alike.
 
 正因结果随每个孩子而异且转变缓慢，对残余瑕疵的不对称记账把高强制默认做法变成自我实现的循环，同时将低强制路径中途截断。在高强制的默认路径下，每一次超时都会触发更紧的锁具；孩子若以顺从、隐瞒或规避来回应反复出现的配给式稀缺，这些后果折返回来，便仿佛印证了孩子离不开外部管制。在低强制路径下，超时作为信息进入视野，稀缺框定保持在低位；有的孩子随之向睡眠与其他追求重新校准，也有孩子在一段时期内依然玩得很重。两条路径都交不出毫无瑕疵的账本，但两者却按互不相容的规则计分。在低强制路径下，每一处残余瑕疵——偶尔熬夜、自我调节起伏不定、一段时间的重度游戏——都会被援引为决定性的反证，充当猛然弹回强制执行的凭据，把本属预料之中的过渡方差当成整个方向的失败。而在高强制执行之下，这套管制之内浮现的残余失灵——心理抗拒、偷偷熬夜、技术绕道，或是欠缺内在判断的空洞顺从——却被径直吸收回“孩子需要更严限制”的叙事之中。恰如[建造者的缺席与解释的自洽循环](../the-builders-absence-and-the-self-consistent-cycle-of-explanation/)所追溯的，交叠的变量无需恶意假设便能让以症状为中心的解释维持局部自洽；杂乱的家庭数据同样让高强制默认做法极具黏性，因为它自身的失灵会被登记为印证证据，而低强制路径却被要求达到任何人类互动都无从交付的完美标准。
 
@@ -152,11 +152,11 @@ With that reading in hand, the parent's next step stays grounded in the specific
 
 When empirical observations are entangled with prior restriction baselines, slow transitions, and wide individual variance, logical coherence is what organizes the record without waiting for clean laboratory counterfactuals. The point of logical coherence is not to refute rival theories from an imaginary tribunal outside experience, nor to treat rival explanations as symmetric stories separated merely by which residual imperfection a parent prefers to tolerate. That symmetry collapses the moment each account is tested against its own internal consistency across the full range of observations.
 
-公共讨论由两种封闭说明主导，两者都在自身的反例面前破裂，因为它们都立足于把能动性安放在外部规则的有或无之上，而非活生生的心智之中。封闭的高强制说明主张外部限制能够产出内在的自我调节；面对降低稀缺框定后自我校准反而增强的案例，若不靠捍卫者将其轻描淡写、归因于罕见性情或斥为暂时现象，这套说明便无从容纳；更糟的是，每当更严的执行遇上心理抗拒、隐瞒与反弹激增，持守这套理论的人唯有把这一管制之下的失灵错记为“需要锁具”的新证明，才能让这套理论保持完整。封闭的零限制说明主张撤除外部限制便能可靠地担保平衡，它从相反的一侧破裂：由于略去了强化式游戏设计、尚在发育的时间视域以及既有稀缺基线的惯性，其捍卫者唯有把宽松规则下大量短期与中期的过度使用观察记录挥手打发为反常特例，才能让这套说明立得住。
+公共讨论由两种封闭说明主导，两者都在自身的反例面前破裂，因为它们都将能动性从活生生的心智中挪出，安放到外部规则的有或无之上。封闭的高强制说明主张外部限制能够产出内在的自我调节；面对降低稀缺框定后自我校准反而增强的案例，它若不将其轻描淡写、归因于罕见性情或斥为暂时现象，便无从容纳；更糟的是，每当更严的执行遇上心理抗拒、隐瞒与反弹激增，这套理论只能把自身管制之下的失灵错记为“需要锁具”的新证明，以此保全自己。封闭的零限制说明主张撤除外部限制便能可靠地担保平衡，它从相反的一侧破裂：由于略去了强化式游戏设计、尚在发育的时间视域以及既有稀缺基线的惯性，它面对宽松规则下大量短期与中期的过度使用观察记录，只能挥手将其打发为反常特例。
 
-Two closed accounts dominate public debate, and both break against their own counter-cases because both rest on placing agency in the presence or absence of an external rule rather than in the living Mind. The closed high-force account—that external limits produce internal self-regulation—cannot accommodate cases in which lowering scarcity framing is followed by stronger self-calibration without its defenders minimizing them, attributing them to rare temperaments, or dismissing them as temporary; worse, whenever tighter enforcement meets reactance, secrecy, and rebound surges, those holding the theory keep it intact only by misfiling the breakdowns under that regime as fresh proof that locks are needed. The closed zero-limit account—that removing external restrictions reliably guarantees balance—breaks from the opposite side: because it omits reinforcing game design, developmental time horizons, and the inertia of prior scarcity baselines, its defenders keep it standing only by waving away abundant observations of short- and medium-term overuse under loose rules as anomalies.
+Two closed accounts dominate public debate, and both break against their own counter-cases because both relocate agency out of the living Mind and into the presence or absence of an external rule. The closed high-force account—that external limits produce internal self-regulation—cannot accommodate cases in which lowering scarcity framing is followed by stronger self-calibration without minimizing them, attributing them to rare temperaments, or dismissing them as temporary; worse, whenever tighter enforcement meets reactance, secrecy, and rebound surges, the theory preserves itself only by misfiling the breakdowns under its own regime as fresh proof that locks are needed. The closed zero-limit account—that removing external restrictions reliably guarantees balance—breaks from the opposite side, forced to wave away abundant observations of short- and medium-term overuse under loose rules as anomalies because it omits reinforcing game design, developmental time horizons, and the inertia of prior scarcity baselines.
 
-扎根于离散鲜活中心的开放因果说明，无需临时拼凑的特例，便能消解这一矛盾。只要认清每个孩子都是一颗自我区分的心智——其基线塑形着可得性如何被登记，其内在校准唯有经由自身与取舍的反复接触才会转移——同一条融贯的机制就能把整份杂乱记录贯通起来：为何严苛上限会在短期内压低可见时长，为何这同一道上限一旦遇上未被追踪的窗口便会加剧反弹激增，为何在既有稀缺基线与强化回路仍起作用时、宽松规则群体依然呈现重度游戏，为何转移基线需要持续时间且因具体孩子而异，以及为何两种彼此对立的封闭说明在为支撑它们而挑出的数据切片里都显得局部有理。这一不对称是[开放即一致](../openness-is-consistency/)所命名的机制：不一致便是闭合的要求，强迫一条有限的规则——无论是封死一切通道，还是禁止一切边界——去为越过它继续前行的开放活动充当地基。把边界持守为暂时的工具，同时让因果模型保持敞开，便卸下了否认不合己意事实的强迫。而由于再多数据的累积都无法从外部执行一次前提转换——正如[信念如何真正改变](../how-belief-actually-changes/)所追溯的——一套融贯的说明从不强迫另一位父母或孩子改变方向；它只是不再与早已摆在眼前的观察自相矛盾。
+扎根于离散鲜活中心的开放因果说明，无需临时拼凑的特例，便能消解这一矛盾。只要认清每个孩子都是一颗自我区分的心智——其基线塑形着可得性如何被登记，其内在校准唯有经由自身与取舍的反复接触才会转移——同一条融贯的机制就能把整份杂乱记录尽数贯通：为何严苛上限会在短期内压低可见时长，为何这同一道上限一旦遇上未被追踪的窗口便会加剧反弹激增，为何在既有稀缺基线与强化回路仍起作用时、宽松规则群体依然呈现重度游戏，为何转移基线需要持续时间且因具体孩子而异，以及为何两种彼此对立的封闭说明在各自挑出的数据切片里都显得局部有理。这一不对称正是[开放即一致](../openness-is-consistency/)所命名的机制：不一致便是闭合的要求，强迫一条有限的规则——无论是封死一切通道，还是禁止一切边界——去为越过它继续前行的开放活动充当地基。把边界持守为暂时的工具，同时让因果模型保持敞开，便卸下了否认不合己意事实的强迫。而由于再多数据的累积都无法从外部执行一次前提转换——正如[信念如何真正改变](../how-belief-actually-changes/)所追溯的——一套融贯的说明从不强迫另一位父母或孩子改变方向；它只是不再与早已摆在眼前的观察自相矛盾。
 
 ```mermaid
 flowchart TD
@@ -173,7 +173,7 @@ flowchart TD
     end
     subgraph S_ClosedFree["封闭说明乙：撤除限制担保平衡"]
         direction TB
-        CL1["能动性被安放于规则的缺席"]
+        CL1["将能动性挪移至规则的缺席"]
         CL2["把宽松规则下的过度使用挥手打发为反常"]
         CL1 --> CL2
     end
@@ -184,8 +184,8 @@ flowchart TD
         OP3["把边界持守为暂时的工具；模型向回返信号保持敞开"]
         OP1 --> OP2 --> OP3
     end
-    D1 -.->|"破坏一致性；捍卫者错记失灵"| CF1
-    D1 -.->|"破坏一致性；捍卫者否认过度使用"| CL1
+    D1 -.->|"破坏一致性；吸收自身失灵"| CF1
+    D1 -.->|"破坏一致性；否认过度使用"| CL1
     D1 ==>|"无需否认即可融贯组织"| OP1
     style S_Data fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_ClosedForce fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
@@ -202,7 +202,7 @@ flowchart TD
     style OP3 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-An open causal account grounded in discrete living centers dissolves that contradiction without ad-hoc exceptions. Once each child is recognized as a self-distinguishing Mind whose baseline shapes how availability registers and whose internal calibration shifts only through its own repeated contact with trade-offs, one coherent mechanism organizes the entire messy record: why tight caps reduce visible hours in the short run, why those same caps intensify rebound surges whenever an untracked window opens, why loose-rule cohorts still show heavy gaming while prior scarcity baselines and reinforcing loops remain active, why shifting a baseline takes sustained time and differs across children, and why both closed rival accounts look locally plausible inside the slices of data selected to support them. This asymmetry is what [Openness Is Consistency](../openness-is-consistency/) names: inconsistency is the demand for closure, forcing a finite rule—either sealing every channel or banning every boundary—to ground an open activity that continues past it. Holding boundaries as provisional instruments while keeping the causal model open removes the compulsion to deny inconvenient facts. And because no accumulation of data executes a premise shift from outside—as [How Belief Actually Changes](../how-belief-actually-changes/) traces—a coherent account never forces another parent or child to change course; it simply stops contradicting the observations already in front of it.
+An open causal account grounded in discrete living centers dissolves that contradiction without ad-hoc exceptions. Once each child is recognized as a self-distinguishing Mind whose baseline shapes how availability registers and whose internal calibration shifts only through its own repeated contact with trade-offs, one coherent mechanism organizes the entire messy record: why tight caps reduce visible hours in the short run, why those same caps intensify rebound surges whenever an untracked window opens, why loose-rule cohorts still show heavy gaming while prior scarcity baselines and reinforcing loops remain active, why shifting a baseline takes sustained time and differs across children, and why both closed rival accounts look locally plausible inside their selected slices of data. This asymmetry is exactly what [Openness Is Consistency](../openness-is-consistency/) names: inconsistency is the demand for closure, forcing a finite rule—either sealing every channel or banning every boundary—to ground an open activity that continues past it. Holding boundaries as provisional instruments while keeping the causal model open removes the compulsion to deny inconvenient facts. And because no accumulation of data executes a premise shift from outside—as [How Belief Actually Changes](../how-belief-actually-changes/) traces—a coherent account never forces another parent or child to change course; it simply stops contradicting the observations already in front of it.
 
 ```mermaid
 flowchart TD
@@ -219,7 +219,7 @@ flowchart TD
     end
     subgraph S_ClosedFree["Closed Account B: Removing Limits Guarantees Balance"]
         direction TB
-        CL1["Agency Placed in the Absence of Rules"]
+        CL1["Relocates Agency Into the Absence of Rules"]
         CL2["Overuse Under Loose Rules Waved Away as Anomalies"]
         CL1 --> CL2
     end
@@ -230,8 +230,8 @@ flowchart TD
         OP3["Boundaries Held as Provisional Instruments; Model Stays Open to Returning Signals"]
         OP1 --> OP2 --> OP3
     end
-    D1 -.->|"Breaks consistency; defenders misfile failures"| CF1
-    D1 -.->|"Breaks consistency; defenders deny overuse"| CL1
+    D1 -.->|"Breaks consistency; absorbs own failures"| CF1
+    D1 -.->|"Breaks consistency; denies overuse"| CL1
     D1 ==>|"Organized coherently without denial"| OP1
     style S_Data fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_ClosedForce fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149

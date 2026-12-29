@@ -14,9 +14,9 @@ Spinning a cocoon is what registers in observation: the situation keeps taking f
 
 ## 二、 自由是下一次界限仍可被划出 / 2. Freedom Is the Next Boundary Still Drawable
 
-自由不是一块先于一切痕迹的无条件白板。自由就是自我区分的活动仍在继续——也就是日常语言所说的选择。选择不是另有一个站在当前配置之外的我，伸手进去摆布现状；而是在眼下这一具体配置之内，下一次界限依然可以被划出。现状是先前一次次离散选择留下的痕迹。先前那些选择塑造了此刻得以划分的轴线，留下这层层累积的痕迹作为可观察地形，却不取消下一次区分。无论观察者眼前摆着怎样的配置，选择并不在此停住，自由也从未失去。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)将因果归回同一个位置：条件构成行动发生的场，从不是替下一步提供原因的第二个作者。[读《中文哲学简史》有感](../du-zhongwen-zhexue-jianshi-you-gan/)则追索了同一结构的另一面：宣称“没有选择”，本身仍是一次划出界限并留下自身痕迹的选择。
+自由不是一块先于一切痕迹的无条件白板。自由就是自我区分的活动仍在继续——也就是日常语言所说的选择。选择不是另有一个站在当前配置之外的我，伸手进去摆布现状；而是在眼下这一具体配置之内，下一次界限依然可以被划出。现状是先前一次次离散选择留下的痕迹。这层层累积的痕迹塑造了此刻得以划分的轴线，却从不取消下一次区分。无论观察者眼前摆着怎样的配置，选择并不在此停住，自由也从未失去。[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)将因果归回同一个位置：条件构成行动发生的场，从不是替下一步提供原因的第二个作者。[读《中文哲学简史》有感](../du-zhongwen-zhexue-jianshi-you-gan/)则追索了同一结构的另一面：宣称“没有选择”，本身仍是一次划出界限并留下自身痕迹的选择。
 
-Freedom is not an unconditioned blank slate prior to all trace. Freedom is self-distinguishing activity continuing—what ordinary language calls choice. Choosing is not a separate self standing outside the present configuration and reaching in to manipulate it; it is the next boundary within this concrete configuration remaining drawable. The present situation is the trace left by earlier choices, one discrete act after another. Those earlier choices shaped the axes along which the present moment can be divided, leaving that accumulated trace as observed terrain without cancelling the next distinction. Whatever configuration lies in front of the observer, choosing does not stop there, and freedom has never been lost. [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) returns causality to this same locus: conditions constitute the field in which the act occurs, never a second author supplying the cause of the next step. [Reflections on A Short History of Philosophy in Chinese](../du-zhongwen-zhexue-jianshi-you-gan/) traces the complementary face of the same structure: declaring that one has "no choice" is itself a choice that draws a boundary and leaves its own trace.
+Freedom is not an unconditioned blank slate prior to all trace. Freedom is self-distinguishing activity continuing—what ordinary language calls choice. Choosing is not a separate self standing outside the present configuration and reaching in to manipulate it; it is the next boundary within this exact configuration remaining drawable. The present situation is the trace left by earlier choices, one discrete act after another. That accumulated trace shapes the axes along which the present moment can be divided, yet it never cancels the next distinction. Whatever configuration lies in front of the observer, choosing does not stop there, and freedom has never been lost. [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) returns causality to this same locus: conditions constitute the field in which the act occurs, never a second author supplying the cause of the next step. [Reflections on A Short History of Philosophy in Chinese](../du-zhongwen-zhexue-jianshi-you-gan/) traces the complementary face of the same structure: declaring that one has "no choice" is itself a choice that draws a boundary and leaves its own trace.
 
 ## 三、 枷锁是拿现状对照一种不受痕迹约束的自由 / 3. Chains Compare the Present with a Freedom Unbound by Traces
 
@@ -30,7 +30,7 @@ The chains come from the reading, not from the cocoon. Rousseau's observation th
 flowchart TD
     subgraph S_Form["作茧：局面继续成形"]
         direction TB
-        C["先前选择塑造场域：条件、规则与投射登记为累积痕迹"]
+        C["先前选择留下痕迹：条件、规则与投射塑造当前场域"]
         T["承压的有限位置：多重轴线挤压当前边界"]
         C --> T
     end
@@ -42,7 +42,7 @@ flowchart TD
     end
     subgraph S_Free["自由的读法（开放结构与下一次区分）"]
         direction TB
-        F1["场域中的可分轴线：先前选择塑造了这片地形，留下残余而不取消选择"]
+        F1["痕迹塑造可分轴线：早先遗留的痕迹构建场域而不取消选择"]
         F2["逻辑上再退一步：摩擦或死锁传回未决分歧；心智重新渲染或补足前提，抑或更换模型或条件"]
         F1 --> F2
     end
@@ -66,7 +66,7 @@ Reality is not closed first and opened later; it has never been sealed, and ther
 flowchart TD
     subgraph S_Form["Spinning a Cocoon: The Situation Continues to Take Form"]
         direction TB
-        C["Prior Choices Shape the Field: Conditions, rules, and projections register as accumulated traces"]
+        C["Prior Choices Leave Traces: Conditions, rules, and projections shape the present field"]
         T["Finite Locus Under Load: Multiple axes press against the current boundary"]
         C --> T
     end
@@ -78,7 +78,7 @@ flowchart TD
     end
     subgraph S_Free["The Reading as Freedom (Open Structure and the Next Distinction)"]
         direction TB
-        F1["Divisible Axes in the Field: Prior choices shaped this terrain, leaving residue without cancelling choice"]
+        F1["Traces Shape Divisible Axes: Prior residue structures the field without cancelling choice"]
         F2["Stepping Further Back: Friction or deadlock returns an unsettled split; the Mind re-renders or supplies a premise, or changes model or terms"]
         F1 --> F2
     end

@@ -2,9 +2,9 @@
 
 *因果在价值创造与主张行使之间单向且开放；预设其可闭合即启动优先级倒置，将梯度压平后的停滞记作最优 / Causality runs one way and stays open between value creation and claims; presuming closure initiates the reversal and scores flattened stasis as optimum*
 
-在价值创造与主张行使之间，因果单向运行且保持开放：资源须先被生产出来，针对它的主张方能在交换中出清；每一次实现都会消耗既有落差，同时重塑后续选择中心所面对的斜率。在固定坐标之内，均衡框架作为条件静态地图仍具清晰效用；然而，一旦预设这条开放序列可以闭合，生产增量便从独立驱动降格为调整残差——在前提处即启动倒置，借由耗薄激励梯度压缩方差，将由此落入的停滞记作平衡。方向性因果次序并未给出闭合幅度，若以此为据抬升倒置框架，便构成了范畴错误，其不完整性落于索求闭合本身；与此同时，转移密集型机构内部的资助、发表与声望通道，无需虚构单次试验，便使政策实证语料库偏向有利的下游读数。沿任何可衡量维度，处于对齐姿态的中心持续迭代，处于滞后姿态的中心则不断为失败策略辩解并以错位策略补偿；这道切分由此回到第一人称边缘——地图保持为暂定工具，而生产能力在无缓冲的摩擦中持续复利。
+在价值创造与主张行使之间，因果单向运行且保持开放：资源须先被生产出来，针对它的主张方能在交换中出清；每一次实现都会消耗既有落差，同时重塑后续选择中心所面对的斜率。在固定坐标之内，均衡框架作为条件静态地图仍具清晰效用；然而，一旦预设这条开放序列可以闭合，生产增量便从独立驱动降格为调整残差——在前提处即启动倒置，借由耗薄激励梯度压缩方差，将由此落入的停滞记作平衡。方向性因果次序并未给出闭合幅度，若以此为据抬升倒置框架，便构成了范畴错误，其不完整性落于索求闭合本身；与此同时，转移密集型机构内部的资助、发表与声望通道，无需虚构单次试验，便使政策实证语料库偏向有利的下游读数。沿任何可衡量维度，对齐的姿态持续迭代，滞后的姿态则不断为失败策略辩解并以错位策略补偿；这道切分由此回到第一人称边缘——地图保持为暂定工具，而生产能力在无缓冲的摩擦中持续复利。
 
-Between value creation and the exercise of claims, causality runs one way and stays open: resources must be produced before claims on them can clear in exchange, and each realization spends the differential while reshaping the gradients facing later choosing centers. Equilibrium frameworks retain clear utility as conditional static maps inside fixed coordinates, yet presuming that open sequence closable converts the productive increment from independent driver into an adjusting residual—initiating the reversal at the premise and compressing variance by drawing down the incentive gradient into stasis scored as balance. Treating the absence of closed magnitudes in a directional causal order as evidence for reverse-sequence frameworks commits a category error whose incompleteness sits in the demand for closure itself, while funding, publication, and prestige channels inside transfer-heavy institutions skew the empirical policy corpus toward favorable downstream readings without fabricating individual trials. Along any measurable dimension, centers in aligning postures keep iterating while those in lagging postures explain away losing strategies and compensate with misaligned ones, returning the cut to the first-person edge where maps remain provisional instruments and capability compounds against unbuffered friction.
+Between value creation and the exercise of claims, causality runs one way and stays open: resources must be produced before claims on them can clear in exchange, and each realization spends the differential while reshaping the gradients facing later choosing centers. Equilibrium frameworks retain clear utility as conditional static maps inside fixed coordinates, yet presuming that open sequence closable converts the productive increment from independent driver into an adjusting residual—initiating the reversal at the premise and compressing variance by drawing down the incentive gradient into stasis scored as balance. Treating the absence of closed magnitudes in a directional causal order as evidence for reverse-sequence frameworks commits a category error whose incompleteness sits in the demand for closure itself, while funding, publication, and prestige channels inside transfer-heavy institutions skew the empirical policy corpus toward favorable downstream readings without fabricating individual trials. Along any measurable dimension, aligning postures keep iterating while lagging postures explain away losing strategies and compensate with misaligned ones, returning the cut to the first-person edge where maps remain provisional instruments and capability compounds against unbuffered friction.
 
 ## 一、 单向且开放的序列 / 1. The One-Way and Open Sequence
 
@@ -12,9 +12,9 @@ Between value creation and the exercise of claims, causality runs one way and st
 
 Value must be created before it can be claimed or transferred. Money and wealth claims do not carry value in themselves; as [The Generative Mechanics of Value, Money, and Wealth](../the-generative-mechanics-of-value-money-and-wealth/) traces, value resides in living productive capability, and deferred claims realize value when choosing centers exchange them for real resources. When recipients spend transferred claims on immediate consumption rather than investing them to raise their own productive capability, those claims pass through voluntary exchange to the net producers supplying goods, services, and housing—returning monetary claims to the higher-productivity centers that keep expanding output. A snapshot taken at the moment of transfer registers equalization on paper; the continuous causal sequence reconcentrates claims around centers that continue expanding the surplus.
 
-这一序列并不闭合。每一次落地的交换或生产行动，都是一次不可逆的因果步进（`+1`），改变随后一切行动所面对的场域：正如[不对称的开启与对称的永不抵达](../asymmetry-opens-and-symmetry-never-arrives/)所追溯，每一次实现都会消耗既有落差，同时重塑约束条件，在离散心智之间激励新的不对称。没有外部优化者或静止状态在前方等待抵达。宏观尺度上登记为方向的，是先前离散选择留下的开放轨迹；它进入当下充当参照点，供后续心智各自读出所处位置的局部斜率，并重新为生产与消费之间的权衡定价——亦即[剩余、局部斜率与道德补偿](../surplus-local-gradients-and-moral-compensation/)所追溯的无均衡因果方向。
+这一序列并不闭合。每一次落地的交换或生产行动，都是一次不可逆的因果步进（`+1`），改变随后一切行动所面对的场域：正如[不对称的开启与对称的永不抵达](../asymmetry-opens-and-symmetry-never-arrives/)所追溯，每一次实现都会消耗驱动它的落差，同时重塑约束条件，在离散心智之间激励新的不对称。没有外部优化者或静止状态在前方等待抵达。宏观尺度上登记为方向的，是先前离散选择留下的开放轨迹；它进入当下充当参照点，供后续心智各自读出所处位置的局部斜率，并重新为生产与消费之间的权衡定价——亦即[剩余、局部斜率与道德补偿](../surplus-local-gradients-and-moral-compensation/)所追溯的无均衡因果方向。
 
-This sequence does not close. Every enacted exchange or productive act is an irreversible causal step (`+1`) that alters the field for whatever follows: as [Asymmetry Opens and Symmetry Never Arrives](../asymmetry-opens-and-symmetry-never-arrives/) traces, each realization spends the standing differential while reshaping constraints and incentivizing fresh asymmetry across discrete Minds. No external optimizer or resting state awaits arrival. What registers as direction at the macro scale is the open trajectory left by prior discrete choices, entering the present as a reference point against which later Minds read their own situated local gradients and re-price production against consumption—the non-equilibrium causal direction traced in [Surplus, Local Gradients, and Moral Compensation](../surplus-local-gradients-and-moral-compensation/).
+This sequence does not close. Every enacted exchange or productive act is an irreversible causal step (`+1`) that alters the field for whatever follows: as [Asymmetry Opens and Symmetry Never Arrives](../asymmetry-opens-and-symmetry-never-arrives/) traces, each realization spends the differential that motivated it while reshaping constraints and incentivizing fresh asymmetry across discrete Minds. No external optimizer or resting state awaits arrival. What registers as direction at the macro scale is the open trajectory left by prior discrete choices, entering the present as a reference point against which later Minds read their own situated local gradients and re-price production against consumption—the non-equilibrium causal direction traced in [Surplus, Local Gradients, and Moral Compensation](../surplus-local-gradients-and-moral-compensation/).
 
 ## 二、 闭合预设即启动倒置 / 2. The Presumption of Closure Initiates the Reversal
 
@@ -22,7 +22,7 @@ This sequence does not close. Every enacted exchange or productive act is an irr
 
 Equilibrium frameworks earn their keep inside a bounded scope: when preferences, technology, and resource stocks are held fixed for a given cut, equilibrium equations work cleanly as conditional static maps for checking local trade-offs, marginal ratios, and comparative responses across coordinates. Their boundary arrives the moment analysts or policymakers treat those frozen coordinates as the open human sequence itself. In that extension, the framework treats the allocation of already-produced claims as the primary object of analysis and holds the productive process that generates those claims as an adjusting residual that moves to clear markets. Once choosing centers adopt that framing as ground, interventions that compress after-tax returns or subsidize consumption can be read as approaching an optimum, because optimality has already been defined inside the model as a static or steady-state allocation rather than the ongoing generation of new surplus—installing a visible downstream distribution as the primary lever in the same inversion traced in [The Misallocation of Cause in Wealth-Transfer Policies and Price Floors](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/).
 
-因果倒置不会等到后续政策扭曲出现才开始；心智预设开放序列可以闭合的那一瞬间，倒置便已启动。将序列视作可闭合，随即把生产增量从独立驱动降格为出清市场的残差——在前提本身即已启动倒置。当政策制定者与各类联盟依据这一前提推行举措，随之出现的局部稳定真实且可测量：它在正式账目中登记为方差压缩与变化率降低。然而，这层平静表面既非理论意义上的均衡，亦非剩余最大化意义上的最优，且与开放场域中活跃的平静在结构上不同。在[不对称的开启与对称的永不抵达](../asymmetry-opens-and-symmetry-never-arrives/)中，平静的市场平台期得以维系，源于分散中心闭合既有缺口的速率与新切分开启新缺口的速率大致相匹；在[把稳定的症状当作稳定的来源](../mistaking-the-symptom-of-stability-for-its-source/)中，波澜不惊的表面是修正响应快于抵达扰动后留下的残余。相比之下，此处的方差收缩来自耗薄激励梯度，而各中心原本沿着它持续扩展生产前沿。随着这一梯度被压平，边际扩张放缓，后随底线失去了托举它的上游产能——亦即[前沿抬升底线](../the-frontier-lifts-the-floor/)所追溯的更低总量上限——整体构型随之硬化为停滞，而解读正式账目的分析者与政策制定者仍继续将这份静止记作平衡。
+因果倒置不会等到后续政策扭曲出现才开始；心智预设开放序列可以闭合的那一瞬间，倒置便已启动。将序列视作可闭合，随即把生产增量从独立驱动降格为出清市场的残差——在前提本身即已启动倒置。当政策制定者与各类联盟依据这一前提推行举措，随之出现的局部稳定真实且可测量：它在正式账目中登记为方差压缩与变化率降低。然而，这层平静表面既非理论意义上的均衡，亦非剩余最大化意义上的最优，且与开放场域中活跃的平静在结构上不同。在[不对称的开启与对称的永不抵达](../asymmetry-opens-and-symmetry-never-arrives/)中，平静的市场平台期得以维系，源于分散中心闭合既有缺口的速率与新切分开启新缺口的速率大致相匹；在[把稳定的症状当作稳定的来源](../mistaking-the-symptom-of-stability-for-its-source/)中，波澜不惊的表面是修正响应快于抵达扰动后留下的残余。相比之下，此处的方差收缩来自耗薄原本持续扩展生产前沿的激励梯度。随着这一梯度被压平，边际扩张放缓，后随底线失去了托举它的上游产能——亦即[前沿抬升底线](../the-frontier-lifts-the-floor/)所追溯的更低总量上限——整体构型随之硬化为停滞，而正式账目仍继续将这份静止记作平衡。
 
 ```mermaid
 flowchart TD
@@ -38,10 +38,10 @@ flowchart TD
         C1["条件地图越界延展：将固定坐标均衡当作开放场域"]
         C2["前提处启动倒置：主张分配升为主导，生产增量降格为残差"]
         C3["激励梯度被耗薄：前沿扩张放缓，方差随之压缩"]
-        C4["硬化为停滞：分析者在正式账目下将静止记作平衡最优"]
+        C4["硬化为停滞：正式账目将静止记作平衡最优"]
         C1 --> C2 --> C3 --> C4
     end
-    O3 -.->|"各中心面对更新后的参照划出新切分"| O1
+    O3 -.->|"更新后的参照激发新的切分"| O1
     O2 -.->|"将快照冻结为可闭合分配"| C1
     C4 ==>|"撤回闭合预设，将地图持为暂定工具"| O1
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -55,7 +55,7 @@ flowchart TD
     style C4 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-The causal reversal does not wait for a later policy distortion to begin; it starts the instant a Mind presumes the open sequence closable. Treating the sequence as closable demotes the productive increment from independent driver into market-clearing residual—initiating the reversal at the premise itself. When policymakers and coalitions enact measures under that premise, the local stabilization that follows is real and measurable: it registers in formal accounts as compressed variance and a reduced rate of change. Yet that calm surface is neither equilibrium in the theoretical sense nor an optimum in the sense of maximized surplus, and it differs structurally from the active calm of an open field. In [Asymmetry Opens and Symmetry Never Arrives](../asymmetry-opens-and-symmetry-never-arrives/), a quiet market plateau holds while dispersed centers close standing gaps at roughly the same rate that fresh cuts open new ones; in [Mistaking the Symptom of Stability for Its Source](../mistaking-the-symptom-of-stability-for-its-source/), an unruffled surface is the residue of corrective response outpacing arriving disturbances. Here, by contrast, reduced variance comes from drawing down the incentive gradient along which centers had been expanding the productive frontier. As that gradient flattens, marginal expansion slows, the trailing floor loses the upstream capacity that lifts it—the lower absolute ceiling traced in [The Frontier Lifts the Floor](../the-frontier-lifts-the-floor/)—and the configuration hardens into stasis while analysts and policymakers reading formal accounts continue scoring the stillness as balance.
+The causal reversal does not wait for a later policy distortion to begin; it starts the instant a Mind presumes the open sequence closable. Treating the sequence as closable demotes the productive increment from independent driver into market-clearing residual—initiating the reversal at the premise itself. When policymakers and coalitions enact measures under that premise, the local stabilization that follows is real and measurable: it registers in formal accounts as compressed variance and a reduced rate of change. Yet that calm surface is neither equilibrium in the theoretical sense nor an optimum in the sense of maximized surplus, and it differs structurally from the active calm of an open field. In [Asymmetry Opens and Symmetry Never Arrives](../asymmetry-opens-and-symmetry-never-arrives/), a quiet market plateau holds while dispersed centers close standing gaps at roughly the same rate that fresh cuts open new ones; in [Mistaking the Symptom of Stability for Its Source](../mistaking-the-symptom-of-stability-for-its-source/), an unruffled surface is the residue of corrective response outpacing arriving disturbances. Here, by contrast, reduced variance comes from drawing down the incentive gradient that had been expanding the productive frontier. As that gradient flattens, marginal expansion slows, the trailing floor loses the upstream capacity that lifts it—the lower absolute ceiling traced in [The Frontier Lifts the Floor](../the-frontier-lifts-the-floor/)—and the configuration hardens into stasis while formal accounts continue scoring the stillness as balance.
 
 ```mermaid
 flowchart TD
@@ -71,10 +71,10 @@ flowchart TD
         C1["Conditional Map Overextended: Fixed-coordinate equilibrium treated as open field"]
         C2["Premise Reversal Initiated: Claim allocation elevated; productive increment demoted to residual"]
         C3["Incentive Gradient Drawn Down: Variance compresses as frontier expansion slows"]
-        C4["Hardened Stasis: Analysts score stillness as balanced optimum under formal accounts"]
+        C4["Hardened Stasis: Formal accounts score stillness as balanced optimum"]
         C1 --> C2 --> C3 --> C4
     end
-    O3 -.->|"Centers meet updated reference with fresh cuts"| O1
+    O3 -.->|"Updated reference prompts fresh cuts"| O1
     O2 -.->|"Snapshot frozen as closable allocation"| C1
     C4 ==>|"Release closure premise; hold map as provisional tool"| O1
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -127,7 +127,7 @@ flowchart TD
         I4["倾斜的发表样本：无需恶意的局部理性将下游症状框架常态化"]
         I1 --> I2 --> I3 --> I4
     end
-    A3 -.->|"资助方与研究者将议程引向转移设计"| I1
+    A3 -.->|"引导研究议程与资助偏向转移设计"| I1
     I4 -.->|"通行样本反过来加固不对称标准"| A2
     I2 ==>|"置于因果次序之内：界定幅度而不倒置序列"| A1
     style S_Asym fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
@@ -160,7 +160,7 @@ flowchart TD
         I4["Skewed Published Sample: Local rationality without malice normalizes downstream symptom frames"]
         I1 --> I2 --> I3 --> I4
     end
-    A3 -.->|"Funders and researchers steer agendas toward transfer designs"| I1
+    A3 -.->|"Directs agendas and grants toward transfer designs"| I1
     I4 -.->|"Prevailing sample reinforces asymmetric standard"| A2
     I2 ==>|"Held inside causal order: bounds magnitudes without inverting sequence"| A1
     style S_Asym fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7

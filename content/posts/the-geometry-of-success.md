@@ -6,9 +6,9 @@
 
 A saying circulates on social media, posing as hard-nosed practical wisdom: "Unsuccessful people believe the game is rigged; successful people know the game is rigged, and learn how to play." It sounds profound because it flatters the cynicism of modern competition while offering a posture one can act on: accept that the board is fixed, master its corrupt rules, and win.
 
-从认识上看，持守这一叙事的人倒置了因果。他们回看一个敞开、演化着的现实，把它压成一个边界固定的封闭容器，再发明一个因果神话，去解释探索了新坐标的人与留在原地的人之间的空间差距。
+从认识上看，这个叙事犯了倒因为果的错误。它事后去看一个敞开、演化着的现实，把它压成一个边界固定的封闭容器，再发明一个因果神话，去解释探索了新坐标的人与留在原地的人之间的空间差距。
 
-Seen epistemically, someone who holds this narrative reverses cause and effect. Looking back at an open, evolving reality, they compress it into a closed container with fixed boundaries, and then invent a causal myth to explain the spatial gap between those who explored new coordinates and those who stayed where they were.
+Seen epistemically, the narrative reverses cause and effect. It looks back at an open, evolving reality, compresses it into a closed container with fixed boundaries, and then invents a causal myth to explain the spatial gap between those who explored new coordinates and those who stayed where they were.
 
 ## 一、 目的地的模型 / 1. The Destination Model
 

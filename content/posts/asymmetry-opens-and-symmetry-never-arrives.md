@@ -29,10 +29,10 @@ flowchart TD
         D3["实现消耗价值：被提取的利润空间令已出清落差对所有人缩小"]
         D1 --> D2 --> D3
     end
-    subgraph S_Reopen["活的中心在变动的地形中重开不对称"]
+    subgraph S_Reopen["变动的地形开启新的不对称"]
         direction TB
         R1["消耗的资源与新参照：出清重塑约束条件并显露邻近缺口"]
-        R2["激励与能力转移：行动者面对变薄的利润空间，携新能力探寻新切分"]
+        R2["激励与能力转移：收窄的旧空间促使行动者探寻新切分"]
         R1 --> R2
     end
     A2 ==>|"促成交换出清或交付产出"| D1
@@ -67,10 +67,10 @@ flowchart TD
         D3["Realization Consumes Value: Extracted margin shrinks the cleared differential for all"]
         D1 --> D2 --> D3
     end
-    subgraph S_Reopen["Living Centers Reopen Asymmetry in Altered Terrain"]
+    subgraph S_Reopen["Altered Terrain Opens Fresh Asymmetry"]
         direction TB
         R1["Spent Resources and New Reference: Clearing reshapes constraints and exposes adjacent gaps"]
-        R2["Incentive and Capacity Shift: Actors facing thinned margins probe a new cut with fresh capacity"]
+        R2["Incentive and Capacity Shift: Narrowed old margin motivates actors to probe a new cut"]
         R1 --> R2
     end
     A2 ==>|"Clears exchange or ships output"| D1
@@ -134,7 +134,7 @@ flowchart TD
         O1 --> O2 --> O3 --> O4
     end
     C3 ==>|"活的中心一旦重绘坐标即触及边界"| O1
-    O4 -.->|"各中心面对变动的资源与变薄的利润空间，划出新切分"| O1
+    O4 -.->|"变动的资源与收窄的空间催生新切分"| O1
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style C1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
@@ -166,7 +166,7 @@ flowchart TD
         O1 --> O2 --> O3 --> O4
     end
     C3 ==>|"Boundary met once living centers redraw coordinates"| O1
-    O4 -.->|"Centers meet altered resources and thinned margins with fresh cuts"| O1
+    O4 -.->|"Altered resources and narrowed margins prompt fresh cuts"| O1
     style S_Closed fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Open fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style C1 fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc

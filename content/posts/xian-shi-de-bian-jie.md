@@ -30,9 +30,9 @@ Because no reality can be confirmed outside the active look, that bound holds at
 
 The Mind experiences only the present slice. What is called the past and the future are projections enacted inside this immediate moment: memory is a backward projection re-rendered from settled traces, and anticipation is a forward projection cast to orient the next cut. At no point does the Mind step out of the present into a separate temporal container.
 
-这些投射并非任意的幻觉，而是循着同一份单向的因果塑造——记忆重溯先前的留痕，预期据此推演——引导当前的行动迈入下一步。先前的行动塑造了此刻可用的对齐场域，其痕迹登记为可观察地形，而预期的后果则为下一次区分确立航向。所有的延续，都在当前的行动内部被重新绘制。[真正稀缺的不是记忆，而是持续的重新追溯](../the-real-scarcity-is-not-memory-but-continuous-re-tracing/)追溯了这份连续性：过去从不作为自我维持的档案被封存，每一次调用都是在当下前沿重新进行的追溯。[你的代码库即是记忆](../your-codebase-is-memory/)将这道当下切片的边界延伸至外化的数字残余——代码库、模型权重、计划与智能体脚手架——表明对下一步至关重要的不是囤积中间历史，而是重切与修剪当下的检查点，使昨日的脚手架不至于把引力井加厚，反过来压住今日的感知。
+这些投射并非任意的幻觉，而是循着同一份单向的因果塑造——记忆重溯先前的留痕，预期据此推演——引导当前的行动迈入下一步。过去的痕迹塑造了此刻可用的对齐场域，而预期的后果则为下一次区分确立航向。所有的延续，都在当前的行动内部被重新绘制。[真正稀缺的不是记忆，而是持续的重新追溯](../the-real-scarcity-is-not-memory-but-continuous-re-tracing/)追溯的正是这份连续性：过去从不作为自我维持的档案被封存，每一次调用都是在当下前沿重新进行的追溯。[你的代码库即是记忆](../your-codebase-is-memory/)将这道当下切片的边界延伸至外化的数字残余——代码库、模型权重、计划与智能体脚手架——表明对下一步至关重要的不是囤积中间历史，而是重切与修剪当下的检查点，使昨日的脚手架不至于把引力井加厚，反过来压住今日的感知。
 
-These projections are not arbitrary illusions; they follow the same one-way causal shaping—memory re-tracing prior marks, anticipation inferring from them—to steer present action into the next step. Prior acts shape the field of alignments available right now, their traces registering as the observed terrain, while anticipated consequences establish the heading for the next distinction. Every continuation is redrawn inside the current act. [The Real Scarcity Is Not Memory, But Continuous Re-Tracing](../the-real-scarcity-is-not-memory-but-continuous-re-tracing/) traces this continuity: the past is never stored as a self-sustaining archive, and every recall is a fresh re-tracing performed at the present edge. [Your Codebase Is Memory](../your-codebase-is-memory/) extends this present-slice boundary to externalized digital residue—codebases, model weights, plans, and agent scaffolds—showing that what matters for the next step is not hoarding intermediate history, but re-cutting and pruning the present checkpoint so yesterday's scaffolding does not thicken the gravity well against today's sensing.
+These projections are not arbitrary illusions; they follow the same one-way causal shaping—memory re-tracing prior marks, anticipation inferring from them—to steer present action into the next step. Past traces pattern the field of alignments available right now, while anticipated consequences establish the heading for the next distinction. Every continuation is redrawn inside the current act. [The Real Scarcity Is Not Memory, But Continuous Re-Tracing](../the-real-scarcity-is-not-memory-but-continuous-re-tracing/) traces this exact continuity: the past is never stored as a self-sustaining archive, and every recall is a fresh re-tracing performed at the present edge. [Your Codebase Is Memory](../your-codebase-is-memory/) extends this present-slice boundary to externalized digital residue—codebases, model weights, plans, and agent scaffolds—showing that what matters for the next step is not hoarding intermediate history, but re-cutting and pruning the present checkpoint so yesterday's scaffolding does not thicken the gravity well against today's sensing.
 
 ## 三、 因果与逻辑是经验的条件而非内容 / 3. Causality and Logic Are Conditions of Experience, Not Its Contents
 
@@ -132,9 +132,9 @@ flowchart TD
 
 ## 五、 可追溯却不可穷尽的片段 / 5. A Fragment Traceable but Never Exhausted
 
-凡是被看见、被理解的事物，都早已带着先前行动的痕迹。在每一个被辨认出的原因背后，都有一次更深的先前行动塑造了场域，留下的痕迹登记为可观察地形；在每一层解释之上，都可以再划出一层背景框架。
+凡是被看见、被理解的事物，都早已带着先前行动的痕迹。在每一个被辨认出的原因背后，都躺着更深的条件痕迹；在每一层解释之上，都可以再划出一层背景框架。
 
-Whatever is seen and understood already carries the trace of an earlier act. Behind every identified cause lies a deeper prior act that shaped the field, leaving a trace that registers as observed terrain; above every layer of explanation, another background framing can be drawn.
+Whatever is seen and understood already carries the trace of an earlier act. Behind every identified cause lies a deeper conditioning trace, and above every layer of explanation another background framing can be drawn.
 
 追溯始终可能，穷尽链条则不可能。这并非人类带宽暂时的短缺、只待一台更大的计算器来填补，而是理解本身的构成性几何：理解一个显现，就是将它安放在因果之网中；而一旦安放，因果链条便向后延伸进先前的痕迹、向前延伸进随后的效果，没有终点的闭合。松开决定论自我闭合的要求，将那条无尽倒退保持为开放潜在，便消解了这一两难陷阱——要么在有限边界处截断链条，要么将其冻结为已完成的实无限——正如[决定论的自我解释边界与开放潜在](../the-boundary-of-deterministic-self-explanation-and-open-potentiality/)所追溯的那样。
 

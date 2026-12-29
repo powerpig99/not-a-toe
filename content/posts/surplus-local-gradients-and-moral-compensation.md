@@ -1,6 +1,6 @@
 # 剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation
 
-*围绕剩余的抉择驱动无均衡的因果方向，被读作互不相容的局部斜率；实在回馈检验每次看见，道德化补偿其中落差 / Choices over surplus drive a non-equilibrium causal direction read as incompatible local gradients, where actualized reward tests each seeing and moralizing compensates for the shortfall*
+*剩余催生无均衡的因果方向，被读作互不相容的局部斜率；实在回馈检验每次看见，道德化补偿其中落差 / Surplus drives a non-equilibrium causal direction read as incompatible local gradients, where actualized reward tests each seeing and moralizing compensates for the shortfall*
 
 改变《小红母鸡》中的产出尺度，其道德几何便随之翻转：在稀缺之下，留下那条面包直接显现为自保；一旦出现集中的剩余，分享的表观边际成本趋近于零，索取方由此获得开口，将保留产出改写为冷酷，并借此协调强制转移。支配这一演进的，既不是外在的优化者，也不是静止的均衡；宏观尺度上所见，是过往抉择留下的持续因果方向，它在当下充当参照点，供身处各自处境的心智读出互不相容的局部斜率，不断重估生产与消费之间的权衡。放下农场之外的叙述者栖木，寓言里工整的角色分工便消解为彼此重叠的第一人称主角，却不因此将各方主张抹平为相对主义。自我叙事不受约束，付诸实施的步骤却不可逆，且直面下游摩擦；实在产出由此标示出局部看见与生产约束的对齐程度，而道德化则作为补偿性通货介入，用以弥补生成回报上的落差。
 
@@ -16,9 +16,9 @@ In the nursery fable *The Little Red Hen*—whose refrain Charlie Munger invoked
 
 Now change the scale of output. Suppose the hen, through better tools, capital, or sharper execution, bakes so much bread that everyone in the barnyard could eat their fill. The moment surplus appears, the optical geometry flips. Because the apparent marginal cost of feeding another animal approaches zero, withholding no longer registers as self-preservation; it registers as cruelty. That optical shift is the opening through which claimants deploy moral language to reframe voluntary surplus as social obligation and coordinate compulsory transfer.
 
-20 世纪 70 年代由罗纳德·里根广为传播的讽刺短篇《现代小红母鸡》，将这一激励如何在公共言说中落地演绎得颇具戏剧性：当多条面包取代单条面包，先前拒绝劳作的邻居们便将保留产出斥为不公的超额盈余，并集结起诉诸官方的强制分享主张。作为讽刺作品，它让道德化操弄显露于台前，却未曾闭合背后的机制——它依然想象着一位场外官员从外部步入，也原封不动地保留了一只勤劳母鸡对抗一院懒散动物的工整角色分工。相邻切分勾勒出这一转向更宽广的结构：[秩序、剩余与道德拦截](../order-surplus-and-the-moral-intercept/)追溯了调用道德覆盖层如何将因果权能挪向消费与转移这一下游极点，而[生产创造自己的意识形态消费](../fate-loves-irony-refined/)则追踪了坍塌的边际成本如何资助各类诠释框架，供其持守者将生产轴上的低位倒置为跨正交轴线主张权益的凭证。早在任何精巧学说成形之前，改变尺度就已把分享的表观边际成本拉向零点，为道德化的索取主张腾出了视觉开口。
+20 世纪 70 年代由罗纳德·里根广为传播的讽刺短篇《现代小红母鸡》，将这一激励如何在公共言说中落地演绎得颇具戏剧性：当多条面包取代单条面包，先前拒绝劳作的邻居们便将保留产出斥为不公的超额盈余，并集结起诉诸官方的强制分享主张。作为讽刺作品，它让道德化操弄显露于台前，却未曾闭合背后的机制——它依然想象着一位场外官员从外部步入，也原封不动地保留了一只勤劳母鸡对抗一院懒散动物的工整角色分工。相邻切分勾勒出这一转向更宽广的结构：[秩序、剩余与道德拦截](../order-surplus-and-the-moral-intercept/)追溯了道德覆盖层如何将因果权能挪向消费与转移这一下游极点，而[生产创造自己的意识形态消费](../fate-loves-irony-refined/)则追踪了坍塌的边际成本如何资助各类诠释框架，将生产轴上的低位倒置为跨正交轴线主张权益的凭证。早在任何精巧学说成形之前，改变尺度就已把分享的表观边际成本拉向零点，为道德化的索取主张腾出了视觉开口。
 
-The 1970s *Modern Little Red Hen* satire popularized by Ronald Reagan dramatizes how that incentive is realized in public speech: once multiple loaves replace a single loaf, neighbors who declined the work brand retention as unfair excess and rally an official claim to compel sharing. As satire, it makes the moralizing maneuver visible without closing the mechanism—it still pictures an offstage official walking in from outside and leaves intact a tidy cast of one industrious bird against an idle barnyard. Surrounding cuts map the wider architecture of that shift: [Order, Surplus, and the Moral Intercept](../order-surplus-and-the-moral-intercept/) traces how deploying moral overlays relocates causal power onto the downstream pole of consumption and transfer, while [Production Creates Its Own Ideological Consumption](../fate-loves-irony-refined/) tracks how collapsing marginal costs fund interpretive frameworks through which their holders invert lower standing on the production axis into claimed entitlement across orthogonal axes. Prior to any elaborate doctrine, changing scale drops the apparent marginal cost of sharing toward zero and supplies the optical opening for moralized claims.
+The 1970s *Modern Little Red Hen* satire popularized by Ronald Reagan dramatizes how that incentive is realized in public speech: once multiple loaves replace a single loaf, neighbors who declined the work brand retention as unfair excess and rally an official claim to compel sharing. As satire, it makes the moralizing maneuver visible without closing the mechanism—it still pictures an offstage official walking in from outside and leaves intact a tidy cast of one industrious bird against an idle barnyard. Surrounding cuts map the wider architecture of that shift: [Order, Surplus, and the Moral Intercept](../order-surplus-and-the-moral-intercept/) traces how moral overlays relocate causal power onto the downstream pole of consumption and transfer, while [Production Creates Its Own Ideological Consumption](../fate-loves-irony-refined/) tracks how collapsing marginal costs fund interpretive frameworks that invert lower standing on the production axis into claimed entitlement across orthogonal axes. Prior to any elaborate doctrine, changing scale drops the apparent marginal cost of sharing toward zero and supplies the optical opening for moralized claims.
 
 ## 二、 既无优化者，亦无均衡 / 2. Neither Optimizer nor Equilibrium
 
@@ -71,7 +71,7 @@ flowchart TD
     subgraph S_Casc["四、 异步级联"]
         direction TB
         C1["独立的微观重估：个体阈值在不同时刻因互不相容的理由被跨过"]
-        C2["轨迹的下一拍：重估令剩余变动，留下更新后的参照点"]
+        C2["轨迹的下一拍：剩余变动并写下更新后的参照点"]
         C1 --> C2
     end
     F2 ==>|"打开收益梯度"| D1
@@ -81,7 +81,7 @@ flowchart TD
     G1 --> C1
     G2 --> C1
     G3 --> C1
-    C2 -.->|"作为更新后的宏观参照进入"| D1
+    C2 -.->|"递归更新宏观参照"| D1
     style S_Flip fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Dir fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Grad fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -122,7 +122,7 @@ flowchart TD
     subgraph S_Casc["4. Asynchronous Cascade"]
         direction TB
         C1["Independent Micro Re-Pricing: Thresholds crossed at different moments for incompatible reasons"]
-        C2["Next Turn of the Trajectory: Re-pricings shift surplus, leaving an updated reference point"]
+        C2["Next Turn of the Trajectory: Surplus shifts and writes an updated reference point"]
         C1 --> C2
     end
     F2 ==>|"Opens payoff gradient"| D1
@@ -132,7 +132,7 @@ flowchart TD
     G1 --> C1
     G2 --> C1
     G3 --> C1
-    C2 -.->|"Enters as updated macro reference"| D1
+    C2 -.->|"Recursively updates macro reference"| D1
     style S_Flip fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style S_Dir fill:#161b22,stroke:#a371f7,stroke-width:1.5px,color:#a371f7
     style S_Grad fill:#161b22,stroke:#d29922,stroke-width:1.5px,color:#d29922
@@ -168,7 +168,7 @@ Recognizing that every center stands at the origin of its own story dissolves th
 
 Self-narration runs unconstrained; contact with underlying constraints does not. No outside judge stands above the barnyard to grade how earnestly a mind feels itself to be the protagonist—the boundary established in [No Outside Scorekeeper](../no-outside-scorekeeper/). Every enacted step (`+1`) is irreversible, carrying downstream effort and leaving one-way traces whose consequences land whether or not they flatter a retained self-image. A moralized coalition can capture bread in the short run, yet as a derivative draw against loaves prior production already brought into existence; redistribution draws on surplus already generated and creates no loaf of its own—the priority of cultivation over transfer traced in [The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It](../the-surplus-is-the-residual-of-cultivation/). On the generative axis, the **actualized reward** registers the relative alignment—the relative "correctness"—of each local seeing with what produces output under friction. When one seeing generates a mountain of bread and another produces nothing on its own, the two seeings are not equivalent: one aligned with productive constraints, and the other missed.
 
-至此，道德化的运作功能一目了然。它并非凌驾于生产之上的独立真理源头，而是针对局部看见与实在生成回馈之间落差的**补偿**。正如[道德语言作为投影](../moral-language-as-projection/)所追溯的，说话者调用道德词汇是在投射运作站位，而非描述独立于观察者的世界属性。当一种局部读数自身未能带来产出，索取方便动用道德语言作为补偿性通货，以社会杠杆顶替缺失的生成回报——亦即[道德高地无法替代定位](../the-moral-high-ground-cannot-substitute-for-positioning/)所追溯的同一替代：以道德站位取代已展现的定位。这一手既保住了主角的自我形象，同时又向更敏锐看见所结出的果实主张份额——让索取方把落差向外记作他人的冷酷，而不必认领这份摩擦去更新自身区分，即[持有的信念与世界模型的不更新](../held-beliefs-and-the-non-updating-of-world-models/)所追溯的防御性向外记账。
+至此，道德化的运作功能一目了然。它并非凌驾于生产之上的独立真理源头，而是针对局部看见与实在生成回馈之间落差的**补偿**。正如[道德语言作为投影](../moral-language-as-projection/)所追溯的，道德词汇投射的是运作站位，而非描述独立于观察者的世界属性。当一种局部读数自身未能带来产出，索取方便动用道德语言作为补偿性通货，以社会杠杆顶替缺失的生成回报——亦即[道德高地无法替代定位](../the-moral-high-ground-cannot-substitute-for-positioning/)所追溯的同一替代：以道德站位取代已展现的定位。这一手既保住了主角的自我形象，同时又向更敏锐看见所结出的果实主张份额——让索取方把落差向外记作他人的冷酷，而不必认领这份摩擦去更新自身区分，即[持有的信念与世界模型的不更新](../held-beliefs-and-the-non-updating-of-world-models/)所追溯的防御性向外记账。
 
 ```mermaid
 flowchart TD
@@ -216,7 +216,7 @@ flowchart TD
     style G2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-At this point, the operational function of moralizing is clear. Rather than standing above production as an independent source of truth, moralizing operates as **compensation** for the shortfall between a local seeing and its actualized generative reward. As [Moral Language as Projection](../moral-language-as-projection/) traces, speakers deploying moral vocabulary project operational position rather than describe an observer-independent property of the world. When a local reading fails to generate yield on its own, claimants deploy moral language as compensatory currency to substitute social leverage for missing generative return—the same substitution [The Moral High Ground Cannot Substitute for Positioning](../the-moral-high-ground-cannot-substitute-for-positioning/) traces when moral standing is deployed in place of demonstrated positioning. That move preserves the protagonist self-image while staking a claim on the fruit of a sharper seeing—letting the claimant score the shortfall outward as another's cruelty rather than claiming the friction to update one's own distinctions, the same defensive outward booking traced in [Held Beliefs and the Non-Updating of World Models](../held-beliefs-and-the-non-updating-of-world-models/).
+At this point, the operational function of moralizing is clear. Rather than standing above production as an independent source of truth, moralizing operates as **compensation** for the shortfall between a local seeing and its actualized generative reward. As [Moral Language as Projection](../moral-language-as-projection/) traces, moral vocabulary projects operational position rather than describing an observer-independent property of the world. When a local reading fails to generate yield on its own, claimants deploy moral language as compensatory currency to substitute social leverage for missing generative return—the same substitution [The Moral High Ground Cannot Substitute for Positioning](../the-moral-high-ground-cannot-substitute-for-positioning/) traces when moral standing is deployed in place of demonstrated positioning. That move preserves the protagonist self-image while staking a claim on the fruit of a sharper seeing—letting the claimant score the shortfall outward as another's cruelty rather than claiming the friction to update one's own distinctions, the same defensive outward booking traced in [Held Beliefs and the Non-Updating of World Models](../held-beliefs-and-the-non-updating-of-world-models/).
 
 ```mermaid
 flowchart TD
@@ -264,6 +264,6 @@ flowchart TD
     style G2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-站在农场内部的第一人称边缘，两重幻象同时消散：既没有可供俯瞰并掌舵聚合体的抽离阳台，也没有能把叙事变出面包的道德法庭。每个心智早已立于自己的栖木之上，读取着由先前抉择塑形出的局部斜率，同时对下一次努力的配置握有作者身份。当心智将实在回馈直接认领为自己的材料——即[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的功能性闭合——它便借着回返的摩擦磨砺出能够生成剩余的区分，而不再动用道德补偿去护卫一幅陈旧的自我形象。无论下一步是扩大生产、重新商定条件，还是将努力改配他处，落脚点都在这道边缘之上：读取脚下的局部斜率而不把栖木错认作全貌，对照实在回馈重新渲染自身区分，而非护卫自我叙事。
+站在农场内部的第一人称边缘，两重幻象同时消散：既没有可供俯瞰并掌舵聚合体的抽离阳台，也没有能把叙事变出面包的道德法庭。每个心智早已立于自己的栖木之上，读取着由先前痕迹塑形出的局部斜率，同时对下一次努力的配置握有作者身份。当心智将实在回馈直接认领为自己的材料——即[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的功能性闭合——它便借着回返的摩擦磨砺出能够生成剩余的区分，而不再动用道德补偿去护卫一幅陈旧的自我形象。无论下一步是扩大生产、重新商定条件，还是将努力改配他处，落脚点都在这道边缘之上：读取脚下的局部斜率而不把栖木错认作全貌，对照实在回馈重新渲染自身区分，而非护卫自我叙事。
 
-At the first-person edge inside the barnyard, both illusions dissolve at once: there is neither a detached balcony from which to manage the aggregate nor a moral tribunal able to convert narration into loaves. Every mind already stands at its own perch, reading a local gradient shaped by prior choices while carrying authorship over its next allocation of effort. When a mind claims actualized return directly as its own material—the functional closure traced in [Ownership and Self-Worthiness](../ownership-and-self-worthiness/)—it sharpens the distinctions that produce surplus against returning friction instead of deploying moral compensation to shield a stale self-image. Whether a step expands production, renegotiates terms, or reallocates effort elsewhere, the move settles at this edge: reading the local slope without mistaking the perch for the whole, and re-rendering one's distinctions against actualized return rather than shielding self-narration.
+At the first-person edge inside the barnyard, both illusions dissolve at once: there is neither a detached balcony from which to manage the aggregate nor a moral tribunal able to convert narration into loaves. Every mind already stands at its own perch, reading a local gradient shaped by prior traces while carrying authorship over its next allocation of effort. When a mind claims actualized return directly as its own material—the functional closure traced in [Ownership and Self-Worthiness](../ownership-and-self-worthiness/)—it sharpens the distinctions that produce surplus against returning friction instead of deploying moral compensation to shield a stale self-image. Whether a step expands production, renegotiates terms, or reallocates effort elsewhere, the move settles at this edge: reading the local slope without mistaking the perch for the whole, and re-rendering one's distinctions against actualized return rather than shielding self-narration.

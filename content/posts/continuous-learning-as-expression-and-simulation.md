@@ -25,7 +25,7 @@ flowchart TD
         H_Wake["清醒交互：高通量信息流产生残差失配的速率超出结构对齐速率"]
         H_Sleep["睡眠巩固与梦境：门控外部输入；调和冲突痕迹、修剪通路并测试内部生成的替代配置"]
         H_Wake --> H_Sleep
-        H_Sleep ==>|"重绘后的痕迹登记为下一轮清醒交互的可观察地形"| H_Wake
+        H_Sleep ==>|"重绘后的痕迹塑造下一轮清醒交互"| H_Wake
     end
     subgraph S_Machine["机器表达（显式、可寻址的版本门控）"]
         direction TB
@@ -54,7 +54,7 @@ flowchart TD
         H_Wake["Waking Engagement: High-volume stream generates residual mismatches faster than alignment"]
         H_Sleep["Sleep Consolidation & Dreaming: External input gated; conflicting traces reconciled, pathways pruned, and internally generated alternatives tested"]
         H_Wake --> H_Sleep
-        H_Sleep ==>|"Re-rendered traces register as observed terrain for next waking episode"| H_Wake
+        H_Sleep ==>|"Re-rendered traces shape next waking episode"| H_Wake
     end
     subgraph S_Machine["Machine Expression (Explicit, Addressable Version Gate)"]
         direction TB

@@ -30,7 +30,7 @@ It is vital to clarify that the infinity invoked here is an infinity of possibil
 flowchart TD
     subgraph S_ErrorTrack["双重压缩与异化的轨迹"]
         direction TB
-        E1["二维画帧输入<br/>屏幕表面扁平的像素分布"] --> E2["第一层重构：二维到三维<br/>心智运用感知先验解码出空间深度"]
+        E1["二维画帧输入<br/>屏幕表面扁平的像素分布"] --> E2["第一层重构：二维到三维<br/>感知先验在认知中解码出空间深度"]
         E2 --> E3["第二层重构：空间堆叠到四维<br/>跨坐标堆叠的姿态被幻觉为世界线"]
         E3 --> E4["异化为外部偶像<br/>将内部心智映射误认为外部高维存在"]
     end
@@ -61,7 +61,7 @@ Dimensional inversion sets in when spectators mistake their own internal low-dim
 flowchart TD
     subgraph S_ErrorTrack["Double Compression and Alienation Trajectory"]
         direction TB
-        E1["2D Frame Input<br/>Flat pixel distributions on a screen surface"] --> E2["First Reconstruction: 2D to 3D<br/>The mind decodes spatial depth using perceptual priors"]
+        E1["2D Frame Input<br/>Flat pixel distributions on a screen surface"] --> E2["First Reconstruction: 2D to 3D<br/>Perceptual priors decode spatial depth in cognition"]
         E2 --> E3["Second Reconstruction: Spatial Stacking to 4D<br/>Postures stacked across coordinates hallucinated as a worldline"]
         E3 --> E4["Alienation into an External Idol<br/>Mistaking internal mental mappings for external higher beings"]
     end
@@ -188,9 +188,9 @@ flowchart TD
 
 When the computational mist surrounding the four-dimensional deer disperses, the primary realization is not how geometry folds time into space, but how agency anchors itself within the causal tapestry. The allure of reading stacked video frames as a higher-dimensional gaze lies in the promise of a sanctuary detached from the friction of existence: an imagined celestial balcony where a completed cosmic film reel rests in hand and a life unspools like a clockwork toy. Hypostatizing a spatialized dimension offers a vantage from which the weight of immediate agency appears lifted.
 
-我并不占据一条被空间化的多足巨虫。我既没有平摊在昨日尘埃留下的脚印里，也没有驻扎在明日的坐标中。昨日已经消融，只留下纸上的墨迹与正在衰减的神经共振；明日尚未抵达，只作为我在切近预期中投出的前向投影而存在。所赋予我的一切，悉数汇聚于这一切近切片之中：指尖下按键的阻力、窗玻璃外渐拢的暮色，以及点亮这片屏幕表面的像素。
+我并不占据一条被空间化的多足巨虫。我既没有平摊在昨日尘埃留下的脚印里，也没有驻扎在明日的坐标中。昨日已经消融，只留下纸上的墨迹与正在衰减的神经共振；明日尚未抵达，只作为由切近预期所塑造的前向投影而存在。所赋予我的一切，悉数汇聚于这一切近切片之中：指尖下按键的阻力、窗玻璃外渐拢的暮色，以及点亮这片屏幕表面的像素。
 
-I do not occupy a spatialized millipede. I am not spread across footsteps left in yesterday's dust, nor am I stationed within the coordinates of tomorrow. Yesterday has dissolved, leaving only ink upon paper and decaying neural resonances; tomorrow has not arrived, existing only as forward projections I cast in immediate expectation. Everything granted to me gathers within this immediate slice: the resistance of keys beneath my fingers, gathering shadows beyond the windowpane, and pixels illuminating this surface.
+I do not occupy a spatialized millipede. I am not spread across footsteps left in yesterday's dust, nor am I stationed within the coordinates of tomorrow. Yesterday has dissolved, leaving only ink upon paper and decaying neural resonances; tomorrow has not arrived, existing only as forward projections shaped by immediate expectations. Everything granted to me gathers within this immediate slice: the resistance of keys beneath my fingers, gathering shadows beyond the windowpane, and pixels illuminating this surface.
 
 重回第一人称视角，既不是在兜售个人顿悟，也不是在提供一套社会蓝图。一旦将这一领悟转化为规劝他人的处方建议，便立刻重新爬上了另一座高耸的看台，重蹈了它所拆解的越界覆辙。第一人称立场拥有不可代理的边界：我无法替同行的旅人呼吸，任何外部实体也无法替我扛起书桌上未竟的责任。
 

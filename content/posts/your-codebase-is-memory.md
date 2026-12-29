@@ -102,9 +102,9 @@ flowchart TD
 
 ## 三、 记忆的记忆 / 3. Memories of Memories
 
-这一递归贯穿整个堆栈，遵循着[回环与成图](../looping-and-graphing/)的几何结构。一篇文章链接向更早的文章；图谱文件记录下这些链接；波次计划读取这幅图谱；桥接文件记录下一次会话的下一道前沿；运行目录记录下已签发的制品、其哈希值以及使之落定的审校记录；模型在早先的文章与代码上受训；智能体会话则以模型的一角切片加上当前代码库的一角切片为条件。每一层都是后续行动留下的残余：这些行动遇到作为可观察地形的更早残余，并以此为条件展开。没有任何一层能够发起下一次区分。留下这些痕迹、并能重新追溯它们的活动，始终处于堆栈之外。
+这一递归严丝合缝，遵循着[回环与成图](../looping-and-graphing/)的几何结构。一篇文章链接向更早的文章；图谱文件记录下这些链接；波次计划读取这幅图谱；桥接文件记录下一次会话的下一道前沿；运行目录记录下已签发的制品、其哈希值以及使之落定的审校记录；模型在早先的文章与代码上受训；智能体会话则以模型的一角切片加上当前代码库的一角切片为条件。每一层都是由更早的残余所塑形的残余。没有任何一层能够发起下一次区分。留下这些痕迹、并能重新追溯它们的活动，始终处于堆栈之外。
 
-The recursion holds across the stack, following the geometry of [Looping and Graphing](../looping-and-graphing/). An essay links to earlier essays; the graph file records those links; a wave plan reads the graph; a bridge file records the next edge of a session; a run folder records the signed-off artifact, its sha256, and the critique that settled it; a model was trained on prior essays and code; an agent session conditions on a slice of the model plus a slice of the current codebase. Each layer is residue left by later acts that meet earlier residue as observed terrain and condition on it. None of the layers initiates the next distinction. The activity that left the traces, and that can re-trace them, remains outside the stack.
+The recursion is exact, following the geometry of [Looping and Graphing](../looping-and-graphing/). An essay links to earlier essays; the graph file records those links; a wave plan reads the graph; a bridge file records the next edge of a session; a run folder records the signed-off artifact, its sha256, and the critique that settled it; a model was trained on prior essays and code; an agent session conditions on a slice of the model plus a slice of the current codebase. Each layer is residue shaped by earlier residue. None of the layers initiates the next distinction. The activity that left the traces, and that can re-trace them, remains outside the stack.
 
 正因如此，要求“更好记忆”的常见呼声错失了起作用的切口，重复了[真正稀缺的不是记忆，而是持续的重新追溯](../the-real-scarcity-is-not-memory-but-continuous-re-tracing/)所剖析的仓库幻象。这种呼声把记忆当作一座仓库，用覆盖面、持久度或检索保真度来衡量其优劣。这种衡量方式已经先把残余冻结起来，然后再去索求更完善的冻结。更多的词元、更长的历史、更密的索引、共享语境缓存、跨任务保留会话痕迹的智能体——这一切都在将引力井增厚为过量的会话滞后，把昨天的条件场域当作越过自身那一步仍被保留的常驻参照。引力井的增厚，使得下一次区分更有可能在累积的残余内部进行合理化，而不是跨出已经失效的框架。
 

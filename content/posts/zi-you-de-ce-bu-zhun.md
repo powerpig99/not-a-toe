@@ -96,9 +96,9 @@ The macro social system has no original power of its own to exert force; it is o
 
 ### 1. 微观的二元选择 / 1. Micro Binary Choice
 
-在每一个具体的行动截面上，决策的底层结构是 0 与 1 的离散选择。[信息是什么](../what-information-is/)确立了信息与决策的最小单位，“是这个，不是那个”。在认知层面，这个二元选择表现为：要么向内校准模型、修正假设（1）；要么维持既有路径、向外推卸归因（0）。单次的微观 0/1 选择本身在因果上无所谓难易；主体既有的前提并不作用于场域、为其塑形，而是构成留存的参照框架，由先前选择塑造，在活的边缘处被权衡，却不强迫这一道切分——切分是无因的发起，或使这一框架保持完整，或将其重绘。
+在每一个具体的行动截面上，决策的底层结构是 0 与 1 的离散选择。[信息是什么](../what-information-is/)确立了信息与决策的最小单位，“是这个，不是那个”。在认知层面，这个二元选择表现为：要么向内校准模型、修正假设（1）；要么维持既有路径、向外推卸归因（0）。单次的微观 0/1 选择本身在因果上无所谓难易；主体既有的前提塑形着场域，却不强迫这一道切分——切分仍是活的边缘处无因的发起，或使留存的框架保持完整，或将其重绘。
 
-At each concrete cross-section of action, the underlying structure of decision is a discrete choice of 0 or 1. [What Information Is](../what-information-is/) establishes the smallest unit of information and decision, "this, not that". At the cognitive level the binary choice shows itself as either calibrating the model inward and revising assumptions, 1, or keeping the existing path and shifting attribution outward, 0. A single micro 0/1 choice is in itself neither hard nor easy causally; the subject's standing premises do not act to pattern the field, but constitute the retained reference frame shaped by earlier choices, weighed at the living edge without compelling the cut—an uncaused initiation that holds that frame intact or re-renders it.
+At each concrete cross-section of action, the underlying structure of decision is a discrete choice of 0 or 1. [What Information Is](../what-information-is/) establishes the smallest unit of information and decision, "this, not that". At the cognitive level the binary choice shows itself as either calibrating the model inward and revising assumptions, 1, or keeping the existing path and shifting attribution outward, 0. A single micro 0/1 choice is in itself neither hard nor easy causally; the subject's standing premises pattern the field without compelling the cut, which remains an uncaused initiation at the living edge—holding the retained frame intact or re-rendering it.
 
 ### 2. 正态分布的涌现 / 2. The Emergence of the Normal Distribution
 

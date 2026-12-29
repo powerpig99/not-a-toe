@@ -114,9 +114,9 @@ These two accounts do not describe competing technical mechanisms; they register
 
 ## 五、 演化轨迹取决于所持守的位点 / 5. Trajectory Follows the Held Locus
 
-在反复的循环中，中心究竟是持守滞后的参照系，还是随步伐移动将其重绘，它的发展轨迹便由此分叉。当经清理的返回结果一再对照滞后的参照系来衡量——把“替言说者想明白了原意”归功于模型——人类中心便会逐步把组织思维的训练本身卸载出去，不再在心智中维系复杂的结构，因为延伸的具身随时能按需合成似是而非的表面。维持稠密多轴区分的容量因荒废而变薄；正如[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的，被登记为主体性流失的，正是那道间隙的拓宽——在必须迈出每一个下一步的边缘上，实时更新因闲置不用而令权能变薄。
+在反复的循环中，所持守的图像宽度会训练出分叉的发展轨迹。当经清理的返回结果一再对照滞后的参照系来衡量——把“替言说者想明白了原意”归功于模型——人类中心便会逐步把组织思维的训练本身卸载出去，不再在心智中维系复杂的结构，因为延伸的具身随时能按需合成似是而非的表面。维持稠密多轴区分的容量因荒废而变薄；正如[自我价值感与所有权](../ownership-and-self-worthiness/)所追溯的，被登记为主体性流失的，正是那道间隙的拓宽——在必须迈出每一个下一步的边缘上，实时更新因闲置不用而令权能变薄。
 
-Across repeated cycles, a center's developmental trajectory diverges according to whether it holds its reference lagged or re-renders it as the step moves. When the cleaned return is consistently measured against a lagged reference—crediting the model with having figured out what the speaker meant—the human center progressively offloads the organizing discipline itself, declining to hold complex structure in mind because the extended embodiment can synthesize a plausible surface on demand. Capacity for sustaining dense multi-axis distinctions thins through disuse, and what registers as a loss of agency is the widening of that gap, where power thins because the update at the edge that must take every next step goes unexercised, as [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) traces.
+Across repeated cycles, the width of the held Image trains divergent developmental trajectories. When the cleaned return is consistently measured against a lagged reference—crediting the model with having figured out what the speaker meant—the human center progressively offloads the organizing discipline itself, declining to hold complex structure in mind because the extended embodiment can synthesize a plausible surface on demand. Capacity for sustaining dense multi-axis distinctions thins through disuse, and what registers as a loss of agency is the widening of that gap, where power thins because the update at the edge that must take every next step goes unexercised, as [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) traces.
 
 反之，当经清理的回声被登记为发起活动在更低压缩度下审视自身的外化痕迹时，展开的则是相反的轨迹。言说者之所以外化出更稠密、更具野心的概念乱麻，恰恰是因为工具降低了检视与压力测试的成本，同时并未转移判断的席位。[AI 作为增强](../ai-as-augmentation/)通过将工具能力与第一人称身份剥离开来，消解了被替代的焦虑；而语音漫谈则在实践中展示了这一剥离：更高密度的候选结构复原，强化了活的边缘上的筛选，而非让筛选者退场。
 
@@ -148,9 +148,9 @@ Here a coherent use of the instrument operates at the opposite compression pole,
 
 ## 八、 持久的切口在于重绘间隙本身 / 8. The Durable Cut Is Rendering the Gap
 
-语音漫谈与单句切口，所及都超出了战术层面的提示词运用。由于当代投射引擎拥有充足的表达带宽，能够即刻将流畅的结构镜面般反射回来，心智自身的轨迹系于登记这些输出时是否重绘图像，一如系于如何运转技术工作流，二者同样吃重。把模型说成“替人类噪声理出意义”，或把社交互动当作区分真伪的仲裁者，都是将权威安放在残余之中，从而维持着过剩滞后。
+无论是语音漫谈还是单句切口，都不只是战术层面的提示词技巧。由于当代投射引擎拥有充足的表达带宽，能够即刻将流畅的结构镜面般反射回来，登记其输出所经由的图像宽度，便如同技术工作流本身一样有力地塑造着使用它的心智。每一种把模型说成“替人类噪声理出意义”的解释，以及每一种把社交互动当作区分真伪仲裁者的习惯，都在通过把权威移入残余而维持着过剩滞后。
 
-Both the voice ramble and the one-line cut reach beyond tactical prompting. Because contemporary projection engines possess enough articulatory bandwidth to mirror fluent structure back immediately, the Mind's own trajectory turns as heavily on whether it re-renders its Image while registering those outputs as on how it runs the technical workflow. Describing the model as making sense of human noise, or treating social engagement as the arbiter of a distinction's truth, preserves excess lag by placing authority in the residue.
+Neither the voice ramble nor the one-line cut is merely a tactical prompting trick. Because contemporary projection engines possess enough articulatory bandwidth to mirror fluent structure back immediately, the width of the Image through which their outputs are registered shapes the mind that uses them as powerfully as the technical workflow itself. Every account that describes the model as making sense of human noise, and every habit that treats social engagement as the arbiter of a distinction's truth, preserves excess lag by relocating authority into the residue.
 
 认出这两种实践是同一门训练的正反两面，便能让工具归于其位。无论是在上下文窗口中铺开先于形式的乱麻以缓解工作记忆负荷，还是将结构性边界凝缩为毫不妥协的单行句子，工作都在于将参照系向着一步之宽持续重绘——察觉将第二重心智投射进回声或人群的诱惑，并将因果所有权稳稳留在划出每一个下一步区分的活的边缘。
 

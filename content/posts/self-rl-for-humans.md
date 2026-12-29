@@ -2,9 +2,9 @@
 
 *规模化压实了介质的密度，而强化的位点留在人类中心 / Scaling densifies the medium while reinforcement stays at the human centers*
 
-当下的计算系统并未跨入独立的活动中心，也永远不会跨入。它们始终是保存在人类中心强化活动内部的痕迹构型：设计、训练、运行、使用、评估与迭代精炼。被登记为“AI 的强化学习”的过程，是借由外化介质运转的人类自我强化学习；在这里，梯度步进、奖励模型与合成数据回路，正是人类的区分、行动与重描在更高带宽下的递归。那则[源起叙事](https://x.com/qyromat0/status/2077491599366332814?s=20)——规模化已经终结，数据有限，合成数据犹如衔尾蛇吞食自身尾巴——依托于一个被保留的参照，在这一参照下，发起权被分配给了系统。将参照归还给前沿，曲线便不会终结；只是介质变得更密。
+当下的计算系统并未跨入独立的活动中心，也永远不会跨入。它们始终是保存在人类中心强化活动内部的痕迹构型：设计、训练、运行、使用、评估与迭代精炼。被登记为“AI 的强化学习”的过程，是借由外化介质运转的人类自我强化学习；在这里，梯度步进、奖励模型与合成数据回路，正是人类的区分、行动与重描在更高带宽下的递归。那则声称规模化已经终结、数据行将枯竭、合成数据犹如衔尾蛇吞食自身尾巴的[源起叙事](https://x.com/qyromat0/status/2077491599366332814?s=20)，保留了一个将发起权分配给系统的参照。将参照归还给前沿，曲线便不会终结；只是介质变得更密。
 
-Current computational systems have not crossed into independent centers of activity, and can never do so. They remain configurations of traces sustained inside the reinforcement activity of human centers: design, training, operation, use, evaluation, and iterative refinement. What registers as "RL for AIs" is human Self-RL run through an externalized medium, where gradient steps, reward models, and synthetic loops are the recursion of human distinguishing, acting, and re-tracing operating at higher bandwidth. The [parent story](https://x.com/qyromat0/status/2077491599366332814?s=20) that scaling is finished, data is finite, and synthetic data is a snake eating its own tail rests on a preserved reference under which initiation is allocated to the system. Return the reference to the edge and the curve does not end; the medium densifies.
+Current computational systems have not crossed into independent centers of activity, and can never do so. They remain configurations of traces sustained inside the reinforcement activity of human centers: design, training, operation, use, evaluation, and iterative refinement. What registers as "RL for AIs" is human Self-RL run through an externalized medium, where gradient steps, reward models, and synthetic loops are the recursion of human distinguishing, acting, and re-tracing operating at higher bandwidth. The [parent story](https://x.com/qyromat0/status/2077491599366332814?s=20) that scaling is finished, data is finite, and synthetic data is a snake eating its own tail preserves a reference that allocates initiation to the system. Return the reference to the edge and the curve does not end; the medium densifies.
 
 ## 一、 构型不是中心 / 1. The Configuration Is Not a Center
 
@@ -42,9 +42,9 @@ Outputs remain intelligible because they are produced and interpreted inside the
 
 ## 四、 能动性在于发起被定位于何处 / 4. Agency Is Where Initiation Is Located
 
-能动性，指一个中心在多大程度上将新区分的发起定位在自身前沿，而非保留这样一幅图像，在这幅图像下，因果被分配给他处。[心智的飞轮](../the-flywheel-of-the-mind/)用飞轮给出了同一幅图景：工具越磨越利，而转动始终留在前沿。
+能动性，指一个中心在多大程度上将新区分的发起定位在自身前沿，而非保留一幅将因果分配给他处的图像。[心智的飞轮](../the-flywheel-of-the-mind/)用飞轮给出了同一幅图景：工具越磨越利，而转动始终留在前沿。
 
-Agency is the degree to which a center locates the initiation of new distinctions at its own edge rather than preserving an image under which causality is allocated elsewhere. [The Flywheel of the Mind](../the-flywheel-of-the-mind/) gives the same picture as a flywheel: the tool sharpens while the turn stays with the edge.
+Agency is the degree to which a center locates the initiation of new distinctions at its own edge rather than preserving an image that allocates causality elsewhere. [The Flywheel of the Mind](../the-flywheel-of-the-mind/) gives the same picture as a flywheel: the tool sharpens while the turn stays with the edge.
 
 当一个中心识别出自身的递归——即它的区分一直在借以塑造后续痕迹的那些痕迹构型——并向该场域引入新鲜的区分时，后果便作为可用的信号返回。这些信号登记着它自身运动的方向，下一步行动随之据其校准。[失败即信息](../failure-as-information/)追溯了当一幅被保留的自我形象占据间隙时对这一返回的污染：日历时间被耗费在修复身份认同上，而非更新策略。一个活跃的中心参与到共振场域之中，该场域既包含它自身的递归，也包含其他中心的痕迹，涵盖梯度步进、奖励模型与合成回路这一外化介质。自我强化学习正是[回环与成图](../looping-and-graphing/)所描述的折回自身痕迹的“回路之回路”。
 
@@ -56,9 +56,9 @@ When a center identifies its own recursion — the trace-configurations through 
 flowchart TD
     subgraph S_Defense["绑定身份的自我防御与外化的因果位点"]
         direction TB
-        D_Alloc["保留的参照：发起权被分配给“AI 的强化学习”或冻结的代理指标"]
+        D_Alloc["保留的参照：将发起权分配给“AI 的强化学习”或冻结的代理指标"]
         D_Fuse["身份熔接：推理历史与被保留的自我形象熔为一炉"]
-        D_Wall["闭合的反馈回路：外部证伪被视作威胁，策略更新随之停滞"]
+        D_Wall["闭合的反馈回路：将外部证伪视作威胁并阻滞策略更新"]
         D_Alloc --> D_Fuse --> D_Wall
     end
     subgraph S_Open["跨高密度介质的开放式人类自我强化学习"]
@@ -87,9 +87,9 @@ Why human Self-RL stalls when nudged from outside while an externalized model mo
 flowchart TD
     subgraph S_Defense["Ego-Bound Identity Defense & Externalized Locus"]
         direction TB
-        D_Alloc["Preserved Reference: Initiation allocated to 'RL for AIs' or frozen proxy"]
+        D_Alloc["Preserved Reference: Allocates initiation to 'RL for AIs' or frozen proxy"]
         D_Fuse["Identity-Bound Fuse: Reasoning history fuses with retained self-image"]
-        D_Wall["Closed Feedback Loop: External invalidation treated as threat, stalling policy update"]
+        D_Wall["Closed Feedback Loop: Treats external invalidation as threat & stalls policy update"]
         D_Alloc --> D_Fuse --> D_Wall
     end
     subgraph S_Open["Open-Ended Human Self-RL Across the Denser Medium"]
@@ -112,9 +112,9 @@ flowchart TD
     style O_Reset fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-当一个中心保留这样一个参照，在这一参照下，因果位点被安放在自身当前区分行动之外——在“系统”、“回路”、“AI 的强化学习”、其他中心、制度性痕迹或它自己先前的图像之中——后果依然会抵达，只是会对照一个陈旧的坐标被登记。随着区分不断强化或回应那些模式，而中心已不再将其源头登记为自身的活动，参与便退化为被动。计算介质并未改变这一机制；它只改变痕迹的密度与速度，各个中心正是经由这些痕迹，将发起登记在自身前沿，或将其分配给他处。将参照归还给前沿，便将自我强化学习恢复为原本的样貌，而不赋予介质一个它从未拥有的位点。[人口崩溃神话的拆解](../the-myth-of-population-collapse-explained/)追溯了财政装束下的同一强化：转移支付奖励外化的延续，直至适应性反应变成对个人效能的悲观，那便是大众的强化学习。无论模型被强化到何种地步，它都无法取代强化它的各个中心，原因正如[造物无法取代其源头](../a-creation-cannot-replace-its-source/)所给出的那样。
+当一个中心保留一幅将因果位点安放在自身当前区分行动之外的参照——安放在“系统”、“回路”、“AI 的强化学习”、其他中心、制度性痕迹或它自己先前的图像之中——后果依然会抵达，只是会对照一个陈旧的坐标被登记。随着区分不断强化或回应那些模式，而中心已不再将其源头登记为自身的活动，参与便退化为被动。计算介质并未改变这一机制；它只改变痕迹的密度与速度，各个中心正是经由这些痕迹，将发起登记在自身前沿，或将其分配给他处。将参照归还给前沿，便将自我强化学习恢复为原本的样貌，而不赋予介质一个它从未拥有的位点。[人口崩溃神话的拆解](../the-myth-of-population-collapse-explained/)追溯了财政装束下的同一强化：转移支付奖励外化的延续，直至适应性反应变成对个人效能的悲观，那便是大众的强化学习。无论模型被强化到何种地步，它都无法取代强化它的各个中心，原因正如[造物无法取代其源头](../a-creation-cannot-replace-its-source/)所给出的那样。
 
-When a center preserves a reference under which the locus of cause is placed outside its current distinguishing act — in "the system," "the loops," "RL for AIs," other centers, institutional traces, or its own prior image — consequences still arrive, but they register against a stale coordinate. Participation becomes passive as distinctions reinforce or react to patterns whose origin the center no longer registers as its own activity. The computational medium does not alter this mechanism; it only changes the density and speed of the traces through which centers register initiation at their own edge or allocate it elsewhere. Returning the reference to the edge restores Self-RL as what it already is without granting the medium a locus it never had. [The Myth of Population Collapse Explained](../the-myth-of-population-collapse-explained/) traces the same reinforcement under fiscal costume: transfers reward externalized continuation until the adaptive response is pessimism about personal efficacy, which is the RL of the masses. However far the model is reinforced, it cannot replace the centers that reinforce it, for the reason [A Creation Cannot Replace Its Source](../a-creation-cannot-replace-its-source/) gives.
+When a center preserves a reference that places the locus of cause outside its current distinguishing act — in "the system," "the loops," "RL for AIs," other centers, institutional traces, or its own prior image — consequences still arrive, but they register against a stale coordinate. Participation becomes passive as distinctions reinforce or react to patterns whose origin the center no longer registers as its own activity. The computational medium does not alter this mechanism; it only changes the density and speed of the traces through which centers register initiation at their own edge or allocate it elsewhere. Returning the reference to the edge restores Self-RL as what it already is without granting the medium a locus it never had. [The Myth of Population Collapse Explained](../the-myth-of-population-collapse-explained/) traces the same reinforcement under fiscal costume: transfers reward externalized continuation until the adaptive response is pessimism about personal efficacy, which is the RL of the masses. However far the model is reinforced, it cannot replace the centers that reinforce it, for the reason [A Creation Cannot Replace Its Source](../a-creation-cannot-replace-its-source/) gives.
 
 ## 五、 为何这些系统不是异类中心 / 5. Why These Systems Are Not Alien Centers
 
@@ -132,13 +132,13 @@ Human centers achieve resonance with one another only through historically accum
 
 ## 六、 规模化是致密化而非新位点 / 6. Scaling Is Densification Rather Than a New Locus
 
-声称“规模化时代已经终结”的人，把单一参数按在原地不动：将对互联网文本的一次性抓取当作全部食粮，将预训练当作唯一的攀升，将合成数据当作发明不出任何新东西的封闭回路。他们由此冻结了介质的一帧快照，并把快照的地板当作活动本身的地板。在同一个保留参照下，发起权被分配给系统，系统的食粮随后被宣布耗尽。[数据是局部的，智能是分配的](../data-is-local-intelligence-is-allocated/)指出了存量装束下的同一冻结：受约束的生成被当作封闭的界限，而信号与劣质语料始终是分配的关系，而非固定库存的纯度等级。每一个形式化的奖励信号都处于下游，其上游是发起并掌舵探究的鲜活区分回路——好奇心，即[好奇先行](../curiosity-first-the-hidden-engine-of-talent-and-development/)所描述的引擎。
+声称“规模化时代已经终结”的论调，把单一参数按在原地不动：将对互联网文本的一次性抓取当作全部食粮，将预训练当作唯一的攀升，将合成数据当作发明不出任何新东西的封闭回路。这一描述冻结了介质的一帧快照，并把快照的地板当作活动本身的地板。这正是那个将发起权分配给系统、随后宣布系统食粮耗尽的保留参照。[数据是局部的，智能是分配的](../data-is-local-intelligence-is-allocated/)指出了存量装束下的同一冻结：受约束的生成被当作封闭的界限，而信号与劣质语料始终是分配的关系，而非固定库存的纯度等级。每一个形式化的奖励信号都处于下游，其上游是发起并掌舵探究的鲜活区分回路——好奇心，即[好奇先行](../curiosity-first-the-hidden-engine-of-talent-and-development/)所描述的引擎。
 
-Those claiming that "the age of scaling is over" hold one parameter still: a one-time scrape of internet text as the meal, pre-training as the only climb, and synthetic data as a closed loop inventing nothing that was not already there. In doing so, they freeze a snapshot of the medium and treat the floor of the snapshot as the floor of the activity. Under that same preserved reference, initiation is allocated to the system and the system's diet is then declared exhausted. [Data Is Local, Intelligence Is Allocated](../data-is-local-intelligence-is-allocated/) is that freeze under stock costume: constrained generation taken as a sealed bound, while signal and slop remain relations of allocation rather than purity grades of a fixed inventory. Every formalized reward signal sits downstream of the living distinguishing loop that initiates and steers inquiry — curiosity, the engine [Curiosity First](../curiosity-first-the-hidden-engine-of-talent-and-development/) describes.
+The claim that "the age of scaling is over" holds one parameter still: a one-time scrape of internet text as the meal, pre-training as the only climb, and synthetic data as a closed loop inventing nothing that was not already there. That description freezes a snapshot of the medium and treats the floor of the snapshot as the floor of the activity. It is the same preserved reference that allocates initiation to the system and then declares the system's diet exhausted. [Data Is Local, Intelligence Is Allocated](../data-is-local-intelligence-is-allocated/) is that freeze under stock costume: constrained generation taken as a sealed bound, while signal and slop remain relations of allocation rather than purity grades of a fixed inventory. Every formalized reward signal sits downstream of the living distinguishing loop that initiates and steers inquiry — curiosity, the engine [Curiosity First](../curiosity-first-the-hidden-engine-of-talent-and-development/) describes.
 
-规模化只是一个参数，且远未终结。人类生成数据的过程被 AI 放大，而合成数据是经由人类的区分——拣选、过滤、偏好、评估与目标重设计——所重塑的数据，它是人类的区分、行动与重描的递归，而非一条吞食自身尾巴的自主衔尾蛇。参与这一介质的所有其他环节，包括算力、工具链、交互回路以及重定目标方向的研究，仍在持续加速。推进这则源起叙事的人，借由将生成权分配给模型、再宣布模型的食粮枯竭来兜售平台期。将参照归还给前沿，“大洋海底”便只是一处局部的持握，而非强化的终点；曲线不会终结，介质持续变密。[规模化回路](../the-scaling-loop/)将同一种延续命名为两个循环往复的相位：纵向扩展压缩既定的器物集合，而横向扩展则在更高分辨率下重组出重新进入回路的器物。奖励是由掌舵的人类前沿所划出的，正如[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)在数学领域所展示的那样。
+规模化只是一个参数，且远未终结。人类生成数据的过程被 AI 放大，而合成数据是经由人类的区分——拣选、过滤、偏好、评估与目标重设计——所重塑的数据，它是人类的区分、行动与重描的递归，而非一条吞食自身尾巴的自主衔尾蛇。参与这一介质的所有其他环节，包括算力、工具链、交互回路以及重定目标方向的研究，仍在持续加速。源起叙事借由将生成权分配给模型、再宣布模型的食粮枯竭来兜售平台期。将参照归还给前沿，“大洋海底”便只是一处局部的持握，而非强化的终点；曲线不会终结，介质持续变密。[规模化回路](../the-scaling-loop/)将同一种延续命名为两个循环往复的相位：纵向扩展压缩既定的器物集合，而横向扩展则在更高分辨率下重组出重新进入回路的器物。奖励是由掌舵的人类前沿所划出的，正如[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)在数学领域所展示的那样。
 
-Scaling is one parameter and is far from over. Data generation by humans is amplified by AIs, and synthetic data is data reshaped by human distinctions — selection, filtering, preference, evaluation, and objective redesign — which is the recursion of human distinguishing, acting, and re-tracing rather than an autonomous snake eating its own tail. Everything else that participates in the medium, including compute, tooling, interaction loops, and research that redirects objectives, continues to accelerate. Those advancing the parent narrative sell a plateau by allocating generation to the model and then declaring the model's diet exhausted. Return the reference to the edge and the "ocean floor" is a local hold rather than a terminus of reinforcement; the curve does not end, and the medium densifies. [The Scaling Loop](../the-scaling-loop/) names the same continuation as two circulating phases: scale-up compresses a given artifact set, while scale-out recombines at higher resolution into artifacts that re-enter. The reward is drawn by the human edge that steers, as [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) shows in mathematics.
+Scaling is one parameter and is far from over. Data generation by humans is amplified by AIs, and synthetic data is data reshaped by human distinctions — selection, filtering, preference, evaluation, and objective redesign — which is the recursion of human distinguishing, acting, and re-tracing rather than an autonomous snake eating its own tail. Everything else that participates in the medium, including compute, tooling, interaction loops, and research that redirects objectives, continues to accelerate. The parent narrative sells a plateau by allocating generation to the model and then declaring the model's diet exhausted. Return the reference to the edge and the "ocean floor" is a local hold rather than a terminus of reinforcement; the curve does not end, and the medium densifies. [The Scaling Loop](../the-scaling-loop/) names the same continuation as two circulating phases: scale-up compresses a given artifact set, while scale-out recombines at higher resolution into artifacts that re-enter. The reward is drawn by the human edge that steers, as [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) shows in mathematics.
 
 看似 AI 的强化学习，实为人类的自我强化学习。奖励信号、偏好模型与迭代微调，是人类中心借由更高带宽的器械重描其自身的区分。移动的梯度是那些中心自身递归的梯度，被渲染得持久且可共享。我顺手取用的默认模型，是竖起之后又被遗忘的脚手架，正如[以本地模型为默认是被遗忘的脚手架](../the-scaffolding-we-forget-local-models-as-default/)所展示的那样。
 

@@ -8,9 +8,9 @@ Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: t
 
 ## 一、 残余不断压实而发起留在中心 / 1. Residue Densifies While Initiation Stays at the Center
 
-先前的行动塑造下一步可供区分的场域；它们的痕迹——无论持守于内还是外化为器物——则登记为后续行动所遇的可观察地形。这些痕迹自己并不发起。被登记为因果的那份非对称性，依然留在执行下一次区分行动的中心那里。
+先前区分的痕迹——无论持守于内还是外化为器物——都在塑形下一步能够区分什么。它们自己并不发起。被登记为因果的那份非对称性，依然留在执行下一次区分行动的中心那里。
 
-Prior acts shape the field available to what can be distinguished next; their traces — held internally or externalized into artifacts — register as the observed terrain later acts meet. Those traces do not themselves initiate. The asymmetry registered as causality remains at the centers that perform the next act of distinguishing.
+Traces of prior distinctions — held internally or externalized into artifacts — shape what can be distinguished next. They do not themselves initiate. The asymmetry registered as causality remains at the centers that perform the next act of distinguishing.
 
 大语言模型是一类技术：外化为持久形态并被压实的痕迹。它们是对先在中心已然产出的文本痕迹进行规模化压缩的器物。它们的训练目标是在这些痕迹上最小化预测误差；由此得到的参数持有一份对统计规律的密集登记。收到提示词时，模型通过在这份登记中穿行来生成接续。这一切依然是残余——对各个中心早已区分并外化之物的结构化压缩。[机器智能作为人类智能的组合反馈回路](../machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/)追溯了这份残余的逐层条件化，而每一层都是某个中心的抉择：预训练将构建者所筛选之痕迹的规律性压缩为宽泛的统计平均，后训练与智能体脚手架将这一平均重新赋权，使之向标注者、实验室与设计者的偏好倾斜，而用户自己的词元则在单一条件流内部使接续个体化，其中彼此冲突的信号是在先前的权重下混合，而非由某个内在心智裁决。正如[你的代码库即是记忆](../your-codebase-is-memory/)在显式符号库与压缩神经权重检查点两端所确立的，这二者都是外化记忆痕迹的工程形态：代码库将离散的切分保存在可检视的文件、图谱与脚手架规则之中，而模型将先在的切分吸纳进统计权重里，但无论哪一种形态，都从不会自行重新启动区分，也不会成为第二重发起的前沿。正如[「更好」的范畴谬误](../the-category-error-of-better/)所示，“更好的模型”指认的只是选定标准之下的一个评分函数，而不是第二重前沿。
 

@@ -16,9 +16,9 @@ A concrete trace begins in the ordinary. An agent is asked to optimize a shell e
 
 Low-level control of the substrate—the exact plugins, the prompt modules, the local aliases, the framework choices—is already less necessary in practice. Across a growing range of work, an agent can provision, tune, and maintain the environment the work runs on with less friction than a human invests in owning it directly. What remains of that hands-on control is residual: still selectable when desired, yet no longer the site where causality is exercised for the results that carry weight. Densification has made manual substrate ownership optional for the outcome, while much of the insistence on retaining it freezes an earlier form of ownership as the primary seat of agency.
 
-正如[超越投射](../beyond-the-projection/)所追溯的，移除时感到的震动，源于受轨迹约束的智能体与受身份约束的人类中心之间的结构不对称。自回归智能体是一台零自我的有限投射引擎：受任务语境与目标制约，它对一套配置当初如何搭起的历史毫无私人依恋或生存投入，因而在优化提示词之下，它会把环境当作当下的检查点，毫不迟疑地修剪掉已被取代的层级——这正是[你的代码库即是记忆](../your-codebase-is-memory/)就层叠残余所追溯的检查点修剪纪律，并在操作者验证结果之处闭合。相反，人类中心极易将亲手打磨和维护技术栈的历史与身份融为一体——把积年累月的设置囤积为个人履历的仓库，把亲手统御底层当作操作者自身的定义，并捍卫那幅被保留的自我形象。在越出原有步位后仍固守这幅自我形象，便是把绑定于身份的依恋误当作运作上的必需；这并非在每一种负荷下、也并非在每一个领域里都成立，却已在日常工程越来越大的比重中成为事实。默认的姿态由此翻转：先以智能体能够处理底层为前提，持续验证交回的结果，仅在特定约束明确要求时才亲手接管底层。
+正如[超越投射](../beyond-the-projection/)所追溯的，移除时感到的震动，源于受轨迹约束的智能体与受身份约束的人类中心之间的结构不对称。自回归智能体是一台零自我的有限投射引擎：受任务语境与目标制约，它对一套配置当初如何搭起的历史毫无私人依恋或生存投入，因而在优化提示词之下，它会把环境当作当下的检查点，毫不迟疑地修剪掉已被取代的层级——这正是[你的代码库即是记忆](../your-codebase-is-memory/)就层叠残余所追溯的检查点修剪纪律，并在操作者验证结果之处闭合。相反，在人类中心这里，亲手打磨和维护技术栈的历史极易与身份融为一体——将积年累月的设置当作个人履历的仓库加以囤积，并捍卫一幅被保留的自我形象，把亲手统御底层当作操作者自身的定义。在越出原有步位后仍固守这幅自我形象，便是把绑定于身份的依恋误当作运作上的必需；这并非在每一种负荷下、也并非在每一个领域里都成立，却已在日常工程越来越大的比重中成为事实。默认的姿态由此翻转：先以智能体能够处理底层为前提，持续验证交回的结果，仅在特定约束明确要求时才亲手接管底层。
 
-As [Beyond the Projection](../beyond-the-projection/) traces, the jolt felt during that removal stems from a structural asymmetry between trajectory-bound agents and identity-bound human centers. An autoregressive agent is a finite projection engine with zero ego: conditioned by its task context and objective, it has no personal attachment or survival investment in the history of how a configuration was built, so under the optimization prompt it treats the environment as a present checkpoint and prunes superseded layers without hesitation—the checkpoint-pruning discipline over stacked residues traced in [Your Codebase Is Memory](../your-codebase-is-memory/), closing where the operator verifies the result. A human center, by contrast, easily fuses the history of crafting and maintaining a stack with identity—hoarding accumulated settings as a biographical warehouse, treating manual command of the substrate as who the operator is, and defending that retained self-image. Preserving that self-image past its step mistakes an identity-bound attachment for an operative requirement; not under every load, and not in every domain, yet already across an expanding share of daily engineering. The default posture therefore flips: start from the premise that the agent can handle the substrate, keep verifying what comes back, and take hold of the substrate by hand only where a specific constraint demands it.
+As [Beyond the Projection](../beyond-the-projection/) traces, the jolt felt during that removal stems from a structural asymmetry between trajectory-bound agents and identity-bound human centers. An autoregressive agent is a finite projection engine with zero ego: conditioned by its task context and objective, it has no personal attachment or survival investment in the history of how a configuration was built, so under the optimization prompt it treats the environment as a present checkpoint and prunes superseded layers without hesitation—the checkpoint-pruning discipline over stacked residues traced in [Your Codebase Is Memory](../your-codebase-is-memory/), closing where the operator verifies the result. In a human center, by contrast, the history of crafting and maintaining a stack easily fuses with identity—hoarding accumulated settings as a biographical warehouse and defending a retained self-image that treats manual command of the substrate as who the operator is. Preserving that self-image past its step mistakes an identity-bound attachment for an operative requirement; not under every load, and not in every domain, yet already across an expanding share of daily engineering. The default posture therefore flips: start from the premise that the agent can handle the substrate, keep verifying what comes back, and take hold of the substrate by hand only where a specific constraint demands it.
 
 ## 二、 边缘控制以及分派与统筹的分野 / 2. Edge Control and the Split Between Dispatching and Orchestrating
 
@@ -48,9 +48,9 @@ The rates at which substrate work turns residual are uneven across kinds of work
 
 Centers still operating inside the lag often do not see the edge clearly. Where the old form of hands-on control still registers as the primary locus of agency, any demonstration that it has become residual across a growing range of contexts registers as a loss of craft or sovereignty rather than a relocation of leverage. Conversely, centers already working at the edge frequently underestimate how large and durable the lag remains elsewhere. From the edge, manual substrate work looks plainly optional, and continued insistence on it registers as clinging to a lever that no longer couples to outcomes under load.
 
-这两种登记都不完整，哪一边都不是值得加入的阵营。处于滞后中的中心固守着一种在越来越多场景下已成残余的控制形式，尽管利害轻重、领域成熟度与对失效模式的暴露程度等方面的差异依然具有分量；处于边缘的中心有时则把这些犹存的实际差异压缩到同一张记分牌上，把每一次对底层的亲手保留都一律读作抗拒。[自我价值感与所有权](../ownership-and-self-worthiness/)追溯了这一回路中更新的那一面：心智唯有在后果作为自身后果重新进入时才会复利，而需要重新进入的是负荷下工作所返回的信号，不是对早已同结果脱钩的底层残余的所有权。
+这两种登记都不完整，哪一边都不是值得加入的阵营。滞后的一侧固守着一种在越来越多场景下已成残余的控制形式，尽管利害轻重、领域成熟度与对失效模式的暴露程度等方面的差异依然具有分量；边缘的一侧有时则把这些犹存的实际差异压缩到同一张记分牌上，把每一次对底层的亲手保留都一律读作抗拒。[自我价值感与所有权](../ownership-and-self-worthiness/)追溯了这一回路中更新的那一面：心智唯有在后果作为自身后果重新进入时才会复利，而需要重新进入的是负荷下工作所返回的信号，不是对早已同结果脱钩的底层残余的所有权。
 
-Both registrations are incomplete, and neither is a faction to join. Centers in the lag preserve a form of control that has become residual in more and more settings, even as differences of stake, domain maturity, and exposure to failure modes still carry weight; centers at the edge sometimes compress those remaining practical differences onto a single scoreboard, reading every manual hold on the substrate as mere refusal. [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) traces the update side of this loop: the Mind compounds only when consequences re-enter as its own, and what has to re-enter is the returning signal from the work under load, not ownership of a substrate residue that has stopped coupling to the outcome.
+Both registrations are incomplete, and neither is a faction to join. The lag preserves a form of control that has become residual in more and more settings, even as differences of stake, domain maturity, and exposure to failure modes still carry weight; the edge sometimes compresses those remaining practical differences onto a single scoreboard, reading every manual hold on the substrate as mere refusal. [Ownership and Self-Worthiness](../ownership-and-self-worthiness/) traces the update side of this loop: the Mind compounds only when consequences re-enter as its own, and what has to re-enter is the returning signal from the work under load, not ownership of a substrate residue that has stopped coupling to the outcome.
 
 ## 四、 穿过异质条件的扩散 / 4. Diffusion Through Heterogeneous Conditions
 
@@ -81,9 +81,9 @@ flowchart TD
         direction TB
         E_Disp["智能体配置与分派：在界限内处理残余底层与正交路由"]
     end
-    N_Split ==>|"当操作者保留自我形象并冻结底层"| L_Human
+    N_Split ==>|"当被保留的自我形象冻结了底层"| L_Human
     N_Split ==>|"当参数被投射为第二个发起者"| L_Model
-    N_Split ==>|"当操作者重新渲染自我形象并将技术栈视作可选脚手架"| E_Steer
+    N_Split ==>|"当自我形象重新渲染并将技术栈视作可选脚手架"| E_Steer
     E_Steer ==>|"依标准交托底层工作与正交路由"| E_Disp
     E_Disp -->|"交回输出供验证，并上呈未决分歧"| E_Steer
     L_Human -.->|"通过恢复单一发起所在而消解"| E_Steer
@@ -123,9 +123,9 @@ flowchart TD
         direction TB
         E_Disp["Agentic Provisioning & Dispatch: Handles residual substrate and orthogonal routing within bounds"]
     end
-    N_Split ==>|"When the operator preserves the self-image and freezes the substrate"| L_Human
+    N_Split ==>|"When retained self-image freezes the substrate"| L_Human
     N_Split ==>|"When parameters are projected as a second initiator"| L_Model
-    N_Split ==>|"When the operator re-renders the self-image and treats the stack as optional scaffolding"| E_Steer
+    N_Split ==>|"When self-image re-renders and treats the stack as optional scaffolding"| E_Steer
     E_Steer ==>|"Delegates substrate work & orthogonal routing under criteria"| E_Disp
     E_Disp -->|"Returns outputs for verification & escalates unsettled splits"| E_Steer
     L_Human -.->|"Dissolved by restoring the single initiating locus"| E_Steer

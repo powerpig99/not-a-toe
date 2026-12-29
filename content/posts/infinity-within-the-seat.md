@@ -96,9 +96,9 @@ flowchart TD
 
 ## 二、 局部行动与局部后果 / 2. Local Action and Local Consequence
 
-既然没有任何心智能够退出自己的座位，可采取的协调行动，便是依据自身观察所推断的自身行动，以及这些行动所带回的后果。带回的后果只在同一座位的视界之内被登记。因果经由这些分立的局部行动运作——每一次抉择都是独立的杠杆，虽受先前行动塑形，却唯独在此处发起，正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)所确立的。
+既然没有任何心智能够退出自己的座位，唯一可采取的协调行动，便是依据自身观察所推断的自身行动，以及这些行动所带回的后果。带回的后果只在同一座位的视界之内被登记。因果也只经由这些分立的局部行动运作——每一次抉择都是独立的杠杆，虽受先前痕迹塑形，却唯独在此处发起，正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)所确立的。
 
-Because no Mind exits its seat, the coordinating action available is one's own action inferred from one's own observations, together with the consequences those actions return. Returning consequences register exclusively within the horizon of the same seat. Causality operates through these discrete local acts—each choice acting as its own lever shaped by prior acts yet initiated only here, as [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes.
+Because no Mind exits its seat, the sole coordinating action available is one's own action inferred from one's own observations, together with the consequences those actions return. Returning consequences register exclusively within the horizon of the same seat. Causality operates solely through these discrete local acts—each choice acting as its own lever shaped by prior traces yet initiated only here, as [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes.
 
 这道边界随即消解了将汽车意象引申为“共同掌舵责任”、集体对齐或统一调速的读法。凡是“我们应当如何”式的处方——任何指示其他心智该如何合力驾车的指令——都早已预设了一个立于所有座位之外、无人占据的高位，仿佛能从那里俯瞰整辆车与每位乘员的内在并统一发号施令，正如[以我为众与第一人称的还原](../when-i-claims-we-and-the-return-to-the-first-person/)所追溯的。每一次观察都凭当下划出的那道区分运作，并在切分之处携带着自身的盲点；观察另一位观察者如何区分，照见前者盲点的同时也立足于带着新盲点的新座位。从某一座位发出的任何指令，进入另一座位时都是一道痕迹，经由接收座位自身不可逆的局部行动（+1）得以处理，因果摩擦则在下游返回。撤去那处虚悬的掌舵席，正与[隐秘的上帝之眼](../the-invisible-gods-eye/)及[“共享”的两种读法与观察的边界](../the-two-readings-of-shared-and-the-observational-bound/)一脉相承——在某一座位的目的下作出的观察，可供任何怀有相容目的的座位取用，而其要求采纳的范围始终是空集。
 

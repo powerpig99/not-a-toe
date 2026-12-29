@@ -1,10 +1,10 @@
 # 生产创造自己的意识形态消费 / Production Creates Its Own Ideological Consumption
 
-*边际成本坍塌之际，创造盈余的人补贴着这样的框架，在其中生产本身被反判为问题。 / As marginal costs collapse, those generating surplus subsidize the frameworks under which production itself is recast as the problem.*
+*边际成本坍塌之际，物质盈余资助了将生产本身反判为问题的框架。 / As marginal costs collapse, material surplus funds the frameworks that recast production itself as the problem.*
 
-让-巴蒂斯特·萨伊曾指出，供给创造其自身的需求。在边际成本坍塌的时代，这一法则以反讽的方式展开，既体现在商品上，也体现在借以重释这些商品的观念体系中。
+让-巴蒂斯特·萨伊曾指出，供给创造其自身的需求。在边际成本坍塌的时代，这一法则迎来了它充满反讽的应验——不仅体现在商品上，更体现在那些对商品进行重新解释的观念体系中。
 
-Jean-Baptiste Say observed that supply creates its own demand. In an era of collapsing marginal costs, that law plays out ironically across goods as well as the conceptual systems through which those goods are reinterpreted.
+Jean-Baptiste Say observed that supply creates its own demand. In an era of collapsing marginal costs, that law finds its ironic fulfillment—not merely in goods, but in the conceptual systems that reinterpret them.
 
 ## 一、 盈余扩散与模态放大 / 1. Surplus Diffusion and Modal Amplification
 
@@ -44,11 +44,11 @@ flowchart TD
         direction TB
         I_Read["模态重释：生产维度上的较低位置被解读为道德或批判优势"]
         I_Claim["跨维度索取：凭批判地位索取物质与制度权益"]
-        I_Loop["自我强化的补贴：创造盈余的人补贴这样的框架，在其中生产被视为问题"]
+        I_Loop["自我强化的补贴：盈余资助那些将生产视为问题的框架"]
         I_Read --> I_Claim --> I_Loop
     end
     P_Signal ==>|"透过规范透镜解读"| I_Read
-    P_Collapse ==>|"规模化维系由此变得可行"| I_Loop
+    P_Collapse ==>|"规模化资助其存续"| I_Loop
     style S_Prod fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Invert fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style P_Collapse fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -72,11 +72,11 @@ flowchart TD
         direction TB
         I_Read["Modal Reinterpretation: Lower production standing read as moral or critical superiority"]
         I_Claim["Cross-Dimensional Demand: Claiming material and institutional entitlements from critique"]
-        I_Loop["Self-Reinforcing Subsidy: Those generating surplus subsidize frameworks under which production is cast as the problem"]
+        I_Loop["Self-Reinforcing Subsidy: Surplus funds the frameworks that cast production as the problem"]
         I_Read --> I_Claim --> I_Loop
     end
     P_Signal ==>|"Read through normative lens"| I_Read
-    P_Collapse ==>|"Renders maintenance viable at scale"| I_Loop
+    P_Collapse ==>|"Subsidizes maintenance at scale"| I_Loop
     style S_Prod fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Invert fill:#161b22,stroke:#f85149,stroke-width:1.5px,color:#f85149
     style P_Collapse fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
@@ -86,27 +86,27 @@ flowchart TD
     style I_Loop fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-## 三、 生产者如何补贴对生产的批判 / 3. How Producers Subsidize the Critique of Production
+## 三、 盈余如何资助对自身的批判 / 3. How Surplus Funds Its Own Critique
 
-这一回路之所以自我强化，在于扩散的盈余为其留出了空间。来自生产核心的盈余越庞大，这种倒置就越具存续空间，用以证成跨维度索取的观念档案库就越繁复，所登记的索取诉求也就越强烈。推动生产的人最终资助了那些框架的规模化扩张——在这些框架下，生产被重新解释为问题。
+这一回路之所以自我强化，正是因为盈余为其提供了可能。来自生产核心的盈余越庞大，这种倒置就越具存续空间，用来证成跨维度索取的观念档案库就越繁复，所登记的索取诉求也就越强烈。生产出资支撑了那些把生产重新解释为问题的框架，使其得以规模化扩张。
 
-The loop self-reinforces because diffused surplus leaves room for it. The larger the surplus from the production core, the more viable the inversion becomes, the more elaborate the conceptual archives deployed to justify the cross-dimensional claim grow, and the stronger the demand registers. Those driving production end up funding the scaling of the frameworks under which production is reinterpreted as the problem.
+The loop self-reinforces because the surplus enables it. The larger the surplus from the production core, the more viable the inversion becomes, the more elaborate the conceptual archives justifying the cross-dimensional claim grow, and the stronger the demand registers. Production funds the scaling of the frameworks that reinterpret production as the problem.
 
-萨伊的观察在此以反讽的方式回响。超高速生产在创造商品的同时，也创造了对观念体系的扩张性需求——这些体系被用来证成这一倒置。这些框架并非丰裕时代的凭空发明；它们是非生产性取向的延伸，由于扩散的物质盈余可供支取以承担其日常维系，才得以在规模上产生显著后果，而[你的代码库即是记忆](../your-codebase-is-memory/)则标定了那套不断累积的意识形态经典本身的位置：它是由过往辩护词构成的外化记忆库，并非独立的因果施动者。一旦握住[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)，这层反讽便随之消解：任何意识形态机器，依然是通过一个个体的具体抉择才得以运转的。
+萨伊的观察在此听到了它充满反讽的回响。超高速生产不仅创造商品，还创造了对那些证成这一倒置的观念体系的扩张性需求。这些框架并非丰裕时代的凭空发明；它们是非生产性取向的延伸，只因物质盈余为其日常运转买单，才得以在规模上产生显著后果，而[你的代码库即是记忆](../your-codebase-is-memory/)则标定了那套不断累积的意识形态经典本身的位置：它只是由过往辩护词构成的外化记忆库，并非独立的因果施动者。一旦握住[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)，这层反讽便随之消解：任何意识形态机器，依然是通过一个个体的具体抉择才得以运转的。
 
-Say's observation echoes ironically here. Hyper-production creates goods alongside expanded demand for the conceptual systems deployed to justify the inversion. These frameworks are not inventions of abundance; they are the extension of non-production orientations, rendered consequential at scale because diffused material surplus can be drawn upon to cover their upkeep, while [Your Codebase Is Memory](../your-codebase-is-memory/) locates the accumulated ideological canon itself: an externalized memory repository of prior justifications rather than an independent causal agent. The irony dissolves once [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) is held: every ideological apparatus is still enacted through individual choices.
+Say's observation finds its ironic echo here. Hyper-production does not only create goods; it creates expanded demand for the conceptual systems that justify the inversion. These frameworks are not inventions of abundance; they are the extension of non-production orientations, rendered consequential at scale because material surplus pays for their maintenance, while [Your Codebase Is Memory](../your-codebase-is-memory/) locates the accumulated ideological canon itself: an externalized memory repository of prior justifications rather than an independent causal agent. The irony dissolves once [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) is held: every ideological apparatus is still enacted through individual choices.
 
-当生产成本坍塌时，维护这些阐释体系的心智便面临压力：清晰可辨的结果检验，随时可能暴露其自称的优势无法跨维度兑现。这些心智为保住这一取向而抗拒，正当生产的清晰度提升之际，更用力地倚重那些框架——在这些框架下，生产被置于可疑地位。
+当技术令生产成本坍塌时，这些阐释体系便面临压力：清晰可辨的结果检验，随时可能暴露其自称的优势无法跨维度兑现。取向的自我保存机制随即引发阻抗，于是，恰恰在生产的清晰度大幅提升之际，那些将生产置于可疑地位的框架反而愈发激化。
 
-When cost in production collapses, minds upholding these interpretive systems face pressure: legible outcome-testing stands to expose their claimed superiority as non-convertible. They resist to preserve that orientation, pressing harder on the frameworks under which production is cast as suspect right when production's legibility increases.
+When technology collapses cost in production, these interpretive systems face pressure: legible outcome-testing threatens to expose the claimed superiority as non-convertible. Resistance follows as self-preservation of the orientation, so the frameworks casting production as suspect intensify right when production's legibility increases.
 
-由此，创造丰裕的人补贴了这类框架的扩张，在这些框架下，他们自己被重新解释为问题的根源——这并非出于阴谋，而是源于盈余扩散与模态的自我强化。[公共支出不创造资本](../public-spending-does-not-create-capital/)是披着预算外衣的同一反讽：攫取被记作投资，仿佛它能修复被攫取本身所削薄的根基。[人口崩溃神话的拆解](../the-myth-of-population-collapse-explained/)是披着生育外衣的同一反讽：当盈余被支取用于转移支付时，创造这份盈余的人最终资助了那种削薄主体能动性的强化机制——将下一代带入一个值得亲手书写的世界，离不开这种能动性。[悲观是乐观的阴影](../pessimism-is-the-shadow-of-optimism/)则是披着情绪外衣的同一反讽：心智积厚充满希望的残余，为那些框架留出了空间——在这些框架下，希望被重新框定为问题，悲观也随之与更广泛的乐观一同扩大规模。
+由此，创造丰裕的人补贴了那些把他们重新解释为问题根源的框架，资助其不断扩张——这并非出于阴谋，而是源于盈余扩散与模态的自我强化。[公共支出不创造资本](../public-spending-does-not-create-capital/)是披着预算外衣的同一反讽：攫取被记作投资，仿佛它能修复被攫取本身所削薄的根基。[人口崩溃神话的拆解](../the-myth-of-population-collapse-explained/)是披着生育外衣的同一反讽：资助转移支付的盈余，同时也资助了那种不断削薄主体能动性的强化机制，而唯有这种能动性，才会选择将下一代带入一个值得亲手书写的世界。[悲观是乐观的阴影](../pessimism-is-the-shadow-of-optimism/)则是披着情绪外衣的同一反讽：充满希望的留存余量，出资供养了那些将希望重新定性为问题的框架，而更大规模的乐观反而为更大规模的悲观颁发了许可。
 
-Those generating abundance thereby subsidize the expansion of the frameworks under which they are reinterpreted as the source of the problem—not through conspiracy, but through surplus diffusion and modal self-reinforcement. [Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/) is that irony under budget costume: extraction scored as investment that will restore what extraction thinned. [The Myth of Population Collapse Explained](../the-myth-of-population-collapse-explained/) is that irony under fertility costume: those generating the surplus drawn upon for transfers end up funding the reinforcement that thins the agency required to bring the next generation into a world worth authoring. [Pessimism Is the Shadow of Optimism](../pessimism-is-the-shadow-of-optimism/) is that irony under mood costume: minds densifying hopeful residue leave room for the frameworks under which hope is reframed as the problem, scaling pessimism alongside wider optimism.
+Those generating abundance thereby subsidize the expansion of the frameworks reinterpreting them as the source of the problem—not through conspiracy, but through surplus diffusion and modal self-reinforcement. [Public Spending Does Not Create Capital](../public-spending-does-not-create-capital/) is that irony under budget costume: extraction scored as investment that will restore what extraction thinned. [The Myth of Population Collapse Explained](../the-myth-of-population-collapse-explained/) is that irony under fertility costume: the surplus that funds transfers also funds the reinforcement that thins the agency required to bring the next generation into a world worth authoring. [Pessimism Is the Shadow of Optimism](../pessimism-is-the-shadow-of-optimism/) is that irony under mood costume: hopeful residue funds the frameworks that reframe hope as the problem while more optimism licenses more pessimism at larger scale.
 
-这一回路没有外部出口，因为对某种系统性出口的信念本身就是回路的燃料。每一个被提出的宏观解决方案——无论是“维度诚实”、“自洽诉求”还是“更佳反馈”——当它作为外部处方被开出时，都是在扩散盈余的宽裕空间内推演出的又一件观念产品、沿着非生产轴线的又一次延伸，以及对跨维度折算的又一轮索取。纠偏的处方与它所要纠正的对象运转在同一台引擎之上，而[生产、消费与心智的区分](../production-consumption-and-the-minds-distinction/)给出了其中的枢纽：只要边界被固守不动，生产就会被登记为消费。
+这一回路没有外部出口，因为对某种系统性出口的信念本身就是回路的燃料。每一个被提出的宏观解决方案——无论是“维度诚实”、“自洽诉求”还是“更佳反馈”——当它作为外部处方被开出时，都只是盈余所生成的又一件观念产品、沿着非生产轴线的又一次延伸，以及对跨维度折算的又一轮索取。纠偏的处方与它所要纠正的对象运转在同一台引擎之上，而[生产、消费与心智的区分](../production-consumption-and-the-minds-distinction/)给出了其中的枢纽：只要边界被固守不动，生产就会转化为消费。
 
-The loop has no external exit because the belief in a systemic exit is itself the loop's fuel. Every proposed macro-solution—"dimensional honesty," "coherent claims," "better feedback"—when offered as an external prescription is another conceptual product elaborated inside the slack of diffused surplus, another extension along a non-production axis, and another demand for cross-dimensional conversion. The corrective prescription and the thing it corrects run on the same engine, and [Production, Consumption, and the Mind's Distinction](../production-consumption-and-the-minds-distinction/) supplies the hinge: production registers as consumption whenever the boundary is held fixed.
+The loop has no external exit because the belief in a systemic exit is itself the loop's fuel. Every proposed macro-solution—"dimensional honesty," "coherent claims," "better feedback"—when offered as an external prescription is another conceptual product generated by the surplus, another extension along a non-production axis, and another demand for cross-dimensional conversion. The corrective prescription and the thing it corrects run on the same engine, and [Production, Consumption, and the Mind's Distinction](../production-consumption-and-the-minds-distinction/) supplies the hinge: production turns into consumption whenever the boundary is held fixed.
 
 这既非悲剧，亦非喜剧，而只是盈余传播的方式。丰裕放大了原本就存在的事物，而原本就存在的事物中，便包含着叙述这种放大、诊断这种放大并为他人开具处方的冲动。处方又回馈至盈余之中，随着一个个具体的心智选择将注意力投向何处、选择承担何种后果，这一回路便相应地收紧或松动。
 

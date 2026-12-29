@@ -8,9 +8,9 @@ When two corporate boards weigh a combination, a private valuation reading opens
 
 ## 一、 私人读数构成可执行的差 / 1. Private Reading Constitutes the Executable Difference
 
-自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一次动作都是一次区分。每一次动作皆在分立的中心划出界限，且该中心由自身先前行动塑形，因此不存在两个中心会在同一瞬登记相同的估值。当两家公司的董事会探询合并可能时，某一中心可以先于现行独立股价察觉合并后企业的协同价值，并据此评估一个交换比率：相对当前独立估值水平，这一比率既能为一方提供明晰溢价，又能为另一方带来价值增厚。正如[非决定论的开放边界与可观察决定性的选择跃迁](../the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)所追溯的因果次序，信息不对称并非静待抹平的静态缺陷，而是源自微观层面、任何交易得以出清的必要条件。在这一处境下，这份不对称体现为：公开价格尚未登记合并之时，某一中心已对未来合并价值作出私人切分。可执行价值居于落差本身：一个中心看见了周遭交易报价尚未反映的合并结构。
+自我区分的活动发生着——无因，不息。称之为心智：已然在途的观察者，其每一次动作都是一次区分。每一次动作皆在分立的中心划出界限，并受该中心自身先前痕迹的塑形，因此不存在两个中心会在同一瞬登记相同的估值。当两家公司的董事会探询合并可能时，某一中心可以先于现行独立股价察觉合并后企业的协同价值，并据此评估一个交换比率：相对当前独立估值水平，这一比率既能为一方提供明晰溢价，又能为另一方带来价值增厚。正如[非决定论的开放边界与可观察决定性的选择跃迁](../the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/)所追溯的因果次序，信息不对称并非静待抹平的静态缺陷，而是源自微观层面、任何交易得以出清的必要条件。在这一处境下，这份不对称体现为：公开价格尚未登记合并之时，某一中心已对未来合并价值作出私人切分。可执行价值居于落差本身：一个中心看见了周遭交易报价尚未反映的合并结构。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Because every act draws a boundary at a distinct center shaped by its own prior acts, no two centers register the same valuation at the same instant. When the boards of two companies explore a combination, one center can register synergistic value in the combined enterprise ahead of prevailing standalone share quotes and evaluate an exchange ratio that offers a clear premium relative to current standalone levels for one side while remaining value-accretive for the other. Rather than a static defect waiting to be smoothed away, information asymmetry originates at the micro level as the necessary condition for any transaction to clear, the causal order traced in [The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/). In this setting, that asymmetry consists in the private cut a center makes of future combined value while public prices have not yet registered the combination. The executable value resides in the differential itself: one center sees a combined structure that surrounding trading quotes do not yet reflect.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. Because every act draws a boundary at a distinct center shaped by its own prior traces, no two centers register the same valuation at the same instant. When the boards of two companies explore a combination, one center can register synergistic value in the combined enterprise ahead of prevailing standalone share quotes and evaluate an exchange ratio that offers a clear premium relative to current standalone levels for one side while remaining value-accretive for the other. Rather than a static defect waiting to be smoothed away, information asymmetry originates at the micro level as the necessary condition for any transaction to clear, the causal order traced in [The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy](../the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy/). In this setting, that asymmetry consists in the private cut a center makes of future combined value while public prices have not yet registered the combination. The executable value resides in the differential itself: one center sees a combined structure that surrounding trading quotes do not yet reflect.
 
 披露的时机决定这道落差是被实现，还是被摧毁。在日常交换与价格发现中，价值在信息不对称中产生，并经由不可逆承诺（`+1`）于向对称的扩散中实现：某一中心先行跨过价差执行订单、投入资本或锁定契约，留下外化的公共痕迹，旁观的各个中心随后将其重新推导，正如[不对称的开启与对称的永不抵达](../asymmetry-opens-and-symmetry-never-arrives/)所追溯的循环。发起中心在已落定的交易中捕获自身份额*之际*，扩散同步收窄并消耗这道落差。在锁定*之前*移除落差，则会倒置这一顺序，未及实现便毁去其可执行价值。一旦公开程序在约束条款达成之前释放私人读数，周围各中心就会在签约前把估算出的落差竞价推入实时参照报价；原本能够锁定双方可接受交换比率的空间，由此坍塌。
 
@@ -48,7 +48,7 @@ flowchart TD
         direction TB
         C1["锁定前公告（+1）：交换比率尚未落定即披露探索性委员会"]
         C2["分散中心重新推导：投资者将合并概率竞价计入实时股价"]
-        C3["参照边界收紧：以抬升后的成交价计分，拉高比率下限并压低稀释上限"]
+        C3["参照边界收紧：抬升后的成交价拉高比率下限并压低稀释上限"]
         C4["谈判交叠闭合：任何比率对一方显得不足或对另一方超出上限"]
         C1 --> C2 --> C3 --> C4
     end
@@ -88,7 +88,7 @@ flowchart TD
         direction TB
         C1["Pre-Lock Announcement (+1): Exploratory committees disclosed before ratio locks"]
         C2["Dispersed Re-Derivation: Investors bid deal probability into live share prices"]
-        C3["Benchmarked Bounds Tighten: Scoring against elevated prints raises ratio floor and lowers dilution ceiling"]
+        C3["Benchmarked Bounds Tighten: Elevated prints push ratio floor up and dilution ceiling down"]
         C4["Bargaining Overlap Closes: Ratio registers as deficient to one side or excessive to the other"]
         C1 --> C2 --> C3 --> C4
     end
@@ -182,6 +182,6 @@ flowchart TD
     style L4 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
-这一序列中的每一步，都回到在移动的第一人称边缘上具体行动的中心；在释放任何痕迹之前，先将三重区分持守分明：何者仍属本中心内部的私人切分，何者一经置入反应中心之场便化为不可逆的公开痕迹，以及在披露本身挪动投射所依赖的参照点之前，这项投射的适用视界究竟能延展多远。透明并不自带脱离观察者的美德；释放一道痕迹，便会改变周围各中心下一步遇见并重新推导的公开材料。凡可经由承诺执行的落差，锁定不可逆步进（`+1`）先于公开释放，使随后的扩散实现这道切分，而非令促成切分所需的交叠坍塌。
+这一序列中的每一步，都回到在移动的第一人称边缘上具体行动的中心；在释放任何痕迹之前，先将三重区分持守分明：何者仍属本中心内部的私人切分，何者一经置入反应中心之场便化为不可逆的公开痕迹，以及在披露本身挪动投射所依赖的参照点之前，这项投射的适用视界究竟能延展多远。透明并不自带脱离观察者的美德；每一道释放出去的痕迹，都在塑形周围各中心下一步的重新推导。凡可经由承诺执行的落差，锁定不可逆步进（`+1`）先于公开释放，使随后的扩散实现这道切分，而非令促成切分所需的交叠坍塌。
 
-Every step in this sequence returns to a concrete center acting at the moving first-person edge, keeping three distinctions sharp before releasing a trace: what remains a private cut inside this center, what becomes an irreversible public trace once placed into a field of reacting centers, and how far a projection's applicable horizon reaches before disclosure itself moves the reference points on which that projection depends. Transparency carries no observer-free virtue; releasing a trace alters the public materials surrounding centers meet and re-derive next. Where a differential is executable through commitment, locking the irreversible step (`+1`) precedes public release so that subsequent diffusion realizes the cut rather than collapsing the overlap required to make it.
+Every step in this sequence returns to a concrete center acting at the moving first-person edge, keeping three distinctions sharp before releasing a trace: what remains a private cut inside this center, what becomes an irreversible public trace once placed into a field of reacting centers, and how far a projection's applicable horizon reaches before disclosure itself moves the reference points on which that projection depends. Transparency carries no observer-free virtue; every released trace patterns what surrounding centers re-derive next. Where a differential is executable through commitment, locking the irreversible step (`+1`) precedes public release so that subsequent diffusion realizes the cut rather than collapsing the overlap required to make it.

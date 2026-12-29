@@ -18,11 +18,11 @@ Once participants—administrators designing standards, teachers pacing classroo
 
 ## 二、 残余的留下与复利累积 / 2. The Residue Left Behind and Its Compounding
 
-落在记分板之外的东西并非中立地搁在一旁；围绕即时标记的最优化会主动将其筛除。评估网格并不塑形代价与回报；它记录着一片地形的可观察轮廓，这片地形由持续作出的抉择塑形，管理者、教师与雇主的具体回应在其中承载着可见的回报。这一网格作为可供取用的宏观参照进入学习者的环境，而非施加强制，正如[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的；然而，只要学习者在某一周期里接受记分板的约束，便会围绕“将交付的形式视作充分”来安排努力。关系推断——从具体的交付者、特定条件与自身先前经验中提取意义——因在评分细则里不计分而失去操练。每当学习被归因于计分器具而非学习者自身的抉择，正如[学习中不可观测的驱动力](../the-unobservable-driver-of-learning/)所追溯的，表面标记可以一路走高，底层的推断习惯却随之变薄，教育结果与不可预先排程处境下能力之间的相关性，便持续遭到侵蚀。
+落在记分板之外的东西并非中立地搁在一旁；围绕即时标记的最优化会主动将其筛除。评估网格作为宏观参照进入学习者的环境，塑形代价与回报而非施加强制，正如[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的；然而，只要学习者在某一周期里接受记分板的约束，便会围绕“将交付的形式视作充分”来安排努力。关系推断——从具体的交付者、特定条件与自身先前经验中提取意义——因在评分细则里不计分而失去操练。每当学习被归因于计分器具而非学习者自身的抉择，正如[学习中不可观测的驱动力](../the-unobservable-driver-of-learning/)所追溯的，表面标记可以一路走高，底层的推断习惯却随之变薄，教育结果与不可预先排程处境下能力之间的相关性，便持续遭到侵蚀。
 
-What falls outside the scoreboard is not left neutrally aside; optimizing for immediate marks actively selects against it. An assessment grid does not pattern costs and rewards; it records the observed contour of a terrain shaped by ongoing choices, where the concrete responses of administrators, teachers, and employers carry the visible payoffs. That grid enters the learner's environment as an available macro reference rather than a compulsion, as [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/) traces; yet in every cycle where learners accept the scoreboard as binding, they orient their effort around treating the delivered form as sufficient. Relational inference—drawing sense from a particular deliverer, specific conditions, and one's own prior experience—loses practice because it yields no credit on the rubric. As [The Unobservable Driver of Learning](../the-unobservable-driver-of-learning/) traces whenever learning is attributed to scored instruments rather than to the learner's own choosing, surface marks can rise while the underlying inferential habit thins, steadily eroding the correlation between educational results and capability in unscheduled situations.
+What falls outside the scoreboard is not left neutrally aside; optimizing for immediate marks actively selects against it. An assessment grid enters the learner's environment as a macro reference patterning costs and rewards rather than a compulsion, as [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/) traces; yet in every cycle where learners accept the scoreboard as binding, they orient their effort around treating the delivered form as sufficient. Relational inference—drawing sense from a particular deliverer, specific conditions, and one's own prior experience—loses practice because it yields no credit on the rubric. As [The Unobservable Driver of Learning](../the-unobservable-driver-of-learning/) traces whenever learning is attributed to scored instruments rather than to the learner's own choosing, surface marks can rise while the underlying inferential habit thins, steadily eroding the correlation between educational results and capability in unscheduled situations.
 
-在个体层面，学习者日益善于产出学校与雇主奖赏的标记，随后却发现，面对决定自身切身结果的开放任务，这些标记无法可靠预测胜任力——这在个人身上登记为困惑（“我完成了教育所要求的一切，却仍在挣扎”）。在集体层面，即便这些凭证与切身能力的联结已然稀薄，学校、雇主与劳动力市场仍将其读作主要的筛选信号——对应[作为职业的数学不是作为追求的数学](../math-as-a-career-is-not-math-as-a-pursuit/)所追溯的凭证漂移：标记被置于活动之上，照样流通，背后的东西却越来越少。需要实践判断的岗位，最终由一贯低估这类判断的培养路径来填充，由此生出持续的组织摩擦。跨越相继的队列，这份残余不断复利累积：每一代人进入的地形，由先前与持续围绕凭证作出的抉择塑形；他们在管理者与雇主的筛选回应中，面对同样偏爱可计数标记的回报，继而又留下一层未经操练的关系推断。
+在个体层面，学习者日益善于产出学校与雇主奖赏的标记，随后却发现，面对决定自身切身结果的开放任务，这些标记无法可靠预测胜任力——这在个人身上登记为困惑（“我完成了教育所要求的一切，却仍在挣扎”）。在集体层面，即便这些凭证与切身能力的联结已然稀薄，学校、雇主与劳动力市场仍将其读作主要的筛选信号——对应[作为职业的数学不是作为追求的数学](../math-as-a-career-is-not-math-as-a-pursuit/)所追溯的凭证漂移：标记被置于活动之上，照样流通，背后的东西却越来越少。需要实践判断的岗位，最终由一贯低估这类判断的培养路径来填充，由此生出持续的组织摩擦。跨越相继的队列，这份残余不断复利累积：每一代人进入由上一代凭证塑形的环境，面对同样偏爱可计数标记的回报结构，继而又留下一层未经操练的关系推断。
 
 ```mermaid
 flowchart TD
@@ -34,7 +34,7 @@ flowchart TD
     end
     subgraph S_Inv["2. 目标倒置与残余复利"]
         direction TB
-        I_Alloc["注意力与激励转移<br/>参与者奖赏记分板标记；精力流向拉动分数的任务"]
+        I_Alloc["注意力与激励转移<br/>宏观记分板塑形回报；精力流向拉动分数的任务"]
         I_Select["主动筛除残余<br/>未计入分数的关系推断失去操练而变薄"]
         I_Split["个体与集体错配<br/>认证标记继续作为信号流通，与能力的相关性却持续侵蚀"]
         I_Loop["跨队列复利累积<br/>下一代人进入同一凭证场域，重复围绕标记的最优化"]
@@ -62,7 +62,7 @@ flowchart TD
     style E_Rel fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-At the individual level, learners grow skilled at producing the marks schools and employers reward, then discover those marks do not reliably predict competence on the open tasks that settle their lived outcomes—registering as personal bewilderment ("I completed everything education asked and still struggle"). At the collective level, schools, employers, and labor markets continue reading those credentials as their primary screening signal even as the link to lived capability thins—the credential drift traced in [Math as a Career Is Not Math as a Pursuit](../math-as-a-career-is-not-math-as-a-pursuit/), where a marker held above the activity circulates with less and less behind it. Roles requiring practical judgment end up staffed through preparation that consistently under-weighted that judgment, generating persistent organizational friction. Across successive cohorts, the residue compounds: each generation enters a terrain shaped by prior and ongoing choices around credentials, meets the same payoffs favoring countable marks in the screening responses of administrators and employers, and leaves another layer of unexercised relational inference behind.
+At the individual level, learners grow skilled at producing the marks schools and employers reward, then discover those marks do not reliably predict competence on the open tasks that settle their lived outcomes—registering as personal bewilderment ("I completed everything education asked and still struggle"). At the collective level, schools, employers, and labor markets continue reading those credentials as their primary screening signal even as the link to lived capability thins—the credential drift traced in [Math as a Career Is Not Math as a Pursuit](../math-as-a-career-is-not-math-as-a-pursuit/), where a marker held above the activity circulates with less and less behind it. Roles requiring practical judgment end up staffed through preparation that consistently under-weighted that judgment, generating persistent organizational friction. Across successive cohorts, the residue compounds: each generation enters an environment patterned by the prior generation's credentials, meets the same payoffs favoring countable marks, and leaves another layer of unexercised relational inference behind.
 
 ```mermaid
 flowchart TD
@@ -74,7 +74,7 @@ flowchart TD
     end
     subgraph S_Inv["2. Target Inversion and Compounding Residue"]
         direction TB
-        I_Alloc["Attention and Incentive Shift<br/>Participants reward scoreboard marks; effort flows to score-raising tasks"]
+        I_Alloc["Attention and Incentive Shift<br/>Macro scoreboard patterns payoffs; effort flows to score-raising tasks"]
         I_Select["Active Selection Against Residue<br/>Uncounted relational inference loses practice and thins"]
         I_Split["Individual and Collective Mismatch<br/>Certified marks circulate as signals while capability correlation erodes"]
         I_Loop["Cross-Cohort Compounding<br/>Next cohort enters the same credential field and repeats mark optimization"]

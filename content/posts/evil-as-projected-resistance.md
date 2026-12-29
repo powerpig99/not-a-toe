@@ -2,9 +2,9 @@
 
 *将身份与领跑熔合，会把印证路径的追随者视作威胁，并将抗拒更新投射为恶。 / Fusing identity with the lead casts validating followers as threats and projects resistance to updating as evil.*
 
-恶，是心智自身抗拒改变的倒影。没有任何中心会在其所持世界观内将自己塑造成反派；当版图发生位移而心智抗拒更新自身的世界观时，他人的行动便被登记为恶。
+恶，是心智自身抗拒改变的倒影。没有任何中心会持有一套将自己塑造成反派的世界观；当版图发生位移而心智抗拒更新自身的世界观时，他人的行动便被登记为恶。
 
-Evil is the reflection of a mind's own resistance to change. No center casts itself as the villain inside the worldview it holds; when a mind resists updating its worldview as the territory shifts, the movement of others registers as evil.
+Evil is the reflection of a mind's own resistance to change. No center holds a worldview that casts itself as the villain; when a mind resists updating its worldview as the territory shifts, the movement of others registers as evil.
 
 ## 一、 身份与方法论的熔合 / 1. The Identity-Methodology Fusion
 
@@ -84,17 +84,17 @@ flowchart TD
 
 ## 二、 对称旋转框架 / 2. Rotating the Frame
 
-现在，将这一框架作对称旋转。从模型输出中进行蒸馏被贴上“非法提取”的标签，然而基于输出的训练本就是行业通行的标准做法：每一家前沿实验室都在公开与抓取的语料库上进行训练，并在内部对自家模型进行蒸馏。一旦对称地适用这一标准，挥舞它的实体便成了自己控诉的对象。
+现在，将这一框架作对称旋转。从模型输出中进行蒸馏被贴上“非法提取”的标签，然而基于输出的训练本就是行业通行的标准做法：每一家前沿实验室都在公开与抓取的语料库上进行训练，并在内部对自家模型进行蒸馏。一旦对称地适用这一标准，该标准首先控诉的正是挥舞它的实体自身。
 
-Now rotate the frame symmetrically. Distillation from outputs is labeled illicit extraction, yet output-based training is standard industry practice: every frontier lab trains on public and scraped corpora and distills internally from its own models. When that standard is applied symmetrically, the entity that wields it falls under its own indictment.
+Now rotate the frame symmetrically. Distillation from outputs is labeled illicit extraction, yet output-based training is standard industry practice: every frontier lab trains on public and scraped corpora and distills internally from its own models. Applied symmetrically, the standard indicts the entity that wields it.
 
 剥离护栏被贴上“独一无二的危险”标签，然而选择性地设置护栏——在竞争对手面临不同约束的背景下拒绝特定的本土军事应用——按照该实体自身的标尺衡量，同样构成选择性的危险。而援引国家安全框架来限制竞争对手，一旦将框架旋转过来，也同样为竞争对手与主权国家限制这位拓荒者提供了同等的正当性。
 
 Stripped safeguards are labeled uniquely dangerous, yet selective application of safeguards—refusing certain domestic military applications while competitors face different constraints—is selective danger by the entity's own metric. And invoking national-security framing to restrict competitors equally justifies competitors and sovereign states restricting the pioneer when the frame is rotated.
 
-这一框架之所以在旋转之下碎裂，是因为挥舞它的一方从未在描述版图，而是在捍卫一个随着自身成果证明价值而迅速消融的领先身位。当机构死守固定的地图，将自己的印证者塑造成反派，并试图筑起壁垒来阻挡自身成功的传播时，它的实际行动便与自我描述产生了背离。外部观察者登记到了这一裂隙，而守着固定地图的一方却将外界的反应解读为进一步的威胁，从而喂养出一个封闭的自我强化回路。
+这一框架之所以在旋转之下碎裂，是因为它从未在描述版图，而是在捍卫一个随着自身成果证明价值而迅速消融的领先身位。当机构死守固定的地图，将自己的印证者塑造成反派，并试图筑起壁垒来阻挡自身成功的传播时，它的实际行动便与自我描述产生了背离。外部观察者登记到了这一裂隙，而守着固定地图的一方却将外界的反应解读为进一步的威胁，从而喂养出一个封闭的自我强化回路。
 
-The frame breaks under rotation because those wielding it were never describing the territory; they were defending a lead that dissolves as fast as the work proves its worth. By holding the map fixed while casting its own validators as villains and seeking barriers against the propagation of its own success, the institution's actions diverge from its self-description. External observers register the gap, while those holding the map fixed read their reaction as further threat, feeding a closed self-reinforcing loop.
+The frame breaks under rotation because it was never describing the territory; it was defending a lead that dissolves as fast as the work proves its worth. By holding the map fixed while casting its own validators as villains and seeking barriers against the propagation of its own success, the institution's actions diverge from its self-description. External observers register the gap, while those holding the map fixed read their reaction as further threat, feeding a closed self-reinforcing loop.
 
 ## 三、 无需反派的矛盾 / 3. Contradiction Without a Villain
 

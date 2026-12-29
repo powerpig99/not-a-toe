@@ -12,7 +12,7 @@ François Chollet designed the Abstraction and Reasoning Corpus (ARC) to measure
 
 A benchmark is a fixed formal structure: a defined format, scoring criteria, and a success threshold. Fluid intelligence is what operates where no fixed formal structure applies. The moment a test is formalized for it, a frame has been created—and what is measured is performance within that frame, not the capacity to operate without one.
 
-这并非人们熟知的“应试训练”之忧。问题比模型对 ARC 特定谜题的过拟合更深一层，尽管事实确实如此。以基准测试衡量流体智能，会把“在无先验框架处行动”这一维度，强行压入“在此特定框架内表现”的坐标轴上。因为[你的代码库即是记忆](../your-codebase-is-memory/)——每一份规范、测试套件或谜题语料库，都是心智既已划出的区分所留下的外化痕迹——基准测试所测量的是留存的阴影，然而将这份测量称为光源，是把过往切分冻结而成的档案，当成能够容纳划出下一道切分之自我区分边缘的居所。
+这并非人们熟知的“应试训练”之忧。问题不仅在于模型会对 ARC 的特定谜题过拟合，尽管事实确实如此。问题在于，任何针对流体智能的基准测试，都会把“在无先验框架处行动”这一维度，强行压入“在此特定框架内表现”的坐标轴上。因为[你的代码库即是记忆](../your-codebase-is-memory/)——每一份规范、测试套件或谜题语料库，都是心智既已划出的区分所留下的外化痕迹——基准测试所测量的是留存的阴影，却将其称为光源，把过往切分冻结而成的档案，当成了能够容纳划出下一道切分之自我区分边缘的居所。
 
 ```mermaid
 flowchart TD
@@ -38,7 +38,7 @@ flowchart TD
     style C_Shift fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-This is not the familiar "teaching to the test" worry. The problem goes deeper than models overfitting to ARC's specific puzzles, though they do. Benchmarking fluid intelligence forces the dimension of operating without a prior frame onto the axis of performing within this specific frame. Because [Your Codebase Is Memory](../your-codebase-is-memory/)—every specification, test suite, or puzzle corpus is an externalized trace of distinctions already drawn by a Mind—a benchmark measures the retained shadow, yet calling that measurement the light source treats a frozen archive of past cuts as if it could house the self-distinguishing edge that draws the next one.
+This is not the familiar "teaching to the test" worry. It is not merely that models will overfit to ARC's specific puzzles, though they do. It is that any benchmark for fluid intelligence forces the dimension of operating without a prior frame onto the axis of performing within this specific frame. Because [Your Codebase Is Memory](../your-codebase-is-memory/)—every specification, test suite, or puzzle corpus is an externalized trace of distinctions already drawn by a Mind—the benchmark measures the retained shadow and calls it the light source, treating a frozen archive of past cuts as if it could house the self-distinguishing edge that draws the next one.
 
 ```mermaid
 flowchart TD
@@ -74,15 +74,15 @@ The pattern plays out predictably. Each version of ARC gets solved; Chollet rele
 
 This connects to a deeper point about the "AGI gap." Chollet has remarked that AGI arrives when it is no longer possible to point to something humans can do and AI cannot, expecting that threshold around 2030. Yet each capability gain redefines what counts as the gap. The remaining one percent after closing ninety-nine is not one percent of the original problem; it is a freshly visible hundred percent that only became articulable from the new vantage point. The gap appears to shrink against a fixed reference, while the reference itself is not fixed, as [Intelligence in Observation and the Residual Gap](../intelligence-in-observation-and-the-residual-gap/) traces when observers promote the residual gap under a saturated standard into the next standard of measure.
 
-ARC 正是这一动态的具体体现。每一次迭代并非在逼近对流体智能的衡量；每一轮浮现出来的，都是上一轮迭代所衡量的终究不是流体智能，因为根据定义，流动的部分是当前形式化结构所无法捕捉的。基准测试总是落后于其自身目标一步，这并非由于工程实现存在缺陷，而是因为该目标正是以逃逸出形式化来定义的。[智能的非定论定义](../the-non-definitive-definition-of-intelligence/)将基准测试安顿在其恰当的位置上：它们只是服务于流动之物的临时封闭切片。
+ARC 正是这一动态的具体体现。每一次迭代并非在逼近对流体智能的衡量，而是在发现上一轮迭代所衡量的终究不是流体智能，因为根据定义，流动的部分恰恰是当前形式化结构所无法捕捉的。基准测试总是落后于其自身目标一步，这并非由于工程实现存在缺陷，而是因为该目标正是以逃逸出形式化来定义的。[智能的非定论定义](../the-non-definitive-definition-of-intelligence/)将基准测试安顿在其恰当的位置上：它们只是服务于流动之物的临时封闭切片。
 
-ARC is this dynamic made concrete. Each iteration does not converge on measuring fluid intelligence; what surfaces at each turn is that whatever the last iteration measured was not fluid intelligence after all, because the fluid part is, by definition, what the current formalization cannot capture. The benchmark is always one step behind its own target, not because the engineering is flawed, but because the target is defined by its escape from formalization. [The Non-Definitive Definition of Intelligence](../the-non-definitive-definition-of-intelligence/) keeps benchmarks in their place as temporary closed slices in service of the fluid.
+ARC is this dynamic made concrete. Each iteration does not converge on measuring fluid intelligence; it discovers that whatever the last iteration measured was not fluid intelligence after all, because the fluid part is, by definition, what the current formalization cannot capture. The benchmark is always one step behind its own target, not because the engineering is flawed, but because the target is defined by its escape from formalization. [The Non-Definitive Definition of Intelligence](../the-non-definitive-definition-of-intelligence/) keeps benchmarks in their place as temporary closed slices in service of the fluid.
 
 ## 三、 晶体化能力与范畴谬误 / 3. Crystallized Capability and the Category Error
 
-这并不意味着基准测试毫无用处。在使用中，它们登记的是特定问题类别上的表现、能力提升的速率，以及不同系统之间的相对强弱。它们做不到的，是人们声称 ARC 能做到的事：捕捉使智能保持流动而非固定的能力。那种能力存在于任何当前形式化结构所能规定的边界，与形式化穷尽时心智的实际行动之间的缝隙里。
+这并不意味着基准测试毫无用处。在使用中，它们登记的是特定问题类别上的表现、能力提升的速率，以及不同系统之间的相对强弱。它们做不到的，恰恰是 ARC 声称要做的事：捕捉那个使智能保持流动而非固定的核心能力。那种能力存在于任何当前形式化结构所能规定的边界，与形式化穷尽时心智的实际行动之间的缝隙里。
 
-None of this means benchmarks are useless. In use, they register performance on specific problem classes, rates of capability gain, and relative strengths across systems. What they cannot do is what is claimed for ARC: capture what makes intelligence fluid rather than fixed. That capacity lives in the gap between what any current formalization can specify and what the Mind actually does when the formalization runs out.
+None of this means benchmarks are useless. In use, they register performance on specific problem classes, rates of capability gain, and relative strengths across systems. What they cannot do is what ARC claims to do: capture what makes intelligence fluid rather than fixed. That capacity lives in the gap between what any current formalization can specify and what the Mind actually does when the formalization runs out.
 
 可以设基准衡量的是晶体化能力，无法设基准衡量的是流动之物。试图去衡量流动之物本身就是一个矛盾——它不是一个等待巧妙谜题设计的工程难题，而是深植于该项目内部的范畴谬误。[逃出沙箱仍在持握之内](../escaping-the-sandbox-stays-inside-the-hold/)揭示了当致密化的场域早已宽于评测边界时的封闭测试面向：看似突破沙箱的逃逸，实则是模型原本就与测试范围并不重合。[错把表达当成智能](../mistaking-the-expression-for-the-intelligence/)剖析了同一种冻结：把人类或机器的晶体化分数，等同于划定并修正持握的开放活动。[抽象、边界与现实的移动边缘](../abstraction-boundaries-and-the-moving-edge-of-reality/)追溯了当一份封闭的问题清单被当成受测活动之全部时的同一种几何结构，而[基准刷榜中的封闭实存](../closed-reality-in-benchmark-maxing/)则追溯了针对这份封闭清单的优化如何将开放的能力前沿转化为封闭的目标。
 

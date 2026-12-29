@@ -98,9 +98,9 @@ On the other side, what the first person meets in material friction—even a spe
 
 ## 四、 谦逊与逻辑的底线 / 4. Humility and the Floor of Logic
 
-意识到这道越不过去的鸿沟，不会带来认知的虚无，反而给出最牢的立足点。一是放下全知模型的迷信：人的一切理论既然都是现实的低维压缩切片，就没有哪一个静态模型能永恒、完整地预测未来；想在封闭的沙盘里穷尽一切变量，是理论教条化与决策崩盘共同的源头。[印迹与行动](../the-mark-and-the-act/)表明，为了在事前穷尽尚未发生之事而架设一套控制体系，是心智试图用一张停住的认知地图去捆绑未知的活动。
+意识到这道越不过去的鸿沟，不会带来认知的虚无，反而给出最牢的立足点。一是放下全知模型的迷信：人的一切理论既然都是现实的低维压缩切片，就没有哪一个静态模型能永恒、完整地预测未来；想在封闭的沙盘里穷尽一切变量，是理论教条化与决策崩盘共同的源头。[印迹与行动](../the-mark-and-the-act/)表明，任何想在事前穷尽尚未发生之事的控制体系，都是一张停住的认知地图在强行捆绑未知的活动。
 
-Recognising this uncrossable gap brings not cognitive nihilism but the firmest footing. First, it sets down the superstition of an all-knowing model: since all human theories are low-dimensional compressed slices of reality, no static model can predict the future forever and in full; trying to exhaust every variable in a closed sandbox is the common source of dogmatised theory and collapsed decisions. [The Mark and the Act](../the-mark-and-the-act/) shows that installing a control system to exhaust in advance what has not yet happened is a Mind attempting to bind unknown activity with a stalled cognitive map.
+Recognising this uncrossable gap brings not cognitive nihilism but the firmest footing. First, it sets down the superstition of an all-knowing model: since all human theories are low-dimensional compressed slices of reality, no static model can predict the future forever and in full; trying to exhaust every variable in a closed sandbox is the common source of dogmatised theory and collapsed decisions. [The Mark and the Act](../the-mark-and-the-act/) shows that any control system that tries to exhaust in advance what has not yet happened is a stalled cognitive map forcibly binding unknown activity.
 
 二是认出第一人称视角与逻辑因果交汇的在先底线：所经验的现实之展开与人心智之推演之所以彼此融贯，是因为先前的区分沿着同一支不可逆的箭头塑造着后来区分的场域。[因果贯穿始终](../causality-all-the-way/)确认了这块地基：因果链无始无终，并非独立于心智之外的外部闭合，而是在活的边缘处所重新追溯的不可逆单向塑造。[从形式迷思到逻辑闭环](../cong-xing-shi-mi-si-dao-luo-ji-bi-huan/)与[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)把这不可分割的一体两面扣在一起：逻辑是心智之中诸区分得以融贯而不自我抵消的自指语法，而第一人称位点上的每一次离散抉择，则是因果权重在物质摩擦的痕迹场上得以登记的杠杆。认知的视界在每一刻都有边界，可这道边界不是固定的铁壁；拓宽它，是一个走出而不离场的过程，正如那句歌词所唱，“你随时可以退房结账，却永远无法离开”：人永远离不开第一人称的视界去触碰所谓的上帝视角，而每一次具身的因果推演，都在拓宽这一第一人称视界的半径。
 

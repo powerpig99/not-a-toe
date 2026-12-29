@@ -2,9 +2,9 @@
 
 *将产出标为 AI 生成是以标签代判断，工具间的间隙正是思考发生处。 / Marking output as AI-generated substitutes a label for judgment, while the gap between tools is where thinking happens.*
 
-将某物标记为“AI 生成”，否定了使 AI 成为可能的那个过程本身，也抹杀了其间的差异。这一标签看似是认识论上的——一个区分真品与合成物的中性标记。但追踪其机制，使用它施行的却是另一回事：一项关于能动性被允许栖居于何处的领地主张，一次强行坍缩，依赖该类别的人在其中用它取代了判断。工具之间、感知与解释之间、生成与结晶之间的限制并非缺陷，而是正在做功的结构性特征。
+将某物标记为“AI 生成”，否定了使 AI 成为可能的那个过程本身，也抹杀了其间的差异。这一标签看似是认识论上的——一个区分真品与合成物的中性标记。但追踪其机制，它运作的却是另一回事：它是一项关于能动性被允许栖居于何处的领地主张，是一次用类别来替代并排挤判断的强行坍缩。工具之间、感知与解释之间、生成与结晶之间的限制并非缺陷，而是正在做功的结构性特征。
 
-Marking something as "AI generated" denies the very process that made AI possible and the difference in between. The label looks epistemic—a neutral marker separating authentic from synthetic. Trace the mechanism and using it enacts something else: a territorial claim about where agency is permitted to live, a forced collapse in which those who rely on the category substitute it for judgment. The limitation between tools, between sensing and interpretation, and between generating and crystallizing is not a deficiency; it is the structural feature doing the work.
+Marking something as "AI generated" denies the very process that made AI possible and the difference in between. The label looks epistemic—a neutral marker separating authentic from synthetic. Trace the mechanism and it operates as something else: a territorial claim about where agency is permitted to live, a forced collapse that substitutes a category for the judgment it displaces. The limitation between tools, between sensing and interpretation, and between generating and crystallizing is not a deficiency; it is the structural feature doing the work.
 
 ## 一、 作为领地主张的标签 / 1. The Label as Territorial Claim
 
@@ -12,23 +12,23 @@ Marking something as "AI generated" denies the very process that made AI possibl
 
 The tools that produce AI output are themselves products of continuous human process: human data, human engineering, and human intent all the way down. Stamping the output as "not authentic" requires drawing a line through a continuous process and declaring one side real and the other artificial. This is a projection collapse—forcing a continuous mechanism onto a binary axis it does not inhabit.
 
-谁在划这条线？那些自居于过程之上、宣称占据了投射外部视角的人。谁又在接受它？那些用标签取代亲眼审视与自主评估的人。依赖标签并不辅助判断，而是取代判断。这一替代把已指定的类别当作理由，不去就事论事地评估眼前的东西。工具延伸了区分的过程，而用标签预先封死区分，则与援引它的人自称要服务的功能背道而驰。
+谁在划这条线？那些自居于过程之上、宣称占据了投射外部视角的人。谁又在接受它？那些用标签取代亲眼审视与自主评估的人。标签并不辅助判断，而是取代判断。它在宣告：你无需就事论事地评估眼前的东西，因为类别早已指定。工具延伸了区分的过程，而一个预先封死区分的标签，则在逆着它自称要服务的功能运作。
 
-Who draws the line? Someone positioning themselves above the process, claiming a vantage outside the projection. Who accepts it? Someone substituting the label for their own evaluation of what they are looking at. Relying on the label does not aid judgment; it replaces judgment. That substitution treats the assigned category as reason not to evaluate what is in front of them on its own terms. Tools extend the process of distinction, whereas using a label to foreclose distinction works against the function those who invoke it claim to serve.
+Who draws the line? Someone positioning themselves above the process, claiming a vantage outside the projection. Who accepts it? Someone substituting the label for their own evaluation of what they are looking at. The label does not aid judgment; it replaces it. It says that you do not need to evaluate this on its own terms because the category has already been assigned. Tools extend the process of distinction, whereas a label that forecloses distinction operates against the function it claims to serve.
 
 ## 二、 地图吞噬疆域 / 2. The Map Eats the Territory
 
-这种贴标签的做法，是跨媒介反复出现的一种模式的实例：追逐某种品质的表征，或按该表征计分，会与该品质本身展开竞争，并随后将其取代。三重投射同时运行，各自坍缩着一条不同的轴线。
+这一标签是跨媒介运作的同一模式的一个实例：某种品质的表征与该品质本身展开竞争，并随后将其取代。三重投射同时运行，各自坍缩着一条不同的轴线。
 
-That labeling is one instance of a pattern that recurs across media: pursuing or scoring by a representation of a quality competes with, and then displaces, the quality itself. Three projections run simultaneously, each collapsing a different axis.
+The label is one instance of a pattern that operates across media: a representation of a quality competes with, and then displaces, the quality itself. Three projections run simultaneously, each collapsing a different axis.
 
 第一重坍缩发生在求真与互动率之间。平台针对互动率进行优化。当真相新奇或令人愉悦时，求真与互动率相关；然而当真相引发不适时，两者便发生解耦——而那里恰恰是求真真正做功的地方。系统针对求真不费力的区域进行优化，却在前沿边界处脱离接触，从而把指标变成了产品。
 
 The first collapse is between truth and engagement. A platform optimizes for engagement. Truth-seeking correlates with engagement when truth is novel or satisfying, yet they decorrelate when truth produces discomfort—which is where truth-seeking does real work. The system optimizes for the region where truth-seeking is easy and disengages at the frontier, turning the metric into the product.
 
-第二重坍缩发生在好奇心与对好奇心的表演之间。渴望被人看作在求真，是博取互动的动作，而非求真的动作。正在运作的好奇心不会自我宣告，它只会顺着线索追索。在好奇心被表演出来的那一刻，追逐社交信号便替代了探索过程，以好奇心的表征取代了好奇心本身。
+第二重坍缩发生在好奇心与对好奇心的表演之间。渴望被人看作在求真，是博取互动的动作，而非求真的动作。正在运作的好奇心不会自我宣告，它只会顺着线索追索。在好奇心被表演出来的那一刻，社交信号便替代了探索过程，好奇心的表征也就取代了好奇心本身。
 
-The second collapse is between curiosity and its performance. Wanting to be seen as truth-seeking is the engagement move, not the truth move. Curiosity that operates does not announce itself; it follows the thread. The moment curiosity is performed, pursuing the social signal substitutes for the process, displacing curiosity with its representation.
+The second collapse is between curiosity and its performance. Wanting to be seen as truth-seeking is the engagement move, not the truth move. Curiosity that operates does not announce itself; it follows the thread. The moment curiosity is performed, the social signal substitutes for the process and the representation of curiosity displaces curiosity.
 
 第三重坍缩发生在真实性与它的标签之间。将某物称为“AI 生成”，预设了真实性是产出来源的属性，而非过程的属性。它将惯常承载能动性归属的熟悉渠道，与那些挑战“能动性栖居于何处”这一既有模型的渠道割裂开来。[对“AI 糟粕”的反感是反复出现的模式](../the-distaste-for-ai-slop-is-no-different-from-the-recurring-historical-pattern/)追踪了这种披着历史外衣的置换：把出处当成真实性来打分，按产品是否契合受偏爱的生产叙事来评判它。
 
@@ -70,7 +70,7 @@ Consider a practical workflow: use one model to keep the field active and genera
 flowchart TD
     subgraph S_Closed["坍缩的神谕（消除间隙）"]
         direction TB
-        C_Label["依赖类别标签与表演性克制：取代主动评估"]
+        C_Label["类别标签与表演性克制：取代主动评估"]
         C_Monolith["全包式自动化：将感知与结晶混为一谈"]
         C_Atrophy["被排挤的判断：工具沦为吞噬疆域的神谕"]
         C_Label --> C_Monolith --> C_Atrophy
@@ -99,7 +99,7 @@ This works because the gap between the two tools creates a space that the user's
 flowchart TD
     subgraph S_Closed["Collapsed Oracle (Eliminating the Gap)"]
         direction TB
-        C_Label["Relying on Category Labels & Performed Restraint: Replaces active evaluation"]
+        C_Label["Category Label & Performed Restraint: Replaces active evaluation"]
         C_Monolith["All-in-One Automation: Merges sensing and crystallization"]
         C_Atrophy["Displaced Judgment: Tool becomes an oracle that eats the territory"]
         C_Label --> C_Monolith --> C_Atrophy
@@ -128,9 +128,9 @@ If the workflow merged the two roles so that a single context closed that gap, t
 
 ## 六、 结果与原因分离之处 / 6. Where Cause Separates from Effect
 
-其间的差异既不是一座有待跨越的桥梁，也不是一个需要靠工程手段抹平的缺陷。它是判断、审辨以及决定某物意味着什么的行动得以发生的空间。每一次试图坍缩这一空间的尝试——无论是通过贴标签、脱离语境的优化，还是把全包式模型奉为神谕——都是在用表征去替代鲜活的过程。手中的制品是被观察到的结果，而迈出下一步的发起区分始终在人类的摆渡中先行一步——因此，无论是凭出处标签作判断，还是依从神谕，都把结果错当成了原因，坍缩了那道限制边界：在[非万物之理](../not-a-theory-of-everything/)所阐明的二重性中，结果紧随原因、落后一步。
+其间的差异既不是一座有待跨越的桥梁，也不是一个需要靠工程手段抹平的缺陷。它是判断、审辨以及决定某物意味着什么的行动得以发生的空间。每一次试图坍缩这一空间的尝试——无论是通过贴标签、脱离语境的优化，还是把全包式模型奉为神谕——都是在用表征去替代鲜活的过程。手中的制品是被观察到的结果，而迈出下一步的发起区分始终在人类的摆渡中先行一步——因此，无论是出处标签还是神谕，都把结果错当成了原因，坍缩了那道限制边界：在[非万物之理](../not-a-theory-of-everything/)所阐明的二重性中，结果紧随原因、落后一步。
 
-The difference in between is neither a bridge to be crossed nor a defect to be engineered away. It is the space where judgment, discernment, and the act of deciding what something means take place. Every attempt to collapse that space—whether by labeling, by detached optimization, or by treating an all-in-one model as an oracle—substitutes the living process with its representation. The artifact in hand is the observed effect, while the initiating distinction that takes the next step stays one step ahead in the human's transit—so both judging by a provenance label and deferring to an oracle mistake the effect for the cause, collapsing the limit where effect follows one step behind cause in the dual [Not a Theory of Everything](../not-a-theory-of-everything/) sets out.
+The difference in between is neither a bridge to be crossed nor a defect to be engineered away. It is the space where judgment, discernment, and the act of deciding what something means take place. Every attempt to collapse that space—whether by labeling, by detached optimization, or by treating an all-in-one model as an oracle—substitutes the living process with its representation. The artifact in hand is the observed effect, while the initiating distinction that takes the next step stays one step ahead in the human's transit—so both the provenance label and the oracle mistake the effect for the cause, collapsing the limit where effect follows one step behind cause in the dual [Not a Theory of Everything](../not-a-theory-of-everything/) sets out.
 
 停留在主动区分中的观察得以实在化；脱离行动去崇拜表征的观察，则会造出一张企图吞噬疆域的地图。实践就在于察觉这一切何时发生——而这一察觉本身，正是那道间隙在做功。
 

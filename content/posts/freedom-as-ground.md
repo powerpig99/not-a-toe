@@ -8,9 +8,9 @@ Jean-Jacques Rousseau opened *The Social Contract* with the famous observation t
 
 ## 一、 有条件抵达的虚幻阶梯 / 1. The Illusory Ladder of Conditional Attainment
 
-日常谈论习惯于把自由拆成一套层层递进的发展关卡。在这套熟悉的分类里，一个人要先取得财务自由以解锁选择的能力，再取得精神自由以看清自己为何选择，最后取得存在自由以面对失去与死亡的必然。这套阶梯被当作一张自我超越的地图递出来，接过它，便悄然在中心与自身主权之间制造出一段人为的距离。持握它，便安装了一本外部的前提账簿，暗示自由是一份未来的奖赏，只留给那些已经跨过底下几层的人。
+日常谈论习惯于把自由拆成一套层层递进的发展关卡。在这套熟悉的分类里，一个人要先取得财务自由以解锁选择的能力，再取得精神自由以看清自己为何选择，最后取得存在自由以面对失去与死亡的必然。这套阶梯被当作一张自我超越的地图递出来，却悄然在中心与自身主权之间制造出一段人为的距离。它安装了一本外部的前提账簿，暗示自由是一份未来的奖赏，只留给那些已经跨过底下几层的人。
 
-Common talk habitually breaks freedom into a hierarchy of developmental hurdles. In this familiar taxonomy, one must first reach financial freedom to unlock the capacity to choose, then spiritual freedom to see why one chooses, and finally existential freedom to face the inevitability of loss and death. Taking up this ladder—offered as a map of self-transcendence—quietly manufactures an artificial distance between the center and its own sovereignty. Holding it installs an outside ledger of prerequisites, implying that freedom is a future reward reserved for those who have cleared the lower tiers.
+Common talk habitually breaks freedom into a hierarchy of developmental hurdles. In this familiar taxonomy, one must first reach financial freedom to unlock the capacity to choose, then spiritual freedom to see why one chooses, and finally existential freedom to face the inevitability of loss and death. Offered as a map of self-transcendence, this ladder quietly manufactures an artificial distance between the center and its own sovereignty. It installs an outside ledger of prerequisites, implying that freedom is a future reward reserved for those who have cleared the lower tiers.
 
 [超越的定相](../the-fixed-image-of-transcendence/)捕捉到的正是这个陷阱：把超越当作阶梯上一座遥远的里程碑，会把鲜活的行动者冻结成永远的寻求者，把对抵达的表征错认作脚下的地基。[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)从结构一侧追溯了同一种倒置，阐明若把拉开距离当作出口、退往一个俯瞰固定框架的永久外部，便找不到任何敞开，因为敞开正是让每一个框架保持未完成的持续活动。把自由当作序列末端的一个结果去寻求，就是否认了朝它迈出的每一步早已在运用所寻求的那份自由。
 
@@ -25,7 +25,7 @@ flowchart TD
     subgraph S_Closure["阶梯幻象（超越的定相）"]
         direction TB
         C_Invert["把投射安装为地基：将自由系于财务、精神或存在的层级条件"]
-        C_Loop["封闭的寻求者回路：中心防卫被保留的自我形象，把能动性困在前提账簿内"]
+        C_Loop["封闭的寻求者回路：被保留的自我形象把能动性困在前提账簿内"]
         C_Invert --> C_Loop
     end
     subgraph S_Recognition["当下的认出与生成性游戏"]
@@ -60,7 +60,7 @@ flowchart TD
     subgraph S_Closure["The Ladder Illusion (The Fixed Image of Transcendence)"]
         direction TB
         C_Invert["Projection Installed as Ground: Conditioning freedom on financial, spiritual, or existential tiers"]
-        C_Loop["Closed Seeker Loop: Center defends a retained self-image, trapping agency inside a prerequisite ledger"]
+        C_Loop["Closed Seeker Loop: Retained self-image traps agency inside a prerequisite ledger"]
         C_Invert --> C_Loop
     end
     subgraph S_Recognition["Immediate Recognition and Generative Play"]

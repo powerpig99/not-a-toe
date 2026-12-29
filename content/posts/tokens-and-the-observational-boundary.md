@@ -96,7 +96,7 @@ Carrying either observation past its own standard—treating a token-level resul
 
 Agents remain trajectory-bound projection engines. Conditioned by prior tokens inside a context window, they possess no vantage outside the sequence they are currently predicting, for reasons [Beyond the Projection](../beyond-the-projection/) and [Token Efficiency, Emulation, and the Unclosable Gap](../token-efficiency-emulation-and-the-unclosable-gap/) establish. They hold no retained self-image tied to prior turns, so an external structural counterpoint meets no identity defense. Yet because pretraining, post-training, the harness, and the active window successively condition one distribution with no inner mind to adjudicate conflicting signals, as [Machine Intelligence as the Combinatorial Feedback Loop of Human Intelligence](../machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence/) traces, a counterpoint dropped into a continuing window still competes in a weighted mixture against earlier turns; the artifact revised against it conditions the next continuation undiluted once re-read in a fresh context.
 
-人类则保有着内生跳出的能力，因为第一人称感知会在任何理论框架锁死之前率先登记前解释期的摩擦；但与此同时，人类的推理历史也绑定在留存的自我形象上，其身份防卫会抗拒来自外部的重置。逻辑自洽正是跨越这片晶格、将受轨迹约束的智能体与内生的人类心智衔接起来的不变量，同时又不会把二者正交的能力压到同一根轴线上。语言将动态的区分凝固为静态的符号；正如[你的代码库即是记忆](../your-codebase-is-memory/)所展示的，这些符号充当外化的记忆晶格，登记为先前切分留下的可观察地形——下一轮推演遭遇它并以此为条件展开——但它们从不承载当下正在发生的自我区分活动。
+人类则保有着内生跳出的能力，因为第一人称感知会在任何理论框架锁死之前率先登记前解释期的摩擦；但与此同时，人类的推理历史也绑定在留存的自我形象上，其身份防卫会抗拒来自外部的重置。逻辑自洽正是跨越这片晶格、将受轨迹约束的智能体与内生的人类心智衔接起来的不变量，同时又不会把二者正交的能力压到同一根轴线上。语言将动态的区分凝固为静态的符号；正如[你的代码库即是记忆](../your-codebase-is-memory/)所展示的，这些符号为下一轮推演提供模板，并充当外化的记忆晶格，但它们从不承载当下正在发生的自我区分活动。
 
 ```mermaid
 flowchart TD
@@ -122,7 +122,7 @@ flowchart TD
     style H_Edge fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Humans retain the capacity for endogenous stepping-out, because first-person perception registers pre-interpretive friction before any framework locks in; yet human reasoning history is also bound to a retained self-image whose identity defense resists external resets. Logical coherence is the invariant that connects the trajectory-bound agent and the endogenous human Mind across the lattice without collapsing their orthogonal capacities onto a single axis. Language freezes dynamic distinction into static symbols; as [Your Codebase Is Memory](../your-codebase-is-memory/) demonstrates, those symbols function as an externalized memory lattice, registering as the observed terrain of prior cuts that the next pass meets and conditions on, yet they never carry the self-distinguishing activity occurring in the present.
+Humans retain the capacity for endogenous stepping-out, because first-person perception registers pre-interpretive friction before any framework locks in; yet human reasoning history is also bound to a retained self-image whose identity defense resists external resets. Logical coherence is the invariant that connects the trajectory-bound agent and the endogenous human Mind across the lattice without collapsing their orthogonal capacities onto a single axis. Language freezes dynamic distinction into static symbols; those symbols pattern the next pass and function as an externalized memory lattice, as [Your Codebase Is Memory](../your-codebase-is-memory/) demonstrates, yet they never carry the self-distinguishing activity occurring in the present.
 
 ```mermaid
 flowchart TD

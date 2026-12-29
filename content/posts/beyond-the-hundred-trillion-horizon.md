@@ -338,11 +338,11 @@ A final, indispensable distinction separates the value preserved by an individua
 
 ## 五、 时间压缩的运作弧度：五十年内的有条件可行性 / 5. The Operational Arc of Temporal Compression: Conditional Feasibility Inside Fifty Years
 
-在确立了价值捕获的结构边界之后，这一转型的速率构成了下一个关键追问。评论者在推演时间线时，摇摆于两个偏颇的极端之间：一端是以创始人为中心的极度乐观者，要求在十五至二十年内建成自给自足的火星文明；另一端则是历史字面主义者，断言这一转型必须重演大西洋风帆船队耗费三至五个世纪的缓慢爬行。
+在确立了价值捕获的结构边界之后，这一转型的速率构成了下一个关键追问。历史投射常常在两个偏颇的极端之间摇摆：一端是以创始人为中心的极度乐观，要求在十五至二十年内建成自给自足的火星文明；另一端则是历史字面主义，断言这一转型必须重演大西洋风帆船队耗费三至五个世纪的缓慢爬行。
 
-Having established the structural boundaries of value capture, the velocity of this transition forms the next critical inquiry. Commentators projecting the timeline oscillate between two flawed poles: founder-centric hyper-optimists demanding a self-sustaining Martian civilization within fifteen to twenty years, and historical literalists arguing that the transition must replicate the three-to-five-century crawl of Atlantic sailing fleets.
+Having established the structural boundaries of value capture, the velocity of this transition forms the next critical inquiry. Historical projections oscillate between two flawed poles: founder-centric hyper-optimism demanding a self-sustaining Martian civilization within fifteen to twenty years, and historical literalism arguing that the transition must replicate the three-to-five-century crawl of Atlantic sailing fleets.
 
-只要鲜活心智持续推进前沿部署，实际运作弧度便会在这两极之间急剧压缩。坚持五个世纪时间线的人，忽视了现代技术系统相比木制卡拉维尔帆船的质变飞跃。在公元1500年，横跨大西洋需要在无常风向下航行数月，造成严重的协调滞后。如今，地月无线电通信仅需1.3秒，地火信号传递以分钟计，行动协调以光速展开。更为关键的是，大西洋殖民严重受制于生物脆弱性——坏血病、疫病与高死亡率锁死了劳动力供给。而在太空前沿，具身机器系统、采矿机器人与自动化工装充当着鲜活心智的延伸器具，使心智得以在真空与高辐射环境中持续投射行动，免受生物睡眠、营养补给与维生脆弱性的束缚。随着鲜活心智迎着实时摩擦将这些器具与信息路由逐轮复利叠加，学习曲线便会大幅压缩。以持续投入为前提，昔日需历经数个世纪远洋帆船航行方能完成的作业转型，能够压缩一个数量级，落入五十年以内的数十年窗口——大约三十至四十五年的量级——而不必耗费五个世纪。
+只要鲜活心智持续推进前沿部署，实际运作弧度便会在这两极之间急剧压缩。要求五个世纪的投射忽视了现代技术系统相比木制卡拉维尔帆船的质变飞跃。在公元1500年，横跨大西洋需要在无常风向下航行数月，造成严重的协调滞后。如今，地月无线电通信仅需1.3秒，地火信号传递以分钟计，行动协调以光速展开。更为关键的是，大西洋殖民严重受制于生物脆弱性——坏血病、疫病与高死亡率锁死了劳动力供给。而在太空前沿，具身机器系统、采矿机器人与自动化工装充当着鲜活心智的延伸器具，使心智得以在真空与高辐射环境中持续投射行动，免受生物睡眠、营养补给与维生脆弱性的束缚。随着鲜活心智迎着实时摩擦将这些器具与信息路由逐轮复利叠加，学习曲线便会大幅压缩。以持续投入为前提，昔日需历经数个世纪远洋帆船航行方能完成的作业转型，能够压缩一个数量级，落入五十年以内的数十年窗口——大约三十至四十五年的量级——而不必耗费五个世纪。
 
 ```mermaid
 flowchart TD
@@ -354,7 +354,7 @@ flowchart TD
     subgraph S_EXTREMES_ZH ["认知两极"]
         direction TB
         SPRINT["创始人冲刺（15至20年）：受制于会合窗口与资本周期"]:::fail
-        SAIL["风帆时代字面主义（300至500年）：未计入机器人与光速通信的外推"]:::warn
+        SAIL["风帆时代字面主义（300至500年）：忽视机器人与光速通信"]:::warn
     end
     subgraph S_DRIVERS_ZH ["作业压缩器具"]
         direction TB
@@ -371,7 +371,7 @@ flowchart TD
     style S_REALITY_ZH fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
 ```
 
-Where living minds sustain frontier deployment, the operational arc compresses sharply between these extremes. Those insisting on a five-century timeline overlook the qualitative leaps separating modern technological systems from wooden caravels. In 1500 AD, crossing the Atlantic required months under erratic winds, imposing crippling coordination lags. Today, cislunar radio requires 1.3 seconds, while Earth-Mars signals travel in minutes, coordinating action at the speed of light. Crucially, Atlantic colonization was severely bottlenecked by biological vulnerability—scurvy, disease, and high mortality constrained labor supply. On the space frontier, embodied machine systems, robotic miners, and automated tooling serve as extended instruments through which living minds project action continuously in vacuum and radiation without biological sleep, nutrition, or life-support vulnerabilities. As living minds iteratively compound these instruments and information routing against live friction, the learning curve compresses dramatically. Conditional on sustained commitment, an operational transition that once required centuries of oceanic sail can compress by an order of magnitude into a multi-decade window inside fifty years—on the order of thirty to forty-five years—rather than requiring five centuries.
+Where living minds sustain frontier deployment, the operational arc compresses sharply between these extremes. Projections demanding five centuries overlook the qualitative leaps separating modern technological systems from wooden caravels. In 1500 AD, crossing the Atlantic required months under erratic winds, imposing crippling coordination lags. Today, cislunar radio requires 1.3 seconds, while Earth-Mars signals travel in minutes, coordinating action at the speed of light. Crucially, Atlantic colonization was severely bottlenecked by biological vulnerability—scurvy, disease, and high mortality constrained labor supply. On the space frontier, embodied machine systems, robotic miners, and automated tooling serve as extended instruments through which living minds project action continuously in vacuum and radiation without biological sleep, nutrition, or life-support vulnerabilities. As living minds iteratively compound these instruments and information routing against live friction, the learning curve compresses dramatically. Conditional on sustained commitment, an operational transition that once required centuries of oceanic sail can compress by an order of magnitude into a multi-decade window inside fifty years—on the order of thirty to forty-five years—rather than requiring five centuries.
 
 ```mermaid
 flowchart TD
@@ -383,7 +383,7 @@ flowchart TD
     subgraph S_EXTREMES_EN ["Cognitive Extremes"]
         direction TB
         SPRINT["Founder Sprint (15 to 20 Years): Constrained by Synodic Windows and Capital"]:::fail
-        SAIL["Sail-Era Literalism (300 to 500 Years): Extrapolated Without Robotics or Speed of Light"]:::warn
+        SAIL["Sail-Era Literalism (300 to 500 Years): Ignores Robotics and Speed of Light"]:::warn
     end
     subgraph S_DRIVERS_EN ["Operational Compression Instruments"]
         direction TB
@@ -406,9 +406,9 @@ Conversely, even under sustained commitment, physical buildout will likely exten
 
 ## 六、 第一人称抉择与宏观阻力的涌现本相 / 6. First-Person Choices and the Emergent Nature of Macro Frictions
 
-面对这一转型的复杂性，依赖分析框架的观察者常常索求细粒度的制度预测：究竟哪些地缘政治集团将管辖轨道公域、何种货币协议将在数光分的跨行星延迟下清结算贸易，或是监管机构究竟会在哪一年放行指数级增长的发射频次。
+面对这一转型的复杂性，分析框架常常索求细粒度的制度预测：究竟哪些地缘政治集团将管辖轨道公域、何种货币协议将在数光分的跨行星延迟下清结算贸易，或是监管机构究竟会在哪一年放行指数级增长的发射频次。
 
-Faced with the complexities of this transition, observers relying on analytical frameworks often demand granular institutional predictions: which geopolitical blocs will govern orbital commons, what monetary protocols will settle commerce across light-minutes of interplanetary delay, or in which year regulatory bodies will clear exponential launch cadences.
+Faced with the complexities of this transition, analytical frameworks often demand granular institutional predictions: which geopolitical blocs will govern orbital commons, what monetary protocols will settle commerce across light-minutes of interplanetary delay, or in which exact year regulatory bodies will clear exponential launch cadences.
 
 将制度摩擦、监管延迟或地缘政治张力当作顶回技术势头的外部机械壁垒，是一处认识论误判。正如[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)与[宏观参数、微观抉择与利率的命令](../the-summary-first-reversal-and-the-command-of-yields/)所阐明的，监管惰性与制度阻力并非在真空中自主运转的力量，它们只是无数鲜活行动者所作出的个体第一人称抉择汇聚而成的第三人称足迹。
 
