@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-28T15:31:52.079Z",
+    "generated_at": "2026-12-29T07:28:38.843Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -79,7 +79,7 @@
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "8a7d57005a43",
       "content/posts/destruction-of-empties-and-the-premium-for-indistinguishability.md": "194aa4f424e1",
-      "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "253aa70127c7",
+      "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "88eb864b8ea6",
       "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "ed4bac85e589",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "ae7aa97b620f",
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
@@ -105,7 +105,7 @@
       "content/posts/exponentials-at-relative-speeds.md": "7e95f7a25c6f",
       "content/posts/extended-cognition-refined.md": "e1010048c0ce",
       "content/posts/extension-and-shift.md": "8e9ad265bb93",
-      "content/posts/externalized-virtue-becomes-its-opposite.md": "e929c5c85ffa",
+      "content/posts/externalized-virtue-becomes-its-opposite.md": "c852ae20259b",
       "content/posts/externalizing-unmet-drive-as-the-pathology-of-growth.md": "efecd4783d29",
       "content/posts/extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence.md": "103da03079ce",
       "content/posts/failure-as-information.md": "57a1683209b5",
@@ -135,7 +135,7 @@
       "content/posts/hassabis-einstein-test.md": "2378a6fc0399",
       "content/posts/hassabis-frontier-agi-premise.md": "541fc0653aa1",
       "content/posts/having-more-is-never-the-cause.md": "f466d40c4dcf",
-      "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31903eec26ec",
+      "content/posts/held-beliefs-and-the-non-updating-of-world-models.md": "31b93248a88b",
       "content/posts/help-is-half-the-problem.md": "f5e19ffbc7d2",
       "content/posts/hierarchy-from-individual-difference.md": "9234919828f3",
       "content/posts/how-belief-actually-changes.md": "51b00d5c3309",
@@ -173,13 +173,13 @@
       "content/posts/mistaking-the-expression-for-the-intelligence.md": "12e77a81729f",
       "content/posts/mistaking-the-symptom-of-stability-for-its-source.md": "939da9977393",
       "content/posts/moral-language-as-projection.md": "fbe3f789487c",
-      "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md": "ad7c13ef8ce1",
+      "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md": "1ef08d2e554a",
       "content/posts/munger-dumb-competition-refined.md": "6eb08084a67a",
       "content/posts/name-negation-tendency.md": "ea7023056b5e",
       "content/posts/naval-separation-analysis.md": "093c5de72c75",
       "content/posts/no-genius-can-solve-the-knowledge-problem.md": "4a0587004f8d",
       "content/posts/no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind.md": "03e114277294",
-      "content/posts/no-outside-scorekeeper.md": "5b5f33da42df",
+      "content/posts/no-outside-scorekeeper.md": "0116170d7806",
       "content/posts/no-system-can-be-kept-closed.md": "531cdff11937",
       "content/posts/nobody-has-seen-anything-yet.md": "0592ffe11198",
       "content/posts/non-definitive-forecast-of-a-possible-fully-autonomous-transportation-future.md": "5925a4a86c2e",
@@ -246,7 +246,7 @@
       "content/posts/shou-bu-hui-de-mu-guang-yu-zhi-shi-de-yin-guo-dao-zhi.md": "298b4694832b",
       "content/posts/silicon-oracles-and-the-asymmetry-of-consequence.md": "f5c9a5b7e310",
       "content/posts/simplicity-ultimate-sophistication.md": "a18c33f3764a",
-      "content/posts/sovereignty-belief-and-regulatory-structures.md": "2999111d0e39",
+      "content/posts/sovereignty-belief-and-regulatory-structures.md": "692cf1815d5d",
       "content/posts/sovereignty-essay.md": "2892c55767c3",
       "content/posts/sowell-observed-the-surface-problem.md": "2e05a3324cf6",
       "content/posts/stability-and-excess.md": "02a067f1fdb6",
@@ -275,7 +275,7 @@
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "085e3163a98b",
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "3537e796ecc4",
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
-      "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "a97ac815893a",
+      "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "93aa1b3ea547",
       "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
       "content/posts/the-brain-does-not-backprop.md": "e1886dd17252",
       "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "48467f344583",
@@ -366,14 +366,14 @@
       "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md": "35490a854ea1",
       "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "7d4f32ceaab2",
       "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "341894feeac4",
-      "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "76705d92b4cb",
+      "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "f5b8757b7095",
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
       "content/posts/the-invisible-gods-eye.md": "bd08934dada8",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "b87af4026bf1",
       "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "e8e302e3727b",
       "content/posts/the-irreducible-observer.md": "3ed650eb599b",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "56f2887a453d",
-      "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "c6f215e89fa8",
+      "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "b8ffeb66ec4b",
       "content/posts/the-judgment-that-classifies-the-complaint.md": "1488e9dfcced",
       "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "bf9ec893acfd",
       "content/posts/the-ladder-of-abstraction-and-the-executable-entity.md": "6a81cbe5232b",
@@ -462,7 +462,7 @@
       "content/posts/the-source-of-shared-change.md": "6772413ee64d",
       "content/posts/the-sovereign-blinding.md": "336c79e81b6c",
       "content/posts/the-strategy-that-wasnt.md": "02beb012bbb9",
-      "content/posts/the-strongest-belief-of-the-mind.md": "e2caace18a46",
+      "content/posts/the-strongest-belief-of-the-mind.md": "1746ed06963e",
       "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "6986ec5da2f8",
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "f2bad2d98152",
       "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
@@ -476,7 +476,7 @@
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
       "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "2316479accbe",
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "7d3dbdfb4fc2",
-      "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "b2133d07a262",
+      "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "e644f4d91123",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
       "content/posts/the-unexamined-critic.md": "4e20b246ac27",
       "content/posts/the-unfrictioned-mind-and-borrowed-omnipotence.md": "1ff8317abb21",
@@ -530,7 +530,7 @@
       "content/posts/zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu.md": "736eb2daeb63",
       "content/posts/zhi-dao-zi-ji-bu-zhi-dao-de-ren-zhi-jia-xiang.md": "e56ff3b67815",
       "content/posts/zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan.md": "81aebb7d0bf3",
-      "content/posts/zi-you-de-ce-bu-zhun.md": "003630542a27",
+      "content/posts/zi-you-de-ce-bu-zhun.md": "6aa9e7ede39f",
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
       "content/book/agency-and-freedom.md": "70cb7130944b",
@@ -560,10 +560,10 @@
     },
     "stats": {
       "posts": 525,
-      "edges": 17030,
-      "unique_directed": 8386,
+      "edges": 17054,
+      "unique_directed": 8398,
       "missing_targets": 0,
-      "one_way": 2162,
+      "one_way": 2150,
       "isolated": 0,
       "posts_with_outbound": 525,
       "book_pages": 24,
@@ -2824,9 +2824,9 @@
       "slug": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
-      "hash": "253aa70127c7",
+      "hash": "88eb864b8ea6",
       "in_degree": 31,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-mark-and-the-act",
@@ -2840,6 +2840,7 @@
         "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "how-belief-actually-changes",
         "payoff-as-precondition-and-the-reversal-of-causal-direction",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "irreducible-causality-and-downstream-symptoms"
       ]
     },
@@ -3498,10 +3499,11 @@
       "slug": "externalized-virtue-becomes-its-opposite",
       "path": "content/posts/externalized-virtue-becomes-its-opposite.md",
       "title": "外化善意走向其反面 / Externalized Virtue Becomes Its Opposite",
-      "hash": "e929c5c85ffa",
+      "hash": "c852ae20259b",
       "in_degree": 32,
-      "out_degree": 29,
+      "out_degree": 30,
       "links_out": [
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "evil-as-the-minds-own-creation",
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
         "empowerment-establishes-the-centralization-of-power",
@@ -4261,9 +4263,9 @@
       "slug": "held-beliefs-and-the-non-updating-of-world-models",
       "path": "content/posts/held-beliefs-and-the-non-updating-of-world-models.md",
       "title": "持有的信念与世界模型的不更新 / Held Beliefs and the Non-Updating of World Models",
-      "hash": "31903eec26ec",
+      "hash": "31b93248a88b",
       "in_degree": 9,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-boundary-of-refusal-and-the-imposition-of-standards",
         "accelerating-replacement-and-image-lag",
@@ -4278,6 +4280,7 @@
         "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
         "the-maintenance-paradox",
         "how-belief-actually-changes",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "the-tide-of-residual-error-and-the-competitive-correction",
         "the-orthogonal-refusal"
       ]
@@ -5454,15 +5457,16 @@
       "slug": "moral-language-dilutes-the-feedback-that-scales-freedom",
       "path": "content/posts/moral-language-dilutes-the-feedback-that-scales-freedom.md",
       "title": "道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom",
-      "hash": "ad7c13ef8ce1",
+      "hash": "1ef08d2e554a",
       "in_degree": 21,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "ownership-and-self-worthiness",
         "beyond-the-projection",
         "how-to-fix-your-whole-life-in-one-split-second",
         "the-aesthetic-escalator-and-the-melancholy-of-the-balcony",
         "preference-clusters-and-the-language-of-judgment",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
         "therapy-opens-the-feedback-loop",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
@@ -5598,9 +5602,9 @@
       "slug": "no-outside-scorekeeper",
       "path": "content/posts/no-outside-scorekeeper.md",
       "title": "没有外部记账员 / No Outside Scorekeeper",
-      "hash": "5b5f33da42df",
+      "hash": "0116170d7806",
       "in_degree": 13,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "the-ledger-of-the-unencountered",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
@@ -5612,6 +5616,7 @@
         "when-malfunction-is-scored-as-intelligence",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "beyond-the-projection",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "your-codebase-is-memory",
         "the-closed-n-and-the-open-reality"
       ]
@@ -7618,9 +7623,9 @@
       "slug": "sovereignty-belief-and-regulatory-structures",
       "path": "content/posts/sovereignty-belief-and-regulatory-structures.md",
       "title": "主权、信念与规制结构的生成 / Sovereignty, Belief, and the Generation of Regulatory Structures",
-      "hash": "2999111d0e39",
+      "hash": "692cf1815d5d",
       "in_degree": 39,
-      "out_degree": 32,
+      "out_degree": 33,
       "links_out": [
         "hassabis-frontier-agi-premise",
         "the-knowledge-problem-and-the-illusion-of-delegation",
@@ -7636,6 +7641,7 @@
         "the-risk-you-delegate-is-the-risk-you-create",
         "sovereignty-essay",
         "agency-contradiction-and-the-relocation-of-power",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "what-works-is-the-belief",
         "the-orthogonal-refusal",
@@ -8166,7 +8172,7 @@
       "path": "content/posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity.md",
       "title": "地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity",
       "hash": "e1955c87fb14",
-      "in_degree": 0,
+      "in_degree": 12,
       "out_degree": 19,
       "links_out": [
         "how-belief-actually-changes",
@@ -8525,9 +8531,9 @@
       "slug": "the-boundary-of-refusal-and-the-imposition-of-standards",
       "path": "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md",
       "title": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards",
-      "hash": "a97ac815893a",
+      "hash": "93aa1b3ea547",
       "in_degree": 17,
-      "out_degree": 10,
+      "out_degree": 11,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
         "e-shi-feng-bi-de-shan",
@@ -8537,6 +8543,7 @@
         "externalized-virtue-becomes-its-opposite",
         "claudes-constitution-analysis",
         "your-codebase-is-memory",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "the-source-of-all-harm",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences"
       ]
@@ -10894,9 +10901,9 @@
       "slug": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
       "path": "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md",
       "title": "规程的倒置与因果回路的消声 / The Inversion of the Protocol and the Silencing of the Causal Loop",
-      "hash": "76705d92b4cb",
+      "hash": "f5b8757b7095",
       "in_degree": 15,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-ultimateization-of-systems-and-the-inversion-of-utility",
         "the-causal-inversion-of-partnership",
@@ -10907,6 +10914,7 @@
         "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
         "beyond-the-projection",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "your-codebase-is-memory",
         "expertise-as-reference-not-replacement",
         "the-cartesian-overstep-and-the-frenzy-of-creation",
@@ -11072,9 +11080,9 @@
       "slug": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
       "path": "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md",
       "title": "因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms",
-      "hash": "c6f215e89fa8",
+      "hash": "b8ffeb66ec4b",
       "in_degree": 29,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "what-works-is-the-belief",
         "the-misallocation-of-agency",
@@ -11086,6 +11094,7 @@
         "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
         "irreducible-causality-and-downstream-symptoms",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
         "the-mirror-handshake-of-power",
         "observing-is-the-cut",
@@ -13545,9 +13554,9 @@
       "slug": "the-strongest-belief-of-the-mind",
       "path": "content/posts/the-strongest-belief-of-the-mind.md",
       "title": "心智最坚固的信念 / The Strongest Belief of the Mind",
-      "hash": "e2caace18a46",
+      "hash": "1746ed06963e",
       "in_degree": 22,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "causality-all-the-way",
@@ -13565,6 +13574,7 @@
         "data-is-local-intelligence-is-allocated",
         "the-fixed-image-of-transcendence",
         "the-reality-distortion-field-names-the-closed-map",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "what-works-is-the-belief",
         "restriction-is-a-selective-tax",
         "how-belief-actually-changes",
@@ -13913,9 +13923,9 @@
       "slug": "the-ultimateization-of-systems-and-the-inversion-of-utility",
       "path": "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md",
       "title": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility",
-      "hash": "b2133d07a262",
+      "hash": "e644f4d91123",
       "in_degree": 14,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "the-scaffolding-we-forget",
         "no-system-can-be-kept-closed",
@@ -13934,6 +13944,7 @@
         "held-beliefs-and-the-non-updating-of-world-models",
         "preference-clusters-and-the-language-of-judgment",
         "e-shi-feng-bi-de-shan",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "the-two-readings-of-shared-and-the-observational-bound",
         "formal-unclosability-and-the-forced-compounding-of-residuals",
         "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
@@ -15345,9 +15356,9 @@
       "slug": "zi-you-de-ce-bu-zhun",
       "path": "content/posts/zi-you-de-ce-bu-zhun.md",
       "title": "自由的测不准 / The Uncertainty of Freedom",
-      "hash": "003630542a27",
+      "hash": "6aa9e7ede39f",
       "in_degree": 23,
-      "out_degree": 24,
+      "out_degree": 25,
       "links_out": [
         "causality-all-the-way",
         "the-closed-loop-of-representation",
@@ -15366,6 +15377,7 @@
         "the-scaffolding-we-forget",
         "ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao",
         "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "power-law-is-the-long-term-consequence-of-normal-distribution",
         "the-extendable-horizon",
         "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
@@ -30512,9 +30524,21 @@
     },
     {
       "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "to": "irreducible-causality-and-downstream-symptoms",
       "rel": "points_to",
       "label": "不可约因果与下游症状"
+    },
+    {
+      "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
@@ -34733,6 +34757,18 @@
       "to": "the-interesting-case-of-rubin",
       "rel": "points_to",
       "label": "The Interesting Case of Rubin"
+    },
+    {
+      "from": "externalized-virtue-becomes-its-opposite",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "externalized-virtue-becomes-its-opposite",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "externalized-virtue-becomes-its-opposite",
@@ -39773,6 +39809,18 @@
       "to": "how-belief-actually-changes",
       "rel": "points_to",
       "label": "How Belief Actually Changes"
+    },
+    {
+      "from": "held-beliefs-and-the-non-updating-of-world-models",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "held-beliefs-and-the-non-updating-of-world-models",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "held-beliefs-and-the-non-updating-of-world-models",
@@ -48578,6 +48626,12 @@
     },
     {
       "from": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "moral-language-dilutes-the-feedback-that-scales-freedom",
       "to": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
       "rel": "points_to",
       "label": "善恶是硬币的两面与那一刀"
@@ -48611,6 +48665,12 @@
       "to": "preference-clusters-and-the-language-of-judgment",
       "rel": "points_to",
       "label": "Preference Clusters and the Language of Judgment"
+    },
+    {
+      "from": "moral-language-dilutes-the-feedback-that-scales-freedom",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "moral-language-dilutes-the-feedback-that-scales-freedom",
@@ -49514,9 +49574,21 @@
     },
     {
       "from": "no-outside-scorekeeper",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "no-outside-scorekeeper",
       "to": "beyond-the-projection",
       "rel": "points_to",
       "label": "Beyond the Projection"
+    },
+    {
+      "from": "no-outside-scorekeeper",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "no-outside-scorekeeper",
@@ -64346,9 +64418,21 @@
     },
     {
       "from": "sovereignty-belief-and-regulatory-structures",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "sovereignty-belief-and-regulatory-structures",
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "sovereignty-belief-and-regulatory-structures",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "sovereignty-belief-and-regulatory-structures",
@@ -70385,6 +70469,18 @@
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "the-boundary-of-refusal-and-the-imposition-of-standards",
@@ -86114,9 +86210,21 @@
     },
     {
       "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
       "to": "the-delegation-of-the-task-and-the-inalienability-of-consequences",
       "rel": "points_to",
       "label": "The Delegation of the Task and the Inalienability of Consequences"
+    },
+    {
+      "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop",
@@ -87308,6 +87416,12 @@
     },
     {
       "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
       "to": "extraction-loops-residual-incentives-and-the-self-reinforcement-of-dependence",
       "rel": "points_to",
       "label": "提取循环、残余激励与依赖的自我强化"
@@ -87317,6 +87431,12 @@
       "to": "the-mirror-handshake-of-power",
       "rel": "points_to",
       "label": "权力的镜像握手"
+    },
+    {
+      "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
@@ -104576,6 +104696,12 @@
     },
     {
       "from": "the-strongest-belief-of-the-mind",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-strongest-belief-of-the-mind",
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "起作用的是信念"
@@ -104585,6 +104711,12 @@
       "to": "restriction-is-a-selective-tax",
       "rel": "points_to",
       "label": "限制是选择性的税"
+    },
+    {
+      "from": "the-strongest-belief-of-the-mind",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "the-strongest-belief-of-the-mind",
@@ -107000,9 +107132,21 @@
     },
     {
       "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
       "to": "the-two-readings-of-shared-and-the-observational-bound",
       "rel": "points_to",
       "label": "“共享”的两种读法与观察的边界"
+    },
+    {
+      "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "the-ultimateization-of-systems-and-the-inversion-of-utility",
@@ -117218,6 +117362,12 @@
     },
     {
       "from": "zi-you-de-ce-bu-zhun",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "zi-you-de-ce-bu-zhun",
       "to": "power-law-is-the-long-term-consequence-of-normal-distribution",
       "rel": "points_to",
       "label": "幂律是正态分布的长期后果"
@@ -117233,6 +117383,12 @@
       "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
       "rel": "points_to",
       "label": "The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
+    },
+    {
+      "from": "zi-you-de-ce-bu-zhun",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
     },
     {
       "from": "zi-you-de-ce-bu-zhun",
