@@ -20,7 +20,7 @@ The minority is not a roster and not a caste. Different individuals enter it at 
 
 The utility man is that orientation under load: the locus that can still solve what cannot yet be treated as available under the present shared frame. Engineers who kept aqueducts running, metallurgists who scaled steel, programmers who made complex systems reliable, builders who put rockets into orbit: none of them formed a permanent aristocracy. They were temporary cohorts of problem-solvers, gathered by necessity and dispersed by success. Each wave left more residue available to later centers than it found. The next wave met the same mixture of dependence and resistance under new names.
 
-## 二、 被持守为参照的成功，把昨天的解题者变成阻力 / 2. Success Held as Reference Turns Yesterday's Solvers into Resistance
+## 二、 把成功持守为参照，会将昨天的解题者变成阻力 / 2. Holding Success as Reference Turns Yesterday's Solvers into Resistance
 
 带来上一次跃迁的人，可能安顿进那次跃迁所造出的舒适里。他们使之可行的构型一旦被持守为偏好的参照，会重新打开这份舒适的进一步区分，便被登记为威胁，而不是延续。他们由此成了抵抗下一次跃迁的一部分：不是因为一个固定的种姓拥有发起，而是因为一幅被保存的、关于他们已完成世界的图像，冻结在了它的那一步之后。
 
@@ -44,7 +44,7 @@ Difference is how individual Minds stay bounded. Hierarchy is what shows up the 
 
 So the utility men are used, diminished, or simply ignored until the benefits they produce can no longer be denied. More often than not they are fortunate if the rest leave them alone, without needing to re-score them as lesser so that a preferred image can hold. None of that requires perversity. Preservation is the image's own directive once formed; re-rendering is the micro-death it exists to select against.
 
-## 四、 吸收把成就冻结为集体的智慧 / 4. Absorption Freezes Achievement as Collective Wisdom
+## 四、 成就在吸收时被冻结为集体的智慧 / 4. Upon Absorption, Achievement Is Frozen as Collective Wisdom
 
 益处一旦变密到无法否认，发起的作者身份便退去，成就沉入照常运转的背景。仍可读的是变密的残余：如今“照常运转”的基础设施，感觉理所当然的方法，被当作人人一向知道的标准。迟来的故事，是成功情形里的反向归因：效果被重新追溯，好像场一直是引擎，残余便被计为共享的智慧。[不预测是没有觉察的预测](../not-predicting-is-predicting-without-awareness/)在方法的情形里追溯了同一次退场：拒绝预测仍是一次预测，落下的只是对选择仍在继续的觉察，清仓的小屋与通到路边的光纤被记作现成的条件，而不是有人愿意为之犯错的预测。
 

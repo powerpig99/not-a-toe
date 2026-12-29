@@ -32,7 +32,7 @@ Through this ongoing convergence the broad middle of the adult population looks 
 
 ## 三、 能动性指向哪里 / 3. Where Agency Is Pointed
 
-汇入一个公共盆地，并不毁掉、耗尽或减少心智区分的能力。人生中一个已实现的位置，可以用作两种不同的东西：一种是发射台，当下的坐标只是下一次新区分投向敞开地平线的平台；另一种是被保存的参照与天花板，当下的坐标被抬成一条规定什么可以被区分的边界，如[封闭框定与选择权的缩减](../closed-framing-and-the-reduction-of-optionality/)所追溯，使选择权随之收缩。这是同一份能力的两个方向。
+汇入一个公共盆地，并不毁掉、耗尽或减少心智区分的能力。人生中一个已实现的位置，可以用作两种不同的东西：一种是发射台，当下的坐标只是下一次新区分投向敞开地平线的平台；另一种是被保存的参照与天花板，当下的坐标被抬成一道边界，心智在其下限制什么可以被区分，如[封闭框定与选择权的缩减](../closed-framing-and-the-reduction-of-optionality/)所追溯，使选择权随之收缩。这是同一份能力的两个方向。
 
 ```mermaid
 flowchart TD
@@ -61,7 +61,7 @@ flowchart TD
     style B2 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Converging into a common basin does not destroy, exhaust or diminish the Mind's capacity to distinguish. A realised position in life can serve as one of two things: a launchpad, where the present coordinate is only the platform from which the next fresh distinction is cast into the open horizon; or a preserved reference and ceiling, where the present coordinate is raised into a boundary that dictates what may be distinguished, contracting optionality as traced in [Closed Framing and the Reduction of Optionality](../closed-framing-and-the-reduction-of-optionality/). These are two directions of the same capacity.
+Converging into a common basin does not destroy, exhaust or diminish the Mind's capacity to distinguish. A realised position in life can serve as one of two things: a launchpad, where the present coordinate is only the platform from which the next fresh distinction is cast into the open horizon; or a preserved reference and ceiling, where the present coordinate is raised into a boundary under which the Mind restricts what may be distinguished, contracting optionality as traced in [Closed Framing and the Reduction of Optionality](../closed-framing-and-the-reduction-of-optionality/). These are two directions of the same capacity.
 
 ```mermaid
 flowchart TD
@@ -100,9 +100,9 @@ The felt sense of constraint is the inner drag of image lag, the friction of poi
 
 ## 四、 下一个尺度上的同一个谬误 / 4. The Same Fallacy at the Next Scale
 
-感叹童年自由丧失的那句格言，本身就在描述的尺度上，做出了上文在受约束的成年人身上所追溯的那次停顿。它看到变硬了的社会中段，拿这个中段谨慎、规范的表面，把这个总体的样子实体化成一条不变的人性规律：对约束的认识被宣布为元凶，失去的自由被宣布为成年的实质；一道滞后的统计痕迹被抬成本体的天花板，再以哲学的庄重说出来。被定义为没有约束的自由在第一步就否定了它自己，因为约束正是赋予选择以形状的基底，正如[约束基底与自由自否](../the-substrate-of-constraint-and-the-self-denial-of-freedom/)所展示的那样。
+借那句格言感叹童年自由的丧失，就在描述的尺度上做出了上文在受约束的成年人身上所追溯的那次停顿。说出这句格言的人看到变硬了的社会中段，拿这个中段谨慎、规范的表面，把这个总体的样子实体化成一条不变的人性规律：对约束的认识被宣布为元凶，失去的自由被宣布为成年的实质；一道滞后的统计痕迹被抬成本体的天花板，再以哲学的庄重说出来。被定义为没有约束的自由在第一步就否定了它自己，因为约束正是赋予选择以形状的基底，正如[约束基底与自由自否](../the-substrate-of-constraint-and-the-self-denial-of-freedom/)所展示的那样。
 
-The saying that laments the loss of childhood freedom itself performs, at the scale of description, the very pause traced above in the constrained adult. It sees the hardened social middle, takes that middle's cautious, normalised surface, and reifies the aggregate look into an unchanging law of human nature: the knowledge of constraint is declared the culprit, lost freedom is declared what adulthood is; a lagging statistical trace is raised into an ontological ceiling and then said with philosophical gravity. A freedom defined as the absence of constraint denies itself at the first step, since constraint is the substrate that gives choice its shape, as [The Substrate of Constraint and the Self-Denial of Freedom](../the-substrate-of-constraint-and-the-self-denial-of-freedom/) shows.
+Lamenting the loss of childhood freedom through that saying performs, at the scale of description, the very pause traced above in the constrained adult. The one who voices it sees the hardened social middle, takes that middle's cautious, normalised surface, and reifies the aggregate look into an unchanging law of human nature: the knowledge of constraint is declared the culprit, lost freedom is declared what adulthood is; a lagging statistical trace is raised into an ontological ceiling and then said with philosophical gravity. A freedom defined as the absence of constraint denies itself at the first step, since constraint is the substrate that gives choice its shape, as [The Substrate of Constraint and the Self-Denial of Freedom](../the-substrate-of-constraint-and-the-self-denial-of-freedom/) shows.
 
 这正是在受约束的成年人身上所追溯的同一个倒置。受约束的成年人，把一个已实现的局部界限当作世界的固定边界；说出格言的人，把一张已实现的社会快照当作人类心灵必然的轨迹。两处都是能动性交给了痕迹：一个人生停在过去的习惯上，一个哲学解释停在一个静态的总体样子上。受约束的成年人与这句格言，是落在两个尺度上的同一个错误。
 
@@ -110,9 +110,9 @@ This is the same inversion traced in the constrained adult. The constrained adul
 
 ## 五、 活的前沿这一不变量 / 5. The Invariant of the Living Edge
 
-在诗意的说法底下，发生的事要平实得多：一个小的起始展开，一个活的区分之所，接触环境摩擦所划出、痕迹随时间复利的离散步子，共享的制度参照与对照这些参照使中段聚集进公共盆地的相继选择，每当能动性指向已写下之物、而非投向下一次扩展时便会登记的内部拖累，以及一个照搬这一向后转向、把盆地的表面误认为生成引擎的描述。凡感到约束之处，都是能动性主动错配所带来的拖累；传统的解释，则是在语言里重演同一次错配。
+在诗意的说法底下，发生的事要平实得多：一个小的起始展开，一个活的区分之所，接触环境摩擦所划出、痕迹随时间复利的离散步子，共享的制度参照与对照这些参照使中段聚集进公共盆地的相继选择，每当能动性指向已写下之物、而非投向下一次扩展时便会登记的内部拖累，以及观察者把盆地的表面误认为生成引擎时，在描述里重复的同一次向后转向。凡感到约束之处，都是能动性主动错配所带来的拖累；说出传统的解释，则是在语言里重演同一次错配。
 
-Beneath the poetic phrasing, what happens is plainer: a small opening spread, a living locus of distinction, discrete steps drawn in contact with environmental friction whose traces compound over time, shared institutional references against which successive choices cluster the middle into common basins, the inner drag that registers whenever agency points at what is already written rather than into the next expansion, and a description that copies that backward turn by taking the basin's surface for the generating engine. Where constraint is felt, it is the drag of an active misallocation of agency; the traditional explanation re-enacts that misallocation in language.
+Beneath the poetic phrasing, what happens is plainer: a small opening spread, a living locus of distinction, discrete steps drawn in contact with environmental friction whose traces compound over time, shared institutional references against which successive choices cluster the middle into common basins, the inner drag that registers whenever agency points at what is already written rather than into the next expansion, and the same backward turn repeated in description when an observer takes the basin's surface for the generating engine. Where constraint is felt, it is the drag of an active misallocation of agency; voicing the traditional explanation re-enacts that misallocation in language.
 
 长大不是自由被没收，而是因果杠杆的累积。孩子有一块写得很少的寄存器，杠杆很小；成年人有大量累积的机器——就像[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的那座过往切分的外化存放处，过去的承诺作为可调用的结构坐落在那里，而非劫持主权的看守。这套机器成为自我施加的牢笼，还是一台创造的引擎，不由年龄、社会或时间的流逝决定，而由心智在当下的移动前沿上把能动性指向哪里决定。
 

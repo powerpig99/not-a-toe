@@ -26,9 +26,9 @@ All else equal, the faster bounded centers extend distinctions past settled grou
 
 ## 二、 反应性的不可持续性 / 2. The Unsustainability of Reactivity
 
-对变化的抵抗是反应性的或被动的：它依赖区分活动先行发生，才能将其登记为需要对抗的对象。没有先行的区分来动摇一道所持守的基线，便没有可抵抗之物。反应性因此无法引领进步，无法发起下一个构型，也无法在推进停止后仍独立延续。即便抵抗一时成功地将某道基线钉在原地，该基线依然只是早先进步留下的残余；固守之举本身，并未在昨日的切分之外创造出任何新的分化。
+对变化的抵抗是反应性的或被动的：它依赖区分活动先行发生，而后中心才能将该活动登记为需要对抗的对象。没有先行的区分来动摇一道所持守的基线，便没有可抵抗之物。反应性因此无法引领进步，无法发起下一个构型，也无法在推进停止后仍独立延续。即便抵抗一时成功地将某道基线钉在原地，该基线依然只是早先进步留下的残余；固守之举本身，并未在昨日的切分之外创造出任何新的分化。
 
-Resistance to change is reactive or passive: it depends on distinguishing activity having already occurred so that it can register that activity as an object requiring opposition. Without prior distinguishing unsettling a held baseline, there is nothing to resist. Reactivity therefore cannot lead progress, originate the next configuration, or sustain itself independently once advance stops. Even when resistance succeeds for a season in holding a baseline fixed, that baseline remains the residue of earlier progress; the act of holding creates no differentiation beyond yesterday's cut.
+Resistance to change is reactive or passive: it depends on distinguishing activity having already occurred before a center can register that activity as an object requiring opposition. Without prior distinguishing unsettling a held baseline, there is nothing to resist. Reactivity therefore cannot lead progress, originate the next configuration, or sustain itself independently once advance stops. Even when resistance succeeds for a season in holding a baseline fixed, that baseline remains the residue of earlier progress; the act of holding creates no differentiation beyond yesterday's cut.
 
 正是这一结构性依赖，无需诉诸任何必然的历史胜利，便足以解释为何抵抗即便得手，作为抵抗依然会消逝。若对立仅与速率耦合——即摩擦只由转型的瞬时速度所生成——叫停局部变化会立即熄灭抵抗，因为已不再有可供登记的差分。由规则、许可门槛、行会特许状或成文禁令筑成的制度化冻结，在局部扰动平息后虽不即刻归零，却仍会沿着两条分岔之一，终结自身作为“抵抗变化”的运作。在局域密封的视界内，视野中不再留有任何竞争性替代方案，主动防御便失去了鲜活的触发点：要么规则重新沉淀为静默、理所当然的基线惯例，参与者不再登记任何反事实可能；要么执行机构与已消失的革新脱钩，化为空转的残遗例程继续运转，只维系内部寻租，而非抵抗变化。相反，跨越开放边界时，正如[没有系统能被保持封闭](../no-system-can-be-kept-closed/)与[起作用的是信念](../what-works-is-the-belief/)所论证的，局部禁令从未能封住更广阔的场域：封印只约束将其当作地基的中心，不顺从的边缘则会绕道而行。当区域海上贸易绕开明代海禁，欧洲大陆汽车制造商超越受 1865 年“红旗”限速伴行冻结制约的英国，抑或行会之外的地区产出超越城镇手工业卡特尔时，阻断机构之所以仍作为抵抗而维持运作，其活跃度严格与别处继续的进步成比例——只要外部落差仍在，它便须如[限制是选择性的税](../restriction-is-a-selective-tax/)所追溯的那样不断付出攀升的边界巡防摩擦，直至被绕行并拆除。
 
@@ -43,7 +43,7 @@ flowchart TD
     subgraph S_Asym["非对称生成（唯一前提：不息的区分）"]
         direction TB
         A1["有界中心行动：离散区分越过先前残余延展容量"]
-        A2["基线受扰：免于重新渲染的保留图像将速率差登记为冲击"]
+        A2["基线受扰：中心把保留图像豁免于重新渲染，将速率差登记为冲击"]
         A3["反应性登记：抵抗随速率差缩放，自身不生成新切分"]
         A1 --> A2 --> A3
     end
@@ -84,7 +84,7 @@ flowchart TD
     subgraph S_Asym["Asymmetric Generation (Single Premise: Unceasing Distinguishing)"]
         direction TB
         A1["Bounded Centers Act: Discrete distinctions extend capacity past prior residue"]
-        A2["Baseline Disturbed: Retained images exempted from re-rendering register speed gap as shock"]
+        A2["Baseline Disturbed: Centers exempting retained images from re-rendering register speed gap as shock"]
         A3["Reactive Registration: Resistance scales with pace differential without authoring new cuts"]
         A1 --> A2 --> A3
     end
@@ -139,7 +139,7 @@ flowchart TD
     subgraph S_Edge["移动边缘上的遭遇"]
         direction TB
         E1["持续区分：活态边缘越过先前残余推进容量"]
-        E2["反应性摩擦：受保护基线按速率差成比例登记冲击"]
+        E2["反应性摩擦：保护基线的中心按速率差成比例登记冲击"]
         E1 --> E2
     end
     subgraph S_Future["克服之后的下一当下（无必然担保）"]
@@ -179,7 +179,7 @@ flowchart TD
     subgraph S_Edge["Encounter at the Moving Edge"]
         direction TB
         E1["Continued Distinguishing: Living edge pushes capacity past prior residue"]
-        E2["Reactive Friction: Protected baselines register shock proportional to pace differential"]
+        E2["Reactive Friction: Centers protecting baselines register shock proportional to pace differential"]
         E1 --> E2
     end
     subgraph S_Future["Next Present After Overcoming (No Inevitable Guarantee)"]
@@ -206,6 +206,6 @@ flowchart TD
     style F3 fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
-回到划出下一步的具体第一人称边缘，这一秩序重新锚定了保留基线的持守方式。中心不再把承袭的框架当作已完工的建筑加以捍卫，也不再把周遭摩擦当作自主对手与之交锋，而是将先前的技能、模型与制度习惯持作临时脚手架——正如[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[遗忘的脚手架](../the-scaffolding-we-forget/)所追溯的活态生长那样。保持稳固，待当下切分落地，便随边缘移动而重新渲染；保留基线借此收窄过剩形象滞后，从受防卫的纪念碑转化为可用的内部支撑。区分继续推进，反应性登记随速率差起伏，而每一个已实现的当下，都会重新成为供下一次区分迈步的可得材料。
+回到划出下一步的具体第一人称边缘，这一秩序重新锚定了保留基线的持守方式。中心不再把承袭的框架当作已完工的建筑加以捍卫，也不再把周遭摩擦当作自主对手与之交锋，而是将先前的技能、模型与制度习惯持作临时脚手架——正如[持续生长的脚手架](../the-scaffolding-that-keeps-growing/)与[遗忘的脚手架](../the-scaffolding-we-forget/)所追溯的活态生长那样。将保留基线稳住至当下切分落地，再随边缘移动予以重新渲染，由此收窄过剩形象滞后，使这道基线从受防卫的纪念碑转化为可用的内部支撑。区分继续推进，反应性登记随速率差起伏，而每一个已实现的当下，都会重新成为供下一次区分迈步的可得材料。
 
-At the concrete first-person edge drawing the next step, this order re-anchors how retained baselines are held. Instead of defending an inherited frame as finished architecture or fighting ambient friction as an autonomous rival, a center keeps its prior skills, models, and institutional habits as provisional scaffolding—the living growth traced in [The Scaffolding That Keeps Growing](../the-scaffolding-that-keeps-growing/) and [The Scaffolding We Forget](../the-scaffolding-we-forget/). Held steady long enough for the present cut to land, then re-rendered as the edge moves, the retained baseline narrows excess Image lag and shifts from defended monument into usable interior support. Distinguishing continues, reactive registration rises and falls with the pace differential, and every realized present becomes available again as material from which the next distinction steps off.
+At the concrete first-person edge drawing the next step, this order re-anchors how retained baselines are held. Instead of defending an inherited frame as finished architecture or fighting ambient friction as an autonomous rival, a center keeps its prior skills, models, and institutional habits as provisional scaffolding—the living growth traced in [The Scaffolding That Keeps Growing](../the-scaffolding-that-keeps-growing/) and [The Scaffolding We Forget](../the-scaffolding-we-forget/). Holding a retained baseline steady long enough for the present cut to land, then re-rendering it as the edge moves, narrows excess Image lag and shifts it from defended monument into usable interior support. Distinguishing continues, reactive registration rises and falls with the pace differential, and every realized present becomes available again as material from which the next distinction steps off.

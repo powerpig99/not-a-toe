@@ -70,9 +70,9 @@ The vocabulary of science is then worn as outer dress. Empirical measurements, c
 
 Moral hierarchy follows by structural necessity. As long as the open planetary field is scored against a closed accounting suite and every departure from the baseline is scored as residual shortfall, the steward's social necessity is continuously renewed. Reading each year of non-arrival against that scoreboard re-authorizes those claiming foresight against those who decline the package. That moral standing is not an accidental side effect; it is the social dividend yielded when wearing defensive dress blocks the re-tracing of foundational premises.
 
-这个打包既不代表活的方法，也不代表现实主义，它经由同一次认识论上的冻结同时偏离两者。它偏离方法，因为历史与物理证据的独立线索没有被保持得足够分明，好让经验接触去重新校准计分板。它偏离现实主义，因为一条被保存的未来轨迹与一份局部的碳账本，无法追踪行星持续生成的敞开余下部分。现实主义意味着在持续的接触之下，跨多根自主的轴登记现象——追踪自然强迫、生物圈响应，以及每当一个过时模型滞后时就能消解它的经验观测。作为方法来实践的经验科学，已经在这样做。持有道德化打包的人拒绝这种敞开，因为让轴保持敞开，就会让那张僵硬的计分板退役，而守护者的地位与制度经济都是围绕它组织起来的。
+这个打包既不代表活的方法，也不代表现实主义，它经由同一次认识论上的冻结同时偏离两者。它偏离方法，因为历史与物理证据的独立线索没有被保持得足够分明，使计分板无法在经验接触之下得到重新校准。它偏离现实主义，因为一条被保存的未来轨迹与一份局部的碳账本，无法追踪行星持续生成的敞开余下部分。现实主义意味着在持续的接触之下，跨多根自主的轴登记现象——追踪自然强迫、生物圈响应，以及每当过时模型滞后时可借以将其消解的经验观测。作为方法来实践的经验科学，已经在这样做。持有道德化打包的人拒绝这种敞开，因为让轴保持敞开，就会让那张僵硬的计分板退役，而守护者的地位与制度经济都是围绕它组织起来的。
 
-The package represents neither living method nor realism, departing from both through the same epistemological freeze. It departs from method because independent lines of historical and physical evidence are not kept distinct enough for empirical contact to recalibrate the scoreboard. It departs from realism because a preserved future trajectory and a partial carbon ledger cannot track the open remainder the planet continuously generates. Realism entails registering phenomena across multiple autonomous axes under ongoing contact—tracking natural forcings, biospheric responses, and empirical observations capable of dissolving an obsolete model whenever that model lags. Empirical science, practiced as method, already does this. Those holding the moralized package decline that openness, because keeping the axes open would retire the rigid scoreboard around which both the steward's standing and the institutional economy are organized.
+The package represents neither living method nor realism, departing from both through the same epistemological freeze. It departs from method because independent lines of historical and physical evidence are not kept distinct enough for the scoreboard to be recalibrated under empirical contact. It departs from realism because a preserved future trajectory and a partial carbon ledger cannot track the open remainder the planet continuously generates. Realism entails registering phenomena across multiple autonomous axes under ongoing contact—tracking natural forcings, biospheric responses, and empirical observations through which an obsolete model can be dissolved whenever that model lags. Empirical science, practiced as method, already does this. Those holding the moralized package decline that openness, because keeping the axes open would retire the rigid scoreboard around which both the steward's standing and the institutional economy are organized.
 
 ## 五、 解决方案的提供者以残余为食，而不以完成为食 / 5. Solution-Providers Feed on Residual, Not on Completion
 
@@ -110,7 +110,7 @@ Those staffing the solution ecosystem therefore do not sit outside cognitive and
 
 The same cognitive compression recurs wherever an open generative field is forced into a single governing object and subsequently narrated as if that object were the ultimate origin. In popular cosmological retellings, the observable universe is collapsed conceptually into a dimensionless point presented as the physical beginning, even though theoretical physics marks the mathematical singularity as the precise threshold where its own equations cease to apply. Similarly, climate physics quantifies forcings across many scales and names carbon dioxide the principal control knob among them; popular crisis narratives keep the knob and drop the field, so that industrial emissions become the sole governing cause and carbon accounting the mandatory story that must be told about the meaning of weather. In both cases, what circulates in public culture as settled fact is the collapsed coordinate system rather than the discipline's own awareness of its boundaries.
 
-[开放即一致](../openness-is-consistency/)从互补的视角阐明这份要求：不一致是对闭合的渴望或尝试——强迫一个有限的结构去为只会延续的东西奠基。作为问题的气候，正是那份对闭合的渴望，穿上了生存紧迫的衣裳。正如[超越投射](../beyond-the-projection/)所追溯的，任何显式的模型、规则手册或模拟，都是从活生生的感知那超高维之场中切出的下游低维投射；一旦被留在自身的条件化轨迹之内，投射引擎就会把反常包裹起来以维持表面的貌似合理，而受困于身份的人类中心则会把自己的推理历史与一幅被保留的自我形象熔接在一起，将外部的证伪当作生存威胁隔绝在外。把一套行星气候叙事物化为无处之境的视角，便把这两种闭合锁在了一起：它错把下游的感知投射当成活的心智那敞开的反馈回路，将镜片夹死在[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的虚假抵达之中，而不是让跨独立之轴的经验失配把信号传回边缘以重新渲染前提。那份紧迫作为持有这个心智模型的中心所经验到的认知负荷是真的。然而穿上这件外衣，并不会把投射出的形象变成地球的因果地图。
+[开放即一致](../openness-is-consistency/)从互补的视角阐明这份要求：不一致是对闭合的渴望或尝试——强迫一个有限的结构去为只会延续的东西奠基。作为问题的气候，是那份对闭合的渴望，穿上了生存紧迫的衣裳。正如[超越投射](../beyond-the-projection/)所追溯的，任何显式的模型、规则手册或模拟，都是从活生生的感知那超高维之场中切出的下游低维投射；一旦被留在自身的条件化轨迹之内，投射引擎就会把反常包裹起来以维持表面的貌似合理，而受困于身份的人类中心则会把自己的推理历史与一幅被保留的自我形象熔接在一起，将外部的证伪当作生存威胁隔绝在外。把一套行星气候叙事物化为无处之境的视角，便把这两种闭合锁在了一起：它错把下游的感知投射当成活的心智那敞开的反馈回路，将镜片夹死在[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的虚假抵达之中，而不是让边缘处的心智依据跨独立之轴的经验失配重新渲染前提。那份紧迫作为持有这个心智模型的中心所经验到的认知负荷是真的。然而穿上这件外衣，并不会把投射出的形象变成地球的因果地图。
 
 ```mermaid
 flowchart TD
@@ -118,7 +118,7 @@ flowchart TD
         direction TB
         O_Field["多轴经验接触：古气候、辐射强迫、生物圈与适应"]
         O_Proj["下游感知投射：有条件模型与碳指标被持为工具"]
-        O_ReRender["退后一步重新渲染：跨独立之轴的失配更新前提"]
+        O_ReRender["退后一步重新渲染：心智依据跨独立之轴的失配更新前提"]
         O_Field --> O_Proj --> O_ReRender
     end
     subgraph S_Closed["被物化的无处之境打包（冻结的感知持守）"]
@@ -140,7 +140,7 @@ flowchart TD
     style C_Loop fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-[Openness Is Consistency](../openness-is-consistency/) articulates this demand from a complementary vantage: inconsistency is the desire, or attempt, for closure—a finite structure forced to ground what only continues. Climate-as-problem is precisely that desire for closure dressed in the garment of existential urgency. As [Beyond the Projection](../beyond-the-projection/) traces, any explicit model, rulebook, or simulation is a downstream low-dimensional projection cut from the ultra-high-dimensional field of lived sensing; left inside its own conditioning trajectory, a projection engine wraps anomalies to preserve surface plausibility, while an identity-bound human center fuses its reasoning history with a retained self-image and walls off external invalidation as an existential threat. Reifying a planetary climate narrative as a view-from-nowhere locks both closures together: it mistakes a downstream perceptual projection for the living Mind's open feedback loop, clamping the lens shut in the false arrival traced in [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) rather than letting empirical misfits across independent axes return the signal to the edge to re-render the premise. That urgency is real as cognitive load experienced by centers holding that mental model. Yet wearing that dress does not turn the projected image into the earth's causal map.
+[Openness Is Consistency](../openness-is-consistency/) articulates this demand from a complementary vantage: inconsistency is the desire, or attempt, for closure—a finite structure forced to ground what only continues. Climate-as-problem is that desire for closure dressed in the garment of existential urgency. As [Beyond the Projection](../beyond-the-projection/) traces, any explicit model, rulebook, or simulation is a downstream low-dimensional projection cut from the ultra-high-dimensional field of lived sensing; left inside its own conditioning trajectory, a projection engine wraps anomalies to preserve surface plausibility, while an identity-bound human center fuses its reasoning history with a retained self-image and walls off external invalidation as an existential threat. Reifying a planetary climate narrative as a view-from-nowhere locks both closures together: it mistakes a downstream perceptual projection for the living Mind's open feedback loop, clamping the lens shut in the false arrival traced in [Clarity Isn't a State You Arrive At. It's the Movement Itself.](../clarity-isnt-a-state-you-arrive-at/) rather than letting the Mind at the edge re-render the premise from empirical misfits across independent axes. That urgency is real as cognitive load experienced by centers holding that mental model. Yet wearing that dress does not turn the projected image into the earth's causal map.
 
 ```mermaid
 flowchart TD
@@ -148,7 +148,7 @@ flowchart TD
         direction TB
         O_Field["Multi-Axis Empirical Contact: Paleoclimate, radiative forcing, biosphere, and adaptation"]
         O_Proj["Downstream Perceptual Projection: Conditional models and carbon metrics held as instruments"]
-        O_ReRender["Stepping Back to Re-Render: Misfits across independent axes update the premise"]
+        O_ReRender["Stepping Back to Re-Render: Mind updates the premise from misfits across independent axes"]
         O_Field --> O_Proj --> O_ReRender
     end
     subgraph S_Closed["Reified View-from-Nowhere Package (Frozen Perceptual Hold)"]

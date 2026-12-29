@@ -16,7 +16,7 @@ The most accurate language for capacity is action, yet it becomes visible only w
 
 That line landed on a widely circulated thread discussing the capture of Maduro and the decapitation strike on Iran's top leadership—two operations across two nights that rendered decades of multilateral procedure ornamental. The thread included photographs of European leaders mid-shock: von der Leyen, Macron, and the full institutional cast. Yet the line is not narrowly about foreign policy; foreign policy is simply the stage where the mechanism is most exposed.
 
-## 二、 投射坍缩：当语言熟练度冒充行动能力 / 2. Projection Collapse: When Linguistic Fluency Registers as Operative Capacity
+## 二、 投射坍缩：当语言熟练度登记为行动能力 / 2. Projection Collapse: When Linguistic Fluency Registers as Operative Capacity
 
 自我区分的活动正在发生——无因、不息。称之为心智：那位已然在途的观察者，其每一次行动都是一次区分。沿着这一活动，有两个彼此独立的维度在同时运转：**语言表达的熟练度**，负责在观察者之间排布共享的参照与描述；以及**实际操作的执行力**，负责以不可逆的步进（`+1`）改写场域，努力与接触摩擦则在下游登记。这两者都被投射到了同一个可观测的公共表象上——制度性的日常活动。无论底下有没有执行力，会议室同样坐得满满当当，联合声明同样按时发布，正式表决票同样庄重投下；至于会议桌底下究竟有没有任何实际可动用的力量，在有人出手之前是看不见的。
 
@@ -30,9 +30,9 @@ This is a **projection collapse**: two orthogonal axes—what you can describe a
 
 First, **the capable stop maintaining capacity**. If the language of power registers on the institutional scoreboard as the thing itself, attending to the language feels like attending to the capacity. You convene the summits, draft the frameworks, and issue the joint communiqués while the machinery underneath rusts—not because language actively corroded the machinery, but because fluency in description displaced the discipline of operation. Europe's diplomatic tradition is a sophisticated language for a capacity that has been hollowed out by the sophistication of the language itself: the description ate the described.
 
-第二重后果是**原本有能力的人向语言俯首听命**。这指的不是那个直接出手、当场展现能力的行动者，而是此前数十年的惯性：明明握有实际执行力的历届决策层，却越来越把“外交口径上的对齐”登记为能力本身。语言层宣称力量驻留在联盟里、在程序里、在多边共识里——于是握有能力且熟稔这套话语的行动者便选择了自我延宕：不是因为执行力已经消失，而是因为“被描述出来的对齐”被登记成了“所握有的力量”。自我怀疑不是从失败中溜进来的，而是从话语的流利中溜进来的：你明明*能够*行动，但受认可的话语体系规定“未经事先叙事的行动不具正当性”，于是你停下来等待语言去批准那件你的能力早已允许你去做的事。当制度性共识替代了与摩擦的直接接触时，委员会的共识地图正是[现实扭曲力场指认的是封闭的地图](../the-reality-distortion-field-names-the-closed-map/)所定位的那个自我封闭的回路。
+第二重后果是**原本有能力的人向语言俯首听命**。这指的不是那个直接出手、当场展现能力的行动者，而是此前数十年的惯性：明明握有实际执行力的历届决策层，却越来越把“外交口径上的对齐”登记为能力本身。在语言层里发声的人宣称力量驻留在联盟里、在程序里、在多边共识里——于是握有能力且熟稔这套话语的行动者便选择了自我延宕：不是因为执行力已经消失，而是因为“被描述出来的对齐”被登记成了“所握有的力量”。自我怀疑不是从失败中溜进来的，而是从话语的流利中溜进来的：你明明*能够*行动，但在受认可的话语体系下，未经事先叙事的行动被视作不具正当性，于是你等待言辞上的授权，才去做你的能力早已允许的事。当制度性共识替代了与摩擦的接触时，被当作领土持守的委员会共识地图，是[现实扭曲力场指认的是封闭的地图](../the-reality-distortion-field-names-the-closed-map/)所定位的那个封闭回路。
 
-Second, **the capable defer to the language**. This does not refer to the actor who moved, who demonstrated capacity directly, but to the decades preceding: administrations that held operative capacity yet increasingly registered diplomatic alignment as the capacity itself. The language layer insisted that power resides in coalition, in procedure, and in multilateral consensus, so the capable actor, fluent in that register, deferred—not because capacity had vanished, but because alignment-as-described registered as power-as-held. Self-doubt enters not through failure, but through fluency: you *can* move, yet the approved register insists that moving without prior narration is illegitimate, so you wait for the language to authorize what your capacity already permits. The committee's consensus map is the exact self-sealing loop that [The Reality Distortion Field Names the Closed Map](../the-reality-distortion-field-names-the-closed-map/) locates when institutional agreement substitutes for contact with friction.
+Second, **the capable defer to the language**. This does not refer to the actor who moved, who demonstrated capacity directly, but to the decades preceding: administrations that held operative capacity yet increasingly registered diplomatic alignment as the capacity itself. Those speaking inside the language layer insisted that power resides in coalition, in procedure, and in multilateral consensus, so the capable actor, fluent in that register, deferred—not because capacity had vanished, but because alignment-as-described registered as power-as-held. Self-doubt enters not through failure, but through fluency: you *can* move, yet under the approved register, moving without prior narration is treated as illegitimate, so you wait for verbal authorization before doing what your capacity already permits. The committee's consensus map, held as territory, is the closed loop that [The Reality Distortion Field Names the Closed Map](../the-reality-distortion-field-names-the-closed-map/) locates when institutional agreement substitutes for contact with friction.
 
 第三重后果是**没有能力的人在账面上登记为有能力**。只要在不具备底层执行力的情况下精通那套受认可的话语，替代便大功告成：议会全员落座、举手表决，就几周前早已尘埃落定的事件投票确立自己的官方立场。他们并不是在决定事情的结果，他们只是在商定一套共享的故事，好让政治账单在内部平摊下去。这场投票耗费了可观的制度带宽——起草的工时、计票的奔走与程序的分量——但它所做的，恰恰是替代那唯一一件本可以让这整场会议变得多余的事：早已先行出手。
 
@@ -45,7 +45,7 @@ flowchart TD
         Effects["三重下游扭曲：机器生锈、自我延宕、空心替代"]
         Axes ==> Observable --> Effects
     end
-    S_Collapse ==>|"行动者直接出手 (+1)：语言层发觉自己什么也没描述"| S_Move
+    S_Collapse ==>|"行动者直接出手 (+1)：语言层里的人发觉这套语言什么也没描述"| S_Move
     subgraph S_Move["【打破递归与账本归位】"]
         direction TB
         Responsibility["单边承担结构性责任，同时对结果无全盘控制"]
@@ -74,7 +74,7 @@ flowchart TD
         Effects["Three Distortions: Rusted Machinery, Self-Deferral, Hollow Substitution"]
         Axes ==> Observable --> Effects
     end
-    S_Collapse ==>|"An Actor Moves (+1): The Language Layer Finds It Described Nothing"| S_Move
+    S_Collapse ==>|"An Actor Moves (+1): Those Inside the Language Layer Find It Described Nothing"| S_Move
     subgraph S_Move["Breaking the Recursion & Restoring the Ledger"]
         direction TB
         Responsibility["Unilateral Structural Responsibility Without Total Control of Outcomes"]
@@ -102,13 +102,13 @@ Commentators on the thread argued endlessly over whether the strikes were "unila
 
 Full ownership of the act paired with non-total control over the outcome is not two claims in tension; it is the causal bedrock that remains when the narrative layer is stripped away. Because the first-person perspective and causality are two sides of the same coin, accountability for initiating an act cannot be diffused across a committee, while the trace that act leaves enters an open field shaped by every other actor's response.
 
-投射坍缩会以递归的方式运转：围绕“单边还是多边”展开的辩论，本身就是这一坍缩机制的现场运转——两个阵营在语言轴上捉对厮杀，而底下的执行轴却无人审视。那次行动奏效了吗？它改写战略约束了吗？这些问题在辩论里激不起半点水花，因为整座辩论框架就是用语言熟练度的坐标搭建起来的，而非用执行力的坐标搭建的。围绕那一步棋的辩论替代了对那一步棋本身的审视，就像地图在跟自己争吵，而脚下的领土早已移位。
+投射坍缩会以递归的方式运转：围绕“单边还是多边”展开的辩论，本身就是这一坍缩机制的现场运转——两个阵营在语言轴上捉对厮杀，而底下的执行轴却无人审视。那次行动奏效了吗？它改写战略约束了吗？这些问题在辩论里激不起半点水花，因为整座辩论框架就是用语言熟练度的坐标搭建起来的，而非用执行力的坐标搭建的。围绕那一步棋的辩论替代了对那一步棋本身的审视：两个阵营围着地图争吵，而脚下的领土早已移位。
 
-The projection collapse operates recursively: the debate over "unilateral versus multilateral" is itself the mechanism in motion, with two camps competing on the language axis while the operative axis goes unexamined. Was the action effective? Did it alter the strategic constraint? Those questions barely register in the debate because the frame is constructed from language-competence coordinates rather than operative ones. Debating the move substitutes for examining the move, as the map argues with itself while the territory has already shifted.
+The projection collapse operates recursively: the debate over "unilateral versus multilateral" is itself the mechanism in motion, with two camps competing on the language axis while the operative axis goes unexamined. Was the action effective? Did it alter the strategic constraint? Those questions barely register in the debate because the frame is constructed from language-competence coordinates rather than operative ones. Debating the move substitutes for examining the move, as the camps argue over the map while the territory has already shifted.
 
-这场递归在言辞内部没有出口：每一次试图用叙事去剖析这场坍缩，都会叠加上又一层叙事；每一个旨在诊断这种替代的概念框架，都会叠加上又一层语言。打破这一回路的，正是当初将它暴露出来的同一件事：有人直接出手移动，而语言层发觉自己刚才什么也没有描述。
+这场递归在言辞内部没有出口：每一次试图用叙事去剖析这场坍缩，都会叠加上又一层叙事；每一个旨在诊断这种替代的概念框架，都会叠加上又一层语言。打破这一回路的，是当初将它暴露出来的同一件事：有人直接出手移动，而语言层里的人发觉这套语言刚才什么也没有描述。
 
-This recursion has no internal verbal exit: every attempt to narrate the collapse adds another layer of narration, and every conceptual framework for diagnosing the substitution adds another layer of language. What breaks the loop is the same event that exposed it: someone moves, and the language layer discovers it was describing nothing.
+This recursion has no internal verbal exit: every attempt to narrate the collapse adds another layer of narration, and every conceptual framework for diagnosing the substitution adds another layer of language. What breaks the loop is the same event that exposed it: someone moves, and those inside the language layer discover it was describing nothing.
 
 ## 四、 拆开坐标轴之后的消解 / 4. Dissolution When the Axes Separate
 

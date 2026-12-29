@@ -1,12 +1,12 @@
 # 工时排名把充足度冻结成一张记分牌 / The Hours Ranking Freezes Adequacy as One Scoreboard
 
-*单一周工时轴，将最低工资、贫困线与福利收缩冻结为充足度排名。 / One weekly-hours axis freezes the wage floor, the poverty line, and benefit phase-out into one ranking of adequacy.*
+*把工资下限、贫困线与福利收缩压到一条每周工时轴上，便将三者冻结成一份充足度排名。 / Compressing the wage floor, the poverty line, and benefit phase-out onto one weekly-hours axis freezes them into one ranking of adequacy.*
 
 一份流传的 OECD 排名，算的是一个单身成年人在领取保障性福利、而福利随收入增加而收缩的情况下，按法定最低工资每周要工作多少小时，收入才能达到相对贫困线，即本国可支配收入中位数的一半。在转发最多的版本里，日本要 14 小时，大多数欧洲国家在 20 到 45 小时之间，美国要 80 小时。在这些衡量指标之下，美国的 80 是确切的：联邦最低工资低，相对贫困线高，福利又按收入审核、随收入收缩。这份排名之所以成了一道谜题，是因为这份残余被冻结成“福利不足”或“最低工资太低”，继而被拿来为两类做法辩护：要么扩大按收入审核的转移支付，而其随收入收缩的机制压制了多干工时的净所得；要么以法令抬高工资下限，它只有在假定雇佣延续的前提下才会压低图上印出的工时柱，同时却让生产率较低的劳动者被价格挤出图表之外。
 
 A circulated OECD ranking measures the weekly hours a single adult must work at the statutory minimum wage, starting from guaranteed benefits that are withdrawn as earnings rise, to reach a relative poverty line set at 50 percent of national median disposable income. In the version most often shared, Japan requires 14 hours, most European countries fall between 20 and 45, and the United States stands at 80. The 80 is exact under those instruments: a low federal floor, a high relative line, and means-tested withdrawal. The ranking becomes a puzzle when that residue is frozen as inadequate benefits or an insufficient floor, then used to justify either expanding means-tested transfers whose phase-outs suppress net gains from extra hours or raising a decreed wage floor that shrinks the printed bar only by assuming continued employment while pricing lower-productivity workers off the chart.
 
-## 一、 排名把三个指标压到一条工时轴上 / 1. The Ranking Compresses Three Instruments onto One Hours Axis
+## 一、 把三个指标压到一条工时轴上 / 1. Compressing Three Instruments onto One Hours Axis
 
 自我区分的活动在发生，无因，不息。称它为心智：那个已经在进行中的观察者，它的每一个动作都是一次区分。观察抓住的是结果。一根标着 80 的柱子，一根标着 14 的柱子，一行“摆脱贫困”的标题，都是作为结果被看到的。产生它们的指标，总比把它们冻结成各国充足度排名的目光早至少一步。
 
@@ -14,9 +14,9 @@ Self-distinguishing activity occurs, uncaused, unceasing. Call it the Mind: the 
 
 ![Weekly hours a single person receiving benefits must work at statutory minimum wage to reach 50 percent of national median disposable income, OECD countries as of 2022. Japan 14, United States 80.](figures/oecd-hours-statutory-minimum.jpg)
 
-这张图按一个每周工时数给各国排序。这个数字里装着三个彼此独立的指标。贫困线是相对的，取各国可支配收入中位数的一半，所以中位数越高，换算成金额的贫困线也越高。所用的工资是法定最低工资，它与中位数的距离各国相差很大。保障性福利已经算进起始收入，而福利随收入收缩的方式，决定了每多干一小时能留下多少净收入。把这三者压到一条工时轴上，等于把各自独立的东西硬塞进同一张记分牌，直到“所需工时”看起来像是一个社会的整体面貌，而不是这几个指标相互作用的结果。[拥有成本把滞后的平均值冻结为车辆属性](../ownership-cost-freezes-lagged-averages-as-vehicle-property/)讲的是同一种压缩，场景换成了买车养车：几条分开的成本渠道被压成一个数，直到这张记分牌反过来定义了对象。这里被定义的，是一个国家的充足度。
+这张图按一个每周工时数给各国排序。这个数字里装着三个彼此独立的指标。贫困线是相对的，取各国可支配收入中位数的一半，所以中位数越高，换算成金额的贫困线也越高。所用的工资是法定最低工资，它与中位数的距离各国相差很大。保障性福利已经算进起始收入，而福利随收入收缩的方式，决定了每多干一小时能留下多少净收入。把这三者压到一条工时轴上，等于把各自独立的东西硬塞进同一张记分牌，直到“所需工时”看起来像是一个社会的整体面貌，而不是这几个指标相互作用的结果。[拥有成本把滞后的平均值冻结为车辆属性](../ownership-cost-freezes-lagged-averages-as-vehicle-property/)讲的是同一种压缩，场景换成了买车养车：几条分开的成本渠道被压成一个数，直到这张记分牌被当作对象的定义。这里被定义的，是一个国家的充足度。
 
-The chart ranks countries by a single weekly-hours figure. Three independent instruments enter that figure. The poverty line is relative: 50 percent of each country’s median disposable income, so a higher median raises the threshold in money terms. The wage used is the statutory minimum, whose height relative to that median varies widely. Guaranteed benefits are already in the starting income, and their phase-out schedules determine how much of each additional hour remains as net. Compressing those three onto one hours axis forces independent distinctions onto a single scoreboard until “hours needed” reads as the total character of the society rather than as the interaction of the instruments. [Ownership Cost Freezes Lagged Averages as Vehicle Property](../ownership-cost-freezes-lagged-averages-as-vehicle-property/) is the same compression in the setting of car ownership: separate channels collapsed until one scoreboard authors the object. Here the object is national adequacy.
+The chart ranks countries by a single weekly-hours figure. Three independent instruments enter that figure. The poverty line is relative: 50 percent of each country’s median disposable income, so a higher median raises the threshold in money terms. The wage used is the statutory minimum, whose height relative to that median varies widely. Guaranteed benefits are already in the starting income, and their phase-out schedules determine how much of each additional hour remains as net. Compressing those three onto one hours axis forces independent distinctions onto a single scoreboard until “hours needed” reads as the total character of the society rather than as the interaction of the instruments. [Ownership Cost Freezes Lagged Averages as Vehicle Property](../ownership-cost-freezes-lagged-averages-as-vehicle-property/) is the same compression in the setting of car ownership: separate channels collapsed until one scoreboard is taken to define the object. Here the object is national adequacy.
 
 在这份排名里，“贫困”“最低工资”“福利”在不同国家指的不是同一样东西。相对贫困线随各国中位数伸缩，法定最低工资离中位数的远近各不相同，福利的底线和收缩速度也各有设计。工时数本身已经是对这些差异的一次冻结。一个国家的中位数越高、最低工资相对中位数越低，算出的工时就越多，而这个数字并没有衡量这些指标之外的任何短缺。
 
@@ -52,7 +52,7 @@ Once transfers are in place, their phase-out design leaves recipients with littl
 
 The trap is the structure of means-tested withdrawal under a low statutory floor and a high relative line. [The Misallocation of Cause in Wealth-Transfer Policies and Price Floors](../the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors/) is the adjacent face: the measured wage or payment installed as the variable to set by decree, with the relative signal that would have closed the gap suppressed. Here the measured hours are read the same way: a ranking taken as the gap the next decree should close. [When the Effect Authors the Frame](../when-the-effect-authors-the-frame/) is the same topology: a register is granted causal priority, and available responses reorganize around managing it. The register here is the hours bar.
 
-## 五、 记分牌催生下一轮转移支付 / 5. The Scoreboard Authors the Next Transfer
+## 五、 援引记分牌为下一轮转移支付辩护 / 5. Invoking the Scoreboard to Justify the Next Transfer
 
 这张图的流传，并不是为了把三条轴还原回来。它被拿来证明福利仍然不够，或者最低工资还得再提。在这种框架下，测得的症状，也就是所需的工时，成了以法令管理这张记分牌的理由：扩大按收入审核的转移支付，其随收入逐步退出的机制会加深福利收缩造成的缺口；或者抬高法定工资下限，它只有在假定雇佣延续的前提下才会压低图上印出的工时柱，同时却把生产率较低的劳动者挤出记分牌、推入零就业。还原这些指标的读法——比如更平缓的福利收缩、在职补助之间的协调、承认许多州的最低工资早已高于联邦标准——流传得较少；它们并不加强那个早已被偏好的方向。
 

@@ -8,9 +8,9 @@ Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: t
 
 ## 一、 把信号固化为阶段属性或词汇元凶 / 1. Freezing the Signal into Stage Property or Lexical Cause
 
-凡父母的控制随孩子能力增长而收窄之处，边界错配便随之消退；凡个人领域内寻常的边界试探被当作亟待压制的问题之处——正如[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)所追溯的，这一姿态将孩子的场域压缩为顺从、对抗或规避——每当青少年将精力对准执行者，对自由受威胁的感知便经由心理抗拒推动对抗，使冲突升级。跨文化与实验证据与这一次序相吻合：在区分正当权威（安全、道德）与个人领域、并随能力增长收窄控制的自主支持条件下，同样的发展轨迹产生的对抗要少得多。把症状当作固有属性，便短路了它原本可以提供的反馈，恰如[道德语言稀释自由复利的反馈](../moral-language-dilutes-the-feedback-that-scales-freedom/)与[强求善意的残暴与范畴反馈的因果遮蔽](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/)所追溯的那样——每当道德化标签取代结构性反馈，校准便告中断。这一抵触对双方而言本是信息：父母可以重新校准哪些边界不可谈判、并转向协商；青少年则可以尝试不那么极端的自我主张方式。将该阶段命名为天生叛逆，便冻结了这一信号。它提供了一套现成的解释，既为一方继续控制开脱，也为另一方继续对抗开脱，将冲突锁死在原地，而非容许双方相互调整。
+凡父母的控制随孩子能力增长而收窄之处，边界错配便随之消退；凡个人领域内寻常的边界试探被当作亟待压制的问题之处——正如[让解决者生长，而非解决孩子](../growing-the-solver-not-solving-the-child/)所追溯的，这一姿态将孩子的场域压缩为顺从、对抗或规避——每当青少年将精力对准执行者，对自由受威胁的感知便经由心理抗拒推动对抗，使冲突升级。跨文化与实验证据与这一次序相吻合：在父母区分正当权威（安全、道德）与个人领域、并随能力增长收窄控制的自主支持条件下，同样的发展轨迹产生的对抗要少得多。把症状当作固有属性，便短路了它原本可以提供的反馈，恰如[道德语言稀释自由复利的反馈](../moral-language-dilutes-the-feedback-that-scales-freedom/)与[强求善意的残暴与范畴反馈的因果遮蔽](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/)所追溯的那样——每当道德化标签取代结构性反馈，校准便告中断。这一抵触对双方而言本是信息：父母可以重新校准哪些边界不可谈判、并转向协商；青少年则可以尝试不那么极端的自我主张方式。将该阶段命名为天生叛逆，便冻结了这一信号。它提供了一套现成的解释：一方用它为继续控制开脱，另一方用它为继续对抗开脱，双方由此把冲突锁死在原地，而非相互调整。
 
-Where parental control narrows as competence grows, the boundary mismatch recedes; where ordinary boundary-testing in personal domains is treated as a problem to be suppressed—the stance [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/) traces as compressing the child's arena into compliance, opposition, or evasion—the perceived threat to freedom motivates opposition through psychological reactance whenever the adolescent directs energy against the enforcer, escalating the conflict. Cross-cultural and experimental evidence is consistent with this order, showing that the same developmental trajectory produces far less opposition under autonomy-supportive conditions that distinguish legitimate authority (safety, morality) from personal domains and that narrow control as competence grows. Treating the symptom as a property short-circuits the feedback it could provide, much as [Moral Language Dilutes the Feedback That Scales Freedom](../moral-language-dilutes-the-feedback-that-scales-freedom/) and [Compulsory Kindness and the Obscuration of Categorical Feedback](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/) trace whenever moralized labels replace structural feedback. The pushback is information for both parties: parents can recalibrate the boundaries they treat as non-negotiable and shift toward negotiation; adolescents can test less extreme forms of assertion. Naming the phase as intrinsically rebellious freezes this signal. It supplies a ready explanation that excuses continued control on one side and continued opposition on the other, locking the conflict in place rather than allowing mutual adjustment.
+Where parental control narrows as competence grows, the boundary mismatch recedes; where ordinary boundary-testing in personal domains is treated as a problem to be suppressed—the stance [Growing the Solver, Not Solving the Child](../growing-the-solver-not-solving-the-child/) traces as compressing the child's arena into compliance, opposition, or evasion—the perceived threat to freedom motivates opposition through psychological reactance whenever the adolescent directs energy against the enforcer, escalating the conflict. Cross-cultural and experimental evidence is consistent with this order, showing that the same developmental trajectory produces far less opposition under autonomy-supportive conditions where parents distinguish legitimate authority (safety, morality) from personal domains and narrow control as competence grows. Treating the symptom as a property short-circuits the feedback it could provide, much as [Moral Language Dilutes the Feedback That Scales Freedom](../moral-language-dilutes-the-feedback-that-scales-freedom/) and [Compulsory Kindness and the Obscuration of Categorical Feedback](../compulsory-kindness-and-the-obscuration-of-categorical-feedback/) trace whenever moralized labels replace structural feedback. The pushback is information for both parties: parents can recalibrate the boundaries they treat as non-negotiable and shift toward negotiation; adolescents can test less extreme forms of assertion. Naming the phase as intrinsically rebellious freezes this signal. It supplies a ready explanation that one side uses to excuse continued control and the other to excuse continued opposition, so both sides keep the conflict locked in place instead of adjusting to one another.
 
 当人们反过来把“叛逆期”这一词汇本身谴责为造成困境的恶意源头时，因果轴线上便发生了平行的固化。第一条轴线关乎如何解读孩子的抵触，在这条轴线上，两种做法有所不同：家长式的读法将抵触固化为与年龄绑定的缺陷，而对“叛逆期”一词的批判则将抵触登记为边界探寻（独立思考与初显的自我），并将这一位置归还给成长中的人。然而第二条轴线关乎把困境的原因安放在何处，在这条轴线上，将该词的发明或文化使用谴责为实施“精神阉割”的工具，做出的却是同样的外化：它把一件本可灵活取用的解释工具变成了固定的因果施动者，将实用记号误作自主运转的力量，正如[遗忘的脚手架](../the-scaffolding-we-forget/)、[目的性的评判与认知的缺省状态](../cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng/)与[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)所诊断的那样。在这两种情形下，重新协商自主边界的实际任务，都被一场关于“发育本质”或“词汇工具性”的争论所取代。
 
@@ -26,7 +26,7 @@ flowchart TD
     subgraph S_FreezeA["2. 固化甲：将症状实体化为阶段属性"]
         direction TB
         D1["把抵触读作年龄固有的“叛逆期”"]
-        E1["为继续控制与继续对抗同时开脱"]
+        E1["双方各为继续控制与继续对抗开脱"]
         D1 --> E1
     end
     subgraph S_FreezeB["3. 固化乙：将词汇谴责为致害元凶"]
@@ -70,7 +70,7 @@ flowchart TD
     subgraph S_FreezeA["2. Freeze A: Symptom Reified as Stage Property"]
         direction TB
         D1["Read Pushback as Intrinsic 'Rebellious Period' of Age"]
-        E1["Excuses Continued Control and Continued Opposition"]
+        E1["Both Sides Excuse Continued Control and Continued Opposition"]
         D1 --> E1
     end
     subgraph S_FreezeB["3. Freeze B: Word Condemned as Lexical Cause"]
@@ -106,7 +106,7 @@ flowchart TD
 
 What sustains both externalizations is a mechanism that holds in first-person range whenever a center protects a benevolent self-image. As established in [Evil as the Mind's Own Creation](../evil-as-the-minds-own-creation/), [Good and Evil Are the Two Sides of the Coin and the Cut](../good-and-evil-are-the-two-sides-of-the-coin-and-the-cut/), and [Externalized Virtue Becomes Its Opposite](../externalized-virtue-becomes-its-opposite/), the attachment to being seen as benevolent creates a practical requirement to cast resistance as malicious or defective. While that benevolent self-image—caring, enlightened, or protective—is held as something to protect, whatever opposes it registers as pathology or deliberate harm.
 
-把寻求自主框定为病态的发育阶段，让监护姿态得以将自身持守为忍受成长考验的耐心保护者。把词汇本身框定为精神阉割的工具，则让揭露姿态得以将自身持守为看穿虚假关爱的清醒捍卫者——而这两种姿态依然停留在[正交的拒绝](../the-orthogonal-refusal/)所追溯的同一条“顺从—抗拒”轴线上。在这一步上，每一种归因都通过把困境的源头移出仍可调整的互动之外，来维护自身的善意自我形象（[自尊的刚性外壳与隐性外部归因](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/)）。如[恶是投射出的抗拒](../evil-as-projected-resistance/)所追溯的那样，恶意并非在词汇、文化、父母或年龄阶段中被发现的；生成恶意的是解释行动本身：它把关系中的反馈信号固化为内在属性，或固化为蓄意害人的武器。
+采纳监护姿态的人把寻求自主框定为病态的发育阶段，借此持守“忍受成长考验的耐心保护者”这一自我形象。采纳揭露姿态的批判者把词汇本身框定为精神阉割的工具，借此持守“看穿虚假关爱的清醒捍卫者”这一自我形象——而这两种姿态依然停留在[正交的拒绝](../the-orthogonal-refusal/)所追溯的同一条“顺从—抗拒”轴线上。在这一步上，作出其中任一归因的心智，把困境的源头移出仍可调整的互动之外，以此维护自身的善意自我形象（[自尊的刚性外壳与隐性外部归因](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/)）。如[恶是投射出的抗拒](../evil-as-projected-resistance/)所追溯的那样，恶意并非在词汇、文化、父母或年龄阶段中被发现的；生成恶意的是解释行动本身：它把关系中的反馈信号固化为内在属性，或固化为蓄意害人的武器。
 
 ```mermaid
 flowchart TD
@@ -118,19 +118,19 @@ flowchart TD
     end
     subgraph S_Guardian["2. 监护者式外化"]
         direction TB
-        G1["将抵触归结为病态发育阶段"]
-        G2["维护自身作为忍受考验的耐心监护者形象"]
+        G1["监护者将抵触归结为病态发育阶段"]
+        G2["维护自身“忍受考验的耐心保护者”自我形象"]
         G1 --> G2
     end
     subgraph S_Unmasker["3. 揭露者式外化"]
         direction TB
-        U1["将“叛逆期”一词归结为精神阉割的武器"]
-        U2["维护自身作为揭穿虚假关爱的清醒批判者形象"]
+        U1["批判者将“叛逆期”一词归结为精神阉割的武器"]
+        U2["维护自身“揭穿虚假关爱的清醒捍卫者”自我形象"]
         U1 --> U2
     end
     subgraph S_Collapse["4. 因果轴线上的共同外化"]
         direction TB
-        X["两者皆将原因移出可调整的互动之外"]
+        X["双方皆将原因移出可调整的互动之外"]
     end
     subgraph S_Return["5. 走出外化轴线"]
         direction TB
@@ -156,7 +156,7 @@ flowchart TD
     style Y fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-Framing autonomy-seeking as a pathological stage lets the guardian stance hold itself as a patient protector enduring a developmental trial. Framing the word itself as an instrument of spiritual castration lets the unmasking stance hold itself as the enlightened defender who sees through false care—while both stances remain on the same compliance-versus-resistance axis traced in [The Orthogonal Refusal](../the-orthogonal-refusal/). At that step, each attribution protects a benevolent self-image ([The Rigid Shell of Self-Esteem and Hidden External Attribution](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/)) by relocating the source of difficulty outside the interaction that could still be adjusted. As [Evil as Projected Resistance](../evil-as-projected-resistance/) traces, the malice is not discovered in the word, the culture, the parent, or the stage; it is generated by the interpretive act that freezes a relational feedback signal into an intrinsic property or a deliberate weapon of harm.
+By framing autonomy-seeking as a pathological stage, the person adopting the guardian stance holds a self-image as a patient protector enduring a developmental trial. By framing the word itself as an instrument of spiritual castration, the critic adopting the unmasking stance holds a self-image as the enlightened defender who sees through false care—while both stances remain on the same compliance-versus-resistance axis traced in [The Orthogonal Refusal](../the-orthogonal-refusal/). At that step, the Mind making either attribution protects its benevolent self-image ([The Rigid Shell of Self-Esteem and Hidden External Attribution](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/)) by relocating the source of difficulty outside the interaction that could still be adjusted. As [Evil as Projected Resistance](../evil-as-projected-resistance/) traces, the malice is not discovered in the word, the culture, the parent, or the stage; it is generated by the interpretive act that freezes a relational feedback signal into an intrinsic property or a deliberate weapon of harm.
 
 ```mermaid
 flowchart TD
@@ -168,19 +168,19 @@ flowchart TD
     end
     subgraph S_Guardian["2. Guardian Externalization"]
         direction TB
-        G1["Casts Pushback as Pathological Developmental Stage"]
-        G2["Protects Self-Image as Patient Guardian Enduring Trial"]
+        G1["Guardian Casts Pushback as Pathological Developmental Stage"]
+        G2["Protects Own Self-Image as Patient Protector Enduring Trial"]
         G1 --> G2
     end
     subgraph S_Unmasker["3. Unmasker Externalization"]
         direction TB
-        U1["Casts the Word 'Rebellious Period' as Weapon of Spiritual Castration"]
-        U2["Protects Self-Image as Enlightened Critic Unmasking Care"]
+        U1["Critic Casts the Word 'Rebellious Period' as Weapon of Spiritual Castration"]
+        U2["Protects Own Self-Image as Enlightened Defender Unmasking Care"]
         U1 --> U2
     end
     subgraph S_Collapse["4. Shared Externalization on the Causal Axis"]
         direction TB
-        X["Both Relocate Cause Outside the Adjustable Interaction"]
+        X["Both Sides Relocate Cause Outside the Adjustable Interaction"]
     end
     subgraph S_Return["5. Stepping Off the Externalization Axis"]
         direction TB
@@ -208,6 +208,6 @@ flowchart TD
 
 ## 三、 回到对信号的第一人称读取 / 3. Returning to the First-Person Reading of the Signal
 
-当信号被固化为阶段属性或恶意词汇时，寻常的自主边界重议便化作了有待忍受的磨难或有待揭穿的敌人，再现了[一切伤害的根源](../the-source-of-all-harm/)与[道德语言作为投影](../moral-language-as-projection/)所追溯的动态。一个词本身并无恶意；令它产生后果的，是用它来为未调整的控制开脱、或将冲突归咎于词典的解释。把抵触称为“症状”，唯有在被持守为可修正的工具时才不会安放新的本质；倘若被当作固定的诊断，它便会像“叛逆期”一样把孩子病理化。当这个词由读取眼前摩擦的那一个第一人称持守为提示——无论是随能力增长收窄控制，还是校准主张边界的方式——而不是被当作从互动之上的席位替双方写好的剧本时，它便只是让当下的调整留在视野之中。
+当信号被固化为阶段属性或恶意词汇时，寻常的自主边界重议便化作了有待忍受的磨难或有待揭穿的敌人，再现了[一切伤害的根源](../the-source-of-all-harm/)与[道德语言作为投影](../moral-language-as-projection/)所追溯的动态。一个词本身并无恶意；当活生生的心智用它为未调整的控制开脱、或将冲突归咎于词典时，它便产生后果。把抵触称为“症状”，唯有在被持守为可修正的工具时才不会安放新的本质；将其当作固定的诊断，便与把“叛逆期”固化为内在阶段一样，会把孩子病理化。当读取眼前摩擦的那一个第一人称将这个词持守为提示——无论是随能力增长收窄控制，还是校准主张边界的方式——而非将它当作从互动之上的席位替双方写好的剧本时，当下的调整便留在视野之中。
 
-When the signal is frozen into either a stage property or a malicious word, ordinary autonomy renegotiation turns into a trial to be endured or an enemy to be unmasked, reproducing the dynamic traced in [The Source of All Harm](../the-source-of-all-harm/) and [Moral Language as Projection](../moral-language-as-projection/). A word has no malice of its own; it becomes consequential through the interpretation that uses it either to excuse unadjusted control or to blame the lexicon for the conflict. Calling the pushback a “symptom” installs no new essence only while it is held as a revisable instrument; taken as a fixed diagnosis, it would pathologize the child just as “rebellious period” does. Held as a cue by the one first person reading the friction in front of oneself, whether narrowing control as competence grows or calibrating how a boundary is asserted, rather than as a script for both parties from a seat above the interaction, the term simply keeps the live adjustment in view.
+When the signal is frozen into either a stage property or a malicious word, ordinary autonomy renegotiation turns into a trial to be endured or an enemy to be unmasked, reproducing the dynamic traced in [The Source of All Harm](../the-source-of-all-harm/) and [Moral Language as Projection](../moral-language-as-projection/). A word has no malice of its own; it becomes consequential when a living Mind uses it either to excuse unadjusted control or to blame the lexicon for the conflict. Calling the pushback a “symptom” installs no new essence only while it is held as a revisable instrument; taking it as a fixed diagnosis pathologizes the child just as freezing “rebellious period” into an intrinsic stage does. When the one first person reading the friction in front of oneself holds the term as a cue—whether narrowing control as competence grows or calibrating how a boundary is asserted—rather than as a script for both parties from a seat above the interaction, the live adjustment stays in view.

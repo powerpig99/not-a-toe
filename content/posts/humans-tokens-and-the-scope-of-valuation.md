@@ -8,11 +8,11 @@ The claim that humans are cheaper than software for the first time registers a r
 
 ## 一、 比较是局部的 / 1. The Comparison Is Local
 
-[“历史上第一次，人比软件更便宜”](https://x.com/gsivulka/status/2077070925154161101)这一广为流传的观察，是以叙事冲击的面目出现的。它记录了在当前的管理、提示词编写与规模化条件下，人类协作与 Token 生成这两项运作投入之间相对成本的转移。在产生这一比较的框架内部，这一说法在运作层面上言之成理：含糊的指令会让 Token 消耗在自指循环中成倍膨胀，而人的摩擦尽管缓慢，却能将误差传播控制在局部。
+[“历史上第一次，人比软件更便宜”](https://x.com/gsivulka/status/2077070925154161101)这一广为流传的观察，是以叙事冲击的面目出现的。它记录了在当前的管理、提示词编写与规模化条件下，人类协作与 Token 生成这两项运作投入之间相对成本的转移。在作出这一比较所依据的框架内部，这一说法在运作层面上言之成理：含糊的指令会让 Token 消耗在自指循环中成倍膨胀，而人的摩擦尽管缓慢，却能将误差传播控制在局部。
 
-The viral observation that ["for the first time in history, humans are cheaper than software"](https://x.com/gsivulka/status/2077070925154161101) is offered as a narrative shock. It registers a shift in relative cost between two operational inputs—human coordination and token generation—under present conditions of management, prompting, and scaling. Within the frame that produces this comparison, the claim can be defended on operational grounds: poorly specified instructions cause token spend to multiply through self-referential loops, while human friction, however slow, tends to contain error propagation locally.
+The viral observation that ["for the first time in history, humans are cheaper than software"](https://x.com/gsivulka/status/2077070925154161101) is offered as a narrative shock. It registers a shift in relative cost between two operational inputs—human coordination and token generation—under present conditions of management, prompting, and scaling. Within the frame under which this comparison is made, the claim can be defended on operational grounds: poorly specified instructions cause token spend to multiply through self-referential loops, while human friction, however slow, tends to contain error propagation locally.
 
-然而，这一比较预先假定了双方已经被转化为可通约的量。它把人与 Token 当作既有生产博弈内部的同类量项，而这场博弈的规则、产出与成功标准都被视为既定前提。该框架排除在外的，正是双方与这场博弈本身建立关系时的结构性差异。
+然而，这一比较预先假定了双方已经被转化为可通约的量。它把人与 Token 当作既有生产博弈内部的同类量项，而这场博弈的规则、产出与成功标准都被视为既定前提。留在该框架之外的，是双方与这场博弈本身建立关系时的结构性差异。
 
 The comparison, however, presupposes that both sides have already been rendered commensurable. It treats humans and tokens as quantities inside an existing production game whose rules, outputs, and success criteria are taken as given. What remains outside the frame is the structural difference in how each side relates to the game itself.
 
@@ -96,15 +96,15 @@ flowchart TD
 
 When valuation proceeds at the level of collective abstractions—"humans" as an aggregate labor input and "tokens" as aggregate inference cost—it erases the individual differences that matter most for any claim about worth. One person's output inside a narrowly defined role can be priced against token spend. That pricing exercise does not reach the capacity of that same person, under different attention or in another context, to withdraw from the role or redefine the criteria by which the role itself is judged.
 
-这种估值对潜能保持沉默，因为潜能正是超出对一个人的任何既定抽象的那部分。抹去个体差异而对“人”与“Token”作出的权宜排位，只展示出所选抽象层级能够看见的东西——以及它已经丢弃的东西。
+这种估值对潜能保持沉默，因为潜能是超出对一个人的任何既定抽象的那部分。抹去个体差异而对“人”与“Token”作出的权宜排位，只展示出在所选抽象层级上得以登记的东西——以及选择这一层级时已经丢弃的东西。
 
-The valuation remains silent on potentiality because potentiality is what exceeds any given abstraction of a person. A momentary ranking of "humans" against "tokens," with individual differences ignored, only shows what the chosen level of abstraction can see—and what it has already discarded.
+The valuation remains silent on potentiality because potentiality is what exceeds any given abstraction of a person. A momentary ranking of "humans" against "tokens," with individual differences ignored, only shows what registers at the chosen level of abstraction—and what choosing that level has already discarded.
 
 ## 五、 划定范围而非全盘拒斥 / 5. Scope, Not Rejection
 
-因此，这一经济学观察在其局部条件内并非谬误；它专属于将人与 Token 一并抽象为服务于固定目的的可替代单元。只要不实施上述还原，就无法将它拔高为关于人之价值的本体论断言。把这种还原当成整体，就是在当前博弈内部进行优化，同时却忽略了使新博弈成为可能的条件：人有能力将任何既有抽象——包括那本宣称人更便宜的账本——视为可选项。拿 Token 与人比价，错失了[Token 效率、模拟与无法弥合的间隙](../token-efficiency-emulation-and-the-unclosable-gap/)所揭示的任何模型都无法生发的切身利害。
+因此，这一经济学观察在其局部条件内并非谬误；它专属于将人与 Token 一并抽象为服务于固定目的的可替代单元。只要不实施上述还原，就无法将它拔高为关于人之价值的本体论断言。把这种还原当成整体，就是在当前博弈内部进行优化，同时却忽略了使新博弈成为可能的条件：人有能力将任何既有抽象——包括那本用来宣称人更便宜的账本——视为可选项。拿 Token 与人比价，错失了[Token 效率、模拟与无法弥合的间隙](../token-efficiency-emulation-and-the-unclosable-gap/)所揭示的任何模型都无法生发的切身利害。
 
-The economic observation is therefore not false within its local terms; it is specific to abstracting both humans and tokens into substitutable units for fixed ends. It cannot be promoted into an ontological statement about what humans are worth without performing the reduction traced above. To mistake the reduction for the whole is to optimize inside the current game while losing sight of the condition that makes new games possible: the human capacity to treat any existing abstraction—including the ledger that declares humans cheaper—as optional. Pricing tokens against people misses the stake [Token Efficiency, Emulation, and the Unclosable Gap](../token-efficiency-emulation-and-the-unclosable-gap/) shows no model can originate.
+The economic observation is therefore not false within its local terms; it is specific to abstracting both humans and tokens into substitutable units for fixed ends. It cannot be promoted into an ontological statement about what humans are worth without performing the reduction traced above. To mistake the reduction for the whole is to optimize inside the current game while losing sight of the condition that makes new games possible: the human capacity to treat any existing abstraction—including the ledger used to declare humans cheaper—as optional. Pricing tokens against people misses the stake [Token Efficiency, Emulation, and the Unclosable Gap](../token-efficiency-emulation-and-the-unclosable-gap/) shows no model can originate.
 
 在这一问题上保持澄明，并不要求拒斥成本核算或管理技术。它要求将每一层抽象的适用范围保持在视野之内，以免一项运作比率悄然演变为形而上学。Token 延展并加速已经被抽象出来的事物；而鲜活的心智生发出供 Token 随后去延展的那些抽象。
 

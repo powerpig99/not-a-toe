@@ -6,9 +6,9 @@
 
 Common framings of AI progress appear as pairs of mutually exclusive positions: frontier models grow cheaper or more expensive; the world is underinvested or overinvested in compute; the gap between frontier and open-source models shrinks or widens; AI destroys jobs or creates them; detection and regulation keep pace with generation or permanently lag; AGI and ASI are near or unreachable. These pairings are treated as debates.
 
-每一个配对都始于一次观察的划界：它把两个立场安放成已经给定的东西，再要求活动归入其中一方。同一些序列彼此独立的轴，被强行压到一个尺度上。登记为对立的，是随之而来的压缩。
+每一个配对都始于一次观察的划界：观察者把两个立场安放成已经给定的东西，再要求活动归入其中一方。同一些序列彼此独立的轴，被强行压到一个尺度上。登记为对立的，是随之而来的压缩。
 
-Each pairing begins with an observational cut that installs two positions as already given, then demands that the activity be assigned to one or the other. Independent axes of the same sequences are forced onto a single measure. What registers as opposition is the compression that follows.
+Each pairing begins with an observational cut: an observer installs two positions as already given, then demands that the activity be assigned to one or the other. Independent axes of the same sequences are forced onto a single measure. What registers as opposition is the compression that follows.
 
 ## 一、 配对被当作争论 / 1. The Pairings Are Treated as Debates
 
@@ -16,19 +16,19 @@ Each pairing begins with an observational cut that installs two positions as alr
 
 The cut does its work before any argument starts. Two poles are installed as the available positions, and the sequences are then required to occupy one of them. [The Question That Installs the War](../the-question-that-installs-the-war/) traces the same installing when the binary is enmity; here the binary is cheaper or dearer, under or over, shrink or widen, destroy or create, keep pace or lag, near or unreachable. The talking-past that follows is interference from forced coordinates, not a contest the sequences themselves required.
 
-随后被称作争论的，是更进一步的持守：划界造出坐标，持守再把这些坐标当作整个场域。每一种看法在生成它的那个前提里本就成立，成立无需另行证明。去证明自己的看法，或证伪对方的看法，是把那个前提当成整个场域来持守。剩下的那一步，是离开这份持守，去看到更多。一场以“正确”为运作参照的交流，已经闭合：此后进得来的，只有确认或可供攻击的靶面。如果要点是证明自己正确，这场交流就没有更多用处了。[解释为何失效](../why-explanation-fails/)追的是同一种冻结：视野的扩展被读成更多需要赢过的表面。
+随后被称作争论的，是更进一步的持守：坐标在划界中被画出，持守它们的观察者把这些坐标当作整个场域。每一种看法在自身的前提里本就成立，成立无需另行证明。去证明自己的看法，或证伪对方的看法，是把那个前提当成整个场域来持守。剩下的那一步，是离开这份持守，去看到更多。一场以“正确”为运作参照的交流，已经闭合：此后进得来的，只有确认或可供攻击的靶面。如果要点是证明自己正确，这场交流就没有更多用处了。[解释为何失效](../why-explanation-fails/)追的是同一种冻结：视野的扩展被读成更多需要赢过的表面。
 
-What then gets called debate is a further hold: the cut creates the coordinates, and the hold then treats those coordinates as the whole field. Each take is already valid within the premise that generated it, and validity does not need to be established. Proving the take, or disproving the other, is holding that premise as the whole field. The remaining act is leaving the hold to see more. An exchange whose operating reference is being right has already closed: nothing further can enter except as confirmation or as surface to attack. If the point is to prove oneself right, the exchange has no further use. [Why Explanation Fails](../why-explanation-fails/) traces the same freeze when expansion is read as more surface to win against.
+What then gets called debate is a further hold: coordinates are drawn in the cut, and the observer holding them treats those coordinates as the whole field. Each take is already valid within its premise, and validity does not need to be established. Proving the take, or disproving the other, is holding that premise as the whole field. The remaining act is leaving the hold to see more. An exchange whose operating reference is being right has already closed: nothing further can enter except as confirmation or as surface to attack. If the point is to prove oneself right, the exchange has no further use. [Why Explanation Fails](../why-explanation-fails/) traces the same freeze when expansion is read as more surface to win against.
 
-## 二、 更便宜与更贵先选一段，再选一个单位 / 2. Cheaper and More Expensive Select a Segment, Then a Unit
+## 二、 更便宜与更贵取决于先选一段、再选一个单位 / 2. Cheaper and More Expensive Depend on Selecting a Segment, Then a Unit
 
-前沿模型的价格轨迹在多个尺度上同时移动。推理成本下降，而推进前沿的下一次训练的边际成本可以上升。偏重推理这一段的读法登记为“更便宜”，偏重前沿训练那一段的读法登记为“更贵”。
+前沿模型的价格轨迹在多个尺度上同时移动。推理成本下降，而推进前沿的下一次训练的边际成本可以上升。偏重推理这一段的观察者登记的是“更便宜”，偏重前沿训练那一段的观察者登记的是“更贵”。
 
-Price trajectories of frontier models move on several scales at once. Inference costs fall while the marginal cost of the next training run that advances the frontier can rise. A reading that privileges the inference segment registers "cheaper"; a reading that privileges the frontier-training segment registers "more expensive."
+Price trajectories of frontier models move on several scales at once. Inference costs fall while the marginal cost of the next training run that advances the frontier can rise. An observer who privileges the inference segment registers "cheaper"; one who privileges the frontier-training segment registers "more expensive."
 
-同样的划界在推理内部重复。单位成本可以下降而总支出上升，因为更便宜的单位把可触及的市场扩大了相近的倍数：采用增加，用量增加，即使单个词元或单次调用的价格下降，推理的总支出仍可增加。偏重单价的读法登记为“更便宜”，偏重总支出的读法登记为“更贵”。两种移动都在同一个序列里；二元只在先选定一段、再选定一个计量单位当作整体之后才出现。
+同样的划界在推理内部重复。单位成本可以下降而总支出上升，因为更便宜的单位把可触及的市场扩大了相近的倍数：采用增加，用量增加，即使单个词元或单次调用的价格下降，推理的总支出仍可增加。偏重单价的观察者登记的是“更便宜”，偏重总支出的观察者登记的是“更贵”。两种移动都在同一个序列里；二元只在先选定一段、再选定一个计量单位当作整体之后才出现。
 
-The same cut repeats inside inference. Unit cost can drop while total spend rises, because the cheaper unit expands the addressable market by a similar factor: adoption rises, volume rises, and aggregate inference spending can increase even as the price of a token or a call falls. A reading that privileges unit price registers "cheaper"; a reading that privileges total spend registers "more expensive." Both movements are in the same sequence. The binary appears only after one segment, and then one unit of account, has been selected as the whole.
+The same cut repeats inside inference. Unit cost can drop while total spend rises, because the cheaper unit expands the addressable market by a similar factor: adoption rises, volume rises, and aggregate inference spending can increase even as the price of a token or a call falls. An observer who privileges unit price registers "cheaper"; one who privileges total spend registers "more expensive." Both movements are in the same sequence. The binary appears only after one segment, and then one unit of account, has been selected as the whole.
 
 ## 三、 投资不足与过度是对同一股资金的两种读法 / 3. Under- and Over-Investment Are Two Readings of One Flow
 
@@ -46,9 +46,9 @@ The same cut repeats in how an organization is related to the use. Where AI is h
 
 The distance between frontier and open-source systems is multidimensional: latency, reliability under distribution shift, specialized capability, cost structure, surface for governance. Movement on any one dimension can occur while others stay stable or reverse. Treating the distance as a single scalar that either shrinks or widens compresses those dimensions into one axis, and progress or regression on that scalar becomes the only legible claim.
 
-同样的划界在观察者所站的位置上重复。对自身视野已经落在前沿之后的观察者来说，原始的前沿与仍在追赶它的那些系统都落在地平线之外，两者登记为一样，差距看起来已经闭合。对一个跟得上原始前沿的观察者来说，差距一目了然。对一个把自己持为最前沿的观察者来说，其余所有人都登记为正在落后。缩小与扩大不是关于同一段距离的两个事实，而是同一种观看的三个站位，每一个都把自己的地平线当成了整个场域。
+同样的划界在观察者所站的位置上重复。对自身视野已经落在前沿之后的观察者来说，原始的前沿与仍在追赶它的那些系统都落在地平线之外，两者登记为一样，差距看起来已经闭合。对一个跟得上原始前沿的观察者来说，差距一目了然。对一个把自己持为最前沿的观察者来说，其余所有人都登记为正在落后。缩小与扩大不是关于同一段距离的两个事实，而是同一种观看的三个站位，每个站位上的观察者都把自己的地平线当成了整个场域。
 
-The same cut repeats in where the observer stands. For an observer whose own horizon already lies behind the frontier, both the raw frontier and those still trying to catch it lie beyond the horizon; the two register as the same, and the gap appears closed. For an observer keeping up with the raw frontier, the gap is obvious. For an observer that holds itself as the forefront, everyone else registers as falling behind. Shrink and widen are not two facts about one distance; they are three standpoints of the same look, each treating its own horizon as the whole field.
+The same cut repeats in where the observer stands. For an observer whose own horizon already lies behind the frontier, both the raw frontier and those still trying to catch it lie beyond the horizon; the two register as the same, and the gap appears closed. For an observer keeping up with the raw frontier, the gap is obvious. For an observer that holds itself as the forefront, everyone else registers as falling behind. Shrink and widen are not two facts about one distance; they are three standpoints of the same look, with the observer at each treating its own horizon as the whole field.
 
 ## 五、 创造与位移被压到一个总量上 / 5. Creation and Displacement Are Forced onto One Aggregate
 
@@ -62,13 +62,13 @@ Creation is near given. What gets scored as displacement is commonly held as rep
 
 ## 六、 哪个领域的滞后被算作整体 / 6. Which Domain's Lag Counts as the Whole
 
-检测技术与监管回应，同生成方法一起演化，却在不同的时间尺度上、在不同的领域里。有些领域的滞后在缩小，另一些在扩大。说监管“跟得上”还是“永远追不上”，是在一种读法已经决定由哪个领域的滞后代表整体之后才形成的判断。
+检测技术与监管回应，同生成方法一起演化，却在不同的时间尺度上、在不同的领域里。有些领域的滞后在缩小，另一些在扩大。说监管“跟得上”还是“永远追不上”，是在观察者已经决定由哪个领域的滞后代表整体之后才形成的判断。
 
-Detection techniques and regulatory responses co-evolve with methods of generation on different timescales and in different domains. In some domains the lag narrows; in others it widens. The judgment that regulation "keeps pace" or "never catches up" is formed after a reading has already decided which domain's lag counts as the whole.
+Detection techniques and regulatory responses co-evolve with methods of generation on different timescales and in different domains. In some domains the lag narrows; in others it widens. The judgment that regulation "keeps pace" or "never catches up" is formed after an observer has already decided which domain's lag counts as the whole.
 
-这个配对预设了同时发生的预见。检测与监管在构成上就是滞后的：尚未被区分的东西无法被检测，尚未被区分的东西也无法被监管。这种滞后不是更好的工具能够补上的经验性不足，而是一次区分与它后来被登记之间的关系。未来是开放的，能力随着进一步的区分而推进，滞后并不限制这种推进。“跟得上”把滞后当作可以闭合的；“永远追不上”把同一个构成性的延迟当作工具的失败。两极都要求检测与政策原则上能够站在生成的那一步上。
+这个配对预设了同时发生的预见。检测与监管在构成上就是滞后的：尚未被区分的东西无法被检测，尚未被区分的东西也无法被监管。这种滞后不是更好的工具能够补上的经验性不足，而是一次区分与它后来被登记之间的关系。未来是开放的，能力随着进一步的区分而推进，滞后并不限制这种推进。说“跟得上”，是把滞后当作可以闭合的；说“永远追不上”，是把同一个构成性的延迟当作工具的失败。两极都依赖于检测与政策原则上能够站在生成的那一步上。
 
-The pairing presupposes contemporaneous foresight. Detection and regulation are lagged by construction: what has not been distinguished cannot be detected, and what has not been distinguished cannot be regulated. The lag is not an empirical shortfall that better instruments could close; it is the relation between a distinction and its later registration. The future is open, and capability progresses as further distinguishing; the lag does not limit that progress. "Keeps pace" treats the lag as closable; "never catches up" treats the same constitutive delay as a failure of the instruments. Both poles require that detection and policy could, in principle, stand on the generating step.
+The pairing presupposes contemporaneous foresight. Detection and regulation are lagged by construction: what has not been distinguished cannot be detected, and what has not been distinguished cannot be regulated. The lag is not an empirical shortfall that better instruments could close; it is the relation between a distinction and its later registration. The future is open, and capability progresses as further distinguishing; the lag does not limit that progress. Saying "keeps pace" treats the lag as closable; saying "never catches up" treats the same constitutive delay as a failure of the instruments. Both poles depend on detection and policy being able, in principle, to stand on the generating step.
 
 要求去检测、去监管他人，是在已经落在生成那一步之后的观看中运作——无论由进展速率落后的人提出，还是由前沿构建者为围护既有领先优势、对抗对手的轨迹，或放慢对着保留参照量出的变动而提出。试图约束正在移动的人，会把滞后本身变成运作的参照，尽管正如[限制是选择性的税](../restriction-is-a-selective-tax/)所追的，针对既定结果写下的规则只拖慢接受它的人，而边缘继续向前。[风险在于对监管本身的迷信](../the-risk-is-the-belief-in-oversight-itself/)追的是同一种冻结：把当前的监管前提持为开放过程仍可能画出之物的边界。
 
@@ -134,9 +134,9 @@ flowchart TD
 
 ## 八、 分歧是划界留下的印记 / 8. Variation Is the Signature of the Cut
 
-回答随年龄、职业、行业以及在话语中浸泡的时间而变化，这些分歧不是围绕某个正确立场的噪音，正是这一机制会留下的印记。不同的人在不同的承载负荷下、以不同宽度的保留图像，登记同一些序列，每个人都把自己的登记当作那个范畴性的立场。随后的各说各话，是彼此独立的区分被迫共用坐标时产生的干涉；而[观察中的智能与残余间隙](../intelligence-in-observation-and-the-residual-gap/)追的则是：不同观察者各异的登记，一旦不再被要求证明某一种读法为终局，如何相对当前持有的标准显露出残余间隙，并把它转化为下一个共享的测量参照。
+回答随年龄、职业、行业以及在话语中浸泡的时间而变化，这些分歧不是围绕某个正确立场的噪音，正是这一机制会留下的印记。不同的人在不同的承载负荷下、以不同宽度的保留图像，登记同一些序列，每个人都把自己的登记当作那个范畴性的立场。随后的各说各话，是彼此独立的区分被迫共用坐标时产生的干涉；而[观察中的智能与残余间隙](../intelligence-in-observation-and-the-residual-gap/)追的则是：登记各异的观察者，一旦不再被要求证明某一种读法为终局，如何相对当前持有的标准让残余间隙显露出来，并把它转化为下一个共享的测量参照。
 
-The variation in answers by age, occupation, industry and time spent inside the discourse is not noise around one correct position; it is the signature this mechanism leaves. Different individuals register the same sequences under different loads of capacity and with retained images of different widths, and each treats its registration as the categorical position. The talking-past that follows is the interference produced when independent distinctions are forced to share coordinates, whereas [Intelligence in Observation and the Residual Gap](../intelligence-in-observation-and-the-residual-gap/) traces how divergent observer registrations, once freed from the demand to prove one reading final, surface a residual gap relative to currently held standards and turn it into the next shared reference of measurement.
+The variation in answers by age, occupation, industry and time spent inside the discourse is not noise around one correct position; it is the signature this mechanism leaves. Different individuals register the same sequences under different loads of capacity and with retained images of different widths, and each treats its registration as the categorical position. The talking-past that follows is the interference produced when independent distinctions are forced to share coordinates, whereas [Intelligence in Observation and the Residual Gap](../intelligence-in-observation-and-the-residual-gap/) traces how observers with divergent registrations, once freed from the demand to prove one reading final, surface a residual gap relative to currently held standards and turn it into the next shared reference of measurement.
 
 ## 九、 二元本身就是那次选择 / 9. The Binaries Were the Choice
 

@@ -16,9 +16,9 @@ Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: t
 
 What keeps that stabilized relationship alive is a structural condition easy to overlook while it holds: it stabilizes with the option to leave. Neither partner is bound to return tomorrow by any force outside their own choosing. Because departure remains available, every return—listening past irritation, adjusting plans, sharing a household, staying curious through an ordinary week—carries live causal weight. Staying registers as an unforced act in the present rather than inertia or duty. That divide parallels the structural boundary [When Need Stops Being the Measure](../when-need-stops-being-the-measure/) draws between compulsory need and voluntary wanting: once compulsion is absent, association continues as each person's own next act rather than as a mandate imposed from outside.
 
-在义务封死这片空间之前，双方都不是在照料一个悬浮于两人之上的独立第三实体，这番物化已在[契约的因果倒置](../the-causal-inversion-of-partnership/)中得到剖析。两颗彼此独立的心智各自从鲜活边缘出发，持续选择对齐，纽带的强韧来自这份不受强迫的选择密度。敞开的离场选项不是有待更严密担保去修补的弱点，而是让留下仍能被读作爱的条件。
+在将纽带持作义务而封死这片空间之前，双方都不是在照料一个悬浮于两人之上的独立第三实体，这番物化已在[契约的因果倒置](../the-causal-inversion-of-partnership/)中得到剖析。两颗彼此独立的心智各自从鲜活边缘出发，持续选择对齐，纽带的强韧来自这份不受强迫的选择密度。敞开的离场选项不是有待更严密担保去修补的弱点，而是让留下仍能被读作爱的条件。
 
-Before obligation seals that space, neither partner is tending an autonomous third object hovering above them—the reification dissected in [The Causal Inversion of Partnership](../the-causal-inversion-of-partnership/). Two separate Minds keep choosing alignment from their own living edges, and the strength of the bond consists in the density of that uncompelled selection. Open exit is not a weakness waiting to be patched by tighter guarantees; it is the condition under which staying remains legible as love.
+Before holding the bond as an obligation seals that space, neither partner is tending an autonomous third object hovering above them—the reification dissected in [The Causal Inversion of Partnership](../the-causal-inversion-of-partnership/). Two separate Minds keep choosing alignment from their own living edges, and the strength of the bond consists in the density of that uncompelled selection. Open exit is not a weakness waiting to be patched by tighter guarantees; it is the condition under which staying remains legible as love.
 
 ## 二、 从稳定化的关系到被赋予因果效力的义务 / 2. From Stabilized Relationship to Obligation Granted Causal Power
 
@@ -40,9 +40,9 @@ Once that residue is read as holding causal power of its own, the direction of e
 
 When a stabilized relationship is held as an obligation rather than a choice, the option to leave closes inside the frame a partner inhabits—and where both hold that frame, each reinforces the closure for the other. Leaving no longer registers as an available human decision carrying tangible financial, legal, and emotional costs; it registers as breach of duty, betrayal, or structural collapse. Holding continuation as mandatory compresses the shared life into a fixed arena where each partner's options narrow to complying with the standing form or failing it. As [The Orthogonal Refusal](../the-orthogonal-refusal/) shows across shared arenas, even a two-dimensional plane of mutual cooperation collapses back to a single degree of freedom the instant walking away from the table is treated as impermissible.
 
-这道封闭将强韧翻转成了重负。互相依赖稀薄的泛泛之交，在规则收紧时阻力甚微；而在数年间由共居的家、日常作息、子女、财务与共同往事筑起的强韧纽带，将致密的相互杠杆织进了日常生活的每个角落。离场选项敞开时，这份密度登记为信任、支撑与共同触及的广度。一旦义务把门关死，同样这批环环相扣的联结，便成了彼此的锁链或囚笼：每一道共享的环扣，都化作迫使对方顺从静态外壳的又一处摩擦点。
+这道封闭将强韧翻转成了重负。互相依赖稀薄的泛泛之交，在规则收紧时阻力甚微；而在数年间由共居的家、日常作息、子女、财务与共同往事筑起的强韧纽带，将致密的相互杠杆织进了日常生活的每个角落。离场选项敞开时，这份密度登记为信任、支撑与共同触及的广度。一旦将纽带持作义务而把门关死，同样这批环环相扣的联结，便成了彼此的锁链或囚笼：每一道共享的环扣，都化作又一处摩擦点，用来迫使对方顺从静态外壳。
 
-That closure flips strength into weight. A casual bond with thin interdependence carries little resistance when rules tighten; a strong bond built across years of shared homes, routines, children, finances, and history weaves dense mutual leverage into every corner of daily life. While exit stays open, that density registers as trust, support, and shared reach. Once obligation closes the door, the same interlocking ties turn into a chain or prison for each other: every shared link becomes another point of friction enforcing compliance with the static shell.
+That closure flips strength into weight. A casual bond with thin interdependence carries little resistance when rules tighten; a strong bond built across years of shared homes, routines, children, finances, and history weaves dense mutual leverage into every corner of daily life. While exit stays open, that density registers as trust, support, and shared reach. Once holding the bond as an obligation closes the door, the same interlocking ties turn into a chain or prison for each other: every shared link becomes another point of friction used to enforce compliance with the static shell.
 
 关闭离场选项，会立刻引出两重后果。首先，留在关系之内变得令人窒息。当留下被当作义务而非选择时，同样那些日常举动——回家、调整日程、在漫长一天之后倾听对方、表达爱意——便失去了作为主动对齐的信号，转而对照一本常设的履责账本被逐项核验。双方开始紧盯对方是否仍在履行被指派的婚姻角色，不再去遇见眼前这个活生生的人。对于“对方正在成为谁”的好奇随之停滞——正如[对最亲近者好奇的中断](../the-suspension-of-curiosity-toward-those-closest/)所追溯的闭合——因为伴侣身上任何剧本之外的变化，都不再登记为值得迎面相遇的新鲜材料，而是登记为对既定索求的违约。婚姻中的窒息并非源于亲近本身，而是源于置身一片致密的共享空间，里面的选择已被重新归类为强制。
 
@@ -67,7 +67,7 @@ flowchart TD
     end
     subgraph S_Choice["稳定化的选择（保留敞开的离场选项）"]
         direction TB
-        C_Lev["作为杠杆的脚手架：形式结构协调现实事务，不主张因果效力"]
+        C_Lev["作为杠杆的脚手架：形式结构协调现实事务，不被赋予因果效力"]
         C_Stay["主动选择的延续：敞开的出口让留下仍可读作当下的第一人称选择"]
         C_Diff["纽带之内的分化：新轴线与变化在内部展开，无需击碎容器"]
         C_Lev --> C_Stay --> C_Diff
@@ -107,7 +107,7 @@ flowchart TD
     end
     subgraph S_Choice["Stabilized Choice (Open Exit Retained)"]
         direction TB
-        C_Lev["Scaffold as Leverage: Formal structure coordinates logistics without claiming causal power"]
+        C_Lev["Scaffold as Leverage: Formal structure coordinates logistics without being granted causal power"]
         C_Stay["Chosen Continuation: Open exit keeps staying legible as present first-person choice"]
         C_Diff["In-Bond Differentiation: New axes and changes unfold inside without shattering the vessel"]
         C_Lev --> C_Stay --> C_Diff
@@ -138,9 +138,9 @@ The saying that marriage is the tomb of love endures because it registers a recu
 
 The first account is romantic fatalism: the assumption that time, familiarity, bills, and household repetition inevitably wear away love until passion cools into deadened habit. Traced causally, shared domesticity and passing years do not act on the terrain of daily friction from outside; they register as the observed shape of that terrain as continuously formed by prior and ongoing choices—what demands effort, what becomes predictable, and how swiftly tradeoffs return—never as an independent engine extinguishing choice or curiosity. As [Individual Choices as the Only Causal Levers](../individual-choices-as-the-only-causal-levers/) establishes, surrounding conditions are the shape of that payoff terrain rather than a force acting upon it or authoring the next act. Two people carrying decades of mortgages, sick children, and ordinary chores can remain responsive and curious while continuation stays chosen; two people six months into a novel arrangement can feel trapped the week obligation replaces choice. Routine is the settled landscape of prior choices; closing the option to leave changes the topology.
 
-第二种说法滑向反制度的排斥：归咎于法律仪式、那纸证书或婚姻制度本身，仿佛省去书面手续就能保住爱意的鲜活。这一转向仍停留在同一道倒置的前提上——依然把因果效力赋予那层法律外壳，不再把它当作保障者，而是当作对立面。只要任何一方把未经形式化的纽带持作道德债务、沉没成本索求、愧疚账本，或是不许活人说出剧本之外下一句台词的冻结画像，拒绝结婚便会让囚笼原封不动地留存下来——这沿用的仍是[有条件的自由](../you-tiao-jian-de-zi-you/)所剖析的自我套锁语法。一段未婚关系无需任何法律签名就能把出口封死；而一段拥有共同财产、子女与誓言的合法婚姻，只要双方都不赋予形式结构支配任一方选择的因果权威，便依然敞开。
+第二种说法滑向反制度的排斥：归咎于法律仪式、那纸证书或婚姻制度本身，仿佛省去书面手续就能保住爱意的鲜活。这一转向仍停留在同一道倒置的前提上——依然把因果效力赋予那层法律外壳，不再把它当作保障者，而是当作对立面。只要任何一方把未经形式化的纽带持作道德债务、沉没成本索求、愧疚账本，或是用来禁止活人说出剧本之外下一句台词的冻结画像，拒绝结婚便会让囚笼原封不动地留存下来——这沿用的仍是[有条件的自由](../you-tiao-jian-de-zi-you/)所剖析的自我套锁语法。未婚伴侣无需任何法律签名就能把出口封死；而一段拥有共同财产、子女与誓言的合法婚姻，只要双方都不赋予形式结构支配任一方选择的因果权威，便依然敞开。
 
-The second account swings to anti-institutional rejection: blaming the legal ceremony, the certificate, or the institution of marriage itself, as though skipping the paperwork keeps love alive. That move stays on the same inverted premise—still attributing causal power to the legal shell, now as an adversary rather than a guarantor. Refusing to marry leaves the cage intact whenever either partner holds the unformalized bond as a moral debt, a sunk-cost claim, a guilt ledger, or a frozen portrait that forbids the living person an unscripted next line—the grammar of self-applied chains dissected in [Conditional Freedom](../you-tiao-jian-de-zi-you/). An unmarried relationship can seal exit without a single legal signature, and a legally married partnership with shared property, children, and vows stays open whenever neither person grants the formal structure causal authority over either partner's choosing.
+The second account swings to anti-institutional rejection: blaming the legal ceremony, the certificate, or the institution of marriage itself, as though skipping the paperwork keeps love alive. That move stays on the same inverted premise—still attributing causal power to the legal shell, now as an adversary rather than a guarantor. Refusing to marry leaves the cage intact whenever either partner holds the unformalized bond as a moral debt, a sunk-cost claim, a guilt ledger, or a frozen portrait used to forbid the living person an unscripted next line—the grammar of self-applied chains dissected in [Conditional Freedom](../you-tiao-jian-de-zi-you/). Unmarried partners can seal exit without a single legal signature, and a legally married partnership with shared property, children, and vows stays open whenever neither person grants the formal structure causal authority over either partner's choosing.
 
 因此，这句说法背后真正的边界，既不在合法婚姻与未婚同居之间，也不在恋爱初期与经年熟稔之间。它沿着一道切分展开：一段稳定化的关系，是继续被持作留有离场选项的自愿对齐，还是在形象滞后下硬化为一项义务、被当作对两个中心皆具因果效力的约束。
 
@@ -160,6 +160,6 @@ Holding the option to leave open is neither a threat nor a posture of detachment
 
 Once that Image lag is set down, two things shift together. Staying recovers its clarity as a present first-person choice: choosing to return, invest, and share a life while exit remains available restores warmth and care as uncompelled alignment rather than compliance with a standing mandate. At the same time, differentiation moves back inside the bond. Because neither center is sealed inside an immutable vessel, either person can evolve, test new ambitions, revise old assumptions, draw a clean boundary on a specific axis, or renegotiate shared routines without every difference registering as mutiny against the marriage. Where mutual resonance continues across those changes, the bond grows wider and deeper rather than calcifying; where resonance ends and reciprocal calibration closes, departure unfolds as a clean boundary rather than a rupture forced through a locked door.
 
-婚姻成为爱情的坟墓，不在于两个人把共同生活形式化，而在于把形式化误认作因果效力，由此关死出口、将选择变为义务。卸下这道形象滞后，婚姻便回到它寻常而高杠杆的位置：一套持久的社会与法律脚手架，由两个自由中心搭建、使用并持续重溯；在它维系的每一天里，延续依然是一次鲜活的选择。
+婚姻成为爱情的坟墓，不在于两个人把共同生活形式化，而在于他们把形式化误认作因果效力，由此关死出口、将选择变为义务。卸下这道形象滞后，婚姻便回到它寻常而高杠杆的位置：一套持久的社会与法律脚手架，由两个自由中心搭建、使用并持续重溯；在它维系的每一天里，延续依然是一次鲜活的选择。
 
-Marriage becomes the tomb of love not when two people formalize a shared life, but when formalization is mistaken for causal power that shuts the exit and turns choice into obligation. Stripped of that Image lag, marriage returns to its ordinary, high-leverage place: durable social and legal scaffolding built, used, and continuously re-traced by two free centers whose continuation remains, every day it holds, a living choice.
+Marriage becomes the tomb of love not when two people formalize a shared life, but when they mistake formalization for causal power, shutting the exit and turning choice into obligation. Stripped of that Image lag, marriage returns to its ordinary, high-leverage place: durable social and legal scaffolding built, used, and continuously re-traced by two free centers whose continuation remains, every day it holds, a living choice.

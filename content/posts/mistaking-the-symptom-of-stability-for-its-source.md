@@ -2,9 +2,9 @@
 
 *平静的表面是响应速度超过扰动时的残余，而非保持不动的产物。 / The calm surface is residue of response speed exceeding disturbance, not the product of holding still.*
 
-自我区分的活动发生——无因而生，永不停止。称它为心智：已经在进行中的观察者，其每一个行为都是一次区分。被登记为稳定的，是修正持续快于抵达扰动时所剩余的表面。秩序的显现是这一速度差的残余。把残余当作本源，便颠倒了序列：固定的安排被持守为产生平静之物，而实际生成它的带宽却未被检视。在包含人类中心的系统中，这一颠倒会进一步加厚，因为每个中心只登记自身的局部视野，而视野内通行的叙事会把可见的平静当作当前安排本身即是来源的证据。
+自我区分的活动发生——无因而生，永不停止。称它为心智：已经在进行中的观察者，其每一个行为都是一次区分。被登记为稳定的，是修正持续快于抵达扰动时所剩余的表面。秩序的显现是这一速度差的残余。把残余当作本源，便颠倒了序列：固定的安排被持守为产生平静之物，而实际生成它的带宽却未被检视。在包含人类中心的系统中，这一颠倒会进一步加厚，因为每个中心只登记自身的局部视野，并在视野内通行的叙事下，把可见的平静当作当前安排本身即是来源的证据。
 
-Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. What registers as stability is the surface that remains when correction continues faster than the disturbances that arrive. The appearance of order is residue of that speed differential. Treating the residue as the source reverses the sequence: the fixed arrangement is then held as what produces the calm, while the bandwidth that actually generates it is left unexamined. In systems that include human centers the reversal thickens, because each center registers only its local horizon and the prevailing story inside that horizon treats the visible calm as evidence that the current arrangements are themselves the source.
+Self-distinguishing activity occurs — uncaused, unceasing. Call it the Mind: the observer already underway, every act of which is a distinction. What registers as stability is the surface that remains when correction continues faster than the disturbances that arrive. The appearance of order is residue of that speed differential. Treating the residue as the source reverses the sequence: the fixed arrangement is then held as what produces the calm, while the bandwidth that actually generates it is left unexamined. In systems that include human centers the reversal thickens, because each center registers only its local horizon and, under the prevailing story inside that horizon, treats the visible calm as evidence that the current arrangements are themselves the source.
 
 ## 一、 显现是残余而非本源 / 1. Appearance Is Residue Rather Than Source
 
@@ -78,9 +78,9 @@ flowchart TD
     style I_Gap fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-凡是将固定、可检视的基础设施当作安全来源的地方，制度案例都会把这一倒置暴露出来。2026 年 11 月 13 日，美国联邦航空管理局（FAA）下达全国范围停飞令，致使出港航班中断近五个小时。起因是阿肯色州与得克萨斯州两处边缘站点例行执行铜线转光纤路由器割接时，向 L3Harris 科技公司旧版 FAA 电信基础设施（FTI）骨干网涌入每四至五秒 1,000 次的连接请求洪峰；这条骨干网依托老化的铜线与时分复用电路搭建，洪峰随之扰乱了 22 座航路交通管制中心里 17 座的无线电与雷达数据流，直到来自这两处站点的流量被阻断为止。在随后的交锋中，主管层一方面认可卫星链路的速度——这类链路已在阿拉斯加偏远站点经过测试并投入使用——另一方面仍为拒绝在更广空管范围内引入卫星带宽辩护，理由是面对辽阔空域与遍布各处的设施资产，“最好的办法是拥有一套基于地面的网络”。这种偏好将可检视的固定形式当作了安全的来源。只要扰动停留在电路仍能吸纳的故障隔离与恢复速度之内，地面网络便保持可用；一旦控制面风暴的扩散速度快过旧有分段机制的遏制能力，地面形态本身并不会生成额外的修正，它只标出先前的速度差业已丧失的那一点。维系运行连续性的，并非静态媒介标签——无论埋入地下的铜线，还是未加隔离的边缘终端——而是足以跑赢故障扩散速度的端到端故障隔离、故障转移与交换带宽。把熟悉的固定构型辩护为足够的安全保障，重演的正是[关闭选择权的代价](../the-price-of-closing-optionality/)所追溯的闭合：把未经检视的滞后记作审慎，直到抵达的负载亮出那张迟到的账单。
+凡是将固定、可检视的基础设施当作安全来源的地方，制度案例都会把这一倒置暴露出来。2026 年 11 月 13 日，美国联邦航空管理局（FAA）下达全国范围停飞令，致使出港航班中断近五个小时。起因是阿肯色州与得克萨斯州两处边缘站点例行执行铜线转光纤路由器割接时，向 L3Harris 科技公司旧版 FAA 电信基础设施（FTI）骨干网涌入每四至五秒 1,000 次的连接请求洪峰；这条骨干网依托老化的铜线与时分复用电路搭建，洪峰随之扰乱了 22 座航路交通管制中心里 17 座的无线电与雷达数据流，直到来自这两处站点的流量被阻断为止。在随后的交锋中，主管层一方面认可卫星链路的速度——这类链路已在阿拉斯加偏远站点经过测试并投入使用——另一方面仍为拒绝在更广空管范围内引入卫星带宽辩护，理由是面对辽阔空域与遍布各处的设施资产，“最好的办法是拥有一套基于地面的网络”。持守这种偏好，是将可检视的固定形式当作安全的来源。只要扰动停留在电路仍能吸纳的故障隔离与恢复速度之内，地面网络便保持可用；一旦控制面风暴的扩散速度快过旧有分段机制的遏制能力，地面形态本身并不会生成额外的修正，它只标出先前的速度差业已丧失的那一点。维系运行连续性的，并非静态媒介标签——无论埋入地下的铜线，还是未加隔离的边缘终端——而是足以跑赢故障扩散速度的端到端故障隔离、故障转移与交换带宽。把熟悉的固定构型辩护为足够的安全保障，重演的正是[关闭选择权的代价](../the-price-of-closing-optionality/)所追溯的闭合：把未经检视的滞后记作审慎，直到抵达的负载亮出那张迟到的账单。
 
-The institutional case exposes this reversal wherever a fixed, inspectable infrastructure is treated as the source of safety. On November 13, 2026, a nationwide Federal Aviation Administration ground stop halted departures for nearly five hours after routine copper-to-fiber router cutover work at two edge sites in Arkansas and Texas sent a flood of 1,000 connection attempts every four to five seconds across L3Harris Technologies' legacy FAA Telecommunications Infrastructure (FTI) backbone—built on aging copper and Time-Division Multiplexing circuits—disrupting radio and radar feeds across 17 of 22 en-route Air Route Traffic Control Centers until traffic from the two sites was blocked. In the exchange that followed, leadership acknowledged the speed of satellite links already tested and used at remote Alaska sites, yet defended declining broader air-traffic satellite bandwidth on the ground that, across a vast airspace with assets everywhere, *"the best method is to have a network that's based on the ground."* That preference treats an inspectable fixed form as the source of safety. A ground network remains usable for as long as disturbances stay inside the fault-isolation and recovery speed its circuits can still absorb; when a control-plane storm propagates faster than legacy segmentation can contain it, the terrestrial form generates no additional correction and only marks the point at which the prior speed differential has already been lost. What sustains operational continuity is not a static medium label—whether buried copper lines or unisolated edge terminals—but end-to-end fault isolation, failover, and switching bandwidth fast enough to outpace how quickly a fault spreads. Defending a familiar fixed configuration as sufficient safety repeats the closure traced in [The Price of Closing Optionality](../the-price-of-closing-optionality/), scoring unexamined lag as prudence until arriving load exposes the delayed bill.
+The institutional case exposes this reversal wherever a fixed, inspectable infrastructure is treated as the source of safety. On November 13, 2026, a nationwide Federal Aviation Administration ground stop halted departures for nearly five hours after routine copper-to-fiber router cutover work at two edge sites in Arkansas and Texas sent a flood of 1,000 connection attempts every four to five seconds across L3Harris Technologies' legacy FAA Telecommunications Infrastructure (FTI) backbone—built on aging copper and Time-Division Multiplexing circuits—disrupting radio and radar feeds across 17 of 22 en-route Air Route Traffic Control Centers until traffic from the two sites was blocked. In the exchange that followed, leadership acknowledged the speed of satellite links already tested and used at remote Alaska sites, yet defended declining broader air-traffic satellite bandwidth on the ground that, across a vast airspace with assets everywhere, *"the best method is to have a network that's based on the ground."* Holding that preference treats an inspectable fixed form as the source of safety. A ground network remains usable for as long as disturbances stay inside the fault-isolation and recovery speed its circuits can still absorb; when a control-plane storm propagates faster than legacy segmentation can contain it, the terrestrial form generates no additional correction and only marks the point at which the prior speed differential has already been lost. What sustains operational continuity is not a static medium label—whether buried copper lines or unisolated edge terminals—but end-to-end fault isolation, failover, and switching bandwidth fast enough to outpace how quickly a fault spreads. Defending a familiar fixed configuration as sufficient safety repeats the closure traced in [The Price of Closing Optionality](../the-price-of-closing-optionality/), scoring unexamined lag as prudence until arriving load exposes the delayed bill.
 
 活体生理学在表面静止与活跃响应带宽之间展现出同样的分野。健康的血压会随体位、睡眠、注意力与用力程度而迅速且大幅地摆动，健康的心跳同样在逐搏之间持续变动；被锁死、不再变动的输出反而是病态的标志——从钳闭在收窄高位区间的慢性高血压，到预示着严重衰竭的节拍器般恒定心率。在人类中心里，这种钳闭更越出了身体负荷之外：把受防卫的自我形象豁免于重新渲染，便会在身体安全的房间里把生理唤醒死死钳在开启状态，持续对抗一个单靠身体静止无从清除的符号性威胁。
 
@@ -88,11 +88,11 @@ Living physiology displays the same split between apparent stillness and active 
 
 ## 三、 人类系统中的局部视野与外部登记 / 3. Local Horizons in Human Systems and External Registration
 
-在非人类复杂系统中——无论是稳住静不稳定机体的自动驾驶仪、自动路由网络，还是调节心跳的自主节律——没有任何子系统会编织或捍卫一套理论，把平稳输出归功于某种冻结形式。一旦作动放慢或被钳制在抵达扰动之下，振荡与崩溃便会直接暴露出带宽缺口。由人类中心组成的系统，则叠加了一层额外的压缩。每个中心只登记抵达自身边界的那一片场域切片，重演着[技术变革的局部陷阱](../the-local-trap-of-technological-change/)所追溯的局部样本外推。在这片切片里，当前安排可以显现为这一中心之所以感到平静的必要条件。同一缓慢响应，在一处视角下登记为审慎，在另一处视角下却登记为滞后，因为两个中心各自对照着不同的被保留意象来衡量——正如[AI 争论中的观察划界](../the-observational-cut-in-ai-debates/)所剖析的那道观察切口，把同一条连续序列切成了针锋相对的范畴立场。通行的内部叙述因此倾向于把可见的平静当作安排正是来源的印证。
+在非人类复杂系统中——无论是稳住静不稳定机体的自动驾驶仪、自动路由网络，还是调节心跳的自主节律——没有任何子系统会编织或捍卫一套理论，把平稳输出归功于某种冻结形式。一旦作动放慢或被钳制在抵达扰动之下，振荡与崩溃便会直接暴露出带宽缺口。由人类中心组成的系统，则叠加了一层额外的压缩。每个中心只登记抵达自身边界的那一片场域切片，重演着[技术变革的局部陷阱](../the-local-trap-of-technological-change/)所追溯的局部样本外推。在这片切片里，当前安排可以显现为这一中心之所以感到平静的必要条件。同一缓慢响应，在一处视角下登记为审慎，在另一处视角下却登记为滞后，因为两个中心各自对照着不同的被保留意象来衡量——正如[AI 争论中的观察划界](../the-observational-cut-in-ai-debates/)所剖析的那道观察切口，把同一条连续序列切成了针锋相对的范畴立场。在通行的内部叙述下，可见的平静因此被当作这些安排是来源的印证。
 
-In a non-human complex system—an autopilot stabilizing an unstable airframe, an automated routing fabric, or an autonomic heartbeat—no subsystem authors or defends a theory crediting a frozen form for its smooth output. When actuation slows or clamps beneath arriving perturbations, oscillation and breakdown expose the bandwidth deficit directly. A system composed of human centers adds a further compression. Each center registers only the slice of the field that reaches its own boundary, repeating the local-sample generalization traced in [The Local Trap of Technological Change](../the-local-trap-of-technological-change/). Inside that slice the current arrangements can appear as the necessary condition of the calm the center experiences. The same slow response can register as prudence from one vantage and as lag from another, because the two centers are measuring against different retained images—the same observational cut that turns one continuous sequence into rival categorical positions in [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/). The prevailing internal account therefore tends to treat the visible calm as confirmation that the arrangements are the source.
+In a non-human complex system—an autopilot stabilizing an unstable airframe, an automated routing fabric, or an autonomic heartbeat—no subsystem authors or defends a theory crediting a frozen form for its smooth output. When actuation slows or clamps beneath arriving perturbations, oscillation and breakdown expose the bandwidth deficit directly. A system composed of human centers adds a further compression. Each center registers only the slice of the field that reaches its own boundary, repeating the local-sample generalization traced in [The Local Trap of Technological Change](../the-local-trap-of-technological-change/). Inside that slice the current arrangements can appear as the necessary condition of the calm the center experiences. The same slow response can register as prudence from one vantage and as lag from another, because the two centers are measuring against different retained images—the same observational cut that turns one continuous sequence into rival categorical positions in [The Observational Cut in AI Debates](../the-observational-cut-in-ai-debates/). Under the prevailing internal account, the visible calm is therefore treated as confirmation that the arrangements are the source.
 
-一个站在特定局部角色之外、同时认清自己仍身处更大因果活动之内的观察心智，可以将多片局部切片与修正发生的整体速率加以对照比较。这个心智并不占据无何有之乡的视角；它只是把更宽的一组痕迹持守得足够久，久到足以察觉共同叙事何时颠倒了残余与本源。正如[旁观者洞察的悖论](../the-paradoxical-nature-of-bystander-insights/)为一切抽离审视标出的边界那样，这一比较视角唯有被持守为暂时器具、而非冻结为凌驾于回路内行动者之上的外部宝座时，才保持诊断效力。这一颠倒并非靠用另一套内部叙述取代既有叙述来纠正。当参照沿着移动的边缘持续重新渲染以收窄过剩滞后，检验标准也转变为系统的修正速度是否依然超过它所面对的扰动速率——无论某处局部安排眼下看起来多么有序——这一颠倒便由此消解。
+一个站在特定局部角色之外、同时认清自己仍身处更大因果活动之内的观察心智，可以将多片局部切片与修正发生的整体速率加以对照比较。这个心智并不占据无何有之乡的视角；它只是把更宽的一组痕迹持守得足够久，久到足以察觉残余与本源何时在共同叙事中被颠倒。正如[旁观者洞察的悖论](../the-paradoxical-nature-of-bystander-insights/)为一切抽离审视标出的边界那样，这一比较视角唯有被持守为暂时器具、而非冻结为凌驾于回路内行动者之上的外部宝座时，才保持诊断效力。这一颠倒并非靠用另一套内部叙述取代既有叙述来纠正。当参照沿着移动的边缘持续重新渲染以收窄过剩滞后，检验标准也转变为系统的修正速度是否依然超过它所面对的扰动速率——无论某处局部安排眼下看起来多么有序——这一颠倒便由此消解。
 
 ```mermaid
 flowchart TD
@@ -100,7 +100,7 @@ flowchart TD
         direction TB
         L_A["局部席位甲：登记平静切片，将迟缓记作审慎"]
         L_B["局部席位乙：登记摩擦切片，将同一迟缓记作滞后"]
-        L_Story["通行内部叙述：援引可见平静，归功于固定形式"]
+        L_Story["通行内部叙述：可见平静被援引为固定形式之功"]
         L_A --> L_Story
         L_B -.->|"对照相冲突的被保留意象加以衡量"| L_Story
     end
@@ -108,7 +108,7 @@ flowchart TD
         direction TB
         O_Mind["局部角色之外的观察心智：仍处于更大因果活动之内"]
         O_Compare["跨切片比较：将多片局部切片对照整体修正速率权衡"]
-        O_Test["过剩滞后收窄：参照重新渲染，检验响应速度与扰动速率"]
+        O_Test["过剩滞后收窄：参照被重新渲染；响应速度对照扰动速率接受检验"]
         O_Mind --> O_Compare --> O_Test
     end
     L_A -.->|"局部痕迹"| O_Compare
@@ -124,7 +124,7 @@ flowchart TD
     style O_Test fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-An observing Mind standing outside a particular local role—while recognizing that it remains inside the larger causal activity—can compare multiple local slices against the overall rate at which corrections are occurring. That Mind does not occupy a view from nowhere; it simply holds a wider set of traces long enough to notice when the shared story has inverted residue and source. Just as [The Paradoxical Nature of Bystander Insights](../the-paradoxical-nature-of-bystander-insights/) marks the boundary of any detached look, that comparative vantage stays diagnostic only while held as a provisional instrument rather than frozen into an exterior throne over the actors inside the loop. The inversion is not corrected by replacing one internal account with another. It dissolves as the reference is continuously re-rendered with the moving edge to narrow excess lag, and the test becomes whether the system's correction speed still exceeds the rate of the disturbances it faces, regardless of how orderly any particular local arrangement currently looks.
+An observing Mind standing outside a particular local role—while recognizing that it remains inside the larger causal activity—can compare multiple local slices against the overall rate at which corrections are occurring. That Mind does not occupy a view from nowhere; it simply holds a wider set of traces long enough to notice when residue and source have been inverted in the shared story. Just as [The Paradoxical Nature of Bystander Insights](../the-paradoxical-nature-of-bystander-insights/) marks the boundary of any detached look, that comparative vantage stays diagnostic only while held as a provisional instrument rather than frozen into an exterior throne over the actors inside the loop. The inversion is not corrected by replacing one internal account with another. It dissolves as the reference is continuously re-rendered with the moving edge to narrow excess lag, and the test becomes whether the system's correction speed still exceeds the rate of the disturbances it faces, regardless of how orderly any particular local arrangement currently looks.
 
 ```mermaid
 flowchart TD
@@ -132,7 +132,7 @@ flowchart TD
         direction TB
         L_A["Local Seat A: Registers calm slice and scores slowness as prudence"]
         L_B["Local Seat B: Registers friction slice and scores same slowness as lag"]
-        L_Story["Prevailing Internal Account: Cites visible calm to credit fixed form"]
+        L_Story["Prevailing Internal Account: Visible calm cited to credit fixed form"]
         L_A --> L_Story
         L_B -.->|"Measured against rival retained image"| L_Story
     end
@@ -140,7 +140,7 @@ flowchart TD
         direction TB
         O_Mind["Observing Mind Outside Local Role: Remains inside wider causal activity"]
         O_Compare["Cross-Slice Comparison: Weighs multiple slices against overall correction rate"]
-        O_Test["Excess Lag Narrowed: Reference re-renders and tests response speed vs. disturbance"]
+        O_Test["Excess Lag Narrowed: Reference re-rendered; response speed tested vs. disturbance"]
         O_Mind --> O_Compare --> O_Test
     end
     L_A -.->|"Local trace"| O_Compare

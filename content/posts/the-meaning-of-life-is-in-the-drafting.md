@@ -2,9 +2,9 @@
 
 *意义生成于对原因的现场起草，若不回到纸面便会变薄 / Meaning is generated in the live drafting of causes and thins without return*
 
-人生的大部分场景最初都是作为后果被遭遇的：结局已经成形，随后才被解释、认领或否认。当注意力在原因尚在书写之际便栖居其中时，另一种维度便随之打开。向外审视能提供素材与视角；草稿之所以变薄，并非因为向外看，而是因为未曾回到纸面。意义不是留待人生终点揭晓的结论，而是起草与回归之间不息的节律。[当观察变成表演](../when-observation-becomes-performance/)追溯了当这一回归在格言警句的伪装下被绕过时会发生什么：关于他人的观察一旦被打包成便携的智慧，原本内在的转化便冻结成了供观众消费的展品。
+人生的大部分场景最初都是作为后果被遭遇的：结局已经成形，随后才被解释、认领或否认。当注意力在原因尚在书写之际便栖居其中时，另一种维度便随之打开。向外审视能提供素材与视角；草稿之所以变薄，并非因为向外看，而是因为未曾回到纸面。意义不是留待人生终点揭晓的结论，而是起草与回归之间不息的节律。[当观察变成表演](../when-observation-becomes-performance/)追溯了当这一回归在格言警句的伪装下被绕过时会发生什么：把关于他人的观察打包成便携的智慧，便将私下的转化冻结为面向观众的产品。
 
-Most of life is first encountered as consequence: outcomes already shaped, then explained, claimed, or denied. Another register opens when attention inhabits causes while they are still being written. Looking outward supplies material and perspective; the draft thins not from looking outward, but from failing to return to the page. Meaning is not a conclusion waiting at the end of a life. It is the ongoing rhythm of drafting and returning. [When Observation Becomes Performance](../when-observation-becomes-performance/) traces what happens when that return is bypassed under aphoristic costume: an observation about others packaged as portable wisdom freezes the private conversion into a product for an audience.
+Most of life is first encountered as consequence: outcomes already shaped, then explained, claimed, or denied. Another register opens when attention inhabits causes while they are still being written. Looking outward supplies material and perspective; the draft thins not from looking outward, but from failing to return to the page. Meaning is not a conclusion waiting at the end of a life. It is the ongoing rhythm of drafting and returning. [When Observation Becomes Performance](../when-observation-becomes-performance/) traces what happens when that return is bypassed under aphoristic costume: packaging an observation about others as portable wisdom freezes the private conversion into a product for an audience.
 
 ## 一、 事后之见 / 1. After the Fact
 
