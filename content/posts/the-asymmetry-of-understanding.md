@@ -22,9 +22,9 @@ To demand to be understood reverses that vector. Instead of acting as an explore
 
 ## 二、 维度压缩与投射的多重性 / 2. Dimensional Compression and the Multiplicity of Projections
 
-执着于“被理解”之所以滋生无穷的误读，并非源于善意的偶发缺失；正如[阴影与无限](../the-shadow-and-the-infinite/)所追溯的，这是将高维活动投射到低维表面时的结构性后果。没有任何两个中心占据同一个坐标原点。即便生物硬件相似，每一个中心的所在也由不可复刻的先前区分序列、容量上限与历史印记所塑形。因此，另一个人的接收坐标轴相对于自身总是倾斜的。
+执着于“被理解”之所以滋生无穷的误读，并非源于善意的偶发缺失；正如[阴影与无限](../the-shadow-and-the-infinite/)所追溯的，这是将高维活动投射到低维表面时的结构性后果。没有任何两个中心占据同一个坐标原点。即便具身高度一致，每一个中心的所在也由不可复刻的先前区分序列、容量上限与历史印记所塑形。因此，另一个人的接收坐标轴相对于自身总是倾斜的。
 
-That the obsession with being understood breeds endless misreading is not a contingent failure of goodwill; as [The Shadow and the Infinite](../the-shadow-and-the-infinite/) traces, it is the structural consequence of projecting a high-dimensional activity onto a lower-dimensional surface. No two centers occupy the same coordinate origin. Even where biological hardware is shared, each center's locus is shaped by an irreplicable sequence of prior distinctions, capacity limits, and historical imprints. The receiving coordinate axes of another person are therefore always tilted relative to one's own.
+That the obsession with being understood breeds endless misreading is not a contingent failure of goodwill; as [The Shadow and the Infinite](../the-shadow-and-the-infinite/) traces, it is the structural consequence of projecting a high-dimensional activity onto a lower-dimensional surface. No two centers occupy the same coordinate origin. Even where embodiment aligns closely, each center's locus is shaped by an irreplicable sequence of prior distinctions, capacity limits, and historical imprints. The receiving coordinate axes of another person are therefore always tilted relative to one's own.
 
 与此同时，鲜活的体验展开为一片开放、超高维的场域，其间离散区分持续不息，而中心之间的通道只容纳稀疏且高度压缩的痕迹——寥寥数语、一行文字或一个短暂的手势。从当下的第一人称场步入语言，会舍弃绝大多数正交自由度，犹如将连绵的山脉压平为低分辨率的剪影。正如[观察者的隐身与无损传递的妄念](../the-invisible-observer-and-the-delusion-of-lossless-transmission/)所确立的，这种损耗内嵌在每一次跨越不同所在的传递之中，而认清没有任何信号能够原封不动地抵达，恰恰是在两端护持清明的前提。
 
