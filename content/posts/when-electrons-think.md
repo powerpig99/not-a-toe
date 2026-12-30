@@ -2,9 +2,9 @@
 
 *光速是现实被渲染的速率，确定性是自由变量在慢速中沉淀的统计 / The speed of light as the rate at which reality is rendered, and determinism as free variables settled into slowness*
 
-质量是稳定下来的闭合关系，光是没有闭合的动态交织，光速是现实在第一人称中被渲染的速率。微观的不确定与第一人称的自由变量是同一件事的两面，一面留在描述里，一面活在抉择里。宏观的确定是数量极大的自由变量在慢速中沉淀出的统计秩序，物质与心智因此不必划分为两种实体，两者的分别登记在更新的节律与自由度上。
+质量是稳定下来的闭合关系，光是没有闭合的动态交织，光速是现实在第一人称中被渲染的速率。微观的不确定与第一人称的自由变量是同一件事的两面，一面留在描述里，一面活在抉择里。宏观的确定是数量极大的自由变量在慢速中沉淀出的统计秩序；更新的节律与自由度将慢速、高不变性、被遇见为物质的模式，与经验之内更活跃的痕迹区分开来，而心智留在这一范围的上游，而非作为第二种实体或一道更快的灰度与物质并列。
 
-Mass is a closed relationship that has stabilized, light is an open dynamic weave that never closes, and the speed of light is the rate at which reality is rendered in the first person. Microscopic indeterminacy and the first-person free variable are two faces of one thing, one left in the description and one lived in choosing. Macroscopic determinacy is the statistical order that an enormous number of free variables settle into at slow speed, so matter and Mind need not be divided into two substances, and what separates them registers in the cadence of renewal and the degrees of freedom.
+Mass is a closed relationship that has stabilized, light is an open dynamic weave that never closes, and the speed of light is the rate at which reality is rendered in the first person. Microscopic indeterminacy and the first-person free variable are two faces of one thing, one left in the description and one lived in choosing. Macroscopic determinacy is the statistical order that an enormous number of free variables settle into at slow speed; cadence of renewal and degrees of freedom separate slow, high-invariance patterns met as matter from livelier traces inside experience, while the Mind stays upstream of that range rather than sitting beside matter as a second substance or a faster shade.
 
 ## 一、 无质量的波与渲染的前沿 / 1. The Massless Wave and the Rendering Front
 
@@ -272,7 +272,7 @@ The determinacy of classical physics is census data of this kind at the macrosco
 
 One more point needs stating. This enormous number of free variables is not a stock handed out once at some beginning; it is an increment continually brought inside the horizon with every observation. Before contact, no prior frame holds a trajectory or prior cause that fixes an event crossing into the horizon; picturing a hidden history of causes already completed outside the present horizon projects a view from nowhere that no observation can reach. When such events cross the boundary and first shake hands with observation, they arrive not as settled causes unveiled past local ignorance, but as unfixed free variables (+1). The wavefunction is the mark this crossing leaves in the mathematics. Macroscopic determinacy is thus unlike a clock wound up long ago and steadily running down; it is a stabilizing process still under way, each step of observation taking in new free variables and weaving them into a steady order—an aggregate stability that the law of large numbers registers afterward.
 
-## 五、 物质与心智是节律上的分别 / 5. Matter and Mind as a Difference of Cadence
+## 五、 下游的慢速节律与上游的心智 / 5. Slow Cadence Downstream and the Upstream Mind
 
 解释宏观演进的不可逆时，物理学多半求助于热力学第二定律，把时间之箭系在熵的增加上。热力学是极有效的宏观账目，热机、化学反应与信息的代价都由它算清。
 
@@ -282,51 +282,67 @@ When explaining the irreversibility of macroscopic change, physics mostly turns 
 
 Its boundary is that it is a statistic downstream. Heat and entropy are macroscopic measures taken of structures that have already stabilized, as they exchange momentum. Placing the source of irreversibility in entropy reverses the order: time as experienced moves forward because every contact is an irreducible act that cannot be taken back (+1), and its statistical footprint in the sediment is recorded as an increase of entropy. Reckoning backward and forward along a dimension of time is a projection made conceptually from the present registration.
 
-由此，物质与心智之间不需要两种实体。皮尔士写过：“物质是衰竭的心智，根深蒂固的习惯成了物理定律。”物质是沉淀下来的关系，因果的交握重复到成了习惯，变化的节律慢到在一次又一次的登记里见不出差别，[物质是相对意识感知而稳定的关系](../matter-as-relationships-stabilized-relative-to-conscious-perception/)追溯了这一稳定过程。
+二元论的两种实体在此消解，却并非因为物质与心智分处同一连续体的慢速与快速两端。皮尔士写过：“物质是衰竭的心智，根深蒂固的习惯成了物理定律。”这句表述利落地抓住了下游的一面：物质是沉淀下来的关系，因果的交握重复到稳固成习惯，变化的节律慢到在一次又一次的登记里见不出差别，一如[物质是相对意识感知而稳定的关系](../matter-as-relationships-stabilized-relative-to-conscious-perception/)所追溯的。皮尔士这句口号到达边界之处，在于把生成性的心智也折回同一标尺，视作沉淀为物质之物中更快、更活跃的一道灰度。正如[连续体是先在的下游登记](../the-continuum-is-downstream-registration-of-the-prior/)所追溯的，心智——无因、不息的自我区分活动——先于节律与灰度的连续体，而非置身其中；慢速、高不变性的物理痕迹并非与活跃心智并列的减速心智，而是持久回返的阻力，心智借以在摩擦中认知自身的持续。
 
 ```mermaid
 flowchart TD
-    subgraph S_Cadence["从动作到沉淀"]
+    subgraph S_Prior["上游先在（从不作为对象被遇见）"]
         direction TB
-        Fresh["当下的抉择 +1：每一刻都在更新"]
+        Fresh["心智：当下的自我区分动作 +1，居于一切节律上游"]
+    end
+    subgraph S_Cadence["下游的节律连续体"]
+        direction TB
+        Fast["快速、随语境变化的痕迹：见于他人的举动或滞后的心理状态"]
         Habit["因果的交握重复为稳定的习惯"]
-        Matter["慢到见不出差别的关系：被遇见为物质"]
-        Entropy["下游的账目：统计足迹记为熵的增加"]
-        Fresh --> Habit
+        Matter["慢速、高不变性的沉淀：被遇见为物质"]
+        Entropy["下游的账目：统计足迹记为熵"]
         Habit --> Matter
         Matter --> Entropy
     end
-    style S_Cadence fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    Fresh ==>|"生成下游登记"| Fast
+    Fresh ==>|"生成反复的因果摩擦"| Habit
+    Matter ==>|"回返的阻力印证持续"| Fresh
+    style S_Prior fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style S_Cadence fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style Fresh fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style Fast fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style Habit fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style Matter fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style Entropy fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
-It follows that no two substances are needed between matter and mind. Peirce wrote: "matter is effete mind, inveterate habits becoming physical laws." Matter is relationship that has settled, causal handshakes repeated until they are habit, with a cadence of change so slow that registration after registration shows no difference, and [Matter as Relationships Stabilized Relative to Conscious Perception](../matter-as-relationships-stabilized-relative-to-conscious-perception/) traces that stabilization.
+Dualism's two substances dissolve here, yet not because matter and the Mind occupy slow and fast ends of one continuum. Peirce wrote: "matter is effete mind, inveterate habits becoming physical laws." That formula catches the downstream side cleanly: matter is relationship that has settled, causal handshakes repeated until they hold as habit, with a cadence of change so slow that registration after registration shows no difference, as [Matter as Relationships Stabilized Relative to Conscious Perception](../matter-as-relationships-stabilized-relative-to-conscious-perception/) traces. Where Peirce's slogan reaches its boundary is in folding the generating Mind onto that same scale as a faster, livelier shade of what settles into matter. As [The Continuum Is Downstream Registration of the Prior](../the-continuum-is-downstream-registration-of-the-prior/) traces, the Mind—the uncaused, unceasing activity of self-distinction—precedes the continuum of cadences and shades rather than sitting inside it; slow, high-invariance physical traces are not slowed-down mind sitting alongside active mind, but the durable returning resistance through which the Mind knows its own continuation across friction.
 
 ```mermaid
 flowchart TD
-    subgraph S_Cadence["From Act to Sediment"]
+    subgraph S_Prior["Upstream Prior (Never Met as an Object)"]
         direction TB
-        Fresh["The present choice +1: renewed at every moment"]
+        Fresh["The Mind: present self-distinguishing act +1, upstream of every cadence"]
+    end
+    subgraph S_Cadence["Downstream Continuum of Cadences"]
+        direction TB
+        Fast["Fast, context-sensitive traces: met in another person's conduct or lagging mental states"]
         Habit["Causal handshakes repeated into stable habit"]
-        Matter["Relationship too slow to show a difference: met as matter"]
-        Entropy["The ledger downstream: the statistical footprint recorded as entropy"]
-        Fresh --> Habit
+        Matter["Slow, high-invariance sediment: met as matter"]
+        Entropy["Downstream ledger: statistical footprint recorded as entropy"]
         Habit --> Matter
         Matter --> Entropy
     end
-    style S_Cadence fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    Fresh ==>|"Generates downstream registrations"| Fast
+    Fresh ==>|"Generates recurring causal friction"| Habit
+    Matter ==>|"Returning resistance confirms continuation"| Fresh
+    style S_Prior fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
+    style S_Cadence fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style Fresh fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style Fast fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
     style Habit fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style Matter fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style Entropy fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
 ```
 
-一块石头与一个活着的人，区别于是不在于一边是“死的物质”、另一边藏着“神秘的灵魂”，而在于更新的节律与自由度。活着的心智在每个当下作出新的抉择，因而被遇见为生动而不可预先算定。一块石头是数量极大的关系在漫长的时间里相互锁定之后的平衡，它按地质的尺度缓慢变化，因而被遇见为不动的东西。可以设想万物都是以不同速度思考的心智，而这仍是心智作出的一个概念，作出它的是所知的唯一一种心智，人的心智。从不被当作有生命的东西到被当作有意识的生命，隔着近乎无限的尺度差，这段距离从外部无从证明。意志与抉择属于活着的心智，石头并不因此而有了意愿，这里说的只是两者不必被划进两个互不相通的领域。
+在经验之内，一块石头与另一个活着的人于是登记各异，不在于一边是“死的物质”、另一边藏着“神秘的灵魂”，而在于两者被遇见的模式在更新的节律与自由度上有所不同。被遇见为生动而不可预先算定的，是另一个人正在展开的举动——一条快速、随语境变化的痕迹之流，循着自身第一人称的抉择以己度之，从中推知另一个在作抉择的中心——而从不是一颗被当作对象直接审视的观察心智。观察心智本身从不与石头并列浮现在自身场域之内：每一次向内审视捕捉到的都是一道滞后的心理痕迹（t − 1），而鲜活的观察动作仍领先在 +1。一块石头是数量极大的关系在漫长的时间里相互锁定之后的平衡，它按地质的尺度缓慢变化，因而被遇见为不动的东西。可以设想万物都是以不同速度思考的心智，而这仍是心智从上游作出的一个概念，作出它的是所知的唯一一种心智，人的心智。从不被当作有生命的东西到被当作有意识的生命，隔着近乎无限的尺度差，这段距离从外部无从证明。意志与抉择属于活着的心智，石头并不因此而有了意愿；石头与另一个人的举动都在下游登记于同一个开放的节律连续体之内，而登记它们的心智留在这一范围的上游，而非栖居于同物质并列的第二个领域，或其中更快的区段。
 
-A stone and a living person thus differ not in one side being "dead matter" and the other hiding a "mysterious soul," but in the cadence of renewal and the degrees of freedom. A living Mind makes a new choice in each present and is therefore met as vivid and not computable in advance. A stone is the equilibrium of an enormous number of relationships after they have locked together over a long time; it changes slowly on a geological scale and is therefore met as a thing that does not move. Everything can be imagined as a Mind thinking at a different speed, and that is still a concept made by a Mind, the only kind that is known, the human Mind. Between things not treated as living and the living things treated as conscious lies a nearly unlimited difference of scale, a distance that cannot be proven from outside. Will and choice belong to living Minds, and the stone does not thereby acquire a will; the point is only that the two need not be assigned to two realms with no passage between them.
+Inside experience, a stone and another living person thus register differently not because one side is "dead matter" and the other hides a "mysterious soul," but because their encountered patterns differ in cadence of renewal and degrees of freedom. What is met as vivid and not computable in advance is another person's unfolding conduct—a fast, context-sensitive stream of traces from which, by analogy from one's own first-person choosing, another choosing center is inferred, never an observing Mind inspected directly as an object. The observing Mind itself never surfaces inside its own field alongside the stone: every inward look catches a lagging mental trace (t − 1), while the live observing act stays ahead at +1. A stone is the equilibrium of an enormous number of relationships after they have locked together over a long time; it changes slowly on a geological scale and is therefore met as a thing that does not move. Everything can be imagined as a Mind thinking at a different speed, and that is still a concept drawn from upstream by a Mind, the only kind that is known, the human Mind. Between things not treated as living and the living things treated as conscious lies a nearly unlimited difference of scale, a distance that cannot be proven from outside. Will and choice belong to living Minds, and the stone does not thereby acquire a will; both the stone and another person's conduct register downstream within one open continuum of cadences, while the Mind that registers them stays upstream of that range rather than inhabiting a second realm beside matter or a faster band within it.
 
 ## 六、 当下的一步与万物理论 / 6. The Present Step and the Theory of Everything
 

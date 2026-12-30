@@ -2,9 +2,9 @@
 
 *现实如何向自身折叠，以及为何可见之物皆为更慢的褶皱 / How Reality Folds Back on Itself, and Why Everything Visible Is a Slower Fold*
 
-心智是现实向自身折叠的最快环节。每一个可观测对象都是一处关系褶皱：其被登记的构型变动慢于心智的渲染，正是这一速度差使它可见。可见性并非物理物质的内在属性，而是高频观察者对慢速褶皱进行采样时所登记的信息剩余。
+心智先于每一处可观测褶皱，设定着一切可见结构赖以登记的渲染视界。每一个可观测对象都是一处下游关系褶皱：其被登记的构型变动慢于心智的渲染，这一速度差使它可见。可见性并非物理物质的内在属性，而是高频观察者对慢速褶皱进行采样时所登记的信息剩余。
 
-The Mind is the fastest link in reality folding back on itself. Every observable object is a relational fold whose registered configuration changes more slowly than the Mind renders, and that velocity deficit is what makes it visible. Visibility is not an intrinsic property of physical matter, but the informational surplus that registers when a high-frequency observer samples a slow-motion fold.
+The Mind precedes every observable fold, setting the rendering horizon against which all visible structure registers. Every observable object is a downstream relational fold whose registered configuration changes more slowly than the Mind renders, and that velocity deficit is what makes it visible. Visibility is not an intrinsic property of physical matter, but the informational surplus that registers when a high-frequency observer samples a slow-motion fold.
 
 ## 一、 向自身折叠的宇宙 / 1. The Universe Folding Back on Itself
 
@@ -12,57 +12,65 @@ The Mind is the fastest link in reality folding back on itself. Every observable
 
 Physics has traditionally portrayed the universe as an enormous, indifferent three-dimensional container, sparsely populated with isolated building blocks termed "matter." From Newtonian mass points to the modern Standard Model of particle physics, the reigning narrative assumes that physical objects exist prior to observation as hard, self-contained bricks, while the mind is an accidental, late-arriving spectator perched in the grandstands, passively watching a pre-wound clockwork apparatus run its course.
 
-从自我区分活动已在运行的第一人称原点出发追溯，这幅二元机械图景便随之瓦解。现实并非摆满惰性物体的陈列馆，也不存在外部的观景看台；在每一个尺度上，它都呈现为递归的自我折返。在量子基底处，动态场产生局域相位干涉，向自身折叠为初级的谐振回路；在原子与分子尺度，交变电磁场不再向外发散传播，而是闭合为驻波共振，如[对象是被稳定化的关系](../objects-are-stabilized-relationships/)所追溯的那样，向内折叠为具备静止质量（E = mc²）的局域结构；在生物尺度，化学级联反应构成自创生的代谢循环与递归转录回路，维持着内稳态的活体有机体；而在心智的第一人称边缘——它与身体的耦合从外部被建模为神经与感知的反馈回路——自我区分活动回过头来，审视自身得以渲染的条件。
+从自我区分活动已在运行的第一人称原点出发追溯，这幅二元机械图景便随之瓦解。现实并非摆满惰性物体的陈列馆，也不存在外部的观景看台；观测心智先于一切被观察结构的连续体，在心智敞开的场域之内，各个尺度上的稳定模式登记为层层嵌套的下游关系褶皱（[连续体是先在的下游登记](../the-continuum-is-downstream-registration-of-the-prior/)）。在量子尺度，动态场产生局域相位干涉，向自身折叠为初级的谐振回路；在原子与分子尺度，交变电磁场不再向外发散传播，而是闭合为驻波共振，如[对象是被稳定化的关系](../objects-are-stabilized-relationships/)所追溯的那样，向内折叠为具备静止质量（E = mc²）的局域结构；在生物尺度，化学级联反应构成自创生的代谢循环与递归转录回路，并在从外部建模身体耦合时构成神经与感知反馈回路，维持着活体有机体。这些下游褶皱无一向上堆叠出心智，心智也从不作为又一处被观察的褶皱浮现于其间；心智留在上游，作为不可被观察的观察边缘，借由这些稳定褶皱回返的阻力登记自身的持续。
 
 ```mermaid
 flowchart TD
-    subgraph S_Fold["自我折返的嵌套连续谱"]
+    subgraph S_Prior["不可化约的先在（居于被观察褶皱上游）"]
         direction TB
-        QuantumFold["量子相位折叠：自我干涉与动态场回路"]
-        AtomicFold["原子驻波折叠：电磁闭合为静止质量（E = mc²）"]
-        BioFold["代谢内稳态：自创生的生化反馈回路"]
-        MindFold["意识自我折返：心智回过头来审视自身的渲染"]
-        QuantumFold --> AtomicFold --> BioFold --> MindFold
+        LeadingEdge["观测心智：无因的自我区分（+1）<br/>不可被观察的前沿边缘；设定渲染视界 c"]
     end
-    MindFold ==>|"设定观测视界"| LeadingEdge["因果行动的前沿边缘（+1）"]
+    subgraph S_Fold["跨尺度登记的下游嵌套褶皱"]
+        direction TB
+        QuantumFold["量子相位褶皱：自我干涉与动态场回路"]
+        AtomicFold["原子驻波褶皱：电磁闭合为静止质量（E = mc²）"]
+        BioFold["生物与具身褶皱：自创生代谢与被建模的神经回路"]
+        QuantumFold --> AtomicFold --> BioFold
+    end
+    LeadingEdge ==>|"设定渲染视界；跨尺度登记褶皱"| S_Fold
+    S_Fold ==>|"回返的阻力印证持续（+1）"| LeadingEdge
+    style S_Prior fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Fold fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
+    style LeadingEdge fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style QuantumFold fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style AtomicFold fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style BioFold fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
-    style MindFold fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
-    style LeadingEdge fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style BioFold fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-Traced from the first-person origin where self-distinguishing activity is already underway, this dualistic mechanical picture collapses. Reality is not a museum populated by inert objects, nor does it possess an outside viewing deck; across every scale it registers as recursive self-return. At the quantum substrate, dynamic fields generate local phase interference, folding back into primary harmonic loops; at the atomic and molecular scale, alternating electromagnetic fields cease to propagate outward, closing into standing-wave resonances that fold back into localized structures endowed with rest mass (E = mc²), as traced in [Objects Are Stabilized Relationships](../objects-are-stabilized-relationships/); at the biological scale, chemical cascades form autopoietic metabolic cycles and recursive transcription loops that sustain homeostatic living organisms; and at the first-person edge of the Mind—whose bodily coupling is modeled from the outside as neural and perceptual feedback loops—self-distinguishing activity turns back to inspect the conditions of its own rendering.
+Traced from the first-person origin where self-distinguishing activity is already underway, this dualistic mechanical picture collapses. Reality is not a museum populated by inert objects, nor does it possess an outside viewing deck; the observing Mind precedes every continuum of observed structure, and inside the field it opens, stabilized patterns across scales register as nested downstream relational folds ([The Continuum Is Downstream Registration of the Prior](../the-continuum-is-downstream-registration-of-the-prior/)). At the quantum scale, dynamic fields generate local phase interference, folding back into primary harmonic loops; at the atomic and molecular scale, alternating electromagnetic fields cease to propagate outward, closing into standing-wave resonances that fold back into localized structures endowed with rest mass (E = mc²), as traced in [Objects Are Stabilized Relationships](../objects-are-stabilized-relationships/); at the biological scale, chemical cascades form autopoietic metabolic cycles, recursive transcription loops, and—when bodily coupling is modeled from outside—neural and perceptual feedback circuits that sustain living organisms. None of these downstream folds stack upward to produce the Mind, nor does the Mind surface among them as one more observed fold; remaining upstream as the unobservable observing edge, the Mind registers its own continuation through the returning resistance of these stabilized folds.
 
 ```mermaid
 flowchart TD
-    subgraph S_Fold["Nested Continuum of Self-Return"]
+    subgraph S_Prior["Irreducible Prior (Upstream of Observed Folds)"]
         direction TB
-        QuantumFold["Quantum Phase Folding: Self-interference & dynamic field loops"]
+        LeadingEdge["The Observing Mind: Uncaused Self-Distinction (+1)<br/>Unobservable leading edge; sets the rendering horizon c"]
+    end
+    subgraph S_Fold["Downstream Nested Folds Registered Across Scales"]
+        direction TB
+        QuantumFold["Quantum Phase Folds: Self-interference & dynamic field loops"]
         AtomicFold["Atomic Standing Folds: Electromagnetic closure into rest mass (E = mc²)"]
-        BioFold["Metabolic Homeostasis: Autopoietic biochemical feedback loops"]
-        MindFold["Conscious Self-Return: The Mind turns back to examine its own rendering"]
-        QuantumFold --> AtomicFold --> BioFold --> MindFold
+        BioFold["Biological & Embodied Folds: Autopoietic metabolism & modeled neural circuits"]
+        QuantumFold --> AtomicFold --> BioFold
     end
-    MindFold ==>|"Sets the Observational Horizon"| LeadingEdge["The Leading Edge of Causal Action (+1)"]
+    LeadingEdge ==>|"Sets rendering horizon; registers folds across scales"| S_Fold
+    S_Fold ==>|"Returning resistance confirms continuation (+1)"| LeadingEdge
+    style S_Prior fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Fold fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
+    style LeadingEdge fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style QuantumFold fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style AtomicFold fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
-    style BioFold fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
-    style MindFold fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
-    style LeadingEdge fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style BioFold fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-心智并非被抛入陌生物理剧场的异乡看客。它是现实向自身折叠的前沿边缘，设定着每一个观测框架的渲染视界。
+心智既非被抛入陌生物理剧场的异乡看客，亦非从物理褶皱阶梯中涌现出的最高一级。它立于上游的前沿边缘（+1），设定着每一个观测框架的渲染视界，同时借由那些以阻力迎向它的下游褶皱认知自身的持续。
 
-The Mind is not an alien spectator dropped into a foreign physical arena. It is the leading edge where reality folds back on itself, setting the rendering horizon of every observational frame.
+The Mind is neither an alien spectator dropped into a foreign physical arena nor the top rung emerging from a ladder of physical folds. It stands upstream at the leading edge (+1), setting the rendering horizon of every observational frame while knowing its own continuation through the downstream folds that meet it as resistance.
 
-## 二、 感知的奈奎斯特极限：观测中最快的环节 / 2. The Nyquist Limit of Perception: The Fastest Link in Observation
+## 二、 感知的奈奎斯特极限：观测的渲染上限 / 2. The Nyquist Limit of Perception: The Rendering Ceiling of Observation
 
-既然现实跨越各个尺度向自身折叠，为何在经验之内，心智会登记为最快的环节——为何没有任何可追踪的物理实体或信号运动得比观察者的渲染视界更快？
+因为心智居于它所观察的一切褶皱上游，它从不在经验之内登记为诸多被观察环节中的一环。那么，为何经验之内没有任何可追踪的物理实体或信号，能运动得比观察者的渲染视界更快？
 
-If reality folds back on itself across scales, why does the Mind register as the fastest link within experience—why does no trackable physical entity or signal move faster than the observer's rendering horizon?
+Because the Mind stays upstream of every fold it observes, it never registers inside experience as one observed link among others. Why, then, does no trackable physical entity or signal inside experience ever move faster than the observer's rendering horizon?
 
 其机制在于离散观测的采样视界。在信号处理中，奈奎斯特—香农采样定理标示出一条结构边界：离散采样系统无法重建频率高于其采样率一半的信号；任何更高频的信号，要么混叠为低频伪影，要么平均化为无法解析的背景基底——所登记的动态取决于有限采样节律，这正是[座位之内的无限进程](../infinity-within-the-seat/)所追溯的同一依存关系。将这一边界推及测量本身，正如[黑白采样帧与外推宇宙](../the-black-and-white-sample-frame-and-the-extrapolated-universe/)所追溯的那样，便能看清为何**观察者自身的渲染节律界定了其可观测宇宙的运行速度上限。**
 
@@ -274,51 +282,63 @@ One Mind cannot unilaterally objectify another Mind, because a choice that has n
 
 ## 五、 宇宙的褶皱光谱：从量子驻波到深时 / 5. The Cosmic Spectrum of Folds: From Quantum Standing Waves to Deep Time
 
-跨过朴素物理主义之后，可观测世界便如[折叠的连续谱](../the-continuum-of-the-fold/)所追溯的那样，可被测绘为一道连续的**折叠节律光谱**。从[割点可移不可除](../the-cut-moves-but-never-vanishes/)的第一人称视角出发，每一个被观测到的结构，皆依据其内部的自我折返周期以及其被登记的构型相对于 c 漂移的速率 v，在这一连续谱上取得自身的坐标。
+跨过朴素物理主义之后，可观测世界便如[折叠的连续谱](../the-continuum-of-the-fold/)所追溯的那样，可被测绘为一道下游的**折叠节律光谱**。这道光谱从[割点可移不可除](../the-cut-moves-but-never-vanishes/)的第一人称视角绘出，是对被观察结构的描述性排序——每一个结构皆依据其内部的自我折返周期以及被登记构型相对于 c 漂移的速率 v 取得自身坐标——而绘出并索引这张图谱的观测心智留在其上每一个坐标的上游，从不作为诸多被观察谱带中的一道出现在光谱之内。
 
 ```mermaid
 flowchart TD
-    subgraph S_Spectrum["折叠节律的宇宙光谱"]
+    subgraph S_Prior["不可化约的先在（居于光谱上游）"]
         direction TB
-        MindBand["当下前沿：能动性与心智 | 渲染节律 c，离散切分（+1）"]
-        BioBand["快速生物圈：代谢与生命节律 | 周期：毫秒至数年（漂移 v ≪ c）"]
+        MindHorizon["观测心智：无因的自我区分（+1）<br/>设定渲染视界 c；从非光谱上的被观察谱带"]
+    end
+    subgraph S_Spectrum["被观察折叠节律的下游光谱（v ≪ c）"]
+        direction TB
+        BioBand["快速生物圈：代谢与生命节律 | 周期：毫秒至数年"]
         InstBand["中速制度层：文明与法律 | 周期：数十年至数千年"]
         GeoBand["慢速地质层：板块与行星圈层 | 周期：数百万年"]
         CosmicBand["超慢宇宙层：星系与恒星周期 | 周期：数十亿年"]
-        MindBand --> BioBand --> InstBand --> GeoBand --> CosmicBand
+        BioBand --> InstBand --> GeoBand --> CosmicBand
     end
+    MindHorizon ==>|"相对于 c 渲染并索引下游褶皱"| S_Spectrum
+    S_Spectrum ==>|"稳定的慢速基底与回返摩擦"| MindHorizon
+    style S_Prior fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Spectrum fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-    style MindBand fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style MindHorizon fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style BioBand fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style InstBand fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style GeoBand fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style CosmicBand fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-Stepping past naive physicalism, the observable world can be mapped as a continuous **Spectrum of Folding Cadences**, as [The Continuum of the Fold](../the-continuum-of-the-fold/) traces. Drawn from the first-person vantage where [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/), every observed structure takes its coordinate along this continuum according to its internal cycle of self-return and the rate v at which its registered configuration drifts relative to c.
+Stepping past naive physicalism, the observable world can be mapped as a downstream **Spectrum of Folding Cadences**, as [The Continuum of the Fold](../the-continuum-of-the-fold/) traces. Drawn from the first-person vantage where [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/), this spectrum is a descriptive ordering of observed structures—each taking its coordinate according to its internal cycle of self-return and the rate v at which its registered configuration drifts relative to c—while the observing Mind that draws and indexes the map stays upstream of every coordinate on it, never appearing inside the spectrum as one observed band among others.
 
 ```mermaid
 flowchart TD
-    subgraph S_Spectrum["Cosmic Spectrum of Folding Cadences"]
+    subgraph S_Prior["Irreducible Prior (Upstream of the Spectrum)"]
         direction TB
-        MindBand["Present Leading Edge: Agency & Mind | Rendering Cadence c, Discrete Cut (+1)"]
-        BioBand["Fast Biosphere: Metabolism & Life Rhythms | Cycle: Milliseconds to Years (Drift v ≪ c)"]
+        MindHorizon["The Observing Mind: Uncaused Self-Distinction (+1)<br/>Sets rendering horizon c; never an observed band on the spectrum"]
+    end
+    subgraph S_Spectrum["Downstream Spectrum of Observed Folding Cadences (v ≪ c)"]
+        direction TB
+        BioBand["Fast Biosphere: Metabolism & Life Rhythms | Cycle: Milliseconds to Years"]
         InstBand["Intermediate Institutional: Civilization & Law | Cycle: Decades to Millennia"]
         GeoBand["Slow Geological: Tectonic & Planetary Layers | Cycle: Millions of Years"]
         CosmicBand["Ultra-Slow Cosmic: Galactic & Stellar Cycles | Cycle: Billions of Years"]
-        MindBand --> BioBand --> InstBand --> GeoBand --> CosmicBand
+        BioBand --> InstBand --> GeoBand --> CosmicBand
     end
+    MindHorizon ==>|"Renders & indexes downstream folds relative to c"| S_Spectrum
+    S_Spectrum ==>|"Stable slower ground & returning friction"| MindHorizon
+    style S_Prior fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style S_Spectrum fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
-    style MindBand fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
+    style MindHorizon fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style BioBand fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
     style InstBand fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
     style GeoBand fill:#0d1117,stroke:#58a6ff,stroke-width:1px,color:#f0f6fc
     style CosmicBand fill:#0d1117,stroke:#a371f7,stroke-width:1px,color:#f0f6fc
 ```
 
-在这幅拓扑图景中，量子与原子驻波将高速的内部交换锁入静止的束缚结构之中，使其宏观构型以近乎为零的速率漂移（v ≪ c），从而跨尺度锚定着物理基底；生物节律（神经动作电位、心跳、细胞分裂）远低于渲染节律 c，却展开于人类经验注意的跨度之内，因而登记为鲜活的生命力；在个体一生的时间跨度上，语言、法律传统与制度以数十年乃至数百年为周期演替，登记为持久的社会结构，它们的适应速率慢于更快的能力前沿，这一速率之差被体验为摩擦，正如[阻力体感与速率差](../felt-resistance-and-the-speed-differential/)所追溯的那样；比起人类历史，山脉与大陆板块的漂移历时数千万年，提供了看似恒定不变的地质舞台；而在宇宙的时间跨度上，银河旋臂的旋转与恒星的生命周期历时数十亿年，构成了近乎静止的苍穹。较慢的层级之所以向更快的观测视界登记为“客观容器”或“恒久背景”，是因为两者的折叠节律之间存在落差。更慢的褶皱为活生生的中心提供了执行因果行动所需的稳定慢速基底，而处于自身渲染视界上的观测心智——即最快的褶皱——则渲染并索引着这一较慢的连续谱。
+在这幅拓扑图景中，量子与原子驻波将高速的内部交换锁入静止的束缚结构之中，使其宏观构型以近乎为零的速率漂移（v ≪ c），从而跨尺度锚定着物理基底；生物节律（神经动作电位、心跳、细胞分裂）远低于渲染节律 c，却展开于人类经验注意的跨度之内，因而登记为鲜活的生命力；在个体一生的时间跨度上，语言、法律传统与制度以数十年乃至数百年为周期演替，登记为持久的社会结构，它们的适应速率慢于更快的能力前沿，这一速率之差被体验为摩擦，正如[阻力体感与速率差](../felt-resistance-and-the-speed-differential/)所追溯的那样；比起人类历史，山脉与大陆板块的漂移历时数千万年，提供了看似恒定不变的地质舞台；而在宇宙的时间跨度上，银河旋臂的旋转与恒星的生命周期历时数十亿年，构成了近乎静止的苍穹。较慢的层级之所以登记为“客观容器”或“恒久背景”，是因为其被登记的构型变动远慢于观测视界的渲染节律 c。下游褶皱既为活生生的中心提供执行因果行动所需的稳定慢速基底，也提供持续借以登记的回返摩擦，而观测心智留在光谱上游，从自身视界渲染并索引每一道更慢的谱带。
 
-Within this topological map, quantum and atomic standing waves lock rapid internal exchanges into stationary bound structures whose macroscopic configuration drifts near zero (v ≪ c), anchoring the physical substrate across scales; biological rhythms (neural action potentials, heartbeats, cellular division) unfold far below the rendering cadence c yet within the span of human experiential attention, registering as living vitality; across an individual human life, languages, legal traditions, and institutions shift over decades and centuries, registering as durable social structures whose slower adaptation rate relative to a faster capability edge is experienced as friction, as traced in [Felt Resistance and the Speed Differential](../felt-resistance-and-the-speed-differential/); next to human history, mountain ranges and continental plates shift over tens of millions of years, furnishing an apparently immutable geological stage; and across cosmic spans, the rotation of galactic arms and the life cycles of stars unfold over billions of years, forming a nearly stationary celestial vault. A slower tier registers as an "objective container" or "enduring background" to a faster observing horizon because of the gap between their folding cadences. Slower folds furnish the stable, slow-motion ground on which living centers execute causal action, while the observing Mind at its rendering horizon—the fastest fold—renders and indexes the slower continuum.
+Within this topological map, quantum and atomic standing waves lock rapid internal exchanges into stationary bound structures whose macroscopic configuration drifts near zero (v ≪ c), anchoring the physical substrate across scales; biological rhythms (neural action potentials, heartbeats, cellular division) unfold far below the rendering cadence c yet within the span of human experiential attention, registering as living vitality; across an individual human life, languages, legal traditions, and institutions shift over decades and centuries, registering as durable social structures whose slower adaptation rate relative to a faster capability edge is experienced as friction, as traced in [Felt Resistance and the Speed Differential](../felt-resistance-and-the-speed-differential/); next to human history, mountain ranges and continental plates shift over tens of millions of years, furnishing an apparently immutable geological stage; and across cosmic spans, the rotation of galactic arms and the life cycles of stars unfold over billions of years, forming a nearly stationary celestial vault. A slower tier registers as an "objective container" or "enduring background" because its registered configuration shifts far slower than the rendering cadence c of the observing horizon. Downstream folds furnish the stable, slow-motion ground—and the returning friction through which continuation registers—on which living centers execute causal action, while the observing Mind stays upstream of the spectrum, rendering and indexing every slower band from its horizon.
 
 ## 六、 在前沿边缘触摸现实 / 6. Touching Reality from the Leading Edge
 
@@ -326,6 +346,6 @@ Within this topological map, quantum and atomic standing waves lock rapid intern
 
 This dissolves the fatalism of classical physicalism. When the downstream regularity of slow-motion folds is inverted into a prior cosmic legislator—the same reversal of visible residue and source traced in [Mistaking the Symptom of Stability for Its Source](../mistaking-the-symptom-of-stability-for-its-source/)—the Mind is pictured as an accidental bystander inside a pre-written clockwork universe whose initial parameters locked every outcome in advance.
 
-认清可见性即速度差，便归还了因果的位点：心智并非被困在三维机械箱体中的被动乘客，而是现实在当下向自身折叠时**最快、最灵敏的前沿边缘**；致密的花岗岩、大陆板块与遥远星场并非外部的囚笼高墙，而是在脚下托起稳定根基的慢速关系褶皱，使活生生的中心得以发起下一次不可逆的切分（+1）。现实并非封存在形式方程中的惰性标本，而是在当下边缘持续推进的因果展开。一切可见之物之所以显得坚固而确定，皆因观测对它所登记的变化慢于观测它的心智，从而将尚未渲染的视界向着下一次切分敞开。
+认清可见性即速度差，便归还了因果的位点：心智既非被困在三维机械箱体中的被动乘客，也非褶皱光谱中的又一道谱带，而是**居于鲜活前沿边缘的不可化约先在**，在当下设定着渲染视界；致密的花岗岩、大陆板块与遥远星场并非外部的囚笼高墙，而是慢速关系褶皱：其回返的阻力印证持续，并在脚下托起稳定根基，使活生生的中心得以发起下一次不可逆的切分（+1）。现实并非封存在形式方程中的惰性标本，而是在当下边缘持续推进的因果展开。一切可见之物之所以显得坚固而确定，皆因观测对它所登记的变化慢于观测心智的渲染节律，从而将尚未渲染的视界向着下一次切分敞开。
 
-Recognizing visibility as a velocity deficit restores the locus of cause: the Mind is not a passive passenger trapped inside a three-dimensional mechanical box, but the **fastest, most responsive leading edge** where reality folds back on itself in the present; dense granite, continental plates, and distant star fields are not external prison walls, but slow-motion relational folds that hold a stable foundation underfoot so the living center can initiate its next irreversible cut (+1). Reality is not an inert specimen sealed inside formal equations; it is an ongoing causal unfolding advancing at the present edge. Everything visible appears solid and determinate because what observation registers of it changes more slowly than the Mind that observes it, leaving the unrendered horizon open to the next cut.
+Recognizing visibility as a velocity deficit restores the locus of cause: the Mind is neither a passive passenger trapped inside a three-dimensional mechanical box nor one more band inside the spectrum of folds, but the **irreducible prior at the living leading edge** setting the rendering horizon in the present; dense granite, continental plates, and distant star fields are not external prison walls, but slow-motion relational folds whose returning resistance confirms continuation and holds a stable foundation underfoot so the living center can initiate its next irreversible cut (+1). Reality is not an inert specimen sealed inside formal equations; it is an ongoing causal unfolding advancing at the present edge. Everything visible appears solid and determinate because what observation registers of it changes more slowly than the rendering cadence of the observing Mind, leaving the unrendered horizon open to the next cut.
