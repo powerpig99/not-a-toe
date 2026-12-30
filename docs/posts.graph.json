@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-29T22:56:11.513Z",
+    "generated_at": "2026-12-30T12:32:53.132Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -20,7 +20,7 @@
       "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md": "9fcbcaa01c67",
       "content/posts/agency-and-the-pattern.md": "e8089dae60f6",
       "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "cc683221eca4",
-      "content/posts/agency-contradiction-and-the-relocation-of-power.md": "2e49156ab902",
+      "content/posts/agency-contradiction-and-the-relocation-of-power.md": "1ae34ededae6",
       "content/posts/agency-does-not-arise.md": "0f348827844d",
       "content/posts/agency-relocated-into-the-formal-model.md": "fe7fa3b60e6b",
       "content/posts/agents_leia_ontological_clarity.md": "46817b178fff",
@@ -79,8 +79,8 @@
       "content/posts/deceleration-is-the-drag-felt-when-accelerating.md": "7200fe7b88d9",
       "content/posts/demanding-a-toe-freezes-time-into-a-catalog.md": "8a7d57005a43",
       "content/posts/destruction-of-empties-and-the-premium-for-indistinguishability.md": "194aa4f424e1",
-      "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "0b6529f6b0ae",
-      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "ed4bac85e589",
+      "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md": "2ee5292674a9",
+      "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md": "4d7c49828a56",
       "content/posts/differentiation-and-the-appearance-of-negation.md": "ae7aa97b620f",
       "content/posts/dimensions-are-projections.md": "8894440c7ea6",
       "content/posts/displayed-solitude-is-residual-after-secured-connection.md": "084dfa083081",
@@ -145,7 +145,7 @@
       "content/posts/immortality-final.md": "2bbeb6b8ed55",
       "content/posts/incompleteness-exhibited-twice.md": "645a4635b750",
       "content/posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk.md": "6d8804613eb8",
-      "content/posts/individual-choices-as-the-only-causal-levers.md": "8c4d2a5b89f8",
+      "content/posts/individual-choices-as-the-only-causal-levers.md": "20fefb1a39f9",
       "content/posts/infinity-within-the-seat.md": "f855f9138d0d",
       "content/posts/information-asymmetry-destroyed-before-locking.md": "1f5ed98aad2e",
       "content/posts/inheritance-as-residue-and-the-need-for-extraction.md": "f73b94cf5173",
@@ -189,7 +189,7 @@
       "content/posts/objects-are-stabilized-relationships.md": "a58d47996902",
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
-      "content/posts/observing-is-the-cut.md": "7e328224d039",
+      "content/posts/observing-is-the-cut.md": "e9abc18b8430",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "5c0426e3a4d2",
@@ -365,13 +365,13 @@
       "content/posts/the-insider-presumption-and-the-causal-inversion-of-reactive-containment.md": "b9d1f7be32b3",
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
       "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md": "35490a854ea1",
-      "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "7d4f32ceaab2",
+      "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "e483a17a1812",
       "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "341894feeac4",
       "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "f5b8757b7095",
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
       "content/posts/the-invisible-gods-eye.md": "bd08934dada8",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "b87af4026bf1",
-      "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "e8e302e3727b",
+      "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "ee265212f7f8",
       "content/posts/the-irreducible-observer.md": "3ed650eb599b",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "56f2887a453d",
       "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "b8ffeb66ec4b",
@@ -394,10 +394,10 @@
       "content/posts/the-market-repricing-of-productive-base.md": "c2663c772f62",
       "content/posts/the-meaning-of-life-is-in-the-drafting.md": "acb3aeb13258",
       "content/posts/the-mind-as-vector-and-coordinate-system.md": "edf918b9eee0",
-      "content/posts/the-mind-that-statistics-cannot-reveal.md": "041063b10844",
+      "content/posts/the-mind-that-statistics-cannot-reveal.md": "a149b475c20f",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
       "content/posts/the-mirage-of-times-arrow-and-the-boundaries-of-simulation.md": "70fd709a5b65",
-      "content/posts/the-mirror-handshake-of-power.md": "5d955e5b3cab",
+      "content/posts/the-mirror-handshake-of-power.md": "03d2cc7a5c25",
       "content/posts/the-misallocation-of-agency.md": "681f65f062c2",
       "content/posts/the-misplacement-of-form-and-knowledge-acquired-in-relation.md": "3c47a49dbabe",
       "content/posts/the-model-never-becomes-a-second-edge.md": "d5b133db0ca7",
@@ -435,7 +435,7 @@
       "content/posts/the-reality-distortion-field-names-the-closed-map.md": "e2ed1fe09791",
       "content/posts/the-receptionist-parable-and-the-causal-inversion-of-absence.md": "80b7b4526be9",
       "content/posts/the-reflexive-dilemma-of-unique-insight.md": "a0e8fca17554",
-      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "8621ab17f9ed",
+      "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md": "a7f342ecd6ac",
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "c3805ca4de1c",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "63485924190d",
@@ -467,7 +467,7 @@
       "content/posts/the-strongest-belief-of-the-mind.md": "1746ed06963e",
       "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "6986ec5da2f8",
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "f2bad2d98152",
-      "content/posts/the-surface-beneath.md": "e2ee6e1506ca",
+      "content/posts/the-surface-beneath.md": "8fa40ac19865",
       "content/posts/the-surface-that-registers.md": "7aa0aebe50d0",
       "content/posts/the-surplus-is-the-residual-of-cultivation.md": "367e4326178b",
       "content/posts/the-suspension-of-curiosity-toward-those-closest.md": "f2abec0a8f9a",
@@ -476,7 +476,7 @@
       "content/posts/the-tightening-loop.md": "ea908523f5d5",
       "content/posts/the-twin-paradox-and-the-hidden-observer.md": "21dc4d2b46da",
       "content/posts/the-two-readings-of-shared-and-the-observational-bound.md": "1199b3c1f13f",
-      "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "2316479accbe",
+      "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md": "4de0abeecc3d",
       "content/posts/the-ultimate-constraint-of-the-net-producer.md": "7d3dbdfb4fc2",
       "content/posts/the-ultimateization-of-systems-and-the-inversion-of-utility.md": "e644f4d91123",
       "content/posts/the-unclosable-trace.md": "12bf152789c6",
@@ -503,7 +503,7 @@
       "content/posts/trusting-the-reader-is-the-last-overstep.md": "2d19c48777e5",
       "content/posts/two-failures-of-trace.md": "832afa028033",
       "content/posts/two-phase-sleep-and-deep-sleep-continual-learning.md": "6ce604fb8a71",
-      "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md": "0d3273791379",
+      "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md": "655b42f3ec43",
       "content/posts/war-revolution-and-the-fall-of-empires.md": "303314603114",
       "content/posts/what-always-listens-cannot-originate.md": "3843473e9805",
       "content/posts/what-cannot-be-kept.md": "bbc33f68d18d",
@@ -524,7 +524,7 @@
       "content/posts/why-mathematics-can-never-be-solved.md": "72891eea1ab4",
       "content/posts/writing-without-the-image.md": "e81fbfe01542",
       "content/posts/xian-shi-de-bian-jie.md": "59e25ae82730",
-      "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "be9809119d1d",
+      "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md": "27255f6fa99f",
       "content/posts/you-cant-benchmark-the-fluid.md": "0c261c0f07f5",
       "content/posts/you-tiao-jian-de-zi-you.md": "280db094d8b9",
       "content/posts/you-wu-zhi-bian.md": "5c6714fa75a8",
@@ -562,10 +562,10 @@
     },
     "stats": {
       "posts": 527,
-      "edges": 17138,
-      "unique_directed": 8440,
+      "edges": 17166,
+      "unique_directed": 8454,
       "missing_targets": 0,
-      "one_way": 2176,
+      "one_way": 2164,
       "isolated": 0,
       "posts_with_outbound": 527,
       "book_pages": 24,
@@ -658,7 +658,7 @@
   "hubs_out": [
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "out_degree": 103
+      "out_degree": 104
     },
     {
       "slug": "openness-is-consistency",
@@ -1102,9 +1102,9 @@
       "slug": "agency-contradiction-and-the-relocation-of-power",
       "path": "content/posts/agency-contradiction-and-the-relocation-of-power.md",
       "title": "能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power",
-      "hash": "2e49156ab902",
+      "hash": "1ae34ededae6",
       "in_degree": 33,
-      "out_degree": 24,
+      "out_degree": 25,
       "links_out": [
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
         "the-look-of-constraint-is-not-the-loss-of-freedom",
@@ -1125,6 +1125,7 @@
         "residual-individualism",
         "what-works-is-the-belief",
         "restriction-is-a-selective-tax",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "sovereignty-belief-and-regulatory-structures",
         "individual-choices-as-the-only-causal-levers",
         "agency-and-the-pattern",
@@ -2827,9 +2828,9 @@
       "slug": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "path": "content/posts/determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference.md",
       "title": "微观聚合的确定性与宏观参照的非强制 / The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference",
-      "hash": "0b6529f6b0ae",
+      "hash": "2ee5292674a9",
       "in_degree": 32,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-mark-and-the-act",
@@ -2843,6 +2844,7 @@
         "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
         "how-belief-actually-changes",
         "payoff-as-precondition-and-the-reversal-of-causal-direction",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "irreducible-causality-and-downstream-symptoms"
       ]
@@ -2853,14 +2855,15 @@
       "slug": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "path": "content/posts/determinism-is-the-statistical-signature-of-micro-indeterminism.md",
       "title": "确定性是微观不确定性的统计签名 / Determinism is the Statistical Signature of Micro-Indeterminism",
-      "hash": "ed4bac85e589",
+      "hash": "4d7c49828a56",
       "in_degree": 25,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "fixed-by-nothing",
         "the-cut-moves-but-never-vanishes",
         "the-boundary-crossing-of-choice",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function",
         "the-explanatory-trap-of-the-ordinary-perspective",
         "the-open-question-is-determinisms-demand",
@@ -4522,9 +4525,9 @@
       "slug": "individual-choices-as-the-only-causal-levers",
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
-      "hash": "8c4d2a5b89f8",
+      "hash": "20fefb1a39f9",
       "in_degree": 138,
-      "out_degree": 103,
+      "out_degree": 104,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
         "studying-the-effect-of-ai-relocates-causality",
@@ -4628,7 +4631,8 @@
         "consciousness-never-appears-as-data-among-data",
         "cheng-gong-xue",
         "cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng",
-        "the-mind-that-statistics-cannot-reveal"
+        "the-mind-that-statistics-cannot-reveal",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description"
       ]
     },
     {
@@ -5919,9 +5923,9 @@
       "slug": "observing-is-the-cut",
       "path": "content/posts/observing-is-the-cut.md",
       "title": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual",
-      "hash": "7e328224d039",
+      "hash": "e9abc18b8430",
       "in_degree": 13,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "the-scaffolding-we-forget-local-models-as-default",
         "the-power-law-of-surrendered-agency",
@@ -5930,6 +5934,7 @@
         "the-orthogonal-refusal",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "rationality-never-travels-across-the-mind",
         "the-residual-of-choice-and-the-compounding-of-externalization",
         "individual-choices-as-the-only-causal-levers",
@@ -8998,7 +9003,7 @@
       "path": "content/posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description.md",
       "title": "自由选择的集体表象与描述的次级位置 / The Collective Appearance of Free Choice and the Secondary Place of Description",
       "hash": "70db3e7c3253",
-      "in_degree": 0,
+      "in_degree": 14,
       "out_degree": 16,
       "links_out": [
         "the-inversion-of-reading-and-the-order-of-inference",
@@ -10881,10 +10886,11 @@
       "slug": "the-inversion-of-reading-and-the-order-of-inference",
       "path": "content/posts/the-inversion-of-reading-and-the-order-of-inference.md",
       "title": "阅读的倒错与推断的次序 / The Inversion of Reading and the Order of Inference",
-      "hash": "7d4f32ceaab2",
+      "hash": "e483a17a1812",
       "in_degree": 7,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "beyond-the-projection",
         "the-model-never-becomes-a-second-edge",
@@ -11034,9 +11040,9 @@
       "slug": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "path": "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md",
       "title": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables",
-      "hash": "e8e302e3727b",
+      "hash": "ee265212f7f8",
       "in_degree": 14,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-source-of-shared-change",
         "how-belief-actually-changes",
@@ -11047,6 +11053,7 @@
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
         "emotional-support-as-causal-interference",
         "the-freedom-of-will-to-deny-itself",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "zi-you-de-ce-bu-zhun",
         "the-residual-of-choice-and-the-compounding-of-externalization",
@@ -11613,13 +11620,14 @@
       "slug": "the-mind-that-statistics-cannot-reveal",
       "path": "content/posts/the-mind-that-statistics-cannot-reveal.md",
       "title": "统计学无法揭示的心智 / The Mind That Statistics Cannot Reveal",
-      "hash": "041063b10844",
+      "hash": "a149b475c20f",
       "in_degree": 13,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "the-average-is-residue-not-the-engine",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "individual-choices-as-the-only-causal-levers",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "agency-and-the-pattern",
         "the-self-portrait-in-the-projection",
         "the-misallocation-of-agency",
@@ -11690,11 +11698,12 @@
       "slug": "the-mirror-handshake-of-power",
       "path": "content/posts/the-mirror-handshake-of-power.md",
       "title": "权力的镜像握手 / The Mirror Handshake of Power",
-      "hash": "5d955e5b3cab",
+      "hash": "03d2cc7a5c25",
       "in_degree": 22,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "the-free-variable-and-the-retrospective-illusion-of-power",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "agency-compounding-and-the-argument-over-ai-feudalism",
         "conscience-power-delegation",
         "agency-contradiction-and-the-relocation-of-power",
@@ -12783,9 +12792,9 @@
       "slug": "the-residual-of-choice-and-the-compounding-of-externalization",
       "path": "content/posts/the-residual-of-choice-and-the-compounding-of-externalization.md",
       "title": "抉择的残余与外置的复利 / The Residual of Choice and the Compounding of Externalization",
-      "hash": "8621ab17f9ed",
+      "hash": "a7f342ecd6ac",
       "in_degree": 10,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "mistaking-the-symptom-of-stability-for-its-source",
         "externalizing-unmet-drive-as-the-pathology-of-growth",
@@ -12805,7 +12814,8 @@
         "the-source-of-shared-change",
         "power-law-is-the-long-term-consequence-of-normal-distribution",
         "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
-        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables"
+        "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description"
       ]
     },
     {
@@ -13700,9 +13710,9 @@
       "slug": "the-surface-beneath",
       "path": "content/posts/the-surface-beneath.md",
       "title": "底层表面 / The Surface Beneath",
-      "hash": "e2ee6e1506ca",
+      "hash": "8fa40ac19865",
       "in_degree": 5,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "fidelity-not-optimality",
         "minimizing-path",
@@ -13710,6 +13720,7 @@
         "beyond-the-projection",
         "the-descent-that-doesnt-know-where-its-going",
         "why-mathematics-can-never-be-solved",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "no-system-can-be-kept-closed",
         "the-continuum-is-a-modeling-convenience",
         "your-codebase-is-memory"
@@ -13918,9 +13929,9 @@
       "slug": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
       "path": "content/posts/the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation.md",
       "title": "主权抉择的双面性与观察的客体化 / The Two-Sided Nature of Sovereign Choice and the Objectification of Observation",
-      "hash": "2316479accbe",
+      "hash": "4de0abeecc3d",
       "in_degree": 26,
-      "out_degree": 27,
+      "out_degree": 28,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-fallacy-of-pacing-and-the-felt-friction-of-ground-truth",
@@ -13929,6 +13940,7 @@
         "zi-you-de-ce-bu-zhun",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
         "the-balcony-disciplinary-overstep-and-the-unproxyable-act",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "the-invisible-observer-and-the-delusion-of-lossless-transmission",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -14617,12 +14629,13 @@
       "slug": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
       "path": "content/posts/wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai.md",
       "title": "外部归因是个人进步的障碍 / External Attribution Is the Obstacle to Personal Growth",
-      "hash": "0d3273791379",
+      "hash": "655b42f3ec43",
       "in_degree": 22,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "irreducible-causality-and-downstream-symptoms",
         "ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng",
         "your-codebase-is-memory",
@@ -15220,9 +15233,9 @@
       "slug": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "path": "content/posts/yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo.md",
       "title": "涌现的伪因果 / The Pseudo-Causality of Emergence",
-      "hash": "be9809119d1d",
+      "hash": "27255f6fa99f",
       "in_degree": 24,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
@@ -15240,6 +15253,7 @@
         "agency-contradiction-and-the-relocation-of-power",
         "guidance-is-not-ownership",
         "complexity-obscures-emergence-as-the-act-of-mind",
+        "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "agency-does-not-arise",
         "tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui",
         "the-illusion-of-knowing-and-the-geometry-of-amputation",
@@ -18484,6 +18498,12 @@
     },
     {
       "from": "agency-contradiction-and-the-relocation-of-power",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "agency-contradiction-and-the-relocation-of-power",
       "to": "what-works-is-the-belief",
       "rel": "points_to",
       "label": "What Works Is the Belief"
@@ -18493,6 +18513,12 @@
       "to": "restriction-is-a-selective-tax",
       "rel": "points_to",
       "label": "Restriction Is a Selective Tax"
+    },
+    {
+      "from": "agency-contradiction-and-the-relocation-of-power",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "agency-contradiction-and-the-relocation-of-power",
@@ -30604,6 +30630,18 @@
     },
     {
       "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
+    },
+    {
+      "from": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
       "rel": "points_to",
       "label": "地图的权威化与实时摩擦感知的消退"
@@ -30673,6 +30711,18 @@
       "to": "the-boundary-crossing-of-choice",
       "rel": "points_to",
       "label": "The Boundary Crossing of Choice"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -42514,6 +42564,12 @@
     },
     {
       "from": "individual-choices-as-the-only-causal-levers",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "individual-choices-as-the-only-causal-levers",
       "to": "zi-you-de-ce-bu-zhun",
       "rel": "points_to",
       "label": "The Uncertainty of Freedom"
@@ -42625,6 +42681,12 @@
       "to": "the-mind-that-statistics-cannot-reveal",
       "rel": "points_to",
       "label": "The Mind That Statistics Cannot Reveal"
+    },
+    {
+      "from": "individual-choices-as-the-only-causal-levers",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "infinity-within-the-seat",
@@ -52006,9 +52068,21 @@
     },
     {
       "from": "observing-is-the-cut",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "observing-is-the-cut",
       "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "rel": "points_to",
       "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "observing-is-the-cut",
@@ -86056,9 +86130,21 @@
     },
     {
       "from": "the-inversion-of-reading-and-the-order-of-inference",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-inversion-of-reading-and-the-order-of-inference",
       "to": "the-invisible-observer-and-the-delusion-of-lossless-transmission",
       "rel": "points_to",
       "label": "观察者的隐身与无损传递的妄念"
+    },
+    {
+      "from": "the-inversion-of-reading-and-the-order-of-inference",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "the-inversion-of-reading-and-the-order-of-inference",
@@ -87184,9 +87270,21 @@
     },
     {
       "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "to": "determinism-is-the-statistical-signature-of-micro-indeterminism",
       "rel": "points_to",
       "label": "确定性是微观不确定性的统计签名"
+    },
+    {
+      "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
@@ -90784,6 +90882,12 @@
     },
     {
       "from": "the-mind-that-statistics-cannot-reveal",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-mind-that-statistics-cannot-reveal",
       "to": "agency-and-the-pattern",
       "rel": "points_to",
       "label": "能动性与模式"
@@ -90799,6 +90903,12 @@
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "the-mind-that-statistics-cannot-reveal",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "the-mind-that-statistics-cannot-reveal",
@@ -91261,6 +91371,18 @@
       "to": "the-free-variable-and-the-retrospective-illusion-of-power",
       "rel": "points_to",
       "label": "The Invisible Free Variable and the Retrospective Illusion of Power"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-mirror-handshake-of-power",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "the-mirror-handshake-of-power",
@@ -99262,6 +99384,12 @@
     },
     {
       "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
       "to": "power-law-is-the-long-term-consequence-of-normal-distribution",
       "rel": "points_to",
       "label": "Power Law Is the Long-Term Consequence of Normal Distribution"
@@ -99277,6 +99405,12 @@
       "to": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "rel": "points_to",
       "label": "The Irreducibility of Self-Change and the Statistical Appearance of Free Variables"
+    },
+    {
+      "from": "the-residual-of-choice-and-the-compounding-of-externalization",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "the-residue-and-the-free-variable",
@@ -105652,6 +105786,18 @@
     },
     {
       "from": "the-surface-beneath",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-surface-beneath",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
+    },
+    {
+      "from": "the-surface-beneath",
       "to": "no-system-can-be-kept-closed",
       "rel": "points_to",
       "label": "没有系统能被保持封闭"
@@ -106993,6 +107139,18 @@
       "to": "the-balcony-disciplinary-overstep-and-the-unproxyable-act",
       "rel": "points_to",
       "label": "The Balcony Disciplinary Overstep and the Unproxyable Act"
+    },
+    {
+      "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
@@ -112204,6 +112362,12 @@
     },
     {
       "from": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
       "to": "irreducible-causality-and-downstream-symptoms",
       "rel": "points_to",
       "label": "不可约因果与下游症状"
@@ -112243,6 +112407,12 @@
       "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "rel": "points_to",
       "label": "The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference"
+    },
+    {
+      "from": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
@@ -116626,6 +116796,12 @@
     },
     {
       "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "自由选择的集体表象与描述的次级位置"
+    },
+    {
+      "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
       "to": "agency-does-not-arise",
       "rel": "points_to",
       "label": "主体性不曾涌现"
@@ -116647,6 +116823,12 @@
       "to": "complexity-obscures-emergence-as-the-act-of-mind",
       "rel": "points_to",
       "label": "Complexity Obscures Emergence as the Act of Mind"
+    },
+    {
+      "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+      "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "rel": "points_to",
+      "label": "The Collective Appearance of Free Choice and the Secondary Place of Description"
     },
     {
       "from": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",

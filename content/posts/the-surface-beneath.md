@@ -2,13 +2,13 @@
 
 *离散枚举与梯度下降形式化了不同的粒度，而人类感知端负责选择并跳出吸引盆地。 / Enumeration and gradient descent formalize different grains, while human sensing selects and exits the basin.*
 
-柯尔莫哥洛夫复杂度、图灵完备性与索洛莫诺夫归纳本身都是投射——即把计算铸造为离散、符号化、可枚举过程的数学模型。它们是极其稳定的投射，但它们并不是领土本身。然而，把它们称作“扭曲”已经向“存在某个未经扭曲的无处之景可供比对”这一假定让渡了太多。更准确地说，它们是稳定的持守——由共享局域共振结晶而成的暂时表面，后续的形式推导便经由它们在该粒度上运作。梯度下降是另一个尺度上的另一种形式投射；它们看似不同是因为视域跨度不同，而非离真理的远近有别，因为它们都将自我区分活动形式化在各自所能捕捉的粒度上（形式机制究竟能担保什么，见[保真度而非最优化](../fidelity-not-optimality/)；本文则追踪这些形式化所共有的结构）。
+柯尔莫哥洛夫复杂度、图灵完备性与所罗门诺夫归纳法本身都是投射——即把计算铸造为离散、符号化、可枚举过程的数学模型。它们是极其稳定的投射，但它们并不是领土本身。然而，把它们称作“扭曲”已经向“存在某个未经扭曲的无处之景可供比对”这一假定让渡了太多。更准确地说，它们是稳定的持守——由共享局域共振结晶而成的暂时表面，后续的形式推导便经由它们在该粒度上运作。梯度下降是另一个尺度上的另一种形式投射；它们看似不同是因为视域跨度不同，而非离真理的远近有别，因为它们都将自我区分活动形式化在各自所能捕捉的粒度上（形式机制究竟能担保什么，见[保真度而非最优化](../fidelity-not-optimality/)；本文则追踪这些形式化所共有的结构）。
 
 Kolmogorov complexity, Turing completeness, and Solomonoff induction are themselves projections—mathematical models that cast computation as discrete, symbolic, and enumerative. They are remarkably stable projections, yet they are not the territory. Calling them "distortions," however, already concedes too much to the assumption that there is an undistorted view from nowhere to compare them against. More precisely, they are stabilized holds—provisional surfaces crystallized from shared local resonance through which subsequent formal derivations operate at that grain. Gradient descent is another formal projection at a different scale; they look different because of scope rather than proximity to truth, since all of them formalize self-distinguishing activity at the grain each can capture (what the formal machinery warrants is traced in [Fidelity, Not Optimality](../fidelity-not-optimality/); this essay traces what the formalizations share).
 
 ## 一、 离散枚举的假定 / 1. The Enumeration Assumption
 
-这套经典形式框架共享着同一个结构承诺：在离散的程序空间中进行搜索。莱文的通用搜索按程序长度与运行时间对数之和的顺序枚举候选；索洛莫诺夫先验按长度对无前缀程序加权；柯尔莫哥洛夫复杂度则被定义为离散编码下目标的最短程序长度。每一步都是组合式的——从一个可数集合中挑选、评估、保留或丢弃。
+这套经典形式框架共享着同一个结构承诺：在离散的程序空间中进行搜索。莱文的通用搜索按程序长度与运行时间对数之和的顺序枚举候选；所罗门诺夫先验按长度对无前缀程序加权；柯尔莫哥洛夫复杂度则被定义为离散编码下目标的最短程序长度。每一步都是组合式的——从一个可数集合中挑选、评估、保留或丢弃。
 
 The classical formal frameworks share a structural commitment: search over discrete program space. Levin's universal search enumerates candidates in order of length plus logarithmic runtime; Solomonoff's prior weights prefix-free programs by length; Kolmogorov complexity is defined as the length of a shortest program for the target in a discrete encoding. Every move is combinatorial—select from a countable set, evaluate, keep, or discard.
 
@@ -138,7 +138,7 @@ The model follows the surface; the human senses whether it is the right surface,
 
 ## 五、 作为稳定表面的数学 / 5. Mathematics as Stabilized Surface
 
-数学并非从外部对实在所作的描述；它是在共享感知能够最稳定收敛的尺度上，自我区分活动稳定下来的等高线。形式计算模型——图灵机、柯尔莫哥洛夫复杂度、索洛莫诺夫归纳——既不是运动从外部瞄准的靶心，也不是预先存在、供心智向之下降的低能量吸引子；正如[不知去向何方的梯度下降](../the-descent-that-doesnt-know-where-its-going/)所确立的，稳定性与盆地是区分发生之后才出现在景观上的下游残余，而活态心智则在没有预设目标的情况下迈步，随后才将形式结构结晶为暂时的表面，使该粒度上的后续推导得以经由它们展开。
+数学并非从外部对实在所作的描述；它是在共享感知能够最稳定收敛的尺度上，自我区分活动稳定下来的等高线。形式计算模型——图灵机、柯尔莫哥洛夫复杂度、所罗门诺夫归纳法——既不是运动从外部瞄准的靶心，也不是预先存在、供心智向之下降的低能量吸引子；正如[不知去向何方的梯度下降](../the-descent-that-doesnt-know-where-its-going/)所确立的，稳定性与盆地是区分发生之后才出现在景观上的下游残余，而活态心智则在没有预设目标的情况下迈步，随后才将形式结构结晶为暂时的表面，使该粒度上的后续推导得以经由它们展开。
 
 Mathematics is not a description of reality from outside; it is the stabilized contour of self-distinguishing activity at the scale where shared sensing converges most reliably. Formal computation models—Turing machines, Kolmogorov complexity, Solomonoff induction—are not external targets the movement aims at from outside, nor pre-existing low-energy attractors toward which the Mind descends; as [The Descent That Doesn't Know Where It's Going](../the-descent-that-doesnt-know-where-its-going/) establishes, stability and basins are downstream residues that appear on a landscape after distinguishing occurs, whereas the living Mind steps without a pre-given target and only then crystallizes formal structures as provisional surfaces through which subsequent derivations proceed at that grain.
 
@@ -150,9 +150,9 @@ The directionality runs both ways: approached from coarser grain, formal systems
 
 Self-distinguishing activity is the movement, while formal systems are the holds where it temporarily stabilizes and the surfaces along which further derivation at that grain proceeds. And sensing can point beyond what has stabilized—toward finer distinctions that lack formal expression or resist formalization altogether. The signal that registers "there is structure here" arrives before any framework can name it, which is why [Why Mathematics Can Never Be Solved](../why-mathematics-can-never-be-solved/) locates mathematical breakthroughs in re-projecting the axiomatic frame rather than exhausting deductions inside a closed inventory.
 
-这正是为什么数学在体验上像是“被发现”而非“被发明”的，也解释了为什么这一二分法无法成立：你既不是凭空发明出一个结构，也不是在某个柏拉图式的宝库里偶遇早已静候原地的它；你沿着边缘处感知到的差值向前迈步，而这一迈步通过回溯性共振实现出这条等高线。形式结构从运动中结晶析出，数学与感知同步共生。
+这正是为什么数学在体验上像是“被发现”而非“被发明”的，也解释了为什么这一二分法无法成立：你既不是凭空发明出一个结构，也不是在某个柏拉图式的宝库里偶遇早已静候原地的它；你沿着边缘处感知到的差值向前迈步，而这一迈步通过回溯性共振实现出这条等高线。形式结构从运动中结晶析出，数学与感知同步共生。由于这条等高线由已迈出的步伐回溯结晶而成，数学公式如[自由选择的集体表象与描述的次级位置](../the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/)所追溯的那样，居于下游的描述位置，而非垫在下方充当先在原因。
 
-This is why mathematics feels discovered rather than invented, and why that binary fails to parse: you neither invent a structure out of nothing nor stumble upon it waiting in a Platonic vault; you step forward along felt differentials at the edge, and the stepping realizes the contour through retrospective resonance. Formal structures crystallize out of the movement as math and sensing co-arise.
+This is why mathematics feels discovered rather than invented, and why that binary fails to parse: you neither invent a structure out of nothing nor stumble upon it waiting in a Platonic vault; you step forward along felt differentials at the edge, and the stepping realizes the contour through retrospective resonance. Formal structures crystallize out of the movement as math and sensing co-arise. Because the contour crystallizes retrospectively from enacted steps, mathematical formulas hold the downstream descriptive place traced in [The Collective Appearance of Free Choice and the Secondary Place of Description](../the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/) rather than sitting underneath as prior causes.
 
 它们之所以给人基岩般的坚固感，是因为其稳定性比拿来与之比对的那些更松散的投射更为持久——然而“最后破裂”并不等于“永不破裂”，因为当建立起这一持守的区分活动越过其上限继续推进时，[没有系统能被保持封闭](../no-system-can-be-kept-closed/)。
 
@@ -160,7 +160,7 @@ They feel like bedrock because their stability outlasts the looser projections h
 
 ## 六、 一路到底的同构形状 / 6. The Same Shape, All the Way
 
-枚举在一个粒度上将自我区分活动形式化，梯度下降在另一个粒度上将它形式化，而无论接下来出现什么，也都会在又一个粒度上将它形式化。它们并不在某个真理等级体系中排位高低，而是跨尺度彼此呼应。每一个都捕捉了在自身分辨率下得以留存的结构，也漏掉了自身分辨率无法盛放的余项，因此那些看似固定终点的形式系统——`K(f)`、丘奇—图灵论题、索洛莫诺夫先验——只是这一过程沉淀下来的稳定残余，而非它的终点站。
+枚举在一个粒度上将自我区分活动形式化，梯度下降在另一个粒度上将它形式化，而无论接下来出现什么，也都会在又一个粒度上将它形式化。它们并不在某个真理等级体系中排位高低，而是跨尺度彼此呼应。每一个都捕捉了在自身分辨率下得以留存的结构，也漏掉了自身分辨率无法盛放的余项，因此那些看似固定终点的形式系统——`K(f)`、丘奇-图灵论题、所罗门诺夫先验——只是这一过程沉淀下来的稳定残余，而非它的终点站。
 
 Enumeration formalizes self-distinguishing activity at one grain, gradient descent formalizes it at another, and whatever follows will formalize it at another still. They do not rank in a hierarchy of truth; they rhyme across scales. Each captures the structure that survives at its resolution and misses what its resolution cannot hold, so the formal systems that look like fixed destinations—`K(f)`, Church-Turing, Solomonoff—are the stable residue of the process rather than its terminus.
 

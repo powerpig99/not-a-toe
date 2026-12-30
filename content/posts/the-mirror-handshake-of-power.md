@@ -58,9 +58,9 @@ flowchart TD
 
 When a command arrives, it is the mind receiving it that, at its own origin, estimates the cost of defiance, the weight of carrying things alone and the unknown risk, and then makes the call to hand over the decision and fall back to carrying it out. The cost can be extremely heavy; that weight is friction registered at the origin, and this analysis does not lighten it. The analysis only points to where the call is made. Without that step of handing over, a command is a string of sound waves trembling in the air.
 
-由此也能读懂中枢的引力。位于金字塔顶端的人只有一具身体和一天二十四小时，无法亲手维持亿万人的秩序。从中枢那里感到的巨大引力，是无数人持续让渡的向量累加出的借来质量，握手撤回多少，这份质量便减少多少。
+由此也能读懂中枢的引力。位于金字塔顶端的人只有一具身体和一天二十四小时，无法亲手维持亿万人的秩序。从中枢那里感到的巨大引力，是无数人持续让渡的向量累加出的借来质量，握手撤回多少，这份质量便减少多少。如[自由选择的集体表象与描述的次级位置](../the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/)所追溯的，大规模下登记为中枢引力的，是自由选择反复发生并聚合而成的表象，其间的被强制感仍是可收回的内部立场。
 
-The pull of a center can be read the same way. Whoever sits at the top of a pyramid has one body and twenty-four hours in a day, and cannot personally keep order among millions. The enormous pull felt from the center is borrowed mass, summed from the vectors that countless people keep handing over, and it shrinks by exactly as much as the handshakes are withdrawn.
+The pull of a center can be read the same way. Whoever sits at the top of a pyramid has one body and twenty-four hours in a day, and cannot personally keep order among millions. The enormous pull felt from the center is borrowed mass, summed from the vectors that countless people keep handing over, and it shrinks by as much as the handshakes are withdrawn. What registers at scale as a center's pull is the aggregated appearance of repeated free choices, where felt compulsion stays a withdrawable internal stance, as [The Collective Appearance of Free Choice and the Secondary Place of Description](../the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/) traces.
 
 ## 二、 握手在各个维度上并不相同 / 2. The Handshake Differs by Dimension
 

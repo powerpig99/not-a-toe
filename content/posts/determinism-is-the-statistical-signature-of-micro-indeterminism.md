@@ -32,9 +32,9 @@ The puzzle modern physics meets at the microscopic scale lands here too. The phy
 
 ## 三、 统计聚合的魔术：以抹去个体换取可预测性 / 3. The Statistical Sleight of Hand: Purchasing Predictability by Erasing the Individual
 
-正因为外部观察者无法预测单一的自由变量，认知发展出了一种精巧的代偿：既然无法测定单独的个体，便转而观测由大量自由变量构成的群体或系综。当成千上万、数百万乃至数万亿个各自不可预测的事件被汇聚在一起时，大数定律与中心极限定理使个体涨落在庞大的分母中相互抵消，相对涨落随样本量 N 的增加按 1/√N 收缩。
+正因为外部观察者无法预测单一的自由变量，认知发展出了一种精巧的代偿：既然无法测定单独的个体，便转而观测由大量自由变量构成的群体或系综。当成千上万、数百万乃至数万亿个各自不可预测的事件被汇聚在一起时，个体涨落在庞大的分母中相互抵消，相对涨落随样本量 N 的增加按 1/√N 收缩——这一聚合平滑由大数定律与中心极限定理在事后登记，数学公式由此停留在已汇聚事件的下游，而非其先在驱动者，正如[自由选择的集体表象与描述的次级位置](../the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/)所追溯的。
 
-Because an outside observer cannot predict a single free variable, cognition developed an ingenious compensation: unable to determine the individual, it turns to observe a population or ensemble of many free variables. When thousands, millions, or trillions of individually unpredictable events are pooled together, the law of large numbers and the central limit theorem make individual fluctuations cancel inside the vast denominator, and relative fluctuations shrink as 1/√N as the sample size N grows.
+Because an outside observer cannot predict a single free variable, cognition developed an ingenious compensation: unable to determine the individual, it turns to observe a population or ensemble of many free variables. When thousands, millions, or trillions of individually unpredictable events are pooled together, individual fluctuations offset inside the vast denominator and relative fluctuations shrink as 1/√N as the sample size N grows—the aggregate smoothing that the law of large numbers and the central limit theorem register afterward, keeping mathematical formulas downstream of the pooled events rather than their prior driver, as [The Collective Appearance of Free Choice and the Secondary Place of Description](../the-collective-appearance-of-free-choice-and-the-secondary-place-of-description/) traces.
 
 于是杂乱的微观噪声消失了，取而代之的是平滑而高度确定的宏观曲线。单个气体分子的碰撞是不可预测的，10²³ 个分子汇聚在一起，便呈现出理想气体状态方程 PV = nRT 的刚性规律。单次抛硬币是悬念，大量抛掷的累计偏差却稳定地落在 √N 的尺度上——即便在固定不变的算术里，如[全息回声](../the-holographic-echo-reverse-engineering-quantum-indeterminacy-via-the-riemann-zeta-function/)所追溯，彼此关联的谱模态在渐近极限处被压缩，黎曼猜想也等价于素数计数误差保持在同一平方根尺度之内，至多相差一个对数因子，即随机游走所给出的量级。单个司机的驾驶决策无法预知，精算师的汇总大盘却能以很高的精度估出明年碰撞事故的总数。审视这些宏观结构，观察者松了一口气，宣布世界是确定而有规律的。
 
