@@ -44,9 +44,9 @@ The proposal of Hilbert and Pólya finds its support here: the imaginary parts �
 
 ## 三、 极限处的确定 / 3. Determinacy at the Limit
 
-不确定的涨落如何给出素数那样的刚性？经由渐近的行为。单次抛硬币的结果未定，是 0 或 1。抛掷的次数不断增加时，正面的比例以概率 1 收敛到 1/2，大数定律把局部的不可测洗成了整体的锐利。
+不确定的涨落如何给出素数那样的刚性？经由渐近的行为。单次抛硬币的结果未定，是 0 或 1。抛掷的次数不断增加时，个体涨落在聚合中相互抵消，正面的比例以概率 1 收敛到 1/2。局部的不可测让位于整体的锐利，这一渐近平滑由大数定律在极限处登记，而非由它生成。
 
-How do indeterminate fluctuations yield a rigidity like that of the primes? Through asymptotic behavior. The outcome of a single coin toss is undetermined, 0 or 1. As the number of tosses keeps growing, the proportion of heads converges to 1/2 with probability 1, and the law of large numbers washes local unpredictability into sharpness of the whole.
+How do indeterminate fluctuations yield a rigidity like that of the primes? Through asymptotic behavior. The outcome of a single coin toss is undetermined, 0 or 1. As the number of tosses keeps growing, individual fluctuations offset across the aggregate and the proportion of heads converges to 1/2 with probability 1. Local unpredictability gives way to sharpness of the whole, an asymptotic smoothing that the law of large numbers registers at the limit rather than produces.
 
 黎曼猜想有一个等价的表述，说的正是涨落的尺度：素数计数函数 π(x) 与对数积分 Li(x) 之差满足 π(x) − Li(x) = O(√x · ln x)。其中的指数 1/2 与 x 步随机游走累积偏离的尺度吻合；这一偏离的相对大小 √x / x 随 x 增大而趋于零，正是彼此独立的随机步伐会在趋势周围留下的宏观包络。
 

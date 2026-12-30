@@ -221,8 +221,8 @@ flowchart TD
         Cut["边界上的单次动作 +1：事前无法算定"]
         Inflow["新的自由变量不断跨入视界"]
         Lock["数量极大的关系相互锁定并稳定"]
-        Average["大数定律：个别的涨落在总体中抵消"]
-        Laws["显现为经典力学与平滑的时空定律"]
+        Average["个别涨落在总体中相互抵消，留下平稳的宏观均值"]
+        Laws["事后由大数定律、经典力学与平滑的时空定律登记"]
         Cut --> Lock
         Inflow --> Lock
         Lock --> Average
@@ -245,8 +245,8 @@ flowchart TD
         Cut["A single act at the boundary +1: not computable beforehand"]
         Inflow["New free variables keep crossing into the horizon"]
         Lock["An enormous number of relationships lock together and stabilize"]
-        Average["Law of large numbers: individual fluctuations cancel in the aggregate"]
-        Laws["Appears as classical mechanics and smooth laws of spacetime"]
+        Average["Individual fluctuations cancel in the aggregate, leaving a steady macroscopic mean"]
+        Laws["Registered afterward by the law of large numbers, classical mechanics, and smooth laws of spacetime"]
         Cut --> Lock
         Inflow --> Lock
         Lock --> Average
@@ -268,9 +268,9 @@ The statistics of population and economy offer a close analogy. Which café a pa
 
 The determinacy of classical physics is census data of this kind at the macroscopic scale. When an enormous number of microscopic free variables lock into a block of granite or a planet, every small fluctuation cancels against others in the overall average, and what remains on macroscopic instruments is a mean that evolves steadily and slowly. Classical mechanics and general relativity are therefore high-order statistical fits to this slow sediment, extremely precise within the range of the fit, with their boundary where they are taken as edicts prior to all observation.
 
-还需要说明一点。这些数量极大的自由变量不是在某个开端一次分发完毕的存量，它们是随着每一次观测不断被带进视界的增量。在接触之前，没有任何早先的帧保有轨迹或前因来固定跨入视界的事件；设想当下视界之外有一段早已完结的隐藏因果史，是在投射一个任何观测都无从触及的无人视角。当这类事件越过边界、第一次与观测交握时，到来的不是拨开局域无知后显露的既定前因，而是尚未固定的自由变量（+1）。波函数是这种跨入留在数学里的记号。宏观的确定因此不像一架自古上紧发条、不断走松的钟，它是一个仍在进行的稳定化过程，每一步观测都纳入新的自由变量，并经由大数定律把它们织进平稳的秩序。
+还需要说明一点。这些数量极大的自由变量不是在某个开端一次分发完毕的存量，它们是随着每一次观测不断被带进视界的增量。在接触之前，没有任何早先的帧保有轨迹或前因来固定跨入视界的事件；设想当下视界之外有一段早已完结的隐藏因果史，是在投射一个任何观测都无从触及的无人视角。当这类事件越过边界、第一次与观测交握时，到来的不是拨开局域无知后显露的既定前因，而是尚未固定的自由变量（+1）。波函数是这种跨入留在数学里的记号。宏观的确定因此不像一架自古上紧发条、不断走松的钟，它是一个仍在进行的稳定化过程，每一步观测都纳入新的自由变量，并把它们织进平稳的秩序——这一聚合稳定性由大数定律在事后登记。
 
-One more point needs stating. This enormous number of free variables is not a stock handed out once at some beginning; it is an increment continually brought inside the horizon with every observation. Before contact, no prior frame holds a trajectory or prior cause that fixes an event crossing into the horizon; picturing a hidden history of causes already completed outside the present horizon projects a view from nowhere that no observation can reach. When such events cross the boundary and first shake hands with observation, they arrive not as settled causes unveiled past local ignorance, but as unfixed free variables (+1). The wavefunction is the mark this crossing leaves in the mathematics. Macroscopic determinacy is thus unlike a clock wound up long ago and steadily running down; it is a stabilizing process still under way, each step of observation taking in new free variables and weaving them, through the law of large numbers, into a steady order.
+One more point needs stating. This enormous number of free variables is not a stock handed out once at some beginning; it is an increment continually brought inside the horizon with every observation. Before contact, no prior frame holds a trajectory or prior cause that fixes an event crossing into the horizon; picturing a hidden history of causes already completed outside the present horizon projects a view from nowhere that no observation can reach. When such events cross the boundary and first shake hands with observation, they arrive not as settled causes unveiled past local ignorance, but as unfixed free variables (+1). The wavefunction is the mark this crossing leaves in the mathematics. Macroscopic determinacy is thus unlike a clock wound up long ago and steadily running down; it is a stabilizing process still under way, each step of observation taking in new free variables and weaving them into a steady order—an aggregate stability that the law of large numbers registers afterward.
 
 ## 五、 物质与心智是节律上的分别 / 5. Matter and Mind as a Difference of Cadence
 
