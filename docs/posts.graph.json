@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-30T13:10:28.179Z",
+    "generated_at": "2026-12-30T18:56:26.275Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -298,6 +298,7 @@
       "content/posts/the-comparison-that-relocates-the-cause.md": "b2671ed32f8b",
       "content/posts/the-compassion-is-the-mechanism-of-obscuration.md": "28d41a960fc7",
       "content/posts/the-continuum-is-a-modeling-convenience.md": "a0e55646f318",
+      "content/posts/the-continuum-is-downstream-registration-of-the-prior.md": "28f1faff2596",
       "content/posts/the-continuum-of-the-fold.md": "0fd58d6e2106",
       "content/posts/the-coordinators-category-error.md": "e9b3a488df1b",
       "content/posts/the-cut-moves-but-never-vanishes.md": "b5189406dc9f",
@@ -539,9 +540,9 @@
       "content/book/agentic-systems.md": "8be026c2c8f4",
       "content/book/causality.md": "dd5f816f6df3",
       "content/book/collective-and-ideology.md": "45767d3387a1",
-      "content/book/consciousness.md": "876342fdae10",
+      "content/book/consciousness.md": "55672fdd349d",
       "content/book/economics.md": "069c09d7e96d",
-      "content/book/index-of-premises.md": "215f41f639e0",
+      "content/book/index-of-premises.md": "43bd4071cf74",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "089e1ea56a3d",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -561,16 +562,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 527,
-      "edges": 17170,
-      "unique_directed": 8456,
+      "posts": 528,
+      "edges": 17194,
+      "unique_directed": 8468,
       "missing_targets": 0,
-      "one_way": 2166,
+      "one_way": 2178,
       "isolated": 0,
-      "posts_with_outbound": 527,
+      "posts_with_outbound": 528,
       "book_pages": 24,
-      "book_edges": 2163,
-      "posts_reached_by_book": 527
+      "book_edges": 2168,
+      "posts_reached_by_book": 528
     }
   },
   "hubs_in": [
@@ -977,7 +978,7 @@
       "path": "content/posts/actual-infinity-born-inside-potential-infinity.md",
       "title": "实无限生于潜无限 / Actual Infinity Born Inside Potential Infinity",
       "hash": "6f688ab99507",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 14,
       "links_out": [
         "the-built-in-infinity-of-integers-and-the-backgrounded-choice",
@@ -1780,7 +1781,7 @@
       "path": "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md",
       "title": "因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere",
       "hash": "7808383577a9",
-      "in_degree": 27,
+      "in_degree": 28,
       "out_degree": 24,
       "links_out": [
         "the-cut-moves-but-never-vanishes",
@@ -2448,7 +2449,7 @@
       "path": "content/posts/consciousness-never-appears-as-data-among-data.md",
       "title": "意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data",
       "hash": "643e013e00f7",
-      "in_degree": 30,
+      "in_degree": 31,
       "out_degree": 28,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
@@ -2992,7 +2993,7 @@
       "path": "content/posts/dropping-the-independent-world-presumption-and-open-practical-inquiry.md",
       "title": "独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry",
       "hash": "a32335ce0512",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 18,
       "links_out": [
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -3724,7 +3725,7 @@
       "path": "content/posts/first-person-priority-and-inseparable-causality.md",
       "title": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality",
       "hash": "26facc3bfabd",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 17,
       "links_out": [
         "the-functionalism-no-functionalist-can-hold",
@@ -4642,7 +4643,7 @@
       "path": "content/posts/infinity-within-the-seat.md",
       "title": "座位之内的无限进程 / Infinity Within the Seat",
       "hash": "f855f9138d0d",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 27,
       "links_out": [
         "one-cannot-escape-ones-own-mind",
@@ -5208,7 +5209,7 @@
       "path": "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md",
       "title": "物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception",
       "hash": "ebbb9a27edbf",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 12,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -5842,7 +5843,7 @@
       "path": "content/posts/objects-are-stabilized-relationships.md",
       "title": "对象是被稳定化的关系 / Objects Are Stabilized Relationships",
       "hash": "a58d47996902",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 11,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -5865,7 +5866,7 @@
       "path": "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md",
       "title": "观察、区分活动与心智的开放地基 / Observation, Distinguishing Activity, and the Open Ground of Mind",
       "hash": "8fc5e53baab7",
-      "in_degree": 22,
+      "in_degree": 23,
       "out_degree": 19,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
@@ -6052,7 +6053,7 @@
       "path": "content/posts/one-cannot-escape-ones-own-mind.md",
       "title": "无法逃逸的心智视界 / One Cannot Escape One's Own Mind",
       "hash": "0355b0b34119",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 21,
       "links_out": [
         "subtracting-consciousness-at-the-source",
@@ -9110,7 +9111,7 @@
       "path": "content/posts/the-continuum-is-a-modeling-convenience.md",
       "title": "连续性作为建模的权宜之计 / The Continuum is a Modeling Convenience",
       "hash": "a0e55646f318",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 10,
       "links_out": [
         "demanding-a-toe-freezes-time-into-a-catalog",
@@ -9123,6 +9124,30 @@
         "your-codebase-is-memory",
         "architecture-of-recursive-distinction",
         "the-black-and-white-sample-frame-and-the-extrapolated-universe"
+      ]
+    },
+    {
+      "id": "post:the-continuum-is-downstream-registration-of-the-prior",
+      "kind": "post",
+      "slug": "the-continuum-is-downstream-registration-of-the-prior",
+      "path": "content/posts/the-continuum-is-downstream-registration-of-the-prior.md",
+      "title": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior",
+      "hash": "28f1faff2596",
+      "in_degree": 0,
+      "out_degree": 12,
+      "links_out": [
+        "the-continuum-is-a-modeling-convenience",
+        "actual-infinity-born-inside-potential-infinity",
+        "infinity-within-the-seat",
+        "first-person-priority-and-inseparable-causality",
+        "observation-distinguishing-activity-and-the-open-ground-of-mind",
+        "objects-are-stabilized-relationships",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
+        "the-grammar-of-finding-and-the-fading-observer",
+        "consciousness-never-appears-as-data-among-data",
+        "one-cannot-escape-ones-own-mind",
+        "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+        "dropping-the-independent-world-presumption-and-open-practical-inquiry"
       ]
     },
     {
@@ -10444,7 +10469,7 @@
       "path": "content/posts/the-grammar-of-finding-and-the-fading-observer.md",
       "title": "寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer",
       "hash": "f0dd9ffb5a15",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 15,
       "links_out": [
         "on-closed-systems-open-minds-and-the-limits-of-proof",
@@ -74359,6 +74384,150 @@
       "label": "The Black-and-White Sample Frame and the Extrapolated Universe"
     },
     {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "the-continuum-is-a-modeling-convenience",
+      "rel": "points_to",
+      "label": "连续性作为建模的权宜之计"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "actual-infinity-born-inside-potential-infinity",
+      "rel": "points_to",
+      "label": "实无限生于潜无限"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "the-continuum-is-a-modeling-convenience",
+      "rel": "points_to",
+      "label": "The Continuum is a Modeling Convenience"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "actual-infinity-born-inside-potential-infinity",
+      "rel": "points_to",
+      "label": "Actual Infinity Born Inside Potential Infinity"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "座位之内的无限进程"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "infinity-within-the-seat",
+      "rel": "points_to",
+      "label": "Infinity Within the Seat"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "第一人称优先与不可分离的因果"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "first-person-priority-and-inseparable-causality",
+      "rel": "points_to",
+      "label": "First-Person Priority and Inseparable Causality"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "rel": "points_to",
+      "label": "观察、区分活动与心智的开放地基"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "rel": "points_to",
+      "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "objects-are-stabilized-relationships",
+      "rel": "points_to",
+      "label": "对象是被稳定化的关系"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "objects-are-stabilized-relationships",
+      "rel": "points_to",
+      "label": "Objects Are Stabilized Relationships"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "the-grammar-of-finding-and-the-fading-observer",
+      "rel": "points_to",
+      "label": "寻觅的语法与淡出的观察者"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "consciousness-never-appears-as-data-among-data",
+      "rel": "points_to",
+      "label": "意识从不作为数据出现在数据之中"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "the-grammar-of-finding-and-the-fading-observer",
+      "rel": "points_to",
+      "label": "The Grammar of Finding and the Fading Observer"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "consciousness-never-appears-as-data-among-data",
+      "rel": "points_to",
+      "label": "Consciousness Never Appears as Data Among Data"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "one-cannot-escape-ones-own-mind",
+      "rel": "points_to",
+      "label": "无法逃逸的心智视界"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "one-cannot-escape-ones-own-mind",
+      "rel": "points_to",
+      "label": "One Cannot Escape One's Own Mind"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "因果的自反性与物理的无源假定"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "causality-is-irreducible-the-physical-is-a-view-from-nowhere",
+      "rel": "points_to",
+      "label": "Causality is Irreducible; The Physical is a View from Nowhere"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "独立世界预设的放下与开放实践探究"
+    },
+    {
+      "from": "the-continuum-is-downstream-registration-of-the-prior",
+      "to": "dropping-the-independent-world-presumption-and-open-practical-inquiry",
+      "rel": "points_to",
+      "label": "Dropping the Independent-World Presumption and Open Practical Inquiry"
+    },
+    {
       "from": "the-continuum-of-the-fold",
       "to": "the-geometry-of-mind",
       "rel": "points_to",
@@ -118587,8 +118756,8 @@
         "slug": "consciousness",
         "path": "content/book/consciousness.md",
         "title": "意识与第一人称先验 / Consciousness and the First-Person Prior",
-        "hash": "876342fdae10",
-        "out_degree": 31
+        "hash": "55672fdd349d",
+        "out_degree": 32
       },
       {
         "id": "book:economics",
@@ -118605,8 +118774,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "215f41f639e0",
-        "out_degree": 527
+        "hash": "43bd4071cf74",
+        "out_degree": 528
       },
       {
         "id": "book:intelligence",
@@ -119518,6 +119687,12 @@
         "to": "the-extension-of-inference-and-indistinguishable-projection",
         "rel": "collects",
         "label": "推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection"
+      },
+      {
+        "from": "book:consciousness",
+        "to": "the-continuum-is-downstream-registration-of-the-prior",
+        "rel": "collects",
+        "label": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior"
       },
       {
         "from": "book:economics",
@@ -121045,6 +121220,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-continuum-is-downstream-registration-of-the-prior",
+        "rel": "collects",
+        "label": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-initial-distinction",
         "rel": "collects",
         "label": "最初的区分 / The Initial Distinction"
@@ -121978,6 +122159,12 @@
         "to": "first-person-priority-and-inseparable-causality",
         "rel": "collects",
         "label": "第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-continuum-is-downstream-registration-of-the-prior",
+        "rel": "collects",
+        "label": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior"
       },
       {
         "from": "book:index-of-premises",
@@ -123688,6 +123875,12 @@
         "to": "the-perceiver-and-the-trace",
         "rel": "collects",
         "label": "感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-continuum-is-downstream-registration-of-the-prior",
+        "rel": "collects",
+        "label": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior"
       },
       {
         "from": "book:index-of-premises",
@@ -125632,6 +125825,12 @@
         "to": "the-internal-conflict-of-truth-and-the-extension-of-the-frame",
         "rel": "collects",
         "label": "真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-continuum-is-downstream-registration-of-the-prior",
+        "rel": "collects",
+        "label": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior"
       },
       {
         "from": "book:index-of-premises",

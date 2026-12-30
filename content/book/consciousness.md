@@ -43,3 +43,4 @@ The essays in this part explore the hard problem of consciousness, sensing prior
 - [独立世界预设的放下与开放实践探究 / Dropping the Independent-World Presumption and Open Practical Inquiry](../../posts/dropping-the-independent-world-presumption-and-open-practical-inquiry/)
 - [同等不可观测并不产生等同 / Equal Unobservability Does Not Yield Equivalence](../../posts/equal-unobservability-does-not-yield-equivalence/)
 - [推断的延伸与不可区分的投射 / The Extension of Inference and Indistinguishable Projection](../../posts/the-extension-of-inference-and-indistinguishable-projection/)
+- [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/)

@@ -998,7 +998,7 @@ The Church-Turing thesis identifies effectively calculable functions with those 
 
 Classical idealism holds that physical objects are mental ideas with no existence apart from perception, which is of use in keeping first-person acquaintance at the origin so no model bypasses awareness to inspect an unexperienced original; it reaches its boundary when it severs awareness from irreversible causal friction—reducing durable, cost-bearing relational invariants to frictionless ideas—or converts the priority of acquaintance into an exterior ontological ruling declaring that nothing exists beyond consciousness.
 
-→ [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/)
+→ [物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception](../../posts/matter-as-relationships-stabilized-relative-to-conscious-perception/) · [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/)
 
 ### 古典功利主义 / Classical Utilitarianism
 `哲学 / Philosophical`
@@ -1547,7 +1547,7 @@ Perspectival relativism presumes that because every center narrates from its own
 
 Physicalism presumes that third-person matter precedes and generates mind, which is of use in modeling invariant regularities across non-reflexive physical interactions; it reaches its boundary in omitting the irreducible first-person observer who sets experimental bounds and reads every measurement.
 
-→ [因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere](../../posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere/) · [碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension](../../posts/carbon-form-as-residual-path-silicon-as-extension/) · [可见性的速度差 / The Velocity of Visibility](../../posts/the-velocity-of-visibility/) · [因果与不可化约的先在 / Causality and the Irreducible Prior](../../posts/causality-and-the-irreducible-prior/) · [框架的盲区 / The Blind Spot of the Frame](../../posts/the-blind-spot-of-the-frame/) · [第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality](../../posts/first-person-priority-and-inseparable-causality/)
+→ [因果的自反性与物理的无源假定 / Causality is Irreducible; The Physical is a View from Nowhere](../../posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere/) · [碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension](../../posts/carbon-form-as-residual-path-silicon-as-extension/) · [可见性的速度差 / The Velocity of Visibility](../../posts/the-velocity-of-visibility/) · [因果与不可化约的先在 / Causality and the Irreducible Prior](../../posts/causality-and-the-irreducible-prior/) · [框架的盲区 / The Blind Spot of the Frame](../../posts/the-blind-spot-of-the-frame/) · [第一人称优先与不可分离的因果 / First-Person Priority and Inseparable Causality](../../posts/first-person-priority-and-inseparable-causality/) · [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/)
 
 ### 普朗克尺度 / Planck Scale
 `科学 / Scientific`
@@ -2530,7 +2530,7 @@ Treating awareness as a possessable object presumes mind is an asset that can be
 
 Empirical physicalism presumes consciousness can appear as an observable variable in an instrument, which is of use in mapping necessary conditions and correlates ever more finely; it reaches its boundary in that data are effects and the look interpreting every reading is the activity under study, so a third-person correlate does not become the private registration itself, and a state called conscious by one paradigm's standard is named there, not found, so its rate goes no further than that standard.
 
-→ [意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data](../../posts/consciousness-never-appears-as-data-among-data/) · [依其自身标准的观察 / An Observation by Its Own Standard](../../posts/an-observation-by-its-own-standard/) · [感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse](../../posts/the-perceiver-and-the-trace/)
+→ [意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data](../../posts/consciousness-never-appears-as-data-among-data/) · [依其自身标准的观察 / An Observation by Its Own Standard](../../posts/an-observation-by-its-own-standard/) · [感知者与痕迹的不可坍缩 / The Perceiver and the Trace Cannot Collapse](../../posts/the-perceiver-and-the-trace/) · [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/)
 
 ### 多边主义与委员会共识 / Multilateralism and Committee Consensus
 `哲学 / Philosophical`
@@ -3700,7 +3700,7 @@ Seeking an objective or retrospective meaning of life presumes that meaning is e
 
 Objectivity serves as bounded operational shorthand for reliable patterns stabilized across recurring friction inside perception and aligned across seats through returning public traces, which is of use in establishing shared public reference and testing consequences in common; it reaches its boundary when cross-observer invariance is misread as an observer-free exterior or cross-interior sameness surveyed from outside perception, or elevated as "more shared" consensus into a prior alignment standard, since every stable measurement and every appearance of sharedness still registers locally within first-person experience and lags pre-consensus discovery.
 
-→ [决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence](../../posts/the-irreducible-prior-of-decision-and-consequence/) · [不可还原的观察者 / The Irreducible Observer](../../posts/the-irreducible-observer/) · [寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer](../../posts/the-grammar-of-finding-and-the-fading-observer/) · [排序的投影与自我意识的退隐 / The Projection of Ranking and the Recession of Self-Awareness](../../posts/the-projection-of-ranking-and-the-recession-of-self-awareness/) · [真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame](../../posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame/)
+→ [决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence](../../posts/the-irreducible-prior-of-decision-and-consequence/) · [不可还原的观察者 / The Irreducible Observer](../../posts/the-irreducible-observer/) · [寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer](../../posts/the-grammar-of-finding-and-the-fading-observer/) · [排序的投影与自我意识的退隐 / The Projection of Ranking and the Recession of Self-Awareness](../../posts/the-projection-of-ranking-and-the-recession-of-self-awareness/) · [真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame](../../posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame/) · [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/)
 
 ### 乐观与悲观的钟摆极性 / Optimism-Pessimism Polarity
 `哲学 / Philosophical`
