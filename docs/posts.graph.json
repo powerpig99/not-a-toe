@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-30T23:58:28.269Z",
+    "generated_at": "2026-12-31T00:16:01.268Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -299,7 +299,7 @@
       "content/posts/the-compassion-is-the-mechanism-of-obscuration.md": "28d41a960fc7",
       "content/posts/the-continuum-is-a-modeling-convenience.md": "a0e55646f318",
       "content/posts/the-continuum-is-downstream-registration-of-the-prior.md": "28f1faff2596",
-      "content/posts/the-continuum-of-the-fold.md": "0fd58d6e2106",
+      "content/posts/the-continuum-of-the-fold.md": "6a081d811762",
       "content/posts/the-coordinators-category-error.md": "e9b3a488df1b",
       "content/posts/the-cut-moves-but-never-vanishes.md": "b5189406dc9f",
       "content/posts/the-defining-seat.md": "da67e82244e3",
@@ -563,10 +563,10 @@
     },
     "stats": {
       "posts": 528,
-      "edges": 17208,
-      "unique_directed": 8475,
+      "edges": 17210,
+      "unique_directed": 8476,
       "missing_targets": 0,
-      "one_way": 2175,
+      "one_way": 2176,
       "isolated": 0,
       "posts_with_outbound": 528,
       "book_pages": 24,
@@ -9137,7 +9137,7 @@
       "path": "content/posts/the-continuum-is-downstream-registration-of-the-prior.md",
       "title": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior",
       "hash": "28f1faff2596",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 12,
       "links_out": [
         "the-continuum-is-a-modeling-convenience",
@@ -9160,14 +9160,15 @@
       "slug": "the-continuum-of-the-fold",
       "path": "content/posts/the-continuum-of-the-fold.md",
       "title": "折叠的连续谱 / The Continuum of the Fold",
-      "hash": "0fd58d6e2106",
+      "hash": "6a081d811762",
       "in_degree": 16,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "the-geometry-of-mind",
         "carbon-form-as-residual-path-silicon-as-extension",
         "your-codebase-is-memory",
         "the-model-never-becomes-a-second-edge",
+        "the-continuum-is-downstream-registration-of-the-prior",
         "the-cut-moves-but-never-vanishes",
         "when-electrons-think",
         "the-extension-of-inference-and-indistinguishable-projection",
@@ -74632,9 +74633,21 @@
     },
     {
       "from": "the-continuum-of-the-fold",
+      "to": "the-continuum-is-downstream-registration-of-the-prior",
+      "rel": "points_to",
+      "label": "连续体是先在的下游登记"
+    },
+    {
+      "from": "the-continuum-of-the-fold",
       "to": "the-cut-moves-but-never-vanishes",
       "rel": "points_to",
       "label": "割点可移不可除"
+    },
+    {
+      "from": "the-continuum-of-the-fold",
+      "to": "the-continuum-is-downstream-registration-of-the-prior",
+      "rel": "points_to",
+      "label": "The Continuum Is Downstream Registration of the Prior"
     },
     {
       "from": "the-continuum-of-the-fold",
