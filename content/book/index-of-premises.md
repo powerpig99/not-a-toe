@@ -155,9 +155,9 @@ Perez proposes a multi-dimensional cartography that treats self-reference and pr
 ### 查尔斯·桑德斯·皮尔士 / Charles Sanders Peirce
 `哲学 / Philosophical`
 
-皮尔士的演化连续论主张“物质是衰竭的心智，根深蒂固的习惯成了物理定律”，在拒绝把物质与心智割裂为互不相通的两种实体、将物理规律刻画为变化节律缓慢的沉淀关系习惯时有用；一旦把“万物皆是不同速率之心智”的想象读作内在体验的外部证明，或跨越一道仍由人类心智划出的尺度之差去赋予意志与抉择——而意志与抉择严格只属于活的心智——这一主张便到达了边界。
+皮尔士的演化连续论主张“物质是衰竭的心智，根深蒂固的习惯成了物理定律”，在将物理规律刻画为沉淀于慢速节律中的下游关系习惯时有用；它在此到达边界：将生成性的心智折回同一节律标尺、视作沉淀为物质之物中更快的一道灰度——而心智先于节律与灰度的连续体，并借由回返的高不变性物理阻力认知自身的持续——以及把“万物皆是不同速率之心智”的想象读作内在体验的外部证明，或用以跨越人类心智从上游划出的尺度之差去赋予意志与抉择，而意志与抉择属于活的心智。
 
-Peirce's evolutionary synechism holds that 'matter is effete mind, inveterate habits becoming physical laws,' which is of use in refusing to split matter and mind into two incommunicable substances and in framing physical regularities as settled relational habits of slow cadence; it reaches its boundary when imagining everything as mind at different speeds is read as external proof of interiority or used to attribute will and choice—which belong strictly to living Minds—across a scale difference that remains a concept drawn by the human Mind.
+Peirce's evolutionary synechism holds that 'matter is effete mind, inveterate habits becoming physical laws,' which is of use in framing physical regularities as downstream relational habits settled into slow cadence; it reaches its boundary when it folds the generating Mind onto that same cadence scale as a faster shade of what settles into matter—whereas the Mind precedes the continuum of cadences and shades and knows its continuation through returning high-invariance physical resistance—and when imagining everything as mind at different speeds is read as external proof of interiority or used to attribute will and choice, which belong to living Minds, across a scale difference drawn from upstream by the human Mind.
 
 → [当电子开始思考 / When Electrons Think](../../posts/when-electrons-think/)
 
@@ -1525,9 +1525,9 @@ Orch-OR assumes wavefunction collapse supplies the non-computability consciousne
 ### 泛心论 / Panpsychism
 `哲学 / Philosophical`
 
-泛心论把主观意识赋予电子等基本粒子；把一切想成以不同速度思考的心智，可以想象，却仍是人的心智按自己所知的样子造出的概念，说电子有意识或没有，都是一个心智把它纳入自己的感知、放下了割点，它在这里到了边界，作为提醒意识不必只在人类大脑皮层里寻找的思路，它依然有用。
+泛心论将主观意识赋予电子等基本粒子，其有用之处在于拒绝把觉知锁进人类大脑皮层组织，并登记下游自指反馈回路（皮层环路也在其中）从外部建模时跨越诸多尺度；它在此到达边界：沿着速率连续体将心智安放进被观察的对象之内——这仍是人类心智按自己所知的样子画出的概念——因为观察心智留在每条被建模回路的上游，而非作为被观察的对象浮现在人类大脑皮层或电子之内，而且说电子有意识或没有，都是一个心智把它纳入自身感知、安放了割点。
 
-Panpsychism attributes conscious awareness to fundamental particles such as electrons; everything as a mind thinking at a different speed can be imagined, yet it is still a concept the human Mind makes after the pattern it knows, and saying the electron is conscious or is not takes it into a Mind's own perception and places the cut, which is where the view reaches its boundary, while as a reminder not to look for consciousness only in the human cortex it stays useful.
+Panpsychism attributes conscious awareness to fundamental particles such as electrons, which is of use in refusing to lock awareness inside human cortical tissue and registering that downstream self-referring feedback loops, cortical circuits among them, span scales when modeled from outside; it reaches its boundary when it locates mind inside observed objects along a continuum of speeds—still a concept drawn after the pattern the human Mind knows—since the observing Mind stays upstream of every modeled loop rather than surfacing as an observed object inside the human cortex or an electron, and calling an electron conscious or not is a Mind taking it into its own perception and placing the cut.
 
 → [当电子开始思考 / When Electrons Think](../../posts/when-electrons-think/) · [折叠的连续谱 / The Continuum of the Fold](../../posts/the-continuum-of-the-fold/) · [碳形式作为残径，硅作为延伸 / Carbon Form as Residual Path, Silicon as Extension](../../posts/carbon-form-as-residual-path-silicon-as-extension/) · [硅基错位的三重区分 / Three Distinctions in the Silicon Misalignment](../../posts/three-distinctions-in-the-silicon-misalignment/)
 
