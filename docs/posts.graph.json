@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-31T00:30:22.223Z",
+    "generated_at": "2026-12-31T10:08:28.437Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -539,7 +539,7 @@
       "content/book/agency-and-freedom.md": "70cb7130944b",
       "content/book/agentic-systems.md": "8be026c2c8f4",
       "content/book/causality.md": "dd5f816f6df3",
-      "content/book/collective-and-ideology.md": "45767d3387a1",
+      "content/book/collective-and-ideology.md": "cbc8186d1b41",
       "content/book/consciousness.md": "55672fdd349d",
       "content/book/economics.md": "069c09d7e96d",
       "content/book/index-of-premises.md": "8d3734f74742",
@@ -552,12 +552,13 @@
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "dfd1b1426dfa",
       "content/book/morality.md": "dd4bb4334ba2",
+      "content/book/organizations-and-institutions.md": "9877b7309306",
       "content/book/physics.md": "6ae30d09651e",
       "content/book/preface.md": "09791dd76ace",
       "content/book/relations-and-empathy.md": "18a81c926a96",
       "content/book/self-image-and-projection.md": "9bf6870d51fe",
-      "content/book/state-and-collective.md": "250a22ff1ccc",
-      "content/book/success-and-the-self.md": "231695be8864",
+      "content/book/state-and-collective.md": "3798729c80e5",
+      "content/book/success-and-the-self.md": "1587a27581e2",
       "content/book/surplus-and-redistribution.md": "69ee05034184",
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
@@ -569,7 +570,7 @@
       "one_way": 2176,
       "isolated": 0,
       "posts_with_outbound": 528,
-      "book_pages": 24,
+      "book_pages": 25,
       "book_edges": 2168,
       "posts_reached_by_book": 528
     }
@@ -118851,8 +118852,8 @@
         "slug": "collective-and-ideology",
         "path": "content/book/collective-and-ideology.md",
         "title": "集体身份、乌托邦与社会化 / Collective Identity, Utopia, and Socialization",
-        "hash": "45767d3387a1",
-        "out_degree": 19
+        "hash": "cbc8186d1b41",
+        "out_degree": 18
       },
       {
         "id": "book:consciousness",
@@ -118963,6 +118964,15 @@
         "out_degree": 25
       },
       {
+        "id": "book:organizations-and-institutions",
+        "kind": "book",
+        "slug": "organizations-and-institutions",
+        "path": "content/book/organizations-and-institutions.md",
+        "title": "组织、公司与建制 / Organizations, Companies, and Institutions",
+        "hash": "9877b7309306",
+        "out_degree": 8
+      },
+      {
         "id": "book:physics",
         "kind": "book",
         "slug": "physics",
@@ -119004,8 +119014,8 @@
         "slug": "state-and-collective",
         "path": "content/book/state-and-collective.md",
         "title": "国家、权威与权力的镜像 / The State, Authority, and the Mirror of Power",
-        "hash": "250a22ff1ccc",
-        "out_degree": 23
+        "hash": "3798729c80e5",
+        "out_degree": 18
       },
       {
         "id": "book:success-and-the-self",
@@ -119013,8 +119023,8 @@
         "slug": "success-and-the-self",
         "path": "content/book/success-and-the-self.md",
         "title": "成功学公式与复利路径 / The Formula of Success and Compounding",
-        "hash": "231695be8864",
-        "out_degree": 22
+        "hash": "1587a27581e2",
+        "out_degree": 20
       },
       {
         "id": "book:surplus-and-redistribution",
@@ -119491,12 +119501,6 @@
         "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
         "rel": "collects",
         "label": "自由选择的集体表象与描述的次级位置 / The Collective Appearance of Free Choice and the Secondary Place of Description"
-      },
-      {
-        "from": "book:collective-and-ideology",
-        "to": "name-negation-tendency",
-        "rel": "collects",
-        "label": "名称背反倾向 / The Name-Negation Tendency"
       },
       {
         "from": "book:collective-and-ideology",
@@ -130983,6 +130987,54 @@
         "label": "地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity"
       },
       {
+        "from": "book:organizations-and-institutions",
+        "to": "constraints_are_ground",
+        "rel": "collects",
+        "label": "约束即基底与作为平台的个体 / Constraints Are Ground"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "name-negation-tendency",
+        "rel": "collects",
+        "label": "名称背反倾向 / The Name-Negation Tendency"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "the-strategy-that-wasnt",
+        "rel": "collects",
+        "label": "从未作为战略的副业 / The Strategy That Wasn't"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "reality-doesnt-invoice-by-committee",
+        "rel": "collects",
+        "label": "现实不按委员会开账单 / Reality Doesn't Invoice by Committee"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "open-vision-in-a-closed-arena",
+        "rel": "collects",
+        "label": "封闭竞技场中的开放视野 / Open Vision in a Closed Arena"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "the-coordinators-category-error",
+        "rel": "collects",
+        "label": "协调者的范畴错误 / The Coordinator's Category Error"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "the-price-of-closing-optionality",
+        "rel": "collects",
+        "label": "关闭选择权的代价 / The Price of Closing Optionality"
+      },
+      {
+        "from": "book:organizations-and-institutions",
+        "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
+        "rel": "collects",
+        "label": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility"
+      },
+      {
         "from": "book:physics",
         "to": "selection-contradiction-and-open-reality",
         "rel": "collects",
@@ -131452,12 +131504,6 @@
       },
       {
         "from": "book:state-and-collective",
-        "to": "constraints_are_ground",
-        "rel": "collects",
-        "label": "约束即基底与作为平台的个体 / Constraints Are Ground"
-      },
-      {
-        "from": "book:state-and-collective",
         "to": "mises-state-analysis",
         "rel": "collects",
         "label": "米塞斯论国家与强制力的向量和 / Mises on the State and the Vector Sum of Coercion"
@@ -131467,12 +131513,6 @@
         "to": "sovereignty-essay",
         "rel": "collects",
         "label": "臣服作为错位的主权 / Surrender as Misaligned Sovereignty"
-      },
-      {
-        "from": "book:state-and-collective",
-        "to": "reality-doesnt-invoice-by-committee",
-        "rel": "collects",
-        "label": "现实不按委员会开账单 / Reality Doesn't Invoice by Committee"
       },
       {
         "from": "book:state-and-collective",
@@ -131491,18 +131531,6 @@
         "to": "what-works-is-the-belief",
         "rel": "collects",
         "label": "起作用的是信念 / What Works Is the Belief"
-      },
-      {
-        "from": "book:state-and-collective",
-        "to": "the-coordinators-category-error",
-        "rel": "collects",
-        "label": "协调者的范畴错误 / The Coordinator's Category Error"
-      },
-      {
-        "from": "book:state-and-collective",
-        "to": "open-vision-in-a-closed-arena",
-        "rel": "collects",
-        "label": "封闭竞技场中的开放视野 / Open Vision in a Closed Arena"
       },
       {
         "from": "book:state-and-collective",
@@ -131566,12 +131594,6 @@
       },
       {
         "from": "book:state-and-collective",
-        "to": "the-ultimateization-of-systems-and-the-inversion-of-utility",
-        "rel": "collects",
-        "label": "系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility"
-      },
-      {
-        "from": "book:state-and-collective",
         "to": "formal-unclosability-and-the-forced-compounding-of-residuals",
         "rel": "collects",
         "label": "形式不可闭合与残余的强制复利累积 / Formal Unclosability and the Forced Compounding of Residuals"
@@ -131587,12 +131609,6 @@
         "to": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "rel": "collects",
         "label": "因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms"
-      },
-      {
-        "from": "book:success-and-the-self",
-        "to": "the-strategy-that-wasnt",
-        "rel": "collects",
-        "label": "从未作为战略的副业 / The Strategy That Wasn't"
       },
       {
         "from": "book:success-and-the-self",
@@ -131629,12 +131645,6 @@
         "to": "having-more-is-never-the-cause",
         "rel": "collects",
         "label": "拥有更多从不是原因 / Having More Is Never the Cause"
-      },
-      {
-        "from": "book:success-and-the-self",
-        "to": "the-price-of-closing-optionality",
-        "rel": "collects",
-        "label": "关闭选择权的代价 / The Price of Closing Optionality"
       },
       {
         "from": "book:success-and-the-self",

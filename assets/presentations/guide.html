@@ -2653,7 +2653,8 @@
     const BOOK_DATA = __BOOK_DATA_JSON__;
 
     const PARTS_BY_SLUG = new Map((BOOK_DATA.parts || []).map((p) => [p.slug, p]));
-    const PART_COUNT = BOOK_DATA.partCount || (BOOK_DATA.parts ? BOOK_DATA.parts.length : 22);
+    const PART_COUNT = BOOK_DATA.partCount || (BOOK_DATA.parts ? BOOK_DATA.parts.length : 23);
+    const VOLUME_COUNT = BOOK_DATA.volumeCount || ((BOOK_DATA.volumes || []).filter((v) => v.number > 0).length || 6);
     const BOOK_SURFACES = PART_COUNT + 2; // parts + preface + index-of-premises
     const EN_NUM_WORDS = [
       '', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten',
@@ -2684,7 +2685,7 @@
         autoOn: 'Playing',
         overviewTitle: (n) => `Not a ToE — ${n}-Slide Panorama`,
         act1: 'ACT I · THE GROUND & MECHANICS',
-        act2: `ACT II · THE ${partWordEn(PART_COUNT).toUpperCase()} PARTS`,
+        act2: `ACT II · ${VOLUME_COUNT} VOLUMES · ${PART_COUNT} PARTS`,
         act3: 'ACT III · ARCHIVE & ENTRY',
         usefulWithin: 'Useful Within',
         boundaryBegins: 'Boundary Begins',
@@ -2697,7 +2698,7 @@
         linksUnit: 'incoming links',
         playTour: '▶ Play Narrated Tour',
         beginTour: 'Step Manually →',
-        jumpParts: `All ${PART_COUNT} Parts`,
+        jumpParts: `${VOLUME_COUNT} Vols · ${PART_COUNT} Parts`,
         enterBook: 'Enter Living Book',
         replay: '↺ Replay from Slide 1',
         openOverview: (n) => `⊞ Open ${n}-Slide Index`,
@@ -2762,12 +2763,12 @@
         autoOn: '播放中',
         overviewTitle: (n) => `非万物之理 · ${n} 页全景目录`,
         act1: '第一幕 · 起点与机制',
-        act2: `第二幕 · ${partWordZh(PART_COUNT)}卷全景`,
+        act2: `第二幕 · ${partWordZh(VOLUME_COUNT)}卷 ${partWordZh(PART_COUNT)}部全景`,
         act3: '第三幕 · 索引与进入',
         usefulWithin: '适用之内',
         boundaryBegins: '边界始于',
         premisesTraced: '追溯前提',
-        synapticBridges: '突触邻卷',
+        synapticBridges: '突触邻部',
         inspectPart: (n) => `⊞ 序言与全部 ${n} 篇`,
         openEssay: '阅读此篇 ↗',
         explorePart: (lbl, n) => `进入${lbl}（${n} 篇）→`,
@@ -2775,13 +2776,13 @@
         linksUnit: '条入链',
         playTour: '▶ 播放语音导览',
         beginTour: '手动翻页 →',
-        jumpParts: `${partWordZh(PART_COUNT)}卷全景`,
+        jumpParts: `${partWordZh(VOLUME_COUNT)}卷 ${partWordZh(PART_COUNT)}部`,
         enterBook: '进入活书首页',
         replay: '↺ 从第一页重播',
         openOverview: (n) => `⊞ 打开 ${n} 页全景目录`,
         coverDate: '一部活着的书 · 始于二〇二六年二月',
         coverHint: 'A 自动播放 · M 朗读 · O 目录 · L EN',
-        statParts: '卷结构',
+        statParts: '部结构',
         statEssays: '篇随笔',
         statLinks: '条突触链接',
         statPremises: '条前提索引',
@@ -2804,8 +2805,8 @@
         latticeTabChord: '突触晶格',
         latticeTabGrowth: '生长时间轴',
         latticeTabResnet: '动态残差回路',
-        latticeHint: '悬停检视真实连线 · 点击任一卷发射多层睡眠整合波',
-        latticeGrowthHint: `悬停任一月份，查看全书${partWordZh(PART_COUNT)}卷累积生长轨迹`,
+        latticeHint: '悬停检视真实连线 · 点击任一部发射多层睡眠整合波',
+        latticeGrowthHint: `悬停任一月份，查看全书${partWordZh(PART_COUNT)}部累积生长轨迹`,
         latticeResnetHint: '实时 yₗ₊₁ = yₗ + F(yₗ, θₗ) 回路 · 点击任一节点发射更新脉冲',
         orthoDrag: '拖动坐标图或滑杆，覆盖全区间：-90°（反万物之理）↔ 0°（正交 ⊥）↔ +90°（万物之理）',
         orthoPresetAnti: '-90° 反万物之理',
@@ -2824,7 +2825,7 @@
         way1Btn: '按部进入目录 →',
         way2Btn: '打开前提索引 →',
         way3Btn: '浏览全部日志 →',
-        drawerSearchPlaceholder: '筛选本卷随笔…',
+        drawerSearchPlaceholder: '筛选本部随笔…',
         drawerFilterAll: '全部（写作顺序）',
         drawerFilterHubs: '高频枢纽',
         drawerFilterMedia: '含影音解读',
@@ -2978,15 +2979,26 @@
           zh: '把对既有剩余的索取权当作创造引擎，压制纠偏信号、强化依赖循环，最终吃掉明天的种子。',
         },
       },
+      'organizations-and-institutions': {
+        surface: 'light', layout: 'plate-left', accent: '#c45b2b', emblem: 'orggrid',
+        useful: {
+          en: 'Coordinating division of labor, aligning expectations, and lowering collaboration friction across firms, labs, committees, and role structures.',
+          zh: '在公司、研究机构、委员会与分工层级中协调协作、收敛预期并降低摩擦。',
+        },
+        boundary: {
+          en: 'Reifying an organization into an independent causal center — forgetting that form, scale, and rules are aggregated symptoms of how individuals meet existing boundaries.',
+          zh: '把组织实体化为拥有独立意志的因果中心——忘却形式、规模与规则只是个体对待边界之态度的聚合症状。',
+        },
+      },
       'state-and-collective': {
         surface: 'light', layout: 'panorama-top', accent: '#c0392b', emblem: 'handshake',
         useful: {
-          en: 'Coordinating expectations, lowering transaction friction, and marking shared contractual boundaries across individuals.',
-          zh: '作为跨个体的协调约定，降低交易摩擦、稳定预期并划定公共契约边界。',
+          en: 'Coordinating expectations, lowering transaction friction, and marking shared contractual boundaries through constitutional and legal conventions.',
+          zh: '借由宪法与法律规章作为跨个体的协调约定，降低交易摩擦、稳定预期并划定公共契约边界。',
         },
         boundary: {
-          en: 'Reifying coordinating conventions into sentient leviathans — forgetting that authority rests on a mirror handshake of handing over judgment and claiming command.',
-          zh: '把协调约定实体化为自有意志的巨灵——忘却权威依托于交出判断与认领号令权的镜像握手。',
+          en: 'Reifying political and regulatory conventions into sentient leviathans — forgetting that state authority rests on a mirror handshake of handing over judgment and claiming command.',
+          zh: '把政治与规制约定实体化为自有意志的巨灵——忘却国家权威依托于交出判断与认领号令权的镜像握手。',
         },
       },
       'collective-and-ideology': {
@@ -3083,41 +3095,44 @@
       method: { en: 'Method', zh: '序·方法' },
       causality: { en: 'Causality', zh: '一·因果' },
       'agency-and-freedom': { en: 'Agency', zh: '二·自由能动' },
-      physics: { en: 'Physics', zh: '三·物理' },
-      mathematics: { en: 'Math & Logic', zh: '四·数学' },
-      'life-and-statistics': { en: 'Life & Stats', zh: '五·生命统计' },
-      consciousness: { en: 'Consciousness', zh: '六·意识' },
-      'self-image-and-projection': { en: 'Self-Image', zh: '七·自我形象' },
+      consciousness: { en: 'Consciousness', zh: '三·意识' },
+      'self-image-and-projection': { en: 'Self-Image', zh: '四·自我形象' },
+      physics: { en: 'Physics', zh: '五·物理' },
+      mathematics: { en: 'Math & Logic', zh: '六·数学' },
+      'life-and-statistics': { en: 'Life & Stats', zh: '七·生命统计' },
       intelligence: { en: 'Intelligence', zh: '八·智能神话' },
       'machine-learning': { en: 'ML & Cuts', zh: '九·机器学习' },
       'agentic-systems': { en: 'Agents', zh: '十·智能体' },
-      economics: { en: 'Markets', zh: '十一·经济' },
-      'surplus-and-redistribution': { en: 'Surplus', zh: '十二·剩余转移' },
-      'state-and-collective': { en: 'State & Power', zh: '十三·国家权力' },
-      'collective-and-ideology': { en: 'Collective', zh: '十四·集体意识' },
-      morality: { en: 'Morality', zh: '十五·善恶账本' },
-      'relations-and-empathy': { en: 'Relations', zh: '十六·关系共情' },
-      'meaning-and-transcendence': { en: 'Meaning', zh: '十七·意义超越' },
-      'knowledge-and-learning': { en: 'Learning', zh: '十八·教育求知' },
-      'language-and-expression': { en: 'Language', zh: '十九·语言传递' },
-      'success-and-the-self': { en: 'Success', zh: '二十·成功复利' },
-      'tools-and-progress': { en: 'Tools', zh: '二十一·工具' },
+      'tools-and-progress': { en: 'Tools', zh: '十一·工具' },
+      economics: { en: 'Markets', zh: '十二·经济' },
+      'surplus-and-redistribution': { en: 'Surplus', zh: '十三·剩余转移' },
+      'organizations-and-institutions': { en: 'Organizations', zh: '十四·组织建制' },
+      'state-and-collective': { en: 'State & Power', zh: '十五·国家权力' },
+      'collective-and-ideology': { en: 'Collective', zh: '十六·集体意识' },
+      morality: { en: 'Morality', zh: '十七·善恶账本' },
+      'relations-and-empathy': { en: 'Relations', zh: '十八·关系共情' },
+      'meaning-and-transcendence': { en: 'Meaning', zh: '十九·意义超越' },
+      'knowledge-and-learning': { en: 'Learning', zh: '二十·教育求知' },
+      'language-and-expression': { en: 'Language', zh: '二十一·语言传递' },
+      'success-and-the-self': { en: 'Success', zh: '二十二·成功复利' },
     };
 
     const PART_LAB_TITLES = {
       method: { en: 'Scaffold vs. Closed Dome', zh: '脚手架与封闭穹顶' },
       causality: { en: 'External Chain vs. Initiating Center', zh: '外在链条与行动中心' },
       'agency-and-freedom': { en: 'Delegated Gate vs. Sovereign Origin', zh: '委托关卡与原点掌舵' },
+      consciousness: { en: 'Inside the First-Person Aperture', zh: '第一人称视界之内' },
+      'self-image-and-projection': { en: 'Live Reference vs. Defended Shell', zh: '动态参照与刚性肖像' },
       physics: { en: 'Measurement Slit vs. Unfolding Wave', zh: '测量记录与未发生现实' },
       mathematics: { en: 'Formal Frame & Self-Reference', zh: '形式框架与自指越界' },
       'life-and-statistics': { en: 'Population Mean vs. Living Turn', zh: '群体均值与活态个体' },
-      consciousness: { en: 'Inside the First-Person Aperture', zh: '第一人称视界之内' },
-      'self-image-and-projection': { en: 'Live Reference vs. Defended Shell', zh: '动态参照与刚性肖像' },
       intelligence: { en: 'Living Source vs. Conditional Mirror', zh: '活态源头与条件镜像' },
       'machine-learning': { en: 'Static Token Grid vs. Live Fold', zh: '冻结词元与动态折叠' },
       'agentic-systems': { en: 'Externalized Memory & Human Outer Loop', zh: '外化记忆与人类外环' },
+      'tools-and-progress': { en: 'Leverage Radius & Sovereign Helm', zh: '杠杆半径与主权掌舵' },
       economics: { en: 'Live Edge Trades vs. Lagged Invoice', zh: '微观交易与滞后账单' },
       'surplus-and-redistribution': { en: 'Cultivation Surplus vs. Extraction Loop', zh: '栽培剩余与提取循环' },
+      'organizations-and-institutions': { en: 'Living Choosers vs. Reified Shell', zh: '活态抉择与实体外壳' },
       'state-and-collective': { en: 'Mirror Handshake & Phantom Crown', zh: '镜像握手与巨灵幻影' },
       'collective-and-ideology': { en: 'Living Field vs. Utopia Stamp', zh: '个体痕迹场与乌托邦印章' },
       morality: { en: 'Local Trust vs. Universal Shadow', zh: '局部互信与镜像地狱' },
@@ -3126,7 +3141,6 @@
       'knowledge-and-learning': { en: 'Settled Shelf vs. Live Spiral', zh: '既有索引与活态螺旋' },
       'language-and-expression': { en: 'Thin Surface vs. Lossless Pipe', zh: '共鸣薄面与无损管道' },
       'success-and-the-self': { en: 'Trial-and-Error vs. Linear Formula', zh: '试错路径与事后直线' },
-      'tools-and-progress': { en: 'Leverage Radius & Sovereign Helm', zh: '杠杆半径与主权掌舵' },
     };
 
     const LABEL_COLORS = {
@@ -3168,6 +3182,7 @@
         stamp: `<rect x="10" y="10" width="28" height="28" ${s} stroke-dasharray="3 3" opacity="0.5"/><line x1="15" y1="24" x2="33" y2="24" ${s} opacity="0.5"/><path d="M24 38 L24 6 M19 11 L24 6 L29 11" ${s}/><circle cx="24" cy="24" r="2.2" fill="currentColor" class="svg-pulse"/>`,
         twofold: `<circle cx="15" cy="24" r="9.5" ${s}/><circle cx="33" cy="24" r="9.5" ${s}/><line x1="24" y1="9" x2="24" y2="39" ${s} stroke-dasharray="2 3" opacity="0.6"/><circle cx="15" cy="24" r="2" fill="currentColor" class="svg-pulse"/><circle cx="33" cy="24" r="2" fill="currentColor" class="svg-pulse"/>`,
         lens: `<line x1="24" y1="7" x2="24" y2="41" ${s}/><path d="M8 14 Q17 24 24 24 Q17 24 8 34" ${s} opacity="0.65"/><path d="M40 14 Q31 24 24 24 Q31 24 40 34" ${s} opacity="0.65"/><circle cx="24" cy="24" r="2.4" fill="currentColor" class="svg-pulse"/>`,
+        orggrid: `<rect x="11" y="12" width="26" height="24" rx="2" ${s} stroke-dasharray="3 3" opacity="0.55"/><circle cx="18" cy="20" r="2.1" fill="currentColor"/><circle cx="30" cy="28" r="2.1" fill="currentColor"/><path d="M24 24 L39 9 M33 9 L39 9 L39 15" ${s}/><circle cx="39" cy="9" r="2.2" fill="currentColor" class="svg-pulse"/>`,
       };
       return `<svg viewBox="0 0 48 48" aria-hidden="true">${shapes[kind] || shapes.orthogonal}</svg>`;
     }
@@ -3871,7 +3886,7 @@
                   </div>
                   <div>
                     <div class="metric-val">${connectedPairs}/${pairTotal}</div>
-                    <div class="metric-lbl">${L === 'zh' ? '跨卷连通对' : 'Part Pairs Linked'}</div>
+                    <div class="metric-lbl">${L === 'zh' ? '跨部连通对' : 'Part Pairs Linked'}</div>
                   </div>
                 </div>
                 ${hubs.length ? `
@@ -4006,6 +4021,11 @@
             </div>
           </div>`;
 
+        const volTag = part.volumeNumber > 0
+          ? `${L === 'zh' ? part.volumeLabelZh : part.volumeLabelEn} · `
+          : '';
+        const kickerText = `${volTag}${label} · ${String(part.idx + 1).padStart(2, '0')} / ${BOOK_DATA.partCount}`;
+
         if (spec.layout === 'panorama-top') {
           return `
             <section class="slide">
@@ -4018,7 +4038,7 @@
                 </div>
                 <div class="panorama-body">
                   <div>
-                    <p class="kicker"><span class="kicker-rule"></span>${esc(label)} · ${String(part.idx + 1).padStart(2, '0')} / ${BOOK_DATA.partCount}</p>
+                    <p class="kicker"><span class="kicker-rule"></span>${esc(kickerText)}</p>
                     <h1 class="part-title">${esc(title)}</h1>
                     <p class="part-epigraph">${esc(epigraph)}</p>
                     ${contextRailHtml}
@@ -4036,7 +4056,7 @@
           <section class="slide">
             <div class="part-shell part-split ${spec.layout === 'plate-left' ? 'plate-left' : ''}">
               <div>
-                <p class="kicker"><span class="kicker-rule"></span>${esc(label)} · ${String(part.idx + 1).padStart(2, '0')} / ${BOOK_DATA.partCount}</p>
+                <p class="kicker"><span class="kicker-rule"></span>${esc(kickerText)}</p>
                 <h1 class="part-title">${esc(title)}</h1>
                 <p class="part-epigraph">${esc(epigraph)}</p>
                 ${cutHtml}
@@ -4160,11 +4180,11 @@
               <div class="ways-grid">
                 <div class="way-card">
                   <div>
-                    <span class="way-num">${L === 'zh' ? '路径 01 · 按部阅读' : 'WAY 01 · BY PART'}</span>
-                    <h2 class="way-title">${L === 'zh' ? `${partWordZh(PART_COUNT)}卷目录` : `The ${partWordEn(PART_COUNT)} Parts`}</h2>
+                    <span class="way-num">${L === 'zh' ? '路径 01 · 按卷与部阅读' : 'WAY 01 · BY VOLUME & PART'}</span>
+                    <h2 class="way-title">${L === 'zh' ? `${partWordZh(VOLUME_COUNT)}卷 ${partWordZh(PART_COUNT)}部目录` : `${VOLUME_COUNT} Volumes · ${PART_COUNT} Parts`}</h2>
                     <p class="way-desc">${L === 'zh'
-                      ? '从目录进入某一种被普遍奉为真理的信念，随笔依写作顺序排列，每一卷都保留着溯源展开的先后。'
-                      : 'Enter any commonly held belief from the contents; essays stay in the order written so each part preserves how the tracing unfolded.'}</p>
+                      ? '按序与六卷进入某一种被普遍奉为真理的信念，随笔依写作顺序排列，每一部都保留着溯源展开的先后。'
+                      : 'Enter any commonly held belief across the Preface and six volumes; essays stay in the order written so each part preserves how the tracing unfolded.'}</p>
                     <div class="mini-parts">
                       ${(BOOK_DATA.parts || []).map((p) => {
                         const sh = PART_SHORT[p.slug] || { en: p.labelEn, zh: p.labelZh };
@@ -6791,7 +6811,53 @@
         labLabel(ctx, L === 'zh' ? '微观前沿选择' : 'MICRO EDGE CHOICES', w * 0.73, h * 0.14, accent, s);
       },
 
-      // Part 8: Mirror Handshake & Phantom Leviathan
+      // Part 14: Living Choosers Extending Porous Boundary vs. Reified Organizational Shell
+      'organizations-and-institutions'(ctx, w, h, t, p, env) {
+        const { s, accent, inkSoft, inkFaint, warn, L } = env;
+        const cx = w * 0.5, cy = h * 0.56;
+        const rx = Math.min(w * 0.24, 96 * s);
+        const ry = Math.min(h * 0.24, 44 * s);
+
+        // Porous dashed contour at p=0 hardens into a thick opaque shell at p=1
+        ctx.save();
+        ctx.strokeStyle = p > 0.5 ? warn : inkSoft;
+        ctx.lineWidth = (1.3 + p * 2.1) * s;
+        if (p < 0.55) ctx.setLineDash([5 * s, 4 * s]);
+        ctx.strokeRect(cx - rx, cy - ry, rx * 2, ry * 2);
+        if (p > 0.35) {
+          ctx.fillStyle = warn;
+          ctx.globalAlpha = (p - 0.35) * 0.16;
+          ctx.fillRect(cx - rx, cy - ry, rx * 2, ry * 2);
+        }
+        ctx.restore();
+
+        // Living individual choosers: at p=0 extending vectors outward across the porous boundary;
+        // at p=1 turning inward to chase status/rank signals inside the sealed perimeter
+        for (let i = 0; i < 8; i++) {
+          const ang = (i / 8) * Math.PI * 2 + 0.35;
+          const bx = cx + Math.cos(ang) * rx * 0.62;
+          const by = cy + Math.sin(ang) * ry * 0.62;
+          const reach = (1 - p) * 34 * s;
+          const tx = p < 0.5
+            ? bx + Math.cos(ang + Math.sin(t + i) * 0.12) * reach
+            : bx + (cx - bx) * (0.25 + 0.35 * p) + Math.cos(t * 1.4 + i) * 5 * s;
+          const ty = p < 0.5
+            ? by + Math.sin(ang + Math.sin(t + i) * 0.12) * reach * 0.72
+            : by + (cy - by) * (0.25 + 0.35 * p) + Math.sin(t * 1.4 + i) * 4 * s;
+          ctx.strokeStyle = p > 0.5 ? warn : '#25855a';
+          ctx.lineWidth = 1.4 * s;
+          ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(tx, ty); ctx.stroke();
+          ctx.fillStyle = p > 0.5 ? warn : accent;
+          ctx.beginPath(); ctx.arc(tx, ty, 3 * s, 0, Math.PI * 2); ctx.fill();
+        }
+
+        labLabel(ctx, p < 0.5
+          ? (L === 'zh' ? '个体向外延伸边界 · 组织为下游痕迹' : 'CHOOSERS EXTEND BOUNDARY · POROUS TRACE')
+          : (L === 'zh' ? '实体外壳固化 · 框内逐利替代创造' : 'REIFIED SHELL · STATUS CAPTURE INSIDE'),
+          cx, h * 0.14, p < 0.5 ? accent : warn, s);
+      },
+
+      // Part 15: Mirror Handshake & Phantom Leviathan
       'state-and-collective'(ctx, w, h, t, p, env) {
         const { s, accent, inkSoft, warn, L } = env;
         const cx = w * 0.5, cy = h * 0.58;
@@ -8077,26 +8143,43 @@
       const L = state.lang;
       const u = UI[L];
       dom.overviewTitle.textContent = u.overviewTitle(SLIDES.length);
+      const act1Items = SLIDES.map((s, i) => ({ s, i })).filter((x) => x.s.act === 1);
+      const act2Items = SLIDES.map((s, i) => ({ s, i })).filter((x) => x.s.act === 2);
+      const act3Items = SLIDES.map((s, i) => ({ s, i })).filter((x) => x.s.act === 3);
+
+      const renderItem = ({ s, i }) => {
+        const p = s.partSlug ? PARTS_BY_SLUG.get(s.partSlug) : null;
+        const meta = p ? `${p.count} ${u.essaysUnit}` : `${String(i + 1).padStart(2, '0')}`;
+        return `
+          <button class="overview-item${i === state.slide ? ' current' : ''}" type="button" data-jump-idx="${i}" style="--item-accent:${s.accent};">
+            <span class="overview-item-top">
+              <span>${String(i + 1).padStart(2, '0')}</span>
+              <span>${esc(meta)}</span>
+            </span>
+            <span class="overview-item-name">${esc(s.shortTitle[L])}</span>
+          </button>`;
+      };
+
+      const act2ByVol = (BOOK_DATA.volumes && BOOK_DATA.volumes.length)
+        ? BOOK_DATA.volumes.map((vol) => {
+            const set = new Set(vol.parts || []);
+            const items = act2Items.filter((x) => set.has(x.s.partSlug));
+            const title = vol.number === 0
+              ? `${u.act2} · ${L === 'zh' ? vol.labelZh : vol.labelEn}`
+              : `${L === 'zh' ? `${vol.labelZh} · ${vol.titleZh}` : `${vol.labelEn} · ${vol.titleEn}`}`;
+            return { title, items };
+          }).filter((g) => g.items.length)
+        : [{ title: u.act2, items: act2Items }];
+
       const groups = [
-        { title: u.act1, items: SLIDES.map((s, i) => ({ s, i })).filter((x) => x.s.act === 1) },
-        { title: u.act2, items: SLIDES.map((s, i) => ({ s, i })).filter((x) => x.s.act === 2) },
-        { title: u.act3, items: SLIDES.map((s, i) => ({ s, i })).filter((x) => x.s.act === 3) },
+        { title: u.act1, items: act1Items },
+        ...act2ByVol,
+        { title: u.act3, items: act3Items },
       ];
       dom.overviewContent.innerHTML = groups.map((g) => `
         <div class="overview-group-title">${esc(g.title)}</div>
         <div class="overview-grid">
-          ${g.items.map(({ s, i }) => {
-            const p = s.partSlug ? PARTS_BY_SLUG.get(s.partSlug) : null;
-            const meta = p ? `${p.count} ${u.essaysUnit}` : `${String(i + 1).padStart(2, '0')}`;
-            return `
-              <button class="overview-item${i === state.slide ? ' current' : ''}" type="button" data-jump-idx="${i}" style="--item-accent:${s.accent};">
-                <span class="overview-item-top">
-                  <span>${String(i + 1).padStart(2, '0')}</span>
-                  <span>${esc(meta)}</span>
-                </span>
-                <span class="overview-item-name">${esc(s.shortTitle[L])}</span>
-              </button>`;
-          }).join('')}
+          ${g.items.map(renderItem).join('')}
         </div>
       `).join('');
     }
@@ -8111,7 +8194,10 @@
       const u = UI[L];
       dom.partDrawer.style.setProperty('--drawer-accent', spec?.accent || '#34b87c');
       dom.lblClosePart.textContent = u.close;
-      dom.partDrawerKicker.textContent = `${L === 'zh' ? part.labelZh : part.labelEn} · ${part.count} ${u.essaysUnit} · ${fmtNum(part.inLinks)} ${u.linksUnit}`;
+      const volPrefix = part.volumeNumber > 0
+        ? `${L === 'zh' ? part.volumeLabelZh : part.volumeLabelEn} · `
+        : '';
+      dom.partDrawerKicker.textContent = `${volPrefix}${L === 'zh' ? part.labelZh : part.labelEn} · ${part.count} ${u.essaysUnit} · ${fmtNum(part.inLinks)} ${u.linksUnit}`;
       dom.partDrawerTitle.textContent = L === 'zh' ? part.titleZh : part.titleEn;
 
       const paras = (L === 'zh' ? part.prefaceZh : part.prefaceEn) || [];

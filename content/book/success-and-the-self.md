@@ -12,14 +12,12 @@ The essays in this part explore illegible long-term compounding, how observers h
 
 ## 篇目 / Essays
 
-- [从未作为战略的副业 / The Strategy That Wasn't](../../posts/the-strategy-that-wasnt/)
 - [里克·鲁宾的奇特案例与不可瞄准的乐趣 / The Interesting Case of Rubin](../../posts/the-interesting-case-of-rubin/)
 - [不可读的复利重溯 / The Illegible Compound Retraced](../../posts/the_illegible_compound_retraced/)
 - [消解芒格的愚蠢竞争论 / Dissolving Munger's Dumb Competition](../../posts/munger-dumb-competition-refined/)
 - [追求机缘中的封闭现实 / Closed Reality in the Pursuit of Serendipity](../../posts/closed-reality-in-the-pursuit-of-serendipity/)
 - [现实扭曲力场指认的是封闭的地图 / The Reality Distortion Field Names the Closed Map](../../posts/the-reality-distortion-field-names-the-closed-map/)
 - [拥有更多从不是原因 / Having More Is Never the Cause](../../posts/having-more-is-never-the-cause/)
-- [关闭选择权的代价 / The Price of Closing Optionality](../../posts/the-price-of-closing-optionality/)
 - [现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline](../../posts/the-reality-distortion-field-inverts-the-baseline/)
 - [难度不在行动本身 / Hardness Is Not Inherent in the Action](../../posts/hardness-is-not-inherent-in-the-action/)
 - [成功学 / Theories After Success](../../posts/cheng-gong-xue/)

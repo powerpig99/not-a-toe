@@ -732,6 +732,82 @@ html[data-lang="en"] .about-poem-body em {
   color: var(--muted);
 }
 
+.toc-volume {
+  margin: 0 0 2.2rem;
+}
+
+.toc-volume-preface {
+  margin-bottom: 1.85rem;
+}
+
+.toc-volume-head {
+  margin: 0 0 1.05rem;
+  padding: 0.7rem 0 0.65rem;
+  border-top: 2px solid var(--fg);
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+}
+
+.toc-volume-heading {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.toc-volume-num {
+  display: block;
+  margin: 0 0 0.15rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.toc-volume-title {
+  display: block;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.toc-volume-meta {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.toc-volume .toc-list {
+  padding-left: 0;
+}
+
+.toc-volume:not(.toc-volume-preface) .toc-item:last-child {
+  margin-bottom: 0;
+}
+
+.part-volume {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+
+.part-volume a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: 1px;
+}
+
+.part-volume a:hover {
+  opacity: 0.75;
+}
+
 .toc-list,
 .part-entries {
   list-style: none;

@@ -65,6 +65,47 @@ def part_order():
     return re.findall(r"'([^']+)'", m.group(1))
 
 
+def book_volumes():
+    src = BUILD.read_text(encoding='utf-8')
+    m = re.search(r'const BOOK_VOLUMES = \[(.*?)\n\];', src, re.S)
+    if not m:
+        return None
+    block = m.group(1)
+    vols = []
+    for vm in re.finditer(r'\{(.*?)\}', block, re.S):
+        entry = vm.group(1)
+        id_m = re.search(r"id:\s*'([^']+)'", entry)
+        num_m = re.search(r"number:\s*(\d+)", entry)
+        parts_m = re.search(r"parts:\s*\[(.*?)\]", entry, re.S)
+        if not (id_m and num_m and parts_m):
+            continue
+        vols.append({
+            'id': id_m.group(1),
+            'number': int(num_m.group(1)),
+            'parts': re.findall(r"'([^']+)'", parts_m.group(1)),
+        })
+    return vols
+
+
+def audit_volumes(order, errors, passed):
+    vols = book_volumes()
+    if vols is None:
+        errors.append('Cannot find BOOK_VOLUMES in build.mjs')
+        return
+    ids = [v['id'] for v in vols]
+    if len(ids) != len(set(ids)):
+        errors.append('BOOK_VOLUMES contains duplicate volume ids')
+    nums = [v['number'] for v in vols]
+    if nums != list(range(len(vols))):
+        errors.append(f'BOOK_VOLUMES numbers must be sequential starting at 0 (got {nums})')
+    flat = [p for v in vols for p in v['parts']]
+    if flat != order:
+        errors.append(f'BOOK_VOLUMES flattened parts ({len(flat)}) do not match PART_ORDER ({len(order)}) 1:1 in exact order')
+    else:
+        numbered = [v for v in vols if v['number'] > 0]
+        passed.append(f'volumes: Preface + {len(numbered)} volumes match PART_ORDER 1:1 ({len(flat)} parts)')
+
+
 def post_slugs():
     return sorted(p.stem for p in POSTS_DIR.glob('*.md') if p.name != 'README.md')
 
@@ -360,6 +401,7 @@ def main():
                 warnings.append(f'{args.slug} has no Index of Premises entry; add/extend entries for figures, theories, or concepts it substantively dissects')
         return report(errors, warnings, passed)
 
+    audit_volumes(order, errors, passed)
     audit_preface(errors, warnings)
     entries, by_label, by_section, linked = audit_index(slugs, errors, warnings, titles)
 

@@ -60,16 +60,18 @@ const PART_ORDER = [
   'method',
   'causality',
   'agency-and-freedom',
+  'consciousness',
+  'self-image-and-projection',
   'physics',
   'mathematics',
   'life-and-statistics',
-  'consciousness',
-  'self-image-and-projection',
   'intelligence',
   'machine-learning',
   'agentic-systems',
+  'tools-and-progress',
   'economics',
   'surplus-and-redistribution',
+  'organizations-and-institutions',
   'state-and-collective',
   'collective-and-ideology',
   'morality',
@@ -78,7 +80,71 @@ const PART_ORDER = [
   'knowledge-and-learning',
   'language-and-expression',
   'success-and-the-self',
-  'tools-and-progress',
+];
+const BOOK_VOLUMES = [
+  {
+    id: 'preface',
+    number: 0,
+    labelZh: '序',
+    labelEn: 'Preface',
+    titleZh: '非万物之理与溯源方法',
+    titleEn: 'Not a Theory of Everything and Method',
+    parts: ['method'],
+  },
+  {
+    id: 'living-edge',
+    number: 1,
+    labelZh: '第一卷',
+    labelEn: 'Volume I',
+    titleZh: '活态边缘：因果、能动、意识与自我形象',
+    titleEn: 'The Living Edge: Causality, Agency, Consciousness, and Self-Image',
+    parts: ['causality', 'agency-and-freedom', 'consciousness', 'self-image-and-projection'],
+  },
+  {
+    id: 'formal-and-natural-models',
+    number: 2,
+    labelZh: '第二卷',
+    labelEn: 'Volume II',
+    titleZh: '形式模型与自然律',
+    titleEn: 'Formal Models and Natural Law',
+    parts: ['physics', 'mathematics', 'life-and-statistics'],
+  },
+  {
+    id: 'artifacts-ai-and-tools',
+    number: 3,
+    labelZh: '第三卷',
+    labelEn: 'Volume III',
+    titleZh: '外化器物、人工智能与工具演进',
+    titleEn: 'Externalized Artifacts, AI, and Tool Evolution',
+    parts: ['intelligence', 'machine-learning', 'agentic-systems', 'tools-and-progress'],
+  },
+  {
+    id: 'markets-organizations-and-power',
+    number: 4,
+    labelZh: '第四卷',
+    labelEn: 'Volume IV',
+    titleZh: '市场、组织与集体权力',
+    titleEn: 'Markets, Organizations, and Collective Power',
+    parts: ['economics', 'surplus-and-redistribution', 'organizations-and-institutions', 'state-and-collective', 'collective-and-ideology'],
+  },
+  {
+    id: 'morality-relations-and-transcendence',
+    number: 5,
+    labelZh: '第五卷',
+    labelEn: 'Volume V',
+    titleZh: '道德、关系与超越',
+    titleEn: 'Morality, Relations, and Transcendence',
+    parts: ['morality', 'relations-and-empathy', 'meaning-and-transcendence'],
+  },
+  {
+    id: 'inquiry-expression-and-compounding',
+    number: 6,
+    labelZh: '第六卷',
+    labelEn: 'Volume VI',
+    titleZh: '求知、言说与复利实践',
+    titleEn: 'Inquiry, Expression, and Living Compounding',
+    parts: ['knowledge-and-learning', 'language-and-expression', 'success-and-the-self'],
+  },
 ];
 const ROMAN = [
   '', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X',
@@ -1092,6 +1158,22 @@ function readBook(posts) {
     html: markdownToHtml(rebaseBookMarkdown(prefaceOpening.bodyMarkdown), { bilingual: true }),
   };
 
+  const volumeFlattened = BOOK_VOLUMES.flatMap((v) => v.parts);
+  if (
+    volumeFlattened.length !== PART_ORDER.length ||
+    volumeFlattened.some((slug, i) => slug !== PART_ORDER[i])
+  ) {
+    errors.push(
+      `BOOK_VOLUMES parts (${volumeFlattened.join(', ')}) must match PART_ORDER (${PART_ORDER.join(', ')}) 1:1 in exact order.`
+    );
+  }
+  const volumeByPartSlug = new Map();
+  for (const vol of BOOK_VOLUMES) {
+    for (const partSlug of vol.parts) {
+      volumeByPartSlug.set(partSlug, vol);
+    }
+  }
+
   const parts = PART_ORDER.map((slug, number) => {
     const { title, lines } = readBookFile(slug);
     const essaysIdx = lines.findIndex((l) => BOOK_ESSAYS_HEADING_RE.test(l.trim()));
@@ -1123,6 +1205,7 @@ function readBook(posts) {
     return {
       slug,
       number,
+      volume: volumeByPartSlug.get(slug) || null,
       title,
       ...splitBilingual(title),
       subtitle,
@@ -1130,6 +1213,16 @@ function readBook(posts) {
       html: markdownToHtml(rebaseBookMarkdown(bodyMarkdown), { bilingual: true }),
       slugs,
       outputPath: `book/${slug}/`,
+    };
+  });
+
+  const partsBySlugMap = new Map(parts.map((part) => [part.slug, part]));
+  const volumes = BOOK_VOLUMES.map((vol) => {
+    const volParts = vol.parts.map((s) => partsBySlugMap.get(s)).filter(Boolean);
+    return {
+      ...vol,
+      partObjects: volParts,
+      essayCount: volParts.reduce((n, p) => n + p.slugs.length, 0),
     };
   });
 
@@ -1159,7 +1252,7 @@ function readBook(posts) {
     throw new Error(`Book validation failed:\n  - ${errors.join('\n  - ')}`);
   }
 
-  return { preface, parts, partBySlug, premiseIndex, postsBySlug };
+  return { preface, volumes, parts, partBySlug, premiseIndex, postsBySlug };
 }
 
 function renderAlternateLinks(alternateLinks = []) {
@@ -1517,13 +1610,15 @@ function indexCounts(premiseIndex) {
 }
 
 function renderHome(posts, book) {
-  const { preface, parts, premiseIndex } = book;
+  const { preface, volumes, parts, premiseIndex } = book;
   const titles = splitBilingual(preface.title);
+  const numberedVolumes = volumes.filter((v) => v.number > 0);
+  const guideSlideCount = parts.length + 9;
+  const premiseCount = premiseIndex.sections.reduce((n, s) => n + s.entries.length, 0);
 
-  const tocItems = parts
-    .map((part) => {
-      const label = partLabel(part);
-      return `        <li class="toc-item">
+  const renderTocItem = (part) => {
+    const label = partLabel(part);
+    return `        <li class="toc-item">
           <a class="toc-link" href="${withBase(part.outputPath)}">
             <span class="toc-num">${bilingualSpan(escapeHtml(label.zh), escapeHtml(label.en), ' · ')}</span>
             <span class="toc-title">${renderBilingualInline(part.title)}</span>
@@ -1531,6 +1626,30 @@ function renderHome(posts, book) {
           ${part.subtitle ? `<p class="toc-sub">${renderBilingualInline(part.subtitle)}</p>` : ''}
           <p class="meta">${bilingualSpan(`${part.slugs.length} 篇`, `${part.slugs.length} essays`)}</p>
         </li>`;
+  };
+
+  const tocVolumes = volumes
+    .map((vol) => {
+      const itemsHtml = vol.partObjects.map(renderTocItem).join('\n');
+      if (vol.number === 0) {
+        return `      <div class="toc-volume toc-volume-preface" id="vol-${vol.id}">
+      <ol class="toc-list">
+${itemsHtml}
+      </ol>
+      </div>`;
+      }
+      return `      <section class="toc-volume" id="vol-${vol.id}">
+        <header class="toc-volume-head">
+          <h3 class="toc-volume-heading">
+            <span class="toc-volume-num">${bilingualSpan(escapeHtml(vol.labelZh), escapeHtml(vol.labelEn), ' · ')}</span>
+            <span class="toc-volume-title">${bilingualSpan(escapeHtml(vol.titleZh), escapeHtml(vol.titleEn))}</span>
+          </h3>
+          <p class="toc-volume-meta">${bilingualSpan(`${vol.partObjects.length} 部 · ${vol.essayCount} 篇`, `${vol.partObjects.length} parts · ${vol.essayCount} essays`)}</p>
+        </header>
+        <ol class="toc-list">
+${itemsHtml}
+        </ol>
+      </section>`;
     })
     .join('\n');
 
@@ -1550,9 +1669,7 @@ ${preface.html}
     </section>
     <section class="book-toc" id="contents">
       <h2 class="book-section-title">${bilingualSpan('目录', 'Contents')}</h2>
-      <ol class="toc-list">
-${tocItems}
-      </ol>
+${tocVolumes}
       <a class="toc-index" href="${withBase(premiseIndex.outputPath)}">
         <span class="toc-title">${renderBilingualInline(premiseIndex.title)}</span>
         <span class="meta">${counts}</span>
@@ -1560,7 +1677,7 @@ ${tocItems}
       <a class="toc-index" href="${withBase('guide/')}">
         <span class="toc-num">${bilingualSpan('互动导览', 'Interactive Guide')}</span>
         <span class="toc-title">${bilingualSpan('非万物之理 · 活书全景导览', 'Not a ToE · Interactive Guide to the Living Book')}</span>
-        <span class="meta">${bilingualSpan(`21 页双语动态导览 · 纵览全书 ${parts.length} 卷、${posts.length} 篇随笔与 ${premiseIndex.sections.reduce((n, s) => n + s.entries.length, 0)} 条前提索引`, `21-slide bilingual dynamic tour · All ${parts.length} parts, ${posts.length} essays & ${premiseIndex.sections.reduce((n, s) => n + s.entries.length, 0)} premises`)}</span>
+        <span class="meta">${bilingualSpan(`${guideSlideCount} 页双语动态导览 · 纵览全书 ${numberedVolumes.length} 卷 ${parts.length} 部、${posts.length} 篇随笔与 ${premiseCount} 条前提索引`, `${guideSlideCount}-slide bilingual dynamic tour · All ${numberedVolumes.length} volumes (${parts.length} parts), ${posts.length} essays & ${premiseCount} premises`)}</span>
       </a>
     </section>
     <section class="journal-latest">
@@ -1606,9 +1723,13 @@ function renderPart(part, book) {
     navLinks.push(`<a class="nav-link" href="${withBase(nextPart.outputPath)}">${bilingualSpan(`${escapeHtml(nLabel.zh)} · ${escapeHtml(nextPart.zh || nextPart.title)}`, `${escapeHtml(nLabel.en)} · ${escapeHtml(nextPart.en || nextPart.title)}`)} →</a>`);
   }
 
+  const volumeCrumb = part.volume && part.volume.number > 0
+    ? `\n        <p class="part-volume"><a href="${withBase(`#vol-${part.volume.id}`)}">${bilingualSpan(`${escapeHtml(part.volume.labelZh)} · ${escapeHtml(part.volume.titleZh)}`, `${escapeHtml(part.volume.labelEn)} · ${escapeHtml(part.volume.titleEn)}`)}</a></p>`
+    : '';
+
   const content = `${renderSiteHeader('contents')}
     <article class="post book-part">
-      <header class="essay-header">
+      <header class="essay-header">${volumeCrumb}
         <p class="part-kicker">${bilingualSpan(escapeHtml(label.zh), escapeHtml(label.en), ' · ')}</p>
         <h1>${renderBilingualInline(part.title)}</h1>
         ${part.subtitle ? `<p class="subtitle">${renderBilingualInline(part.subtitle)}</p>` : ''}
@@ -2046,8 +2167,20 @@ function generatePostsManifest(posts, book = null) {
       language: SITE.language,
     },
     count: records.length,
+    volumes: book
+      ? book.volumes.map((vol) => ({
+          id: vol.id,
+          number: vol.number,
+          label_zh: vol.labelZh,
+          label_en: vol.labelEn,
+          title_zh: vol.titleZh,
+          title_en: vol.titleEn,
+          parts: vol.parts,
+          count: vol.essayCount,
+        }))
+      : undefined,
     parts: book
-      ? book.parts.map((part) => ({ slug: part.slug, number: part.number, title: part.title, count: part.slugs.length, html_url: absoluteUrl(part.outputPath) }))
+      ? book.parts.map((part) => ({ slug: part.slug, number: part.number, volume: part.volume?.id ?? null, title: part.title, count: part.slugs.length, html_url: absoluteUrl(part.outputPath) }))
       : undefined,
     posts: records,
   };
@@ -2413,6 +2546,12 @@ function buildPresentations(posts, book = null) {
           slug: part.slug,
           number: part.number,
           idx,
+          volumeId: part.volume?.id ?? null,
+          volumeNumber: part.volume?.number ?? 0,
+          volumeLabelZh: part.volume?.labelZh ?? '',
+          volumeLabelEn: part.volume?.labelEn ?? '',
+          volumeTitleZh: part.volume?.titleZh ?? '',
+          volumeTitleEn: part.volume?.titleEn ?? '',
           labelZh: lbl.zh,
           labelEn: lbl.en,
           titleZh: titles.zh,
@@ -2455,8 +2594,22 @@ function buildPresentations(posts, book = null) {
   }
 
   const heroPost = book?.postsBySlug.get(SITE.pinnedSlug);
+  const volumesData = book
+    ? book.volumes.map((vol) => ({
+        id: vol.id,
+        number: vol.number,
+        labelZh: vol.labelZh,
+        labelEn: vol.labelEn,
+        titleZh: vol.titleZh,
+        titleEn: vol.titleEn,
+        parts: vol.parts,
+        essayCount: vol.essayCount,
+      }))
+    : [];
+  const numberedVolumeCount = volumesData.filter((v) => v.number > 0).length;
   const bookData = {
     postCount: posts.length,
+    volumeCount: numberedVolumeCount,
     partCount,
     premiseCount: entryCount,
     linkCount: totalLinks,
@@ -2466,6 +2619,7 @@ function buildPresentations(posts, book = null) {
     podcastEpisodes,
     latestDate: latestDate.slice(0, 10),
     heroCoverUrl: heroPost?.cover?.url ?? SITE.socialImage,
+    volumes: volumesData,
     parts: partsData,
     partMatrix,
     topHubs,
@@ -2486,7 +2640,7 @@ function buildPresentations(posts, book = null) {
     const raw = fs.readFileSync(templatePath, 'utf8');
     const canonicalUrl = absoluteUrl(`${pres.slug}/`);
     const socialImageUrl = pres.socialImage ? absoluteSourceUrl(pres.socialImage) : SITE.socialImage;
-    const ogDescription = `A bilingual dynamic introduction to the Living Book: ${partCount} parts, ${posts.length.toLocaleString('en-US')} essays, ${totalLinks.toLocaleString('en-US')} synaptic cross-links, and ${entryCount.toLocaleString('en-US')} traced premises.`;
+    const ogDescription = `A bilingual dynamic introduction to the Living Book: ${numberedVolumeCount} volumes (${partCount} parts), ${posts.length.toLocaleString('en-US')} essays, ${totalLinks.toLocaleString('en-US')} synaptic cross-links, and ${entryCount.toLocaleString('en-US')} traced premises.`;
     const html = raw
       .replaceAll('__CANONICAL_URL__', canonicalUrl)
       .replaceAll('__SOCIAL_IMAGE_URL__', socialImageUrl)
@@ -2556,7 +2710,7 @@ function build() {
     const open = posts.filter((p) => p.bilingual && !p.balanced);
     console.log(`Languages: ${posts.filter((p) => p.bilingual).length} bilingual posts, ${open.length} of them unbalanced and opening with both.`);
     if (process.argv.includes('--unbalanced')) console.log(open.map((p) => p.slug).join('\n'));
-    console.log(`Book: ${book.parts.length} parts, ${book.partBySlug.size}/${posts.length} posts placed, ${entryCount} index entries.`);
+    console.log(`Book: ${book.volumes.filter((v) => v.number > 0).length} volumes, ${book.parts.length} parts, ${book.partBySlug.size}/${posts.length} posts placed, ${entryCount} index entries.`);
   }
 }
 

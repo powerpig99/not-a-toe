@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate bilingual (EN / ZH) studio narration MP3 tracks for the 31-slide
+Generate bilingual (EN / ZH) studio narration MP3 tracks for the 32-slide
 Living Book interactive guide (/guide/) using local Kokoro ONNX (EN) and
 local VoxCPM2 + mlx_whisper backcheck (ZH) + ffmpeg mastering.
 
@@ -82,11 +82,11 @@ SCRIPTS = [
         "cover",
         "Not a Theory of Everything — a non-definitive guide for the Mind. "
         "This is a living book: the digitized memory of a Mind tracing and experiencing reality as is. "
-        "Across twenty-two parts, hundreds of essays, thousands of synaptic cross-links, and hundreds of traced premises, "
+        "Across a preface and six volumes spanning twenty-three parts, hundreds of essays, thousands of synaptic cross-links, and hundreds of traced premises, "
         "every page returns commonly held beliefs to their boundary.",
         "非万物之理，一部非定论的心智指南。"
         "这是一部活着的书，是一个心智如实溯源、体验实在的数字化记忆。"
-        "横跨二十二卷、数百篇随笔，以及数千条突触连接与数百条前提索引，每一页都将习以为常的信念，追溯回它的边界。",
+        "横跨序与六卷、二十三部、数百篇随笔，以及数千条突触连接与数百条前提索引，每一页都将习以为常的信念，追溯回它的边界。",
     ),
     (
         "prior",
@@ -146,10 +146,10 @@ SCRIPTS = [
         "lattice",
         "This is neither a sealed treatise nor a dated blog. "
         "Every essay is a discrete waking cut made in concrete friction. "
-        "Relative cross-links serve as synapses connecting all twenty-two parts into a single fully linked lattice. "
+        "Relative cross-links serve as synapses connecting all twenty-three parts into a single fully linked lattice. "
         "Whenever a new recognition arrives, it propagates back along those links like sleep consolidation, re-rendering earlier traces so the whole memory stays coherent.",
         "这不是写完即凝固的论著，也不是按日堆叠的博客。"
-        "每篇随笔，都是在具体摩擦中落下的清醒切分；篇间相对链接充当突触，将全部二十二卷，织成两两连通的晶格。"
+        "每篇随笔，都是在具体摩擦中落下的清醒切分；篇间相对链接充当突触，将全部二十三部，织成两两连通的晶格。"
         "每一次新的识见到来，都会如睡眠整合般沿链接回传，重绘早先痕迹，令整座记忆随心智前行，保持自洽。",
     ),
     (
@@ -180,49 +180,49 @@ SCRIPTS = [
         "它们的不完备，始于把任务移交，误作因果主权的转移；后果从未离开承受它的中心，改变的只是反馈回路，被拉长与稀释。",
     ),
     (
-        "part-physics",
-        "Part Three turns to the myth that physics is the law. "
-        "Physics excels at charting macroscopic patterns stabilized across recurring friction and reinforced through returning public traces, indispensable in engineering and controlled experiments. "
-        "Its incompleteness begins when that measurement record is inverted into a prior cosmic legislator — mistaking a cut from past contact for a closed script governing reality yet to unfold.",
-        "第三部，切入物理即定律的迷思。"
-        "物理学精密记录了，在反复摩擦中稳定下来，并由回返的公共痕迹强化的宏观模式，在工程建造与受控实验中，无可替代。"
-        "它的不完备，始于将测量记录，倒置为先于观察者的宇宙立法者；把过往接触的切面，当成支配未发生现实的封闭剧本。",
-    ),
-    (
-        "part-mathematics",
-        "Part Four traces the boundaries of mathematics and logic. "
-        "Once axioms and inference rules are provisionally fixed, formal systems deliver unambiguous deduction and computation. "
-        "Their boundary sits at self-reference and the initial axiomatic cut: no sufficiently rich formal system can seal its own truth from within, nor lock open potential infinity inside static symbols.",
-        "第四部，追溯数学与逻辑的边界。"
-        "在公理与推理规则暂时固定之后，形式系统为符号推演与计算，提供了极为严密的骨架。"
-        "它的边界，坐落在初始公理设定与自指回路之上：任何足够丰富的形式系统，都无法仅凭内部规则，封闭自身真值，也无法把敞开的潜无限，锁进静态符号。",
-    ),
-    (
-        "part-life-and-statistics",
-        "Part Five examines living evolution and statistical shadows. "
-        "Population averages and distributions serve public health, actuarial risk, and macro monitoring well by smoothing out individual differences upfront. "
-        "Carried past that premise, treating a retrospective mean as the causal engine driving a singular living organism conceals the center navigating real metabolic stakes.",
-        "第五部，考察生命演化与统计表象。"
-        "统计学事先抹去个体差异，以此提取大样本共性，在公共卫生、风险精算与群体监测中，极为有效。"
-        "一旦越界，把事后留下的群体均值，当成驱动具体生命的引擎，便遮蔽了在单次涉险中，承受代谢摩擦的活态中心。",
-    ),
-    (
         "part-consciousness",
-        "Part Six returns to consciousness and the first-person prior. "
+        "Part Three returns to consciousness and the first-person prior. "
         "Neuroscience and cognitive models map valuable neural correlates and third-person diagnostics. "
         "Yet trying to assemble experience out of subjectless data leaves out the observer at the starting line — because every record called objective already registers inside a first-person awareness.",
-        "第六部，回到意识与第一人称先验。"
+        "第三部，回到意识与第一人称先验。"
         "神经科学与认知建模，借由第三人称可观测信号，绘制了丰富的临床与行为图谱。"
         "但试图用无主体的客观数据拼凑体验，注定在起点处漏掉观察者自身；因为一切被称为客观的记录，都已在第一人称觉知中，得以登记。",
     ),
     (
         "part-self-image-and-projection",
-        "Part Seven examines self-image, projection, and ego. "
+        "Part Four examines self-image, projection, and ego. "
         "Retaining a provisional self-image gives a Mind a reference point to gauge heading and calibrate action across change. "
         "Its boundary begins when a defended portrait is exempted from re-rendering — thickening Image lag until one's own choices arrive back as alien external fate.",
-        "第七部，审视自我形象、投射与执念。"
+        "第四部，审视自我形象、投射与执念。"
         "心智保留临时的自我形象作为参照，便于在变化中辨识方向，校准行动。"
         "这一机制的边界，始于把护卫中的肖像豁免于重绘；形象滞后不断增厚，直至自身选择，投影成迎面压来的命运。",
+    ),
+    (
+        "part-physics",
+        "Part Five turns to the myth that physics is the law. "
+        "Physics excels at charting macroscopic patterns stabilized across recurring friction and reinforced through returning public traces, indispensable in engineering and controlled experiments. "
+        "Its incompleteness begins when that measurement record is inverted into a prior cosmic legislator — mistaking a cut from past contact for a closed script governing reality yet to unfold.",
+        "第五部，切入物理即定律的迷思。"
+        "物理学精密记录了，在反复摩擦中稳定下来，并由回返的公共痕迹强化的宏观模式，在工程建造与受控实验中，无可替代。"
+        "它的不完备，始于将测量记录，倒置为先于观察者的宇宙立法者；把过往接触的切面，当成支配未发生现实的封闭剧本。",
+    ),
+    (
+        "part-mathematics",
+        "Part Six traces the boundaries of mathematics and logic. "
+        "Once axioms and inference rules are provisionally fixed, formal systems deliver unambiguous deduction and computation. "
+        "Their boundary sits at self-reference and the initial axiomatic cut: no sufficiently rich formal system can seal its own truth from within, nor lock open potential infinity inside static symbols.",
+        "第六部，追溯数学与逻辑的边界。"
+        "在公理与推理规则暂时固定之后，形式系统为符号推演与计算，提供了极为严密的骨架。"
+        "它的边界，坐落在初始公理设定与自指回路之上：任何足够丰富的形式系统，都无法仅凭内部规则，封闭自身真值，也无法把敞开的潜无限，锁进静态符号。",
+    ),
+    (
+        "part-life-and-statistics",
+        "Part Seven examines living evolution and statistical shadows. "
+        "Population averages and distributions serve public health, actuarial risk, and macro monitoring well by smoothing out individual differences upfront. "
+        "Carried past that premise, treating a retrospective mean as the causal engine driving a singular living organism conceals the center navigating real metabolic stakes.",
+        "第七部，考察生命演化与统计表象。"
+        "统计学事先抹去个体差异，以此提取大样本共性，在公共卫生、风险精算与群体监测中，极为有效。"
+        "一旦越界，把事后留下的群体均值，当成驱动具体生命的引擎，便遮蔽了在单次涉险中，承受代谢摩擦的活态中心。",
     ),
     (
         "part-intelligence",
@@ -252,103 +252,112 @@ SCRIPTS = [
         "它们的边界显露于此：把常驻语境池或多智能体流转，误作能自行验证的自主同伴，忘却验证标准与掌舵权，始终锚定在人类外环。",
     ),
     (
+        "part-tools-and-progress",
+        "Part Eleven traces tool evolution and the narrative of progress. "
+        "From stone tools and printing presses to modern compute storms, technology continually compresses retrieval and execution costs, expanding the radius of human action. "
+        "Its boundary begins when technological change is read as an autonomous outside force — forgetting that technology is the residual of human self-modification.",
+        "第十一部，追溯工具演进与进步叙事。"
+        "从石器、印刷术到现代算力风暴，工具不断压缩检索与执行成本，拓展心智的行动半径。"
+        "进步叙事的不完备，始于把技术变革读作凌驾于人之上的独立外力；忘却技术只是人类自我修改与复利的残差。",
+    ),
+    (
         "part-economics",
-        "Part Eleven traces value, markets, and economic order. "
+        "Part Twelve traces value, markets, and economic order. "
         "Macroeconomic indices and price records tally completed transactions cleanly for accounting, historical comparison, and bounded valuation. "
         "Their boundary begins when a settled invoice is inverted into a top-down engine, or when uniform rational-choice axioms obscure asymmetric microscopic discovery.",
-        "第十一部，追溯价值、市场与经济秩序。"
+        "第十二部，追溯价值、市场与经济秩序。"
         "宏观指标与成交价格，汇总已完成的交易，在事后记账、历史对比与局部评估中，都有清晰参考价值。"
         "它们的不完备，始于把事后账单，倒置为事前总开关，或以统一的理性公设，遮蔽微观心智，在信息不对称中的价值生成。",
     ),
     (
         "part-surplus-and-redistribution",
-        "Part Twelve examines surplus, transfers, and the myth of redistribution. "
+        "Part Thirteen examines surplus, transfers, and the myth of redistribution. "
         "Fiscal budgets, transfers, and temporary cushions can smooth short-term shocks and answer visible local shortfalls. "
         "Their incompleteness sits in a causal reversal: mistaking claims on prior surplus for creation flattens corrective signals, reinforces dependence, and eats tomorrow's seed.",
-        "第十二部，剖析剩余、转移与再分配迷思。"
+        "第十三部，剖析剩余、转移与再分配迷思。"
         "财政预算、转移支付与临时缓冲，能在短期内平滑局部冲击，回应可见落差。"
         "它们的不完备，坐落在因果方向的倒置之上：把对既有剩余的索取权，当作创造引擎，会压制纠偏信号，强化依赖循环，最终吃掉明天的种子。",
     ),
     (
+        "part-organizations-and-institutions",
+        "Part Fourteen examines organizations, companies, and institutions. "
+        "Firms, startups, research institutes, committees, and role hierarchies coordinate division of labor and lower collaboration friction. "
+        "Their boundary begins when an organization is reified into an independent causal center — forgetting that form, scale, and rules are aggregated symptoms of how living individuals meet existing boundaries.",
+        "第十四部，审视组织、公司与建制。"
+        "公司、初创团队、研究机构与委员会，在协调跨个体分工、降低协作摩擦时，各有实际效用。"
+        "它们的不完备，始于把组织实体化为拥有独立意志的因果中心；形式、规模与规则，只是个体对待边界之态度的聚合症状。",
+    ),
+    (
         "part-state-and-collective",
-        "Part Thirteen examines the state, authority, and the mirror of power. "
-        "Institutions and legal codes act as coordinating conventions that lower friction and stabilize shared expectations. "
-        "They reach their boundary when reified into sentient leviathans — forgetting that no institution thinks or feels pain, and that authority rests on a mirror handshake of handing over judgment and claiming command.",
-        "第十三部，审视国家、权威与权力的镜像。"
-        "国家、机构与法律规章，作为跨个体的协调约定，有助于降低交易摩擦、稳定预期，并划定公共契约边界。"
-        "它们的不完备，始于把协调约定，实体化为自有意志的巨灵；忘却机构自身并不思考，权威始终依托于，交出判断与认领号令权的镜像握手。",
+        "Part Fifteen examines the state, authority, and the mirror of power. "
+        "Constitutions, regulatory frameworks, and legal codes act as coordinating conventions that lower friction and stabilize shared expectations. "
+        "They reach their boundary when reified into sentient leviathans — forgetting that no state apparatus thinks or feels pain, and that political authority rests on a mirror handshake of handing over judgment and claiming command.",
+        "第十五部，审视国家、权威与权力的镜像。"
+        "国家、宪法与法律规章，作为跨个体的协调约定，有助于降低交易摩擦、稳定预期，并划定公共契约边界。"
+        "它们的不完备，始于把政治与规制约定，实体化为自有意志的巨灵；忘却国家机器自身并不思考，权威始终依托于，交出判断与认领号令权的镜像握手。",
     ),
     (
         "part-collective-and-ideology",
-        "Part Fourteen traces collective identity, utopia, and socialization. "
+        "Part Sixteen traces collective identity, utopia, and socialization. "
         "Collective labels and historical narratives offer coarse shorthand for recognizing recurring behavior clusters and shared expectations. "
         "Their boundary begins when slogans, utopias, or shared-humanity formulas are reified into agents prior to individuals — filing living lives as ideological evidence.",
-        "第十四部，追溯集体身份、乌托邦与社会化。"
+        "第十六部，追溯集体身份、乌托邦与社会化。"
         "集体标签与历史叙事，在粗粒度沟通中充当快捷简写，便于指认反复出现的行为聚类。"
         "它们的不完备，始于把口号、乌托邦或共同人性，实体化为先于个体的行动主体，将鲜活的个体，归档为意识形态证据。",
     ),
     (
         "part-morality",
-        "Part Fifteen traces moral boundaries and the ledger of good and evil. "
+        "Part Seventeen traces moral boundaries and the ledger of good and evil. "
         "Moral norms help familiar communities recognize preference clusters, buffer conflict, and sustain baseline trust. "
         "Their boundary appears when a local good freezes past its step into a universal command casting hell as its mirror, or when a judge scripts others from a balcony insulated from the cost of execution.",
-        "第十五部，追溯善恶界限与道德账本。"
+        "第十七部，追溯善恶界限与道德账本。"
         "道德规范在熟悉的共同体中作为简写约定，有助于识别偏好聚类、缓冲冲突并维系互信。"
         "当局部之善越过步点，冻结成强加于人的普遍律令，便将地狱投射为自身的镜像；站在与执行代价隔绝的阳台高地上，替人编写剧本，亦是如此。",
     ),
     (
         "part-relations-and-empathy",
-        "Part Sixteen explores relations, kinship, and the empathy trap. "
+        "Part Eighteen explores relations, kinship, and the empathy trap. "
         "Intimate partnerships, parenting, mentorship, and honest support nourish discrete minds through clear boundaries and living example. "
         "Their incompleteness begins with the illusion of a shared interior — elevating empathy above self-defense, solving the child instead of growing the solver, or sealing exit into obligation.",
-        "第十六部，探讨关系、亲密与共情陷阱。"
+        "第十八部，探讨关系、亲密与共情陷阱。"
         "亲密关系、育儿陪伴与真诚支持，借由清晰边界与活生生的示范，滋养彼此。"
         "它们的不完备，始于共享内部的幻象：将共情置于第一人称自卫之上，替代孩子解题而非让解决者生长，或把自主联结，封死为不可离开的义务。",
     ),
     (
         "part-meaning-and-transcendence",
-        "Part Seventeen explores the search for meaning and transcendence. "
+        "Part Nineteen explores the search for meaning and transcendence. "
         "Religious traditions and contemplative narratives give symbolic language for confronting finitude, solitude, and the unknown. "
         "Their incompleteness begins when the Mind's own distinguishing activity is projected outside as a distant deity, or when enlightenment is frozen into a gate crossed once and for all.",
-        "第十七部，探讨意义追寻与超越之境。"
+        "第十九部，探讨意义追寻与超越之境。"
         "宗教传统与观修叙事，用象征语言，记录心智如何直面有限性、孤独与未知，在日常执念处，带来松动与慰藉。"
         "它们的不完备，始于将心智自身的区分活动，向外安放为远方实体，或把开悟，冻结成一道一劳永逸跨过的门槛。",
     ),
     (
         "part-knowledge-and-learning",
-        "Part Eighteen looks at education, expertise, and live inquiry. "
+        "Part Twenty looks at education, expertise, and live inquiry. "
         "Curricula and expert references index conclusions forged under past constraints for rapid orientation. "
         "Their boundary arrives when warehousing settled answers and standardized rankings replaces live curiosity — the active capacity to re-trace and calibrate inside unfamiliar friction.",
-        "第十八部，考察教育建制与活态求知。"
+        "第二十部，考察教育建制与活态求知。"
         "学校课程、学科分类与专家建议，整理了前人在特定约束下探得的结论，作为快速定位与检索的索引极为有用。"
         "但当教育把囤积现成答案、通过标准化排位当成终点，便用对既有痕迹的记忆，替代了在未知摩擦中，亲自追溯的活态能力。",
     ),
     (
         "part-language-and-expression",
-        "Part Nineteen examines language, reading, and the myth of transmission. "
+        "Part Twenty-One examines language, reading, and the myth of transmission. "
         "Words, analogies, writing, and critique leave circulating public traces that let discrete minds intersect across space and time. "
         "Their boundary sits at the delusion of lossless transmission — presuming airtight prose can carry meaning across minds without each reader re-tracing it anew.",
-        "第十九部，审视语言、阅读与无损传递的迷思。"
+        "第二十一部，审视语言、阅读与无损传递的迷思。"
         "语词、类比、写作与批评，留下可流通的公开痕迹，让离散心智得以跨时空相交。"
         "这套沟通观念的边界，在于无损传递的妄念：以为严密文本能跨过心智边界直接装入对方理解，而无须读者各自重新追溯。",
     ),
     (
         "part-success-and-the-self",
-        "Part Twenty examines the formula of success and compounding. "
+        "Part Twenty-Two examines the formula of success and compounding. "
         "Biographies and business retrospectives offer local heuristics when reviewing how past paths played out. "
         "Their incompleteness sits in retrospective inversion: drawing a neat linear recipe from a known finish line erases the friction of trial and error, and mistakes accumulated stock for living agency.",
-        "第二十部，剖析成功学公式与复利路径。"
+        "第二十二部，剖析成功学公式与复利路径。"
         "传记复盘与商业案例，在梳理历史经验、提供局部启发时，有其参考价值。"
         "它们的不完备，始于事后倒置：站在已知终点，裁剪出干净的线性秘籍，抹去了试错摩擦，也错把昨日积累的存量，当成了今日动因。",
-    ),
-    (
-        "part-tools-and-progress",
-        "Part Twenty-One traces tool evolution and the narrative of progress. "
-        "From stone tools and printing presses to modern compute storms, technology continually compresses retrieval and execution costs, expanding the radius of human action. "
-        "Its boundary begins when technological change is read as an autonomous outside force — forgetting that technology is the residual of human self-modification.",
-        "第二十一部，追溯工具演进与进步叙事。"
-        "从石器、印刷术到现代算力风暴，工具不断压缩检索与执行成本，拓展心智的行动半径。"
-        "进步叙事的不完备，始于把技术变革读作凌驾于人之上的独立外力；忘却技术只是人类自我修改与复利的残差。",
     ),
     (
         "index",
@@ -362,11 +371,11 @@ SCRIPTS = [
     (
         "enter",
         "No north remains at the pole to point toward north. The first-person origin continues by living the cut. "
-        "There are three ways to enter this Living Book: by part through the twenty-two beliefs, by name in the Index of Premises, or by time through the full chronological journal. "
+        "There are three ways to enter this Living Book: by volume and part through twenty-three beliefs, by name in the Index of Premises, or by time through the full chronological journal. "
         "The path and its scaffolding sit open — ready to be tested in your own living situation.",
         "极点之上，再无北方可供指引。"
         "第一人称的原点，唯在当下，活出这道区分。"
-        "进入这部活书，有三种路径：按部阅读二十二卷目录，按名查阅前提索引，或按时间浏览全部日志，看它如何一页一页，慢慢长出来。"
+        "进入这部活书，有三种路径：按序与六卷进入二十三部目录，按名查阅前提索引，或按时间浏览全部日志，看它如何一页一页，慢慢长出来。"
         "走过的路径与脚手架，已在此敞开；留待每一个心智，在自己的现场，重新检验。",
     ),
 ]
