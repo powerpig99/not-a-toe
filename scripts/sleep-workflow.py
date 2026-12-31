@@ -1220,13 +1220,20 @@ def _resolve_layer_notes_path(
     slug: str,
     *,
     src_layer_tag: str | None = None,
+    prefer_live: bool = False,
     root: Path = ROOT,
 ) -> Path:
+    live = root / "work" / slug / "notes.md"
     if src_layer_tag:
         arch = root / "work" / f"_{_safe_layer_tag(src_layer_tag)}-{slug}" / "notes.md"
-        if arch.is_file():
+        if prefer_live:
+            if live.is_file():
+                return live
+            if arch.is_file():
+                return arch
+        elif arch.is_file():
             return arch
-    return root / "work" / slug / "notes.md"
+    return live
 
 
 def _parse_locator_lines(loc: str) -> set[int]:
@@ -1293,10 +1300,16 @@ def parse_restater_entries_from_notes(
     slug: str,
     *,
     src_layer_tag: str | None = None,
+    prefer_live: bool = False,
     root: Path = ROOT,
 ) -> list[dict]:
     """Parse structured `(slug, loc, lines, is_new_claim)` entries from `VERDICT: ... | RESTATERS:`."""
-    notes_path = _resolve_layer_notes_path(slug, src_layer_tag=src_layer_tag, root=root)
+    notes_path = _resolve_layer_notes_path(
+        slug,
+        src_layer_tag=src_layer_tag,
+        prefer_live=prefer_live,
+        root=root,
+    )
     if not notes_path.is_file():
         return []
     text = notes_path.read_text(encoding="utf-8", errors="replace")
@@ -1562,18 +1575,38 @@ def _sweep_reasons_candidates(
         if for_write:
             return [work_root / "_post-wave-sweep" / "sweep-reasons.json"]
         return [
-            work_root / "_post-wave-sweep-r1" / "sweep-reasons.json",
             work_root / "_post-wave-sweep" / "sweep-reasons.json",
+            work_root / "_post-wave-sweep-r1" / "sweep-reasons.json",
         ]
     m = re.fullmatch(r"S_post r(\d+)", layer_label)
     if m:
         if for_write:
             return [work_root / "_post-wave-sweep" / "sweep-reasons.json"]
         return [
-            work_root / f"_post-wave-sweep-r{m.group(1)}" / "sweep-reasons.json",
             work_root / "_post-wave-sweep" / "sweep-reasons.json",
+            work_root / f"_post-wave-sweep-r{m.group(1)}" / "sweep-reasons.json",
         ]
     return []
+
+
+def prepare_post_sweep_dir(round_num: int, *, root: Path = ROOT) -> Path:
+    """Prepare `work/_post-wave-sweep/` cleanly for `round_num`, clearing stale prior-wave round archives at r1."""
+    work_root = root / "work"
+    post_dir = work_root / "_post-wave-sweep"
+    if round_num <= 1:
+        shutil.rmtree(post_dir, ignore_errors=True)
+        if work_root.is_dir():
+            for old_arch in sorted(work_root.glob("_post-wave-sweep-r*")):
+                if old_arch.is_dir() and not old_arch.is_symlink():
+                    shutil.rmtree(old_arch, ignore_errors=True)
+    else:
+        arch_dir = work_root / f"_post-wave-sweep-r{round_num - 1}"
+        if post_dir.is_dir() and not arch_dir.exists():
+            shutil.move(str(post_dir), str(arch_dir))
+        else:
+            shutil.rmtree(post_dir, ignore_errors=True)
+    post_dir.mkdir(parents=True, exist_ok=True)
+    return post_dir
 
 
 def save_sweep_reasons(
@@ -1709,7 +1742,12 @@ async def write_surprise_input_report(
         post_rel = f"content/posts/{pslug}.md"
         if post_rel not in parent_paths:
             parent_paths.append(post_rel)
-        notes_path = _resolve_layer_notes_path(pslug, src_layer_tag=cur_label, root=root)
+        notes_path = _resolve_layer_notes_path(
+            pslug,
+            src_layer_tag=cur_label,
+            prefer_live=True,
+            root=root,
+        )
         notes_rel = notes_path.relative_to(root).as_posix() if notes_path.is_file() else f"work/{pslug}/notes.md"
         summary_line = ""
         if notes_path.is_file():
@@ -1929,8 +1967,39 @@ def parse_sleep_book_sync_from_wave(wave_text: str) -> list[dict]:
     return items
 
 
+def active_sleep_work_dirs(wave_text: str, *, root: Path = ROOT) -> list[str]:
+    """Return sorted `work/<dir>` names belonging strictly to the active `/sleep` wave in `wave_text`."""
+    work_root = root / "work"
+    if not wave_text.strip() or not work_root.is_dir():
+        return []
+    names: set[str] = set()
+    for sp in ("_plan-consolidation", "_reverse-link-sweep", "_post-wave-sweep"):
+        if is_wave_item_checked(wave_text, sp):
+            names.add(sp)
+    if is_wave_item_checked(wave_text, "_post-wave-sweep"):
+        for r in range(1, max_spost_round_in_wave(wave_text) + 1):
+            names.add(f"_post-wave-sweep-r{r}")
+
+    layers_for_slug: dict[str, list[str]] = {}
+    for lyr in parse_sleep_layers_from_wave(wave_text):
+        for it in lyr["items"]:
+            if it["checked"]:
+                layers_for_slug.setdefault(it["slug"], []).append(lyr["label"])
+    for slug, labels in layers_for_slug.items():
+        names.add(slug)
+        for prev_lbl in labels[:-1]:
+            names.add(f"_{_safe_layer_tag(prev_lbl)}-{slug}")
+
+    result: list[str] = []
+    for name in sorted(names):
+        cand = work_root / name
+        if cand.is_dir() and not cand.is_symlink():
+            result.append(name)
+    return result
+
+
 def collect_sleep_book_todos(*, root: Path = ROOT) -> dict[str, list[str]]:
-    """Scan completed wave `work/*/notes.md` `### For work/todo.md` blocks for `_book:<name>` items."""
+    """Scan active wave `work/*/notes.md` `### For work/todo.md` blocks for `_book:<name>` items."""
     work_root = root / "work"
     book_dir = root / "content" / "book"
     if not work_root.is_dir() or not book_dir.is_dir():
@@ -1954,12 +2023,8 @@ def collect_sleep_book_todos(*, root: Path = ROOT) -> dict[str, list[str]]:
 
     grouped: dict[str, list[str]] = {}
     seen_per_book: dict[str, set[str]] = {}
-    for entry in sorted(work_root.iterdir()):
-        if not entry.is_dir() or entry.is_symlink():
-            continue
-        name = entry.name
-        if name in ("_wake", "plan", "_logs") or name.startswith("_book:"):
-            continue
+    for name in active_sleep_work_dirs(wave_text, root=root):
+        entry = work_root / name
         notes_path = entry / "notes.md"
         if not notes_path.is_file():
             continue
@@ -2704,6 +2769,9 @@ async def run_sleep_node(
         if (ROOT / "work" / "_wake" / "interrupt").exists():
             return {"slug": slug, "state": "SKIPPED_FOR_WAKE"}
 
+        stale_layer_arch = ROOT / "work" / f"_{_safe_layer_tag(layer_label)}-{slug}"
+        if stale_layer_arch.is_dir() and not stale_layer_arch.is_symlink():
+            shutil.rmtree(stale_layer_arch, ignore_errors=True)
         shutil.rmtree(ROOT / "work" / slug, ignore_errors=True)
         (ROOT / "work" / slug).mkdir(parents=True, exist_ok=True)
 
@@ -3458,7 +3526,7 @@ async def execute_layer_ripple(
                     if it["checked"] and it["propagates"] and it["delta_sha"] and it["slug"] not in prop_seen:
                         prop_seen.add(it["slug"])
                         r_entries = parse_restater_entries_from_notes(
-                            it["slug"], src_layer_tag=cur_label, root=ROOT
+                            it["slug"], src_layer_tag=cur_label, prefer_live=True, root=ROOT
                         )
                         propagating_all.append(
                             {
@@ -3638,12 +3706,22 @@ async def main() -> dict:
 
     # Seed state from existing work/wave.md layers if resuming
     existing_layers = parse_sleep_layers_from_wave(wave_text)
+    last_checked_layer_for_slug: dict[str, str] = {}
+    for lyr in existing_layers:
+        for it in lyr["items"]:
+            if it["checked"]:
+                last_checked_layer_for_slug[it["slug"]] = lyr["label"]
     for lyr in existing_layers:
         for it in lyr["items"]:
             visited_sleep.add(it["slug"])
             it_priors = list(it["priors"])
             if not it_priors:
-                notes_file = _resolve_layer_notes_path(it["slug"], src_layer_tag=lyr["label"], root=ROOT)
+                notes_file = _resolve_layer_notes_path(
+                    it["slug"],
+                    src_layer_tag=lyr["label"],
+                    prefer_live=(last_checked_layer_for_slug.get(it["slug"]) == lyr["label"]),
+                    root=ROOT,
+                )
                 if notes_file.is_file():
                     nt = notes_file.read_text(encoding="utf-8", errors="replace")
                     for pm in re.finditer(r"\bPrior\s*[:：]([^\n]+)", nt, flags=re.IGNORECASE):
@@ -3872,7 +3950,7 @@ async def main() -> dict:
             for it in last_lyr["items"]:
                 if it["checked"] and it["propagates"] and it["delta_sha"]:
                     r_entries = parse_restater_entries_from_notes(
-                        it["slug"], src_layer_tag=last_lyr["label"], root=ROOT
+                        it["slug"], src_layer_tag=last_lyr["label"], prefer_live=True, root=ROOT
                     )
                     last_prop.append(
                         {
@@ -4001,14 +4079,7 @@ async def main() -> dict:
         await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
         graph_maps = load_graph_maps(root=ROOT)
 
-        post_dir = ROOT / "work" / "_post-wave-sweep"
-        if round_num > 1 and post_dir.is_dir():
-            arch_dir = ROOT / "work" / f"_post-wave-sweep-r{round_num - 1}"
-            shutil.rmtree(arch_dir, ignore_errors=True)
-            shutil.move(str(post_dir), str(arch_dir))
-        else:
-            shutil.rmtree(post_dir, ignore_errors=True)
-        post_dir.mkdir(parents=True, exist_ok=True)
+        post_dir = prepare_post_sweep_dir(round_num, root=ROOT)
 
         visited_sleep_sorted = sorted(visited_sleep)
         cat_proc = await run_cmd(

@@ -810,6 +810,221 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
                 SW.run_layer_stage3 = orig_stage3
                 SW.run_cmd = orig_run_cmd
 
+    def test_prepare_post_sweep_dir_clears_prior_wave_rounds_and_is_resume_idempotent(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            work = root / "work"
+            for stale in ("_post-wave-sweep", "_post-wave-sweep-r1", "_post-wave-sweep-r2"):
+                (work / stale).mkdir(parents=True)
+                (work / stale / "notes.md").write_text(f"stale {stale}\n", encoding="utf-8")
+
+            # Round 1 of a new wave clears live _post-wave-sweep AND all prior-wave _post-wave-sweep-r* archives
+            p1 = SW.prepare_post_sweep_dir(1, root=root)
+            self.assertEqual(p1, work / "_post-wave-sweep")
+            self.assertTrue(p1.is_dir())
+            self.assertEqual(list(p1.iterdir()), [])
+            self.assertFalse((work / "_post-wave-sweep-r1").exists())
+            self.assertFalse((work / "_post-wave-sweep-r2").exists())
+
+            # Round 1 writes active artifacts -> Round 2 archives round 1 into _post-wave-sweep-r1
+            (p1 / "notes.md").write_text("active round 1\n", encoding="utf-8")
+            p2 = SW.prepare_post_sweep_dir(2, root=root)
+            self.assertEqual(p2, work / "_post-wave-sweep")
+            self.assertEqual((work / "_post-wave-sweep-r1" / "notes.md").read_text(encoding="utf-8"), "active round 1\n")
+            self.assertEqual(list(p2.iterdir()), [])
+
+            # Crash-resume during round 2 must preserve _post-wave-sweep-r1 intact and wipe only partial round 2
+            (p2 / "partial.tmp").write_text("incomplete r2\n", encoding="utf-8")
+            p2_resume = SW.prepare_post_sweep_dir(2, root=root)
+            self.assertEqual((work / "_post-wave-sweep-r1" / "notes.md").read_text(encoding="utf-8"), "active round 1\n")
+            self.assertEqual(list(p2_resume.iterdir()), [])
+
+    def test_load_sweep_reasons_prefers_live_over_stale_prior_wave_archive(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            work = root / "work"
+            (work / "_post-wave-sweep-r1").mkdir(parents=True)
+            (work / "_post-wave-sweep-r1" / "sweep-reasons.json").write_text(
+                SW.json.dumps({"layer": "S_post", "reasons": {"old-slug": "stale r1"}}),
+                encoding="utf-8",
+            )
+            (work / "_post-wave-sweep-r2").mkdir(parents=True)
+            (work / "_post-wave-sweep-r2" / "sweep-reasons.json").write_text(
+                SW.json.dumps({"layer": "S_post r2", "reasons": {"old-r2": "stale r2"}}),
+                encoding="utf-8",
+            )
+
+            # Live active S_post reasons win over any stale _post-wave-sweep-r1 archive
+            SW.save_sweep_reasons("S_post", {"cur-sp1": "active r1 reason"}, root=root)
+            self.assertEqual(SW.load_sweep_reasons("S_post", root=root), {"cur-sp1": "active r1 reason"})
+
+            # Live active S_post r2 reasons win over stale _post-wave-sweep-r2 while S_post falls through cleanly
+            SW.prepare_post_sweep_dir(1, root=root)
+            SW.save_sweep_reasons("S_post", {"cur-sp1": "active r1 reason"}, root=root)
+            SW.prepare_post_sweep_dir(2, root=root)
+            SW.save_sweep_reasons("S_post r2", {"cur-sp2": "active r2 reason"}, root=root)
+            self.assertEqual(SW.load_sweep_reasons("S_post", root=root), {"cur-sp1": "active r1 reason"})
+            self.assertEqual(SW.load_sweep_reasons("S_post r2", root=root), {"cur-sp2": "active r2 reason"})
+
+    def test_collect_sleep_book_todos_scoped_strictly_to_active_wave(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            book = root / "content" / "book"
+            book.mkdir(parents=True)
+            (book / "index-of-premises.md").write_text("# Index\n", encoding="utf-8")
+            (book / "physics.md").write_text("# Physics\n", encoding="utf-8")
+            work = root / "work"
+            work.mkdir(parents=True)
+
+            def write_notes(dirname: str, todo_line: str) -> None:
+                d = work / dirname
+                d.mkdir(parents=True, exist_ok=True)
+                (d / "notes.md").write_text(
+                    f"# Notes ({dirname})\n\n### For work/todo.md\n- {todo_line}\n\nVERDICT: NO_DELTA | RESTATERS: none\n",
+                    encoding="utf-8",
+                )
+
+            # Stale prior-wave dirs on disk (like Post #528's leftover when-electrons-think & Post #527's r2)
+            write_notes("prior-wave-post", "`_book:index-of-premises`: stale prior-wave Peirce item")
+            write_notes("_post-wave-sweep-r2", "`_book:index-of-premises`: stale prior-wave r2 item")
+            write_notes("_l1-active-l1", "`_book:physics`: stale prior-wave _l1 archive for single-pass node")
+
+            # Active-wave dirs (active-l1 ran only in L1; re-eval ran in L1 then L2; sp1 ran in S_post r1)
+            write_notes("active-l1", "`_book:index-of-premises`: active L1 item")
+            write_notes("_l1-re-eval", "`_book:physics`: active archived L1 item for re-evaluated node")
+            write_notes("re-eval", "`_book:index-of-premises`: active L2 item")
+            write_notes("_post-wave-sweep-r1", "`_book:index-of-premises`: active r1 sweep item")
+            write_notes("_post-wave-sweep", "`_book:index-of-premises`: active r2 sweep item")
+
+            (work / "wave.md").write_text(
+                "# Sleep Consolidation Wave\n\n"
+                "- N: origin-528@11111111\n"
+                "- Status: /sleep in progress\n\n"
+                "## Sleep Wave (`origin-528@11111111`)\n"
+                "- [x] `_plan-consolidation` (NO_DELTA)\n"
+                "- [x] `_reverse-link-sweep` (NO_DELTA)\n"
+                "- [x] `_post-wave-sweep` (NO_DELTA; `S_post = ∅`)\n\n"
+                "## L1 (2)\n"
+                "- [x] `active-l1` (Prior: `origin-528@11111111`) (DELTA 22222222; terminal)\n"
+                "- [x] `re-eval` (Prior: `origin-528@11111111`) (DELTA 22222222; propagates)\n\n"
+                "## L2 (1)\n"
+                "- [x] `re-eval` (Prior: `active-l1@22222222`) (DELTA 33333333; terminal)\n\n"
+                "## S_post (1)\n"
+                "- [x] `sp1` (Prior: `origin-528@11111111`) (DELTA 44444444; terminal)\n\n"
+                "## Visited (4)\n- `origin-528`\n- `active-l1`\n- `re-eval`\n- `sp1`\n",
+                encoding="utf-8",
+            )
+
+            todos = SW.collect_sleep_book_todos(root=root)
+            self.assertEqual(list(todos.keys()), ["_book:physics", "_book:index-of-premises"])
+            joined_idx = "\n".join(todos["_book:index-of-premises"])
+            self.assertIn("active L1 item", joined_idx)
+            self.assertIn("active L2 item", joined_idx)
+            self.assertIn("active r1 sweep item", joined_idx)
+            self.assertIn("active r2 sweep item", joined_idx)
+            self.assertNotIn("stale prior-wave Peirce item", joined_idx)
+            self.assertNotIn("stale prior-wave r2 item", joined_idx)
+
+            joined_phys = "\n".join(todos["_book:physics"])
+            self.assertIn("active archived L1 item for re-evaluated node", joined_phys)
+            self.assertNotIn("stale prior-wave _l1 archive for single-pass node", joined_phys)
+
+            # Simulate next wave (Post #529) finishing in 1 clean round while Post #528's dirs still sit on disk
+            (work / "post-529-l1").mkdir(parents=True)
+            (work / "post-529-l1" / "notes.md").write_text("# Clean\nVERDICT: NO_DELTA | RESTATERS: none\n", encoding="utf-8")
+            (work / "_post-wave-sweep" / "notes.md").write_text("# Clean\nVERDICT: NO_DELTA | RESTATERS: none\n", encoding="utf-8")
+            (work / "wave.md").write_text(
+                "# Sleep Consolidation Wave\n\n"
+                "- N: origin-529@55555555\n"
+                "- Status: /sleep in progress\n\n"
+                "## Sleep Wave (`origin-529@55555555`)\n"
+                "- [x] `_plan-consolidation` (NO_DELTA)\n"
+                "- [x] `_reverse-link-sweep` (NO_DELTA)\n"
+                "- [x] `_post-wave-sweep` (NO_DELTA; `S_post = ∅`)\n\n"
+                "## L1 (1)\n"
+                "- [x] `post-529-l1` (Prior: `origin-529@55555555`) (NO_DELTA)\n\n"
+                "## Visited (2)\n- `origin-529`\n- `post-529-l1`\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(SW.collect_sleep_book_todos(root=root), {})
+
+    def test_resolve_layer_notes_prefer_live_and_run_sleep_node_clears_stale_layer_archive(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            work = root / "work"
+            # Stale Dec 29 _l1 archive vs live Dec 31 L1 workspace for the same slug
+            (work / "_l1-overlap-slug").mkdir(parents=True)
+            (work / "_l1-overlap-slug" / "notes.md").write_text(
+                "# Old L1\nVERDICT: NO_DELTA | RESTATERS: none\n",
+                encoding="utf-8",
+            )
+            (work / "overlap-slug").mkdir(parents=True)
+            (work / "overlap-slug" / "notes.md").write_text(
+                "# Current L1\nVERDICT: DELTA (propagates) | RESTATERS: target-x:10,12\n",
+                encoding="utf-8",
+            )
+
+            live_entries = SW.parse_restater_entries_from_notes(
+                "overlap-slug", src_layer_tag="L1", prefer_live=True, root=root
+            )
+            self.assertEqual([e["slug"] for e in live_entries], ["target-x"])
+
+            # run_sleep_node in L1 clears stale _l1-overlap-slug; in L2 preserves _l1-overlap-slug and clears stale _l2-overlap-slug
+            (work / "_l2-overlap-slug").mkdir(parents=True)
+            (work / "_l2-overlap-slug" / "notes.md").write_text("stale l2\n", encoding="utf-8")
+
+            orig_root = SW.ROOT
+            orig_agent = getattr(SW, "agent", None)
+            orig_verify1 = SW.verify_stage1_node
+
+            async def fake_drafter(**kwargs):
+                return {"status": "PASS", "verdict": "NO_DELTA", "sha256": "0" * 64, "log": "notes.md"}
+
+            async def fake_verify1(slug, sha, **kwargs):
+                return True, "NO_DELTA", "a" * 64, ""
+
+            try:
+                SW.ROOT = root
+                SW.agent = fake_drafter
+                SW.verify_stage1_node = fake_verify1
+                sem = asyncio.Semaphore(1)
+
+                # Running L2 keeps _l1-overlap-slug (earlier layer of active wave) and removes stale _l2-overlap-slug
+                res_l2 = asyncio.run(
+                    SW.run_sleep_node(
+                        {"slug": "overlap-slug", "priors": ["p@11111111"]},
+                        sem,
+                        layer_label="L2",
+                        origins=[("origin-n", "aaaa1111")],
+                        drafter_type="drafter-test",
+                        translator_type="translator-test",
+                        agent_model="inherit",
+                    )
+                )
+                self.assertEqual(res_l2["state"], "DONE")
+                self.assertTrue((work / "_l1-overlap-slug").is_dir())
+                self.assertFalse((work / "_l2-overlap-slug").exists())
+
+                # Running L1 removes stale _l1-overlap-slug so later archive_prior_workspace("L1") won't collide
+                res_l1 = asyncio.run(
+                    SW.run_sleep_node(
+                        {"slug": "overlap-slug", "priors": ["origin-n@aaaa1111"]},
+                        sem,
+                        layer_label="L1",
+                        origins=[("origin-n", "aaaa1111")],
+                        drafter_type="drafter-test",
+                        translator_type="translator-test",
+                        agent_model="inherit",
+                    )
+                )
+                self.assertEqual(res_l1["state"], "DONE")
+                self.assertFalse((work / "_l1-overlap-slug").exists())
+            finally:
+                SW.ROOT = orig_root
+                if orig_agent is not None:
+                    SW.agent = orig_agent
+                SW.verify_stage1_node = orig_verify1
+
 
 if __name__ == "__main__":
     unittest.main()
