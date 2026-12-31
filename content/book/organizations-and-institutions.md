@@ -20,3 +20,4 @@ The essays in this part examine the inversion of treating organizations and inst
 - [协调者的范畴错误 / The Coordinator's Category Error](../../posts/the-coordinators-category-error/)
 - [关闭选择权的代价 / The Price of Closing Optionality](../../posts/the-price-of-closing-optionality/)
 - [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/)
+- [边界态度与组织的非因果聚合 / Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations](../../posts/attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations/)
