@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-01T22:38:29.876Z",
+    "generated_at": "2027-01-01T23:04:12.480Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -396,7 +396,7 @@
       "content/posts/the-mark-and-the-act.md": "3ddcb5e6c787",
       "content/posts/the-market-repricing-of-productive-base.md": "c2663c772f62",
       "content/posts/the-meaning-of-life-is-in-the-drafting.md": "acb3aeb13258",
-      "content/posts/the-mind-as-a-moving-edge.md": "91942b0622c6",
+      "content/posts/the-mind-as-a-moving-edge.md": "63239f2087ee",
       "content/posts/the-mind-as-vector-and-coordinate-system.md": "edf918b9eee0",
       "content/posts/the-mind-that-statistics-cannot-reveal.md": "a149b475c20f",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
@@ -567,10 +567,10 @@
     },
     "stats": {
       "posts": 531,
-      "edges": 17354,
-      "unique_directed": 8546,
+      "edges": 17356,
+      "unique_directed": 8547,
       "missing_targets": 0,
-      "one_way": 2210,
+      "one_way": 2211,
       "isolated": 0,
       "posts_with_outbound": 531,
       "book_pages": 25,
@@ -1938,7 +1938,7 @@
       "path": "content/posts/choice-itself-has-no-inherent-weight.md",
       "title": "抉择本身并不沉重 / Choice Itself Has No Inherent Weight",
       "hash": "4ec095f6770d",
-      "in_degree": 12,
+      "in_degree": 13,
       "out_degree": 14,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
@@ -11702,12 +11702,13 @@
       "slug": "the-mind-as-a-moving-edge",
       "path": "content/posts/the-mind-as-a-moving-edge.md",
       "title": "心智即移动的前沿 / The Mind as a Moving Edge",
-      "hash": "91942b0622c6",
+      "hash": "63239f2087ee",
       "in_degree": 0,
-      "out_degree": 15,
+      "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
         "two-failures-of-trace",
+        "choice-itself-has-no-inherent-weight",
         "causality-stays-at-the-edge-that-steers",
         "ownership-and-self-worthiness",
         "agency-contradiction-and-the-relocation-of-power",
@@ -91639,9 +91640,21 @@
     },
     {
       "from": "the-mind-as-a-moving-edge",
+      "to": "choice-itself-has-no-inherent-weight",
+      "rel": "points_to",
+      "label": "抉择本身并不沉重"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
       "to": "causality-stays-at-the-edge-that-steers",
       "rel": "points_to",
       "label": "因果停留在掌舵的边缘"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "choice-itself-has-no-inherent-weight",
+      "rel": "points_to",
+      "label": "Choice Itself Has No Inherent Weight"
     },
     {
       "from": "the-mind-as-a-moving-edge",
