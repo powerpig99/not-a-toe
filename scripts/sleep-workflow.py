@@ -1255,47 +1255,6 @@ def _parse_locator_lines(loc: str) -> set[int]:
     return lines
 
 
-def _commit_modified_old_lines(
-    commit_sha: str,
-    rel_path: str,
-    *,
-    root: Path = ROOT,
-) -> tuple[set[int], set[int]]:
-    """Return (modified_old_lines, blank_old_lines) for `rel_path` in `commit_sha`."""
-    sha = str(commit_sha or "").strip().lower()
-    if not re.fullmatch(r"[0-9a-f]{7,40}", sha):
-        return set(), set()
-    diff_proc = subprocess.run(
-        ["git", "-C", str(root), "diff", "-U0", f"{sha}^", sha, "--", rel_path],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    if diff_proc.returncode != 0:
-        return set(), set()
-    changed: set[int] = set()
-    for o_start, o_cnt in re.findall(
-        r"^@@ -(\d+)(?:,(\d+))? \+\d+(?:,\d+)? @@", diff_proc.stdout, flags=re.MULTILINE
-    ):
-        s = int(o_start)
-        c = int(o_cnt) if o_cnt else 1
-        if c == 0:
-            changed.add(s)
-        else:
-            changed.update(range(s, s + c))
-    blank_lines: set[int] = set()
-    blob_proc = subprocess.run(
-        ["git", "-C", str(root), "show", f"{sha}^:{rel_path}"],
-        capture_output=True,
-        check=False,
-    )
-    if blob_proc.returncode == 0 and blob_proc.stdout:
-        for idx, ln in enumerate(blob_proc.stdout.decode("utf-8", errors="replace").splitlines(), 1):
-            if not ln.strip():
-                blank_lines.add(idx)
-    return changed, blank_lines
-
-
 def parse_restater_entries_from_notes(
     slug: str,
     *,
@@ -1359,90 +1318,35 @@ def compute_next_layer(
     propagating: list[dict],
     graph_maps: dict,
     evaluated: set[tuple[str, str]],
-    *,
-    same_layer_deltas: dict[str, dict] | None = None,
-    root: Path = ROOT,
-    skipped_out: list[str] | None = None,
 ) -> list[dict]:
     """Compute canonical Lk pairs per docs/wave-refinement-plan.md §4.2 step 4.
 
-    Option 2A strict-AND same-layer sibling co-movement filter:
-    For non-core `DELTA (propagates)` parent `p`, skip restater `u` iff ALL FIVE hold:
-      1. `u` shipped `DELTA` in the same layer commit `p_sha`;
-      2. `p` and `u` shared at least one active `Prior` token in this layer;
-      3. none of `p`'s `RESTATERS:` entries for `u` carries `(new_claim)`;
-      4. `git diff -U0 <p_sha>^ <p_sha> -- content/posts/<u>.md` confirms every
-         non-blank pre-layer line cited in `RESTATERS:` was already modified in `p_sha`;
-      5. `p` did not move its core cut (`propagates_core` is False).
+    Every verified `RESTATERS` target (or full `links_in ∪ links_out` for
+    `DELTA (propagates: core)`) not yet in `evaluated` enters `Lk` for a cold
+    Stage 1 `Drafter` pass conditioned on `p@sha` (including same-layer siblings,
+    which close cleanly as `NO_DELTA` if their parallel edit already dissolved
+    the moved claim).
     """
     priors_by_u: dict[str, list[str]] = {}
     all_posts = graph_maps["all_posts"]
-    diff_cache: dict[tuple[str, str], tuple[set[int], set[int]]] = {}
 
     for p_info in propagating:
         p = p_info["slug"]
         p_sha = p_info["commit_sha"]
         prior_tok = f"{p}@{p_sha}"
-        p_priors = {str(x).lower() for x in (p_info.get("priors") or []) if x}
         if p_info.get("propagates_core"):
             candidates = set(graph_maps["links_out"].get(p, [])) | set(graph_maps["links_in"].get(p, []))
-            for u in sorted(candidates):
-                if u == p or u not in all_posts:
-                    continue
-                if (u, prior_tok) in evaluated:
-                    continue
-                priors_by_u.setdefault(u, [])
-                if prior_tok not in priors_by_u[u]:
-                    priors_by_u[u].append(prior_tok)
-            continue
+        else:
+            entries = p_info.get("restater_entries")
+            if entries is not None:
+                candidates = {str(ent.get("slug", "")).strip() for ent in entries if ent.get("slug")}
+            else:
+                candidates = {str(s).strip() for s in p_info.get("restater_slugs", []) if s}
 
-        entries = p_info.get("restater_entries")
-        if entries is None:
-            entries = [
-                {"slug": s, "loc": s, "lines": [], "is_new_claim": False}
-                for s in p_info.get("restater_slugs", [])
-            ]
-        by_u: dict[str, dict] = {}
-        for ent in entries:
-            u = ent.get("slug", "")
+        for u in sorted(candidates):
             if not u or u == p or u not in all_posts:
                 continue
-            bucket = by_u.setdefault(u, {"lines": set(), "has_new_claim": False, "has_unparsed_loc": False})
-            ent_lines = set(ent.get("lines") or set())
-            if ent_lines:
-                bucket["lines"].update(ent_lines)
-            else:
-                bucket["has_unparsed_loc"] = True
-            if ent.get("is_new_claim"):
-                bucket["has_new_claim"] = True
-
-        for u in sorted(by_u.keys()):
             if (u, prior_tok) in evaluated:
-                continue
-            meta = by_u[u]
-            sib_info = (same_layer_deltas or {}).get(u)
-            skip_co_moving = False
-            if (
-                sib_info
-                and str(sib_info.get("commit_sha") or "").lower() == str(p_sha or "").lower()
-                and not meta["has_new_claim"]
-                and not meta["has_unparsed_loc"]
-                and meta["lines"]
-            ):
-                u_priors = {str(x).lower() for x in (sib_info.get("priors") or []) if x}
-                if p_priors and u_priors and (p_priors & u_priors):
-                    cache_key = (str(p_sha).lower(), u)
-                    if cache_key not in diff_cache:
-                        diff_cache[cache_key] = _commit_modified_old_lines(
-                            p_sha, f"content/posts/{u}.md", root=root
-                        )
-                    changed_old, blank_old = diff_cache[cache_key]
-                    cited_nonblank = meta["lines"] - blank_old
-                    if cited_nonblank and cited_nonblank.issubset(changed_old):
-                        skip_co_moving = True
-            if skip_co_moving:
-                if skipped_out is not None:
-                    skipped_out.append(f"{u}<-{p}@{p_sha}")
                 continue
             priors_by_u.setdefault(u, [])
             if prior_tok not in priors_by_u[u]:
@@ -3046,20 +2950,11 @@ async def run_layer_stage3(
         for r in delta_nodes
         if "propagates" in r["verdict"].lower() and commit_sha != "none"
     ]
-    same_layer_deltas = (
-        {
-            r["slug"]: {"commit_sha": commit_sha, "priors": list(r.get("priors") or [])}
-            for r in delta_nodes
-        }
-        if commit_sha != "none"
-        else {}
-    )
     return {
         "layer": layer_label,
         "delta_slugs": delta_slugs,
         "no_delta_slugs": no_delta_slugs,
         "propagating": propagating,
-        "same_layer_deltas": same_layer_deltas,
         "commit": commit_sha,
         "deploy_run": deploy_run_id,
         "problems": layer_problems,
@@ -3512,17 +3407,11 @@ async def execute_layer_ripple(
         # Include any nodes in cur_label that already completed as DELTA (propagates) before a resume
         propagating_all = list(s3["propagating"])
         prop_seen = {p["slug"] for p in propagating_all}
-        same_layer_deltas = dict(s3.get("same_layer_deltas") or {})
         cur_layer_total = len(cur_nodes)
         for lyr in parse_sleep_layers_from_wave((ROOT / "work" / "wave.md").read_text(encoding="utf-8")):
             if lyr["label"] == cur_label:
                 cur_layer_total = max(len(lyr["items"]), len(cur_nodes))
                 for it in lyr["items"]:
-                    if it["checked"] and it["delta_sha"]:
-                        same_layer_deltas.setdefault(
-                            it["slug"],
-                            {"commit_sha": it["delta_sha"], "priors": list(it["priors"])},
-                        )
                     if it["checked"] and it["propagates"] and it["delta_sha"] and it["slug"] not in prop_seen:
                         prop_seen.add(it["slug"])
                         r_entries = parse_restater_entries_from_notes(
@@ -3559,17 +3448,11 @@ async def execute_layer_ripple(
 
         await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
         graph_maps = load_graph_maps(root=ROOT)
-        skipped_siblings: list[str] = []
         next_nodes = compute_next_layer(
             propagating_all,
             graph_maps,
             evaluated,
-            same_layer_deltas=same_layer_deltas,
-            root=ROOT,
-            skipped_out=skipped_siblings,
         )
-        if skipped_siblings:
-            log(f"{cur_label} -> next layer: skipped {len(skipped_siblings)} co-moving sibling pair(s) via strict-AND filter")
         if not next_nodes:
             break
 
@@ -3941,11 +3824,6 @@ async def main() -> dict:
     if pending_layer is None and existing_layers and not is_wave_item_checked(wave_text, "_post-wave-sweep"):
         last_lyr = existing_layers[-1]
         if all(it["checked"] or it["hold"] for it in last_lyr["items"]):
-            last_same_layer_deltas = {
-                it["slug"]: {"commit_sha": it["delta_sha"], "priors": list(it["priors"])}
-                for it in last_lyr["items"]
-                if it["checked"] and it["delta_sha"]
-            }
             last_prop = []
             for it in last_lyr["items"]:
                 if it["checked"] and it["propagates"] and it["delta_sha"]:
@@ -3965,17 +3843,11 @@ async def main() -> dict:
             if last_prop:
                 await run_cmd(["node", "scripts/project-posts-graph.mjs"], check=True)
                 graph_maps = load_graph_maps(root=ROOT)
-                skipped_resume: list[str] = []
                 next_nodes = compute_next_layer(
                     last_prop,
                     graph_maps,
                     evaluated,
-                    same_layer_deltas=last_same_layer_deltas,
-                    root=ROOT,
-                    skipped_out=skipped_resume,
                 )
-                if skipped_resume:
-                    log(f"{last_lyr['label']} (resume) -> next layer: skipped {len(skipped_resume)} co-moving sibling pair(s) via strict-AND filter")
                 if next_nodes:
                     next_l_num = max_l_num_in_wave(wave_text) + 1
                     next_label = f"L{next_l_num}"

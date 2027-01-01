@@ -441,7 +441,6 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
                         }
                         for r in delta_nodes
                     ],
-                    "same_layer_deltas": {},
                     "commit": "bbbb2222" if delta_nodes else "none",
                     "deploy_run": None,
                     "problems": [],
@@ -747,7 +746,6 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
                         for r in delta_nodes
                         if "propagates" in r["verdict"]
                     ],
-                    "same_layer_deltas": {},
                     "commit": sha if delta_nodes else "none",
                     "deploy_run": None,
                     "problems": [],
@@ -1024,6 +1022,54 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
                 if orig_agent is not None:
                     SW.agent = orig_agent
                 SW.verify_stage1_node = orig_verify1
+
+    def test_compute_next_layer_never_skips_same_layer_comoving_sibling(self):
+        """Regression test (Post #529 recap): even when sibling `u` also shipped DELTA
+        in the same layer commit under a shared Prior on the cited lines (e.g. a reverse-link
+        append leaving a retired verbatim quote untouched), `compute_next_layer` must still
+        queue `(u, p@sha)` for a cold Stage 1 Drafter verification pass in the next layer.
+        """
+        graph_maps = {
+            "all_posts": {
+                "origin-n",
+                "parent-p",
+                "sibling-u",
+            },
+            "links_in": {"parent-p": ["sibling-u"], "sibling-u": ["parent-p"]},
+            "links_out": {"parent-p": ["origin-n"], "sibling-u": ["parent-p", "origin-n"]},
+            "out_degree": {"origin-n": 2, "parent-p": 1, "sibling-u": 2},
+        }
+        propagating = [
+            {
+                "slug": "parent-p",
+                "commit_sha": "cfcc7b12",
+                "priors": ["origin-n@e85b9887"],
+                "restater_slugs": ["sibling-u"],
+                "restater_entries": [
+                    {
+                        "slug": "sibling-u",
+                        "loc": "sibling-u:31,33",
+                        "lines": [31, 33],
+                        "is_new_claim": False,
+                    }
+                ],
+                "propagates_core": False,
+            }
+        ]
+        # Both parent-p and sibling-u were evaluated against origin-n in L1
+        evaluated = {
+            ("parent-p", "origin-n@e85b9887"),
+            ("sibling-u", "origin-n@e85b9887"),
+        }
+        next_nodes = SW.compute_next_layer(propagating, graph_maps, evaluated)
+        self.assertEqual(
+            next_nodes,
+            [{"slug": "sibling-u", "priors": ["parent-p@cfcc7b12"]}],
+        )
+
+        # Once `(sibling-u, parent-p@cfcc7b12)` IS evaluated, it does not re-queue
+        evaluated.add(("sibling-u", "parent-p@cfcc7b12"))
+        self.assertEqual(SW.compute_next_layer(propagating, graph_maps, evaluated), [])
 
 
 if __name__ == "__main__":

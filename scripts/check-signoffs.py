@@ -1322,57 +1322,6 @@ def compute_remaining_unvisited() -> int:
     return unvisited_posts + unvisited_book
 
 
-def _parse_locator_lines(loc: str) -> set[int]:
-    """Expand `slug:L1,L2-L3` locator into 1-based pre-batch line numbers."""
-    if ":" not in loc:
-        return set()
-    spec = loc.split(":", 1)[1]
-    lines: set[int] = set()
-    for part in spec.split(","):
-        part = part.strip()
-        m = re.match(r"^(\d+)(?:\s*[-–]\s*(\d+))?$", part)
-        if not m:
-            return set()
-        start = int(m.group(1))
-        end = int(m.group(2)) if m.group(2) else start
-        if end < start or (end - start) > 500:
-            return set()
-        lines.update(range(start, end + 1))
-    return lines
-
-
-def _commit_modified_old_lines(commit_sha: str, rel_path: str) -> tuple[set[int], set[int]]:
-    """Return (modified_old_lines, blank_old_lines) for `rel_path` in `commit_sha`."""
-    sha = normalize_commit_sha(commit_sha)
-    if not sha:
-        return set(), set()
-    diff_proc = subprocess.run(
-        ["git", "-C", str(ROOT), "diff", "-U0", f"{sha}^", sha, "--", rel_path],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    if diff_proc.returncode != 0:
-        return set(), set()
-    changed: set[int] = set()
-    for o_start, o_cnt in re.findall(
-        r"^@@ -(\d+)(?:,(\d+))? \+\d+(?:,\d+)? @@", diff_proc.stdout, flags=re.MULTILINE
-    ):
-        s = int(o_start)
-        c = int(o_cnt) if o_cnt else 1
-        if c == 0:
-            changed.add(s)
-        else:
-            changed.update(range(s, s + c))
-    blank_lines: set[int] = set()
-    blob = git_blob_bytes(f"{sha}^", rel_path)
-    if blob is not None:
-        for idx, ln in enumerate(blob.decode("utf-8", errors="replace").splitlines(), 1):
-            if not ln.strip():
-                blank_lines.add(idx)
-    return changed, blank_lines
-
-
 def record_batch(
     batch_num: int,
     commit_sha: str,
@@ -1400,7 +1349,6 @@ def record_batch(
     short_sha = commit_sha[:8] if commit_sha and commit_sha != "none" else "none"
     delta_count = sum(1 for _, v, _, _, _, _ in node_records if v.startswith("DELTA"))
     no_delta_count = sum(1 for _, v, _, _, _, _ in node_records if v == "NO_DELTA")
-    delta_slugs_in_batch = {s for s, v, _, _, _, _ in node_records if v.startswith("DELTA")}
 
     # 1. Update work/wave.md checkboxes scoped strictly to `## Deep Sleep Batch <batch_num>`
     wave_path = ROOT / "work" / "wave.md"
@@ -1442,7 +1390,6 @@ def record_batch(
     todo_path = ROOT / "work" / "todo.md"
     batch_slug_set = set(slugs)
     valid_posts, valid_books = valid_corpus_targets()
-    todo_triggers_by_slug: dict[str, set[str]] = {}
     kept_todo_lines: list[str] = []
     if todo_path.is_file():
         existing_todo_text = todo_path.read_text(encoding="utf-8")
@@ -1460,9 +1407,6 @@ def record_batch(
                 kind = str(spec["kind"])
                 targets: list[str] = spec["targets"]  # type: ignore[assignment]
                 if kind in ("book", "eval_post", "general_post") and targets:
-                    if is_checkbox_open and kind in ("eval_post", "general_post"):
-                        for t in targets:
-                            todo_triggers_by_slug.setdefault(t, set()).add(line)
                     remaining = [t for t in targets if t not in batch_slug_set]
                     if not remaining:
                         continue
@@ -1475,34 +1419,11 @@ def record_batch(
 
     new_todo_lines: list[str] = []
     raw_batch_todo_items: list[str] = []
-    diff_cache: dict[str, tuple[set[int], set[int]]] = {}
     for slug, verdict, _, _, restaters, summary in node_records:
         if verdict in ("DELTA (propagates)", "DELTA (propagates: core)") and restaters:
-            # P2(b): Apply same-batch co-movement exception (shared triggering todo line, OR both
-            # todo-triggered in this batch and every non-blank pre-batch line cited in `loc` was
-            # already modified by `r_slug` in `commit_sha`).
-            queued_restaters: list[str] = []
-            slug_triggers = todo_triggers_by_slug.get(slug, set())
-            for loc, is_new_claim in restaters:
-                r_slug = loc.split(":", 1)[0].removesuffix(".md")
-                r_triggers = todo_triggers_by_slug.get(r_slug, set())
-                same_trigger = bool(slug_triggers and (slug_triggers & r_triggers))
-                cited_already_edited = False
-                if r_slug in delta_slugs_in_batch and slug_triggers and r_triggers and not is_new_claim and not same_trigger:
-                    cited = _parse_locator_lines(loc)
-                    if cited:
-                        if r_slug not in diff_cache:
-                            diff_cache[r_slug] = _commit_modified_old_lines(commit_sha, f"content/posts/{r_slug}.md")
-                        changed_old, blank_old = diff_cache[r_slug]
-                        cited_nonblank = cited - blank_old
-                        cited_already_edited = bool(cited_nonblank) and cited_nonblank.issubset(changed_old)
-                if (
-                    r_slug in delta_slugs_in_batch
-                    and (same_trigger or cited_already_edited)
-                    and not is_new_claim
-                ):
-                    continue
-                queued_restaters.append(loc)
+            # Queue every verified RESTATERS target (including same-batch siblings; a cold Stage 1
+            # pass in the next batch closes NO_DELTA if the sibling already dissolved the moved claim).
+            queued_restaters = [loc for loc, _ in restaters]
             if queued_restaters:
                 restater_str = " and ".join(
                     f"`{r.split(':', 1)[0]}` (`{r}`, `links_in` restater)"
