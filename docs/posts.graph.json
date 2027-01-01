@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-01T20:51:28.763Z",
+    "generated_at": "2027-01-01T22:38:29.876Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -396,6 +396,7 @@
       "content/posts/the-mark-and-the-act.md": "3ddcb5e6c787",
       "content/posts/the-market-repricing-of-productive-base.md": "c2663c772f62",
       "content/posts/the-meaning-of-life-is-in-the-drafting.md": "acb3aeb13258",
+      "content/posts/the-mind-as-a-moving-edge.md": "91942b0622c6",
       "content/posts/the-mind-as-vector-and-coordinate-system.md": "edf918b9eee0",
       "content/posts/the-mind-that-statistics-cannot-reveal.md": "a149b475c20f",
       "content/posts/the-mirage-of-the-infinite-totality.md": "c4a6527c3311",
@@ -538,13 +539,13 @@
       "content/posts/zi-you-de-ce-bu-zhun.md": "0a23b2148ee3",
       "content/posts/zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin.md": "cc867c93a1a5",
       "content/posts/zuo-jian-bu-shi-zi-fu.md": "43db42e2795f",
-      "content/book/agency-and-freedom.md": "70cb7130944b",
+      "content/book/agency-and-freedom.md": "f92c3ef43093",
       "content/book/agentic-systems.md": "8be026c2c8f4",
       "content/book/causality.md": "dd5f816f6df3",
       "content/book/collective-and-ideology.md": "cbc8186d1b41",
       "content/book/consciousness.md": "55672fdd349d",
       "content/book/economics.md": "069c09d7e96d",
-      "content/book/index-of-premises.md": "5cdc055c148b",
+      "content/book/index-of-premises.md": "41f8f49c6bed",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "089e1ea56a3d",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -565,16 +566,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 530,
-      "edges": 17320,
-      "unique_directed": 8531,
+      "posts": 531,
+      "edges": 17354,
+      "unique_directed": 8546,
       "missing_targets": 0,
-      "one_way": 2195,
+      "one_way": 2210,
       "isolated": 0,
-      "posts_with_outbound": 530,
+      "posts_with_outbound": 531,
       "book_pages": 25,
-      "book_edges": 2184,
-      "posts_reached_by_book": 530
+      "book_edges": 2191,
+      "posts_reached_by_book": 531
     }
   },
   "hubs_in": [
@@ -600,7 +601,7 @@
     },
     {
       "slug": "the-scaffolding-we-forget",
-      "in_degree": 87
+      "in_degree": 88
     },
     {
       "slug": "no-system-can-be-kept-closed",
@@ -612,7 +613,7 @@
     },
     {
       "slug": "ownership-and-self-worthiness",
-      "in_degree": 66
+      "in_degree": 67
     },
     {
       "slug": "production-consumption-and-the-minds-distinction",
@@ -624,7 +625,7 @@
     },
     {
       "slug": "causality-stays-at-the-edge-that-steers",
-      "in_degree": 47
+      "in_degree": 48
     },
     {
       "slug": "mei-you-pu-du-zhi-you-zi-du",
@@ -873,7 +874,7 @@
       "path": "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md",
       "title": "抽象、边界与现实的移动边缘 / Abstraction Boundaries and the Moving Edge of Reality",
       "hash": "0071363088f1",
-      "in_degree": 26,
+      "in_degree": 27,
       "out_degree": 27,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -1107,7 +1108,7 @@
       "path": "content/posts/agency-contradiction-and-the-relocation-of-power.md",
       "title": "能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power",
       "hash": "1ae34ededae6",
-      "in_degree": 33,
+      "in_degree": 34,
       "out_degree": 25,
       "links_out": [
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
@@ -1850,7 +1851,7 @@
       "path": "content/posts/causality-stays-at-the-edge-that-steers.md",
       "title": "因果停留在掌舵的边缘 / Causality Stays at the Edge That Steers",
       "hash": "40dba57c9224",
-      "in_degree": 47,
+      "in_degree": 48,
       "out_degree": 42,
       "links_out": [
         "what-always-listens-cannot-originate",
@@ -5615,7 +5616,7 @@
       "path": "content/posts/no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind.md",
       "title": "没有外部 / No Outside",
       "hash": "03e114277294",
-      "in_degree": 33,
+      "in_degree": 34,
       "out_degree": 28,
       "links_out": [
         "data-is-local-intelligence-is-allocated",
@@ -5910,7 +5911,7 @@
       "path": "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md",
       "title": "观察、区分活动与心智的开放地基 / Observation, Distinguishing Activity, and the Open Ground of Mind",
       "hash": "8fc5e53baab7",
-      "in_degree": 23,
+      "in_degree": 24,
       "out_degree": 19,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
@@ -6383,7 +6384,7 @@
       "path": "content/posts/ownership-and-self-worthiness.md",
       "title": "自我价值感与所有权 / Ownership and Self-Worthiness",
       "hash": "3ad150588b40",
-      "in_degree": 66,
+      "in_degree": 67,
       "out_degree": 58,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
@@ -10175,7 +10176,7 @@
       "path": "content/posts/the-freedom-of-will-to-deny-itself.md",
       "title": "自由意志的自否自由 / The Freedom of Will to Deny Itself",
       "hash": "4af7cb2bea97",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 16,
       "links_out": [
         "the-closed-loop-of-representation",
@@ -11510,7 +11511,7 @@
       "path": "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md",
       "title": "约束的样子不是自由的失去 / The Look of Constraint Is Not the Loss of Freedom",
       "hash": "314147b93ff0",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 7,
       "links_out": [
         "the-bank-shot-and-the-magic-trick",
@@ -11693,6 +11694,33 @@
         "the-strongest-belief-of-the-mind",
         "the-paradoxical-nature-of-bystander-insights",
         "zhi-bu-yu-ping-pan-shi-ren-zhi-de-qi-tu"
+      ]
+    },
+    {
+      "id": "post:the-mind-as-a-moving-edge",
+      "kind": "post",
+      "slug": "the-mind-as-a-moving-edge",
+      "path": "content/posts/the-mind-as-a-moving-edge.md",
+      "title": "心智即移动的前沿 / The Mind as a Moving Edge",
+      "hash": "91942b0622c6",
+      "in_degree": 0,
+      "out_degree": 15,
+      "links_out": [
+        "the-scaffolding-we-forget",
+        "two-failures-of-trace",
+        "causality-stays-at-the-edge-that-steers",
+        "ownership-and-self-worthiness",
+        "agency-contradiction-and-the-relocation-of-power",
+        "the-substrate-of-constraint-and-the-self-denial-of-freedom",
+        "abstraction-boundaries-and-the-moving-edge-of-reality",
+        "the-open-question-is-determinisms-demand",
+        "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
+        "the-freedom-of-will-to-deny-itself",
+        "observation-distinguishing-activity-and-the-open-ground-of-mind",
+        "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+        "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
+        "the-path-drawn-one-step-at-a-time",
+        "the-look-of-constraint-is-not-the-loss-of-freedom"
       ]
     },
     {
@@ -12217,7 +12245,7 @@
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
       "hash": "801dfa9668cb",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 16,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -12245,7 +12273,7 @@
       "path": "content/posts/the-open-question-is-determinisms-demand.md",
       "title": "悬而未决是决定论的索求 / The Open Question Is Determinism's Demand",
       "hash": "14645bffb4f6",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 13,
       "links_out": [
         "agency-does-not-arise",
@@ -12401,7 +12429,7 @@
       "path": "content/posts/the-path-drawn-one-step-at-a-time.md",
       "title": "一步一步绘制出的路径 / The Path Drawn One Step at a Time",
       "hash": "ce160b066750",
-      "in_degree": 28,
+      "in_degree": 29,
       "out_degree": 28,
       "links_out": [
         "closed-reality-in-the-pursuit-of-serendipity",
@@ -13298,7 +13326,7 @@
       "path": "content/posts/the-scaffolding-we-forget.md",
       "title": "遗忘的脚手架 / The Scaffolding We Forget",
       "hash": "f7f79d68c7ae",
-      "in_degree": 87,
+      "in_degree": 88,
       "out_degree": 71,
       "links_out": [
         "the-extendable-horizon",
@@ -13779,7 +13807,7 @@
       "path": "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md",
       "title": "约束基底与自由自否 / The Substrate of Constraint and the Self-Denial of Freedom",
       "hash": "6986ec5da2f8",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 9,
       "links_out": [
         "the-look-of-constraint-is-not-the-loss-of-freedom",
@@ -14540,7 +14568,7 @@
       "path": "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md",
       "title": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality",
       "hash": "e8ce48b91713",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 12,
       "links_out": [
         "what-information-is",
@@ -14669,7 +14697,7 @@
       "path": "content/posts/two-failures-of-trace.md",
       "title": "器物是智能的表达，而非智能本身 / Artifacts Are Expressions of Intelligence, Not Intelligence Itself",
       "hash": "832afa028033",
-      "in_degree": 37,
+      "in_degree": 38,
       "out_degree": 34,
       "links_out": [
         "performative-hindsight-that-pretends-to-be-foresight",
@@ -91586,6 +91614,210 @@
       "label": "Stopping at Judgment Is a Wrong Turn of Cognition"
     },
     {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-scaffolding-we-forget",
+      "rel": "points_to",
+      "label": "遗忘的脚手架"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "two-failures-of-trace",
+      "rel": "points_to",
+      "label": "器物是智能的表达，而非智能本身"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-scaffolding-we-forget",
+      "rel": "points_to",
+      "label": "The Scaffolding We Forget"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "two-failures-of-trace",
+      "rel": "points_to",
+      "label": "Artifacts Are Expressions of Intelligence, Not Intelligence Itself"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "causality-stays-at-the-edge-that-steers",
+      "rel": "points_to",
+      "label": "因果停留在掌舵的边缘"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "causality-stays-at-the-edge-that-steers",
+      "rel": "points_to",
+      "label": "Causality Stays at the Edge That Steers"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "自我价值感与所有权"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "ownership-and-self-worthiness",
+      "rel": "points_to",
+      "label": "Ownership and Self-Worthiness"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "agency-contradiction-and-the-relocation-of-power",
+      "rel": "points_to",
+      "label": "能动性、矛盾与权力的移置"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "agency-contradiction-and-the-relocation-of-power",
+      "rel": "points_to",
+      "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
+      "rel": "points_to",
+      "label": "约束基底与自由自否"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "abstraction-boundaries-and-the-moving-edge-of-reality",
+      "rel": "points_to",
+      "label": "抽象、边界与现实的移动边缘"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
+      "rel": "points_to",
+      "label": "The Substrate of Constraint and the Self-Denial of Freedom"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "abstraction-boundaries-and-the-moving-edge-of-reality",
+      "rel": "points_to",
+      "label": "Abstraction Boundaries and the Moving Edge of Reality"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-open-question-is-determinisms-demand",
+      "rel": "points_to",
+      "label": "悬而未决是决定论的索求"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-open-question-is-determinisms-demand",
+      "rel": "points_to",
+      "label": "The Open Question Is Determinism's Demand"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
+      "rel": "points_to",
+      "label": "没有外部"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-freedom-of-will-to-deny-itself",
+      "rel": "points_to",
+      "label": "自由意志的自否自由"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "no-outside-jumps-closed-loops-and-the-unreplicable-autonomy-of-mind",
+      "rel": "points_to",
+      "label": "No Outside"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-freedom-of-will-to-deny-itself",
+      "rel": "points_to",
+      "label": "The Freedom of Will to Deny Itself"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "two-failures-of-trace",
+      "rel": "points_to",
+      "label": "器物是智能的表达，而非智能本身"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "two-failures-of-trace",
+      "rel": "points_to",
+      "label": "Artifacts Are Expressions of Intelligence, Not Intelligence Itself"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "rel": "points_to",
+      "label": "观察、区分活动与心智的开放地基"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "非决定论的开放边界与可观察决定性的选择跃迁"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "rel": "points_to",
+      "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "rel": "points_to",
+      "label": "The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "causality-stays-at-the-edge-that-steers",
+      "rel": "points_to",
+      "label": "因果停留在掌舵的边缘"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "causality-stays-at-the-edge-that-steers",
+      "rel": "points_to",
+      "label": "Causality Stays at the Edge That Steers"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
+      "rel": "points_to",
+      "label": "投影的阶梯与因果的锚点"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
+      "rel": "points_to",
+      "label": "The Ladder of Projections and the Anchor of Causality"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-path-drawn-one-step-at-a-time",
+      "rel": "points_to",
+      "label": "一步一步绘制出的路径"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-path-drawn-one-step-at-a-time",
+      "rel": "points_to",
+      "label": "The Path Drawn One Step at a Time"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-look-of-constraint-is-not-the-loss-of-freedom",
+      "rel": "points_to",
+      "label": "约束的样子不是自由的失去"
+    },
+    {
+      "from": "the-mind-as-a-moving-edge",
+      "to": "the-look-of-constraint-is-not-the-loss-of-freedom",
+      "rel": "points_to",
+      "label": "The Look of Constraint Is Not the Loss of Freedom"
+    },
+    {
       "from": "the-mind-as-vector-and-coordinate-system",
       "to": "coordinates-in-flux-negation-and-self-anchoring",
       "rel": "points_to",
@@ -119566,8 +119798,8 @@
         "slug": "agency-and-freedom",
         "path": "content/book/agency-and-freedom.md",
         "title": "自由、能动性与不可让渡的后果 / Freedom, Agency, and Inalienable Consequences",
-        "hash": "70cb7130944b",
-        "out_degree": 20
+        "hash": "f92c3ef43093",
+        "out_degree": 21
       },
       {
         "id": "book:agentic-systems",
@@ -119620,8 +119852,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "5cdc055c148b",
-        "out_degree": 530
+        "hash": "41f8f49c6bed",
+        "out_degree": 531
       },
       {
         "id": "book:intelligence",
@@ -119906,6 +120138,12 @@
         "to": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
         "rel": "collects",
         "label": "约束基底与自由自否 / The Substrate of Constraint and the Self-Denial of Freedom"
+      },
+      {
+        "from": "book:agency-and-freedom",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
       },
       {
         "from": "book:agentic-systems",
@@ -120797,6 +121035,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-reality-distortion-field-inverts-the-baseline",
         "rel": "collects",
         "label": "现实扭曲力场颠倒了基线 / The Reality Distortion Field Inverts the Baseline"
@@ -121520,6 +121764,12 @@
         "to": "generation-beyond-the-boundary-and-internal-rearrangement",
         "rel": "collects",
         "label": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
       },
       {
         "from": "book:index-of-premises",
@@ -125051,6 +125301,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "everything-is-changing-as-always",
         "rel": "collects",
         "label": "万物一如既往地流变 / Everything Is Changing, as Always"
@@ -128147,6 +128403,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
         "rel": "collects",
         "label": "真正稀缺的不是记忆，而是持续的重新追溯 / The Real Scarcity Is Not Memory, But Continuous Re-Tracing"
@@ -128987,6 +129249,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-closed-loop-of-representation",
         "rel": "collects",
         "label": "表征的闭环 / The Closed Loop of Representation"
@@ -129266,6 +129534,12 @@
         "to": "the-blind-spot-of-the-frame",
         "rel": "collects",
         "label": "框架的盲区 / The Blind Spot of the Frame"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-mind-as-a-moving-edge",
+        "rel": "collects",
+        "label": "心智即移动的前沿 / The Mind as a Moving Edge"
       },
       {
         "from": "book:index-of-premises",
