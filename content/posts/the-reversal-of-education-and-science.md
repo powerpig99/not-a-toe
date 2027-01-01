@@ -2,9 +2,9 @@
 
 *从把握实在到零和竞技场 / From Grasping Reality to the Zero-Sum Arena*
 
-教育始于对实在模式的开放探索，却在制度化中坍缩为同侪排位的零和竞赛；科学发现始于对未知的直接探求，却在学术官僚化中转向对声望、经费与行政权力的争夺。当对鲜活疆域的高维探索被对低维指标的追逐所取代，原本用以延展心智的器具，便成了围困心智的高墙。
+教育始于对实在模式的开放探索，却在制度记分卡取代直接接触后坍缩为同侪排位的零和竞赛；科学发现始于对未知的直接探求，却在学术指标取代未解约束后转向对声望、经费与行政权力的争夺。无论何处，只要对低维指标的追逐顶替了对鲜活疆域的高维探索，用以延展心智的器具，便成了心智自困其中的高墙。
 
-Education begins as an open exploration of the patterns of reality, yet institutionalization collapses it into a zero-sum contest of peer ranking. Scientific discovery begins as direct inquiry into the unknown, yet academic bureaucratization turns it into a scramble for prestige, funding, and administrative power. When high-dimensional exploration of the living territory is replaced by the pursuit of low-dimensional metrics, the instruments built to extend the Mind become the very walls that confine it.
+Education begins as an open exploration of the patterns of reality, yet collapses into a zero-sum contest of peer ranking once institutional scorecards replace direct contact. Scientific discovery begins as direct inquiry into the unknown, yet turns into a scramble for prestige, funding, and administrative power once academic metrics replace unsolved constraints. Wherever the pursuit of low-dimensional metrics displaces high-dimensional exploration of the living territory, instruments built to extend the Mind become the walls within which it confines itself.
 
 ## 一、 原初起点：与不可穷尽之实在的直接摩擦 / 1. The Primal Origin: Direct Friction with Inexhaustible Reality
 
@@ -29,7 +29,7 @@ flowchart TD
         Reality -->|"返回因果阻力与发现"| Mind
         Reality -.-> Space
     end
-    S_Original ==>|"制度捕获与标量压缩"| S_Inverted
+    S_Original ==>|"寄存器替代与标量压缩"| S_Inverted
     subgraph S_Inverted["【制度化倒置：低维竞技场】"]
         direction TB
         Student["追逐指标的竞争者"]
@@ -64,7 +64,7 @@ flowchart TD
         Reality -->|"Returns causal resistance & discovery"| Mind
         Reality -.-> Space
     end
-    S_Original ==>|"Institutional Capture & Scalar Compression"| S_Inverted
+    S_Original ==>|"Register Substitution & Scalar Compression"| S_Inverted
     subgraph S_Inverted["[Institutional Inversion: Low-Dimensional Arena]"]
         direction TB
         Student["Metric-Chasing Competitor"]
@@ -90,9 +90,9 @@ flowchart TD
 
 From the geometry of the observer, while the degrees of freedom actively resolved at any discrete instant are finite, the orthogonal axes a Mind can open by drawing new distinctions (+1) against reality are potentially infinite. Uncaptured by institutional metrics, the cognitive horizon is open: ten thousand explorers can set out along ten thousand orthogonal axes without their paths ever colliding; one Mind's insight into fluid turbulence does not crowd out another's insight into synaptic transmission, but instead opens a further orthogonal dimension across the shared field. Because **inquiry is non-rivalrous**, open-ended exploration has room for parallel travelers without two observers ever needing to fight over who owns a larger share of nature's regularities.
 
-然而，一旦这种开放的探索被导入大规模制度化，因果便发生了倒转。
+然而，当开放的探索被导入大规模制度化，且参与者开始把其中的标准化记分卡视作目标时，因果便发生了倒转。
 
-Yet the moment this open exploration is routed through mass institutionalization, causality inverts.
+Yet when open exploration is routed through mass institutionalization and participants begin treating its standardized scorecards as the goal, causality inverts.
 
 ## 二、 制度化与低维寄存器的统摄 / 2. Institutionalization and the Tyranny of the Low-Dimensional Register
 
@@ -100,9 +100,9 @@ Yet the moment this open exploration is routed through mass institutionalization
 
 Why does institutionalizing education and science so reliably invert their direction?
 
-其机制在于**行政规模化与信息压缩的边界**。
+其机制始于**行政规模化与信息压缩的边界**，每当参与者将这些压缩后的标记视作待优化的边界，这一机制便告完成。
 
-The mechanism lies in the **limits of administrative scaling and informational compression**.
+The mechanism begins with the **limits of administrative scaling and informational compression**, and completes itself whenever participants treat those compressed tokens as the boundary to optimize.
 
 任何大规模行政机构若要跨越庞大的人群与时间跨度进行协调，都必须将活动压缩为标准化、可重复的标记。官僚机构无法直接登记一个孩子注意力中闪现的好奇火花，也无法读取一位研究者在独处中检验假说时无言的严谨。高维的认知共鸣、隐性技艺与结构性突破是连续且依赖具体语境的，无法被原封不动地录入集中化的账本。
 
@@ -172,13 +172,13 @@ flowchart TD
     style DriftC fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-为了让这片场域对行政管理可读，机构执行了陡峭的维度压缩：**用低维标量寄存器替代高维的鲜活疆域。** 在教育中，学生对实在模式的把握被压缩为标准化考试的分数，不可重复的成长轨迹被压平为班级百分位；在科学中，对未知反常现象的探勘被坍缩为论文篇数、期刊影响因子与引用计数，而实验检验的分量则被压平为获批的经费数额与占据的行政席位。
+为了让这片场域对行政管理可读，协调者施行了陡峭的维度压缩：**低维标量寄存器顶替了高维的鲜活疆域。** 在教育中，学生对实在模式的把握被压缩为标准化考试的分数，不可重复的成长轨迹被压平为班级百分位；在科学中，对未知反常现象的探勘被坍缩为论文篇数、期刊影响因子与引用计数，而实验检验的分量则被压平为获批的经费数额与占据的行政席位。
 
-To make the field legible to administration, the institution executes a steep dimensional compression: **it substitutes a low-dimensional scalar register for the high-dimensional living territory.** In education, a student's grasp of reality's patterns is compressed into a standardized test score, and an unrepeatable trajectory of growth is flattened into a class percentile; in science, the probing of uncharted anomalies is collapsed into paper counts, journal impact factors, and citation tallies, while the weight of experimental testing is flattened into grant dollars captured and administrative chairs occupied.
+To make the field legible to administration, coordinators apply a steep dimensional compression: **a low-dimensional scalar register stands in for the high-dimensional living territory.** In education, a student's grasp of reality's patterns is compressed into a standardized test score, and an unrepeatable trajectory of growth is flattened into a class percentile; in science, the probing of uncharted anomalies is collapsed into paper counts, journal impact factors, and citation tallies, while the weight of experimental testing is flattened into grant dollars captured and administrative chairs occupied.
 
-这就是**寄存器替代**：原本作为探求之管理足迹的指标，最终僭取了它所标记的探求，机构把自己的账目当成了实在。正如[作为职业的数学不是作为追求的数学](../math-as-a-career-is-not-math-as-a-pursuit/)所追溯的，每一项分数、学位、头衔或引用计数都只是某项活动留下的残余；当追求领跑时，标记指回工作本身，可一旦标记被当得比它所代表的东西更实在，因果便发生倒转，凡是能以更低代价产出该标记的做法都会顶替探求本身。
+一旦原本作为探求之管理足迹的指标僭取了它所标记的探求，而穿行于这套体制的管理者与参与者把那本账目当成了实在，这便成为**寄存器替代**——推动这一倒转的，是活态选择者在固定边界内的优化，而非组织规模或形式；组织规模与形式仍是个体边界态度的非因果聚合症状，一如[边界态度与组织的非因果聚合](../attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations/)所追溯的那样。正如[作为职业的数学不是作为追求的数学](../math-as-a-career-is-not-math-as-a-pursuit/)所追溯的，每一项分数、学位、头衔或引用计数都是某项活动留下的残余；当追求领跑时，标记指回工作本身，可一旦标记被当得比它所代表的东西更实在，因果便发生倒转，凡是能以更低代价产出该标记的做法都会顶替探求本身。
 
-This is **Register Substitution**: a metric devised as an administrative footprint of inquiry ends up usurping the inquiry it marked, and the institution mistakes its own ledger for reality. As [Math as a Career Is Not Math as a Pursuit](../math-as-a-career-is-not-math-as-a-pursuit/) traces, every score, degree, title, or citation count is only the residue left by an activity; while the pursuit leads, the marker points back to the work, but once the marker is held as more substantial than what it represents, causality reverses and whatever produces the marker at lower cost replaces the inquiry itself.
+This becomes **Register Substitution** once a metric devised as an administrative footprint of inquiry usurps the inquiry it marked, and the administrators and participants navigating the apparatus mistake that ledger for reality—a reversal driven by living choosers optimizing inside fixed bounds rather than by organizational scale or form, which remain non-causal aggregated symptoms of individual boundary attitudes as [Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations](../attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations/) traces. As [Math as a Career Is Not Math as a Pursuit](../math-as-a-career-is-not-math-as-a-pursuit/) traces, every score, degree, title, or citation count is the residue left by an activity; while the pursuit leads, the marker points back to the work, yet once the marker is held as more substantial than what it represents, causality reverses and whatever produces the marker at lower cost replaces the inquiry itself.
 
 一旦这一替代锁死，古德哈特定律便随之生效：**当一个度量指标变成目标本身时，它就不再是一个好的度量。** 由于低维标量寄存器——第一名的排位、稀缺的期刊版面、封顶的基金池——在构造上就是位置性的零和博弈，原本敞开的多维场域便被收束进一条狭窄的一维瓶颈。
 
@@ -292,7 +292,7 @@ Where the inversion of basic schooling narrows the developing Mind, the inversio
 
 At the founding of the modern scientific community, its operational premise was captured in the Royal Society's motto, *Nullius in verba* ("Take nobody's word for it"): **no matter how decorated a researcher's pedigree or how entrenched an authority, when an experimental anomaly contradicts a hypothesis, the hypothesis must yield.**
 
-然而，随着科学研究扩张为由国家拨款、高校终身教职序列与产业赞助共同供养的官僚复合体，问责的方向发生了逆转。
+然而，随着科学研究围绕国家拨款、高校终身教职序列与产业赞助不断扩张，这些资助渠道与评审委员会塑形出一片受缓冲的回报之场——凡有参与者选择在既定边界内优化地位、经费与委员会位次，而非直面反常现象，问责的方向便发生逆转。
 
 ```mermaid
 flowchart TD
@@ -304,7 +304,7 @@ flowchart TD
         Researcher ==>|"证伪与发现 (+1)"| Empirical
         Empirical -.-> TruthRes
     end
-    S_Primal ==>|"官僚捕获与经费垄断"| S_Cartel
+    S_Primal ==>|"受缓冲激励与经费把关"| S_Cartel
     subgraph S_Cartel["【学术卡特尔：分肥体制】"]
         direction TB
         Scholar["职业化学者"]
@@ -326,7 +326,7 @@ flowchart TD
     style Stagnation fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Yet as scientific research scaled into a bureaucratic complex funded by state appropriations, university tenure lines, and industrial sponsorships, the direction of accountability reversed.
+Yet as scientific research scaled around state appropriations, university tenure lines, and industrial sponsorships, those funding channels and review boards patterned a buffered payoff field—and wherever participants chose to optimize status, grants, and committee standing inside settled boundaries rather than confront anomalies directly, the direction of accountability reversed.
 
 ```mermaid
 flowchart TD
@@ -338,7 +338,7 @@ flowchart TD
         Researcher ==>|"Falsification & Discovery (+1)"| Empirical
         Empirical -.-> TruthRes
     end
-    S_Primal ==>|"Bureaucratic Capture & Grant Monopoly"| S_Cartel
+    S_Primal ==>|"Buffered Incentives & Grant Gatekeeping"| S_Cartel
     subgraph S_Cartel["[The Academic Cartel: Spoils System]"]
         direction TB
         Scholar["Careerist Academic"]
@@ -382,9 +382,9 @@ Foundational breakthroughs begin by revising accepted premises. Yet under a gran
 
 Where career survival tracks citation metrics, energy flows into reciprocal citation cliques, committee networking, and conference alliances. Prestige functions as a currency convertible into major grants, institutional seats, and administrative authority, turning open inquiry into a guild system that defends its own allocation of status.
 
-物理现象不在乎影响因子与大学捐赠基金；可在官僚机构内部，没有这些标记的研究者连走上实验台的资格都会被剥夺。**反常现象留在实验里等待检验，而资源分配却在委员会会议室里拍板。**
+物理现象不在乎影响因子与大学捐赠基金；然而无论何处，只要委员会与职业激励经由一轮轮筛选、留任与把关复现出那套行会秩序，没有这些标记的研究者便被拒于机构实验台之外。**反常现象留在实验里等待检验，而资源分配却在委员会会议室里拍板。**
 
-Physical phenomena are indifferent to impact factors and university endowments; yet inside the bureaucracy, a researcher without those tokens is denied access to the laboratory bench. **The anomaly waits in the experiment, while allocation is decided in the committee room.**
+Physical phenomena are indifferent to impact factors and university endowments; yet wherever committees and career incentives reproduce that guild order through successive rounds of selection, retention, and gatekeeping, a researcher without those tokens is denied access to the institutional bench. **The anomaly waits in the experiment, while allocation is decided in the committee room.**
 
 ## 五、 自主破局：重建与实在的直接接触 / 5. The Sovereign Escape: Restoring Direct Contact with Reality
 
@@ -490,9 +490,9 @@ As [The Asymmetry of Understanding](../the-asymmetry-of-understanding/) establis
 
 ## 六、 做实在的探索者，不做剧场的角斗士 / 6. Explorers of Reality, Not Gladiators of the Theater
 
-制度化的悖论深植于此：为带领年轻人领略世界之辽阔而建起的庞大学校体系，最终把他们关进教室，为百分位的小数点终日焦灼；为支持发现而汇聚的百亿科研基金，最终把探索者捆在申报表格与委员会政治上。
+制度化的悖论深植于此：为带领年轻人领略世界之辽阔而建起的庞大学校体系，演变为一间间教室，参与者在其中为百分位的小数点终日焦灼；为支持发现而汇聚的百亿科研基金，演变为一座座竞技场，探索者在其中围绕申报表格与委员会政治彼此角逐。
 
-The institutional paradox runs deep: vast school systems built to introduce the young to the breadth of the world end up confining them in rooms where they fret over fractions of a percentile, and billion-dollar research endowments assembled to support discovery end up binding investigators to grant forms and committee politics.
+The institutional paradox runs deep: vast school systems built to introduce the young to the breadth of the world turn into rooms where participants fret over fractions of a percentile, and billion-dollar research endowments assembled to support discovery turn into arenas where investigators compete over grant forms and committee politics.
 
 然而，那座竞技场的高墙并没有封顶。在评分量表与评审专家组之外，当年直面开普勒、达尔文与法拉第的同一片开放宇宙依然可以直接触及：引力波依然以光速横穿星系，光子依然在双缝间描绘干涉条纹，遗传序列依然在每一个活细胞内部折叠与复制。实在无需评奖委员会的背书，因果的连贯也并不依赖任何官僚机构的核准。
 

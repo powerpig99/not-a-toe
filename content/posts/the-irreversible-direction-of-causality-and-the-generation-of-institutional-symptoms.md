@@ -38,7 +38,7 @@ Focusing on cumulative outcomes invites a persistent slide from reinforcing feed
 
 Tracing collective patterns back to individual choices carries no implication that people are making conforming choices simultaneously to produce an institutional outcome. Every choice is always made freely by the deciding Mind—even interpreting a choice by relocating causal power elsewhere is itself a freely made choice. Observed from outside, where each deciding Mind's live weighing stays behind the first-person horizon, those free choices register as free random variables whose accumulation across many individuals and steps displays predictable macro patterns such as a binomial distribution—the statistical appearance of aggregated free variables traced in [The Irreducibility of Self-Change and the Statistical Appearance of Free Variables](../the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables/). A smooth aggregate curve or durable institutional contour needs no synchronized conformity, no backward causal arrow, and no secondary ground such as a "path of least resistance"; freedom of choice already accounts for the macro phenomenon as free choices accumulate asynchronously across a field of observed references.
 
-将这一序列视作可逆——把行为或文化的初始源头安放在制度形态或扩张后的政府之中——要求规则能够脱离维持它的选择而自行行动。这一要求无从满足，因为规则没有选择的能力。每一种制度模式得以存续，都依托于活态心智在当下持续重演、顺从、执行，或选择不加抗辩；抽去这些持续发生的选择，制度形态本身不具丝毫发起之力。
+将这一序列视作可逆——把行为或文化的初始源头安放在制度形态或扩张后的政府之中——要求规则能够脱离维持它的选择而自行行动。这一要求无从满足，因为规则没有选择的能力。每一种制度模式得以存续，都依托于活态心智在当下持续重演、顺从、执行，或选择不加抗辩；抽去这些持续发生的选择，制度形态本身不具丝毫发起之力——同一种非因果聚合亦贯穿公司与机构，如[边界态度与组织的非因果聚合](../attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations/)所追溯。
 
 ```mermaid
 flowchart TD
@@ -71,7 +71,7 @@ flowchart TD
     style R3 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-Treating this sequence as reversible—locating the originating source of conduct or culture in the institutional form or in an expanded government—requires that rules act independently of the choices that sustain them. That requirement cannot be met, because rules have no capacity to choose. Every institutional pattern persists while living Minds keep re-enacting, deferring to, enforcing, or declining to contest it in the present; strip away those continuing choices, and the institutional form holds zero initiating force.
+Treating this sequence as reversible—locating the originating source of conduct or culture in the institutional form or in an expanded government—requires that rules act independently of the choices that sustain them. That requirement cannot be met, because rules have no capacity to choose. Every institutional pattern persists while living Minds keep re-enacting, deferring to, enforcing, or declining to contest it in the present; strip away those continuing choices, and the institutional form holds zero initiating force—the same non-causal aggregation across companies and institutions traced in [Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations](../attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations/).
 
 ```mermaid
 flowchart TD

@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2026-12-31T13:39:22.376Z",
+    "generated_at": "2027-01-01T07:47:41.586Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -67,7 +67,7 @@
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
       "content/posts/consciousness-ascription-and-the-quantum-cut.md": "484cfcf80779",
       "content/posts/consciousness-never-appears-as-data-among-data.md": "57888cbbecd2",
-      "content/posts/constraints_are_ground.md": "8a0f535bfbc1",
+      "content/posts/constraints_are_ground.md": "96914a515aa6",
       "content/posts/context-engineering-essay.md": "0ae3d3568ecf",
       "content/posts/continuous-learning-as-expression-and-simulation.md": "b44756982153",
       "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "fb1357217956",
@@ -123,7 +123,7 @@
       "content/posts/gao-wei-xin-xi-de-li-san-zhe-she.md": "fd239fdb58d3",
       "content/posts/ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao.md": "e7a2f4c05df0",
       "content/posts/ge-wu-zhi-zhi-yu-xin-xi-fu-za-du-de-ben-zhi.md": "2183a47f36e8",
-      "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "28ad932596bf",
+      "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md": "f24b32b9c98e",
       "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md": "566d9b4ce0aa",
       "content/posts/grok-420-framework-drift.md": "8bdca7e537fb",
       "content/posts/growing-the-solver-not-solving-the-child.md": "96eec7850d9f",
@@ -155,7 +155,7 @@
       "content/posts/intelligence-folding-back-on-itself.md": "4b6f17261646",
       "content/posts/intelligence-in-observation-and-the-residual-gap.md": "7cf4be5ce77a",
       "content/posts/intelligence-traps-itself.md": "b55c25ec2f5f",
-      "content/posts/irreducible-causality-and-downstream-symptoms.md": "89fb60db3910",
+      "content/posts/irreducible-causality-and-downstream-symptoms.md": "1ef298be6eb3",
       "content/posts/judgment-is-not-a-stock.md": "b1cff2455d94",
       "content/posts/learned-boundaries-and-the-given-rate.md": "20eac555e309",
       "content/posts/liberation-rhetoric-begins-by-defining-captivity.md": "103c769a3819",
@@ -164,7 +164,7 @@
       "content/posts/lu-kou-de-zhuan-xiang-yu-di-ping-shuo-de-xing-dong-bei-lun.md": "ed1fd75c624a",
       "content/posts/machine-intelligence-as-the-combinatorial-feedback-loop-of-human-intelligence.md": "9eeba4ce94c6",
       "content/posts/manifesto-of-not-a-theory-of-everything.md": "a460fb03f8a6",
-      "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "9b20f3b30849",
+      "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md": "e679bfddc9ba",
       "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md": "178a49ca0c76",
       "content/posts/meaning-of-life-refined.md": "4d7d52d18cca",
       "content/posts/mei-you-pu-du-zhi-you-zi-du.md": "afee39cf47f5",
@@ -190,7 +190,7 @@
       "content/posts/objects-are-stabilized-relationships.md": "0b3998812464",
       "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
-      "content/posts/observing-is-the-cut.md": "e9abc18b8430",
+      "content/posts/observing-is-the-cut.md": "a5a658eb0b0d",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
       "content/posts/on-demand-contexts-keep-coherence-at-one-step.md": "f151c9145fc8",
       "content/posts/on-education.md": "5c0426e3a4d2",
@@ -231,7 +231,7 @@
       "content/posts/relative-differentials-and-the-compounding-of-comparison.md": "59a66237ac24",
       "content/posts/ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng.md": "79763f02ce03",
       "content/posts/residual-control-recedes-to-the-edge.md": "74dff1c481e3",
-      "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md": "d22443a742fe",
+      "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md": "f8d164a45393",
       "content/posts/residual-individualism.md": "281e7637aa73",
       "content/posts/restriction-is-a-selective-tax.md": "e472a40ab7d0",
       "content/posts/scaffolds-or-specialized-contexts.md": "2b7375e218aa",
@@ -279,7 +279,7 @@
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "93aa1b3ea547",
       "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
       "content/posts/the-brain-does-not-backprop.md": "e1886dd17252",
-      "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "48467f344583",
+      "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "e02895f7c023",
       "content/posts/the-built-in-infinity-of-integers-and-the-backgrounded-choice.md": "c10ac0917b37",
       "content/posts/the-capability-reversal-of-empathy-and-the-contest-of-boundaries.md": "e02a94af9e7e",
       "content/posts/the-carry-that-cannot-be-named-inside-the-register.md": "22b15b1ea9bf",
@@ -376,7 +376,7 @@
       "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "ee265212f7f8",
       "content/posts/the-irreducible-observer.md": "3ed650eb599b",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "56f2887a453d",
-      "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "b8ffeb66ec4b",
+      "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "109b5d9f36e5",
       "content/posts/the-judgment-that-classifies-the-complaint.md": "1488e9dfcced",
       "content/posts/the-knowledge-problem-and-the-illusion-of-delegation.md": "bf9ec893acfd",
       "content/posts/the-ladder-of-abstraction-and-the-executable-entity.md": "d7825b293a58",
@@ -425,7 +425,7 @@
       "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "a069872d91c4",
       "content/posts/the-power-law-of-surrendered-agency.md": "678826e3dcf3",
       "content/posts/the-presumption-of-agi-and-the-view-from-outside.md": "195c3006e484",
-      "content/posts/the-price-of-closing-optionality.md": "c6027c3a1cb2",
+      "content/posts/the-price-of-closing-optionality.md": "7c5ef114860b",
       "content/posts/the-projection-of-ranking-and-the-recession-of-self-awareness.md": "26ee186a22cb",
       "content/posts/the-proportional-recession-of-intervention-and-the-immovable-causal-anchor.md": "9b09582b9566",
       "content/posts/the-question-that-installs-the-war.md": "abbfac881964",
@@ -441,11 +441,11 @@
       "content/posts/the-residue-and-the-free-variable.md": "8bb1c8542e85",
       "content/posts/the-residue-of-exercise-and-the-stabilization-of-politics.md": "c3805ca4de1c",
       "content/posts/the-residue-of-progress-and-the-reactivity-of-resistance.md": "63485924190d",
-      "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "a46a16368af6",
+      "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md": "bf8105cceb78",
       "content/posts/the-returning-signal-and-its-claim.md": "e9405b460da1",
       "content/posts/the-reversal-from-defensible-claim-to-dogma.md": "9ff2be4e3095",
       "content/posts/the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors.md": "f5a42d3b5c1e",
-      "content/posts/the-reversal-of-education-and-science.md": "b6ccfe95404e",
+      "content/posts/the-reversal-of-education-and-science.md": "fba2a60e22a4",
       "content/posts/the-reversal-of-the-bystander-commentators.md": "06d3872dfad7",
       "content/posts/the-reversal-of-verification.md": "e84c1f6d63a3",
       "content/posts/the-risk-is-the-belief-in-oversight-itself.md": "809ce3802343",
@@ -465,13 +465,13 @@
       "content/posts/the-source-of-all-harm.md": "1e27a76f5caa",
       "content/posts/the-source-of-shared-change.md": "6772413ee64d",
       "content/posts/the-sovereign-blinding.md": "336c79e81b6c",
-      "content/posts/the-strategy-that-wasnt.md": "02beb012bbb9",
+      "content/posts/the-strategy-that-wasnt.md": "c3c26d5fdf7b",
       "content/posts/the-strongest-belief-of-the-mind.md": "1746ed06963e",
       "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "6986ec5da2f8",
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "f2bad2d98152",
       "content/posts/the-surface-beneath.md": "8fa40ac19865",
       "content/posts/the-surface-that-registers.md": "7aa0aebe50d0",
-      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "367e4326178b",
+      "content/posts/the-surplus-is-the-residual-of-cultivation.md": "13aaa8ec6a1d",
       "content/posts/the-suspension-of-curiosity-toward-those-closest.md": "f2abec0a8f9a",
       "content/posts/the-three-shadows-of-the-cut.md": "ba0d6dfd3531",
       "content/posts/the-tide-of-residual-error-and-the-competitive-correction.md": "557595ec8218",
@@ -565,10 +565,10 @@
     },
     "stats": {
       "posts": 529,
-      "edges": 17246,
-      "unique_directed": 8494,
+      "edges": 17272,
+      "unique_directed": 8507,
       "missing_targets": 0,
-      "one_way": 2194,
+      "one_way": 2181,
       "isolated": 0,
       "posts_with_outbound": 529,
       "book_pages": 25,
@@ -1488,7 +1488,7 @@
       "path": "content/posts/attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations.md",
       "title": "边界态度与组织的非因果聚合 / Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations",
       "hash": "fbaa9a832894",
-      "in_degree": 0,
+      "in_degree": 13,
       "out_degree": 18,
       "links_out": [
         "the-reversal-of-education-and-science",
@@ -2521,10 +2521,11 @@
       "slug": "constraints_are_ground",
       "path": "content/posts/constraints_are_ground.md",
       "title": "约束即基底与作为平台的个体 / Constraints Are Ground",
-      "hash": "8a0f535bfbc1",
+      "hash": "96914a515aa6",
       "in_degree": 8,
-      "out_degree": 4,
+      "out_degree": 5,
       "links_out": [
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "individual-choices-as-the-only-causal-levers",
         "agency-contradiction-and-the-relocation-of-power",
         "the-orthogonal-refusal",
@@ -3986,9 +3987,9 @@
       "slug": "generation-beyond-the-boundary-and-internal-rearrangement",
       "path": "content/posts/generation-beyond-the-boundary-and-internal-rearrangement.md",
       "title": "边界之外的生成与内部重排 / Generation Beyond the Boundary and Internal Rearrangement",
-      "hash": "28ad932596bf",
+      "hash": "f24b32b9c98e",
       "in_degree": 6,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-scaffolding-we-forget",
         "the-local-shield-and-the-residual-lag",
@@ -4002,6 +4003,7 @@
         "war-revolution-and-the-fall-of-empires",
         "the-sequence-of-expansion-and-the-boundary-of-local-accounts",
         "the-frontier-lifts-the-floor",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "the-extendable-horizon",
         "openness-is-consistency"
       ]
@@ -4952,9 +4954,9 @@
       "slug": "irreducible-causality-and-downstream-symptoms",
       "path": "content/posts/irreducible-causality-and-downstream-symptoms.md",
       "title": "不可约因果与下游症状 / Irreducible Causality and Downstream Symptoms",
-      "hash": "89fb60db3910",
+      "hash": "1ef298be6eb3",
       "in_degree": 17,
-      "out_degree": 20,
+      "out_degree": 21,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
@@ -4964,6 +4966,7 @@
         "the-power-law-of-surrendered-agency",
         "sovereignty-essay",
         "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-summary-first-reversal-and-the-command-of-yields",
         "individual-choice-as-the-ultimate-independent-variable-of-ai-risk",
@@ -5216,14 +5219,15 @@
       "slug": "math-as-a-career-is-not-math-as-a-pursuit",
       "path": "content/posts/math-as-a-career-is-not-math-as-a-pursuit.md",
       "title": "作为职业的数学不是作为追求的数学 / Math as a Career Is Not Math as a Pursuit",
-      "hash": "9b20f3b30849",
+      "hash": "e679bfddc9ba",
       "in_degree": 6,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "why-mathematics-can-never-be-solved",
         "the-model-never-becomes-a-second-edge",
         "sympathy-is-a-placeholder-for-lack-of-clarity",
         "the-reversal-of-education-and-science",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "mistaking-the-expression-for-the-intelligence",
         "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "curiosity-first-the-hidden-engine-of-talent-and-development",
@@ -5959,9 +5963,9 @@
       "slug": "observing-is-the-cut",
       "path": "content/posts/observing-is-the-cut.md",
       "title": "观察即切、组织引力与量子残余 / Observing Is the Cut, Organizational Gravity, and Quantum Residual",
-      "hash": "e9abc18b8430",
+      "hash": "a5a658eb0b0d",
       "in_degree": 14,
-      "out_degree": 20,
+      "out_degree": 21,
       "links_out": [
         "the-scaffolding-we-forget-local-models-as-default",
         "the-power-law-of-surrendered-agency",
@@ -5974,6 +5978,7 @@
         "rationality-never-travels-across-the-mind",
         "the-residual-of-choice-and-the-compounding-of-externalization",
         "individual-choices-as-the-only-causal-levers",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "selection-contradiction-and-open-reality",
         "the-boundary-crossing-of-choice",
         "the-cut-moves-but-never-vanishes",
@@ -7222,9 +7227,9 @@
       "slug": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
       "path": "content/posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion.md",
       "title": "保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion",
-      "hash": "d22443a742fe",
+      "hash": "f8d164a45393",
       "in_degree": 4,
-      "out_degree": 20,
+      "out_degree": 21,
       "links_out": [
         "individual-choices-as-the-only-causal-levers",
         "the-irreducible-prior-of-decision-and-consequence",
@@ -7237,6 +7242,7 @@
         "when-the-effect-authors-the-frame",
         "the-welfare-state-illusion-cost-diffusion-and-agency-atrophy",
         "the-tide-of-residual-error-and-the-competitive-correction",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "the-risk-is-the-belief-in-oversight-itself",
         "sovereignty-belief-and-regulatory-structures",
         "name-negation-tendency",
@@ -8663,14 +8669,15 @@
       "slug": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
       "path": "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md",
       "title": "建造者的缺席与解释的自洽循环 / The Builder's Absence and the Self-Consistent Cycle of Explanation",
-      "hash": "48467f344583",
+      "hash": "e02895f7c023",
       "in_degree": 12,
-      "out_degree": 22,
+      "out_degree": 23,
       "links_out": [
         "price-as-utterance-understanding-as-trade",
         "having-more-is-never-the-cause",
         "the-reversal-of-causality-in-wealth-transfer-policies-and-price-floors",
         "the-market-repricing-of-productive-base",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
         "the-surplus-is-the-residual-of-cultivation",
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -11185,9 +11192,9 @@
       "slug": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
       "path": "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md",
       "title": "因果的不可逆方向与制度症状的生成 / The Irreversible Direction of Causality and the Generation of Institutional Symptoms",
-      "hash": "b8ffeb66ec4b",
+      "hash": "109b5d9f36e5",
       "in_degree": 30,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "what-works-is-the-belief",
         "the-misallocation-of-agency",
@@ -11197,6 +11204,7 @@
         "individual-choices-as-the-only-causal-levers",
         "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
         "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "irreducible-causality-and-downstream-symptoms",
         "politicians-appear-as-visible-symptoms-of-responsibility-diffusion",
         "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
@@ -12506,9 +12514,9 @@
       "slug": "the-price-of-closing-optionality",
       "path": "content/posts/the-price-of-closing-optionality.md",
       "title": "关闭选择权的代价 / The Price of Closing Optionality",
-      "hash": "c6027c3a1cb2",
+      "hash": "7c5ef114860b",
       "in_degree": 21,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "the-risk-is-the-belief-in-oversight-itself",
         "openness-is-consistency",
@@ -12526,6 +12534,7 @@
         "failure-as-information",
         "the-dynamically-discovered-loss-function-and-the-conversion-of-error",
         "closing-the-field-and-the-causal-reversal-of-value-generation",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "closed-reality-in-benchmark-maxing",
         "agi-and-asi-are-temporary-goalposts",
         "the-imagining-of-ai-risk"
@@ -12957,9 +12966,9 @@
       "slug": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
       "path": "content/posts/the-residue-of-sorting-and-the-non-equivalence-of-interpretations.md",
       "title": "排序的残余与解释的非等效 / The Residue of Sorting and the Non-Equivalence of Interpretations",
-      "hash": "a46a16368af6",
+      "hash": "bf8105cceb78",
       "in_degree": 10,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "apparent-regulation-and-the-primacy-of-choice",
         "individual-choices-as-the-only-causal-levers",
@@ -12970,6 +12979,7 @@
         "exceptionality-perception-and-the-self-limiting-field-of-problems",
         "the-summary-first-reversal-and-the-command-of-yields",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "the-residue-of-exercise-and-the-stabilization-of-politics",
         "ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao",
         "observation-lag-and-the-inversion-of-optionality",
@@ -13079,10 +13089,11 @@
       "slug": "the-reversal-of-education-and-science",
       "path": "content/posts/the-reversal-of-education-and-science.md",
       "title": "教育与科学的倒置 / The Inversion of Education and Science",
-      "hash": "b6ccfe95404e",
+      "hash": "fba2a60e22a4",
       "in_degree": 6,
-      "out_degree": 6,
+      "out_degree": 7,
       "links_out": [
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "math-as-a-career-is-not-math-as-a-pursuit",
         "the-misplacement-of-form-and-knowledge-acquired-in-relation",
         "school_essay_final",
@@ -13676,13 +13687,14 @@
       "slug": "the-strategy-that-wasnt",
       "path": "content/posts/the-strategy-that-wasnt.md",
       "title": "从未作为战略的副业 / The Strategy That Wasn't",
-      "hash": "02beb012bbb9",
+      "hash": "c3c26d5fdf7b",
       "in_degree": 5,
-      "out_degree": 5,
+      "out_degree": 6,
       "links_out": [
         "constraints_are_ground",
         "individual-choices-as-the-only-causal-levers",
         "payoff-as-precondition-and-the-reversal-of-causal-direction",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "the-maintenance-paradox",
         "your-codebase-is-memory"
       ]
@@ -13821,9 +13833,9 @@
       "slug": "the-surplus-is-the-residual-of-cultivation",
       "path": "content/posts/the-surplus-is-the-residual-of-cultivation.md",
       "title": "剩余是栽培的残余；转移是对它的索取 / The Surplus Is the Residual of Cultivation; the Transfer Is a Claim Upon It",
-      "hash": "367e4326178b",
+      "hash": "13aaa8ec6a1d",
       "in_degree": 15,
-      "out_degree": 18,
+      "out_degree": 19,
       "links_out": [
         "irreducible-causality-and-downstream-symptoms",
         "causality-goes-one-way-and-closure-initiates-the-reversal",
@@ -13833,6 +13845,7 @@
         "the-frontier-lifts-the-floor",
         "surplus-local-gradients-and-moral-compensation",
         "exponentials-at-relative-speeds",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
         "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
         "the-opacity-of-production-and-the-weight-of-consumption",
         "the-ultimate-constraint-of-the-net-producer",
@@ -28501,6 +28514,18 @@
     },
     {
       "from": "constraints_are_ground",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "constraints_are_ground",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
+    },
+    {
+      "from": "constraints_are_ground",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -38281,6 +38306,18 @@
     },
     {
       "from": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "generation-beyond-the-boundary-and-internal-rearrangement",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
+    },
+    {
+      "from": "generation-beyond-the-boundary-and-internal-rearrangement",
       "to": "the-extendable-horizon",
       "rel": "points_to",
       "label": "可延展的地平线"
@@ -45277,6 +45314,12 @@
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
       "to": "determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference",
       "rel": "points_to",
       "label": "微观聚合的确定性与宏观参照的非强制"
@@ -45286,6 +45329,12 @@
       "to": "the-summary-first-reversal-and-the-command-of-yields",
       "rel": "points_to",
       "label": "宏观参数、微观抉择与利率的命令"
+    },
+    {
+      "from": "irreducible-causality-and-downstream-symptoms",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "irreducible-causality-and-downstream-symptoms",
@@ -47095,6 +47144,12 @@
     },
     {
       "from": "math-as-a-career-is-not-math-as-a-pursuit",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "math-as-a-career-is-not-math-as-a-pursuit",
       "to": "mistaking-the-expression-for-the-intelligence",
       "rel": "points_to",
       "label": "错把表达当成智能"
@@ -47110,6 +47165,12 @@
       "to": "the-reversal-of-education-and-science",
       "rel": "points_to",
       "label": "The Inversion of Education and Science"
+    },
+    {
+      "from": "math-as-a-career-is-not-math-as-a-pursuit",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "math-as-a-career-is-not-math-as-a-pursuit",
@@ -52435,9 +52496,21 @@
     },
     {
       "from": "observing-is-the-cut",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "observing-is-the-cut",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "observing-is-the-cut",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "observing-is-the-cut",
@@ -61786,6 +61859,18 @@
       "to": "the-tide-of-residual-error-and-the-competitive-correction",
       "rel": "points_to",
       "label": "The Tide of Residual Error and the Competitive Correction"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "residual-error-under-guaranteed-funding-and-the-reputation-illusion",
@@ -71521,6 +71606,12 @@
     },
     {
       "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
       "to": "the-boundary-of-bitcoin-as-a-value-storage-fairytale",
       "rel": "points_to",
       "label": "比特币作为价值储存童话的边界"
@@ -71554,6 +71645,12 @@
       "to": "the-ultimate-constraint-of-the-net-producer",
       "rel": "points_to",
       "label": "净生产者的最终约束"
+    },
+    {
+      "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "the-builders-absence-and-the-self-consistent-cycle-of-explanation",
@@ -88309,6 +88406,18 @@
     },
     {
       "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
+    },
+    {
+      "from": "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
       "to": "irreducible-causality-and-downstream-symptoms",
       "rel": "points_to",
       "label": "不可约因果与下游症状"
@@ -97327,9 +97436,21 @@
     },
     {
       "from": "the-price-of-closing-optionality",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-price-of-closing-optionality",
       "to": "closing-the-field-and-the-causal-reversal-of-value-generation",
       "rel": "points_to",
       "label": "Closing the Field and the Causal Reversal of Value Generation"
+    },
+    {
+      "from": "the-price-of-closing-optionality",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "the-price-of-closing-optionality",
@@ -100441,6 +100562,18 @@
     },
     {
       "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
+    },
+    {
+      "from": "the-residue-of-sorting-and-the-non-equivalence-of-interpretations",
       "to": "the-residue-of-exercise-and-the-stabilization-of-politics",
       "rel": "points_to",
       "label": "行使的残余与政治的稳定"
@@ -101221,9 +101354,21 @@
     },
     {
       "from": "the-reversal-of-education-and-science",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-reversal-of-education-and-science",
       "to": "math-as-a-career-is-not-math-as-a-pursuit",
       "rel": "points_to",
       "label": "作为职业的数学不是作为追求的数学"
+    },
+    {
+      "from": "the-reversal-of-education-and-science",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "the-reversal-of-education-and-science",
@@ -105631,9 +105776,21 @@
     },
     {
       "from": "the-strategy-that-wasnt",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-strategy-that-wasnt",
       "to": "payoff-as-precondition-and-the-reversal-of-causal-direction",
       "rel": "points_to",
       "label": "Payoff as Precondition and the Reversal of Causal Direction"
+    },
+    {
+      "from": "the-strategy-that-wasnt",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "the-strategy-that-wasnt",
@@ -106591,9 +106748,21 @@
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
       "to": "exponentials-at-relative-speeds",
       "rel": "points_to",
       "label": "Exponentials at Relative Speeds"
+    },
+    {
+      "from": "the-surplus-is-the-residual-of-cultivation",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
     },
     {
       "from": "the-surplus-is-the-residual-of-cultivation",
