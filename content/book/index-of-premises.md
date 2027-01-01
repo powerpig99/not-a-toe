@@ -314,6 +314,15 @@ Dorsey treats human coordination as equivalent to computation whose governance f
 
 → [“非中介化”的幻象 / The Illusion of the Unmediated](../../posts/the-illusion-of-the-unmediated/)
 
+### 詹姆斯·P·卡斯 / James P. Carse
+`哲学 / Philosophical`
+
+詹姆斯·P·卡斯区分了在既定规则内为赢而玩的有限游戏与为保持地平线敞开而延续的无限游戏，并将恶定位于借消除恶之欲把敞开的游戏收束为封闭竞赛的举动，在揭露道德讨伐与封闭地位竞赛如何自我再生产闭合时有用；他的框架在此到达边界：两种游戏类型被硬化为区分人群的标签，抑或如其 2005 年恒今基金会演讲那般，援引“真正的恶”并建议怀着“深切的负罪感”采取行动，从而滑回无处之见，未能让切实的边界行动与道德裁决保持清爽分离。
+
+James P. Carse distinguished finite games played within fixed rules to win from infinite play carried forward to keep the horizon open, locating evil in the desire to eliminate evil by restricting open play to closed contests, which is of use in exposing moral crusades and closed status contests as self-reproducing closure; his framing reaches its boundary when the two game types harden into labels for kinds of people or when his 2005 Long Now talk slips back toward a view from nowhere by invoking "genuine evil" and advising action with "a deep feeling of guilt" rather than holding practical boundary action clear of moral verdicts.
+
+→ [可延展的地平线 / The Extendable Horizon](../../posts/the-extendable-horizon/) · [成功的几何学 / The Geometry of Success](../../posts/the-geometry-of-success/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
+
 ### 詹姆斯·索罗维基 / James Surowiecki
 `经济 / Economic`
 
@@ -1147,11 +1156,11 @@ Hyman Minsky's Financial Instability Hypothesis premises historical-time credit 
 ### 有限游戏与无限游戏 / Finite and Infinite Games
 `哲学 / Philosophical`
 
-詹姆斯·卡斯把为赢而玩、规则既定的有限游戏，与为让游戏继续而玩、边界可以扩展的无限游戏分开；这一区分在被当成两类人的标签时到了边界，因为同一个心智在不同时刻两种都在玩，作为看清地位竞赛只是一场有限游戏的工具，它依然锋利。
+詹姆斯·卡斯把为赢而玩、规则既定的有限游戏，与为让游戏继续而玩、边界可以扩展的无限游戏分开——并将恶指认为借消除恶之欲把敞开的游戏收束为封闭竞赛的举动；作为看清地位竞赛与道德讨伐皆为有限游戏、并步出赞成与反对记分牌的工具，它依然锋利，而在被用来给两类人贴标签（因为同一个心智在不同时刻两种都在玩），或切实的边界防卫滑回“真正的恶”的无处之见裁决与道德化负罪感之处，它到达了边界。
 
-James Carse set finite games, played to win within fixed rules, apart from the infinite game, played to keep the play going with an extendable boundary; the distinction reaches its boundary when it is used to label two kinds of people, since the same Mind plays both at different moments, while as a tool for seeing that a status contest is only a finite game it stays sharp.
+James Carse set finite games, played to win within fixed rules, apart from the infinite game, played to keep the play going with an extendable boundary—identifying evil with restricting open play to closed contests through the desire to eliminate evil; as a tool for seeing status contests and moral crusades as finite games and stepping off the for-against scoreboard it stays sharp, reaching its boundary when used to label two kinds of people (since the same Mind plays both at different moments) or when practical boundary defense slips back into a view-from-nowhere verdict of "genuine evil" and moralized guilt.
 
-→ [可延展的地平线 / The Extendable Horizon](../../posts/the-extendable-horizon/) · [自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success](../../posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/) · [成功的几何学 / The Geometry of Success](../../posts/the-geometry-of-success/)
+→ [可延展的地平线 / The Extendable Horizon](../../posts/the-extendable-horizon/) · [自我价值、反向财富转移与过去成功的陷阱 / Self-Worthiness, Reverse Wealth Transfer, and the Trap of Past Success](../../posts/self-worthiness-reverse-wealth-transfer-and-the-trap-of-past-success/) · [成功的几何学 / The Geometry of Success](../../posts/the-geometry-of-success/) · [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
 
 ### 财政乘数 / Fiscal Multiplier
 `经济 / Economic`
@@ -2760,11 +2769,11 @@ Epistemic humility presumes that cultivating receptivity to unknown knowledge in
 ### 恶作为客观力量 / Evil as Objective Force
 `哲学 / Philosophical`
 
-神学与道德实在论将恶视作自主的形而上学力量或入侵性的恶意，作为标示共享协调中破坏性冲撞的简写时有用；它们在此到达了边界：当某一中心在失配来临时抗拒更新冻结的自我形象或与领跑身份熔合的世界观，抑或为护卫自身慈善形象免受校正而将关系反弹斥为病态或蓄意恶意、推到可调互动之外时，这些学说却将此间所生之物投射到了对方身上。
+神学与道德实在论将恶视作自主的形而上学力量或入侵性的恶意，作为标示共享协调中破坏性冲撞的简写时有用；它们错将结构性的闭合事件误作自存实体，在此到达了边界——当某一中心在失配来临时抗拒更新冻结的自我形象或与领跑身份熔合的世界观、将关系反弹斥为病态或蓄意恶意并推到可调互动之外，抑或坐于确信之席企图消除所看见的恶并由此亲手施行其所反对的闭合时，这些学说却将此间所生之物投射到了对方身上。
 
-Theological and moral-realist accounts treat evil as an autonomous metaphysical force or invasive malice, which is of use as shorthand for marking destructive collisions in shared coordination; they reach their boundary in projecting onto the other what arises when a center resists updating a frozen self-image or lead-fused worldview as mismatch arrives, or when a center defends a benevolent self-image against correction by casting relational pushback as pathology or deliberate malice outside the adjustable interaction.
+Theological and moral-realist accounts treat evil as an autonomous metaphysical force or invasive malice, which is of use as shorthand for marking destructive collisions in shared coordination; they reach their boundary by mistaking a structural closure event for a freestanding substance—projecting onto the other what arises when a center resists updating a frozen self-image or lead-fused worldview as mismatch arrives, casts relational pushback as pathology or deliberate malice outside adjustable interaction, or attempts to eliminate a perceived evil from a seat of certainty and thereby enacts the closure it opposes.
 
-→ [恶是投射出的抗拒 / Evil as Projected Resistance](../../posts/evil-as-projected-resistance/) · [恶是心智自己的造物 / Evil as the Mind's Own Creation](../../posts/evil-as-the-minds-own-creation/) · [叛逆是症状而非属性 / Rebellion as Symptom, Not Property](../../posts/rebellion-as-symptom-not-property/)
+→ [恶是投射出的抗拒 / Evil as Projected Resistance](../../posts/evil-as-projected-resistance/) · [恶是心智自己的造物 / Evil as the Mind's Own Creation](../../posts/evil-as-the-minds-own-creation/) · [叛逆是症状而非属性 / Rebellion as Symptom, Not Property](../../posts/rebellion-as-symptom-not-property/) · [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
 
 ### 坐标决定能动性 / Coordinate Determines Agency
 `意识形态 / Ideological`
@@ -3003,11 +3012,11 @@ Global optimization assumes the minimum it seeks can be computed and recognized 
 ### 善作为完成的坐标（道德教条） / Good as a Completed Coordinate (Moral Dogmatism)
 `哲学 / Philosophical`
 
-把自己的善当成已完成的坐标，在需要果断行动时有用；它在此到了边界：它把善豁免于再检验，而善是持续区分中的临时对齐，这种封闭就是恶。
+把自己的善当成已完成的坐标，在需要果断行动时有用；它在此到了边界：它把善豁免于再检验——将差异坍缩为威胁，以消除被记作坏之物的名义授权无边界的压过，并再生产其所反对的那道闭合——而善始终是持续区分中的临时对齐。
 
-Holding one's own good as a completed coordinate is of use where action must be decisive; it reaches its boundary in that it exempts good from re-examination, while good is a temporary alignment within ongoing distinction, and this closure is evil.
+Holding one's own good as a completed coordinate is of use where action must be decisive; it reaches its boundary in exempting good from re-examination—collapsing difference into threat, licensing unbounded override in the name of eliminating what is scored as bad, and reproducing the very closure it opposes—while good stays a temporary alignment within ongoing distinction.
 
-→ [恶是封闭的善 / Evil Is Closed Good](../../posts/e-shi-feng-bi-de-shan/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/) · [地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity](../../posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)
+→ [恶是封闭的善 / Evil Is Closed Good](../../posts/e-shi-feng-bi-de-shan/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [系统的终极化与效用的反转 / The Ultimateization of Systems and the Inversion of Utility](../../posts/the-ultimateization-of-systems-and-the-inversion-of-utility/) · [地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity](../../posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/) · [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
 
 ### 古德哈特定律 / Goodhart's Law
 `经济 / Economic`
@@ -3075,11 +3084,11 @@ The claim to become the person first presumes identity precedes action, which is
 ### 意识形态 / Ideology
 `意识形态 / Ideological`
 
-意识形态把一套共享信条立为群体凝聚的所在，在协调众人的行动、给共同生活一套可读的语言时有用；它在此到了边界：信奉者一旦把信条硬化为教条，越出常规的能力便被归为异端，以凝聚之名落地的遏制抬高偏离的可见代价，借此重塑观察到的参照，因此，只有当个体心智把这些抬高的标价当作地基时，面对开放前沿的频率才会降低，主张个人自由的信条也不例外。
+意识形态把一套共享信条立为群体凝聚的所在，在协调众人的行动、给共同生活一套可读的语言时有用；它在此到了边界：集体教义并不具备能动性——每一种立场皆属个人，放大的共识经由递归感知产出同步信号而非独立核验——而信奉者一旦把信条硬化为教条，越出常规的能力便被归为异端，以凝聚之名落地的遏制抬高偏离的可见代价，但只有当个体心智把这些抬高的标价当作地基时，与开放前沿的接触才会收窄，主张个人自由的信条也不例外。
 
-Ideology sets a shared creed as the seat of a group's cohesion, which is of use in coordinating the action of many and giving common life a readable language; it reaches its boundary in that once adherents harden the creed into dogma, outlier capacity is classed as heresy and containment enacted in cohesion's name reshapes observed references by raising the visible cost of divergence, so individual Minds meet the open frontier less frequently only where they treat those raised prices as ground, creeds of individual liberty included.
+Ideology sets a shared creed as the seat of a group's cohesion, which is of use in coordinating the action of many and giving common life a readable language; it reaches its boundary because a collective doctrine holds zero agency—every stance remains personal and scaled consensus generates synchronized cues through recursive perception rather than independent verification—and once adherents harden the creed into dogma, outlier capacity is classed as heresy and containment enacted in cohesion's name raises the visible cost of divergence, narrowing contact with the open frontier only where individual Minds treat those raised prices as ground, creeds of individual liberty included.
 
-→ [潜能作为威胁或启发 / One’s Potential as Threat or Inspiration](../../posts/ones-potential-as-threat-or-inspiration/)
+→ [潜能作为威胁或启发 / One’s Potential as Threat or Inspiration](../../posts/ones-potential-as-threat-or-inspiration/) · [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
 
 ### 可度量的成就指标 / Legible Achievement Metrics
 `哲学 / Philosophical`
@@ -3696,11 +3705,11 @@ Seeking an objective or retrospective meaning of life presumes that meaning is e
 ### 客观性 / Objectivity
 `哲学 / Philosophical`
 
-客观性是有界的操作速记，指称在感知之内经由反复摩擦稳定下来、并借回返公共痕迹跨座位对齐的可靠模式，在确立共享公共参照与共同检验后果时有用；一旦跨观察者的不变性被误读为无观察者的外部或感知之外检视到的跨内在同一，或作为“更共享”的共识被抬升为先在的对齐标准，便到达了边界，因为每一项稳定的测量与每一次共享性的显现依然在第一人称经验之内局部登记，并滞后于共识之前的发现。
+客观性是有界的操作速记，指称在感知之内经由反复摩擦稳定下来、并借回返公共痕迹跨座位对齐的可靠模式，在确立共享公共参照与共同检验后果时有用；一旦跨观察者的不变性、递归社会信号（“社会物理学”）或慢节拍的物理稳定被误读为无观察者的外部、永恒基石或感知之外检视到的跨内在同一，抑或作为“更共享”的共识被抬升为先在的对齐标准，便到达了边界，因为每一项稳定的测量、回溯模型与共享性的显现依然在第一人称经验之内局部登记，并滞后于共识之前的发现。
 
-Objectivity serves as bounded operational shorthand for reliable patterns stabilized across recurring friction inside perception and aligned across seats through returning public traces, which is of use in establishing shared public reference and testing consequences in common; it reaches its boundary when cross-observer invariance is misread as an observer-free exterior or cross-interior sameness surveyed from outside perception, or elevated as "more shared" consensus into a prior alignment standard, since every stable measurement and every appearance of sharedness still registers locally within first-person experience and lags pre-consensus discovery.
+Objectivity serves as bounded operational shorthand for reliable patterns stabilized across recurring friction inside perception and aligned across seats through returning public traces, which is of use in establishing shared public reference and testing consequences in common; it reaches its boundary when cross-observer invariance, recursive social cues ("social physics"), or slow-cadence physical stability is misread as an observer-free exterior, permanent bedrock, or cross-interior sameness surveyed from outside perception, or elevated as "more shared" consensus into a prior alignment standard, since every stable measurement, retrospective model, and appearance of sharedness still registers locally within first-person experience and lags pre-consensus discovery.
 
-→ [决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence](../../posts/the-irreducible-prior-of-decision-and-consequence/) · [不可还原的观察者 / The Irreducible Observer](../../posts/the-irreducible-observer/) · [寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer](../../posts/the-grammar-of-finding-and-the-fading-observer/) · [排序的投影与自我意识的退隐 / The Projection of Ranking and the Recession of Self-Awareness](../../posts/the-projection-of-ranking-and-the-recession-of-self-awareness/) · [真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame](../../posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame/) · [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/)
+→ [决策与后果的不可约先验 / The Irreducible Prior of Decision and Consequence](../../posts/the-irreducible-prior-of-decision-and-consequence/) · [不可还原的观察者 / The Irreducible Observer](../../posts/the-irreducible-observer/) · [寻觅的语法与淡出的观察者 / The Grammar of Finding and the Fading Observer](../../posts/the-grammar-of-finding-and-the-fading-observer/) · [排序的投影与自我意识的退隐 / The Projection of Ranking and the Recession of Self-Awareness](../../posts/the-projection-of-ranking-and-the-recession-of-self-awareness/) · [真理的内部冲突与框架的延展 / The Internal Conflict of Truth and the Extension of the Frame](../../posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame/) · [连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior](../../posts/the-continuum-is-downstream-registration-of-the-prior/) · [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
 
 ### 乐观与悲观的钟摆极性 / Optimism-Pessimism Polarity
 `哲学 / Philosophical`

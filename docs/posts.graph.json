@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-01T08:23:43.909Z",
+    "generated_at": "2027-01-01T09:03:26.548Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -308,6 +308,7 @@
       "content/posts/the-density-of-judgment.md": "92dc085cc6e7",
       "content/posts/the-descent-that-doesnt-know-where-its-going.md": "1886c3b32d27",
       "content/posts/the-desire-for-closure-in-quantum-computing-and-the-immovable-cut.md": "7bf429a5fada",
+      "content/posts/the-desire-to-eliminate-evil-is-closure-itself.md": "d8e08e1426a0",
       "content/posts/the-deterministic-machine.md": "b6531e536cdf",
       "content/posts/the-digital-god-and-the-horizon-jump.md": "57e9411da5bd",
       "content/posts/the-dilution-of-the-causal-loop-and-the-misallocation-of-agency.md": "dcb1f04af9f3",
@@ -543,7 +544,7 @@
       "content/book/collective-and-ideology.md": "cbc8186d1b41",
       "content/book/consciousness.md": "55672fdd349d",
       "content/book/economics.md": "069c09d7e96d",
-      "content/book/index-of-premises.md": "be7d17d94263",
+      "content/book/index-of-premises.md": "5cdc055c148b",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "089e1ea56a3d",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -552,7 +553,7 @@
       "content/book/mathematics.md": "faec42554829",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "dfd1b1426dfa",
-      "content/book/morality.md": "dd4bb4334ba2",
+      "content/book/morality.md": "7c2810f170eb",
       "content/book/organizations-and-institutions.md": "1e14d5a9cb1b",
       "content/book/physics.md": "6ae30d09651e",
       "content/book/preface.md": "09791dd76ace",
@@ -564,16 +565,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 529,
-      "edges": 17272,
-      "unique_directed": 8507,
+      "posts": 530,
+      "edges": 17310,
+      "unique_directed": 8526,
       "missing_targets": 0,
-      "one_way": 2181,
+      "one_way": 2200,
       "isolated": 0,
-      "posts_with_outbound": 529,
+      "posts_with_outbound": 530,
       "book_pages": 25,
-      "book_edges": 2174,
-      "posts_reached_by_book": 529
+      "book_edges": 2184,
+      "posts_reached_by_book": 530
     }
   },
   "hubs_in": [
@@ -587,7 +588,7 @@
     },
     {
       "slug": "individual-choices-as-the-only-causal-levers",
-      "in_degree": 139
+      "in_degree": 140
     },
     {
       "slug": "openness-is-consistency",
@@ -634,6 +635,10 @@
       "in_degree": 46
     },
     {
+      "slug": "clarity-isnt-a-state-you-arrive-at",
+      "in_degree": 45
+    },
+    {
       "slug": "mistaking-the-expression-for-the-intelligence",
       "in_degree": 45
     },
@@ -642,16 +647,12 @@
       "in_degree": 45
     },
     {
-      "slug": "clarity-isnt-a-state-you-arrive-at",
-      "in_degree": 44
-    },
-    {
       "slug": "symptom-and-cause-in-the-narratives-of-progress",
       "in_degree": 42
     },
     {
       "slug": "the-orthogonal-refusal",
-      "in_degree": 41
+      "in_degree": 42
     },
     {
       "slug": "closed-reality-in-benchmark-maxing",
@@ -872,7 +873,7 @@
       "path": "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md",
       "title": "抽象、边界与现实的移动边缘 / Abstraction Boundaries and the Moving Edge of Reality",
       "hash": "0071363088f1",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 27,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -1488,7 +1489,7 @@
       "path": "content/posts/attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations.md",
       "title": "边界态度与组织的非因果聚合 / Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations",
       "hash": "fbaa9a832894",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 18,
       "links_out": [
         "the-reversal-of-education-and-science",
@@ -1790,7 +1791,7 @@
       "path": "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md",
       "title": "因果单向且保持开放，闭合即启动倒置 / Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal",
       "hash": "2d6e1a626aee",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 11,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -1979,7 +1980,7 @@
       "path": "content/posts/clarity-isnt-a-state-you-arrive-at.md",
       "title": "清晰不是抵达的终点，而是运动本身 / Clarity Isn't a State You Arrive At. It's the Movement Itself.",
       "hash": "b5401837e993",
-      "in_degree": 44,
+      "in_degree": 45,
       "out_degree": 34,
       "links_out": [
         "why-mathematics-can-never-be-solved",
@@ -3104,7 +3105,7 @@
       "path": "content/posts/e-shi-feng-bi-de-shan.md",
       "title": "恶是封闭的善 / Evil Is Closed Good",
       "hash": "53ebdd84cb01",
-      "in_degree": 9,
+      "in_degree": 10,
       "out_degree": 9,
       "links_out": [
         "potential-infinity-and-the-temporary-closures-of-mathematical-thought",
@@ -3350,7 +3351,7 @@
       "path": "content/posts/evil-as-the-minds-own-creation.md",
       "title": "恶是心智自己的造物 / Evil as the Mind's Own Creation",
       "hash": "5bf25c7e99da",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 21,
       "links_out": [
         "self-image-speaks-as-if-from-nowhere",
@@ -4015,7 +4016,7 @@
       "path": "content/posts/good-and-evil-are-the-two-sides-of-the-coin-and-the-cut.md",
       "title": "善恶是硬币的两面与那一刀 / Good and Evil Are the Two Sides of the Coin and the Cut",
       "hash": "566d9b4ce0aa",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 16,
       "links_out": [
         "evil-as-the-minds-own-creation",
@@ -4562,7 +4563,7 @@
       "path": "content/posts/individual-choices-as-the-only-causal-levers.md",
       "title": "个体抉择是唯一的因果杠杆 / Individual Choices as the Only Causal Levers",
       "hash": "20fefb1a39f9",
-      "in_degree": 139,
+      "in_degree": 140,
       "out_degree": 104,
       "links_out": [
         "the-homework-exam-inversion-registers-substitution",
@@ -5246,7 +5247,7 @@
       "path": "content/posts/matter-as-relationships-stabilized-relative-to-conscious-perception.md",
       "title": "物质是相对意识感知而稳定的关系 / Matter as Relationships Stabilized Relative to Conscious Perception",
       "hash": "178a49ca0c76",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 13,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -5552,7 +5553,7 @@
       "path": "content/posts/name-negation-tendency.md",
       "title": "名称背反倾向 / The Name-Negation Tendency",
       "hash": "ea7023056b5e",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 6,
       "links_out": [
         "differentiation-and-the-appearance-of-negation",
@@ -5881,7 +5882,7 @@
       "path": "content/posts/objects-are-stabilized-relationships.md",
       "title": "对象是被稳定化的关系 / Objects Are Stabilized Relationships",
       "hash": "0b3998812464",
-      "in_degree": 19,
+      "in_degree": 20,
       "out_degree": 12,
       "links_out": [
         "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
@@ -6948,7 +6949,7 @@
       "path": "content/posts/qian-yin-hou-guo.md",
       "title": "前因，后果 / Cause Before, Effect After",
       "hash": "cf8b4f8903e1",
-      "in_degree": 21,
+      "in_degree": 22,
       "out_degree": 21,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
@@ -8586,7 +8587,7 @@
       "path": "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md",
       "title": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards",
       "hash": "93aa1b3ea547",
-      "in_degree": 17,
+      "in_degree": 18,
       "out_degree": 11,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -9176,7 +9177,7 @@
       "path": "content/posts/the-continuum-is-downstream-registration-of-the-prior.md",
       "title": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior",
       "hash": "28f1faff2596",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 12,
       "links_out": [
         "the-continuum-is-a-modeling-convenience",
@@ -9425,6 +9426,37 @@
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "observing-is-the-cut",
         "observation-distinguishing-activity-and-the-open-ground-of-mind"
+      ]
+    },
+    {
+      "id": "post:the-desire-to-eliminate-evil-is-closure-itself",
+      "kind": "post",
+      "slug": "the-desire-to-eliminate-evil-is-closure-itself",
+      "path": "content/posts/the-desire-to-eliminate-evil-is-closure-itself.md",
+      "title": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself",
+      "hash": "d8e08e1426a0",
+      "in_degree": 0,
+      "out_degree": 19,
+      "links_out": [
+        "evil-as-the-minds-own-creation",
+        "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+        "e-shi-feng-bi-de-shan",
+        "name-negation-tendency",
+        "the-orthogonal-refusal",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
+        "individual-choices-as-the-only-causal-levers",
+        "when-i-claims-we-and-the-return-to-the-first-person",
+        "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+        "matter-as-relationships-stabilized-relative-to-conscious-perception",
+        "the-continuum-is-downstream-registration-of-the-prior",
+        "objects-are-stabilized-relationships",
+        "abstraction-boundaries-and-the-moving-edge-of-reality",
+        "the-mark-and-the-act",
+        "qian-yin-hou-guo",
+        "two-failures-of-trace",
+        "the-unclosable-trace",
+        "causality-goes-one-way-and-closure-initiates-the-reversal",
+        "clarity-isnt-a-state-you-arrive-at"
       ]
     },
     {
@@ -11571,7 +11603,7 @@
       "path": "content/posts/the-mark-and-the-act.md",
       "title": "印迹与行动 / The Mark and the Act",
       "hash": "3ddcb5e6c787",
-      "in_degree": 24,
+      "in_degree": 25,
       "out_degree": 22,
       "links_out": [
         "complexity-obscures-emergence-as-the-act-of-mind",
@@ -12250,7 +12282,7 @@
       "path": "content/posts/the-orthogonal-refusal.md",
       "title": "正交的拒绝 / The Orthogonal Refusal",
       "hash": "89aa32be3b9b",
-      "in_degree": 41,
+      "in_degree": 42,
       "out_degree": 24,
       "links_out": [
         "the-question-that-installs-the-war",
@@ -14114,7 +14146,7 @@
       "path": "content/posts/the-unclosable-trace.md",
       "title": "无法闭合的痕迹 / The Unclosable Trace",
       "hash": "12bf152789c6",
-      "in_degree": 15,
+      "in_degree": 16,
       "out_degree": 17,
       "links_out": [
         "the-geometry-of-mind",
@@ -14632,7 +14664,7 @@
       "path": "content/posts/two-failures-of-trace.md",
       "title": "器物是智能的表达，而非智能本身 / Artifacts Are Expressions of Intelligence, Not Intelligence Itself",
       "hash": "832afa028033",
-      "in_degree": 36,
+      "in_degree": 37,
       "out_degree": 34,
       "links_out": [
         "performative-hindsight-that-pretends-to-be-foresight",
@@ -15049,7 +15081,7 @@
       "path": "content/posts/when-i-claims-we-and-the-return-to-the-first-person.md",
       "title": "以我为众与第一人称的还原 / When \"I\" Claims \"We\" and the Return to the First Person",
       "hash": "eacca1dcd706",
-      "in_degree": 11,
+      "in_degree": 12,
       "out_degree": 14,
       "links_out": [
         "the-two-readings-of-shared-and-the-observational-bound",
@@ -76609,6 +76641,234 @@
       "label": "Observation, Distinguishing Activity, and the Open Ground of Mind"
     },
     {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "evil-as-the-minds-own-creation",
+      "rel": "points_to",
+      "label": "恶是心智自己的造物"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+      "rel": "points_to",
+      "label": "善恶是硬币的两面与那一刀"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "e-shi-feng-bi-de-shan",
+      "rel": "points_to",
+      "label": "恶是封闭的善"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "evil-as-the-minds-own-creation",
+      "rel": "points_to",
+      "label": "Evil as the Mind's Own Creation"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
+      "rel": "points_to",
+      "label": "Good and Evil Are the Two Sides of the Coin and the Cut"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "e-shi-feng-bi-de-shan",
+      "rel": "points_to",
+      "label": "Evil Is Closed Good"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "name-negation-tendency",
+      "rel": "points_to",
+      "label": "名称背反倾向"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "name-negation-tendency",
+      "rel": "points_to",
+      "label": "The Name-Negation Tendency"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "正交的拒绝"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-orthogonal-refusal",
+      "rel": "points_to",
+      "label": "The Orthogonal Refusal"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "individual-choices-as-the-only-causal-levers",
+      "rel": "points_to",
+      "label": "Individual Choices as the Only Causal Levers"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "when-i-claims-we-and-the-return-to-the-first-person",
+      "rel": "points_to",
+      "label": "以我为众与第一人称的还原"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "边界态度与组织的非因果聚合"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "when-i-claims-we-and-the-return-to-the-first-person",
+      "rel": "points_to",
+      "label": "When \"I\" Claims \"We\" and the Return to the First Person"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations",
+      "rel": "points_to",
+      "label": "Attitude Toward Boundaries and the Non-Causal Aggregation of Organizations"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "物质是相对意识感知而稳定的关系"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-continuum-is-downstream-registration-of-the-prior",
+      "rel": "points_to",
+      "label": "连续体是先在的下游登记"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "matter-as-relationships-stabilized-relative-to-conscious-perception",
+      "rel": "points_to",
+      "label": "Matter as Relationships Stabilized Relative to Conscious Perception"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-continuum-is-downstream-registration-of-the-prior",
+      "rel": "points_to",
+      "label": "The Continuum Is Downstream Registration of the Prior"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "objects-are-stabilized-relationships",
+      "rel": "points_to",
+      "label": "对象是被稳定化的关系"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "objects-are-stabilized-relationships",
+      "rel": "points_to",
+      "label": "Objects Are Stabilized Relationships"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "abstraction-boundaries-and-the-moving-edge-of-reality",
+      "rel": "points_to",
+      "label": "抽象、边界与现实的移动边缘"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-mark-and-the-act",
+      "rel": "points_to",
+      "label": "印迹与行动"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "abstraction-boundaries-and-the-moving-edge-of-reality",
+      "rel": "points_to",
+      "label": "Abstraction Boundaries and the Moving Edge of Reality"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-mark-and-the-act",
+      "rel": "points_to",
+      "label": "The Mark and the Act"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "qian-yin-hou-guo",
+      "rel": "points_to",
+      "label": "前因，后果"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "two-failures-of-trace",
+      "rel": "points_to",
+      "label": "器物是智能的表达，而非智能本身"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "qian-yin-hou-guo",
+      "rel": "points_to",
+      "label": "Cause Before, Effect After"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "two-failures-of-trace",
+      "rel": "points_to",
+      "label": "Artifacts Are Expressions of Intelligence, Not Intelligence Itself"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-unclosable-trace",
+      "rel": "points_to",
+      "label": "无法闭合的痕迹"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "the-unclosable-trace",
+      "rel": "points_to",
+      "label": "The Unclosable Trace"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "因果单向且保持开放，闭合即启动倒置"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "clarity-isnt-a-state-you-arrive-at",
+      "rel": "points_to",
+      "label": "清晰不是抵达的终点，而是运动本身"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "causality-goes-one-way-and-closure-initiates-the-reversal",
+      "rel": "points_to",
+      "label": "Causality Goes One Way and Stays Open; Treating It as Closable Initiates the Reversal"
+    },
+    {
+      "from": "the-desire-to-eliminate-evil-is-closure-itself",
+      "to": "clarity-isnt-a-state-you-arrive-at",
+      "rel": "points_to",
+      "label": "Clarity Isn't a State You Arrive At. It's the Movement Itself."
+    },
+    {
       "from": "the-deterministic-machine",
       "to": "the-continuum-of-the-fold",
       "rel": "points_to",
@@ -119295,8 +119555,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "be7d17d94263",
-        "out_degree": 529
+        "hash": "5cdc055c148b",
+        "out_degree": 530
       },
       {
         "id": "book:intelligence",
@@ -119376,8 +119636,8 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与道德账本 / Moral Boundaries and the Ledger of Good and Evil",
-        "hash": "dd4bb4334ba2",
-        "out_degree": 25
+        "hash": "7c2810f170eb",
+        "out_degree": 26
       },
       {
         "id": "book:organizations-and-institutions",
@@ -120874,6 +121134,30 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-extendable-horizon",
+        "rel": "collects",
+        "label": "可延展的地平线 / The Extendable Horizon"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-geometry-of-success",
+        "rel": "collects",
+        "label": "成功的几何学 / The Geometry of Success"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+        "rel": "collects",
+        "label": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "rel": "collects",
         "label": "涌现的伪因果 / The Pseudo-Causality of Emergence"
@@ -121951,6 +122235,12 @@
         "to": "the-geometry-of-success",
         "rel": "collects",
         "label": "成功的几何学 / The Geometry of Success"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
       },
       {
         "from": "book:index-of-premises",
@@ -124768,6 +125058,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-extendable-horizon",
         "rel": "collects",
         "label": "可延展的地平线 / The Extendable Horizon"
@@ -125212,6 +125508,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "closed-reality-in-benchmark-maxing",
         "rel": "collects",
         "label": "基准刷榜中的封闭实存 / Closed Reality in Benchmark Maxing"
@@ -125317,6 +125619,12 @@
         "to": "ones-potential-as-threat-or-inspiration",
         "rel": "collects",
         "label": "潜能作为威胁或启发 / One’s Potential as Threat or Inspiration"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
       },
       {
         "from": "book:index-of-premises",
@@ -126373,6 +126681,12 @@
         "to": "the-continuum-is-downstream-registration-of-the-prior",
         "rel": "collects",
         "label": "连续体是先在的下游登记 / The Continuum Is Downstream Registration of the Prior"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
       },
       {
         "from": "book:index-of-premises",
@@ -131431,6 +131745,12 @@
         "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "rel": "collects",
         "label": "地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity"
+      },
+      {
+        "from": "book:morality",
+        "to": "the-desire-to-eliminate-evil-is-closure-itself",
+        "rel": "collects",
+        "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
       },
       {
         "from": "book:organizations-and-institutions",
