@@ -132,9 +132,9 @@ flowchart TD
     style C5 fill:#0d1117,stroke:#f85149,stroke-width:1px,color:#f0f6fc
 ```
 
-只要这个范畴混淆不被看见，能力乐观就会不断转化为价值的定论，价值的定论又不断生产出拒绝重新打开自身的姿态。极端主义不是额外贴上的标签，而是这条链运行到末端时的形态。[恶是心智自己的造物](../evil-as-the-minds-own-creation/)是同一冻结的另一面：那里，善的自我形象被保留下来，恶命名的是与它的失配；这里，恶是善自身的封闭。
+只要这个范畴混淆不被看见，能力乐观就会不断转化为价值的定论，价值的定论又不断生产出拒绝重新打开自身的姿态。极端主义不是额外贴上的标签，而是这条链运行到末端时的形态。[恶是心智自己的造物](../evil-as-the-minds-own-creation/)是同一冻结的另一面：那里，善的自我形象被保留下来，恶命名的是与它的失配；这里，恶是善自身的封闭。[消除恶之欲即闭合本身](../the-desire-to-eliminate-evil-is-closure-itself/)追的是这道封闭在运动中的展开：从封死的善之坐标出发，去清除被记作坏的事物，便把敞开的游戏收束为有限竞赛。
 
-As long as this category confusion goes unseen, capability optimism keeps turning into settled verdicts of value, and settled verdicts of value keep producing a stance that refuses to reopen itself. Extremism is not a label stuck on from outside; it is the shape this chain takes when it runs to its end. [Evil as the Mind's Own Creation](../evil-as-the-minds-own-creation/) is the other face of the same freeze: there, evil names mismatch with a preserved self-image of good; here, evil is good's own closure.
+As long as this category confusion goes unseen, capability optimism keeps turning into settled verdicts of value, and settled verdicts of value keep producing a stance that refuses to reopen itself. Extremism is not a label stuck on from outside; it is the shape this chain takes when it runs to its end. [Evil as the Mind's Own Creation](../evil-as-the-minds-own-creation/) is the other face of the same freeze: there, evil names mismatch with a preserved self-image of good; here, evil is good's own closure. [The Desire to Eliminate Evil Is Closure Itself](../the-desire-to-eliminate-evil-is-closure-itself/) traces that closure in motion: moving from a sealed coordinate of good to clear away what is scored as bad restricts open play to a finite contest.
 
 恶是封闭的善，是善的教条化。
 
