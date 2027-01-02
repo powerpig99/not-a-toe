@@ -36,9 +36,9 @@ Aggregation is technology in both the biological and the computational case: the
 
 ## 三、 智能是心智分配的地位 / 3. Intelligence Is a Status the Mind Allocates
 
-在每一个活生生的中心上，心智都作为负载之下的递归包含而运作。它不只参与模式，还能把模式、生成模式的系统，乃至它自己的观察活动，当作进一步建模的对象。这份自反的能力让心智能够把别处的动态当作智能的标志，但这样做从来不是对某项端坐在外部世界里的固有属性的中立发现。
+在每一个活生生的中心上，心智都作为负载之下的递归包含而运作。除了参与模式，它还把模式、生成模式的系统，乃至自身观察的先前痕迹，当作进一步建模的对象；而正在进行的观察活动始终领先于它所建模的每一个对象一步。这份自反的能力让心智能够把别处的动态当作智能的标志，但这样做从来不是对某项端坐在外部世界里的固有属性的中立发现。
 
-At each living center, the Mind operates as recursive inclusion under load. It does not merely participate in patterns; it takes patterns, the systems that generate them, and its own observing activity as objects for further modeling. That reflexive capacity allows a Mind to treat dynamics elsewhere as signs of intelligence, yet doing so is never a neutral discovery of an intrinsic property sitting out in the world.
+At each living center, the Mind operates as recursive inclusion under load. Beyond participating in patterns, it takes patterns, the systems that generate them, and the prior traces of its own observing as objects for further modeling, while the live observing activity stays one step ahead of every object it models. That reflexive capacity allows a Mind to treat dynamics elsewhere as signs of intelligence, yet doing so is never a neutral discovery of an intrinsic property sitting out in the world.
 
 一个动态，唯有在心智把它的规律读作智能的标志、从而把智能的地位分配给它时，才算作智能的；底层系统并不因此就把智能据为己有，因为智能始终是那个自我区分的活动本身。没有这次分配，动态就始终只是物理或统计过程。[智能只属于心智](../intelligence-belongs-only-to-the-mind/)持守着那个不可化约的先在：能够被工程化、被扩展或被转移进器物里的只是残余，而智能唯独属于心智。[错把表达当成智能](../mistaking-the-expression-for-the-intelligence/)指出了当固定约束之下的受控表现被等同于那个画出、使用并修订约束的活动时所发生的冻结。[智能的非定论定义](../the-non-definitive-definition-of-intelligence/)则追溯了每当一个封死的基准定义被当作这个词的穷尽地基时所出现的平行闭合：在现实暂时封闭的切片之内测量智能，只是为了在开放的现实里更智能地探索，以此表达那任何指标都无法捕捉的活生生的活动。
 
@@ -65,7 +65,7 @@ flowchart TD
     end
     M_Orch ==>|"投射目标、过滤器与正交章程 θₗ"| L_Agg
     L_Stream -->|"无会话拖累地返回经校验的 yₗ₊₁ = yₗ + Δyₗ"| M_Alloc
-    L_Dead ==>|"将未决分歧或提案推迟给自闭合回路"| M_Sense
+    L_Dead ==>|"将未决分歧或提案移交给自闭合回路"| M_Sense
     style S_Local fill:#161b22,stroke:#58a6ff,stroke-width:1.5px,color:#58a6ff
     style S_Mind fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
     style L_Trace fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
