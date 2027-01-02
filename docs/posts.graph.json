@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-02T10:38:50.237Z",
+    "generated_at": "2027-01-02T10:53:53.168Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -37,7 +37,7 @@
       "content/posts/attitude-toward-boundaries-and-the-non-causal-aggregation-of-organizations.md": "fbaa9a832894",
       "content/posts/better-than-free-after-the-checklist-closes.md": "fdfd12037b5b",
       "content/posts/beyond-the-hundred-trillion-horizon.md": "dac785cdc5c5",
-      "content/posts/beyond-the-projection.md": "31c88adb9cdc",
+      "content/posts/beyond-the-projection.md": "192604528aa5",
       "content/posts/boletus-compute-storm-and-promethean-fire.md": "bc4af4be9924",
       "content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md": "0ff597e3465b",
       "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "11e1743251c3",
@@ -568,10 +568,10 @@
     },
     "stats": {
       "posts": 532,
-      "edges": 17414,
-      "unique_directed": 8576,
+      "edges": 17416,
+      "unique_directed": 8577,
       "missing_targets": 0,
-      "one_way": 2214,
+      "one_way": 2213,
       "isolated": 0,
       "posts_with_outbound": 532,
       "book_pages": 25,
@@ -1569,9 +1569,9 @@
       "slug": "beyond-the-projection",
       "path": "content/posts/beyond-the-projection.md",
       "title": "超越投射 / Beyond the Projection",
-      "hash": "31c88adb9cdc",
+      "hash": "192604528aa5",
       "in_degree": 211,
-      "out_degree": 23,
+      "out_degree": 24,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "ontos-is-a-method-agent",
@@ -1585,6 +1585,7 @@
         "on-demand-contexts-keep-coherence-at-one-step",
         "the-reversal-of-verification",
         "a-living-external-cortex",
+        "looping-and-graphing",
         "the-orthogonal-refusal",
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "the-inversion-of-the-harness-and-the-driver-seat-asymmetry",
@@ -5078,7 +5079,7 @@
       "path": "content/posts/looping-and-graphing.md",
       "title": "回环与成图 / Looping and Graphing",
       "hash": "8794dbb5556b",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 19,
       "links_out": [
         "self-rl-for-humans",
@@ -21536,9 +21537,21 @@
     },
     {
       "from": "beyond-the-projection",
+      "to": "looping-and-graphing",
+      "rel": "points_to",
+      "label": "回环与成图"
+    },
+    {
+      "from": "beyond-the-projection",
       "to": "a-living-external-cortex",
       "rel": "points_to",
       "label": "A Living External Cortex"
+    },
+    {
+      "from": "beyond-the-projection",
+      "to": "looping-and-graphing",
+      "rel": "points_to",
+      "label": "Looping and Graphing"
     },
     {
       "from": "beyond-the-projection",
