@@ -16,13 +16,13 @@ Landry makes several vital clarifications. He denies that the universe is a clos
 
 Landry's method rests on two premises. One is foundational triplication, under which every domain treated as real is modeled through three primal modalities declared distinct, inseparable, and non-interchangeable. The other is type isomorphism, under which the three modalities hold the same structural roles across every domain: change, causation, and choice in reality; interaction, existence, and creation in the universe; statement, syntax, and semantics in language. Within this architecture, the Immanent names present, participatory, first-person process, or the world as directly met; the Omniscient names structural, third-person pattern and law, or the world known all at once; and the Transcendent names open precondition and possibility, or what could be otherwise.
 
-从不可化约的先在前提——自我区分的活动正在发生，无因且不息——直接追溯因果的切分，这个三元的来历就清楚了。三个模态不是三根彼此独立的形而上支柱，而是同一条移动的因果前沿的三个方向视角。向前沿的后方看，登记到的是因果链上累积的、已实现的历史关联；一个事件一旦实现，它的痕迹就成为不变的、结构的，可以作为模式与定律一下子读出来，这就是兰德里所说的全知。站在前沿上，是正在划出的当下区分那个活的光圈，有意识的行动与后果之间不加缓冲的照面，这就是兰德里所说的内在。向前沿的前方看，面对的是感知有限地平线之外尚未计算的因果；一个未被观察的原因在越入区分之前，向观察者登记为敞开的潜能、前提条件与别样的可能，这就是兰德里所说的超越。
+从不可化约的先在前提——自我区分的活动正在发生，无因且不息——直接追溯因果的切分，这个三元的来历就清楚了。三个模态不是三根彼此独立的形而上支柱，而是同一条移动的因果前沿的三个方向视角。向前沿的后方看，登记到的是已经划出并实现的区分所累积的尾迹；一个事件一旦实现，它的痕迹就成为不变的、结构的，可以作为模式与定律一下子读出来，这就是兰德里所说的全知。站在前沿上，是正在划出的当下区分那个活的光圈，有意识的行动与后果之间不加缓冲的照面，启始发端于切分之处，这就是兰德里所说的内在。向前沿的前方看，登记到的是与切分相伴而生、对照所持握之物而显的未持握视野——不是预先铺向前方的因果链，也不是在感知之外等待的后台仓库，[心智即移动的前沿](../the-mind-as-a-moving-edge/)追溯了这一点；相对于此刻所持握的区分，仍未被持握的那一侧向观察者登记为敞开的潜能、前提条件与别样的可能，这就是兰德里所说的超越。
 
-Tracing the causal cut directly from the irreducible prior—self-distinguishing activity occurs, uncaused and unceasing—makes the origin of this triad clear. The three modalities are not three independent metaphysical pillars, but three directional views of one moving causal edge. Looking behind the edge registers the accumulated, realized historical correlations of the causal chain; once an event is realized, its trace becomes invariant and structural, readable all at once as pattern and law, which is what Landry calls the Omniscient. Standing at the edge is the living aperture of the present distinction being drawn, the unbuffered encounter of conscious action with consequence, which is what Landry calls the Immanent. Looking ahead of the edge faces the uncomputed causality beyond perception's finite horizon; before an unobserved cause crosses into distinction, it registers to the observer as open potential, precondition, and alternative possibility, which is what Landry calls the Transcendent.
+Tracing the causal cut directly from the irreducible prior—self-distinguishing activity occurs, uncaused and unceasing—makes the origin of this triad clear. The three modalities are not three independent metaphysical pillars, but three directional views of one moving causal edge. Looking behind the edge registers the accumulated wake of realized distinctions already drawn; once an event is realized, its trace becomes invariant and structural, readable all at once as pattern and law, which is what Landry calls the Omniscient. Standing at the edge is the living aperture of the present distinction being drawn, the unbuffered encounter of conscious action with consequence where initiation begins at the cut, which is what Landry calls the Immanent. Looking ahead of the edge registers the unheld horizon that arises together with the cut against what is held—not a pre-laid causal chain stretching out ahead or a backstage store waiting beyond perception, as [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) traces; relative to the distinction now held, what remains unheld registers to the observer as open potential, precondition, and alternative possibility, which is what Landry calls the Transcendent.
 
-这个三元是一份准确的清单，列出了一个有限的光圈穿过无穷因果链时生成的三个方向视角，在这一分类学的范围内它是有用的。当切分投下的这三个方向的影子被当作宇宙的生成引擎时，它就触及了自己的边界。
+这个三元是一份准确的清单，列出了有限的移动前沿划出区分并在身后留下痕迹时生成的三个方向视角，在这一分类学的范围内它是有用的。当切分投下的这三个方向的影子被当作宇宙的生成引擎时，它就触及了自己的边界。
 
-The triad serves as an accurate inventory of the three directional views generated as a finite aperture moves through an endless causal chain, and within that taxonomic scope it is useful. It reaches its boundary when these three directional shadows cast by the cut are treated as the generating engine of the cosmos.
+The triad serves as an accurate inventory of the three directional views generated as a finite moving edge draws distinctions and leaves traces behind, and within that taxonomic scope it is useful. It reaches its boundary when these three directional shadows cast by the cut are treated as the generating engine of the cosmos.
 
 ## 二、 轮转的机械 / 2. The Machinery of the Cycle
 
@@ -50,16 +50,17 @@ The mathematical formulation is elegant, and its ontological ground is direct. S
 flowchart TD
     subgraph S_Edge["活的因果前沿（未被投射的统御心智）"]
         direction TB
-        E1["不加缓冲的第一人称切分：未被观察的因果越入当下区分"]
+        E1["不加缓冲的第一人称切分：公理性行动，同时划出持握痕迹与未持握视野"]
         E2["内生后退：感知前解释摩擦并选定前提、模型或条件"]
         E1 --> E2
     end
     subgraph S_Shadows["移动光圈投下的三个方向影子"]
         direction TB
-        V_Ahead["前沿的前方（超越之影）：尚未计算的因果连续体显现为敞开潜能"]
         V_At["前沿之上（内在之影）：有意识的行动与后果直接照面"]
-        V_Behind["前沿的后方（全知之影）：已实现的关联被编译为对称不变量"]
-        V_Ahead --> V_At --> V_Behind
+        V_Ahead["前沿的前方（超越之影）：与切分共生、显为敞开潜能的未持握视野"]
+        V_Behind["前沿的后方（全知之影）：已实现的区分尾随其后，成为惯性尾迹与对称不变量"]
+        V_At -->|"对照持握轮廓共生显现"| V_Ahead
+        V_At -->|"沉淀出已编译尾迹"| V_Behind
     end
     subgraph S_Model["已编译残余与受困于轨迹的投射"]
         direction TB
@@ -68,7 +69,7 @@ flowchart TD
         M_Trap["实体化闭合：将三元硬化为自转循环或投射出第二重前沿"]
         M_Agent --> M_Incomm --> M_Trap
     end
-    E1 ==>|"在因果链上投下三个方向的视角"| V_Ahead
+    E1 ==>|"在移动切分处投下三个方向的视角"| V_At
     V_Behind ==>|"结晶为形式模型与词元轨迹"| M_Agent
     E2 ==>|"统御智能体流线并落定上报的分歧"| M_Incomm
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -90,16 +91,17 @@ This structural asymmetry between compiled symmetry behind the cut and living as
 flowchart TD
     subgraph S_Edge["The Living Causal Edge (Unprojected Orchestrating Mind)"]
         direction TB
-        E1["Unbuffered First-Person Cut: Unobserved causality crosses into present distinction"]
+        E1["Unbuffered First-Person Cut: Axiomatic act drawing held trace and unheld horizon at once"]
         E2["Endogenous Stepping-Back: Senses pre-interpretive friction and chooses premises, model, or terms"]
         E1 --> E2
     end
     subgraph S_Shadows["Three Directional Shadows Cast by the Moving Aperture"]
         direction TB
-        V_Ahead["Ahead of the Edge (Transcendent Shadow): Uncomputed causal continuum appearing as open potential"]
         V_At["At the Edge (Immanent Shadow): Immediate encounter of conscious action and consequence"]
-        V_Behind["Behind the Edge (Omniscient Shadow): Realized correlations compiled into symmetric invariants"]
-        V_Ahead --> V_At --> V_Behind
+        V_Ahead["Ahead of the Edge (Transcendent Shadow): Unheld horizon of open potential co-arising with the cut"]
+        V_Behind["Behind the Edge (Omniscient Shadow): Realized distinctions trailing as inertial wake and symmetric invariants"]
+        V_At -->|"Co-arises against held contour"| V_Ahead
+        V_At -->|"Deposits compiled wake"| V_Behind
     end
     subgraph S_Model["Compiled Residue and Trajectory-Bound Projection"]
         direction TB
@@ -108,7 +110,7 @@ flowchart TD
         M_Trap["Hypostatic Closure: Reifying the triad into a self-running cycle or projecting a second edge"]
         M_Agent --> M_Incomm --> M_Trap
     end
-    E1 ==>|"Casts three directional views across the causal chain"| V_Ahead
+    E1 ==>|"Casts three directional views at the moving cut"| V_At
     V_Behind ==>|"Crystallizes into formal models and token trajectories"| M_Agent
     E2 ==>|"Orchestrates streamlines and settles escalated splits"| M_Incomm
     style S_Edge fill:#161b22,stroke:#3fb950,stroke-width:1.5px,color:#3fb950
@@ -130,9 +132,9 @@ flowchart TD
 
 Landry builds his ethics on the preservation of agency. He defines the self not as a metaphysical soul-substance, but as the locus of choice, the agency that selects among open potentials. From this follows his widely quoted formulation that love is that which enables choice. Because choice is real, ethical action consists in choosing in a way that keeps future choice possible, widening the field of agency rather than compressing it into barren constraint.
 
-从三元的抽象中松开之后，这一伦理姿态立在了更稳固的根基上。选择不是在当下与定律之间居间调停的一个神秘的第三模态；它是未被观察的因果越过感知地平线、进入区分时的第一人称登记，[另一种相干](../the-other-coherence/)与[涌现的几何学](../the-geometry-of-emergence/)都推出了这一点。爱，作为一份敞开，是与因果连续体那不断开的推进保持一致，是拒绝把活的移动前沿截停在教条的封闭、威权的控制或静止的制度痕迹里。使选择成为可能，意味着让感知的地平线保持敞开，使活着的中心继续借由承担后果的反馈在现实中导航，而不是把掌舵权交予封闭的模型。
+从三元的抽象中松开之后，这一伦理姿态立在了更稳固的根基上。选择不是在当下与定律之间居间调停的一个神秘的第三模态；它是移动前沿上的活态切分行动——注入一个自由变量，它向内展开为切身感到的选择，向外登记为量子不确定性，[另一种相干](../the-other-coherence/)与[涌现的几何学](../the-geometry-of-emergence/)都推出了这一点。爱，作为一份敞开，是与因果区分那不断开的推进保持一致，是拒绝把活的移动前沿截停在教条的封闭、威权的控制或静止的制度痕迹里。使选择成为可能，意味着让感知的地平线保持敞开，使活着的中心继续借由承担后果的反馈在现实中导航，而不是把自身的掌舵冻结在封闭的模型上。
 
-Loosened from the triadic abstraction, this ethical stance stands on firmer ground. Choice is not a mysterious third modality mediating between presence and law; it is the first-person registration of unobserved causality crossing the perceptual horizon into distinction, as both [The Other Coherence](../the-other-coherence/) and [The Geometry of Emergence](../the-geometry-of-emergence/) derive. Love, as openness, is consistency with the unbroken progression of the causal continuum, the refusal to arrest the living moving edge in dogmatic closure, authoritarian control, or static institutional trace. Enabling choice means keeping the perceptual horizon open so that the living center continues navigating reality through consequence-bearing feedback rather than surrendering its steering to closed models.
+Loosened from the triadic abstraction, this ethical stance stands on firmer ground. Choice is not a mysterious third modality mediating between presence and law; it is the live act of cutting at the moving edge—injecting a free variable that unfolds inward as felt choice and registers outward as quantum indeterminacy, as both [The Other Coherence](../the-other-coherence/) and [The Geometry of Emergence](../the-geometry-of-emergence/) derive. Love, as openness, is consistency with the unbroken progression of causal distinguishing, the refusal to arrest the living moving edge in dogmatic closure, authoritarian control, or static institutional trace. Enabling choice means keeping the perceptual horizon open so that the living center continues navigating reality through consequence-bearing feedback rather than freezing its steering onto closed models.
 
 ## 五、 越过三元 / 5. Beyond the Triad
 
@@ -140,6 +142,6 @@ Loosened from the triadic abstraction, this ethical stance stands on firmer grou
 
 Forrest Landry's *An Immanent Metaphysics* is a weighty intellectual achievement in the tradition of formal process philosophy. It sets Cartesian dualism aside, dismantles the illusion of the universe as a spectator's box, and restores first-person experience to the center of inquiry. Yet like every refined formalism, it remains a model compiled at the horizon. By requiring reality to obey an unchanging law of triplication, it mistakes the three directional views of the cut for the ground that lets the cut occur.
 
-从第一人称看，并不需要三个原初模态在无休止的轮转循环中相互作用，只需要因果区分那无因、不停息的活动。过去是已经划出的区分编成的沉积，未来是地平线之外等待着的、尚未计算的因果连续体，当下是做出切分的那条活的前沿。内在、全知与超越，是那一个移动的光圈投下的三重影子；源头是那条移动着的、活的前沿。
+从第一人称看，并不需要三个原初模态在无休止的轮转循环中相互作用，只需要因果区分那无因、不停息的活动。过去是已经划出的区分编成的沉积，未来是对照切分相伴而生、显为敞开潜能的未持握视野，当下是做出切分的那条活的前沿。内在、全知与超越，是那一个移动的光圈投下的三重影子；源头是那条移动着的、活的前沿。
 
-From the first person, there is no need for three primal modalities interacting in an endless rotary cycle, only the uncaused, unceasing activity of causal distinction. The past is the sediment compiled from distinctions already drawn, the future is the uncomputed causal continuum waiting beyond the horizon, and the present is the living edge where the cut is made. The Immanent, the Omniscient, and the Transcendent are the three shadows cast by that one moving aperture; the source is the living edge that moves.
+From the first person, there is no need for three primal modalities interacting in an endless rotary cycle, only the uncaused, unceasing activity of causal distinction. The past is the sediment compiled from distinctions already drawn, the future is the unheld horizon of open potential co-arising against the cut, and the present is the living edge where the cut is made. The Immanent, the Omniscient, and the Transcendent are the three shadows cast by that one moving aperture; the source is the living edge that moves.
