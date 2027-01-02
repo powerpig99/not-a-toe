@@ -89,7 +89,7 @@ Full title / subtitle / lead jobs, refinement workflow, and anti-repetition chec
 ## Optional Title Image
 
 Place a landscape cover at `assets/covers/<slug>.jpg` (or `.jpeg` / `.png` / `.webp`), matching the markdown filename without extension. 
-Default generator is local **Qwen-Image-2.1** (`python3 scripts/generate-cover.py <slug> --prompt "..."`), targeting ultra-wide **21:9** at **1344×576** (or 20:9 at **1280×576**). The build:
+Generate it per [`AGENTS.md`](../AGENTS.md) §2 (Cover Art) and the runtime adapter in [`docs/adapters/`](adapters/), targeting ultra-wide **21:9** at **1344×576** (or 20:9 at **1280×576**). The build:
 
 - serves it directly from `raw.githubusercontent.com` (`?v=<sha256_12>`, keeping `public/` text-only)
 - renders it above the essay title

@@ -26,7 +26,7 @@ One file per essay. Filename = **slug** = permalink path `/posts/<slug>/`. Edit 
 content/posts/<slug>.md          # essay source (this folder)
 content/book/<part>.md           # live book part placement (assigned to exactly one part, placed last)
 content/book/index-of-premises.md # Index of Premises entry additions/extensions
-assets/covers/<slug>.jpg         # default 21:9 / 1344×576 (or 20:9 / 1280×576) via Qwen-Image-2.1
+assets/covers/<slug>.jpg         # default 21:9 / 1344×576 (or 20:9 / 1280×576); generator per AGENTS.md §2 / docs/adapters/
 public/posts/<slug>/index.html   # site build output only (CI / local build.mjs)
 ```
 
@@ -221,7 +221,7 @@ Edges = relative `](../slug/)` links already in these files. Never hand-edit the
 Optional but usual for new essays.
 
 1. Read [`assets/covers/STYLES.md`](../../assets/covers/STYLES.md). **Do not default to still life / craft-table stills** (recent lag). Prefer a **new** style family; if unused styles run thin, **randomly reuse** a used family — never converge on one fixed look.
-2. Generate landscape cover art using the default local pipeline: `python3 scripts/generate-cover.py <slug> --prompt "..."` at ultra-wide **21:9** (`1344×576`) or **20:9** (`1280×576`). Strictly zero text or logos. Automatically saved to `assets/covers/<slug>.jpg`.
+2. Generate landscape cover art per [`AGENTS.md`](../../AGENTS.md) §2 (Cover Art) and the runtime adapter in [`docs/adapters/`](../../docs/adapters/) at ultra-wide **21:9** (`1344×576`) or **20:9** (`1280×576`). Strictly zero text or logos. Save it to `assets/covers/<slug>.jpg`.
 3. Update STYLES.md inventory and family tables.
 4. Build references `assets/covers/<slug>.jpg` via `raw.githubusercontent.com` (`?v=<sha256_12>`) for page `<img>`, index thumbnails, and `og:image` / X card without copying covers into `public/`.
 
@@ -322,7 +322,7 @@ curl -sI "https://raw.githubusercontent.com/powerpig99/not-a-toe/main/assets/cov
 2. [ ] Section headings name each cut — no generic slots (*What Remains*, *Conclusion*, *Summary*, …).
 3. [ ] Refine for mechanism language; fold any seed observation into the lead so the essay stands alone.
 4. [ ] Add relative cross-links as axis pointers; verify slugs exist (`node scripts/project-posts-graph.mjs` → `missing_targets` must stay 0).
-5. [ ] Cover: novel style per STYLES.md; **21:9** landscape (`1344×576`, Qwen-Image-2.1 MPS; 20:9 fallback); install; update STYLES.md.
+5. [ ] Cover: novel style per STYLES.md; **21:9** landscape (`1344×576`, generator per `AGENTS.md` §2 / `docs/adapters/`; 20:9 fallback); install; update STYLES.md.
 6. [ ] Neighbor reverse pointers **in the same ship** (two-way default). **Lattice consistency:** identify same-axis old claims that are now false, over-closed, or incomplete; nick or restore them in the old prose; regenerate posts graph.
 7. [ ] **Live Book Placement & Index of Premises:**
    - Append post to the `## 篇目 / Essays` list of exactly one part in `content/book/<part>.md` (placed last in written order).

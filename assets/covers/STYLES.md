@@ -1,17 +1,17 @@
 # Cover styles
 
-Living inventory for essay covers in this folder. Filename = essay slug (`content/posts/<slug>.md` → `assets/covers/<slug>.jpg`). Default generator is local **Qwen-Image-2.1** (`python3 scripts/generate-cover.py <slug> --prompt "..."`). Install as optimized progressive landscape ultra-wide **21:9** JPEG at **1344×576** (or 20:9 at **1280×576**, `width <= 1344`, `<= 350 KB` limit, target `<= 300 KB`, `quality <= 85`).
+Living inventory for essay covers in this folder. Filename = essay slug (`content/posts/<slug>.md` → `assets/covers/<slug>.jpg`). Generators follow [`AGENTS.md`](../../AGENTS.md) §2 (Cover Art) and the runtime adapter in [`docs/adapters/`](../../docs/adapters/). Install as optimized progressive landscape ultra-wide **21:9** JPEG at **1344×576** (or 20:9 at **1280×576**, `width <= 1344`, `<= 350 KB` limit, target `<= 300 KB`, `quality <= 85`).
 
 | Related | Path |
 |---------|------|
 | Post authoring | [`content/posts/README.md`](../../content/posts/README.md) |
-| Local generator script | [`scripts/generate-cover.py`](../../scripts/generate-cover.py) |
+| Backup local generator script | [`scripts/generate-cover.py`](../../scripts/generate-cover.py) |
 
 ## Principle
 
 **Styles are dynamically derived from content and novelty — NEVER fixed.**
 
-The generator (`Qwen-Image-2.1`) and aspect ratio (`21:9` at `1344×576`) define the shared technical pipeline. However, the **visual style, artistic medium, material tradition, and aesthetic rendering are strictly NEVER fixed**.
+The generator (per `AGENTS.md` §2 and `docs/adapters/`) and aspect ratio (`21:9` at `1344×576`) define the shared technical pipeline. However, the **visual style, artistic medium, material tradition, and aesthetic rendering are strictly NEVER fixed**.
 
 1. **Content-Driven Invention**: Each essay explores a distinct epistemological territory; its cover art must invent a corresponding physical/artistic tradition (e.g., Japanese woodblock, archival emulsion, Bauhaus constructivism, Persian miniature, interferometry plate, fresco scraping, stained glass, linocut, textile weave, etc.) that directly reflects that specific cut.
 2. **Novelty & Anti-Convergence**: Never settle into a single "house style" or repeat recent aesthetics (e.g. do not repeat Schlieren photography, glass prisms, or dark chalk). Variation across the entire corpus is the primary design mandate.
@@ -45,7 +45,7 @@ Cream-linen / museum craft-table documentary stills (brass prop + paper + cool s
 
 | Rule | Detail |
 |---|---|
-| Default Generator | Local **Qwen-Image-2.1** pipeline (`python3 scripts/generate-cover.py <slug> --prompt "..."`) in `bfloat16` via Apple Silicon MPS. Auto-routes through project virtual environment. |
+| Generator | Primary and backup generators per [`AGENTS.md`](../../AGENTS.md) §2 (Cover Art) and the runtime adapter in [`docs/adapters/`](../../docs/adapters/). |
 | Aspect | Default: ultra-wide **21:9** landscape (`1344×576`, exact 21:9 integer multiple of 32). Compatible with **20:9** (`1280×576`). |
 | Size | Default **1344×576** (21:9) or **1280×576** (20:9), `width <= 1344`; optimized progressive JPEG **`<= 350 KB`** hard limit (target `<= 300 KB`, `quality <= 85`, preventing GitHub Pages `syncing_files` timeouts). |
 | Text | Strictly none (no title, no logo, no legible captions/labels). |

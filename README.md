@@ -18,7 +18,7 @@ Guides (read these instead of re-deriving the workflow each time):
 1. Add essays in `content/posts/<slug>.md` (bilingual `# Title`, italic single-sentence subtitle, alternating paragraphs, zero lists).
 2. Live Book Placement: Assign to exactly one part in `content/book/<part>.md` (placed last in written order); add or extend substantive entries in `content/book/index-of-premises.md` (label from 8 families, bilingual premise sentences, `→` link).
 3. Filename is the post slug and permalink (`/posts/<slug>/`).
-4. Cover image: place `assets/covers/<slug>.jpg` — ultra-wide **21:9** landscape (`1344×576`, Qwen-Image-2.1 MPS; 20:9 `1280×576` fallback). Content-driven novel artistic style registered in [`assets/covers/STYLES.md`](assets/covers/STYLES.md).
+4. Cover image: place `assets/covers/<slug>.jpg` — ultra-wide **21:9** landscape (`1344×576`, generator per [`AGENTS.md`](AGENTS.md) §2 and [`docs/adapters/`](docs/adapters/); 20:9 `1280×576` fallback). Content-driven novel artistic style registered in [`assets/covers/STYLES.md`](assets/covers/STYLES.md).
 5. Use the drafting spec in [`docs/essay-format.md`](docs/essay-format.md) as **reference** for site scaffold. Full checklist + **refinement workflow** + **lattice consistency**: [`content/posts/README.md`](content/posts/README.md).
 6. Internal cross-links stay **relative** (`[title](../other-slug/)`).
 7. Preflight validation:
