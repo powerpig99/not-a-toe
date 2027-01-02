@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-01T23:16:21.169Z",
+    "generated_at": "2027-01-02T10:07:28.085Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -13,14 +13,14 @@
       "content/posts/a-living-external-cortex.md": "0620435e49dd",
       "content/posts/a-new-deeper-look-at-antifragility.md": "bd61a8f502f9",
       "content/posts/abstract-pain-and-living-hunger.md": "08ec8a4abd35",
-      "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md": "0071363088f1",
+      "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md": "edf9d6f328e8",
       "content/posts/abstraction-determination-and-the-three-structural-flaws-of-machine-learning.md": "e6816492ff03",
       "content/posts/accelerating-replacement-and-image-lag.md": "ffddbb8b1f3d",
       "content/posts/actual-infinity-born-inside-potential-infinity.md": "6f688ab99507",
       "content/posts/advocating-openness-of-others-is-a-desire-for-closure-of-the-self.md": "9fcbcaa01c67",
       "content/posts/agency-and-the-pattern.md": "e8089dae60f6",
       "content/posts/agency-compounding-and-the-argument-over-ai-feudalism.md": "cc683221eca4",
-      "content/posts/agency-contradiction-and-the-relocation-of-power.md": "1ae34ededae6",
+      "content/posts/agency-contradiction-and-the-relocation-of-power.md": "a29caeea9f6b",
       "content/posts/agency-does-not-arise.md": "0f348827844d",
       "content/posts/agency-relocated-into-the-formal-model.md": "fe7fa3b60e6b",
       "content/posts/agents_leia_ontological_clarity.md": "46817b178fff",
@@ -46,9 +46,9 @@
       "content/posts/causality-and-the-irreducible-prior.md": "e12362f8d886",
       "content/posts/causality-goes-one-way-and-closure-initiates-the-reversal.md": "2d6e1a626aee",
       "content/posts/causality-is-irreducible-the-physical-is-a-view-from-nowhere.md": "7808383577a9",
-      "content/posts/causality-stays-at-the-edge-that-steers.md": "40dba57c9224",
+      "content/posts/causality-stays-at-the-edge-that-steers.md": "955e6a561e92",
       "content/posts/cheng-gong-xue.md": "fe265e6d153f",
-      "content/posts/choice-itself-has-no-inherent-weight.md": "4ec095f6770d",
+      "content/posts/choice-itself-has-no-inherent-weight.md": "e73c6bb6cb39",
       "content/posts/chollet-intelligence-explosion-analysis.md": "cadf65c43fd5",
       "content/posts/clarity-isnt-a-state-you-arrive-at.md": "b5401837e993",
       "content/posts/claudes-constitution-analysis.md": "699d25849ed7",
@@ -188,7 +188,7 @@
       "content/posts/not-a-toe-rewrite.md": "57043c166b2d",
       "content/posts/not-predicting-is-predicting-without-awareness.md": "dfeec5ee33c1",
       "content/posts/objects-are-stabilized-relationships.md": "0b3998812464",
-      "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "8fc5e53baab7",
+      "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md": "d5f0ca735452",
       "content/posts/observation-lag-and-the-inversion-of-optionality.md": "260873cc62a0",
       "content/posts/observing-is-the-cut.md": "a5a658eb0b0d",
       "content/posts/on-closed-systems-open-minds-and-the-limits-of-proof.md": "5f48ffee97fc",
@@ -203,7 +203,7 @@
       "content/posts/openness-is-consistency.md": "ef8cf9004ad6",
       "content/posts/order-surplus-and-the-moral-intercept.md": "4e3710a5249b",
       "content/posts/overfitting-as-the-follower-mode.md": "775fad0ee9d3",
-      "content/posts/ownership-and-self-worthiness.md": "3ad150588b40",
+      "content/posts/ownership-and-self-worthiness.md": "3c06ae97f982",
       "content/posts/ownership-cost-freezes-lagged-averages-as-vehicle-property.md": "75a4f4b296e2",
       "content/posts/payoff-as-precondition-and-the-reversal-of-causal-direction.md": "e07053bebe8b",
       "content/posts/perception-perspective-refined.md": "ea1ae6a3aa20",
@@ -275,7 +275,7 @@
       "content/posts/the-boundary-crossing-of-choice.md": "99adf69c0fdf",
       "content/posts/the-boundary-of-bitcoin-as-a-value-storage-fairytale.md": "085e3163a98b",
       "content/posts/the-boundary-of-deterministic-self-explanation-and-open-potentiality.md": "a0ae36efeb7f",
-      "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "91eb49ab18cf",
+      "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "3dc89db825ea",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "41f737df2170",
       "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
       "content/posts/the-brain-does-not-backprop.md": "e1886dd17252",
@@ -336,7 +336,7 @@
       "content/posts/the-frame-that-conceals-improvement.md": "26472ecedd95",
       "content/posts/the-free-mind-is-displaced-by-what-claims-to-protect-it.md": "3de5c6b1311f",
       "content/posts/the-free-variable-and-the-retrospective-illusion-of-power.md": "bf8da2e6415d",
-      "content/posts/the-freedom-of-will-to-deny-itself.md": "4af7cb2bea97",
+      "content/posts/the-freedom-of-will-to-deny-itself.md": "be706898f7d8",
       "content/posts/the-frictionless-digital-residue-and-the-cost-of-physical-re-correspondence.md": "4b3bad1d2784",
       "content/posts/the-frontier-lifts-the-floor.md": "95803e670df6",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
@@ -345,7 +345,7 @@
       "content/posts/the-generative-contradiction.md": "e53ea7486fbb",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "5428ddd808aa",
       "content/posts/the-generative-topology-of-free-variables.md": "d5456312db59",
-      "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md": "5dd6c762a993",
+      "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md": "86b75eb1826e",
       "content/posts/the-geometry-of-emergence.md": "214dc705eecb",
       "content/posts/the-geometry-of-mind.md": "cc89e49c21e8",
       "content/posts/the-geometry-of-success.md": "e2c4370a561c",
@@ -388,7 +388,7 @@
       "content/posts/the-local-shield-and-the-residual-lag.md": "b33c687e8d6e",
       "content/posts/the-local-trap-of-technological-change.md": "f3a5b6b94b3c",
       "content/posts/the-logical-incompatibility-of-the-appearance-of-protection-and-competitiveness.md": "7f5fbe6fa6ec",
-      "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "314147b93ff0",
+      "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md": "8516dbdc1957",
       "content/posts/the-loop-accelerates.md": "e148a32baf20",
       "content/posts/the-loop-that-cant-see-itself.md": "929bf76942a2",
       "content/posts/the-maintenance-paradox.md": "5d35180e97b9",
@@ -413,16 +413,16 @@
       "content/posts/the-non-definitive-definition-of-intelligence.md": "4d443f53f43a",
       "content/posts/the-npc-impression-is-structural.md": "b8d67e4cf1a3",
       "content/posts/the-observational-cut-in-ai-debates.md": "a7258e5d6d4f",
-      "content/posts/the-only-coherent-uncaused-effect.md": "a90f669764e7",
+      "content/posts/the-only-coherent-uncaused-effect.md": "0a0ebd079ba7",
       "content/posts/the-opacity-of-production-and-the-weight-of-consumption.md": "6af02d522f01",
-      "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "801dfa9668cb",
-      "content/posts/the-open-question-is-determinisms-demand.md": "14645bffb4f6",
+      "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md": "d541ecdf7b5f",
+      "content/posts/the-open-question-is-determinisms-demand.md": "225bcf2ff0b6",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "d4730109cf0c",
       "content/posts/the-orthogonal-refusal.md": "89aa32be3b9b",
       "content/posts/the-other-coherence.md": "8dac9149aa79",
       "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "1d3ca1ea61d8",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "6767dfb2314d",
-      "content/posts/the-path-drawn-one-step-at-a-time.md": "ce160b066750",
+      "content/posts/the-path-drawn-one-step-at-a-time.md": "6befae2b2fd4",
       "content/posts/the-perceiver-and-the-trace.md": "208c8410bb70",
       "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md": "a069872d91c4",
       "content/posts/the-power-law-of-surrendered-agency.md": "678826e3dcf3",
@@ -469,7 +469,7 @@
       "content/posts/the-sovereign-blinding.md": "336c79e81b6c",
       "content/posts/the-strategy-that-wasnt.md": "c3c26d5fdf7b",
       "content/posts/the-strongest-belief-of-the-mind.md": "1746ed06963e",
-      "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "6986ec5da2f8",
+      "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md": "f8de66ab2d5a",
       "content/posts/the-summary-first-reversal-and-the-command-of-yields.md": "f2bad2d98152",
       "content/posts/the-surface-beneath.md": "8fa40ac19865",
       "content/posts/the-surface-that-registers.md": "7aa0aebe50d0",
@@ -500,7 +500,7 @@
       "content/posts/time-is-causality-not-a-dimension.md": "2376309bd90d",
       "content/posts/token-efficiency-emulation-and-the-unclosable-gap.md": "8ed924112d62",
       "content/posts/tokens-and-the-observational-boundary.md": "fc0f388d0495",
-      "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "e8ce48b91713",
+      "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md": "4d4ce71ba159",
       "content/posts/tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui.md": "162913f0d13b",
       "content/posts/transaction-media-and-language-as-boundaries.md": "eba52fe28347",
       "content/posts/treating-present-finiteness-as-closure-while-treating-resources-as-infinite.md": "1da8331244d8",
@@ -567,10 +567,10 @@
     },
     "stats": {
       "posts": 531,
-      "edges": 17356,
-      "unique_directed": 8547,
+      "edges": 17386,
+      "unique_directed": 8562,
       "missing_targets": 0,
-      "one_way": 2211,
+      "one_way": 2200,
       "isolated": 0,
       "posts_with_outbound": 531,
       "book_pages": 25,
@@ -683,7 +683,7 @@
     },
     {
       "slug": "ownership-and-self-worthiness",
-      "out_degree": 58
+      "out_degree": 59
     },
     {
       "slug": "the-model-never-becomes-a-second-edge",
@@ -698,11 +698,11 @@
       "out_degree": 45
     },
     {
-      "slug": "a-creation-cannot-replace-its-source",
-      "out_degree": 42
+      "slug": "causality-stays-at-the-edge-that-steers",
+      "out_degree": 43
     },
     {
-      "slug": "causality-stays-at-the-edge-that-steers",
+      "slug": "a-creation-cannot-replace-its-source",
       "out_degree": 42
     },
     {
@@ -873,11 +873,12 @@
       "slug": "abstraction-boundaries-and-the-moving-edge-of-reality",
       "path": "content/posts/abstraction-boundaries-and-the-moving-edge-of-reality.md",
       "title": "抽象、边界与现实的移动边缘 / Abstraction Boundaries and the Moving Edge of Reality",
-      "hash": "0071363088f1",
+      "hash": "edf9d6f328e8",
       "in_degree": 27,
-      "out_degree": 27,
+      "out_degree": 28,
       "links_out": [
         "the-path-drawn-one-step-at-a-time",
+        "the-mind-as-a-moving-edge",
         "lossless-knowledge-of-an-open-field-is-incoherent",
         "precision-and-resolution",
         "selection-contradiction-and-open-reality",
@@ -1107,9 +1108,9 @@
       "slug": "agency-contradiction-and-the-relocation-of-power",
       "path": "content/posts/agency-contradiction-and-the-relocation-of-power.md",
       "title": "能动性、矛盾与权力的移置 / Agency, Contradiction, and the Relocation of Power",
-      "hash": "1ae34ededae6",
+      "hash": "a29caeea9f6b",
       "in_degree": 34,
-      "out_degree": 25,
+      "out_degree": 26,
       "links_out": [
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
         "the-look-of-constraint-is-not-the-loss-of-freedom",
@@ -1119,6 +1120,7 @@
         "the-fixed-image-of-transcendence",
         "the-form-of-enlightenment-and-the-inversion-of-gates",
         "how-to-fix-your-whole-life-in-one-split-second",
+        "the-mind-as-a-moving-edge",
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "the-loop-that-cant-see-itself",
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
@@ -1850,9 +1852,9 @@
       "slug": "causality-stays-at-the-edge-that-steers",
       "path": "content/posts/causality-stays-at-the-edge-that-steers.md",
       "title": "因果停留在掌舵的边缘 / Causality Stays at the Edge That Steers",
-      "hash": "40dba57c9224",
+      "hash": "955e6a561e92",
       "in_degree": 48,
-      "out_degree": 42,
+      "out_degree": 43,
       "links_out": [
         "what-always-listens-cannot-originate",
         "the-homework-exam-inversion-registers-substitution",
@@ -1884,6 +1886,7 @@
         "not-a-theory-of-everything",
         "the-reversal-of-verification",
         "the-returning-signal-and-its-claim",
+        "the-mind-as-a-moving-edge",
         "exceptionality-perception-and-the-self-limiting-field-of-problems",
         "individual-choices-as-the-only-causal-levers",
         "residual-control-recedes-to-the-edge",
@@ -1937,9 +1940,9 @@
       "slug": "choice-itself-has-no-inherent-weight",
       "path": "content/posts/choice-itself-has-no-inherent-weight.md",
       "title": "抉择本身并不沉重 / Choice Itself Has No Inherent Weight",
-      "hash": "4ec095f6770d",
+      "hash": "e73c6bb6cb39",
       "in_degree": 13,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-delegation-of-the-task-and-the-inalienability-of-consequences",
         "beyond-the-projection",
@@ -1952,6 +1955,7 @@
         "the-receptionist-parable-and-the-causal-inversion-of-absence",
         "the-summary-first-reversal-and-the-command-of-yields",
         "one-cannot-escape-ones-own-mind",
+        "the-mind-as-a-moving-edge",
         "all-that-can-be-spoken-is-the-product-of-the-unspeakable",
         "the-boundary-of-perception-and-the-infinity-of-understanding",
         "the-cartesian-overstep-and-the-frenzy-of-creation"
@@ -5910,9 +5914,9 @@
       "slug": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "path": "content/posts/observation-distinguishing-activity-and-the-open-ground-of-mind.md",
       "title": "观察、区分活动与心智的开放地基 / Observation, Distinguishing Activity, and the Open Ground of Mind",
-      "hash": "8fc5e53baab7",
+      "hash": "d5f0ca735452",
       "in_degree": 24,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "consciousness-never-appears-as-data-among-data",
@@ -5932,6 +5936,7 @@
         "the-boundary-of-deterministic-self-explanation-and-open-potentiality",
         "only-if-it-is-not-kept-empty",
         "differentiation-and-the-appearance-of-negation",
+        "the-mind-as-a-moving-edge",
         "clarity-isnt-a-state-you-arrive-at"
       ]
     },
@@ -6383,9 +6388,9 @@
       "slug": "ownership-and-self-worthiness",
       "path": "content/posts/ownership-and-self-worthiness.md",
       "title": "自我价值感与所有权 / Ownership and Self-Worthiness",
-      "hash": "3ad150588b40",
+      "hash": "3c06ae97f982",
       "in_degree": 67,
-      "out_degree": 58,
+      "out_degree": 59,
       "links_out": [
         "the-meaning-of-life-is-in-the-drafting",
         "when-need-stops-being-the-measure",
@@ -6417,6 +6422,7 @@
         "the-generative-topology-of-free-variables",
         "the-only-coherent-uncaused-effect",
         "agency-contradiction-and-the-relocation-of-power",
+        "the-mind-as-a-moving-edge",
         "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
         "empowerment-establishes-the-centralization-of-power",
         "liberation-rhetoric-begins-by-defining-captivity",
@@ -8564,7 +8570,7 @@
       "slug": "the-boundary-of-perception-and-the-infinity-of-understanding",
       "path": "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md",
       "title": "感知的界限与理解的无限 / The Boundary of Perception and the Infinity of Understanding",
-      "hash": "91eb49ab18cf",
+      "hash": "3dc89db825ea",
       "in_degree": 13,
       "out_degree": 15,
       "links_out": [
@@ -10175,9 +10181,9 @@
       "slug": "the-freedom-of-will-to-deny-itself",
       "path": "content/posts/the-freedom-of-will-to-deny-itself.md",
       "title": "自由意志的自否自由 / The Freedom of Will to Deny Itself",
-      "hash": "4af7cb2bea97",
+      "hash": "be706898f7d8",
       "in_degree": 19,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-closed-loop-of-representation",
         "first-person-priority-and-inseparable-causality",
@@ -10187,6 +10193,7 @@
         "the-grammar-of-finding-and-the-fading-observer",
         "the-bank-shot-and-the-magic-trick",
         "your-codebase-is-memory",
+        "the-mind-as-a-moving-edge",
         "the-open-question-is-determinisms-demand",
         "the-boundary-crossing-of-choice",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -10429,11 +10436,12 @@
       "slug": "the-geometry-of-coexistence-and-the-dual-cut",
       "path": "content/posts/the-geometry-of-coexistence-and-the-dual-cut.md",
       "title": "共存的几何学 / The Geometry of Coexistence",
-      "hash": "5dd6c762a993",
+      "hash": "86b75eb1826e",
       "in_degree": 3,
-      "out_degree": 6,
+      "out_degree": 7,
       "links_out": [
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
+        "the-mind-as-a-moving-edge",
         "the-cut-moves-but-never-vanishes",
         "your-codebase-is-memory",
         "when-electrons-think",
@@ -11510,9 +11518,9 @@
       "slug": "the-look-of-constraint-is-not-the-loss-of-freedom",
       "path": "content/posts/the-look-of-constraint-is-not-the-loss-of-freedom.md",
       "title": "约束的样子不是自由的失去 / The Look of Constraint Is Not the Loss of Freedom",
-      "hash": "314147b93ff0",
+      "hash": "8516dbdc1957",
       "in_degree": 8,
-      "out_degree": 7,
+      "out_degree": 8,
       "links_out": [
         "the-bank-shot-and-the-magic-trick",
         "closed-framing-and-the-reduction-of-optionality",
@@ -11520,7 +11528,8 @@
         "the-average-is-residue-not-the-engine",
         "the-fallacy-of-post-success-parenting",
         "the-substrate-of-constraint-and-the-self-denial-of-freedom",
-        "your-codebase-is-memory"
+        "your-codebase-is-memory",
+        "the-mind-as-a-moving-edge"
       ]
     },
     {
@@ -11703,7 +11712,7 @@
       "path": "content/posts/the-mind-as-a-moving-edge.md",
       "title": "心智即移动的前沿 / The Mind as a Moving Edge",
       "hash": "4eedaddc696e",
-      "in_degree": 0,
+      "in_degree": 15,
       "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -12191,9 +12200,9 @@
       "slug": "the-only-coherent-uncaused-effect",
       "path": "content/posts/the-only-coherent-uncaused-effect.md",
       "title": "唯一自洽的无因之果 / The Only Coherent Uncaused Effect",
-      "hash": "a90f669764e7",
+      "hash": "0a0ebd079ba7",
       "in_degree": 15,
-      "out_degree": 14,
+      "out_degree": 15,
       "links_out": [
         "the-generative-mechanics-of-value-money-and-wealth",
         "the-arithmetic-of-the-register",
@@ -12207,6 +12216,7 @@
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "the-boundary-of-the-frame",
         "individual-choices-as-the-only-causal-levers",
+        "the-mind-as-a-moving-edge",
         "your-codebase-is-memory",
         "ownership-and-self-worthiness"
       ]
@@ -12245,9 +12255,9 @@
       "slug": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
       "path": "content/posts/the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy.md",
       "title": "非决定论的开放边界与可观察决定性的选择跃迁 / The Open Boundary of Indeterminism and the Choice Leap into Observable Determinacy",
-      "hash": "801dfa9668cb",
+      "hash": "d541ecdf7b5f",
       "in_degree": 14,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
@@ -12259,6 +12269,7 @@
         "the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation",
         "the-boundary-crossing-of-choice",
         "observing-is-the-cut",
+        "the-mind-as-a-moving-edge",
         "production-consumption-and-the-minds-distinction",
         "the-velocity-of-visibility",
         "the-generative-mechanics-of-value-money-and-wealth",
@@ -12273,14 +12284,15 @@
       "slug": "the-open-question-is-determinisms-demand",
       "path": "content/posts/the-open-question-is-determinisms-demand.md",
       "title": "悬而未决是决定论的索求 / The Open Question Is Determinism's Demand",
-      "hash": "14645bffb4f6",
+      "hash": "225bcf2ff0b6",
       "in_degree": 10,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "agency-does-not-arise",
         "the-model-never-becomes-a-second-edge",
         "the-freedom-of-will-to-deny-itself",
         "fixed-by-nothing",
+        "the-mind-as-a-moving-edge",
         "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -12429,9 +12441,9 @@
       "slug": "the-path-drawn-one-step-at-a-time",
       "path": "content/posts/the-path-drawn-one-step-at-a-time.md",
       "title": "一步一步绘制出的路径 / The Path Drawn One Step at a Time",
-      "hash": "ce160b066750",
+      "hash": "6befae2b2fd4",
       "in_degree": 29,
-      "out_degree": 28,
+      "out_degree": 29,
       "links_out": [
         "closed-reality-in-the-pursuit-of-serendipity",
         "production-consumption-and-the-minds-distinction",
@@ -12450,6 +12462,7 @@
         "beyond-the-projection",
         "the-non-definitive-definition-of-intelligence",
         "whatever-is-one-prompt-away",
+        "the-mind-as-a-moving-edge",
         "pessimism-is-the-shadow-of-optimism",
         "qian-yin-hou-guo",
         "first-person-priority-and-inseparable-causality",
@@ -13807,13 +13820,14 @@
       "slug": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
       "path": "content/posts/the-substrate-of-constraint-and-the-self-denial-of-freedom.md",
       "title": "约束基底与自由自否 / The Substrate of Constraint and the Self-Denial of Freedom",
-      "hash": "6986ec5da2f8",
+      "hash": "f8de66ab2d5a",
       "in_degree": 11,
-      "out_degree": 9,
+      "out_degree": 10,
       "links_out": [
         "the-look-of-constraint-is-not-the-loss-of-freedom",
         "you-tiao-jian-de-zi-you",
         "freedom-as-ground",
+        "the-mind-as-a-moving-edge",
         "agency-contradiction-and-the-relocation-of-power",
         "the-freedom-of-will-to-deny-itself",
         "observation-distinguishing-activity-and-the-open-ground-of-mind",
@@ -14568,9 +14582,9 @@
       "slug": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
       "path": "content/posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian.md",
       "title": "投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality",
-      "hash": "e8ce48b91713",
+      "hash": "4d4ce71ba159",
       "in_degree": 11,
-      "out_degree": 12,
+      "out_degree": 13,
       "links_out": [
         "what-information-is",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
@@ -14583,7 +14597,8 @@
         "ge-wu-zhi-zhi-yu-xin-xi-fu-za-du-de-ben-zhi",
         "yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo",
         "individual-choices-as-the-only-causal-levers",
-        "your-codebase-is-memory"
+        "your-codebase-is-memory",
+        "the-mind-as-a-moving-edge"
       ]
     },
     {
@@ -16610,9 +16625,21 @@
     },
     {
       "from": "abstraction-boundaries-and-the-moving-edge-of-reality",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "abstraction-boundaries-and-the-moving-edge-of-reality",
       "to": "the-path-drawn-one-step-at-a-time",
       "rel": "points_to",
       "label": "The Path Drawn One Step at a Time"
+    },
+    {
+      "from": "abstraction-boundaries-and-the-moving-edge-of-reality",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "abstraction-boundaries-and-the-moving-edge-of-reality",
@@ -18506,6 +18533,12 @@
     },
     {
       "from": "agency-contradiction-and-the-relocation-of-power",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "agency-contradiction-and-the-relocation-of-power",
       "to": "the-fixed-image-of-transcendence",
       "rel": "points_to",
       "label": "The Fixed Image of Transcendence"
@@ -18521,6 +18554,12 @@
       "to": "how-to-fix-your-whole-life-in-one-split-second",
       "rel": "points_to",
       "label": "How to Fix Your Whole Life in One Split Second"
+    },
+    {
+      "from": "agency-contradiction-and-the-relocation-of-power",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "agency-contradiction-and-the-relocation-of-power",
@@ -23840,6 +23879,12 @@
     },
     {
       "from": "causality-stays-at-the-edge-that-steers",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "causality-stays-at-the-edge-that-steers",
       "to": "exceptionality-perception-and-the-self-limiting-field-of-problems",
       "rel": "points_to",
       "label": "卓异、感知与自我设限的问题场域"
@@ -23849,6 +23894,12 @@
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
+    },
+    {
+      "from": "causality-stays-at-the-edge-that-steers",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "causality-stays-at-the-edge-that-steers",
@@ -24362,9 +24413,21 @@
     },
     {
       "from": "choice-itself-has-no-inherent-weight",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "choice-itself-has-no-inherent-weight",
       "to": "one-cannot-escape-ones-own-mind",
       "rel": "points_to",
       "label": "One Cannot Escape One's Own Mind"
+    },
+    {
+      "from": "choice-itself-has-no-inherent-weight",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "choice-itself-has-no-inherent-weight",
@@ -52280,6 +52343,18 @@
     },
     {
       "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
+    },
+    {
+      "from": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "to": "clarity-isnt-a-state-you-arrive-at",
       "rel": "points_to",
       "label": "清晰不是抵达的终点，而是运动本身"
@@ -55970,6 +56045,12 @@
     },
     {
       "from": "ownership-and-self-worthiness",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "ownership-and-self-worthiness",
       "to": "zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin",
       "rel": "points_to",
       "label": "自尊的刚性外壳与隐性外部归因"
@@ -55979,6 +56060,12 @@
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "ownership-and-self-worthiness",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "ownership-and-self-worthiness",
@@ -81776,9 +81863,21 @@
     },
     {
       "from": "the-freedom-of-will-to-deny-itself",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-freedom-of-will-to-deny-itself",
       "to": "the-open-question-is-determinisms-demand",
       "rel": "points_to",
       "label": "悬而未决是决定论的索求"
+    },
+    {
+      "from": "the-freedom-of-will-to-deny-itself",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-freedom-of-will-to-deny-itself",
@@ -83480,9 +83579,21 @@
     },
     {
       "from": "the-geometry-of-coexistence-and-the-dual-cut",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-geometry-of-coexistence-and-the-dual-cut",
       "to": "the-cut-moves-but-never-vanishes",
       "rel": "points_to",
       "label": "割点可移不可除"
+    },
+    {
+      "from": "the-geometry-of-coexistence-and-the-dual-cut",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-geometry-of-coexistence-and-the-dual-cut",
@@ -90542,9 +90653,21 @@
     },
     {
       "from": "the-look-of-constraint-is-not-the-loss-of-freedom",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-look-of-constraint-is-not-the-loss-of-freedom",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "the-look-of-constraint-is-not-the-loss-of-freedom",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-loop-accelerates",
@@ -95264,9 +95387,21 @@
     },
     {
       "from": "the-only-coherent-uncaused-effect",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-only-coherent-uncaused-effect",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "你的代码库即是记忆"
+    },
+    {
+      "from": "the-only-coherent-uncaused-effect",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-only-coherent-uncaused-effect",
@@ -95594,9 +95729,21 @@
     },
     {
       "from": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
       "to": "observing-is-the-cut",
       "rel": "points_to",
       "label": "Observing Is the Cut, Organizational Gravity, and Quantum Residual"
+    },
+    {
+      "from": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-open-boundary-of-indeterminism-and-the-choice-leap-into-observable-determinacy",
@@ -95717,6 +95864,18 @@
       "to": "fixed-by-nothing",
       "rel": "points_to",
       "label": "Fixed by Nothing"
+    },
+    {
+      "from": "the-open-question-is-determinisms-demand",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-open-question-is-determinisms-demand",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-open-question-is-determinisms-demand",
@@ -96884,6 +97043,12 @@
     },
     {
       "from": "the-path-drawn-one-step-at-a-time",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-path-drawn-one-step-at-a-time",
       "to": "pessimism-is-the-shadow-of-optimism",
       "rel": "points_to",
       "label": "悲观是乐观的阴影"
@@ -96893,6 +97058,12 @@
       "to": "qian-yin-hou-guo",
       "rel": "points_to",
       "label": "前因，后果"
+    },
+    {
+      "from": "the-path-drawn-one-step-at-a-time",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-path-drawn-one-step-at-a-time",
@@ -106736,6 +106907,18 @@
     },
     {
       "from": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
+    },
+    {
+      "from": "the-substrate-of-constraint-and-the-self-denial-of-freedom",
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "能动性、矛盾与权力的移置"
@@ -112262,9 +112445,21 @@
     },
     {
       "from": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "tou-zi-jue-ce-de-yin-guo-yu-zhen-zi-fu-ying-kui",

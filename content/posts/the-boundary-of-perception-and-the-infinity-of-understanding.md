@@ -88,7 +88,7 @@ The long temptation of metaphysics is to cross the boundary of knowing and seize
 flowchart TD
     subgraph S_Point["指向这个动作与它的两面"]
         direction TB
-        Point["指向：不可约的原初动作，在未分的场里分出前景与背景"]
+        Point["指向：不可约的动作，同时生成前景与背景"]
         Inward["向内：第一人称的视域，此处与当下"]
         Outward["向外：因果的继起，不可逆的痕迹"]
         Coin["同一枚硬币的两面"]
@@ -113,7 +113,7 @@ Pointing is one indivisible act that shows on two faces: taken inwardly it is th
 flowchart TD
     subgraph S_Point["The Act of Pointing and Its Two Faces"]
         direction TB
-        Point["Pointing: an irreducible first act that divides figure from ground in an undivided field"]
+        Point["Pointing: an irreducible act that generates figure and ground at once"]
         Inward["Inward: the first-person horizon, here and now"]
         Outward["Outward: the succession of causality, irreversible traces"]
         Coin["Two sides of one coin"]

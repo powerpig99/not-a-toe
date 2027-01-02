@@ -134,7 +134,7 @@ Compatibilism has its use. People use it to coordinate their actions with one an
 
 Its boundary lies in the word "fixed." To ask of a choice "whether it is fixed" is to ask about it as a thing already finished, to set it among its prior conditions, and to suppose a gaze that could take in those conditions whole at once. This is the antecedent no one can satisfy that [Fixed by Nothing](../fixed-by-nothing/) arrived at: there, the neutrality of "both readings equally underdetermined" stood on a completed total state; here, the same structure appears at the act of choice. What the trace arrived at is choosing itself, the open origin, and to ask further whether a choice is "really" fixed is to require that a fixedness be there in advance for it to have or to lack. It only stays unsettled if determinism is demanded. Asserting that it is unsettled slips the hidden deterministic premise back in.
 
-中立的回答是：抉择与被决定不相容，这是一项额外的主张，还需要论证。可是引入一项可供争辩的额外主张，本身就是抉择的又一个实例，而不是对抉择不可化约性的反驳。这个回答还坚持两种读法的差别不止于措辞，差在“哪一种事态成立”；这又一次假定有一份事态已经完成、摆在那里等着成立。
+中立的回答是：抉择与被决定不相容，这是一项额外的主张，还需要论证。可是引入一项可供争辩的额外主张，本身就是抉择的又一个实例，而不是对抉择不可化约性的反驳。这个回答还坚持两种读法的差别不止于措辞，差在“哪一种事态成立”；这又一次假定有一份事态已经完成、摆在那里等着成立。[心智即移动的前沿](../the-mind-as-a-moving-edge/)放下了这同一种无处之见，也就是把抉择与必然当作对称对手来权衡的视角，并将决定论定位为一种后视镜读法，读的是移动前沿留在身后的稳定痕迹。
 
 ```mermaid
 flowchart TD
@@ -161,7 +161,7 @@ flowchart TD
     style Use fill:#0d1117,stroke:#d29922,stroke-width:1px,color:#f0f6fc
 ```
 
-The neutral reply is that the incompatibility of choice and determination is an additional claim, one that still has to be argued. But introducing an additional claim that can be argued is one more instance of choosing, not a refutation of its irreducibility. The reply also insists that the difference between the two readings is more than verbal, a difference in "which state of affairs obtains"; this again supposes a state of affairs already finished and standing there to obtain.
+The neutral reply is that the incompatibility of choice and determination is an additional claim, one that still has to be argued. But introducing an additional claim that can be argued is one more instance of choosing, not a refutation of its irreducibility. The reply also insists that the difference between the two readings is more than verbal, a difference in "which state of affairs obtains"; this again supposes a state of affairs already finished and standing there to obtain. [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) drops this same view from nowhere weighing choice and necessity as symmetrical rivals, locating determinism as a rear-view reading of stabilized traces left behind by the moving edge.
 
 ```mermaid
 flowchart TD

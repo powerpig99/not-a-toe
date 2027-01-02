@@ -102,9 +102,9 @@ flowchart TD
 
 Microscopic indeterminacy and first-person free choice are two sides of one coin of causality, and with this seen the two-sided picture of a cut holds together. [The Two-Sided Nature of Sovereign Choice and the Objectification of Observation](../the-two-sided-nature-of-sovereign-choice-and-the-objectification-of-observation/) has followed this coin from its inner and its outer side.
 
-认知的原初动作，是心智在未分的场里划下一道切分，[割点可移不可除](../the-cut-moves-but-never-vanishes/)说明这道切分可以移动而不会消失。切分先雕出局域的正像 A：为在自己生成的全景地图里导航，心智把自己的抉择投影为一个局域的自我形象。同一瞬间生成负像 A^⟂：正像的轮廓被剪出时，感知画布上余下的广阔背景，外部的宇宙、物理规律与他者，成了自身在自身之内留下的负像。
+认知的原初动作，是心智划下一道切分，同时生成两面，而非切开先在的背景；[心智即移动的前沿](../the-mind-as-a-moving-edge/)追溯了这一点，[割点可移不可除](../the-cut-moves-but-never-vanishes/)说明这道切分可以移动而不会消失。切分在一面持握住局域的正像 A：为在自己生成的全景地图里导航，心智把自己的抉择投影为一个局域的自我形象。在另一面，负像 A^⟂ 在同一道切分里与之相伴而生：外部的宇宙、物理规律与他者对照这道轮廓显现为未持握的视野，是心智自身感知之内自我的负像。
 
-The original act of cognition is a Mind drawing a cut in an undivided field, and [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) shows that this cut can be moved and does not disappear. The cut first carves a local positive image A: in order to navigate within the panoramic map it has generated, a Mind projects its own choice as a local self-image. In the same instant the negative image A^⟂ is generated: when the outline of the positive image is cut out, the wide background left on the canvas of perception, the outer cosmos, physical law and others, becomes the negative image of the self left within the self.
+The original act of cognition is a Mind drawing a cut that generates both sides at once rather than slicing a pre-existing backdrop, as [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) traces, and [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) shows that this cut can be moved and does not disappear. On one side, the cut holds a local positive image A: to navigate within the panoramic map it generates, a Mind projects its own choice as a local self-image. On the other side, arising together with it in the same cut, is the negative image A^⟂: the outer cosmos, physical law and others appearing as the unheld horizon against that contour, the negative image of the self within the Mind's own perception.
 
 正像的抉择与负像的不确定场，同属一个感知的基质。正面不否定反面，反面不夺走正面的立足点；两者的共存不是妥协，是硬币得以成立的几何前提。切分的边界 ∂A = ∂A^⟂ 同时带着两面的全部信息。
 
@@ -112,9 +112,9 @@ The original act of cognition is a Mind drawing a cut in an undivided field, and
 flowchart TD
     subgraph S_Image["切分的正像与负像"]
         direction TB
-        Cut["切分：在未分的场里划下"]
+        Cut["切分：同时生成两面"]
         Pos["正像：抉择投影出的局域自我形象"]
-        Neg["负像：余下的背景，宇宙、规律与他者"]
+        Neg["负像：相伴而生的未持握视野，宇宙、规律与他者"]
         Edge["同一条边界带着两面的全部信息"]
         Cut --> Pos
         Cut --> Neg
@@ -134,9 +134,9 @@ The choice of the positive image and the field of indeterminacy of the negative 
 flowchart TD
     subgraph S_Image["The Positive and Negative Image of a Cut"]
         direction TB
-        Cut["The cut: drawn in an undivided field"]
+        Cut["The cut: generates both sides at once"]
         Pos["The positive image: a local self-image projected by choice"]
-        Neg["The negative image: the remaining background, cosmos, law and others"]
+        Neg["The negative image: the unheld horizon arising with it, cosmos, law and others"]
         Edge["One boundary carries the full information of both sides"]
         Cut --> Pos
         Cut --> Neg

@@ -176,9 +176,9 @@ flowchart TD
 
 ## 五、 未被穷尽之地基内的严格因果 / 5. Strict Causality Within an Unexhausted Ground
 
-解释之所以保持开放，是因为作为其地基的活动本身是开放的。既不需要援引任何进一步的原则来保障因果次序，也不需要借此确保可能性的余地。二者皆属于这一永不止息地运动的活动自身。
+解释之所以保持开放，是因为作为其地基的活动本身是开放的。既不需要援引任何进一步的原则来保障因果次序，也不需要借此确保可能性的余地。二者皆属于这一永不止息地运动的活动自身——正如[心智即移动的前沿](../the-mind-as-a-moving-edge/)所追溯的，它同时划出惯性因果轨迹与未持握的敞开。
 
-The account remains open because the activity that is its ground is open. No further principle is invoked to secure either the causal order or the room for possibility. Both belong to the forever-moving activity itself.
+The account remains open because the activity that is its ground is open. No further principle is invoked to secure either the causal order or the room for possibility. Both belong to the forever-moving activity itself, which draws an inertial causal trail and unheld openness together as traced in [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/).
 
 那显现为解释难题的，正是活动自身的自我否定运动越出自身那一步、被持守为穷尽一切；而消解这一难题的，则是认出这一运动并未穷尽活动本身。一旦承认这一无因地基，整条关系便保持严格的因果性，而这一承认亦让地基保持开放，延续着[清晰不是抵达的终点，而是运动本身](../clarity-isnt-a-state-you-arrive-at/)所追溯的活生生的运动。在这一开放性之中，每一次进一步的阐发都依然可能，而在那早已运作着的活动之外，没有任何额外之物是必需的。
 
