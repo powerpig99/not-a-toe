@@ -12,13 +12,13 @@ Within a third-person model, chasing causes downward through layer after layer o
 
 ## 一、 量子的地平线 / 1. The Quantum Horizon
 
-因果的回溯在一个独立变量出现的地方到了边界：量子的地平线。在这里，一个结果相对于已经实现的历史链是敞开的。一个未被观察的原因在越入实现之前，是不可观察的潜能；越过的那一刻，它就成为路径依赖的记录中一个可观察的、不可逆的环节。正如[自由变量的生成拓扑](../the-generative-topology-of-free-variables/)所推导的，一个实现了的区分通过互补交换与环境相互作用，形成循环的反馈回路，稳定为一个有效的宏观变量；每一个后续的反馈回路都稳定出一个进一步的变量，而它是否登记为一个新的抽象层级，取决于观察的心智选了哪一个分辨率的尺度。
+因果的回溯在一个独立变量出现的地方到了边界：量子的地平线。在这里，一个结果相对于已经实现的历史链是敞开的。这里的敞开，不是某个未被观察的原因躲在幕后等待越入实现；移动前沿上的区分行动同时划出持握的痕迹与未持握的地平线，在路径依赖的记录中确立一个可观察、不可逆的环节。正如[自由变量的生成拓扑](../the-generative-topology-of-free-variables/)所推导的，一个实现了的区分通过互补交换与环境相互作用，形成循环的反馈回路，稳定为一个有效的宏观变量；每一个后续的反馈回路都稳定出一个进一步的变量，而它是否登记为一个新的抽象层级，取决于观察的心智选了哪一个分辨率的尺度。
 
-Causal regress reaches its boundary where an independent variable appears: the quantum horizon. Here an outcome is open relative to the historical chain already realised. Before an unobserved cause crosses into realisation it is unobservable potential; the moment it crosses, it becomes an observable, irreversible link in the path-dependent record. As [The Generative Topology of Free Variables](../the-generative-topology-of-free-variables/) derives, a realised distinction interacts with its environment through complementary exchange, forms circular feedback loops and stabilises into an effective macroscopic variable; each later feedback loop stabilises a further variable, and whether it registers as a new level of abstraction depends on which scale of resolution the observing Mind has chosen.
+Causal regress reaches its boundary where an independent variable appears: the quantum horizon. Here an outcome is open relative to the historical chain already realised. Openness here is not an unobserved cause waiting behind a curtain to cross into realisation; the distinguishing act at the moving edge draws held trace and unheld horizon at once, establishing an observable, irreversible link in the path-dependent record. As [The Generative Topology of Free Variables](../the-generative-topology-of-free-variables/) derives, a realised distinction interacts with its environment through complementary exchange, forms circular feedback loops and stabilises into an effective macroscopic variable; each later feedback loop stabilises a further variable, and whether it registers as a new level of abstraction depends on which scale of resolution the observing Mind has chosen.
 
-量子的边界是因果织物的活的前沿，是未被观察的因果越入感知、结晶为一个离散区分的那个活的光圈。这条边界登记在哪里，本身就是心智做出的选择，[割点可移不可除](../the-cut-moves-but-never-vanishes/)追溯的正是这一点。把切分的几个方向实体化，就会把这种几何变成形而上学，[切分的三重影子](../the-three-shadows-of-the-cut/)展示了这一步。
+量子的边界是因果织物的活的前沿，是因果区分展开的移动光圈——在感知中结晶出一个离散区分，与未持握的地平线相伴而生，而不是从外部引入预先铺好的因果，正如[心智即移动的前沿](../the-mind-as-a-moving-edge/)所追溯的。这条边界登记在哪里，本身就是心智做出的选择，[割点可移不可除](../the-cut-moves-but-never-vanishes/)追溯的正是这一点。把切分的几个方向实体化，就会把这种几何变成形而上学，[切分的三重影子](../the-three-shadows-of-the-cut/)展示了这一步。
 
-The quantum boundary is the living frontier of the causal fabric, the living aperture where unobserved causality crosses into perception and crystallises as a discrete distinction. Where that boundary registers is itself a choice made by the Mind, as [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) traces. Hypostatising the directions of the cut turns this geometry into metaphysics, the step shown in [The Three Shadows of the Cut](../the-three-shadows-of-the-cut/).
+The quantum boundary is the living frontier of the causal fabric, the moving aperture where causal distinguishing unfolds—crystallising a discrete distinction in perception alongside the unheld horizon rather than importing pre-laid causality from outside, as [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) traces. Where that boundary registers is itself a choice made by the Mind, as [The Cut Moves but Never Vanishes](../the-cut-moves-but-never-vanishes/) traces. Hypostatising the directions of the cut turns this geometry into metaphysics, the step shown in [The Three Shadows of the Cut](../the-three-shadows-of-the-cut/).
 
 ## 二、 递归的生成者与经验的清单 / 2. The Recursive Generator and the Empirical Catalogue
 
@@ -28,7 +28,7 @@ The quantum boundary is the living frontier of the causal fabric, the living ape
 flowchart TD
     subgraph S_Edge["量子的地平线"]
         direction TB
-        Q1["未被观察的原因越入实现"]
+        Q1["新的切分对着未持握的地平线敞开"]
     end
     subgraph S_Loop["递归的回路"]
         direction TB
@@ -40,7 +40,7 @@ flowchart TD
         direction TB
         M1["认出这一层级的分辨率"]
     end
-    Q1 ==>|"越过"| R1
+    Q1 ==>|"登记"| R1
     R1 --> R2
     R2 --> R3
     R2 ==>|"被认出"| M1
@@ -60,7 +60,7 @@ The explanation of emergence is the recursive generator. Understanding a recursi
 flowchart TD
     subgraph S_Edge["The quantum horizon"]
         direction TB
-        Q1["An unobserved cause crosses into realisation"]
+        Q1["A fresh cut opens against the unheld horizon"]
     end
     subgraph S_Loop["The recursive loop"]
         direction TB
@@ -72,7 +72,7 @@ flowchart TD
         direction TB
         M1["The resolution that recognises this level"]
     end
-    Q1 ==>|"crosses"| R1
+    Q1 ==>|"registers"| R1
     R1 --> R2
     R2 --> R3
     R2 ==>|"recognised"| M1
@@ -86,22 +86,22 @@ flowchart TD
     style M1 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-量子力学标出的是因果链活的前沿，而不是一块纯随机的形而上地板。未被观察的原因在越过观察的地平线之前，相对于已经实现的序列是自由的；越过的那一刻，它结晶为一个可测量的区分。最初的涌现就是这次越过本身：因果链的边界伸进敞开的地平线，一个新的区分对着先前痕迹的背景被划出，得到的状态成为后续递归操作的起点坐标，[另一种相干](../the-other-coherence/)与[宏观现象的生成图谱](../the-generative-atlas-of-macroscopic-phenomena/)都从这里推出。
+量子力学标出的是因果链活的前沿，而不是一块纯随机的形而上地板。在这条移动的前沿上，下一步不由已经实现的序列固定——它不是躲在后台等待的隐蔽原因——而切分结晶为一个可测量的区分，与未持握的地平线相伴而生。最初的涌现就是这次越过本身：因果链的边界伸进敞开的地平线，一个新的区分对着先前痕迹的背景被划出，得到的状态成为后续递归操作的起点坐标，[另一种相干](../the-other-coherence/)与[宏观现象的生成图谱](../the-generative-atlas-of-macroscopic-phenomena/)都从这里推出。
 
-Quantum mechanics marks the living frontier of the causal chain, not a metaphysical floor of sheer randomness. Before an unobserved cause crosses the observational horizon it is free relative to the sequence already realised; the moment it crosses, it crystallises into a measurable distinction. The first emergence is this crossing itself: the boundary of the causal chain extends into the open horizon, a fresh distinction is drawn against the background of prior traces, and the resulting state becomes the starting coordinate for later recursive operations, as both [The Other Coherence](../the-other-coherence/) and [The Generative Atlas of Macroscopic Phenomena](../the-generative-atlas-of-macroscopic-phenomena/) derive.
+Quantum mechanics marks the living frontier of the causal chain, not a metaphysical floor of sheer randomness. At this moving edge, the next step is unfixed by the sequence already realised—not a hidden cause waiting backstage—and the cut crystallises into a measurable distinction alongside the unheld horizon. The first emergence is this crossing itself: the boundary of the causal chain extends into the open horizon, a fresh distinction is drawn against the background of prior traces, and the resulting state becomes the starting coordinate for later recursive operations, as both [The Other Coherence](../the-other-coherence/) and [The Generative Atlas of Macroscopic Phenomena](../the-generative-atlas-of-macroscopic-phenomena/) derive.
 
 ## 三、 观察者的两面 / 3. The Observer's Two Faces
 
-这一次因果的越过本身带着观察者的两面。从场的第一人称内部直接经历、直接感到，它是意识；从内部经历为历史实现之前的一个敞开的选择，它是自由意志；从第三人称的外部记下，同一次越过是敞开的潜能塌缩为一个已实现的状态，即量子的落定。心智把自由变量注入这一步，被观察到的就是量子的不确定：同一次切分向内展开为切身感到的选择，向外展开为世界构型中已实现的转变，正如[切分的几何学](../the-geometry-of-the-cut/)所追溯的；在外部时钟上为这两面排定先后，便把同一次切分拆成了两个分开的房间，而在因果位阶上，第三人称的观察始终尾随那个行动，它捕获的是那个行动留下的痕迹。
+这一次因果的越过本身带着观察者的两面。从场的第一人称内部直接经历、直接感到，它是意识；从内部经历为历史实现之前的一个敞开的选择，它是自由意志；从第三人称的外部记下，同一次越过登记为一个离散、未被预测的结果，形式物理学通过波函数振幅与概率跃迁编码其系综统计，将叠加与坍缩留在预测形式体系之内，[算符的潜无限与记录的有限边界](../the-potential-infinity-of-operators-and-the-finite-horizon-of-records/)追溯了这一点。心智把自由变量注入这一步，被观察到的就是量子的不确定：同一次切分向内展开为切身感到的选择，向外展开为世界构型中已实现的转变，正如[切分的几何学](../the-geometry-of-the-cut/)所追溯的；在外部时钟上为这两面排定先后，便把同一次切分拆成了两个分开的房间，而在因果位阶上，第三人称的观察始终尾随那个行动，它捕获的是那个行动留下的痕迹。
 
-This one causal crossing carries the observer's two faces. Directly undergone and felt from the first-person inside of the field, it is consciousness; lived from inside as an open choice before historical realisation, it is free will; recorded from the third-person outside, the same crossing is open potential collapsing into a realised state, quantum resolution. The Mind injects the free variable into the step, and what is observed is quantum indeterminacy: one cut unfolding inward as felt choice and outward as a realised shift in the world's configuration, as [The Geometry of the Cut](../the-geometry-of-the-cut/) traces; scheduling the two faces on an external clock splits the one cut into two separate rooms, while in causal rank third-person observation always trails the act whose trace it captures.
+This one causal crossing carries the observer's two faces. Directly undergone and felt from the first-person inside of the field, it is consciousness; lived from inside as an open choice before historical realisation, it is free will; recorded from the third-person outside, the same crossing registers as a discrete, unpredicted outcome whose ensemble statistics formal physics encodes through wave-function amplitudes and probabilistic transitions, leaving superposition and collapse inside the predictive formalism as [The Potential Infinity of Operators and the Finite Horizon of Records](../the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) traces. The Mind injects the free variable into the step, and what is observed is quantum indeterminacy: one cut unfolding inward as felt choice and outward as a realised shift in the world's configuration, as [The Geometry of the Cut](../the-geometry-of-the-cut/) traces; scheduling the two faces on an external clock splits the one cut into two separate rooms, while in causal rank third-person observation always trails the act whose trace it captures.
 
-在这个统一的几何里，心智所留存的场与意识之间的关系也清楚了。自我区分的活动——即心智——同时运作于两处：一处是已经在起作用的留存区分之场，包括累积的历史痕迹、稳定下来的模型与记忆的结构（既延伸于内部的召回，也延伸于[你的代码库即是记忆](../your-codebase-is-memory/)所考察的持久外化存储库），另一处是做出下一次切分的移动光圈；意识就是这片场的移动前沿，是下一个未被观察的原因对着留存背景变得可及、进入感知的那个活的光圈。留存的场由已经结晶的区分组成；意识则是现实继续展开的那条活的前沿。
+在这个统一的几何里，心智所留存的场与意识之间的关系也清楚了。自我区分的活动——即心智——同时运作于两处：一处是已经在起作用的留存区分之场，包括累积的历史痕迹、稳定下来的模型与记忆的结构（既延伸于内部的召回，也延伸于[你的代码库即是记忆](../your-codebase-is-memory/)所考察的持久外化存储库），另一处是做出下一次切分的移动光圈；意识就是这片场的移动前沿，是下一个尚未固定的区分对着留存背景被划出、进入感知的那个活的光圈。留存的场由已经结晶的区分组成；意识则是现实继续展开的那条活的前沿。
 
-Within this one geometry the relation between the Mind's retained field and consciousness becomes clear as well. Self-distinguishing activity—the Mind—operates across both the retained field of distinctions already in play, including accumulated historical traces, stabilised models and structures of memory extending across internal recall and the durable externalised repositories that [Your Codebase Is Memory](../your-codebase-is-memory/) examines, and the moving aperture where it makes the next cut; consciousness is that moving edge of the field, the living aperture where the next unobserved cause becomes available and enters perception against the retained background. The retained field is made of distinctions already crystallised; consciousness is the living edge where reality goes on unfolding.
+Within this one geometry the relation between the Mind's retained field and consciousness becomes clear as well. Self-distinguishing activity—the Mind—operates across both the retained field of distinctions already in play, including accumulated historical traces, stabilised models and structures of memory extending across internal recall and the durable externalised repositories that [Your Codebase Is Memory](../your-codebase-is-memory/) examines, and the moving aperture where it makes the next cut; consciousness is that moving edge of the field, the living aperture where the next unfixed distinction is drawn against the retained background and enters perception. The retained field is made of distinctions already crystallised; consciousness is the living edge where reality goes on unfolding.
 
 ## 四、 因果链的简单 / 4. The Simplicity of the Causal Chain
 
-这样一来，涌现表面上的那些谜也就散了。涌现不需要物理定律被奇迹般地悬置；心智不需要一台脱离因果的独立形而上引擎；复杂性也不会仅靠物质的堆积就自发地造出自由。被叫作涌现的，是不可观察的原因不断越过感知的地平线、成为可观察的区分的过程，在每一个尺度上都与观察的心智对分辨率的有意识选择相耦合。越过一旦实现，就留在记录里，任何更宽的重新描述都改动不了它：已实现的区分在选定的分辨率下定出宏观聚合，由此形成的模式则只作为留存参照进入后续步骤，这正是[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的不对称。宏观的现实，是在更宽的观察选择下被看到的同一条因果链，而不是一个自上而下支配微观选择的自主行动者，[涌现的伪因果](../yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo/)消解的正是这一倒错。每一次从不可观察到可观察的过渡，都是[时间是因果的不可逆方向与离散步长](../time-is-causality-not-a-dimension/)所定义的时间中的一步。
+这样一来，涌现表面上的那些谜也就散了。涌现不需要物理定律被奇迹般地悬置；心智不需要一台脱离因果的独立形而上引擎；复杂性也不会仅靠物质的堆积就自发地造出自由。被叫作涌现的，是在感知的地平线上持续发生的越过，新的、尚未固定的切分借此登记为可观察的区分，在每一个尺度上都与观察的心智对分辨率的有意识选择相耦合。越过一旦实现，就留在记录里，任何更宽的重新描述都改动不了它：已实现的区分在选定的分辨率下定出宏观聚合，由此形成的模式则只作为留存参照进入后续步骤，这正是[微观聚合的确定性与宏观参照的非强制](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/)所追溯的不对称。宏观的现实，是在更宽的观察选择下被看到的同一条因果链，而不是一个自上而下支配微观选择的自主行动者，[涌现的伪因果](../yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo/)消解的正是这一倒错。每一次从不可观察到可观察的过渡，都是[时间是因果的不可逆方向与离散步长](../time-is-causality-not-a-dimension/)所定义的时间中的一步。
 
-This way the apparent mysteries of emergence fall away. Emergence needs no miraculous suspension of physical law; the Mind needs no independent metaphysical engine detached from causality; and complexity does not spontaneously produce freedom from the mere accumulation of matter. What is called emergence is the process by which unobservable causes keep crossing the perceptual horizon into observable distinctions, coupled at every scale with the observing Mind's conscious choice of resolution. Once realised, a crossing stays in the record, and no wider redescription alters it: realised distinctions fix the macroscopic aggregate under the chosen resolution while the resulting pattern enters subsequent steps only as retained reference, the asymmetry traced in [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/). Macroscopic reality is this one causal chain seen under wider choices of observation rather than an autonomous top-down agent governing micro-level choices, the inversion dissolved in [The Pseudo-Causality of Emergence](../yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo/). Each crossing from unobservable to observable is a step in time as [Time Is the Irreversible Direction and Discrete Step of Causality](../time-is-causality-not-a-dimension/) defines it.
+This way the apparent mysteries of emergence fall away. Emergence needs no miraculous suspension of physical law; the Mind needs no independent metaphysical engine detached from causality; and complexity does not spontaneously produce freedom from the mere accumulation of matter. What is called emergence is the ongoing crossing at the perceptual horizon by which fresh, unfixed cuts register as observable distinctions, coupled at every scale with the observing Mind's conscious choice of resolution. Once realised, a crossing stays in the record, and no wider redescription alters it: realised distinctions fix the macroscopic aggregate under the chosen resolution while the resulting pattern enters subsequent steps only as retained reference, the asymmetry traced in [The Determinacy of Micro-Aggregation and the Non-Compulsion of Macro-Reference](../determinacy-of-micro-aggregation-and-non-compulsion-of-macro-reference/). Macroscopic reality is this one causal chain seen under wider choices of observation rather than an autonomous top-down agent governing micro-level choices, the inversion dissolved in [The Pseudo-Causality of Emergence](../yong-xian-de-wei-yin-guo-yu-ji-ti-gui-yin-dao-cuo/). Each crossing from unobservable to observable is a step in time as [Time Is the Irreversible Direction and Discrete Step of Causality](../time-is-causality-not-a-dimension/) defines it.
