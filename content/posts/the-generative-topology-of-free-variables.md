@@ -2,9 +2,9 @@
 
 *宏观现象是自由变量稳定下来的回路；把能动性交给集体，就短路了纠错。 / Macro phenomena are stabilised loops of free variables; handing agency to collectives short-circuits error correction.*
 
-可观察宇宙中的每一个结构，从稳定的原子物质，到市场的依赖，再到庞大的政治帝国，都可以从一个简朴的基元推出：自由变量在动态感知地平线上的相互作用。因果本身是一条不断开的连续体，没有终极的起点，也没有最后的终结；可对任何一个具体的意识观察者，这条连续体必然被截成一个有边界的框，在表面上有始有终。一个新的因果节点越过门槛进入观察时，从外部登记为一个不确定的状态落成现实，从内部登记为一次选择。
+可观察宇宙中的每一个结构，从稳定的原子物质，到市场的依赖，再到庞大的政治帝国，都可以从一个简朴的基元推出：自由变量在动态感知地平线上的相互作用。因果本身是一条不断开的连续体，没有终极的起点，也没有最后的终结；可对任何一个具体的意识观察者，这条连续体必然被截成一个有边界的框，在表面上有始有终。在那条移动的边界上，一次新的区分同时划出持握的痕迹与未持握的地平线，从外部登记为一个不确定的离散结果，从内部登记为一次选择。
 
-Every structure in the observable cosmos, from stable atomic matter to market dependence to sprawling political empires, can be derived from one austere primitive: the interaction of free variables across a dynamic perceptual horizon. Causality itself is an unbroken continuum with no ultimate origin and no final termination; yet for any particular conscious observer the continuum is necessarily cut into a bounded frame with an apparent beginning and end. When a new causal node crosses the threshold into observation, it registers from outside as an indeterminate state settling into reality, and from inside as a choice.
+Every structure in the observable cosmos, from stable atomic matter to market dependence to sprawling political empires, can be derived from one austere primitive: the interaction of free variables across a dynamic perceptual horizon. Causality itself is an unbroken continuum with no ultimate origin and no final termination; yet for any particular conscious observer the continuum is necessarily cut into a bounded frame with an apparent beginning and end. At that moving boundary, a fresh distinction draws held trace and unheld horizon at once, registering from outside as an indeterminate discrete outcome and from inside as a choice.
 
 追溯这些已实现的变量怎样相互作用、闭合成反馈回路、再自举成更高阶的宏观身份，揭示的不只是物质的物理，还有政治权力的机械陷阱、常见个人主义里嵌着的那一点集体主义，以及把责任外包后随之而来的演化过时。
 
@@ -12,9 +12,9 @@ Tracing how these realised variables interact, close into feedback loops and boo
 
 ## 一、 无穷的连续体与动态的地平线 / 1. The Endless Continuum and the Dynamic Horizon
 
-因果作为一条不断开的无穷链条运作，…… → 原因 → 结果 → 原因 → 结果 → ……（−∞ → +∞），没有终极的开始，也没有最后的封闭。可作为一个局部的意识观察者，心智在任何离散的一刻都只登记有界的区分切片，从不是一个完结的无穷全体；认识形成一个局部的观察窗口，一条在表面上有始有终的认识地平线，而地平线之外是敞开的因果潜能，在两个方向上无尽延伸，并非预先算好的剧本。[宏观现象的生成图谱](../the-generative-atlas-of-macroscopic-phenomena/)从量子到人的选择，描出的是同一个拓扑。这条地平线不是固定的，它随观察者在现实中的移动而不断扩展、重新校准。一个新的因果节点越过边界与观察者的框相遇时——不由地平线之内任何已实现的痕迹固定，无论它来自窗口之外未被捕获的序列，还是发起于移动的边缘——在登记之前，它处于不确定、概率性、敞开的状态，而非只是藏在视野之外、预先落定的剧本；越过感知门槛的那一刻，它落成一个离散而确定的事实。
+因果作为一条不断开的无穷链条运作，…… → 原因 → 结果 → 原因 → 结果 → ……（−∞ → +∞），没有终极的开始，也没有最后的封闭。可作为一个局部的意识观察者，心智在任何离散的一刻都只登记有界的区分切片，从不是一个完结的无穷全体；认识形成一个局部的观察窗口，一条在表面上有始有终的认识地平线，而地平线之外是敞开的因果潜能，在两个方向上无尽延伸，并非预先算好的剧本。[宏观现象的生成图谱](../the-generative-atlas-of-macroscopic-phenomena/)从量子到人的选择，描出的是同一个拓扑。这条地平线不是固定的，它随观察者在现实中的移动而不断扩展、重新校准。在这条移动的边界上，区分行动同时划出持握的痕迹与未持握的地平线，而不是接收从后台越过的先在因果节点，正如[心智即移动的前沿](../the-mind-as-a-moving-edge/)所追溯的：新的切分不由地平线之内任何已实现的痕迹固定，登记为一个离散而确定的事实，而未持握的地平线在它一旁保持敞开，并非藏在视野之外、预先落定的剧本。
 
-Causality runs as an unbroken, endless chain, … → cause → effect → cause → effect → … (−∞ → +∞), with no ultimate beginning and no final closure. Yet as a local conscious observer the Mind registers only a bounded slice of distinctions at any discrete moment, never a completed infinite totality; knowing forms a local observational window, a horizon of knowing with an apparent beginning and end while what lies beyond it is open causal potential extending endlessly in both directions rather than a pre-computed script. [The Generative Atlas of Macroscopic Phenomena](../the-generative-atlas-of-macroscopic-phenomena/) maps the same topology from the quantum to human choice. This horizon is not fixed; it keeps expanding and recalibrating as the observer moves through reality. When a new causal node meets the observer's frame across the boundary—not fixed by any already-realised trace within the horizon, whether arriving from uncaptured sequences beyond the window or initiated at the moving edge—it stands prior to registration as indeterminate, probabilistic and open, rather than a pre-settled script merely hidden from view; the moment it crosses the threshold of perception it settles into a discrete, determinate fact.
+Causality runs as an unbroken, endless chain, … → cause → effect → cause → effect → … (−∞ → +∞), with no ultimate beginning and no final closure. Yet as a local conscious observer the Mind registers only a bounded slice of distinctions at any discrete moment, never a completed infinite totality; knowing forms a local observational window, a horizon of knowing with an apparent beginning and end while what lies beyond it is open causal potential extending endlessly in both directions rather than a pre-computed script. [The Generative Atlas of Macroscopic Phenomena](../the-generative-atlas-of-macroscopic-phenomena/) maps the same topology from the quantum to human choice. This horizon is not fixed; it keeps expanding and recalibrating as the observer moves through reality. At this moving boundary, the distinguishing act draws held trace and unheld horizon at once rather than receiving a pre-existing causal node crossing from backstage, as [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) traces: not fixed by any already-realised trace within the horizon, the fresh cut registers as a discrete, determinate fact while the unheld horizon stands open alongside it rather than as a pre-settled script hidden from view.
 
 物理学里单独拿出来的“波函数塌缩”，因此不只是关在亚原子粒子实验室里的奇异谜题，它与感知自身的操作边界有同一个形式。
 
@@ -38,9 +38,9 @@ That the two descriptions point at one event can be derived from timing. Let the
 
 ## 四、 自由变量、惯性与互补 / 4. The Free Variable, Inertia and Complementarity
 
-一个因果节点越入实现的那一刻，在数学上作为一个自由变量 V 起作用。[唯一自洽的无因之果](../the-only-coherent-uncaused-effect/)把这一刻认作选择：意识借以打破确定的机械模拟、把一个推不出来的自由度引入现实的那一个光圈。自指的反馈回路在各个尺度上都观察得到，但把其中任何一个称作有意识的，都是一个心智在划下切分，[折叠的连续谱](../the-continuum-of-the-fold/)论证过这一点。自由变量被注入并实现为一个确定状态（比如二进制的 0 或 1）的那一瞬，它就在耦合场中转化为受缚状态——正如[残余与自由变量](../the-residue-and-the-free-variable/)所追溯的——并获得基本的惯性：除非与环境相互作用，它就保持不变。相互作用时，它服从严格的逻辑互补，ΔV + ΔE = 0：该变量经历的任何状态变化，都由与之相互作用的环境中一个互补的变换来对应；若不引起耦合场发生等量反向的变化，孤立变量便无法改变自身状态。
+一次新的区分在移动前沿划出的那一刻，它在数学上作为一个自由变量 V 起作用。[唯一自洽的无因之果](../the-only-coherent-uncaused-effect/)把这一刻认作选择：意识借以打破确定的机械模拟、把一个推不出来的自由度引入现实的那一个光圈。自指的反馈回路在各个尺度上都观察得到，但把其中任何一个称作有意识的，都是一个心智在划下切分，[折叠的连续谱](../the-continuum-of-the-fold/)论证过这一点。自由变量被注入并实现为一个确定状态（比如二进制的 0 或 1）的那一瞬，它就在耦合场中转化为受缚状态——正如[残余与自由变量](../the-residue-and-the-free-variable/)所追溯的——并获得基本的惯性：除非与环境相互作用，它就保持不变。相互作用时，它服从严格的逻辑互补，ΔV + ΔE = 0：该变量经历的任何状态变化，都由与之相互作用的环境中一个互补的变换来对应；若不引起耦合场发生等量反向的变化，孤立变量便无法改变自身状态。
 
-At the moment a causal node crosses into realisation it works mathematically as a free variable V. [The Only Coherent Uncaused Effect](../the-only-coherent-uncaused-effect/) recognises this moment as choice: the one aperture through which awareness breaks deterministic mechanical simulation and brings an underivable degree of freedom into reality. Self-referring feedback loops are observed across scales, but calling any one of them conscious is a Mind placing the cut, as [The Continuum of the Fold](../the-continuum-of-the-fold/) argues. The instant the free variable is injected and realised as a determinate state, binary 0 or 1 for instance, it becomes bound within the coupled field—as [The Residue and the Free Variable](../the-residue-and-the-free-variable/) traces—and acquires basic inertia, staying unchanged unless it interacts with its environment. When it interacts, it obeys strict logical complementarity, ΔV + ΔE = 0: every state change the variable undergoes is matched by a complementary transformation in the environment it interacts with; an isolated variable cannot change its state without an equal and opposite shift in the field it couples to.
+At the moment a fresh distinction is drawn at the moving edge, it works mathematically as a free variable V. [The Only Coherent Uncaused Effect](../the-only-coherent-uncaused-effect/) recognises this moment as choice: the one aperture through which awareness breaks deterministic mechanical simulation and brings an underivable degree of freedom into reality. Self-referring feedback loops are observed across scales, but calling any one of them conscious is a Mind placing the cut, as [The Continuum of the Fold](../the-continuum-of-the-fold/) argues. The instant the free variable is injected and realised as a determinate state, binary 0 or 1 for instance, it becomes bound within the coupled field—as [The Residue and the Free Variable](../the-residue-and-the-free-variable/) traces—and acquires basic inertia, staying unchanged unless it interacts with its environment. When it interacts, it obeys strict logical complementarity, ΔV + ΔE = 0: every state change the variable undergoes is matched by a complementary transformation in the environment it interacts with; an isolated variable cannot change its state without an equal and opposite shift in the field it couples to.
 
 许多自由变量持续地相互作用，它们互补的交换就闭合成反馈回路，V₁ ⇌ V₂ ⇌ V₃ ⇌ V₁。一个反馈回路稳定下来的那一刻，一个涌现的现象出现：这个回路成为一个新的宏观身份。在这个更高层级的粗粒化描述上，回路内部的整个循环退到背景里——正如[递归形式系统中作为记忆与控制的边界条件图](../boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems/)在分析稳定的内层回路嵌套于更宽的外层回路时所追溯的——稳定的回路在这一层沿其剩余自由度表现为一个单一、统一的复合变量，尽管在人类制度中，任何新的不可推导之切分依然源自回路之内活生生的心智，而非源自宏观外壳本身。相互作用的夸克形成稳定的核子，核子与电子形成原子，原子形成稳定的分子，细胞的反馈回路形成生物体，相互作用的人形成制度、市场与文化结构。被认作“物质”、“能量”或“社会结构”的一切，都是由持续循环维持的反馈回路：物理回路在尚无扰动进入其界定区域时得以存续；而如[不对称的开启与对称的永不抵达](../asymmetry-opens-and-symmetry-never-arrives/)所追溯的，人类市场与制度作为活动维系的平台期得以保持，分散的中心在其中从内部不断注入新的自由变量，同时闭合既有落差。一个物体或一个制度消失，并没有蒸发成虚无：它内部的回路已经断裂——因外来的扰动变量、因内部生成的新切分，或随维系它的循环放缓——或是退到了观察者的地平线之外。
 
@@ -48,7 +48,7 @@ At the moment a causal node crosses into realisation it works mathematically as 
 flowchart TD
     subgraph S_Var["自由变量"]
         direction TB
-        V1["越入实现的节点，带着惯性"]
+        V1["已实现的新区分，带着惯性"]
         V2["互补：ΔV + ΔE = 0"]
     end
     subgraph S_Loop["反馈回路"]
@@ -80,7 +80,7 @@ When many free variables interact continuously, their complementary exchanges cl
 flowchart TD
     subgraph S_Var["The free variable"]
         direction TB
-        V1["A node crossing into realisation, with inertia"]
+        V1["A fresh distinction realised, with inertia"]
         V2["Complementarity: ΔV + ΔE = 0"]
     end
     subgraph S_Loop["The feedback loop"]
