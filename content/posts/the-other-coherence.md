@@ -26,9 +26,9 @@ A compact physical law is a statistical symptom of this causal fabric, a local r
 
 ## 二、 感知落入不确定之处 / 2. Where Perception Falls into Indeterminacy
 
-因果既是不可化约的在先，每一个可观察的现象都追溯到一个原因。研究者或观察者沿着机械的联动、化学的梯度与细胞的通路追一条因果序列；每一条因果链都一直延伸，直到它从感知的有限地平线上落入一个不确定的事件。在尚未计算的因果越过感知地平线的这条边界上，事件呈现出两面。从外部、从第三人称的物理看，它在物理所及的最细分辨率上被登记为一个量子事件，即波函数落定为已实现状态、模型无法再化约的一次概率跃迁；从内部、从第一人称的意识看，它被直接经历为选择的自由，在敞开的潜能之中实现一个具体的行动。在这一步被选定的自由变量，就是被观察为量子不确定的东西：感知与未计算的余量相遇的同一条因果边界，从里面被经历，从外面被看见。
+因果既是不可化约的在先，每一个可观察的现象都追溯到一个原因。研究者或观察者沿着机械的联动、化学的梯度与细胞的通路追一条因果序列；每一条因果链都一直延伸，直到它从感知的有限地平线上落入一个不确定的事件。在这条移动的边界上——如[心智即移动的前沿](../the-mind-as-a-moving-edge/)所追溯，区分行动同时划出持握的痕迹与未持握的地平线，而不是从后台接收预先铺好的因果——事件呈现出两面。从外部、从第三人称的物理看，它在物理所及的最细分辨率上被登记为一个量子事件，即一个离散、未被预测的结果，形式物理学通过波函数振幅与概率跃迁编码其系综统计，将波函数留在预测形式体系之内，[算符的潜无限与记录的有限边界](../the-potential-infinity-of-operators-and-the-finite-horizon-of-records/)追溯了这一点；从内部、从第一人称的意识看，它被直接经历为选择的自由，在敞开的潜能之中实现一个具体的行动。在这一步被选定的自由变量，就是被观察为量子不确定的东西：同一条因果边界上，活的切分向未持握的地平线敞开，从里面施行，从外面被看见。
 
-Since causality is the irreducible prior, every observable phenomenon traces to a cause. A researcher or observer follows a causal sequence through mechanical linkages, chemical gradients and cellular pathways; every causal chain extends until it falls off the finite horizon of perception into an indeterminate event. At this boundary, where uncomputed causality crosses the perceptual horizon, the event shows two faces. From outside, from third-person physics, it registers, at the finest resolution physics reaches, as a quantum event, a probabilistic transition its model cannot reduce further, in which a wave function resolves into a realised state; from inside, from first-person consciousness, it is undergone directly as freedom of choice, one specific action actualised among open potentials. The free variable chosen at the step is what is observed as quantum indeterminacy: one causal boundary where perception meets the uncomputed remainder, met from inside and seen from outside.
+Since causality is the irreducible prior, every observable phenomenon traces to a cause. A researcher or observer follows a causal sequence through mechanical linkages, chemical gradients and cellular pathways; every causal chain extends until it falls off the finite horizon of perception into an indeterminate event. At this moving boundary—where the distinguishing act draws held trace and unheld horizon at once rather than receiving pre-laid causality from backstage, as [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) traces—the event shows two faces. From outside, from third-person physics, it registers, at the finest resolution physics reaches, as a quantum event, a discrete, unpredicted outcome whose ensemble statistics formal physics encodes through wave-function amplitudes and probabilistic transitions, leaving the wave function inside the predictive formalism as [The Potential Infinity of Operators and the Finite Horizon of Records](../the-potential-infinity-of-operators-and-the-finite-horizon-of-records/) traces; from inside, from first-person consciousness, it is undergone directly as freedom of choice, one specific action actualised among open potentials. The free variable chosen at the step is what is observed as quantum indeterminacy: one causal boundary where the living cut opens onto the unheld horizon, enacted from inside and seen from outside.
 
 偶然与选择在同一道切分上相遇。那道切分，就是每一个关于外部宇宙的模型被拼装起来时所穿过的那个活的光圈。
 
@@ -40,7 +40,7 @@ Chance and choice meet at one cut. That cut is the living aperture through which
 
 The common debate over quantum consciousness turns the causal order around. It first assumes the warm, classical brain as the primary, pre-existing theatre, then asks whether fragile quantum phenomena can survive inside that biological container. Traced from the first-person origin, the whole theatre is downstream. The macroscopic physical brain, skull, neurons, thermal vibration and wet cellular tissue, is a model the Mind compiles, [accurate and powerful within the use of neuroscience](../an-observation-by-its-own-standard/); what it describes is the stabilised logical consequence of countless free variables compounding over time, as [The Generative Topology of Free Variables](../the-generative-topology-of-free-variables/) establishes. Causal traffic always comes before the biological architecture modelled from it; the Mind that compiles that model is the very aperture at which it is written down.
 
-意识是因果区分的首要光圈；被建模的生物大脑，是从这场持续的运作中结晶出来的、滞后的宏观沉积，正如[你的代码库即是记忆](../your-codebase-is-memory/)所追溯的外化仓库只是活心智留下的下游结构印迹，而非觉知的所在。
+意识是因果区分的首要光圈；被建模的生物大脑，是从这场持续的运作中结晶出来的、滞后的宏观沉积——正如[你的代码库即是记忆](../your-codebase-is-memory/)所考察的外化痕迹仓库，记录着活的前沿已经切过之处，而读取并重新渲染它们的相干敞开，仍留在第一人称光圈上。
 
 Consciousness is the primary aperture of causal distinction; the biological brain, as modelled, is the lagging macroscopic sediment crystallised from that ongoing operation—much as the externalised trace repositories examined in [Your Codebase Is Memory](../your-codebase-is-memory/) record where the living edge has already cut, while the coherent openness that reads and re-renders them remains at the first-person aperture.
 
@@ -96,9 +96,9 @@ flowchart TD
     style O2 fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-有意识经验的相干，是一个场景维系为一个自洽的世界、同时向下一刻敞开的方式：有足够的不变，才有一个稳定的世界；有足够未计算的余量，那个世界才仍能生成。这种相干，是因果越过第一人称光圈时，一片活的场与自身的对齐。
+有意识经验的相干，是一个场景维系为一个自洽的世界、同时向下一刻敞开的方式：有足够的不变，才有一个稳定的世界；有足够未持握的余量，那个世界才仍能生成。这种相干，是因果区分在移动的第一人称光圈上展开时，一片活的场与自身的对齐。
 
-The coherence of conscious experience is the way a scene holds together as one coherent world while staying open to the next moment: enough invariance to have a stable world, and enough uncomputed remainder for that world still to become. It is the alignment of a living field with itself as causality crosses the first-person aperture.
+The coherence of conscious experience is the way a scene holds together as one coherent world while staying open to the next moment: enough invariance to have a stable world, and enough unheld remainder for that world still to become. It is the alignment of a living field with itself as causal distinction unfolds at the moving first-person aperture.
 
 微管晶格里的量子相位相干，是织物之内的一个局部物理机制。[涌现的几何学](../the-geometry-of-emergence/)探讨过，宏观的模式是活的前沿的递归后果，而不是另立的因果引擎。经验的场，是一切测量发生、物理学的地图被画下的地方，就在因果持续展开的那条活的前沿上。
 

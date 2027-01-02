@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-02T11:56:01.609Z",
+    "generated_at": "2027-01-02T12:12:00.706Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -39,7 +39,7 @@
       "content/posts/beyond-the-hundred-trillion-horizon.md": "dac785cdc5c5",
       "content/posts/beyond-the-projection.md": "192604528aa5",
       "content/posts/boletus-compute-storm-and-promethean-fire.md": "bc4af4be9924",
-      "content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md": "0ff597e3465b",
+      "content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md": "2ff4c578896b",
       "content/posts/boundary-of-the-isolation-idealization-and-the-non-closable-open.md": "11e1743251c3",
       "content/posts/carbon-form-as-residual-path-silicon-as-extension.md": "e7de4f7531e7",
       "content/posts/causality-all-the-way.md": "8f2304448ac8",
@@ -250,7 +250,7 @@
       "content/posts/sovereignty-belief-and-regulatory-structures.md": "692cf1815d5d",
       "content/posts/sovereignty-essay.md": "2892c55767c3",
       "content/posts/sowell-observed-the-surface-problem.md": "2e05a3324cf6",
-      "content/posts/stability-and-excess.md": "02a067f1fdb6",
+      "content/posts/stability-and-excess.md": "668ec40d83e4",
       "content/posts/studying-the-effect-of-ai-relocates-causality.md": "235d0a733c03",
       "content/posts/subtracting-consciousness-at-the-source.md": "755f983f64a4",
       "content/posts/successive-reading-and-the-negotiated-boundary-of-language.md": "e01a27e7d1d7",
@@ -420,7 +420,7 @@
       "content/posts/the-open-question-is-determinisms-demand.md": "225bcf2ff0b6",
       "content/posts/the-origin-of-god-and-the-flattening-of-we.md": "d4730109cf0c",
       "content/posts/the-orthogonal-refusal.md": "89aa32be3b9b",
-      "content/posts/the-other-coherence.md": "8dac9149aa79",
+      "content/posts/the-other-coherence.md": "db1e5b257bac",
       "content/posts/the-paradox-of-fundamentals-is-the-unaware-switch-of-reference.md": "1d3ca1ea61d8",
       "content/posts/the-paradoxical-nature-of-bystander-insights.md": "6767dfb2314d",
       "content/posts/the-path-drawn-one-step-at-a-time.md": "6befae2b2fd4",
@@ -568,10 +568,10 @@
     },
     "stats": {
       "posts": 532,
-      "edges": 17430,
-      "unique_directed": 8583,
+      "edges": 17436,
+      "unique_directed": 8586,
       "missing_targets": 0,
-      "one_way": 2219,
+      "one_way": 2222,
       "isolated": 0,
       "posts_with_outbound": 532,
       "book_pages": 25,
@@ -1628,9 +1628,9 @@
       "slug": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "path": "content/posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems.md",
       "title": "递归形式系统中作为记忆与控制的边界条件图 / Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems",
-      "hash": "0ff597e3465b",
+      "hash": "2ff4c578896b",
       "in_degree": 22,
-      "out_degree": 17,
+      "out_degree": 18,
       "links_out": [
         "no-system-can-be-kept-closed",
         "residual-control-recedes-to-the-edge",
@@ -1647,6 +1647,7 @@
         "two-phase-sleep-and-deep-sleep-continual-learning",
         "the-scaling-loop",
         "the-density-of-judgment",
+        "the-mind-as-a-moving-edge",
         "continuous-learning-as-expression-and-simulation",
         "intelligence-folding-back-on-itself"
       ]
@@ -7779,7 +7780,7 @@
       "slug": "stability-and-excess",
       "path": "content/posts/stability-and-excess.md",
       "title": "稳定与溢出 / Stability and Excess",
-      "hash": "02a067f1fdb6",
+      "hash": "668ec40d83e4",
       "in_degree": 13,
       "out_degree": 12,
       "links_out": [
@@ -11745,7 +11746,7 @@
       "path": "content/posts/the-mind-as-a-moving-edge.md",
       "title": "心智即移动的前沿 / The Mind as a Moving Edge",
       "hash": "4eedaddc696e",
-      "in_degree": 22,
+      "in_degree": 24,
       "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -12396,14 +12397,16 @@
       "slug": "the-other-coherence",
       "path": "content/posts/the-other-coherence.md",
       "title": "另一种相干 / The Other Coherence",
-      "hash": "8dac9149aa79",
+      "hash": "db1e5b257bac",
       "in_degree": 7,
-      "out_degree": 8,
+      "out_degree": 10,
       "links_out": [
         "on-closed-systems-open-minds-and-the-limits-of-proof",
         "the-mirage-of-the-infinite-totality",
         "the-generative-atlas-of-macroscopic-phenomena",
         "the-three-shadows-of-the-cut",
+        "the-mind-as-a-moving-edge",
+        "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
         "an-observation-by-its-own-standard",
         "the-generative-topology-of-free-variables",
         "your-codebase-is-memory",
@@ -12543,7 +12546,7 @@
       "path": "content/posts/the-potential-infinity-of-operators-and-the-finite-horizon-of-records.md",
       "title": "算符的潜无限与记录的有限边界 / The Potential Infinity of Operators and the Finite Horizon of Records",
       "hash": "a069872d91c4",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 11,
       "links_out": [
         "objects-are-stabilized-relationships",
@@ -21999,6 +22002,12 @@
     },
     {
       "from": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "to": "continuous-learning-as-expression-and-simulation",
       "rel": "points_to",
       "label": "持续学习作为表达与模拟"
@@ -22014,6 +22023,12 @@
       "to": "the-density-of-judgment",
       "rel": "points_to",
       "label": "The Density of Judgment"
+    },
+    {
+      "from": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
@@ -96666,6 +96681,30 @@
       "to": "the-three-shadows-of-the-cut",
       "rel": "points_to",
       "label": "The Three Shadows of the Cut"
+    },
+    {
+      "from": "the-other-coherence",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-other-coherence",
+      "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "rel": "points_to",
+      "label": "算符的潜无限与记录的有限边界"
+    },
+    {
+      "from": "the-other-coherence",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
+    },
+    {
+      "from": "the-other-coherence",
+      "to": "the-potential-infinity-of-operators-and-the-finite-horizon-of-records",
+      "rel": "points_to",
+      "label": "The Potential Infinity of Operators and the Finite Horizon of Records"
     },
     {
       "from": "the-other-coherence",
