@@ -438,12 +438,14 @@ function printCatalog(excluded) {
   const slugSet = new Set(files.map((f) => path.basename(f, '.md')));
   if (sawExcludeFlag && excluded.size === 0) {
     console.error('Error: --exclude requires at least one post slug.');
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
   const unknown = [...excluded].filter((s) => !slugSet.has(s));
   if (unknown.length > 0) {
     console.error(`Error: --exclude unknown post slug(s): ${unknown.join(', ')}`);
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
   const partBySlug = mapBookParts();
   const entries = [];
@@ -468,31 +470,30 @@ function printCatalog(excluded) {
   }
 }
 
-if (wantCatalog) {
-  printCatalog(excludeSet);
-  process.exit(0);
-}
-
 function printInterfaces(targets, excluded) {
   const files = listPostFiles();
   const slugSet = new Set(files.map((f) => path.basename(f, '.md')));
   if (targets.length === 0) {
     console.error('Error: --interfaces requires at least one post slug.');
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
   if (sawExcludeFlag && excluded.size === 0) {
     console.error('Error: --exclude requires at least one post slug.');
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
   const unknownTargets = targets.filter((s) => !slugSet.has(s));
   if (unknownTargets.length > 0) {
     console.error(`Error: --interfaces unknown post slug(s): ${unknownTargets.join(', ')}`);
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
   const unknownExcluded = [...excluded].filter((s) => !slugSet.has(s));
   if (unknownExcluded.length > 0) {
     console.error(`Error: --exclude unknown post slug(s): ${unknownExcluded.join(', ')}`);
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
 
   const linesBySlug = new Map();
@@ -541,29 +542,25 @@ function printInterfaces(targets, excluded) {
   }
 }
 
-if (wantInterfaces) {
-  printInterfaces(interfaceSlugs, excludeSet);
-  process.exit(0);
-}
-
-const graph = build();
-
 function readPartOrder() {
   const buildMjs = path.join(root, 'build.mjs');
   if (!fs.existsSync(buildMjs)) {
     console.error('Error: Could not find build.mjs to read PART_ORDER');
-    process.exit(1);
+    process.exitCode = 1;
+    return null;
   }
   const src = fs.readFileSync(buildMjs, 'utf8');
   const m = src.match(/const\s+PART_ORDER\s*=\s*\[([\s\S]*?)\];/);
   if (!m) {
     console.error('Error: Could not parse PART_ORDER from build.mjs');
-    process.exit(1);
+    process.exitCode = 1;
+    return null;
   }
   const parts = [...m[1].matchAll(/'([^']+)'|"([^"]+)"/g)].map((x) => x[1] || x[2]);
   if (parts.length === 0) {
     console.error('Error: Parsed PART_ORDER in build.mjs is empty');
-    process.exit(1);
+    process.exitCode = 1;
+    return null;
   }
   return parts;
 }
@@ -654,7 +651,8 @@ function writeGraphIfChanged(builtGraph) {
 function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   if (!(Number.isInteger(batchSize) && batchSize > 0)) {
     console.error('Error: --next-batch requires a positive integer (use --dry-run for read-only probes)');
-    process.exit(2);
+    process.exitCode = 2;
+    return;
   }
   const bSize = batchSize;
   if (!isDryRun) {
@@ -662,6 +660,7 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   }
 
   const partOrder = readPartOrder();
+  if (!partOrder) return;
   const partBySlug = mapBookParts();
   const bookDir = path.join(root, 'content', 'book');
   const essaysHeadingRe = /^##\s+篇目\s*\/\s*Essays\s*$/;
@@ -941,35 +940,50 @@ function runNextBatch(builtGraph, batchSize, partFilter, isDryRun) {
   }
 }
 
-if (wantNextBatch) {
-  runNextBatch(graph, nextBatchSizeArg, filterPart, dryRun);
-  process.exit(0);
-}
-
-if (neighborsSlug) {
-  printNeighbors(graph, neighborsSlug);
-  process.exit(process.exitCode || 0);
-}
-
-if (wantDiff) {
-  const prev = loadPrevious();
-  const d = diffHashes(prev, graph);
-  console.log(JSON.stringify(d, null, 2));
-  if (d.seeds?.length) {
-    console.log('\n# review sets for seeds');
-    for (const seed of d.seeds) {
-      const n = neighborsOf(graph, seed);
-      if (!n) continue;
-      console.log(`\nseed: ${seed}`);
-      console.log(`  review (${n.review.length}): ${n.review.join(', ') || '(none)'}`);
-    }
+function main() {
+  if (wantCatalog) {
+    printCatalog(excludeSet);
+    return;
   }
-  process.exit(0);
-}
 
-if (stdout) {
-  process.stdout.write(`${JSON.stringify(graph, null, 2)}\n`);
-} else {
+  if (wantInterfaces) {
+    printInterfaces(interfaceSlugs, excludeSet);
+    return;
+  }
+
+  const graph = build();
+
+  if (wantNextBatch) {
+    runNextBatch(graph, nextBatchSizeArg, filterPart, dryRun);
+    return;
+  }
+
+  if (neighborsSlug) {
+    printNeighbors(graph, neighborsSlug);
+    return;
+  }
+
+  if (wantDiff) {
+    const prev = loadPrevious();
+    const d = diffHashes(prev, graph);
+    console.log(JSON.stringify(d, null, 2));
+    if (d.seeds?.length) {
+      console.log('\n# review sets for seeds');
+      for (const seed of d.seeds) {
+        const n = neighborsOf(graph, seed);
+        if (!n) continue;
+        console.log(`\nseed: ${seed}`);
+        console.log(`  review (${n.review.length}): ${n.review.join(', ') || '(none)'}`);
+      }
+    }
+    return;
+  }
+
+  if (stdout) {
+    process.stdout.write(`${JSON.stringify(graph, null, 2)}\n`);
+    return;
+  }
+
   const wrote = writeGraphIfChanged(graph);
   console.log(
     wrote
@@ -997,3 +1011,5 @@ if (stdout) {
   }
   console.log('Projection only — regenerate after link edits. Prose links are ground.');
 }
+
+main();

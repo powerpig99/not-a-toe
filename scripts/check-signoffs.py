@@ -933,10 +933,14 @@ def parse_todo_item(
         )
     )
     norm_text = normalize_todo_text(line)
-    if re.search(r"\bUnevaluated\s+`?\(u,\s*p@sha\)`?\s+neighbor\s+pairs\s+from\s+#", line, flags=re.IGNORECASE) or re.search(
-        r"\bunless\s+the\s+Operator\s+elects\s+to\s+run\s+them\s+immediately\b",
-        line,
-        flags=re.IGNORECASE,
+    if (
+        re.search(r"\[deferred\s+tooling\]", line, flags=re.IGNORECASE)
+        or re.search(r"\bUnevaluated\s+`?\(u,\s*p@sha\)`?\s+neighbor\s+pairs\s+from\s+#", line, flags=re.IGNORECASE)
+        or re.search(
+            r"\bunless\s+the\s+Operator\s+elects\s+to\s+run\s+them\s+immediately\b",
+            line,
+            flags=re.IGNORECASE,
+        )
     ):
         return {
             "kind": "other",

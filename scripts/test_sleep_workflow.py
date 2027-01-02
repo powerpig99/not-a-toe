@@ -1071,6 +1071,72 @@ class TestSleepWorkflowConvergenceSurprise(unittest.TestCase):
         evaluated.add(("sibling-u", "parent-p@cfcc7b12"))
         self.assertEqual(SW.compute_next_layer(propagating, graph_maps, evaluated), [])
 
+    def test_project_posts_graph_catalog_flushes_under_pipe_backpressure(self):
+        """Regression test (Post #531 /sleep recap): `project-posts-graph.mjs --catalog`
+        must let Node's event loop drain piped stdout instead of calling `process.exit(0)`,
+        which silently truncated `work/_reverse-link-sweep/catalog.md` at 455/514 posts.
+        """
+        import re
+        import subprocess
+        import time
+
+        repo_root = Path(__file__).resolve().parent.parent
+        proc = subprocess.Popen(
+            [
+                "node",
+                "scripts/project-posts-graph.mjs",
+                "--catalog",
+                "--exclude",
+                "the-mind-as-a-moving-edge",
+            ],
+            cwd=str(repo_root),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+        )
+        time.sleep(0.2)
+        out_bytes, err_bytes = proc.communicate(timeout=15)
+        self.assertEqual(proc.returncode, 0, msg=err_bytes.decode("utf-8", errors="replace"))
+        text = out_bytes.decode("utf-8")
+        self.assertTrue(text.endswith("\n"))
+        lines = text.splitlines()
+        m = re.match(r"^# Corpus Catalog \((\d+) posts included; (\d+) excluded of (\d+) total\)$", lines[0])
+        self.assertIsNotNone(m, msg=f"unexpected header: {lines[0] if lines else None}")
+        declared = int(m.group(1))
+        entry_lines = [l for l in lines[1:] if l.startswith("`")]
+        self.assertEqual(len(entry_lines), declared)
+
+    def test_parse_todo_item_keeps_deferred_tooling_non_post(self):
+        """Regression test (Post #531 /sleep recap): `[deferred tooling]` notes that cite
+        an example post slug must stay non-gating `kind="other"` (`targets=[]`), never
+        turning into a `/deep-sleep` post target or being dropped when that slug is visited.
+        """
+        import importlib.util
+
+        repo_root = Path(__file__).resolve().parent.parent
+        spec = importlib.util.spec_from_file_location("check_signoffs_mod", repo_root / "scripts" / "check-signoffs.py")
+        cs = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cs)
+
+        raw_line = (
+            "- [deferred tooling] `scripts/project-posts-graph.mjs:465-475` calls `process.exit(0)` "
+            "before stdout drains, truncating catalog at `the-tightening-loop`."
+        )
+        valid_posts = {"the-tightening-loop", "the-mind-as-a-moving-edge"}
+        parsed = cs.parse_todo_item(raw_line, valid_posts, set())
+        self.assertEqual(parsed["kind"], "other")
+        self.assertEqual(parsed["targets"], [])
+        self.assertTrue(parsed["is_non_gating"])
+
+        filtered = cs.filter_and_dedup_todo_items(
+            [raw_line],
+            resolved_slugs={"the-tightening-loop"},
+            existing_todo_lines=[],
+            valid_posts=valid_posts,
+            valid_books=set(),
+            normalize_actionable=True,
+        )
+        self.assertEqual(filtered, [raw_line])
+
 
 if __name__ == "__main__":
     unittest.main()
