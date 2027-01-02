@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-02T12:28:19.789Z",
+    "generated_at": "2027-01-02T12:47:54.895Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -60,7 +60,7 @@
       "content/posts/closed-reality-in-benchmark-maxing.md": "d48f8bf1d450",
       "content/posts/closed-reality-in-the-pursuit-of-serendipity.md": "a43e0d4723f9",
       "content/posts/closing-the-field-and-the-causal-reversal-of-value-generation.md": "0f8a12de3a8c",
-      "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "ab4a112b99c8",
+      "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md": "f4322747b1bc",
       "content/posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback.md": "efde8de830da",
       "content/posts/cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng.md": "5fc3e7aef831",
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "0d7fa0f803bc",
@@ -341,7 +341,7 @@
       "content/posts/the-frontier-lifts-the-floor.md": "95803e670df6",
       "content/posts/the-frozen-cut-and-the-margin-of-the-loop.md": "ec04dfa42dd6",
       "content/posts/the-functionalism-no-functionalist-can-hold.md": "0cbcd4810ef6",
-      "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "e1a7dc92248e",
+      "content/posts/the-generative-atlas-of-macroscopic-phenomena.md": "8e598206138b",
       "content/posts/the-generative-contradiction.md": "e53ea7486fbb",
       "content/posts/the-generative-mechanics-of-value-money-and-wealth.md": "5428ddd808aa",
       "content/posts/the-generative-topology-of-free-variables.md": "d5456312db59",
@@ -568,10 +568,10 @@
     },
     "stats": {
       "posts": 532,
-      "edges": 17442,
-      "unique_directed": 8589,
+      "edges": 17444,
+      "unique_directed": 8590,
       "missing_targets": 0,
-      "one_way": 2225,
+      "one_way": 2226,
       "isolated": 0,
       "posts_with_outbound": 532,
       "book_pages": 25,
@@ -2304,7 +2304,7 @@
       "slug": "complexity-obscures-emergence-as-the-act-of-mind",
       "path": "content/posts/complexity-obscures-emergence-as-the-act-of-mind.md",
       "title": "复杂性遮蔽了涌现之为心智的行动 / Complexity Obscures Emergence as the Act of Mind",
-      "hash": "ab4a112b99c8",
+      "hash": "f4322747b1bc",
       "in_degree": 33,
       "out_degree": 36,
       "links_out": [
@@ -10323,10 +10323,11 @@
       "slug": "the-generative-atlas-of-macroscopic-phenomena",
       "path": "content/posts/the-generative-atlas-of-macroscopic-phenomena.md",
       "title": "宏观现象的生成图谱 / The Generative Atlas of Macroscopic Phenomena",
-      "hash": "e1a7dc92248e",
+      "hash": "8e598206138b",
       "in_degree": 18,
-      "out_degree": 19,
+      "out_degree": 20,
       "links_out": [
+        "the-mind-as-a-moving-edge",
         "your-codebase-is-memory",
         "what-information-is",
         "zi-you-bian-liang-de-tong-gou-yu-xian-yan-zhu-quan",
@@ -11749,7 +11750,7 @@
       "path": "content/posts/the-mind-as-a-moving-edge.md",
       "title": "心智即移动的前沿 / The Mind as a Moving Edge",
       "hash": "4eedaddc696e",
-      "in_degree": 25,
+      "in_degree": 26,
       "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -82812,6 +82813,18 @@
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
+    },
+    {
+      "from": "the-generative-atlas-of-macroscopic-phenomena",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-generative-atlas-of-macroscopic-phenomena",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-generative-atlas-of-macroscopic-phenomena",

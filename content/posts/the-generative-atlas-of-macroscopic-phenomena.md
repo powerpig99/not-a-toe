@@ -2,9 +2,9 @@
 
 *因果是唯一的基元，没有开始也没有结束，只被观察者有限而移动的地平线所界定 / Causality is the one primitive, without beginning or end, bounded only by the observer's finite, moving horizon.*
 
-在每一个探究的领域里，认知都容易被庞大的宏观结构催眠，把物理定律、市场、生物演化与计算机模拟当作独立的、自上而下的实体。从第一人称的原点追溯，除了因果本身，宇宙里没有别的独立规则：每一个宏观现象，都是未被观察的因果链越过观察者的地平线时逐步展开的样子；这条地平线有限，又不断移动，带着无尽的潜能。
+在每一个探究的领域里，认知都容易被庞大的宏观结构催眠，把物理定律、市场、生物演化与计算机模拟当作独立的、自上而下的实体。从第一人称的原点追溯，除了因果本身，宇宙里没有别的独立规则：每一个宏观现象，都是已实现的因果区分在观察者地平线的下游叠加累积的样子；这条地平线有限，又不断移动，带着无尽的潜能。
 
-In every field of inquiry, cognition is easily hypnotised by vast macroscopic structures, treating physical laws, markets, biological evolution and computer simulations as independent, top-down entities. Traced from the first-person origin, the universe holds no independent rule besides causality itself: every macroscopic phenomenon is what unobserved causal chains look like as they unfold across an observer's finite, dynamically moving horizon carrying endless potential.
+In every field of inquiry, cognition is easily hypnotised by vast macroscopic structures, treating physical laws, markets, biological evolution and computer simulations as independent, top-down entities. Traced from the first-person origin, the universe holds no independent rule besides causality itself: every macroscopic phenomenon is what realised causal distinctions look like as they compound downstream of an observer's finite, dynamically moving horizon carrying endless potential.
 
 第三人称的观察从外部测得的量子不确定，与第一人称的能动性从内部行使的自由选择，是同一件事的两面。形式逻辑、时间、空间与物理定律，用不着各自另立形而上的范畴；松散地叫作“逻辑”的，就是现实必须遵循的因果；这一认出本身也在提醒：一切模型都立在第一人称的视角里。
 
@@ -24,9 +24,9 @@ Where does "indeterminacy" or the "free variable" come from? Causality extends w
 
 ## 三、 观察者的切分 / 3. The Observer's Cut
 
-这条因果地平线被感知的方式有两面。从第三人称的外部看，一件无法预先计算的因果事件越过地平线，外部的观察者测量它，把它记作不确定的量子作用；物理学用概率波来描述它，教科书里的“波函数塌缩”，在形式上是建模中的一步。从第一人称的内部看，有意识的主体在同一条因果前沿上经历状态的选择，经历到的是自由的选择。心智把自由变量注入这一步，被观察到的就是量子的不确定；二者是同一次切分的两面，并不在外部时钟上竞速，而在因果位阶上，观察总是登记那个行动的痕迹。
+这条因果地平线被感知的方式有两面：在移动的前沿上，区分行动同时划出持握的痕迹与未持握的地平线，而不是接收从后台越过的先在事件，正如[心智即移动的前沿](../the-mind-as-a-moving-edge/)所追溯的。从第三人称的外部看，外部观察者在地平线上登记到一次新的、未固定的区分，把它记作不确定的量子作用；物理学用概率波编码它的系综统计，教科书里的“波函数塌缩”，在形式上是建模中的一步。从第一人称的内部看，有意识的主体在同一条因果前沿上经历状态的选择，经历到的是自由的选择。心智把自由变量注入这一步，被观察到的就是量子的不确定；二者是同一次切分的两面，并不在外部时钟上竞速，而在因果位阶上，观察总是登记那个行动的痕迹。
 
-The way this causal horizon is perceived has two faces. From the third-person outside, an outside observer measuring an uncomputable causal event crossing the horizon records it as indeterminate quantum action; physics describes it with probability waves, and the textbook "collapse of the wave function" is, formally, a step in the modelling. From the first-person inside, a conscious subject undergoing state selection at the same causal frontier experiences it as free choice. The Mind injects the free variable into the step, and what is observed is quantum indeterminacy; the two are faces of one cut that do not race on an external clock, while in causal rank observation always registers the trace of the act.
+The way this causal horizon is perceived has two faces: at the moving edge, the distinguishing act draws held trace and unheld horizon at once rather than receiving a pre-existing event crossing from backstage, as [The Mind as a Moving Edge](../the-mind-as-a-moving-edge/) traces. From the third-person outside, an outside observer registering a fresh, unfixed distinction at the horizon records it as indeterminate quantum action; physics encodes its ensemble statistics with probability waves, and the textbook "collapse of the wave function" is, formally, a step in the modelling. From the first-person inside, a conscious subject undergoing state selection at the same causal frontier experiences it as free choice. The Mind injects the free variable into the step, and what is observed is quantum indeterminacy; the two are faces of one cut that do not race on an external clock, while in causal rank observation always registers the trace of the act.
 
 ## 四、 心智是被经验的现实的地平线 / 4. The Mind as the Horizon of Experienced Reality
 
@@ -60,9 +60,9 @@ Misreading emergence reaches directly into lived life when human civilisation is
 
 ```mermaid
 flowchart TD
-    subgraph S_Edge["地平线上的越过"]
+    subgraph S_Edge["移动地平线上的切分"]
         direction TB
-        E1["未被观察的因果越入区分"]
+        E1["新的切分划出持握的痕迹与未持握的地平线"]
         E2["外面是量子的不确定，里面是选择"]
     end
     subgraph S_Domains["三个领域的下游"]
@@ -95,9 +95,9 @@ When individual choices collide and negotiate amid material friction, bounded by
 
 ```mermaid
 flowchart TD
-    subgraph S_Edge["The crossing at the horizon"]
+    subgraph S_Edge["The cut at the moving horizon"]
         direction TB
-        E1["Unobserved causality crosses into distinction"]
+        E1["A fresh cut draws held trace and unheld horizon"]
         E2["Outside it is indeterminacy, inside it is choice"]
     end
     subgraph S_Domains["Downstream in three domains"]
