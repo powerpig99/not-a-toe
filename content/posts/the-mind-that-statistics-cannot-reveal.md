@@ -63,7 +63,7 @@ flowchart TD
     subgraph S_Mis["误归因（形象滞后与否认能动）"]
         direction TB
         X1["因果倒置：把回归曲线或词元流当作生成引擎"]
-        X2["让渡主权：把个体中心降格为棋子并将心智投射给残余"]
+        X2["否认主权：把个体中心当作棋子并将心智投射给残余"]
         X1 --> X2
     end
     M2 ==>|"留下足迹并调度有界模型"| T1
@@ -98,7 +98,7 @@ flowchart TD
     subgraph S_Mis["Misattribution (Image Lag & Disowned Agency)"]
         direction TB
         X1["Causal Inversion: Treating the regression curve or token stream as the engine"]
-        X2["Disowned Sovereignty: Reducing centers to pawns while projecting mind onto residue"]
+        X2["Disowned Sovereignty: Treating centers as pawns while projecting mind onto residue"]
         X1 --> X2
     end
     M2 ==>|"Leaves footprints and dispatches bounded models"| T1
