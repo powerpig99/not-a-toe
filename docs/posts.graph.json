@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-02T11:37:01.868Z",
+    "generated_at": "2027-01-02T11:56:01.609Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -66,10 +66,10 @@
       "content/posts/cong-xing-shi-mi-si-dao-luo-ji-bi-huan.md": "0d7fa0f803bc",
       "content/posts/conscience-power-delegation.md": "0130fcfb3881",
       "content/posts/consciousness-ascription-and-the-quantum-cut.md": "484cfcf80779",
-      "content/posts/consciousness-never-appears-as-data-among-data.md": "57888cbbecd2",
+      "content/posts/consciousness-never-appears-as-data-among-data.md": "2cb847cdf06b",
       "content/posts/constraints_are_ground.md": "96914a515aa6",
       "content/posts/context-engineering-essay.md": "0ae3d3568ecf",
-      "content/posts/continuous-learning-as-expression-and-simulation.md": "b44756982153",
+      "content/posts/continuous-learning-as-expression-and-simulation.md": "42ca59f202e5",
       "content/posts/coordinate-systems-mind-and-degrees-of-freedom.md": "fb1357217956",
       "content/posts/coordinates-in-flux-negation-and-self-anchoring.md": "3982e33b5e12",
       "content/posts/cuo-zhi-de-yin-guo-yu-xin-zhi-bian-yi-qi.md": "1da47f25b2c3",
@@ -278,7 +278,7 @@
       "content/posts/the-boundary-of-perception-and-the-infinity-of-understanding.md": "3dc89db825ea",
       "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md": "41f737df2170",
       "content/posts/the-boundary-of-the-frame.md": "60e0633745c9",
-      "content/posts/the-brain-does-not-backprop.md": "e1886dd17252",
+      "content/posts/the-brain-does-not-backprop.md": "3eb7dc5f9778",
       "content/posts/the-builders-absence-and-the-self-consistent-cycle-of-explanation.md": "e02895f7c023",
       "content/posts/the-built-in-infinity-of-integers-and-the-backgrounded-choice.md": "c10ac0917b37",
       "content/posts/the-capability-reversal-of-empathy-and-the-contest-of-boundaries.md": "e02a94af9e7e",
@@ -375,7 +375,7 @@
       "content/posts/the-invisible-first-move.md": "d24d5a5b451d",
       "content/posts/the-invisible-gods-eye.md": "bd08934dada8",
       "content/posts/the-invisible-observer-and-the-delusion-of-lossless-transmission.md": "b87af4026bf1",
-      "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "ee265212f7f8",
+      "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md": "6d7253b585a8",
       "content/posts/the-irreducible-observer.md": "3ed650eb599b",
       "content/posts/the-irreducible-prior-of-decision-and-consequence.md": "56f2887a453d",
       "content/posts/the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms.md": "109b5d9f36e5",
@@ -568,10 +568,10 @@
     },
     "stats": {
       "posts": 532,
-      "edges": 17420,
-      "unique_directed": 8579,
+      "edges": 17430,
+      "unique_directed": 8583,
       "missing_targets": 0,
-      "one_way": 2215,
+      "one_way": 2219,
       "isolated": 0,
       "posts_with_outbound": 532,
       "book_pages": 25,
@@ -2488,9 +2488,9 @@
       "slug": "consciousness-never-appears-as-data-among-data",
       "path": "content/posts/consciousness-never-appears-as-data-among-data.md",
       "title": "意识从不作为数据出现在数据之中 / Consciousness Never Appears as Data Among Data",
-      "hash": "57888cbbecd2",
+      "hash": "2cb847cdf06b",
       "in_degree": 31,
-      "out_degree": 29,
+      "out_degree": 30,
       "links_out": [
         "no-genius-can-solve-the-knowledge-problem",
         "causality-all-the-way",
@@ -2505,6 +2505,7 @@
         "an-observation-by-its-own-standard",
         "complexity-obscures-emergence-as-the-act-of-mind",
         "the-desire-for-closure-in-quantum-computing-and-the-immovable-cut",
+        "the-mind-as-a-moving-edge",
         "individual-choices-as-the-only-causal-levers",
         "the-rational-choice-postulate-is-the-original-sin",
         "openness-is-consistency",
@@ -2567,9 +2568,9 @@
       "slug": "continuous-learning-as-expression-and-simulation",
       "path": "content/posts/continuous-learning-as-expression-and-simulation.md",
       "title": "持续学习作为表达与模拟 / Continuous Learning as Expression and Simulation",
-      "hash": "b44756982153",
+      "hash": "42ca59f202e5",
       "in_degree": 28,
-      "out_degree": 30,
+      "out_degree": 31,
       "links_out": [
         "two-phase-sleep-and-deep-sleep-continual-learning",
         "openness-is-consistency",
@@ -2590,6 +2591,7 @@
         "fixed-by-nothing",
         "the-open-question-is-determinisms-demand",
         "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
+        "the-mind-as-a-moving-edge",
         "your-codebase-is-memory",
         "what-always-listens-cannot-originate",
         "the-orthogonal-refusal",
@@ -8660,9 +8662,9 @@
       "slug": "the-brain-does-not-backprop",
       "path": "content/posts/the-brain-does-not-backprop.md",
       "title": "大脑不进行反向传播，而是正向传导 / The Brain Does Not Backprop, but Propagates",
-      "hash": "e1886dd17252",
+      "hash": "3eb7dc5f9778",
       "in_degree": 11,
-      "out_degree": 13,
+      "out_degree": 14,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
         "ren-sheng-shi-yi-ge-chi-xu-de-zi-wo-die-dai-guo-cheng",
@@ -8675,6 +8677,7 @@
         "not-a-theory-of-everything",
         "your-codebase-is-memory",
         "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
+        "the-mind-as-a-moving-edge",
         "the-flight-analogy-leaves-the-mind-untouched",
         "what-hinton-failed-to-understand"
       ]
@@ -11186,11 +11189,12 @@
       "slug": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "path": "content/posts/the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables.md",
       "title": "自我变化的不可还原与自由变量的统计表象 / The Irreducibility of Self-Change and the Statistical Appearance of Free Variables",
-      "hash": "ee265212f7f8",
+      "hash": "6d7253b585a8",
       "in_degree": 14,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-source-of-shared-change",
+        "the-mind-as-a-moving-edge",
         "how-belief-actually-changes",
         "the-irreversible-direction-of-causality-and-the-generation-of-institutional-symptoms",
         "growing-the-solver-not-solving-the-child",
@@ -11741,7 +11745,7 @@
       "path": "content/posts/the-mind-as-a-moving-edge.md",
       "title": "心智即移动的前沿 / The Mind as a Moving Edge",
       "hash": "4eedaddc696e",
-      "in_degree": 18,
+      "in_degree": 22,
       "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -28493,6 +28497,18 @@
     },
     {
       "from": "consciousness-never-appears-as-data-among-data",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "consciousness-never-appears-as-data-among-data",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
+    },
+    {
+      "from": "consciousness-never-appears-as-data-among-data",
       "to": "individual-choices-as-the-only-causal-levers",
       "rel": "points_to",
       "label": "个体抉择是唯一的因果杠杆"
@@ -28517,6 +28533,12 @@
     },
     {
       "from": "consciousness-never-appears-as-data-among-data",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "consciousness-never-appears-as-data-among-data",
       "to": "openness-is-consistency",
       "rel": "points_to",
       "label": "开放即一致"
@@ -28532,6 +28554,12 @@
       "to": "observation-distinguishing-activity-and-the-open-ground-of-mind",
       "rel": "points_to",
       "label": "观察、区分活动与心智的开放地基"
+    },
+    {
+      "from": "consciousness-never-appears-as-data-among-data",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "consciousness-never-appears-as-data-among-data",
@@ -29075,6 +29103,12 @@
     },
     {
       "from": "continuous-learning-as-expression-and-simulation",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "continuous-learning-as-expression-and-simulation",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "你的代码库即是记忆"
@@ -29108,6 +29142,12 @@
       "to": "the-real-scarcity-is-not-memory-but-continuous-re-tracing",
       "rel": "points_to",
       "label": "The Real Scarcity Is Not Memory, But Continuous Re-Tracing"
+    },
+    {
+      "from": "continuous-learning-as-expression-and-simulation",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "continuous-learning-as-expression-and-simulation",
@@ -71789,6 +71829,12 @@
     },
     {
       "from": "the-brain-does-not-backprop",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-brain-does-not-backprop",
       "to": "your-codebase-is-memory",
       "rel": "points_to",
       "label": "Your Codebase Is Memory"
@@ -71798,6 +71844,12 @@
       "to": "boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems",
       "rel": "points_to",
       "label": "Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems"
+    },
+    {
+      "from": "the-brain-does-not-backprop",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-brain-does-not-backprop",
@@ -88469,9 +88521,21 @@
     },
     {
       "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
       "to": "how-belief-actually-changes",
       "rel": "points_to",
       "label": "信念如何真正改变"
+    },
+    {
+      "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
