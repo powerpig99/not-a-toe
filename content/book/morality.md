@@ -38,3 +38,4 @@ The essays here trace the recursive contradiction of entrusted morality, how ext
 - [道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning](../../posts/the-moral-high-ground-cannot-substitute-for-positioning/)
 - [地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity](../../posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)
 - [消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself](../../posts/the-desire-to-eliminate-evil-is-closure-itself/)
+- [伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability](../../posts/the-internal-telos-of-ethics-and-its-non-externalizability/)

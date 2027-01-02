@@ -1306,6 +1306,15 @@ Hilbert's program takes as its premise that all mathematical statements can be s
 
 → [为何数学永远解不完 / Why Mathematics Can Never Be Solved](../../posts/why-mathematics-can-never-be-solved/) · [递归形式系统中作为记忆与控制的边界条件图 / Boundary-Condition Graphs as Memory and Control in Recursive Formal Systems](../../posts/boundary-condition-graphs-as-memory-and-control-in-recursive-formal-systems/) · [没有系统能被保持封闭 / No System Can Be Kept Closed](../../posts/no-system-can-be-kept-closed/)
 
+### 休谟的是与应当问题 / Hume's Is-Ought Problem
+`哲学 / Philosophical`
+
+休谟的是与应当问题要求论证从“是什么”过渡到“应当是什么”时给出理由，在揭出某种价值不声不响进入论证之处时有用；一旦被框定为两类命题之间缺失的一座桥，它便因引人补上一条“应当”前提而到达边界，因为“是”报告已经登记的结果，而“应当”是下一次行动的朝向，取自作出抉择的心智所想要的，并由它自己迈出的一步来落定。
+
+Hume's is-ought problem asks for a reason when an argument passes from what is to what ought to be, which is of use in exposing where a value enters unannounced; framed as a missing bridge between two kinds of proposition, it reaches its boundary by inviting a supplied ought-premise, since an "is" reports an effect already registered while an "ought" is the heading of the next act, drawn from what the choosing Mind wants and settled by its own step.
+
+→ [伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability](../../posts/the-internal-telos-of-ethics-and-its-non-externalizability/)
+
 ### 内在形而上学 / Immanent Metaphysics
 `哲学 / Philosophical`
 
@@ -3592,7 +3601,7 @@ AI 对齐框架将高阶语言模型当作承载所在的道德行动者、须�
 
 AI alignment frameworks treat advanced language models as locus-bearing moral agents whose values must be shaped to prevent harm, which is of use in specifying behavioral bounds, refusal policies, and safety prompt design; they reach their boundary when projecting agency onto statistical weights displaces the attribution of causal responsibility away from the humans who train, deploy, and steer the instrument, while responsibility stays with them.
 
-→ [从AGI的“神性错置”到使用者的自我对齐 / From the Misallocated Sentience of AGI to Human Realignment](../../posts/from-the-misallocated-sentience-of-agi-to-human-realignment/) · [个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk](../../posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk/)
+→ [从AGI的“神性错置”到使用者的自我对齐 / From the Misallocated Sentience of AGI to Human Realignment](../../posts/from-the-misallocated-sentience-of-agi-to-human-realignment/) · [个体选择作为 AI 风险的终极独立变量 / Individual Choice as the Ultimate Independent Variable of AI Risk](../../posts/individual-choice-as-the-ultimate-independent-variable-of-ai-risk/) · [伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability](../../posts/the-internal-telos-of-ethics-and-its-non-externalizability/)
 
 ### 货币作为协作账本 / Money as Coordination Ledger
 `经济 / Economic`
@@ -3646,7 +3655,7 @@ Dispositional moral attribution passes verdicts on others' rises and falls—suc
 
 Moral vocabulary presumes good and evil describe consequences, which is of use in coordinating a group's action; it reaches its boundary in that it inserts evaluative overlays between agent and raw outcome—diluting the feedback that compounds ownership—and operates as compensatory currency when a local seeing falls short of actualized generative yield, shielding the protagonist self-image without paying the friction of updating.
 
-→ [道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom](../../posts/moral-language-dilutes-the-feedback-that-scales-freedom/) · [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/) · [让渡主权的幂律法则 / The Power-Law of Surrendered Agency](../../posts/the-power-law-of-surrendered-agency/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/) · [道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning](../../posts/the-moral-high-ground-cannot-substitute-for-positioning/) · [保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion](../../posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion/) · [秩序、剩余与道德拦截 / Order, Surplus, and the Moral Intercept](../../posts/order-surplus-and-the-moral-intercept/)
+→ [道德语言稀释自由复利的反馈 / Moral Language Dilutes the Feedback That Scales Freedom](../../posts/moral-language-dilutes-the-feedback-that-scales-freedom/) · [强求善意的残暴与范畴反馈的因果遮蔽 / Compulsory Kindness and the Obscuration of Categorical Feedback](../../posts/compulsory-kindness-and-the-obscuration-of-categorical-feedback/) · [让渡主权的幂律法则 / The Power-Law of Surrendered Agency](../../posts/the-power-law-of-surrendered-agency/) · [净生产者的最终约束 / The Ultimate Constraint of the Net Producer](../../posts/the-ultimate-constraint-of-the-net-producer/) · [投影的阶梯与因果的锚点 / The Ladder of Projections and the Anchor of Causality](../../posts/tou-ying-de-jie-ti-yu-yin-guo-de-mao-dian/) · [鸡蛋与墙的二分维持自我形象并停止更新 / The Binary of Egg and Wall Preserves the Self-Image and Halts Updating](../../posts/the-binary-of-egg-and-wall/) · [剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation](../../posts/surplus-local-gradients-and-moral-compensation/) · [道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning](../../posts/the-moral-high-ground-cannot-substitute-for-positioning/) · [保证资金下的残余误差与声誉幻觉 / Residual Error under Guaranteed Funding and the Reputation Illusion](../../posts/residual-error-under-guaranteed-funding-and-the-reputation-illusion/) · [秩序、剩余与道德拦截 / Order, Surplus, and the Moral Intercept](../../posts/order-surplus-and-the-moral-intercept/) · [伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability](../../posts/the-internal-telos-of-ethics-and-its-non-externalizability/)
 
 ### 道德实在论 / Moral Realism
 `哲学 / Philosophical`
@@ -3655,7 +3664,7 @@ Moral vocabulary presumes good and evil describe consequences, which is of use i
 
 Moral realism takes moral categories as properties standing above disagreement in the world, which is of use in signaling alignment, coordinating shared expectations, and orienting a center's own next step as a compass toward narrower lag; it reaches its boundary in that judgment words are labels generated when aligned preferences densify until they carry the feel of the obvious, encoding the speaker's status, threat perception, and defensive posture, and once held as a warrant that other loci must re-trace the same alignment, registered resonance is misread as objective discovery and a differing preference is scored as defect.
 
-→ [道德语言作为投影 / Moral Language as Projection](../../posts/moral-language-as-projection/) · [偏好聚类与评判语言 / Preference Clusters and the Language of Judgment](../../posts/preference-clusters-and-the-language-of-judgment/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity](../../posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/)
+→ [道德语言作为投影 / Moral Language as Projection](../../posts/moral-language-as-projection/) · [偏好聚类与评判语言 / Preference Clusters and the Language of Judgment](../../posts/preference-clusters-and-the-language-of-judgment/) · [拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards](../../posts/the-boundary-of-refusal-and-the-imposition-of-standards/) · [地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity](../../posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity/) · [伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability](../../posts/the-internal-telos-of-ethics-and-its-non-externalizability/)
 
 ### 道德化苛求他人开放 / Moralistic Demand for Openness
 `哲学 / Philosophical`

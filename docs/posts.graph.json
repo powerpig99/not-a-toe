@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-02T10:07:28.085Z",
+    "generated_at": "2027-01-02T10:35:31.594Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -368,6 +368,7 @@
       "content/posts/the-insider-presumption-and-the-causal-inversion-of-reactive-containment.md": "b9d1f7be32b3",
       "content/posts/the-interesting-case-of-rubin.md": "f041afd2cb56",
       "content/posts/the-internal-conflict-of-truth-and-the-extension-of-the-frame.md": "35490a854ea1",
+      "content/posts/the-internal-telos-of-ethics-and-its-non-externalizability.md": "6c6463860878",
       "content/posts/the-inversion-of-reading-and-the-order-of-inference.md": "e483a17a1812",
       "content/posts/the-inversion-of-the-harness-and-the-driver-seat-asymmetry.md": "341894feeac4",
       "content/posts/the-inversion-of-the-protocol-and-the-silencing-of-the-causal-loop.md": "f5b8757b7095",
@@ -545,7 +546,7 @@
       "content/book/collective-and-ideology.md": "cbc8186d1b41",
       "content/book/consciousness.md": "55672fdd349d",
       "content/book/economics.md": "069c09d7e96d",
-      "content/book/index-of-premises.md": "41f8f49c6bed",
+      "content/book/index-of-premises.md": "7a98c06490c1",
       "content/book/intelligence.md": "fca3208569b2",
       "content/book/knowledge-and-learning.md": "089e1ea56a3d",
       "content/book/language-and-expression.md": "e6aa5eeb3e28",
@@ -554,7 +555,7 @@
       "content/book/mathematics.md": "faec42554829",
       "content/book/meaning-and-transcendence.md": "85824b01375a",
       "content/book/method.md": "dfd1b1426dfa",
-      "content/book/morality.md": "7c2810f170eb",
+      "content/book/morality.md": "861dde616d09",
       "content/book/organizations-and-institutions.md": "1e14d5a9cb1b",
       "content/book/physics.md": "6ae30d09651e",
       "content/book/preface.md": "09791dd76ace",
@@ -566,16 +567,16 @@
       "content/book/tools-and-progress.md": "1400042cbe2a"
     },
     "stats": {
-      "posts": 531,
-      "edges": 17386,
-      "unique_directed": 8562,
+      "posts": 532,
+      "edges": 17412,
+      "unique_directed": 8575,
       "missing_targets": 0,
-      "one_way": 2200,
+      "one_way": 2213,
       "isolated": 0,
-      "posts_with_outbound": 531,
+      "posts_with_outbound": 532,
       "book_pages": 25,
-      "book_edges": 2191,
-      "posts_reached_by_book": 531
+      "book_edges": 2196,
+      "posts_reached_by_book": 532
     }
   },
   "hubs_in": [
@@ -3110,7 +3111,7 @@
       "path": "content/posts/e-shi-feng-bi-de-shan.md",
       "title": "恶是封闭的善 / Evil Is Closed Good",
       "hash": "180ba3d58b80",
-      "in_degree": 10,
+      "in_degree": 11,
       "out_degree": 10,
       "links_out": [
         "potential-infinity-and-the-temporary-closures-of-mathematical-thought",
@@ -3549,7 +3550,7 @@
       "path": "content/posts/externalized-virtue-becomes-its-opposite.md",
       "title": "外化善意走向其反面 / Externalized Virtue Becomes Its Opposite",
       "hash": "c852ae20259b",
-      "in_degree": 32,
+      "in_degree": 33,
       "out_degree": 30,
       "links_out": [
         "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
@@ -3902,7 +3903,7 @@
       "path": "content/posts/from-the-misallocated-sentience-of-agi-to-human-realignment.md",
       "title": "从AGI的“神性错置”到使用者的自我对齐 / From the Misallocated Sentience of AGI to Human Realignment",
       "hash": "541e1b3609f6",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 13,
       "links_out": [
         "intelligence-belongs-only-to-the-mind",
@@ -4185,7 +4186,7 @@
       "path": "content/posts/happiness-is-the-relation-of-desire-to-state.md",
       "title": "幸福是欲望与状态的关系 / Happiness Is the Relation of Desire to State",
       "hash": "cb2d29e8cb0d",
-      "in_degree": 4,
+      "in_degree": 5,
       "out_degree": 10,
       "links_out": [
         "the-initial-distinction",
@@ -4448,7 +4449,7 @@
       "path": "content/posts/how-to-fix-your-whole-life-in-one-split-second.md",
       "title": "如何在一瞬间修正你的整个人生 / How to Fix Your Whole Life in One Split Second",
       "hash": "34361750dcd1",
-      "in_degree": 14,
+      "in_degree": 15,
       "out_degree": 16,
       "links_out": [
         "agency-contradiction-and-the-relocation-of-power",
@@ -6774,7 +6775,7 @@
       "path": "content/posts/preference-clusters-and-the-language-of-judgment.md",
       "title": "偏好聚类与评判语言 / Preference Clusters and the Language of Judgment",
       "hash": "2d03b778d075",
-      "in_degree": 29,
+      "in_degree": 30,
       "out_degree": 29,
       "links_out": [
         "the-source-of-shared-change",
@@ -7097,7 +7098,7 @@
       "path": "content/posts/recursive-contradiction-of-entrusted-morality.md",
       "title": "托付道德的自指悖论 / The Recursive Contradiction of Entrusted Morality",
       "hash": "ff43164c1c71",
-      "in_degree": 7,
+      "in_degree": 8,
       "out_degree": 7,
       "links_out": [
         "not-a-theory-of-everything",
@@ -7870,7 +7871,7 @@
       "path": "content/posts/surplus-local-gradients-and-moral-compensation.md",
       "title": "剩余、局部斜率与道德补偿 / Surplus, Local Gradients, and Moral Compensation",
       "hash": "25d460129a05",
-      "in_degree": 8,
+      "in_degree": 9,
       "out_degree": 19,
       "links_out": [
         "order-surplus-and-the-moral-intercept",
@@ -8236,7 +8237,7 @@
       "path": "content/posts/the-authorization-of-the-map-and-the-fading-of-friction-sensitivity.md",
       "title": "地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity",
       "hash": "7991458f56c5",
-      "in_degree": 13,
+      "in_degree": 14,
       "out_degree": 19,
       "links_out": [
         "how-belief-actually-changes",
@@ -8598,7 +8599,7 @@
       "path": "content/posts/the-boundary-of-refusal-and-the-imposition-of-standards.md",
       "title": "拒绝的边界与标准的强加 / The Boundary of Refusal and the Imposition of Standards",
       "hash": "41f737df2170",
-      "in_degree": 18,
+      "in_degree": 19,
       "out_degree": 12,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -10543,7 +10544,7 @@
       "path": "content/posts/the-geometry-of-the-cut.md",
       "title": "切分的几何学 / The Geometry of the Cut",
       "hash": "1fc2cc0a5e0c",
-      "in_degree": 3,
+      "in_degree": 4,
       "out_degree": 4,
       "links_out": [
         "the-causal-inversion-of-partnership",
@@ -10917,7 +10918,7 @@
       "path": "content/posts/the-initial-distinction.md",
       "title": "最初的区分 / The Initial Distinction",
       "hash": "b22b4ebc4f7e",
-      "in_degree": 6,
+      "in_degree": 7,
       "out_degree": 7,
       "links_out": [
         "good-and-evil-are-the-two-sides-of-the-coin-and-the-cut",
@@ -10995,6 +10996,31 @@
         "no-system-can-be-kept-closed",
         "openness-is-consistency",
         "clarity-isnt-a-state-you-arrive-at"
+      ]
+    },
+    {
+      "id": "post:the-internal-telos-of-ethics-and-its-non-externalizability",
+      "kind": "post",
+      "slug": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "path": "content/posts/the-internal-telos-of-ethics-and-its-non-externalizability.md",
+      "title": "伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability",
+      "hash": "6c6463860878",
+      "in_degree": 0,
+      "out_degree": 13,
+      "links_out": [
+        "the-initial-distinction",
+        "how-to-fix-your-whole-life-in-one-split-second",
+        "preference-clusters-and-the-language-of-judgment",
+        "surplus-local-gradients-and-moral-compensation",
+        "the-moral-high-ground-cannot-substitute-for-positioning",
+        "the-boundary-of-refusal-and-the-imposition-of-standards",
+        "externalized-virtue-becomes-its-opposite",
+        "happiness-is-the-relation-of-desire-to-state",
+        "the-geometry-of-the-cut",
+        "recursive-contradiction-of-entrusted-morality",
+        "from-the-misallocated-sentience-of-agi-to-human-realignment",
+        "e-shi-feng-bi-de-shan",
+        "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity"
       ]
     },
     {
@@ -11993,7 +12019,7 @@
       "path": "content/posts/the-moral-high-ground-cannot-substitute-for-positioning.md",
       "title": "道德高地无法替代定位 / The Moral High Ground Cannot Substitute for Positioning",
       "hash": "ea8f2dbfb24e",
-      "in_degree": 5,
+      "in_degree": 6,
       "out_degree": 15,
       "links_out": [
         "hierarchy-from-individual-difference",
@@ -87202,6 +87228,162 @@
       "label": "Clarity Isn't a State You Arrive At. It's the Movement Itself."
     },
     {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-initial-distinction",
+      "rel": "points_to",
+      "label": "最初的区分"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-initial-distinction",
+      "rel": "points_to",
+      "label": "The Initial Distinction"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "how-to-fix-your-whole-life-in-one-split-second",
+      "rel": "points_to",
+      "label": "如何在一瞬间修正你的整个人生"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "how-to-fix-your-whole-life-in-one-split-second",
+      "rel": "points_to",
+      "label": "How to Fix Your Whole Life in One Split Second"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "preference-clusters-and-the-language-of-judgment",
+      "rel": "points_to",
+      "label": "偏好聚类与评判语言"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "preference-clusters-and-the-language-of-judgment",
+      "rel": "points_to",
+      "label": "Preference Clusters and the Language of Judgment"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "剩余、局部斜率与道德补偿"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "道德高地无法替代定位"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "surplus-local-gradients-and-moral-compensation",
+      "rel": "points_to",
+      "label": "Surplus, Local Gradients, and Moral Compensation"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-moral-high-ground-cannot-substitute-for-positioning",
+      "rel": "points_to",
+      "label": "The Moral High Ground Cannot Substitute for Positioning"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "拒绝的边界与标准的强加"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "externalized-virtue-becomes-its-opposite",
+      "rel": "points_to",
+      "label": "外化善意走向其反面"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-boundary-of-refusal-and-the-imposition-of-standards",
+      "rel": "points_to",
+      "label": "The Boundary of Refusal and the Imposition of Standards"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "externalized-virtue-becomes-its-opposite",
+      "rel": "points_to",
+      "label": "Externalized Virtue Becomes Its Opposite"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "happiness-is-the-relation-of-desire-to-state",
+      "rel": "points_to",
+      "label": "幸福是欲望与状态的关系"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "happiness-is-the-relation-of-desire-to-state",
+      "rel": "points_to",
+      "label": "Happiness Is the Relation of Desire to State"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-geometry-of-the-cut",
+      "rel": "points_to",
+      "label": "切分的几何学"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-geometry-of-the-cut",
+      "rel": "points_to",
+      "label": "The Geometry of the Cut"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "recursive-contradiction-of-entrusted-morality",
+      "rel": "points_to",
+      "label": "托付道德的自指悖论"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "recursive-contradiction-of-entrusted-morality",
+      "rel": "points_to",
+      "label": "The Recursive Contradiction of Entrusted Morality"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "from-the-misallocated-sentience-of-agi-to-human-realignment",
+      "rel": "points_to",
+      "label": "从AGI的“神性错置”到使用者的自我对齐"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "from-the-misallocated-sentience-of-agi-to-human-realignment",
+      "rel": "points_to",
+      "label": "From the Misallocated Sentience of AGI to Human Realignment"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "e-shi-feng-bi-de-shan",
+      "rel": "points_to",
+      "label": "恶是封闭的善"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "e-shi-feng-bi-de-shan",
+      "rel": "points_to",
+      "label": "Evil Is Closed Good"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "地图的权威化与实时摩擦感知的消退"
+    },
+    {
+      "from": "the-internal-telos-of-ethics-and-its-non-externalizability",
+      "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
+      "rel": "points_to",
+      "label": "The Authorization of the Map and the Fading of Friction Sensitivity"
+    },
+    {
       "from": "the-inversion-of-reading-and-the-order-of-inference",
       "to": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
       "rel": "points_to",
@@ -120060,8 +120242,8 @@
         "slug": "index-of-premises",
         "path": "content/book/index-of-premises.md",
         "title": "前提索引 / Index of Premises",
-        "hash": "41f8f49c6bed",
-        "out_degree": 531
+        "hash": "7a98c06490c1",
+        "out_degree": 532
       },
       {
         "id": "book:intelligence",
@@ -120141,8 +120323,8 @@
         "slug": "morality",
         "path": "content/book/morality.md",
         "title": "善恶界限与道德账本 / Moral Boundaries and the Ledger of Good and Evil",
-        "hash": "7c2810f170eb",
-        "out_degree": 26
+        "hash": "861dde616d09",
+        "out_degree": 27
       },
       {
         "id": "book:organizations-and-institutions",
@@ -123064,6 +123246,12 @@
         "to": "no-system-can-be-kept-closed",
         "rel": "collects",
         "label": "没有系统能被保持封闭 / No System Can Be Kept Closed"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-internal-telos-of-ethics-and-its-non-externalizability",
+        "rel": "collects",
+        "label": "伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability"
       },
       {
         "from": "book:index-of-premises",
@@ -126901,6 +127089,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-internal-telos-of-ethics-and-its-non-externalizability",
+        "rel": "collects",
+        "label": "伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "the-generative-mechanics-of-value-money-and-wealth",
         "rel": "collects",
         "label": "价值、货币与财富的生成机制 / The Generative Mechanics of Value, Money, and Wealth"
@@ -127057,6 +127251,12 @@
       },
       {
         "from": "book:index-of-premises",
+        "to": "the-internal-telos-of-ethics-and-its-non-externalizability",
+        "rel": "collects",
+        "label": "伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability"
+      },
+      {
+        "from": "book:index-of-premises",
         "to": "moral-language-as-projection",
         "rel": "collects",
         "label": "道德语言作为投影 / Moral Language as Projection"
@@ -127078,6 +127278,12 @@
         "to": "the-authorization-of-the-map-and-the-fading-of-friction-sensitivity",
         "rel": "collects",
         "label": "地图的权威化与实时摩擦感知的消退 / The Authorization of the Map and the Fading of Friction Sensitivity"
+      },
+      {
+        "from": "book:index-of-premises",
+        "to": "the-internal-telos-of-ethics-and-its-non-externalizability",
+        "rel": "collects",
+        "label": "伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability"
       },
       {
         "from": "book:index-of-premises",
@@ -132298,6 +132504,12 @@
         "to": "the-desire-to-eliminate-evil-is-closure-itself",
         "rel": "collects",
         "label": "消除恶之欲即闭合本身 / The Desire to Eliminate Evil Is Closure Itself"
+      },
+      {
+        "from": "book:morality",
+        "to": "the-internal-telos-of-ethics-and-its-non-externalizability",
+        "rel": "collects",
+        "label": "伦理的内部目的与不可外化 / The Internal Telos of Ethics and Its Non-Externalizability"
       },
       {
         "from": "book:organizations-and-institutions",
