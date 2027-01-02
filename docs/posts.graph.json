@@ -3,7 +3,7 @@
     "projection": "disposable",
     "not_source_of_truth": true,
     "regenerate": "node scripts/project-posts-graph.mjs",
-    "generated_at": "2027-01-02T10:53:53.168Z",
+    "generated_at": "2027-01-02T11:20:12.591Z",
     "project": "not-a-toe",
     "source_glob": "content/posts/*.md + content/book/*.md",
     "link_pattern": "](../slug/) in posts · ](../../posts/slug/) in book",
@@ -294,7 +294,7 @@
       "content/posts/the-closed-n-and-the-open-reality.md": "93e6b5688da5",
       "content/posts/the-coin-of-good-and-evil-and-the-road-to-hell.md": "91f98b3513be",
       "content/posts/the-collapsed-debate.md": "9621562f14eb",
-      "content/posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description.md": "70db3e7c3253",
+      "content/posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description.md": "b207a9295e9b",
       "content/posts/the-comment-is-not-the-code.md": "2328fa9f9f97",
       "content/posts/the-comparison-that-relocates-the-cause.md": "b2671ed32f8b",
       "content/posts/the-compassion-is-the-mechanism-of-obscuration.md": "28d41a960fc7",
@@ -568,10 +568,10 @@
     },
     "stats": {
       "posts": 532,
-      "edges": 17416,
-      "unique_directed": 8577,
+      "edges": 17418,
+      "unique_directed": 8578,
       "missing_targets": 0,
-      "one_way": 2213,
+      "one_way": 2214,
       "isolated": 0,
       "posts_with_outbound": 532,
       "book_pages": 25,
@@ -9062,15 +9062,16 @@
       "slug": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
       "path": "content/posts/the-collective-appearance-of-free-choice-and-the-secondary-place-of-description.md",
       "title": "自由选择的集体表象与描述的次级位置 / The Collective Appearance of Free Choice and the Secondary Place of Description",
-      "hash": "70db3e7c3253",
+      "hash": "b207a9295e9b",
       "in_degree": 17,
-      "out_degree": 16,
+      "out_degree": 17,
       "links_out": [
         "the-inversion-of-reading-and-the-order-of-inference",
         "wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai",
         "liberation-rhetoric-begins-by-defining-captivity",
         "the-mirror-handshake-of-power",
         "agency-contradiction-and-the-relocation-of-power",
+        "the-mind-as-a-moving-edge",
         "individual-choices-as-the-only-causal-levers",
         "determinism-is-the-statistical-signature-of-micro-indeterminism",
         "the-irreducibility-of-self-change-and-the-statistical-appearance-of-free-variables",
@@ -11739,7 +11740,7 @@
       "path": "content/posts/the-mind-as-a-moving-edge.md",
       "title": "心智即移动的前沿 / The Mind as a Moving Edge",
       "hash": "4eedaddc696e",
-      "in_degree": 16,
+      "in_degree": 17,
       "out_degree": 16,
       "links_out": [
         "the-scaffolding-we-forget",
@@ -74271,6 +74272,12 @@
     },
     {
       "from": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "心智即移动的前沿"
+    },
+    {
+      "from": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
       "to": "the-mirror-handshake-of-power",
       "rel": "points_to",
       "label": "The Mirror Handshake of Power"
@@ -74280,6 +74287,12 @@
       "to": "agency-contradiction-and-the-relocation-of-power",
       "rel": "points_to",
       "label": "Agency, Contradiction, and the Relocation of Power"
+    },
+    {
+      "from": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
+      "to": "the-mind-as-a-moving-edge",
+      "rel": "points_to",
+      "label": "The Mind as a Moving Edge"
     },
     {
       "from": "the-collective-appearance-of-free-choice-and-the-secondary-place-of-description",
