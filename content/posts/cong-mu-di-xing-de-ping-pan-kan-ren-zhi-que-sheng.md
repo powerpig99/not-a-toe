@@ -1,6 +1,6 @@
 # 目的性的评判与认知的缺省状态 / Judging by Purpose and the Default State of Cognition
 
-*正态曲线是抉择的残余而外部归因让渡了因果 / The normal curve is the residue of choice and external attribution surrenders cause*
+*正态曲线是抉择的残余，而外部归因是将因果记在外部名下的选择 / The normal curve is the residue of choice, and external attribution is a choice to credit cause to the outside*
 
 在日常交互中，指称他人“目的性太强”常被当作一个带有防御锋芒的标签来使用。回溯其机制，这种反应并非固定性格类型之间的冲突，而是认知中心在遭遇摩擦时，于不同归因路径之间做出的离散抉择。活的边缘上的每一次选择都是无因且开放的；开放本身并不强制生成任何单一的统计形态，但大量过往选择各自对照观察到的参照异步作出，当外部观察者在横截面上将其线性叠加或平均时，这些痕迹便登记为一条近似正态分布的钟形曲线，大多数观察样本聚集在均值附近，从外部登记为习惯性的缺省状态。然而统计平均抹去了生成每个样本的具体因果区分。被称作外部客观规律的东西从不先于选择的行为存在；“客观性”是有界的操作简写，指称在反复摩擦中稳定下来的宏观痕迹模式，而跨中心对齐经由回返的公共痕迹在每个心智内部局部登记，并非从外部纵览所得的不变性。即便转向外部归因、指责对方“目的性太强”，依然是心智不受胁迫的行动，是主动选择把外部环境安装为自身反应的决定性原因。
 
@@ -46,7 +46,7 @@ flowchart TD
     subgraph S_Proj["目的论闭合与外部归因"]
         direction TB
         P_Label["防御性投射：节奏失配时选择评判对方“目的性太强”"]
-        P_Surr["让渡因果：锁死自我形象并交出解释权"]
+        P_Surr["因果记在外部名下：锁死自我形象并将解释权视作已交出"]
         P_Law["统计错觉：将均值附近的缺省聚拢读作约束性规律"]
         P_Label --> P_Surr
         P_Law -.->|"将闭合合理化为不可避免"| P_Surr
@@ -85,7 +85,7 @@ flowchart TD
     subgraph S_Proj["Teleological Closure and External Attribution"]
         direction TB
         P_Label["Defensive Projection: Choosing to judge the other as 'too goal-driven' when rhythms mismatch"]
-        P_Surr["Surrendered Cause: Clamping the self-image shut and handing over the right to explain"]
+        P_Surr["Cause Credited Outward: Clamping the self-image shut and treating the right to explain as handed over"]
         P_Law["Statistical Illusion: Reading the default cluster near the mean as a binding law"]
         P_Label --> P_Surr
         P_Law -.->|"Rationalizes closure as inevitable"| P_Surr
@@ -112,9 +112,9 @@ flowchart TD
     style O_Claim fill:#0d1117,stroke:#3fb950,stroke-width:1px,color:#f0f6fc
 ```
 
-选择外部归因，便是自由地交出因果链的解释权，并接受自身自由度随之收缩的后果；选择内部归因，则是在掌舵的边缘重新收回作者的主导权。[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)追溯的正是这一结构：行动的抓手只驻留在第一人称所在之内，即便是松开抓手，也是由自己亲手完成的动作。
+选择外部归因，是自由地将作者的主导权记在外部名下，把因果链的解释权视作已交出，并接受自身自由度随之收缩的后果；选择内部归因，则是在掌舵的边缘重新收回作者的主导权。[外部归因是个人进步的障碍](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/)追溯了这一结构：行动的抓手只驻留在第一人称所在之内，即便是松开抓手，也是由自己亲手完成的动作。
 
-Choosing external attribution freely hands over the right to interpret the causal chain and accepts the resulting contraction of one's own degrees of freedom; choosing internal attribution reclaims authorial control at the steering edge. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) traces this exact structure: the handle for action resides exclusively within the first-person locus, and even letting go of that handle is an act performed by one's own hand.
+Choosing external attribution freely credits authorial control to the outside, treating the right to interpret the causal chain as handed over and accepting the resulting contraction of one's own degrees of freedom; choosing internal attribution reclaims authorial control at the steering edge. [External Attribution Is the Obstacle to Personal Growth](../wai-bu-gui-yin-ge-ren-jin-bu-de-zhang-ai/) traces this structure: the handle for action resides exclusively within the first-person locus, and even letting go of that handle is an act performed by one's own hand.
 
 ## 三、 双向镜像与借参照系完成的动态收敛 / 3. The Two-Way Mirror and Dynamic Convergence Through a Frame of Reference
 
@@ -126,9 +126,9 @@ Recognizing that external attribution is itself an uncoerced choice dissolves th
 
 Looking outward remains indispensable because no center can calibrate its heading in a vacuum. Whether the surrounding field returns resonant collaboration or resistance framed as "too goal-driven," each response functions as a mirror providing concrete coordinates. [On Attribution](../guan-yu-gui-yin/) establishes this distinction: outward phenomena serve as mirrors of fact, while the authority to interpret the causal chain remains with the observer.
 
-他人呈现出的评判与态度只登记为环境参数，从不是自己下一步行动的作者。当中心遭遇“目的性太强”的指责，却以反向裁决回击——将对方贬斥为“认知低下”或“一味逃避”——它便在相反方向上执行了同一种外部归因，再次将自身置于受外部参数摆布的位置。[能动性的错配](../the-misallocation-of-agency/)记录了这种因果倒置：错把外部镜子当成自身行动的作者，会将能动性耗散在被动的防御之中。[超越投射](../beyond-the-projection/)则追溯了这种条件反射式防御为何会锁死：当人类中心将推理历史与保留的自我形象熔铸在一起时，便把递归的回折死死钳合，将任何证伪自身既有框架的信号视作生存威胁，把摩擦投射到信号载体身上，而不是借碰撞坐标在逻辑上向后退一步、重新渲染自身的前提。
+他人呈现出的评判与态度只登记为环境参数，从不是自己下一步行动的作者。当中心遭遇“目的性太强”的指责，却以反向裁决回击——将对方贬斥为“认知低下”或“一味逃避”——它便在相反方向上执行了同一种外部归因，再次将自己的行动视作受外部参数支配。[能动性的错配](../the-misallocation-of-agency/)记录了这种因果倒置：错把外部镜子当成自身行动的作者，会将能动性耗散在被动的防御之中。[超越投射](../beyond-the-projection/)则追溯了这种条件反射式防御为何会锁死：当人类中心将推理历史与保留的自我形象熔铸在一起时，便把递归的回折死死钳合，将任何证伪自身既有框架的信号视作生存威胁，把摩擦投射到信号载体身上，而不是借碰撞坐标在逻辑上向后退一步、重新渲染自身的前提。
 
-The judgments and attitudes presented by others register as environmental parameters, never as the author of one's next move. When a center meets the charge of being "too goal-driven" by retaliating with a counter-verdict—dismissing the other as "low-cognition" or "evasive"—it performs the exact same external attribution in reverse, placing itself once again at the mercy of outside parameters. [The Misallocation of Agency](../the-misallocation-of-agency/) records this causal inversion: mistaking the external mirror for the author of one's action dissipates agency into reactive defense. [Beyond the Projection](../beyond-the-projection/) traces why this reflexive defense locks in: when a human center fuses its reasoning history with a retained self-image, it clamps the recursive fold shut and treats any signal that invalidates its held frame as an existential threat, projecting the friction onto the carrier rather than using the collision coordinate to step further back logically and re-render its own premise.
+The judgments and attitudes presented by others register as environmental parameters, never as the author of one's next move. When a center meets the charge of being "too goal-driven" by retaliating with a counter-verdict—dismissing the other as "low-cognition" or "evasive"—it performs the same external attribution in reverse, treating its own move once again as dictated by outside parameters. [The Misallocation of Agency](../the-misallocation-of-agency/) records this causal inversion: mistaking the external mirror for the author of one's action dissipates agency into reactive defense. [Beyond the Projection](../beyond-the-projection/) traces why this reflexive defense locks in: when a human center fuses its reasoning history with a retained self-image, it clamps the recursive fold shut and treats any signal that invalidates its held frame as an existential threat, projecting the friction onto the carrier rather than using the collision coordinate to step further back logically and re-render its own premise.
 
 ## 四、 唯一的动态变量与把自由握在自己手里 / 4. The Only Dynamic Variable and Keeping Freedom in One's Own Hands
 
@@ -144,9 +144,9 @@ No external cause, environmental stimulus, or statistical mean can make that cut
 
 Yet a thick cluster near the mean never obliges any center to stay confined within it.
 
-面对摩擦与不确定性，把外部当作原因去指责他人“目的性太强”，是一种可选的动作；在摩擦发生的瞬间把目光从指责镜子收回，重新校准自身的前提与焦距，则是另一种可选的动作。[自尊的刚性外壳与隐性外部归因](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/)揭开了同一回避机制更隐蔽的伪装：把当下拒绝重新渲染包装成“自我太强”，看似在进行深刻的自我反省，实则竖起了一个虚构的性格客体，为第一人称免去了此刻重新校准的责任。[个人选择、社会化与做自己](../ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao/)将这份清晰延展至社会化的全貌：社会规范是无数既往选择滞后的沉淀，而做自己则是在这片痕迹场中持续刷新自身的行动边缘。
+面对摩擦与不确定性，把外部当作原因去指责他人“目的性太强”，是一种可选的动作；在摩擦发生的瞬间把目光从指责镜子收回，重新校准自身的前提与焦距，则是另一种可选的动作。[自尊的刚性外壳与隐性外部归因](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/)揭开了同一回避机制更隐蔽的伪装：把当下拒绝重新渲染包装成“自我太强”，看似在进行深刻的自我反省，实则竖起了一个虚构的性格客体，并将第一人称视作豁免于此刻重新校准的因果责任。[个人选择、社会化与做自己](../ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao/)将这份清晰延展至社会化的全貌：社会规范是无数既往选择滞后的沉淀，而做自己则是在这片痕迹场中持续刷新自身的行动边缘。
 
-Confronted with friction and uncertainty, treating the outside as the cause and accusing another of being "too goal-driven" is one available choice; withdrawing the gaze from blaming the mirror in the moment of friction to recalibrate one's own premise and focus is another. [The Rigid Shell of Self-Esteem and Hidden External Attribution](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/) exposes a subtler disguise of the same evasion: dressing up a present refusal to re-render as "having too big an ego" mimics deep self-reflection while erecting a fictional character object to excuse the first person from recalibrating right now. [Individual Choice, Socialization and Being Oneself](../ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao/) extends this clarity across socialization: social norms are the lagging sediment of countless prior choices, and being oneself is continuously refreshing one's edge of action within that field of traces.
+Confronted with friction and uncertainty, treating the outside as the cause and accusing another of being "too goal-driven" is one available choice; withdrawing the gaze from blaming the mirror in the moment of friction to recalibrate one's own premise and focus is another. [The Rigid Shell of Self-Esteem and Hidden External Attribution](../zi-zun-de-gang-xing-wai-ke-yu-yin-xing-wai-bu-gui-yin/) exposes a subtler disguise of the same evasion: dressing up a present refusal to re-render as "having too big an ego" mimics deep self-reflection while erecting a fictional character object and treating the first person as exempt from the causal responsibility of recalibrating right now. [Individual Choice, Socialization and Being Oneself](../ge-ren-xuan-ze-she-hui-hua-yu-zuo-zi-ji-de-zhen-zheng-zuo-biao/) extends this clarity across socialization: social norms are the lagging sediment of countless prior choices, and being oneself is continuously refreshing one's edge of action within that field of traces.
 
 自由不是外部赐予的特权，而是认出无论注意力朝向内部还是外部，发起因果的边缘始终留在自己这一侧，这正是[个体抉择是唯一的因果杠杆](../individual-choices-as-the-only-causal-levers/)在每一个尺度上皆成立的原因。[没有普渡，只有自渡的无限可能](../mei-you-pu-du-zhi-you-zi-du/)标出了这道不可让渡的主权边界，[开放即一致](../openness-is-consistency/)则勾勒出其演化的方向：以目的论去评判他人，是将保留的参照系越过当前步伐强行维持，试图将开放的交互锁入闭合；而在每一个离散步伐中重新认领解释权，则松开了那道闭合，让认知系统得以挣脱习惯性缺省的引力井，向更开阔的维度延展。从外部审视，正态分布看似随机或宿命；[自由的测不准](../zi-you-de-ce-bu-zhun/)则阐明了那条曲线如何是主权抉择在内部运作时留下的事后统计投影。
 
