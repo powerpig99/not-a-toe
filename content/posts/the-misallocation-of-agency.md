@@ -2,9 +2,9 @@
 
 *自由秩序始于每个心智，把权利当作它的引擎则颠倒了因果 / A free order begins in each Mind while treating rights as its engine reverses cause*
 
-经济自由不是把个人权利应用到生产与交易上。权利话语是在事后描述不侵犯的样式，把集体的痕迹当作发起的原因。自由秩序只起于个体各自的所在之处，即每个心智认出自身的能动，并选择不发起强制的自愿克制。这个起点一旦被归因于一套外在的安排，对制度性保障的要求，就取代了生成这一样式的那些自我认出与克制的行动。
+经济自由不是把个人权利应用到生产与交易上。权利话语在事后描述不侵犯的样式；将它视作经济自由的源头，是把集体的痕迹当作发起的原因。自由秩序只起于个体各自的所在之处，即每个心智认出自身的能动，并选择不发起强制的自愿克制。这个起点一旦被归因于一套外在的安排，对制度性保障的要求，就取代了生成这一样式的那些自我认出与克制的行动。
 
-Economic freedom is not the application of individual rights to production and trade. Rights-talk describes the pattern of non-aggression after the fact, treating collective residue as if it were the initiating cause. A free order begins only at individual loci, in each Mind's recognition of its own agency and its choice of voluntary restraint from initiating force. When that origin is attributed to an external arrangement, the demand for systemic guarantees replaces the very acts of self-recognition and restraint that generate the pattern.
+Economic freedom is not the application of individual rights to production and trade. Rights-talk describes the pattern of non-aggression after the fact; taking it as the source of economic freedom treats collective residue as if it were the initiating cause. A free order begins only at individual loci, in each Mind's recognition of its own agency and its choice of voluntary restraint from initiating force. When that origin is attributed to an external arrangement, the demand for systemic guarantees replaces the very acts of self-recognition and restraint that generate the pattern.
 
 ## 一、 生成的次序先于权利话语 / 1. The Generative Sequence Precedes Rights-Talk
 
@@ -78,7 +78,7 @@ flowchart TD
     subgraph S_Rev["因果倒置与制度性侵蚀"]
         direction TB
         R1["形象滞后的范畴错误：将被命名的样式保留为自由的能动引擎"]
-        R2["外化的保护要求：把自由托付给行政安排或形式规则"]
+        R2["外化的保护要求：指望行政或形式规则来保障自由秩序"]
         R3["责任扩散与强制扩张：自我主导的克制萎缩而执行力量扩张"]
         R1 --> R2 --> R3
     end
@@ -117,7 +117,7 @@ flowchart TD
     subgraph S_Rev["Causal Inversion & Systemic Erosion"]
         direction TB
         R1["Image Lag Category Error: Retaining the named pattern as the active engine of freedom"]
-        R2["Externalized Demand for Protection: Entrusting freedom to administrative or formal rules"]
+        R2["Externalized Demand for Protection: Looking to administrative or formal rules to secure a free order"]
         R3["Diffusion & Coercive Expansion: Enforcement expands as self-governed restraint atrophies"]
         R1 --> R2 --> R3
     end
@@ -146,6 +146,6 @@ Agency cannot be transferred, delegated, or stored in a collective container. It
 
 Laissez-faire capitalism does not produce free individuals. Free individuals, by recognizing their own agency and refusing to initiate force against others, produce the pattern of relations later labeled laissez-faire capitalism.
 
-“经济自由就是把个人权利应用到生产与交易上”这一说法，把马车套在了马前。权利话语描述的是脚印的形状；生成的一步是那只踩下去的脚。自由秩序活着的源头，始终在那道选择、行动并克制强制的个体边沿上。[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)是底下的几何：无论一个中心是借由数学工具、智能体外骨骼还是一纸法律宪章在运作，掌舵的边沿都无法把自己的因果移进它身后留下的尾迹。[道德语言作为投影](../moral-language-as-projection/)追踪这次位移在语言上的机制：在制度摩擦中被道德化为审慎或病态的，是个人在归因上推卸自身能动、并将其投射到集体控制结构之上所留下的残余。抉择本身在每一步中都留在自己这一侧——就连交出解释的权利，本身也是一次自由的抉择，[目的性的评判与认知的缺省状态](../cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng/)说明了这一点。
+“经济自由就是把个人权利应用到生产与交易上”这一说法，把马车套在了马前。权利话语描述的是脚印的形状；生成的一步是那只踩下去的脚。自由秩序活着的源头，始终在那道选择、行动并克制强制的个体边沿上。[因果停留在掌舵的边缘](../causality-stays-at-the-edge-that-steers/)是底下的几何：无论一个中心是借由数学工具、智能体外骨骼还是一纸法律宪章在运作，掌舵的边沿都无法把自己的因果移进它身后留下的尾迹。[道德语言作为投影](../moral-language-as-projection/)追踪这次位移在语言上的机制：在制度摩擦中被道德化为审慎或病态的，是个人在归因上推卸自身能动、并将其投射到集体控制结构之上所留下的残余。抉择本身在每一步中都留在自己这一侧——就连将因果记在外部名下、把解释权视作已交出，本身也是一次自由的抉择，[目的性的评判与认知的缺省状态](../cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng/)说明了这一点。
 
-The claim that "economic freedom is simply individual rights applied to production and trade" puts the cart before the horse. Rights-talk describes the shape of the footprint; the generative step is the foot pressing down. The living origin of a free order stays at the individual edge that chooses, acts, and refrains from force. [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) is the geometry underneath: whether a center works through a mathematical instrument, an agentic harness, or a legal charter, the steering edge cannot relocate its causality into the wake it leaves behind. [Moral Language as Projection](../moral-language-as-projection/) tracks the linguistic mechanism of this displacement: what is moralized in institutional friction as prudence or pathology is the residue of agency disowned in attribution by individuals and projected onto collective control structures. Choosing itself stays at home in every move—even handing over the right to explain is itself a free choice, as [Judging by Purpose and the Default State of Cognition](../cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng/) shows.
+The claim that "economic freedom is simply individual rights applied to production and trade" puts the cart before the horse. Rights-talk describes the shape of the footprint; the generative step is the foot pressing down. The living origin of a free order stays at the individual edge that chooses, acts, and refrains from force. [Causality Stays at the Edge That Steers](../causality-stays-at-the-edge-that-steers/) is the geometry underneath: whether a center works through a mathematical instrument, an agentic harness, or a legal charter, the steering edge cannot relocate its causality into the wake it leaves behind. [Moral Language as Projection](../moral-language-as-projection/) tracks the linguistic mechanism of this displacement: what is moralized in institutional friction as prudence or pathology is the residue of agency disowned in attribution by individuals and projected onto collective control structures. Choosing itself stays at home in every move—even crediting cause outward and treating the right to explain as handed over is itself a free choice, as [Judging by Purpose and the Default State of Cognition](../cong-mu-di-xing-de-ping-pan-kan-ren-zhi-que-sheng/) shows.
